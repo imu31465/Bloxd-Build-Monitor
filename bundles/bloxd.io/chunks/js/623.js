@@ -1,292 +1,292 @@
 export const id = 623;
 export const ids = [623];
 export const modules = {
-  54078: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Kt
+  54293: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => nJ
     });
-    var dt = bt(54065),
-      qt = bt(54083);
+    var eJ = cJ(54286),
+      sJ = cJ(54298);
 
-    function Kt(tt) {
-      (0, qt.e)(tt), (0, dt.l)(tt);
-      const jt = tt._surfaces;
-      for (const bt of jt) bt._renderingContexts.length = 0, bt._ro?.disconnect(), bt._context.unconfigure();
-      jt.length = 0;
+    function nJ(JJ) {
+      (0, sJ.b)(JJ), (0, eJ.t)(JJ);
+      const ZJ = JJ._surfaces;
+      for (const cJ of ZJ) cJ._renderingContexts.length = 0, cJ._ro?.disconnect(), cJ._context.unconfigure();
+      ZJ.length = 0;
       try {
-        tt._disposeManagedResources?.(), tt._disposeStorageBuffers?.()
+        JJ._disposeManagedResources?.(), JJ._disposeStorageBuffers?.()
       } finally {
-        tt._device.destroy()
+        JJ._device.destroy()
       }
     }
   },
-  54065: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => pt,
-      d: () => rt,
-      e: () => It,
-      f: () => Tt,
-      g: () => zt,
-      k: () => it,
-      l: () => Rt
+  54286: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => SJ,
+      g: () => pJ,
+      k: () => RJ,
+      n: () => CJ,
+      o: () => IJ,
+      s: () => qJ,
+      t: () => jJ
     });
-    var dt = bt(54015);
-    var qt = "Babylon Lite v1.32.0",
-      Kt = bt(54074);
+    var eJ = cJ(54233);
+    var sJ = "Babylon Lite v1.32.0",
+      nJ = cJ(54290);
 
-    function Wt(tt) {
-      return "clientWidth" in tt
+    function WJ(JJ) {
+      return "clientWidth" in JJ
     }
-    var Dt = 1;
+    var PJ = 1;
 
-    function Qt(tt, jt, bt) {
-      const Qt = jt.getContext("webgpu");
-      Qt || (0, dt.b)(54), Wt(jt) && jt.setAttribute("data-engine", qt);
-      const Ct = bt?.format ?? navigator.gpu.getPreferredCanvasFormat(),
-        Jt = bt?.srgb ? (Vt = Ct).endsWith("-srgb") ? Vt : `${Vt}-srgb` : Ct;
-      var Vt;
-      const pt = bt?.alphaMode ?? "opaque";
-      Qt.configure({
-        device: tt._device,
-        format: Ct,
-        alphaMode: pt,
-        viewFormats: [Jt]
+    function xJ(JJ, ZJ, cJ) {
+      const xJ = ZJ.getContext("webgpu");
+      xJ || (0, eJ.e)(54), WJ(ZJ) && ZJ.setAttribute("data-engine", sJ);
+      const FJ = cJ?.format ?? navigator.gpu.getPreferredCanvasFormat(),
+        iJ = cJ?.srgb ? (hJ = FJ).endsWith("-srgb") ? hJ : `${hJ}-srgb` : FJ;
+      var hJ;
+      const SJ = cJ?.alphaMode ?? "opaque";
+      xJ.configure({
+        device: JJ._device,
+        format: FJ,
+        alphaMode: SJ,
+        viewFormats: [iJ]
       });
-      const It = 1 === bt?.msaaSamples ? 1 : 4,
-        Tt = (0, Kt.b)({
+      const RJ = 1 === cJ?.msaaSamples ? 1 : 4,
+        CJ = (0, nJ.e)({
           lbl: "swapchain",
-          format: Jt,
+          format: iJ,
           samples: 1,
           size: {
             width: 0,
             height: 0
           }
         });
-      return Tt._eager = !0, {
-        engine: tt,
-        canvas: jt,
-        format: Jt,
-        msaaSamples: It,
-        scRT: Tt,
-        maxDevicePixelRatio: bt?.maxDevicePixelRatio ?? 1 / 0,
-        _uniqueId: Dt++,
-        _context: Qt,
-        _configureFormat: Ct,
-        _alphaMode: pt,
+      return CJ._eager = !0, {
+        engine: JJ,
+        canvas: ZJ,
+        format: iJ,
+        msaaSamples: RJ,
+        scRT: CJ,
+        maxDevicePixelRatio: cJ?.maxDevicePixelRatio ?? 1 / 0,
+        _uniqueId: PJ++,
+        _context: xJ,
+        _configureFormat: FJ,
+        _alphaMode: SJ,
         _renderingContexts: []
       }
     }
 
-    function Ct(tt) {
-      const jt = tt._context.getCurrentTexture(),
-        bt = tt.scRT;
-      bt._colorTexture = jt, bt._colorView = jt.createView({
-        format: tt.format
-      }), bt._width = jt.width, bt._height = jt.height
+    function FJ(JJ) {
+      const ZJ = JJ._context.getCurrentTexture(),
+        cJ = JJ.scRT;
+      cJ._colorTexture = ZJ, cJ._colorView = ZJ.createView({
+        format: JJ.format
+      }), cJ._width = ZJ.width, cJ._height = ZJ.height
     }
 
-    function Jt(tt) {
-      const jt = tt.canvas;
-      if (!Wt(jt)) return;
-      const bt = tt._w ?? jt.clientWidth,
-        dt = tt._h ?? jt.clientHeight;
-      if (!(bt > 0 && dt > 0)) return;
-      const qt = Math.min(globalThis.devicePixelRatio || 1, tt.maxDevicePixelRatio);
-      Vt(tt, bt * qt | 0, dt * qt | 0)
+    function iJ(JJ) {
+      const ZJ = JJ.canvas;
+      if (!WJ(ZJ)) return;
+      const cJ = JJ._w ?? ZJ.clientWidth,
+        eJ = JJ._h ?? ZJ.clientHeight;
+      if (!(cJ > 0 && eJ > 0)) return;
+      const sJ = Math.min(globalThis.devicePixelRatio || 1, JJ.maxDevicePixelRatio);
+      hJ(JJ, cJ * sJ | 0, eJ * sJ | 0)
     }
 
-    function Vt(tt, jt, bt) {
-      const dt = tt.canvas,
-        qt = 0 | jt,
-        Kt = 0 | bt;
-      if (qt > 0 && Kt > 0 && (qt !== dt.width || Kt !== dt.height)) {
-        dt.width = qt, dt.height = Kt, tt.scRT._width = qt, tt.scRT._height = Kt;
-        for (const jt of tt._renderingContexts) jt._resize?.()
+    function hJ(JJ, ZJ, cJ) {
+      const eJ = JJ.canvas,
+        sJ = 0 | ZJ,
+        nJ = 0 | cJ;
+      if (sJ > 0 && nJ > 0 && (sJ !== eJ.width || nJ !== eJ.height)) {
+        eJ.width = sJ, eJ.height = nJ, JJ.scRT._width = sJ, JJ.scRT._height = nJ;
+        for (const ZJ of JJ._renderingContexts) ZJ._resize?.()
       }
     }
-    var pt = 0;
+    var SJ = 0;
 
-    function It(tt, jt) {
-      return -1 !== tt._renderingContexts.indexOf(jt)
+    function RJ(JJ, ZJ) {
+      return -1 !== JJ._renderingContexts.indexOf(ZJ)
     }
 
-    function Tt(tt, jt) {
-      return -1 === tt._renderingContexts.indexOf(jt) && (tt._renderingContexts.push(jt), !0)
+    function CJ(JJ, ZJ) {
+      return -1 === JJ._renderingContexts.indexOf(ZJ) && (JJ._renderingContexts.push(ZJ), !0)
     }
-    var nt = null;
-    var ot = ["float32-filterable", "texture-compression-astc", "texture-compression-bc", "texture-compression-etc2", "texture-compression-unaligned", "timestamp-query", "primitive-index"];
-    async function rt(tt, jt) {
-      const Kt = await navigator.gpu.requestAdapter({
+    var tJ = null;
+    var gJ = ["float32-filterable", "texture-compression-astc", "texture-compression-bc", "texture-compression-etc2", "texture-compression-unaligned", "timestamp-query", "primitive-index"];
+    async function pJ(JJ, ZJ) {
+      const nJ = await navigator.gpu.requestAdapter({
         powerPreference: "high-performance",
-        ...nt ? nt() : {}
+        ...tJ ? tJ() : {}
       });
-      Kt || (0, dt.b)(47);
-      const Wt = nt?.deviceFeatures?.(Kt, jt) ?? function(tt) {
-          return ot.filter((jt => tt.features.has(jt)))
-        }(Kt),
-        Dt = await Kt.requestDevice({
-          requiredFeatures: Wt,
-          requiredLimits: jt?.requiredLimits
+      nJ || (0, eJ.e)(47);
+      const WJ = tJ?.deviceFeatures?.(nJ, ZJ) ?? function(JJ) {
+          return gJ.filter((ZJ => JJ.features.has(ZJ)))
+        }(nJ),
+        PJ = await nJ.requestDevice({
+          requiredFeatures: WJ,
+          requiredLimits: ZJ?.requiredLimits
         });
-      console.log(`${qt} - WebGPU engine`);
-      const Vt = !!jt?.useHighPrecisionMatrix,
-        pt = !!jt?.useFloatingOrigin;
-      if (pt && !Vt && (0, dt.b)(48), Vt) {
+      console.log(`${sJ} - WebGPU engine`);
+      const hJ = !!ZJ?.useHighPrecisionMatrix,
+        SJ = !!ZJ?.useFloatingOrigin;
+      if (SJ && !hJ && (0, eJ.e)(48), hJ) {
         const {
-          allocateF64Mat4: tt
-        } = await bt.e(675).then((() => bt(64730)));
+          allocateF64Mat4: JJ
+        } = await cJ.e(675).then((() => cJ(64956)));
         0
       }
-      let It, Tt, rt, it;
-      if (pt) {
+      let RJ, CJ, pJ, qJ;
+      if (SJ) {
         const [{
-          wrapRenderableForFO: tt,
-          lightFoVersion: jt,
-          applyLightFoOffset: dt
+          wrapRenderableForFO: JJ,
+          lightFoVersion: ZJ,
+          applyLightFoOffset: eJ
         }, {
-          makePackMeshWorld: qt
-        }] = await Promise.all([bt.e(676).then((() => bt(64739))), bt.e(677).then((() => bt(64743)))]);
-        It = tt, Tt = qt, rt = jt, it = dt
+          makePackMeshWorld: sJ
+        }] = await Promise.all([cJ.e(676).then((() => cJ(64960))), cJ.e(677).then((() => cJ(64968)))]);
+        RJ = JJ, CJ = sJ, pJ = ZJ, qJ = eJ
       }
-      const Rt = {
-          _device: Dt
+      const jJ = {
+          _device: PJ
         },
-        zt = [Rt];
-      return Object.assign(Rt, {
-        engine: Rt,
-        surfaces: zt,
-        _surfaces: zt,
-        _device: Dt,
-        _options: jt,
+        IJ = [jJ];
+      return Object.assign(jJ, {
+        engine: jJ,
+        surfaces: IJ,
+        _surfaces: IJ,
+        _device: PJ,
+        _options: ZJ,
         drawCallCount: 0,
         gpuFrameTimeMs: 0,
-        useHighPrecisionMatrix: Vt,
-        useFloatingOrigin: pt,
+        useHighPrecisionMatrix: hJ,
+        useFloatingOrigin: SJ,
         _animFrameId: 0,
         _renderFn: null,
         _currentEncoder: void 0,
         _currentDelta: 0,
         _cbs: [],
-        _wrapRenderableForFO: It,
-        _makePackMeshWorld: Tt,
-        _lightFoVersion: rt,
-        _applyLightFoOffset: it
-      }, Qt(Rt, tt, jt)), Jt(Rt), Ct(Rt), Rt
+        _wrapRenderableForFO: RJ,
+        _makePackMeshWorld: CJ,
+        _lightFoVersion: pJ,
+        _applyLightFoOffset: qJ
+      }, xJ(jJ, JJ, ZJ)), iJ(jJ), FJ(jJ), jJ
     }
 
-    function it(tt, jt, bt) {
-      Vt(tt, jt, bt)
+    function qJ(JJ, ZJ, cJ) {
+      hJ(JJ, ZJ, cJ)
     }
 
-    function Rt(tt) {
-      tt._animFrameId && cancelAnimationFrame(tt._animFrameId), tt._animFrameId = 0, tt._renderFn = null, tt._flushGpuRetirements?.(tt)
+    function jJ(JJ) {
+      JJ._animFrameId && cancelAnimationFrame(JJ._animFrameId), JJ._animFrameId = 0, JJ._renderFn = null, JJ._flushGpuRetirements?.(JJ)
     }
 
-    function zt(tt, jt) {
-      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tt.surfaces;
-      if (bt !== tt.surfaces)
-        for (let qt = bt.length; qt--;) bt[qt].engine !== tt && (0, dt.b)(49);
-      lt(tt, jt, bt)
+    function IJ(JJ, ZJ) {
+      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : JJ.surfaces;
+      if (cJ !== JJ.surfaces)
+        for (let sJ = cJ.length; sJ--;) cJ[sJ].engine !== JJ && (0, eJ.e)(49);
+      wJ(JJ, ZJ, cJ)
     }
 
-    function lt(tt, jt) {
-      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tt._surfaces,
-        dt = 0;
-      for (let Kt = bt.length; Kt--;) dt += bt[Kt]._renderingContexts.length;
-      if (!dt) return tt.drawCallCount = 0, tt._flushGpuRetirements?.(tt);
-      const qt = tt._device.createCommandEncoder({
+    function wJ(JJ, ZJ) {
+      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : JJ._surfaces,
+        eJ = 0;
+      for (let nJ = cJ.length; nJ--;) eJ += cJ[nJ]._renderingContexts.length;
+      if (!eJ) return JJ.drawCallCount = 0, JJ._flushGpuRetirements?.(JJ);
+      const sJ = JJ._device.createCommandEncoder({
         label: "frame"
       });
-      tt._currentEncoder = qt, tt._currentDelta = jt;
+      JJ._currentEncoder = sJ, JJ._currentDelta = ZJ;
       try {
-        tt._gpuTimerBegin?.(qt), dt = 0;
-        for (let tt = 0; tt < bt.length; tt++) {
-          const jt = bt[tt];
-          jt._capturePreFrame?.(jt), Ct(jt);
-          const qt = jt._renderingContexts;
-          for (let tt = 0; tt < qt.length; tt++) {
-            const jt = qt[tt];
-            jt._update(), dt += jt._drawCallsPre + jt._record()
+        JJ._gpuTimerBegin?.(sJ), eJ = 0;
+        for (let JJ = 0; JJ < cJ.length; JJ++) {
+          const ZJ = cJ[JJ];
+          ZJ._capturePreFrame?.(ZJ), FJ(ZJ);
+          const sJ = ZJ._renderingContexts;
+          for (let JJ = 0; JJ < sJ.length; JJ++) {
+            const ZJ = sJ[JJ];
+            ZJ._update(), eJ += ZJ._drawCallsPre + ZJ._record()
           }
         }
-        const jt = tt._currentEncoder;
-        for (let tt = 0; tt < bt.length; tt++) {
-          const dt = bt[tt];
-          dt._captureService?.(dt, jt)
+        const ZJ = JJ._currentEncoder;
+        for (let JJ = 0; JJ < cJ.length; JJ++) {
+          const eJ = cJ[JJ];
+          eJ._captureService?.(eJ, ZJ)
         }
-        tt._gpuTimerEnd?.(jt), tt._cbs[0] = jt.finish(), tt._device.queue.submit(tt._cbs), tt._flushGpuRetirements?.(tt), tt.drawCallCount = dt, tt._gpuTimerResolve?.()
+        JJ._gpuTimerEnd?.(ZJ), JJ._cbs[0] = ZJ.finish(), JJ._device.queue.submit(JJ._cbs), JJ._flushGpuRetirements?.(JJ), JJ.drawCallCount = eJ, JJ._gpuTimerResolve?.()
       } finally {
-        tt._currentEncoder = void 0
+        JJ._currentEncoder = void 0
       }
     }
   },
-  54024: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => qt,
-      f: () => Kt,
-      g: () => dt
+  54237: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => sJ,
+      d: () => nJ,
+      h: () => eJ
     });
-    var dt = globalThis.GPUTextureUsage,
-      qt = globalThis.GPUBufferUsage,
-      Kt = globalThis.GPUShaderStage;
+    var eJ = globalThis.GPUTextureUsage,
+      sJ = globalThis.GPUBufferUsage,
+      nJ = globalThis.GPUShaderStage;
     globalThis.GPUColorWrite
   },
-  54083: (tt, jt, bt) => {
-    function dt(tt) {
-      qt(tt.splice(0))
+  54298: (JJ, ZJ, cJ) => {
+    function eJ(JJ) {
+      sJ(JJ.splice(0))
     }
 
-    function qt(tt) {
-      for (const bt of tt) try {
-        bt()
-      } catch (jt) {
-        console.error("GPU resource retirement failed.", jt)
+    function sJ(JJ) {
+      for (const cJ of JJ) try {
+        cJ()
+      } catch (ZJ) {
+        console.error("GPU resource retirement failed.", ZJ)
       }
     }
 
-    function Kt(tt, jt) {
-      tt._flushGpuRetirements ??= Wt, (tt._retirements ??= []).push(jt)
+    function nJ(JJ, ZJ) {
+      JJ._flushGpuRetirements ??= WJ, (JJ._retirements ??= []).push(ZJ)
     }
 
-    function Wt(tt) {
-      const jt = tt._retirements;
-      if (!jt) return;
-      tt._retirements = null;
-      const bt = tt._retiring ??= new Set;
-      bt.add(jt), queueMicrotask((() => {
-        tt._device.queue.onSubmittedWorkDone().then((() => {
-          bt.delete(jt), dt(jt)
+    function WJ(JJ) {
+      const ZJ = JJ._retirements;
+      if (!ZJ) return;
+      JJ._retirements = null;
+      const cJ = JJ._retiring ??= new Set;
+      cJ.add(ZJ), queueMicrotask((() => {
+        JJ._device.queue.onSubmittedWorkDone().then((() => {
+          cJ.delete(ZJ), eJ(ZJ)
         })).catch((() => {}))
       }))
     }
 
-    function Dt(tt) {
-      const jt = tt._retirements,
-        bt = tt._retiring;
-      tt._retirements = null, tt._retiring = null, jt && dt(jt), bt?.forEach(dt)
+    function PJ(JJ) {
+      const ZJ = JJ._retirements,
+        cJ = JJ._retiring;
+      JJ._retirements = null, JJ._retiring = null, ZJ && eJ(ZJ), cJ?.forEach(eJ)
     }
-    bt.d(jt, {
-      e: () => Dt,
-      i: () => Kt
+    cJ.d(ZJ, {
+      b: () => PJ,
+      c: () => nJ
     })
   },
-  54074: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Kt,
-      c: () => Wt,
-      d: () => Dt
+  54290: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => nJ,
+      f: () => WJ,
+      j: () => PJ
     });
-    var dt = bt(54024);
+    var eJ = cJ(54237);
 
-    function qt(tt) {
-      const jt = tt.size;
-      return "canvas" in jt ? jt.canvas : jt
+    function sJ(JJ) {
+      const ZJ = JJ.size;
+      return "canvas" in ZJ ? ZJ.canvas : ZJ
     }
 
-    function Kt(tt) {
+    function nJ(JJ) {
       return {
-        _descriptor: tt,
-        _resolveSize: qt,
+        _descriptor: JJ,
+        _resolveSize: sJ,
         _colorTexture: null,
         _colorView: null,
         _depthTexture: null,
@@ -296,609 +296,609 @@ export const modules = {
       }
     }
 
-    function Wt(tt, jt) {
-      if (tt._eager) return void tt._syncEager?.(jt);
-      Dt(tt);
-      const bt = tt._descriptor,
+    function WJ(JJ, ZJ) {
+      if (JJ._eager) return void JJ._syncEager?.(ZJ);
+      PJ(JJ);
+      const cJ = JJ._descriptor,
         {
-          width: Kt,
-          height: Wt
-        } = (tt._resolveSize ?? qt)(bt);
-      tt._width = Kt, tt._height = Wt;
-      const Qt = jt._device;
-      bt.format && (tt._colorTexture = Qt.createTexture({
-        label: bt.lbl,
+          width: nJ,
+          height: WJ
+        } = (JJ._resolveSize ?? sJ)(cJ);
+      JJ._width = nJ, JJ._height = WJ;
+      const xJ = ZJ._device;
+      cJ.format && (JJ._colorTexture = xJ.createTexture({
+        label: cJ.lbl,
         size: {
-          width: Kt,
-          height: Wt
+          width: nJ,
+          height: WJ
         },
-        format: bt.format,
-        sampleCount: bt.samples,
-        usage: dt.g.RENDER_ATTACHMENT | dt.g.TEXTURE_BINDING | dt.g.COPY_SRC | dt.g.COPY_DST
-      }), tt._colorView = tt._colorTexture.createView()), bt.dFormat && (tt._depthTexture = Qt.createTexture({
-        label: bt.lbl,
+        format: cJ.format,
+        sampleCount: cJ.samples,
+        usage: eJ.h.RENDER_ATTACHMENT | eJ.h.TEXTURE_BINDING | eJ.h.COPY_SRC | eJ.h.COPY_DST
+      }), JJ._colorView = JJ._colorTexture.createView()), cJ.dFormat && (JJ._depthTexture = xJ.createTexture({
+        label: cJ.lbl,
         size: {
-          width: Kt,
-          height: Wt
+          width: nJ,
+          height: WJ
         },
-        format: bt.dFormat,
-        sampleCount: bt.samples,
-        usage: dt.g.RENDER_ATTACHMENT | dt.g.TEXTURE_BINDING
-      }), tt._depthView = tt._depthTexture.createView())
+        format: cJ.dFormat,
+        sampleCount: cJ.samples,
+        usage: eJ.h.RENDER_ATTACHMENT | eJ.h.TEXTURE_BINDING
+      }), JJ._depthView = JJ._depthTexture.createView())
     }
 
-    function Dt(tt) {
-      if (!tt || tt._eager && !tt._disposeAttachments) return;
-      const jt = tt._colorTexture,
-        bt = tt._depthTexture;
-      if (tt._colorTexture = tt._depthTexture = null, tt._colorView = tt._depthView = null, tt._width = tt._height = 0, tt._disposeAttachments) tt._disposeAttachments(jt, bt);
+    function PJ(JJ) {
+      if (!JJ || JJ._eager && !JJ._disposeAttachments) return;
+      const ZJ = JJ._colorTexture,
+        cJ = JJ._depthTexture;
+      if (JJ._colorTexture = JJ._depthTexture = null, JJ._colorView = JJ._depthView = null, JJ._width = JJ._height = 0, JJ._disposeAttachments) JJ._disposeAttachments(ZJ, cJ);
       else try {
-        jt?.destroy()
+        ZJ?.destroy()
       } finally {
-        !1 !== tt._ownsDepthTexture && bt?.destroy()
+        !1 !== JJ._ownsDepthTexture && cJ?.destroy()
       }
     }
   },
-  54099: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => dt,
-      e: () => qt,
-      h: () => Kt
+  54307: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => eJ,
+      g: () => sJ,
+      k: () => nJ
     });
-    var dt = Float32Array,
-      qt = Float64Array,
-      Kt = Uint32Array
+    var eJ = Float32Array,
+      sJ = Float64Array,
+      nJ = Uint32Array
   },
-  54104: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => dt
+  54314: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => eJ
     });
-    var dt = 16
+    var eJ = 16
   },
-  54015: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => qt
+  54233: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => sJ
     });
-    var dt = null;
+    var eJ = null;
 
-    function qt(tt) {
-      for (var jt = arguments.length, bt = new Array(jt > 1 ? jt - 1 : 0), qt = 1; qt < jt; qt++) bt[qt - 1] = arguments[qt];
-      const Kt = new Error(dt?.(tt, bt) ?? `#${tt}`);
-      throw Kt.lite = bt, Kt
+    function sJ(JJ) {
+      for (var ZJ = arguments.length, cJ = new Array(ZJ > 1 ? ZJ - 1 : 0), sJ = 1; sJ < ZJ; sJ++) cJ[sJ - 1] = arguments[sJ];
+      const nJ = new Error(eJ?.(JJ, cJ) ?? `#${JJ}`);
+      throw nJ.lite = cJ, nJ
     }
   },
-  54052: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => qt
+  54267: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => sJ
     });
-    var dt = bt(54035);
+    var eJ = cJ(54248);
 
-    function qt(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const bt = jt.compare,
-        qt = jt.lodMinClamp ?? 0,
-        Kt = jt.lodMaxClamp ?? 32,
-        Wt = void 0 !== bt || 0 !== qt || 32 !== Kt ? `${bt??""}:${qt}:${Kt}` : "";
-      return (0, dt.c)(tt, jt, Wt)
+    function sJ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const cJ = ZJ.compare,
+        sJ = ZJ.lodMinClamp ?? 0,
+        nJ = ZJ.lodMaxClamp ?? 32,
+        WJ = void 0 !== cJ || 0 !== sJ || 32 !== nJ ? `${cJ??""}:${sJ}:${nJ}` : "";
+      return (0, eJ.e)(JJ, ZJ, WJ)
     }
   },
-  54027: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Kt
+  54244: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => nJ
     });
-    var dt = null;
+    var eJ = null;
 
-    function qt(tt) {
-      const jt = dt ??= new WeakMap;
-      jt.set(tt, (jt.get(tt) ?? 0) + 1)
+    function sJ(JJ) {
+      const ZJ = eJ ??= new WeakMap;
+      ZJ.set(JJ, (ZJ.get(JJ) ?? 0) + 1)
     }
 
-    function Kt(tt) {
-      qt(tt.texture)
+    function nJ(JJ) {
+      sJ(JJ.texture)
     }
   },
-  54035: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Dt
+  54248: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => PJ
     });
-    var dt = null,
-      qt = "nearest",
-      Kt = "clamp-to-edge",
-      Wt = {
-        minFilter: qt,
-        magFilter: qt,
-        mipmapFilter: qt,
-        addressModeU: Kt,
-        addressModeV: Kt,
-        addressModeW: Kt,
+    var eJ = null,
+      sJ = "nearest",
+      nJ = "clamp-to-edge",
+      WJ = {
+        minFilter: sJ,
+        magFilter: sJ,
+        mipmapFilter: sJ,
+        addressModeU: nJ,
+        addressModeV: nJ,
+        addressModeW: nJ,
         maxAnisotropy: 1
       };
 
-    function Dt(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-      const qt = tt._device,
-        Kt = dt ??= new WeakMap;
-      let Dt = Kt.get(qt);
-      Dt || Kt.set(qt, Dt = new Map);
-      let Qt = bt;
-      for (const dt in Wt) {
-        const tt = dt;
-        Qt += `:${jt[tt]??Wt[tt]}`
+    function PJ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+      const sJ = JJ._device,
+        nJ = eJ ??= new WeakMap;
+      let PJ = nJ.get(sJ);
+      PJ || nJ.set(sJ, PJ = new Map);
+      let xJ = cJ;
+      for (const eJ in WJ) {
+        const JJ = eJ;
+        xJ += `:${ZJ[JJ]??WJ[JJ]}`
       }
-      let Ct = Dt.get(Qt);
-      return Ct || Dt.set(Qt, Ct = qt.createSampler(jt)), Ct
+      let FJ = PJ.get(xJ);
+      return FJ || PJ.set(xJ, FJ = sJ.createSampler(ZJ)), FJ
     }
   },
-  54091: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => xt,
-      f: () => Pt
+  54303: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => YJ,
+      f: () => KJ
     });
-    var dt = bt(54074),
-      qt = bt(54065);
+    var eJ = cJ(54290),
+      sJ = cJ(54286);
 
-    function Kt(tt, jt) {
-      jt._passes.length = 0, tt._currentProcessedTask = jt;
+    function nJ(JJ, ZJ) {
+      ZJ._passes.length = 0, JJ._currentProcessedTask = ZJ;
       try {
-        jt.record()
+        ZJ.record()
       } finally {
-        tt._currentProcessedTask = null
+        JJ._currentProcessedTask = null
       }
     }
-    var Wt = bt(54099);
+    var WJ = cJ(54307);
 
-    function Dt(tt) {
-      const jt = tt.worldMatrixVersion;
-      if (tt._viewVer === jt) return tt._viewCache;
-      const bt = tt._viewCache,
-        dt = tt.worldMatrix,
-        qt = tt._useFloatingOrigin,
-        Kt = qt ? 0 : dt[12],
-        Wt = qt ? 0 : dt[13],
-        Dt = qt ? 0 : dt[14];
-      return bt[0] = dt[0], bt[1] = dt[4], bt[2] = dt[8], bt[3] = 0, bt[4] = dt[1], bt[5] = dt[5], bt[6] = dt[9], bt[7] = 0, bt[8] = dt[2], bt[9] = dt[6], bt[10] = dt[10], bt[11] = 0, bt[12] = -(dt[0] * Kt + dt[1] * Wt + dt[2] * Dt), bt[13] = -(dt[4] * Kt + dt[5] * Wt + dt[6] * Dt), bt[14] = -(dt[8] * Kt + dt[9] * Wt + dt[10] * Dt), bt[15] = 1, tt._viewVer = jt, bt
+    function PJ(JJ) {
+      const ZJ = JJ.worldMatrixVersion;
+      if (JJ._viewVer === ZJ) return JJ._viewCache;
+      const cJ = JJ._viewCache,
+        eJ = JJ.worldMatrix,
+        sJ = JJ._useFloatingOrigin,
+        nJ = sJ ? 0 : eJ[12],
+        WJ = sJ ? 0 : eJ[13],
+        PJ = sJ ? 0 : eJ[14];
+      return cJ[0] = eJ[0], cJ[1] = eJ[4], cJ[2] = eJ[8], cJ[3] = 0, cJ[4] = eJ[1], cJ[5] = eJ[5], cJ[6] = eJ[9], cJ[7] = 0, cJ[8] = eJ[2], cJ[9] = eJ[6], cJ[10] = eJ[10], cJ[11] = 0, cJ[12] = -(eJ[0] * nJ + eJ[1] * WJ + eJ[2] * PJ), cJ[13] = -(eJ[4] * nJ + eJ[5] * WJ + eJ[6] * PJ), cJ[14] = -(eJ[8] * nJ + eJ[9] * WJ + eJ[10] * PJ), cJ[15] = 1, JJ._viewVer = ZJ, cJ
     }
-    var Qt = null;
+    var xJ = null;
 
-    function Ct(tt) {
-      return tt._projFov === tt.fov && tt._projNear === tt.nearPlane && tt._projFar === tt.farPlane || (tt._projFov = tt.fov, tt._projNear = tt.nearPlane, tt._projFar = tt.farPlane, tt._projRev = (tt._projRev ?? 0) + 1), tt.worldMatrixVersion + (tt._projRev ?? 0)
+    function FJ(JJ) {
+      return JJ._projFov === JJ.fov && JJ._projNear === JJ.nearPlane && JJ._projFar === JJ.farPlane || (JJ._projFov = JJ.fov, JJ._projNear = JJ.nearPlane, JJ._projFar = JJ.farPlane, JJ._projRev = (JJ._projRev ?? 0) + 1), JJ.worldMatrixVersion + (JJ._projRev ?? 0)
     }
 
-    function Jt(tt, jt) {
-      const bt = Ct(tt);
-      if (tt._projVer === bt && tt._projAspect === jt) return tt._projCache;
-      const dt = tt._projCache;
-      return null !== Qt && tt.ortho ? Qt(tt, jt, dt) : function(tt, jt, bt, dt, qt) {
-        const Kt = 1 / Math.tan(.5 * jt),
-          Wt = qt - dt;
-        tt[0] = Kt / bt, tt[5] = Kt, tt[10] = -dt / Wt, tt[11] = 1, tt[14] = qt * dt / Wt
-      }(dt, tt.fov, jt, tt.nearPlane, tt.farPlane), tt._projVer = bt, tt._projAspect = jt, dt
+    function iJ(JJ, ZJ) {
+      const cJ = FJ(JJ);
+      if (JJ._projVer === cJ && JJ._projAspect === ZJ) return JJ._projCache;
+      const eJ = JJ._projCache;
+      return null !== xJ && JJ.ortho ? xJ(JJ, ZJ, eJ) : function(JJ, ZJ, cJ, eJ, sJ) {
+        const nJ = 1 / Math.tan(.5 * ZJ),
+          WJ = sJ - eJ;
+        JJ[0] = nJ / cJ, JJ[5] = nJ, JJ[10] = -eJ / WJ, JJ[11] = 1, JJ[14] = sJ * eJ / WJ
+      }(eJ, JJ.fov, ZJ, JJ.nearPlane, JJ.farPlane), JJ._projVer = cJ, JJ._projAspect = ZJ, eJ
     }
-    var Vt = bt(54024);
+    var hJ = cJ(54237);
 
-    function pt(tt, jt, bt) {
-      return tt._device.createBuffer({
-        label: bt,
-        size: (dt = jt, qt = 16, Math.ceil(dt / qt) * qt),
-        usage: Vt.e.UNIFORM | Vt.e.COPY_DST
+    function SJ(JJ, ZJ, cJ) {
+      return JJ._device.createBuffer({
+        label: cJ,
+        size: (eJ = ZJ, sJ = 16, Math.ceil(eJ / sJ) * sJ),
+        usage: hJ.c.UNIFORM | hJ.c.COPY_DST
       });
-      var dt, qt
+      var eJ, sJ
     }
-    var It = bt(54083),
-      Tt = null;
+    var RJ = cJ(54298),
+      CJ = null;
 
-    function nt(tt) {
-      const jt = tt._device,
-        bt = Tt ??= new WeakMap;
-      let dt = bt.get(jt);
-      return dt || (dt = jt.createBindGroupLayout({
-        label: "xT",
+    function tJ(JJ) {
+      const ZJ = JJ._device,
+        cJ = CJ ??= new WeakMap;
+      let eJ = cJ.get(ZJ);
+      return eJ || (eJ = ZJ.createBindGroupLayout({
+        label: "hg",
         entries: [{
           binding: 0,
-          visibility: Vt.f.VERTEX | Vt.f.FRAGMENT,
+          visibility: hJ.d.VERTEX | hJ.d.FRAGMENT,
           buffer: {
             type: "uniform"
           }
         }, {
           binding: 1,
-          visibility: Vt.f.FRAGMENT,
+          visibility: hJ.d.FRAGMENT,
           buffer: {
             type: "uniform"
           }
         }]
-      }), bt.set(jt, dt)), dt
+      }), cJ.set(ZJ, eJ)), eJ
     }
 
-    function ot(tt, jt, bt) {
-      const dt = tt._device,
-        qt = pt(tt, jt.byteLength, bt);
+    function gJ(JJ, ZJ, cJ) {
+      const eJ = JJ._device,
+        sJ = SJ(JJ, ZJ.byteLength, cJ);
       try {
-        dt.queue.writeBuffer(qt, 0, jt.buffer, jt.byteOffset, jt.byteLength)
-      } catch (Kt) {
-        throw qt.destroy(), Kt
+        eJ.queue.writeBuffer(sJ, 0, ZJ.buffer, ZJ.byteOffset, ZJ.byteLength)
+      } catch (nJ) {
+        throw sJ.destroy(), nJ
       }
-      return qt
+      return sJ
     }
-    var rt = bt(54104),
-      it = new Wt.h(1),
-      Rt = new Wt.c(it.buffer);
+    var pJ = cJ(54314),
+      qJ = new WJ.k(1),
+      jJ = new WJ.c(qJ.buffer);
 
-    function zt(tt) {
-      let jt = 0;
-      for (const bt of tt) jt += bt._lightVersion ?? 0;
-      return jt
+    function IJ(JJ) {
+      let ZJ = 0;
+      for (const cJ of JJ) ZJ += cJ._lightVersion ?? 0;
+      return ZJ
     }
 
-    function lt(tt, jt) {
-      tt.fill(0);
-      let bt = 0;
-      for (const dt of jt) {
-        if (bt >= rt.d) break;
-        dt._writeLightUbo && (dt._writeLightUbo(tt, 4 + 16 * bt), bt++)
+    function wJ(JJ, ZJ) {
+      JJ.fill(0);
+      let cJ = 0;
+      for (const eJ of ZJ) {
+        if (cJ >= pJ.e) break;
+        eJ._writeLightUbo && (eJ._writeLightUbo(JJ, 4 + 16 * cJ), cJ++)
       }
-      it[0] = bt, tt[0] = Rt[0]
+      qJ[0] = cJ, JJ[0] = jJ[0]
     }
 
-    function Bt(tt, jt) {
-      let bt = jt._lightGpuState;
-      const dt = 16 + 16 * rt.d * 4;
-      if (bt && bt._byteSize === dt) return bt;
-      const qt = !bt;
-      bt?._buffer.destroy();
-      const Kt = new Wt.c(dt / 4);
-      return lt(Kt, jt.lights), tt._applyLightFoOffset?.(Kt, jt), bt = {
-        _buffer: ot(tt, Kt),
-        _scratch: Kt,
-        lL: zt(jt.lights) + (tt._lightFoVersion?.(jt) ?? 0),
-        _listVersion: jt._lightListVersion ?? 0,
-        _lightCount: jt.lights.length,
-        _byteSize: dt
-      }, jt._lightGpuState = bt, qt && jt._disposables.push((() => {
-        jt._lightGpuState?._buffer.destroy(), jt._lightGpuState = void 0
-      })), bt
+    function LJ(JJ, ZJ) {
+      let cJ = ZJ._lightGpuState;
+      const eJ = 16 + 16 * pJ.e * 4;
+      if (cJ && cJ._byteSize === eJ) return cJ;
+      const sJ = !cJ;
+      cJ?._buffer.destroy();
+      const nJ = new WJ.c(eJ / 4);
+      return wJ(nJ, ZJ.lights), JJ._applyLightFoOffset?.(nJ, ZJ), cJ = {
+        _buffer: gJ(JJ, nJ),
+        _scratch: nJ,
+        Qy: IJ(ZJ.lights) + (JJ._lightFoVersion?.(ZJ) ?? 0),
+        _listVersion: ZJ._lightListVersion ?? 0,
+        _lightCount: ZJ.lights.length,
+        _byteSize: eJ
+      }, ZJ._lightGpuState = cJ, sJ && ZJ._disposables.push((() => {
+        ZJ._lightGpuState?._buffer.destroy(), ZJ._lightGpuState = void 0
+      })), cJ
     }
 
-    function Yt(tt, jt) {
-      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      const qt = jt;
-      if (0 === dt && 16 === qt.length) return void tt.set(qt, bt);
-      const Kt = dt,
-        Wt = bt;
-      tt[Wt + 0] = qt[Kt + 0], tt[Wt + 1] = qt[Kt + 1], tt[Wt + 2] = qt[Kt + 2], tt[Wt + 3] = qt[Kt + 3], tt[Wt + 4] = qt[Kt + 4], tt[Wt + 5] = qt[Kt + 5], tt[Wt + 6] = qt[Kt + 6], tt[Wt + 7] = qt[Kt + 7], tt[Wt + 8] = qt[Kt + 8], tt[Wt + 9] = qt[Kt + 9], tt[Wt + 10] = qt[Kt + 10], tt[Wt + 11] = qt[Kt + 11], tt[Wt + 12] = qt[Kt + 12], tt[Wt + 13] = qt[Kt + 13], tt[Wt + 14] = qt[Kt + 14], tt[Wt + 15] = qt[Kt + 15]
+    function AJ(JJ, ZJ) {
+      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      const sJ = ZJ;
+      if (0 === eJ && 16 === sJ.length) return void JJ.set(sJ, cJ);
+      const nJ = eJ,
+        WJ = cJ;
+      JJ[WJ + 0] = sJ[nJ + 0], JJ[WJ + 1] = sJ[nJ + 1], JJ[WJ + 2] = sJ[nJ + 2], JJ[WJ + 3] = sJ[nJ + 3], JJ[WJ + 4] = sJ[nJ + 4], JJ[WJ + 5] = sJ[nJ + 5], JJ[WJ + 6] = sJ[nJ + 6], JJ[WJ + 7] = sJ[nJ + 7], JJ[WJ + 8] = sJ[nJ + 8], JJ[WJ + 9] = sJ[nJ + 9], JJ[WJ + 10] = sJ[nJ + 10], JJ[WJ + 11] = sJ[nJ + 11], JJ[WJ + 12] = sJ[nJ + 12], JJ[WJ + 13] = sJ[nJ + 13], JJ[WJ + 14] = sJ[nJ + 14], JJ[WJ + 15] = sJ[nJ + 15]
     }
 
-    function Nt(tt, jt, bt, dt, qt) {
-      tt.fill(0);
-      const Kt = function(tt, jt) {
-          const bt = Ct(tt);
-          if (tt._vpVer === bt && tt._vpAspect === jt) return tt._vpCache;
-          const dt = tt._vpCache;
-          return function(tt, jt, bt, dt, qt, Kt) {
-            const Wt = bt[dt],
-              Dt = bt[dt + 1],
-              Qt = bt[dt + 2],
-              Ct = bt[dt + 3],
-              Jt = bt[dt + 4],
-              Vt = bt[dt + 5],
-              pt = bt[dt + 6],
-              It = bt[dt + 7],
-              Tt = bt[dt + 8],
-              nt = bt[dt + 9],
-              ot = bt[dt + 10],
-              rt = bt[dt + 11],
-              it = bt[dt + 12],
-              Rt = bt[dt + 13],
-              zt = bt[dt + 14],
-              lt = bt[dt + 15];
-            let Bt = qt[Kt],
-              Yt = qt[Kt + 1],
-              Nt = qt[Kt + 2],
-              vt = qt[Kt + 3];
-            tt[jt] = Wt * Bt + Jt * Yt + Tt * Nt + it * vt, tt[jt + 1] = Dt * Bt + Vt * Yt + nt * Nt + Rt * vt, tt[jt + 2] = Qt * Bt + pt * Yt + ot * Nt + zt * vt, tt[jt + 3] = Ct * Bt + It * Yt + rt * Nt + lt * vt, Bt = qt[Kt + 4], Yt = qt[Kt + 5], Nt = qt[Kt + 6], vt = qt[Kt + 7], tt[jt + 4] = Wt * Bt + Jt * Yt + Tt * Nt + it * vt, tt[jt + 5] = Dt * Bt + Vt * Yt + nt * Nt + Rt * vt, tt[jt + 6] = Qt * Bt + pt * Yt + ot * Nt + zt * vt, tt[jt + 7] = Ct * Bt + It * Yt + rt * Nt + lt * vt, Bt = qt[Kt + 8], Yt = qt[Kt + 9], Nt = qt[Kt + 10], vt = qt[Kt + 11], tt[jt + 8] = Wt * Bt + Jt * Yt + Tt * Nt + it * vt, tt[jt + 9] = Dt * Bt + Vt * Yt + nt * Nt + Rt * vt, tt[jt + 10] = Qt * Bt + pt * Yt + ot * Nt + zt * vt, tt[jt + 11] = Ct * Bt + It * Yt + rt * Nt + lt * vt, Bt = qt[Kt + 12], Yt = qt[Kt + 13], Nt = qt[Kt + 14], vt = qt[Kt + 15], tt[jt + 12] = Wt * Bt + Jt * Yt + Tt * Nt + it * vt, tt[jt + 13] = Dt * Bt + Vt * Yt + nt * Nt + Rt * vt, tt[jt + 14] = Qt * Bt + pt * Yt + ot * Nt + zt * vt, tt[jt + 15] = Ct * Bt + It * Yt + rt * Nt + lt * vt
-          }(dt, 0, Jt(tt, jt), 0, Dt(tt), 0), tt._vpVer = bt, tt._vpAspect = jt, dt
-        }(dt, qt),
-        Wt = Dt(dt),
-        Qt = dt.worldMatrix;
-      Yt(tt, Kt, 0), Yt(tt, Wt, 16), jt.useFloatingOrigin ? (tt[32] = 0, tt[33] = 0, tt[34] = 0) : (tt[32] = Qt[12], tt[33] = Qt[13], tt[34] = Qt[14]), tt[87] = jt.canvas.width;
-      const Vt = bt.imageProcessing;
-      tt[76] = Vt.exposure, tt[77] = Vt.contrast, tt[78] = bt._envTextures?.lodGenerationScale ?? .8, tt[79] = +Vt.toneMappingEnabled, tt[37] = jt.canvas.height
+    function bJ(JJ, ZJ, cJ, eJ, sJ) {
+      JJ.fill(0);
+      const nJ = function(JJ, ZJ) {
+          const cJ = FJ(JJ);
+          if (JJ._vpVer === cJ && JJ._vpAspect === ZJ) return JJ._vpCache;
+          const eJ = JJ._vpCache;
+          return function(JJ, ZJ, cJ, eJ, sJ, nJ) {
+            const WJ = cJ[eJ],
+              PJ = cJ[eJ + 1],
+              xJ = cJ[eJ + 2],
+              FJ = cJ[eJ + 3],
+              iJ = cJ[eJ + 4],
+              hJ = cJ[eJ + 5],
+              SJ = cJ[eJ + 6],
+              RJ = cJ[eJ + 7],
+              CJ = cJ[eJ + 8],
+              tJ = cJ[eJ + 9],
+              gJ = cJ[eJ + 10],
+              pJ = cJ[eJ + 11],
+              qJ = cJ[eJ + 12],
+              jJ = cJ[eJ + 13],
+              IJ = cJ[eJ + 14],
+              wJ = cJ[eJ + 15];
+            let LJ = sJ[nJ],
+              AJ = sJ[nJ + 1],
+              bJ = sJ[nJ + 2],
+              EJ = sJ[nJ + 3];
+            JJ[ZJ] = WJ * LJ + iJ * AJ + CJ * bJ + qJ * EJ, JJ[ZJ + 1] = PJ * LJ + hJ * AJ + tJ * bJ + jJ * EJ, JJ[ZJ + 2] = xJ * LJ + SJ * AJ + gJ * bJ + IJ * EJ, JJ[ZJ + 3] = FJ * LJ + RJ * AJ + pJ * bJ + wJ * EJ, LJ = sJ[nJ + 4], AJ = sJ[nJ + 5], bJ = sJ[nJ + 6], EJ = sJ[nJ + 7], JJ[ZJ + 4] = WJ * LJ + iJ * AJ + CJ * bJ + qJ * EJ, JJ[ZJ + 5] = PJ * LJ + hJ * AJ + tJ * bJ + jJ * EJ, JJ[ZJ + 6] = xJ * LJ + SJ * AJ + gJ * bJ + IJ * EJ, JJ[ZJ + 7] = FJ * LJ + RJ * AJ + pJ * bJ + wJ * EJ, LJ = sJ[nJ + 8], AJ = sJ[nJ + 9], bJ = sJ[nJ + 10], EJ = sJ[nJ + 11], JJ[ZJ + 8] = WJ * LJ + iJ * AJ + CJ * bJ + qJ * EJ, JJ[ZJ + 9] = PJ * LJ + hJ * AJ + tJ * bJ + jJ * EJ, JJ[ZJ + 10] = xJ * LJ + SJ * AJ + gJ * bJ + IJ * EJ, JJ[ZJ + 11] = FJ * LJ + RJ * AJ + pJ * bJ + wJ * EJ, LJ = sJ[nJ + 12], AJ = sJ[nJ + 13], bJ = sJ[nJ + 14], EJ = sJ[nJ + 15], JJ[ZJ + 12] = WJ * LJ + iJ * AJ + CJ * bJ + qJ * EJ, JJ[ZJ + 13] = PJ * LJ + hJ * AJ + tJ * bJ + jJ * EJ, JJ[ZJ + 14] = xJ * LJ + SJ * AJ + gJ * bJ + IJ * EJ, JJ[ZJ + 15] = FJ * LJ + RJ * AJ + pJ * bJ + wJ * EJ
+          }(eJ, 0, iJ(JJ, ZJ), 0, PJ(JJ), 0), JJ._vpVer = cJ, JJ._vpAspect = ZJ, eJ
+        }(eJ, sJ),
+        WJ = PJ(eJ),
+        xJ = eJ.worldMatrix;
+      AJ(JJ, nJ, 0), AJ(JJ, WJ, 16), ZJ.useFloatingOrigin ? (JJ[32] = 0, JJ[33] = 0, JJ[34] = 0) : (JJ[32] = xJ[12], JJ[33] = xJ[13], JJ[34] = xJ[14]), JJ[87] = ZJ.canvas.width;
+      const hJ = cJ.imageProcessing;
+      JJ[76] = hJ.exposure, JJ[77] = hJ.contrast, JJ[78] = cJ._envTextures?.lodGenerationScale ?? .8, JJ[79] = +hJ.toneMappingEnabled, JJ[37] = ZJ.canvas.height
     }
 
-    function vt(tt, jt) {
+    function EJ(JJ, ZJ) {
       return {
-        _renderables: tt,
+        _renderables: JJ,
         _opaqueBindings: [],
         _directBindings: [],
         _transparentBindings: [],
         _ob: [],
-        _lastVersion: jt
+        _lastVersion: ZJ
       }
     }
 
-    function Ot(tt, jt, bt) {
-      tt.clr ??= !0;
-      const qt = tt.rt._descriptor,
-        Kt = tt.depth?._descriptor,
-        Qt = {
-          _colorFormat: qt.format,
-          _depthStencilFormat: Kt?.dFormat ?? qt.dFormat,
-          _depthCompare: qt.depthCompare ?? Kt?.depthCompare,
-          _sampleCount: qt.samples
+    function HJ(JJ, ZJ, cJ) {
+      JJ.clr ??= !0;
+      const sJ = JJ.rt._descriptor,
+        nJ = JJ.depth?._descriptor,
+        xJ = {
+          _colorFormat: sJ.format,
+          _depthStencilFormat: nJ?.dFormat ?? sJ.dFormat,
+          _depthCompare: sJ.depthCompare ?? nJ?.depthCompare,
+          _sampleCount: sJ.samples
         },
-        Jt = {
+        iJ = {
           loadOp: "clear",
           storeOp: "store"
         },
-        Vt = {
-          ...vt([], -1),
-          name: tt.name,
-          _config: tt,
-          _ownsTargets: !tt.sharedRt,
-          engine: jt,
-          xT: bt,
+        hJ = {
+          ...EJ([], -1),
+          name: JJ.name,
+          _config: JJ,
+          _ownsTargets: !JJ.sharedRt,
+          engine: ZJ,
+          hg: cJ,
           _passes: [],
           _renderPassDescriptor: {
-            colorAttachments: [Jt]
+            colorAttachments: [iJ]
           },
-          _colorAttachment: Jt,
-          _sceneUBO: pt(jt, 368),
-          _suData: new Wt.c(92),
+          _colorAttachment: iJ,
+          _sceneUBO: SJ(ZJ, 368),
+          _suData: new WJ.c(92),
           _sceneUboCacheKey: [],
-          _targetSignature: Qt,
+          _targetSignature: xJ,
           _updateContext: {
             targetWidth: 0,
             targetHeight: 0
           },
           record() {
-            if (Vt._disposed) throw new Error("RenderTask has been disposed.");
-            Vt._recordExplicit ? Vt._recordExplicit(Vt, !0) : Ht(Vt, !1 !== tt.autoMirror ? bt._renderables.slice() : Vt._renderables, !0)
+            if (hJ._disposed) throw new Error("RenderTask has been disposed.");
+            hJ._recordExplicit ? hJ._recordExplicit(hJ, !0) : zJ(hJ, !1 !== JJ.autoMirror ? cJ._renderables.slice() : hJ._renderables, !0)
           },
-          execute: () => function(tt, jt, bt) {
-            if (!1 === tt.enabled) return 0;
-            const dt = tt.xT;
-            ! function(tt, jt, bt) {
-              const dt = tt.xT;
-              !1 !== tt._config.autoMirror && tt._lastVersion !== dt._renderableVersion && Ht(tt, dt._renderables.slice());
-              st(tt, jt);
-              const qt = tt._updateContext,
-                Kt = tt._config.cam ?? dt.camera;
-              bt._colorFormat && (tt._config._skipClusteredLights || dt._clusteredLightUpdater?.(Kt, qt.targetWidth, qt.targetHeight), function(tt, jt) {
-                const bt = Bt(tt, jt),
-                  dt = zt(jt.lights) + (tt._lightFoVersion?.(jt) ?? 0),
-                  qt = jt._lightListVersion ?? 0;
-                dt === bt.lL && qt === bt._listVersion && jt.lights.length === bt._lightCount || (bt.lL = dt, bt._listVersion = qt, bt._lightCount = jt.lights.length, lt(bt._scratch, jt.lights), tt._applyLightFoOffset?.(bt._scratch, jt), tt._device.queue.writeBuffer(bt._buffer, 0, bt._scratch)), bt._buffer
-              }(jt, dt));
-              (function(tt, jt, bt, dt) {
-                if (!dt) return;
-                const qt = dt.viewport,
-                  Kt = tt._config.rt,
-                  Wt = (tt._config.cs ? jt.canvas.width / jt.canvas.height : Kt._width / Kt._height) * (qt ? qt.width / qt.height : 1),
-                  Dt = bt.fog,
-                  Qt = bt.imageProcessing,
-                  Jt = Ct(dt),
-                  Vt = bt._envTextures,
-                  pt = tt._sceneUboCacheKey;
-                if (pt[0] === dt && pt[1] === Dt && pt[2] === Jt && pt[3] === Wt && pt[4] === Qt.exposure && pt[5] === Qt.contrast && pt[6] === Vt) return;
-                pt[0] = dt, pt[1] = Dt, pt[2] = Jt, pt[3] = Wt, pt[4] = Qt.exposure, pt[5] = Qt.contrast, pt[6] = Vt;
-                const It = tt._suData;
-                Nt(It, jt, bt, dt, Wt);
-                const Tt = bt._sceneUboContributors;
-                if (Tt)
-                  for (const Ct of Tt) Ct(It, bt);
-                jt._device.queue.writeBuffer(tt._sceneUBO, 0, It)
-              })(tt, jt, dt, Kt), qt.I9 = Kt, tt._batchState?._reset(), mt(tt._opaqueBindings, qt), mt(tt._directBindings, qt), mt(tt._transparentBindings, qt), tt._batchState?._flush(jt),
-                function(tt, jt) {
-                  const bt = tt._transparentBindings;
-                  if (bt.length <= 1 || !jt) return;
-                  const dt = Dt(jt);
-                  for (const qt of bt) {
-                    const tt = qt.renderable._worldCenter;
-                    qt._sortDistance = tt ? tt[0] * dt[2] + tt[1] * dt[6] + tt[2] * dt[10] + dt[14] : 0
+          execute: () => function(JJ, ZJ, cJ) {
+            if (!1 === JJ.enabled) return 0;
+            const eJ = JJ.hg;
+            ! function(JJ, ZJ, cJ) {
+              const eJ = JJ.hg;
+              !1 !== JJ._config.autoMirror && JJ._lastVersion !== eJ._renderableVersion && zJ(JJ, eJ._renderables.slice());
+              VJ(JJ, ZJ);
+              const sJ = JJ._updateContext,
+                nJ = JJ._config.cam ?? eJ.camera;
+              cJ._colorFormat && (JJ._config._skipClusteredLights || eJ._clusteredLightUpdater?.(nJ, sJ.targetWidth, sJ.targetHeight), function(JJ, ZJ) {
+                const cJ = LJ(JJ, ZJ),
+                  eJ = IJ(ZJ.lights) + (JJ._lightFoVersion?.(ZJ) ?? 0),
+                  sJ = ZJ._lightListVersion ?? 0;
+                eJ === cJ.Qy && sJ === cJ._listVersion && ZJ.lights.length === cJ._lightCount || (cJ.Qy = eJ, cJ._listVersion = sJ, cJ._lightCount = ZJ.lights.length, wJ(cJ._scratch, ZJ.lights), JJ._applyLightFoOffset?.(cJ._scratch, ZJ), JJ._device.queue.writeBuffer(cJ._buffer, 0, cJ._scratch)), cJ._buffer
+              }(ZJ, eJ));
+              (function(JJ, ZJ, cJ, eJ) {
+                if (!eJ) return;
+                const sJ = eJ.viewport,
+                  nJ = JJ._config.rt,
+                  WJ = (JJ._config.cs ? ZJ.canvas.width / ZJ.canvas.height : nJ._width / nJ._height) * (sJ ? sJ.width / sJ.height : 1),
+                  PJ = cJ.fog,
+                  xJ = cJ.imageProcessing,
+                  iJ = FJ(eJ),
+                  hJ = cJ._envTextures,
+                  SJ = JJ._sceneUboCacheKey;
+                if (SJ[0] === eJ && SJ[1] === PJ && SJ[2] === iJ && SJ[3] === WJ && SJ[4] === xJ.exposure && SJ[5] === xJ.contrast && SJ[6] === hJ) return;
+                SJ[0] = eJ, SJ[1] = PJ, SJ[2] = iJ, SJ[3] = WJ, SJ[4] = xJ.exposure, SJ[5] = xJ.contrast, SJ[6] = hJ;
+                const RJ = JJ._suData;
+                bJ(RJ, ZJ, cJ, eJ, WJ);
+                const CJ = cJ._sceneUboContributors;
+                if (CJ)
+                  for (const FJ of CJ) FJ(RJ, cJ);
+                ZJ._device.queue.writeBuffer(JJ._sceneUBO, 0, RJ)
+              })(JJ, ZJ, eJ, nJ), sJ.B3 = nJ, JJ._batchState?._reset(), GJ(JJ._opaqueBindings, sJ), GJ(JJ._directBindings, sJ), GJ(JJ._transparentBindings, sJ), JJ._batchState?._flush(ZJ),
+                function(JJ, ZJ) {
+                  const cJ = JJ._transparentBindings;
+                  if (cJ.length <= 1 || !ZJ) return;
+                  const eJ = PJ(ZJ);
+                  for (const sJ of cJ) {
+                    const JJ = sJ.renderable._worldCenter;
+                    sJ._sortDistance = JJ ? JJ[0] * eJ[2] + JJ[1] * eJ[6] + JJ[2] * eJ[10] + eJ[14] : 0
                   }
-                  bt.sort(St)
-                }(tt, Kt)
-            }(tt, jt, bt);
-            const qt = tt._colorAttachment,
-              Kt = tt._config;
-            Kt.rt._colorView && (Kt.rt === dt.surface.scRT && (qt.view = Kt.rt._colorView), qt.resolveTarget = Kt.rst?._colorView ?? void 0, qt.clearValue = Kt.clrColor ?? dt.clearColor, qt.loadOp = Kt.clr ? "clear" : "load");
-            if (tt._executeWithTransmission) return tt._executeWithTransmission(bt._sampleCount);
-            const Wt = jt._currentEncoder.beginRenderPass(tt._renderPassDescriptor),
-              Qt = ct(tt, Wt);
-            return Wt.end(), Qt
-          }(Vt, jt, Qt),
+                  cJ.sort(aJ)
+                }(JJ, nJ)
+            }(JJ, ZJ, cJ);
+            const sJ = JJ._colorAttachment,
+              nJ = JJ._config;
+            nJ.rt._colorView && (nJ.rt === eJ.surface.scRT && (sJ.view = nJ.rt._colorView), sJ.resolveTarget = nJ.rst?._colorView ?? void 0, sJ.clearValue = nJ.clrColor ?? eJ.clearColor, sJ.loadOp = nJ.clr ? "clear" : "load");
+            if (JJ._executeWithTransmission) return JJ._executeWithTransmission(cJ._sampleCount);
+            const WJ = ZJ._currentEncoder.beginRenderPass(JJ._renderPassDescriptor),
+              xJ = QJ(JJ, WJ);
+            return WJ.end(), xJ
+          }(hJ, ZJ, xJ),
           dispose() {
-            if (Vt._disposed) return;
-            Vt._disposed = !0;
-            const jt = Vt._pendingMeshes;
-            jt && (jt.length = 0);
-            for (const tt of Vt._renderables) Vt._retireRenderable?.(Vt.engine, tt);
-            Vt._passes.length = Vt._opaqueBindings.length = Vt._directBindings.length = 0, Vt._transparentBindings.length = Vt._renderables.length = Vt._ob.length = 0, Vt._ownsTargets && ((0, dt.d)(tt.rt), (0, dt.d)(tt.rst)), tt.depth?._eager || (0, dt.d)(tt.depth);
-            const bt = Vt._sceneUBO;
-            (0, It.i)(Vt.engine, (() => bt.destroy())), Vt._batchState?._release(Vt.engine), Vt._batchState = void 0
+            if (hJ._disposed) return;
+            hJ._disposed = !0;
+            const ZJ = hJ._pendingMeshes;
+            ZJ && (ZJ.length = 0);
+            for (const JJ of hJ._renderables) hJ._retireRenderable?.(hJ.engine, JJ);
+            hJ._passes.length = hJ._opaqueBindings.length = hJ._directBindings.length = 0, hJ._transparentBindings.length = hJ._renderables.length = hJ._ob.length = 0, hJ._ownsTargets && ((0, eJ.j)(JJ.rt), (0, eJ.j)(JJ.rst)), JJ.depth?._eager || (0, eJ.j)(JJ.depth);
+            const cJ = hJ._sceneUBO;
+            (0, RJ.c)(hJ.engine, (() => cJ.destroy())), hJ._batchState?._release(hJ.engine), hJ._batchState = void 0
           }
         };
-      return Vt
+      return hJ
     }
 
-    function St(tt, jt) {
-      return jt._sortDistance - tt._sortDistance || tt.renderable.order - jt.renderable.order
+    function aJ(JJ, ZJ) {
+      return ZJ._sortDistance - JJ._sortDistance || JJ.renderable.order - ZJ.renderable.order
     }
 
-    function Mt(tt, jt) {
-      return tt.renderable.order - jt.renderable.order
+    function vJ(JJ, ZJ) {
+      return JJ.renderable.order - ZJ.renderable.order
     }
 
-    function Ht(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tt._renderables,
-        bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        qt = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
-        Kt = arguments.length > 4 ? arguments[4] : void 0;
-      const Wt = tt._config,
-        Dt = Wt.rt,
-        Qt = tt._batchState,
-        Ct = vt(jt, tt.xT._renderableVersion);
-      if (bt) {
-        const jt = (jt, bt) => {
-          jt && (bt || tt._ownsTargets || jt._eager) && (0, dt.c)(jt, tt.engine)
+    function zJ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : JJ._renderables,
+        cJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        sJ = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+        nJ = arguments.length > 4 ? arguments[4] : void 0;
+      const WJ = JJ._config,
+        PJ = WJ.rt,
+        xJ = JJ._batchState,
+        FJ = EJ(ZJ, JJ.hg._renderableVersion);
+      if (cJ) {
+        const ZJ = (ZJ, cJ) => {
+          ZJ && (cJ || JJ._ownsTargets || ZJ._eager) && (0, eJ.f)(ZJ, JJ.engine)
         };
-        jt(Dt), Dt._descriptor.samples > 1 && jt(Wt.rst), jt(Wt.depth, !0)
+        ZJ(PJ), PJ._descriptor.samples > 1 && ZJ(WJ.rst), ZJ(WJ.depth, !0)
       }
       const {
-        _opaqueBindings: Jt,
-        _directBindings: Vt,
-        _transparentBindings: pt
-      } = Ct;
+        _opaqueBindings: iJ,
+        _directBindings: hJ,
+        _transparentBindings: SJ
+      } = FJ;
       try {
-        for (const bt of jt) {
-          const jt = bt.bind(tt.engine, tt._targetSignature);
-          Ct._batchState = tt._targetSignature._collectBatches?.(Ct._batchState, jt), bt.isTransparent || bt._transmissive ? pt.push(jt) : bt._direct ? Vt.push(jt) : Jt.push(jt)
+        for (const cJ of ZJ) {
+          const ZJ = cJ.bind(JJ.engine, JJ._targetSignature);
+          FJ._batchState = JJ._targetSignature._collectBatches?.(FJ._batchState, ZJ), cJ.isTransparent || cJ._transmissive ? SJ.push(ZJ) : cJ._direct ? hJ.push(ZJ) : iJ.push(ZJ)
         }
-        Jt.sort(Mt), Vt.sort(Mt), bt && st(tt, tt.engine, !1)
-      } catch (It) {
-        throw Ct._batchState?._release(void 0, Kt ?? [Qt]), It
+        iJ.sort(vJ), hJ.sort(vJ), cJ && VJ(JJ, JJ.engine, !1)
+      } catch (RJ) {
+        throw FJ._batchState?._release(void 0, nJ ?? [xJ]), RJ
       }
-      return bt && (! function(tt, jt) {
-        const bt = tt._config,
-          dt = tt._colorAttachment;
-        dt.view = jt._colorView, tt._renderPassDescriptor.colorAttachments = jt._colorView ? [dt] : [];
-        const qt = bt.depth ?? jt,
-          Kt = qt._depthView;
-        let Wt;
-        if (Kt) {
-          const tt = qt._descriptor,
-            jt = (bt.depth ? qt._eager : !1 === bt.depthClear) ? "load" : "clear";
-          Wt = {
-            view: Kt,
-            depthClearValue: tt.depthClearValue ?? 0,
-            depthLoadOp: jt,
+      return cJ && (! function(JJ, ZJ) {
+        const cJ = JJ._config,
+          eJ = JJ._colorAttachment;
+        eJ.view = ZJ._colorView, JJ._renderPassDescriptor.colorAttachments = ZJ._colorView ? [eJ] : [];
+        const sJ = cJ.depth ?? ZJ,
+          nJ = sJ._depthView;
+        let WJ;
+        if (nJ) {
+          const JJ = sJ._descriptor,
+            ZJ = (cJ.depth ? sJ._eager : !1 === cJ.depthClear) ? "load" : "clear";
+          WJ = {
+            view: nJ,
+            depthClearValue: JJ.depthClearValue ?? 0,
+            depthLoadOp: ZJ,
             depthStoreOp: "store"
-          }, tt.dFormat?.includes("stencil") && (Wt.stencilClearValue = 0, Wt.stencilLoadOp = jt, Wt.stencilStoreOp = "store")
+          }, JJ.dFormat?.includes("stencil") && (WJ.stencilClearValue = 0, WJ.stencilLoadOp = ZJ, WJ.stencilStoreOp = "store")
         }
-        tt._renderPassDescriptor.depthStencilAttachment = Wt
-      }(tt, Dt), tt._updateContext.targetWidth = Dt._width, tt._updateContext.targetHeight = Dt._height), qt && (Object.assign(tt, Ct), Qt?._release(tt.engine, [Ct._batchState])), Ct
+        JJ._renderPassDescriptor.depthStencilAttachment = WJ
+      }(JJ, PJ), JJ._updateContext.targetWidth = PJ._width, JJ._updateContext.targetHeight = PJ._height), sJ && (Object.assign(JJ, FJ), xJ?._release(JJ.engine, [FJ._batchState])), FJ
     }
 
-    function ct(tt, jt) {
-      const bt = tt.engine,
-        dt = tt._config,
-        Kt = dt.rt,
-        Wt = tt.xT,
-        Dt = tt._opaqueBindings,
-        Qt = tt._ob,
-        Ct = tt._sceneBG;
-      if (function(tt, jt, bt, dt) {
-          const qt = jt?.viewport;
-          if (!qt) return;
-          const Kt = Math.floor(qt.x * bt),
-            Wt = Math.floor((1 - qt.y - qt.height) * dt),
-            Dt = Math.ceil((qt.x + qt.width) * bt) - Kt,
-            Qt = Math.ceil((1 - qt.y) * dt) - Wt;
-          tt.setViewport(Kt, Wt, Dt, Qt, 0, 1), tt.setScissorRect(Kt, Wt, Dt, Qt)
-        }(jt, dt.cam ?? Wt.camera, Kt._width, Kt._height), jt.setBindGroup(0, Ct), tt._lastVis !== qt.b || !Qt.length) {
-        const jt = Kt._descriptor,
-          dt = bt._device.createRenderBundleEncoder({
-            colorFormats: jt.format ? [jt.format] : [],
-            depthStencilFormat: tt._targetSignature._depthStencilFormat,
-            sampleCount: jt.samples
+    function QJ(JJ, ZJ) {
+      const cJ = JJ.engine,
+        eJ = JJ._config,
+        nJ = eJ.rt,
+        WJ = JJ.hg,
+        PJ = JJ._opaqueBindings,
+        xJ = JJ._ob,
+        FJ = JJ._sceneBG;
+      if (function(JJ, ZJ, cJ, eJ) {
+          const sJ = ZJ?.viewport;
+          if (!sJ) return;
+          const nJ = Math.floor(sJ.x * cJ),
+            WJ = Math.floor((1 - sJ.y - sJ.height) * eJ),
+            PJ = Math.ceil((sJ.x + sJ.width) * cJ) - nJ,
+            xJ = Math.ceil((1 - sJ.y) * eJ) - WJ;
+          JJ.setViewport(nJ, WJ, PJ, xJ, 0, 1), JJ.setScissorRect(nJ, WJ, PJ, xJ)
+        }(ZJ, eJ.cam ?? WJ.camera, nJ._width, nJ._height), ZJ.setBindGroup(0, FJ), JJ._lastVis !== sJ.e || !xJ.length) {
+        const ZJ = nJ._descriptor,
+          eJ = cJ._device.createRenderBundleEncoder({
+            colorFormats: ZJ.format ? [ZJ.format] : [],
+            depthStencilFormat: JJ._targetSignature._depthStencilFormat,
+            sampleCount: ZJ.samples
           });
-        dt.setBindGroup(0, Ct), et(dt, Dt, bt), Qt[0] = dt.finish(), tt._lastVis = qt.b
+        eJ.setBindGroup(0, FJ), kJ(eJ, PJ, cJ), xJ[0] = eJ.finish(), JJ._lastVis = sJ.e
       }
-      let Jt = Dt.length;
-      return jt.executeBundles(Qt), jt.setBindGroup(0, Ct), Jt += et(jt, tt._directBindings, bt), Jt += et(jt, tt._transparentBindings, bt), Jt
+      let iJ = PJ.length;
+      return ZJ.executeBundles(xJ), ZJ.setBindGroup(0, FJ), iJ += kJ(ZJ, JJ._directBindings, cJ), iJ += kJ(ZJ, JJ._transparentBindings, cJ), iJ
     }
 
-    function st(tt, jt) {
-      let bt = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-      const dt = Bt(jt, tt.xT)._buffer;
-      if (dt === tt._lightsUBO) return;
-      const qt = jt._device.createBindGroup({
-        layout: nt(jt),
+    function VJ(JJ, ZJ) {
+      let cJ = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+      const eJ = LJ(ZJ, JJ.hg)._buffer;
+      if (eJ === JJ._lightsUBO) return;
+      const sJ = ZJ._device.createBindGroup({
+        layout: tJ(ZJ),
         entries: [{
           binding: 0,
           resource: {
-            buffer: tt._sceneUBO
+            buffer: JJ._sceneUBO
           }
         }, {
           binding: 1,
           resource: {
-            buffer: dt
+            buffer: eJ
           }
         }]
       });
-      tt._lightsUBO = dt, tt._sceneBG = qt, bt && (tt._ob = [])
+      JJ._lightsUBO = eJ, JJ._sceneBG = sJ, cJ && (JJ._ob = [])
     }
 
-    function mt(tt, jt) {
-      for (const bt of tt) bt.update?.(jt)
+    function GJ(JJ, ZJ) {
+      for (const cJ of JJ) cJ.update?.(ZJ)
     }
 
-    function et(tt, jt, bt) {
-      let dt = null,
-        qt = 0;
-      for (const Kt of jt) {
-        const jt = Kt.renderable.mesh;
-        jt && !1 === jt.visible || (Kt.pipeline !== dt && (tt.setPipeline(Kt.pipeline), dt = Kt.pipeline), qt += Kt.draw(tt, bt))
+    function kJ(JJ, ZJ, cJ) {
+      let eJ = null,
+        sJ = 0;
+      for (const nJ of ZJ) {
+        const ZJ = nJ.renderable.mesh;
+        ZJ && !1 === ZJ.visible || (nJ.pipeline !== eJ && (JJ.setPipeline(nJ.pipeline), eJ = nJ.pipeline), sJ += nJ.draw(JJ, cJ))
       }
-      return qt
+      return sJ
     }
 
-    function Ut(tt) {
-      const jt = tt._materialSwapQueue;
-      if (!jt[0] || tt._runtimeBuilds?.w) return;
-      let dt, qt, Kt;
-      const Wt = tt._renderables;
-      for (const bt of jt) {
-        const jt = bt.material;
-        if (!jt) continue;
-        const Dt = bt._runtimeThinBuild;
-        if (Dt) {
-          qt = Dt(tt, bt, qt);
+    function dJ(JJ) {
+      const ZJ = JJ._materialSwapQueue;
+      if (!ZJ[0] || JJ._runtimeBuilds?.w) return;
+      let eJ, sJ, nJ;
+      const WJ = JJ._renderables;
+      for (const cJ of ZJ) {
+        const ZJ = cJ.material;
+        if (!ZJ) continue;
+        const PJ = cJ._runtimeThinBuild;
+        if (PJ) {
+          sJ = PJ(JJ, cJ, sJ);
           continue
         }
-        const Qt = tt._groups.get(jt._buildGroup),
-          Ct = Qt?.r;
-        if (!Ct) {
-          (Kt ??= []).push(bt);
+        const xJ = JJ._groups.get(ZJ._buildGroup),
+          FJ = xJ?.r;
+        if (!FJ) {
+          (nJ ??= []).push(cJ);
           continue
         }
-        if (Qt._w?.(bt)) {
-          (Kt ??= []).push([bt, jt]);
+        if (xJ._w?.(cJ)) {
+          (nJ ??= []).push([cJ, ZJ]);
           continue
         }
-        const Jt = tt._meshDisposables.get(bt);
-        Jt && (tt._meshDisposables.delete(bt), (0, It.i)(tt.surface.engine, (() => Jt.forEach((tt => tt())))));
-        const Vt = Qt.o;
-        let pt;
-        for (let tt = Wt.length; tt--;) Wt[tt].mesh === bt && (pt = Wt.splice(tt, 1)[0]);
-        jt._csmGen = -~jt._csmGen;
-        const Tt = Ct(tt, bt);
-        if (Vt) {
-          const tt = Vt.indexOf(pt);
-          tt < 0 ? Vt.push(Tt) : Vt[tt] = Tt
+        const iJ = JJ._meshDisposables.get(cJ);
+        iJ && (JJ._meshDisposables.delete(cJ), (0, RJ.c)(JJ.surface.engine, (() => iJ.forEach((JJ => JJ())))));
+        const hJ = xJ.o;
+        let SJ;
+        for (let JJ = WJ.length; JJ--;) WJ[JJ].mesh === cJ && (SJ = WJ.splice(JJ, 1)[0]);
+        ZJ._csmGen = -~ZJ._csmGen;
+        const CJ = FJ(JJ, cJ);
+        if (hJ) {
+          const JJ = hJ.indexOf(SJ);
+          JJ < 0 ? hJ.push(CJ) : hJ[JJ] = CJ
         }
-        dt = Wt.push(Tt)
+        eJ = WJ.push(CJ)
       }
-      if (dt && (Wt.sort(((tt, jt) => tt.order - jt.order)), tt._renderableVersion++, tt._materialEpoch++), jt.length = 0, !Kt) return qt;
-      const Dt = Kt;
-      return bt.e(681).then((() => bt(64768))).then((jt => {
+      if (eJ && (WJ.sort(((JJ, ZJ) => JJ.order - ZJ.order)), JJ._renderableVersion++, JJ._materialEpoch++), ZJ.length = 0, !nJ) return sJ;
+      const PJ = nJ;
+      return cJ.e(681).then((() => cJ(64995))).then((ZJ => {
         let {
-          C: bt
-        } = jt;
-        return bt(tt, Dt, qt)
-      }), (jt => {
-        const bt = tt._runtimeBuilds;
-        bt ? bt._x(jt) : console.error(jt)
+          C: cJ
+        } = ZJ;
+        return cJ(JJ, PJ, sJ)
+      }), (ZJ => {
+        const cJ = JJ._runtimeBuilds;
+        cJ ? cJ._x(ZJ) : console.error(ZJ)
       }))
     }
-    var Gt = null;
+    var MJ = null;
 
-    function xt(tt, jt) {
-      const bt = tt.engine,
-        qt = {
-          _kind: "xT",
-          surface: tt,
+    function YJ(JJ, ZJ) {
+      const cJ = JJ.engine,
+        sJ = {
+          _kind: "hg",
+          surface: JJ,
           clearColor: {
             r: .2,
             g: .2,
@@ -933,365 +933,365 @@ export const modules = {
           _built: !1,
           _drawCallsPre: 0,
           _update() {
-            bt.useFloatingOrigin && qt.camera && !qt.camera._useFloatingOrigin && (qt.camera._useFloatingOrigin = !0, qt.camera._viewVer = -1, qt.camera._vpVer = -1);
-            const tt = qt.fixedDeltaMs > 0 ? qt.fixedDeltaMs : bt._currentDelta,
-              jt = bt._currentEncoder;
-            let dt = 0;
-            for (const bt of qt._beforeRender) bt(tt);
-            qt._materialSwapQueue.length && Ut(qt);
-            for (const Kt of qt._prePasses) dt += Kt.execute(jt, bt);
-            for (const Kt of qt._uniformUpdaters) Kt.update(bt);
-            qt._drawCallsPre = dt
+            cJ.useFloatingOrigin && sJ.camera && !sJ.camera._useFloatingOrigin && (sJ.camera._useFloatingOrigin = !0, sJ.camera._viewVer = -1, sJ.camera._vpVer = -1);
+            const JJ = sJ.fixedDeltaMs > 0 ? sJ.fixedDeltaMs : cJ._currentDelta,
+              ZJ = cJ._currentEncoder;
+            let eJ = 0;
+            for (const cJ of sJ._beforeRender) cJ(JJ);
+            sJ._materialSwapQueue.length && dJ(sJ);
+            for (const nJ of sJ._prePasses) eJ += nJ.execute(ZJ, cJ);
+            for (const nJ of sJ._uniformUpdaters) nJ.update(cJ);
+            sJ._drawCallsPre = eJ
           },
-          _record: () => qt._frameGraph.execute(),
+          _record: () => sJ._frameGraph.execute(),
           _resize() {
-            qt._frameGraph.build()
+            sJ._frameGraph.build()
           }
         },
-        Wt = function() {
-          const tt = {
+        WJ = function() {
+          const JJ = {
             _tasks: [],
             _currentProcessedTask: null,
             build() {
-              for (let jt = 0; jt < tt._tasks.length; jt++) Kt(tt, tt._tasks[jt]);
-              for (const jt of tt._tasks)
-                for (const tt of jt._passes) tt._initialize()
+              for (let ZJ = 0; ZJ < JJ._tasks.length; ZJ++) nJ(JJ, JJ._tasks[ZJ]);
+              for (const ZJ of JJ._tasks)
+                for (const JJ of ZJ._passes) JJ._initialize()
             },
             execute() {
-              let jt = 0;
-              for (const bt of tt._tasks)
-                if (!1 !== bt.executionEnabled)
-                  if (bt.execute) jt += bt.execute();
+              let ZJ = 0;
+              for (const cJ of JJ._tasks)
+                if (!1 !== cJ.executionEnabled)
+                  if (cJ.execute) ZJ += cJ.execute();
                   else
-                    for (const tt of bt._passes) jt += tt._execute();
-              return jt
+                    for (const JJ of cJ._passes) ZJ += JJ._execute();
+              return ZJ
             },
             dispose() {
-              for (const jt of tt._tasks) jt.dispose();
-              tt._tasks.length = 0, tt._currentProcessedTask = null
+              for (const ZJ of JJ._tasks) ZJ.dispose();
+              JJ._tasks.length = 0, JJ._currentProcessedTask = null
             }
           };
-          return tt
+          return JJ
         }();
-      if (qt._frameGraph = Wt, !1 !== jt?.defaultRenderTask) {
-        const jt = tt.msaaSamples > 1,
-          Kt = jt ? (0, dt.b)({
+      if (sJ._frameGraph = WJ, !1 !== ZJ?.defaultRenderTask) {
+        const ZJ = JJ.msaaSamples > 1,
+          nJ = ZJ ? (0, eJ.e)({
             lbl: "scene-color",
-            format: tt.format,
+            format: JJ.format,
             dFormat: "depth24plus-stencil8",
-            samples: tt.msaaSamples,
-            size: tt
-          }) : tt.scRT,
-          Dt = jt ? void 0 : (0, dt.b)({
+            samples: JJ.msaaSamples,
+            size: JJ
+          }) : JJ.scRT,
+          PJ = ZJ ? void 0 : (0, eJ.e)({
             lbl: "scene-depth",
             dFormat: "depth24plus-stencil8",
             samples: 1,
-            size: tt
+            size: JJ
           });
-        ! function(tt, jt) {
-          tt._tasks.push(jt)
-        }(Wt, Ot({
-          name: "xT",
-          rt: Kt,
-          rst: jt ? tt.scRT : void 0,
-          depth: Dt
-        }, bt, qt))
+        ! function(JJ, ZJ) {
+          JJ._tasks.push(ZJ)
+        }(WJ, HJ({
+          name: "hg",
+          rt: nJ,
+          rst: ZJ ? JJ.scRT : void 0,
+          depth: PJ
+        }, cJ, sJ))
       }
-      return qt._disposables.push((() => Wt.dispose())), qt
+      return sJ._disposables.push((() => WJ.dispose())), sJ
     }
-    async function ht(tt) {
-      const jt = tt;
-      for (jt._built || (jt._materialSwapQueue.length = 0); jt._deferredBuilders.length;) {
-        const tt = jt._deferredBuilders.splice(0);
-        await Promise.all(tt.map((tt => tt())))
+    async function uJ(JJ) {
+      const ZJ = JJ;
+      for (ZJ._built || (ZJ._materialSwapQueue.length = 0); ZJ._deferredBuilders.length;) {
+        const JJ = ZJ._deferredBuilders.splice(0);
+        await Promise.all(JJ.map((JJ => JJ())))
       }
-      await Ut(jt), Gt?.get(jt)?.() || (jt._runtimeBuilds?._e(), jt._renderableVersion++, jt._built = !0), await (jt._rebuildHook?.(jt))
+      await dJ(ZJ), MJ?.get(ZJ)?.() || (ZJ._runtimeBuilds?._e(), ZJ._renderableVersion++, ZJ._built = !0), await (ZJ._rebuildHook?.(ZJ))
     }
-    var Zt = null;
-    async function Pt(tt) {
-      const jt = tt,
-        dt = jt.surface;
-      (0, qt.e)(dt, jt) || (await ht(tt), jt._renderables.sort(ut), await Promise.all(jt._frameGraph._tasks.map((tt => tt._preload?.()))), Zt && await Zt(jt), jt._frameGraph.build(), dt._renderingContexts[0] && (await bt.e(679).then((() => bt(64756)))).configureSwapchainOverlayScene(dt, jt), Gt?.get(jt)?.() || (0, qt.f)(dt, jt))
+    var OJ = null;
+    async function KJ(JJ) {
+      const ZJ = JJ,
+        eJ = ZJ.surface;
+      (0, sJ.k)(eJ, ZJ) || (await uJ(JJ), ZJ._renderables.sort(lJ), await Promise.all(ZJ._frameGraph._tasks.map((JJ => JJ._preload?.()))), OJ && await OJ(ZJ), ZJ._frameGraph.build(), eJ._renderingContexts[0] && (await cJ.e(679).then((() => cJ(64984)))).configureSwapchainOverlayScene(eJ, ZJ), MJ?.get(ZJ)?.() || (0, sJ.n)(eJ, ZJ))
     }
-    var ut = (tt, jt) => tt.order - jt.order
+    var lJ = (JJ, ZJ) => JJ.order - ZJ.order
   },
-  54056: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Ct,
-      g: () => Jt
+  54284: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => FJ,
+      g: () => iJ
     });
-    var dt = bt(54015),
-      qt = bt(54024),
-      Kt = bt(54027),
-      Wt = bt(54035),
-      Dt = bt(54042),
-      Qt = bt(54046);
+    var eJ = cJ(54233),
+      sJ = cJ(54237),
+      nJ = cJ(54244),
+      WJ = cJ(54248),
+      PJ = cJ(54255),
+      xJ = cJ(54261);
 
-    function Ct(tt, jt, bt) {
-      let Dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      (jt < 1 || bt < 1) && (0, dt.b)(676, jt, bt);
-      const Ct = tt._device,
-        Jt = Dt.mipMaps ?? !1,
-        Vt = Dt.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
-        pt = Jt ? (0, Qt.d)(jt, bt) : 1,
-        It = Ct.createTexture({
+    function FJ(JJ, ZJ, cJ) {
+      let PJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      (ZJ < 1 || cJ < 1) && (0, eJ.e)(676, ZJ, cJ);
+      const FJ = JJ._device,
+        iJ = PJ.mipMaps ?? !1,
+        hJ = PJ.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
+        SJ = iJ ? (0, xJ.e)(ZJ, cJ) : 1,
+        RJ = FJ.createTexture({
           size: {
-            width: jt,
-            height: bt
+            width: ZJ,
+            height: cJ
           },
-          format: Vt,
-          mipLevelCount: pt,
-          usage: qt.g.TEXTURE_BINDING | qt.g.COPY_DST | qt.g.RENDER_ATTACHMENT
+          format: hJ,
+          mipLevelCount: SJ,
+          usage: sJ.h.TEXTURE_BINDING | sJ.h.COPY_DST | sJ.h.RENDER_ATTACHMENT
         }),
-        Tt = {
-          addressModeU: Dt.addressModeU ?? "clamp-to-edge",
-          addressModeV: Dt.addressModeV ?? "clamp-to-edge",
-          minFilter: Dt.minFilter ?? "linear",
-          magFilter: Dt.magFilter ?? "linear",
-          mipmapFilter: Jt ? "linear" : "nearest"
+        CJ = {
+          addressModeU: PJ.addressModeU ?? "clamp-to-edge",
+          addressModeV: PJ.addressModeV ?? "clamp-to-edge",
+          minFilter: PJ.minFilter ?? "linear",
+          magFilter: PJ.magFilter ?? "linear",
+          mipmapFilter: iJ ? "linear" : "nearest"
         },
-        nt = (0, Wt.c)(tt, Tt),
-        ot = {
-          texture: It,
-          view: It.createView(),
-          sampler: nt,
-          width: jt,
-          height: bt
+        tJ = (0, WJ.e)(JJ, CJ),
+        gJ = {
+          texture: RJ,
+          view: RJ.createView(),
+          sampler: tJ,
+          width: ZJ,
+          height: cJ
         };
-      return (0, Kt.d)(ot), tt._dlr && tt._dlr.t(ot, {
+      return (0, nJ.c)(gJ), JJ._dlr && JJ._dlr.t(gJ, {
         kind: "dynamic",
-        width: jt,
-        height: bt,
-        format: Vt,
-        levels: pt,
-        samplerDesc: Tt,
+        width: ZJ,
+        height: cJ,
+        format: hJ,
+        levels: SJ,
+        samplerDesc: CJ,
         source: null,
         flipY: !0,
         premultipliedAlpha: !1
-      }), ot
+      }), gJ
     }
 
-    function Jt(tt, jt, bt) {
-      let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const qt = dt.invertY ?? !0,
-        Kt = dt.premultiplyAlpha ?? !1;
-      tt._device.queue.copyExternalImageToTexture({
-        source: bt,
-        flipY: qt
+    function iJ(JJ, ZJ, cJ) {
+      let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const sJ = eJ.invertY ?? !0,
+        nJ = eJ.premultiplyAlpha ?? !1;
+      JJ._device.queue.copyExternalImageToTexture({
+        source: cJ,
+        flipY: sJ
       }, {
-        texture: jt.texture,
-        premultipliedAlpha: Kt
-      }, [jt.width, jt.height]);
-      const Wt = jt._recoverySource;
-      Wt && "dynamic" === Wt.kind && (Wt.source = bt, Wt.flipY = qt, Wt.premultipliedAlpha = Kt), jt.texture.mipLevelCount > 1 && (0, Dt.generateMipmaps)(tt, jt.texture)
+        texture: ZJ.texture,
+        premultipliedAlpha: nJ
+      }, [ZJ.width, ZJ.height]);
+      const WJ = ZJ._recoverySource;
+      WJ && "dynamic" === WJ.kind && (WJ.source = cJ, WJ.flipY = sJ, WJ.premultipliedAlpha = nJ), ZJ.texture.mipLevelCount > 1 && (0, PJ.generateMipmaps)(JJ, ZJ.texture)
     }
   },
-  54054: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => Qt
+  54275: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => xJ
     });
-    var dt = bt(54015),
-      qt = bt(54024),
-      Kt = bt(54027),
-      Wt = bt(54035),
-      Dt = bt(54046);
-    async function Qt(tt, jt) {
-      let Qt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const [Ct, Jt] = function(tt) {
-        const jt = tt,
-          bt = [
-            [jt.displayWidth, jt.displayHeight],
-            [jt.videoWidth, jt.videoHeight],
-            [jt.naturalWidth, jt.naturalHeight],
-            [jt.width, jt.height]
+    var eJ = cJ(54233),
+      sJ = cJ(54237),
+      nJ = cJ(54244),
+      WJ = cJ(54248),
+      PJ = cJ(54261);
+    async function xJ(JJ, ZJ) {
+      let xJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const [FJ, iJ] = function(JJ) {
+        const ZJ = JJ,
+          cJ = [
+            [ZJ.displayWidth, ZJ.displayHeight],
+            [ZJ.videoWidth, ZJ.videoHeight],
+            [ZJ.naturalWidth, ZJ.naturalHeight],
+            [ZJ.width, ZJ.height]
           ];
-        for (const [dt, qt] of bt)
-          if (void 0 !== dt && void 0 !== qt && Number.isInteger(dt) && Number.isInteger(qt) && dt > 0 && qt > 0) return [dt, qt];
+        for (const [eJ, sJ] of cJ)
+          if (void 0 !== eJ && void 0 !== sJ && Number.isInteger(eJ) && Number.isInteger(sJ) && eJ > 0 && sJ > 0) return [eJ, sJ];
         throw new TypeError("createTexture2DFromExternalImage: source has no supported positive intrinsic dimensions")
-      }(jt), [Vt, pt] = function(tt, jt, bt) {
-        if (void 0 === bt) return [tt, jt];
-        if (!Number.isInteger(bt) || bt < 1) throw new TypeError(`createTexture2DFromExternalImage: maxDimension must be a positive integer (got ${bt})`);
-        if (Math.max(tt, jt) <= bt) return [tt, jt];
-        const dt = bt / Math.max(tt, jt);
-        return tt >= jt ? [bt, Math.max(1, Math.round(jt * dt))] : [Math.max(1, Math.round(tt * dt)), bt]
-      }(Ct, Jt, Qt.maxDimension), It = Qt.mipMaps ?? !0, Tt = Qt.premultiplyAlpha ?? !1;
-      let nt = jt,
-        ot = null;
-      const rt = {
+      }(ZJ), [hJ, SJ] = function(JJ, ZJ, cJ) {
+        if (void 0 === cJ) return [JJ, ZJ];
+        if (!Number.isInteger(cJ) || cJ < 1) throw new TypeError(`createTexture2DFromExternalImage: maxDimension must be a positive integer (got ${cJ})`);
+        if (Math.max(JJ, ZJ) <= cJ) return [JJ, ZJ];
+        const eJ = cJ / Math.max(JJ, ZJ);
+        return JJ >= ZJ ? [cJ, Math.max(1, Math.round(ZJ * eJ))] : [Math.max(1, Math.round(JJ * eJ)), cJ]
+      }(FJ, iJ, xJ.maxDimension), RJ = xJ.mipMaps ?? !0, CJ = xJ.premultiplyAlpha ?? !1;
+      let tJ = ZJ,
+        gJ = null;
+      const pJ = {
         texture: null
       };
       try {
-        Vt === Ct && pt === Jt || (ot = await createImageBitmap(jt, {
-          resizeWidth: Vt,
-          resizeHeight: pt,
+        hJ === FJ && SJ === iJ || (gJ = await createImageBitmap(ZJ, {
+          resizeWidth: hJ,
+          resizeHeight: SJ,
           resizeQuality: "high",
-          premultiplyAlpha: Tt ? "premultiply" : "none",
+          premultiplyAlpha: CJ ? "premultiply" : "none",
           colorSpaceConversion: "none"
-        }), nt = ot);
-        const it = tt._device,
-          Rt = Qt.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
-          zt = It ? (0, Dt.d)(Vt, pt) : 1,
-          lt = zt > 1 ? (await Promise.resolve().then((() => bt(54042)))).generateMipmaps : null,
-          Bt = {
-            addressModeU: Qt.addressModeU ?? "repeat",
-            addressModeV: Qt.addressModeV ?? "repeat",
-            minFilter: Qt.minFilter ?? "linear",
-            magFilter: Qt.magFilter ?? "linear",
-            mipmapFilter: It ? "linear" : "nearest"
+        }), tJ = gJ);
+        const qJ = JJ._device,
+          jJ = xJ.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
+          IJ = RJ ? (0, PJ.e)(hJ, SJ) : 1,
+          wJ = IJ > 1 ? (await Promise.resolve().then((() => cJ(54255)))).generateMipmaps : null,
+          LJ = {
+            addressModeU: xJ.addressModeU ?? "repeat",
+            addressModeV: xJ.addressModeV ?? "repeat",
+            minFilter: xJ.minFilter ?? "linear",
+            magFilter: xJ.magFilter ?? "linear",
+            mipmapFilter: RJ ? "linear" : "nearest"
           };
-        Bt.maxAnisotropy = "linear" === Bt.minFilter && "linear" === Bt.magFilter && "linear" === Bt.mipmapFilter ? 4 : 1;
-        const Yt = Qt.invertY ?? !0,
-          Nt = async jt => {
-            let bt;
-            it.pushErrorScope("validation"), it.pushErrorScope("out-of-memory");
-            let Kt = null;
+        LJ.maxAnisotropy = "linear" === LJ.minFilter && "linear" === LJ.magFilter && "linear" === LJ.mipmapFilter ? 4 : 1;
+        const AJ = xJ.invertY ?? !0,
+          bJ = async ZJ => {
+            let cJ;
+            qJ.pushErrorScope("validation"), qJ.pushErrorScope("out-of-memory");
+            let nJ = null;
             try {
-              const bt = rt.texture = it.createTexture({
+              const cJ = pJ.texture = qJ.createTexture({
                 size: {
-                  width: Vt,
-                  height: pt
+                  width: hJ,
+                  height: SJ
                 },
-                format: Rt,
-                mipLevelCount: zt,
-                usage: qt.g.TEXTURE_BINDING | qt.g.COPY_DST | qt.g.RENDER_ATTACHMENT
+                format: jJ,
+                mipLevelCount: IJ,
+                usage: sJ.h.TEXTURE_BINDING | sJ.h.COPY_DST | sJ.h.RENDER_ATTACHMENT
               });
-              it.queue.copyExternalImageToTexture({
-                source: jt,
-                flipY: Yt
+              qJ.queue.copyExternalImageToTexture({
+                source: ZJ,
+                flipY: AJ
               }, {
-                texture: bt,
-                premultipliedAlpha: Tt
+                texture: cJ,
+                premultipliedAlpha: CJ
               }, {
-                width: Vt,
-                height: pt
-              }), lt && lt(tt, bt), Kt = (0, Wt.c)(tt, Bt)
-            } catch (It) {
-              bt = It
+                width: hJ,
+                height: SJ
+              }), wJ && wJ(JJ, cJ), nJ = (0, WJ.e)(JJ, LJ)
+            } catch (RJ) {
+              cJ = RJ
             }
-            const [Dt, Qt] = await Promise.all([it.popErrorScope(), it.popErrorScope()]);
-            if (bt) throw bt;
-            const Ct = Qt ?? Dt;
-            if (Ct) throw new Error(`createTexture2DFromExternalImage: GPU upload failed: ${Ct.message}`, {
-              cause: Ct
+            const [PJ, xJ] = await Promise.all([qJ.popErrorScope(), qJ.popErrorScope()]);
+            if (cJ) throw cJ;
+            const FJ = xJ ?? PJ;
+            if (FJ) throw new Error(`createTexture2DFromExternalImage: GPU upload failed: ${FJ.message}`, {
+              cause: FJ
             });
-            const Jt = rt.texture;
-            return Jt && Kt || (0, dt.b)(677), {
-              texture: Jt,
-              view: Jt.createView(),
-              sampler: Kt,
-              width: Vt,
-              height: pt
+            const iJ = pJ.texture;
+            return iJ && nJ || (0, eJ.e)(677), {
+              texture: iJ,
+              view: iJ.createView(),
+              sampler: nJ,
+              width: hJ,
+              height: SJ
             }
-          }, vt = await (tt._dlr?.x(nt, Vt, pt, Rt, zt, Bt, Yt, Tt, Nt)) ?? await Nt(nt);
-        return (0, Kt.d)(vt), vt
-      } catch (it) {
-        throw rt.texture?.destroy(), it
+          }, EJ = await (JJ._dlr?.x(tJ, hJ, SJ, jJ, IJ, LJ, AJ, CJ, bJ)) ?? await bJ(tJ);
+        return (0, nJ.c)(EJ), EJ
+      } catch (qJ) {
+        throw pJ.texture?.destroy(), qJ
       } finally {
-        ot?.close()
+        gJ?.close()
       }
     }
   },
-  54042: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      generateMipmaps: () => It,
-      recordMipmaps: () => Tt
+  54255: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      generateMipmaps: () => RJ,
+      recordMipmaps: () => CJ
     });
-    var dt = bt(54024),
-      qt = bt(54035),
-      Kt = {
+    var eJ = cJ(54237),
+      sJ = cJ(54248),
+      nJ = {
         magFilter: "linear",
         minFilter: "linear"
       };
-    var Wt = "@group(0)@binding(0)var t:texture_2d<f32>;@group(0)@binding(1)var s:sampler;struct V{@builtin(position)p:vec4f,@location(0)u:vec2f};@vertex fn vs(@builtin(vertex_index)i:u32)->V{let p=array<vec2f,3>(vec2f(-1,-1),vec2f(3,-1),vec2f(-1,3))[i];return V(vec4f(p,0,1),p*vec2f(.5,-.5)+.5);}@fragment fn fs(v:V)->@location(0)vec4f{return textureSample(t,s,v.u);}",
-      Dt = null,
-      Qt = null,
-      Ct = null,
-      Jt = null,
-      Vt = null;
+    var WJ = "@group(0)@binding(0)var t:texture_2d<f32>;@group(0)@binding(1)var s:sampler;struct V{@builtin(position)p:vec4f,@location(0)u:vec2f};@vertex fn vs(@builtin(vertex_index)i:u32)->V{let p=array<vec2f,3>(vec2f(-1,-1),vec2f(3,-1),vec2f(-1,3))[i];return V(vec4f(p,0,1),p*vec2f(.5,-.5)+.5);}@fragment fn fs(v:V)->@location(0)vec4f{return textureSample(t,s,v.u);}",
+      PJ = null,
+      xJ = null,
+      FJ = null,
+      iJ = null,
+      hJ = null;
 
-    function pt(tt) {
-      const jt = tt._device;
-      jt !== Vt && (Dt?.clear(), Dt = null, Qt = null, Ct = null, Jt = null, Vt = null, Vt = jt), Qt ??= jt.createShaderModule({
-        code: Wt
-      }), Ct ??= function(tt) {
-        return (0, qt.c)(tt, Kt)
-      }(tt), Jt ??= jt.createBindGroupLayout({
+    function SJ(JJ) {
+      const ZJ = JJ._device;
+      ZJ !== hJ && (PJ?.clear(), PJ = null, xJ = null, FJ = null, iJ = null, hJ = null, hJ = ZJ), xJ ??= ZJ.createShaderModule({
+        code: WJ
+      }), FJ ??= function(JJ) {
+        return (0, sJ.e)(JJ, nJ)
+      }(JJ), iJ ??= ZJ.createBindGroupLayout({
         entries: [{
           binding: 0,
-          visibility: dt.f.FRAGMENT,
+          visibility: eJ.d.FRAGMENT,
           texture: {
             sampleType: "float"
           }
         }, {
           binding: 1,
-          visibility: dt.f.FRAGMENT,
+          visibility: eJ.d.FRAGMENT,
           sampler: {}
         }]
       })
     }
 
-    function It(tt, jt, bt) {
-      const dt = tt._device,
-        qt = dt.createCommandEncoder();
-      Tt(tt, jt, qt, bt), dt.queue.submit([qt.finish()])
+    function RJ(JJ, ZJ, cJ) {
+      const eJ = JJ._device,
+        sJ = eJ.createCommandEncoder();
+      CJ(JJ, ZJ, sJ, cJ), eJ.queue.submit([sJ.finish()])
     }
 
-    function Tt(tt, jt, bt, dt) {
-      if (jt.mipLevelCount <= 1) return;
-      const qt = tt._device,
-        Kt = function(tt, jt) {
-          const bt = tt._device;
-          pt(tt), Dt ??= new Map;
-          let dt = Dt.get(jt);
-          return dt || (dt = bt.createRenderPipeline({
-            layout: bt.createPipelineLayout({
-              bindGroupLayouts: [Jt]
+    function CJ(JJ, ZJ, cJ, eJ) {
+      if (ZJ.mipLevelCount <= 1) return;
+      const sJ = JJ._device,
+        nJ = function(JJ, ZJ) {
+          const cJ = JJ._device;
+          SJ(JJ), PJ ??= new Map;
+          let eJ = PJ.get(ZJ);
+          return eJ || (eJ = cJ.createRenderPipeline({
+            layout: cJ.createPipelineLayout({
+              bindGroupLayouts: [iJ]
             }),
             vertex: {
-              module: Qt,
+              module: xJ,
               entryPoint: "vs"
             },
             fragment: {
-              module: Qt,
+              module: xJ,
               entryPoint: "fs",
               targets: [{
-                format: jt
+                format: ZJ
               }]
             },
             primitive: {
               topology: "triangle-list"
             }
-          }), Dt.set(jt, dt)), dt
-        }(tt, jt.format),
-        Wt = null != dt ? {
+          }), PJ.set(ZJ, eJ)), eJ
+        }(JJ, ZJ.format),
+        WJ = null != eJ ? {
           dimension: "2d",
-          baseArrayLayer: dt,
+          baseArrayLayer: eJ,
           arrayLayerCount: 1
         } : {};
-      for (let Dt = 1; Dt < jt.mipLevelCount; Dt++) {
-        const tt = jt.createView({
-            baseMipLevel: Dt - 1,
+      for (let PJ = 1; PJ < ZJ.mipLevelCount; PJ++) {
+        const JJ = ZJ.createView({
+            baseMipLevel: PJ - 1,
             mipLevelCount: 1,
-            ...Wt
+            ...WJ
           }),
-          dt = jt.createView({
-            baseMipLevel: Dt,
+          eJ = ZJ.createView({
+            baseMipLevel: PJ,
             mipLevelCount: 1,
-            ...Wt
+            ...WJ
           }),
-          Qt = qt.createBindGroup({
-            layout: Jt,
+          xJ = sJ.createBindGroup({
+            layout: iJ,
             entries: [{
               binding: 0,
-              resource: tt
+              resource: JJ
             }, {
               binding: 1,
-              resource: Ct
+              resource: FJ
             }]
           }),
-          Vt = bt.beginRenderPass({
+          hJ = cJ.beginRenderPass({
             colorAttachments: [{
-              view: dt,
+              view: eJ,
               loadOp: "clear",
               storeOp: "store",
               clearValue: {
@@ -1302,82 +1302,82 @@ export const modules = {
               }
             }]
           });
-        Vt.setPipeline(Kt), Vt.setBindGroup(0, Qt), Vt.draw(3), Vt.end()
+        hJ.setPipeline(nJ), hJ.setBindGroup(0, xJ), hJ.draw(3), hJ.end()
       }
     }
   },
-  54046: (tt, jt, bt) => {
-    function dt(tt, jt) {
-      return Math.floor(Math.log2(Math.max(tt, jt))) + 1
+  54261: (JJ, ZJ, cJ) => {
+    function eJ(JJ, ZJ) {
+      return Math.floor(Math.log2(Math.max(JJ, ZJ))) + 1
     }
-    bt.d(jt, {
-      d: () => dt
+    cJ.d(ZJ, {
+      e: () => eJ
     })
   },
-  54007: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Ct,
-      f: () => Jt
+  54230: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => FJ,
+      h: () => iJ
     });
-    var dt = bt(54015),
-      qt = bt(54024),
-      Kt = bt(54027),
-      Wt = bt(54035),
-      Dt = bt(54042),
-      Qt = bt(54046);
+    var eJ = cJ(54233),
+      sJ = cJ(54237),
+      nJ = cJ(54244),
+      WJ = cJ(54248),
+      PJ = cJ(54255),
+      xJ = cJ(54261);
 
-    function Ct(tt, jt, bt, Dt) {
-      let Ct = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      (jt < 1 || bt < 1 || Dt < 1) && (0, dt.b)(722, jt, bt, Dt);
-      const Jt = tt._device,
-        Vt = Ct.mipMaps ?? !0,
-        pt = Ct.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
-        It = Jt.createTexture({
+    function FJ(JJ, ZJ, cJ, PJ) {
+      let FJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      (ZJ < 1 || cJ < 1 || PJ < 1) && (0, eJ.e)(722, ZJ, cJ, PJ);
+      const iJ = JJ._device,
+        hJ = FJ.mipMaps ?? !0,
+        SJ = FJ.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
+        RJ = iJ.createTexture({
           size: {
-            width: jt,
-            height: bt,
-            depthOrArrayLayers: Dt
+            width: ZJ,
+            height: cJ,
+            depthOrArrayLayers: PJ
           },
           dimension: "2d",
-          format: pt,
-          mipLevelCount: Vt ? (0, Qt.d)(jt, bt) : 1,
-          usage: qt.g.TEXTURE_BINDING | qt.g.COPY_DST | qt.g.RENDER_ATTACHMENT
+          format: SJ,
+          mipLevelCount: hJ ? (0, xJ.e)(ZJ, cJ) : 1,
+          usage: sJ.h.TEXTURE_BINDING | sJ.h.COPY_DST | sJ.h.RENDER_ATTACHMENT
         }),
-        Tt = (0, Wt.c)(tt, {
-          addressModeU: Ct.addressModeU ?? "repeat",
-          addressModeV: Ct.addressModeV ?? "repeat",
-          minFilter: Ct.minFilter ?? "linear",
-          magFilter: Ct.magFilter ?? "linear",
-          mipmapFilter: Vt ? "linear" : "nearest"
+        CJ = (0, WJ.e)(JJ, {
+          addressModeU: FJ.addressModeU ?? "repeat",
+          addressModeV: FJ.addressModeV ?? "repeat",
+          minFilter: FJ.minFilter ?? "linear",
+          magFilter: FJ.magFilter ?? "linear",
+          mipmapFilter: hJ ? "linear" : "nearest"
         }),
-        nt = {
-          texture: It,
-          view: It.createView({
+        tJ = {
+          texture: RJ,
+          view: RJ.createView({
             dimension: "2d-array"
           }),
-          sampler: Tt,
-          width: jt,
-          height: bt,
-          layers: Dt
+          sampler: CJ,
+          width: ZJ,
+          height: cJ,
+          layers: PJ
         };
-      return (0, Kt.d)(nt), nt
+      return (0, nJ.c)(tJ), tJ
     }
 
-    function Jt(tt, jt, bt, qt) {
-      let Kt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      (bt < 0 || bt >= jt.layers || (0 | bt) !== bt) && (0, dt.b)(723, jt.layers, bt);
-      const Wt = Kt.invertY ?? !0,
-        Qt = Kt.premultiplyAlpha ?? !1;
-      tt._device.queue.copyExternalImageToTexture({
-        source: qt,
-        flipY: Wt
+    function iJ(JJ, ZJ, cJ, sJ) {
+      let nJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      (cJ < 0 || cJ >= ZJ.layers || (0 | cJ) !== cJ) && (0, eJ.e)(723, ZJ.layers, cJ);
+      const WJ = nJ.invertY ?? !0,
+        xJ = nJ.premultiplyAlpha ?? !1;
+      JJ._device.queue.copyExternalImageToTexture({
+        source: sJ,
+        flipY: WJ
       }, {
-        texture: jt.texture,
-        origin: [0, 0, bt],
-        premultipliedAlpha: Qt
-      }, [jt.width, jt.height, 1]), jt.texture.mipLevelCount > 1 && (0, Dt.generateMipmaps)(tt, jt.texture, bt)
+        texture: ZJ.texture,
+        origin: [0, 0, cJ],
+        premultipliedAlpha: xJ
+      }, [ZJ.width, ZJ.height, 1]), ZJ.texture.mipLevelCount > 1 && (0, PJ.generateMipmaps)(JJ, ZJ.texture, cJ)
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

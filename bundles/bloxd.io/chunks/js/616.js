@@ -1,11 +1,11 @@
 export const id = 616;
 export const ids = [616];
 export const modules = {
-  53788: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => dt
+  53969: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => eJ
     });
-    const dt = String.raw`interface Map<K, V> {
+    const eJ = String.raw`interface Map<K, V> {
     clear(): void;
     /**
      * @returns true if an element in the Map existed and has been removed, or false if the element does not exist.
@@ -6409,11 +6409,11 @@ interface Math {
     f16round(x: number): number;
 }`
   },
-  53780: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => dt
+  53960: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => eJ
     });
-    const dt = String.raw`import type {
+    const eJ = String.raw`import type {
 	GameApi,
 	Console,
 	EntityId,
@@ -7364,4 +7364,4 @@ export {}
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

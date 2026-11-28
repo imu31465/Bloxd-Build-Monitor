@@ -1,221 +1,221 @@
 export const id = 611;
 export const ids = [611];
 export const modules = {
-  45266: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      CharacterPreview: () => It
+  45428: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      CharacterPreview: () => RJ
     });
-    var dt = bt(44),
-      qt = bt(3886),
-      Kt = bt(1261),
-      Wt = bt(3611),
-      Dt = bt(35503),
-      Qt = bt(4876),
-      Ct = bt(1317);
-    let Jt = null;
-    const Vt = [],
-      pt = .6 * Math.PI,
-      It = (0, dt.memo)((0, dt.forwardRef)((function(tt, jt) {
+    var eJ = cJ(45),
+      sJ = cJ(3940),
+      nJ = cJ(1266),
+      WJ = cJ(3696),
+      PJ = cJ(35509),
+      xJ = cJ(4940),
+      FJ = cJ(1317);
+    let iJ = null;
+    const hJ = [],
+      SJ = .6 * Math.PI,
+      RJ = (0, eJ.memo)((0, eJ.forwardRef)((function(JJ, ZJ) {
         let {
-          onReady: bt,
-          onDrawn: It,
-          onSetupFailed: Tt,
-          owner: nt = "other",
-          framing: ot = "player",
-          forcedCosmetics: rt,
-          aD: it,
-          emotePlaySeq: Rt,
-          turntableFromYaw: zt = null,
-          nametag: lt
-        } = tt;
-        const Bt = (0, dt.useRef)(null),
+          onReady: cJ,
+          onDrawn: RJ,
+          onSetupFailed: CJ,
+          owner: tJ = "other",
+          framing: gJ = "player",
+          forcedCosmetics: pJ,
+          LP: qJ,
+          emotePlaySeq: jJ,
+          turntableFromYaw: IJ = null,
+          nametag: wJ
+        } = JJ;
+        const LJ = (0, eJ.useRef)(null),
           {
-            width: Yt,
-            height: Nt
-          } = (0, qt.c)(Bt),
-          vt = (0, dt.useRef)({
-            width: Yt,
-            height: Nt
+            width: AJ,
+            height: bJ
+          } = (0, sJ.b)(LJ),
+          EJ = (0, eJ.useRef)({
+            width: AJ,
+            height: bJ
           });
-        vt.current = {
-          width: Yt,
-          height: Nt
+        EJ.current = {
+          width: AJ,
+          height: bJ
         };
-        const Ot = (0, dt.useRef)(null),
-          St = (0, dt.useRef)({}),
-          Mt = (0, dt.useRef)({}),
-          [Ht, ct] = (0, dt.useState)(!1),
-          st = (0, dt.useRef)(bt);
-        st.current = bt;
-        const mt = (0, dt.useRef)(It);
-        mt.current = It;
-        const et = (0, dt.useRef)(Tt);
-        et.current = Tt;
-        const Ut = (0, dt.useRef)(null),
-          Gt = (0, dt.useRef)(!1),
-          xt = (0, dt.useRef)(lt);
-        xt.current = lt;
-        const ht = (0, dt.useRef)(!0),
-          Zt = (0, dt.useRef)(!1),
-          Pt = (0, dt.useCallback)((() => {
-            const tt = Ot.current;
-            if (!tt || !mt.current || Gt.current || !Zt.current) return;
-            const jt = {};
-            Ut.current = jt, queueMicrotask((() => {
-              if (Ut.current !== jt) return;
-              const bt = Promise.all(Kt.t.map((jt => tt.untilDrawn(jt)))).then((() => !0), (tt => (console.error("Failed to draw the character preview", tt), !1))),
-                dt = new Promise((tt => {
+        const HJ = (0, eJ.useRef)(null),
+          aJ = (0, eJ.useRef)({}),
+          vJ = (0, eJ.useRef)({}),
+          [zJ, QJ] = (0, eJ.useState)(!1),
+          VJ = (0, eJ.useRef)(cJ);
+        VJ.current = cJ;
+        const GJ = (0, eJ.useRef)(RJ);
+        GJ.current = RJ;
+        const kJ = (0, eJ.useRef)(CJ);
+        kJ.current = CJ;
+        const dJ = (0, eJ.useRef)(null),
+          MJ = (0, eJ.useRef)(!1),
+          YJ = (0, eJ.useRef)(wJ);
+        YJ.current = wJ;
+        const uJ = (0, eJ.useRef)(!0),
+          OJ = (0, eJ.useRef)(!1),
+          KJ = (0, eJ.useCallback)((() => {
+            const JJ = HJ.current;
+            if (!JJ || !GJ.current || MJ.current || !OJ.current) return;
+            const ZJ = {};
+            dJ.current = ZJ, queueMicrotask((() => {
+              if (dJ.current !== ZJ) return;
+              const cJ = Promise.all(nJ.p.map((ZJ => JJ.untilDrawn(ZJ)))).then((() => !0), (JJ => (console.error("Failed to draw the character preview", JJ), !1))),
+                eJ = new Promise((JJ => {
                   setTimeout((() => {
-                    tt(!1)
+                    JJ(!1)
                   }), 1e4)
                 }));
-              Promise.race([bt, dt]).then((bt => {
-                const dt = mt.current;
-                Ot.current === tt && Ut.current === jt && !Gt.current && dt && (Gt.current = !0, dt(bt))
+              Promise.race([cJ, eJ]).then((cJ => {
+                const eJ = GJ.current;
+                HJ.current === JJ && dJ.current === ZJ && !MJ.current && eJ && (MJ.current = !0, eJ(cJ))
               }))
             }))
           }), []);
-        return (0, dt.useImperativeHandle)(jt, (() => {
-          const tt = (tt, jt) => {
-            var bt;
-            (St.current[tt] = jt, null !== rt && void 0 !== rt && rt[tt]) || (null === (bt = Ot.current) || void 0 === bt || bt.setCosmetic(tt, jt), Pt())
+        return (0, eJ.useImperativeHandle)(ZJ, (() => {
+          const JJ = (JJ, ZJ) => {
+            var cJ;
+            (aJ.current[JJ] = ZJ, null !== pJ && void 0 !== pJ && pJ[JJ]) || (null === (cJ = HJ.current) || void 0 === cJ || cJ.setCosmetic(JJ, ZJ), KJ())
           };
           return {
-            updateCosmetic: tt,
-            setAllCosmetics(jt) {
-              for (const dt of Kt.t) {
-                var bt;
-                tt(dt, null !== (bt = jt[dt]) && void 0 !== bt ? bt : (0, Wt.e)(dt))
+            updateCosmetic: JJ,
+            setAllCosmetics(ZJ) {
+              for (const eJ of nJ.p) {
+                var cJ;
+                JJ(eJ, null !== (cJ = ZJ[eJ]) && void 0 !== cJ ? cJ : (0, WJ.b)(eJ))
               }
             },
             isReady() {
-              var tt, jt;
-              return null !== (tt = null === (jt = Ot.current) || void 0 === jt ? void 0 : jt.isReady()) && void 0 !== tt && tt
+              var JJ, ZJ;
+              return null !== (JJ = null === (ZJ = HJ.current) || void 0 === ZJ ? void 0 : ZJ.isReady()) && void 0 !== JJ && JJ
             },
             resetCamera() {
-              var tt;
-              null === (tt = Ot.current) || void 0 === tt || tt.resetCamera()
+              var JJ;
+              null === (JJ = HJ.current) || void 0 === JJ || JJ.resetCamera()
             },
-            setOrbit(tt) {
-              var jt;
-              null === (jt = Ot.current) || void 0 === jt || jt.setOrbit(tt)
+            setOrbit(JJ) {
+              var ZJ;
+              null === (ZJ = HJ.current) || void 0 === ZJ || ZJ.setOrbit(JJ)
             },
-            turnCamera(tt) {
-              var jt;
-              const bt = Dt.b[ot];
-              null === (jt = Ot.current) || void 0 === jt || jt.setOrbit({
-                ...bt,
-                yaw: bt.yaw + tt
+            turnCamera(JJ) {
+              var ZJ;
+              const cJ = PJ.b[gJ];
+              null === (ZJ = HJ.current) || void 0 === ZJ || ZJ.setOrbit({
+                ...cJ,
+                yaw: cJ.yaw + JJ
               })
             },
-            async ensureReadyForCapture(tt) {
-              var jt;
-              await (null === (jt = Ot.current) || void 0 === jt ? void 0 : jt.untilDrawn(tt))
+            async ensureReadyForCapture(JJ) {
+              var ZJ;
+              await (null === (ZJ = HJ.current) || void 0 === ZJ ? void 0 : ZJ.untilDrawn(JJ))
             },
             getDevTools() {
-              var tt;
-              return null !== (tt = Ot.current) && void 0 !== tt && tt.isReady() ? Ot.current.dev : null
+              var JJ;
+              return null !== (JJ = HJ.current) && void 0 !== JJ && JJ.isReady() ? HJ.current.dev : null
             },
-            setNametagShown(tt) {
-              var jt, bt;
-              ht.current = tt, null === (jt = Ot.current) || void 0 === jt || jt.setNametag(tt && null !== (bt = xt.current) && void 0 !== bt ? bt : null)
+            setNametagShown(JJ) {
+              var ZJ, cJ;
+              uJ.current = JJ, null === (ZJ = HJ.current) || void 0 === ZJ || ZJ.setNametag(JJ && null !== (cJ = YJ.current) && void 0 !== cJ ? cJ : null)
             }
           }
-        }), [rt, ot, Pt]), (0, dt.useEffect)((() => {
-          const tt = Qt.d.register(nt);
-          let jt = !0;
-          const bt = tt => {
-            const bt = Ot.current,
-              dt = Dt.g.openCharacter(Bt.current, ot);
-            if (Ot.current = dt, Jt = dt, bt) {
-              bt.close();
+        }), [pJ, gJ, KJ]), (0, eJ.useEffect)((() => {
+          const JJ = xJ.c.register(tJ);
+          let ZJ = !0;
+          const cJ = JJ => {
+            const cJ = HJ.current,
+              eJ = PJ.f.openCharacter(LJ.current, gJ);
+            if (HJ.current = eJ, iJ = eJ, cJ) {
+              cJ.close();
               const {
-                width: tt,
-                height: jt
-              } = vt.current;
-              tt > 0 && jt > 0 && dt.resize(tt, jt)
+                width: JJ,
+                height: ZJ
+              } = EJ.current;
+              JJ > 0 && ZJ > 0 && eJ.resize(JJ, ZJ)
             }
-            Mt.current = {}, ct(!1), dt.ready.then((() => {
-              if (jt && Ot.current === dt)
-                if (ct(!0), tt) {
-                  dt.resetCamera();
-                  for (const tt of Kt.t) {
-                    var bt;
-                    dt.setCosmetic(tt, null !== (bt = St.current[tt]) && void 0 !== bt ? bt : (0, Wt.e)(tt))
+            vJ.current = {}, QJ(!1), eJ.ready.then((() => {
+              if (ZJ && HJ.current === eJ)
+                if (QJ(!0), JJ) {
+                  eJ.resetCamera();
+                  for (const JJ of nJ.p) {
+                    var cJ;
+                    eJ.setCosmetic(JJ, null !== (cJ = aJ.current[JJ]) && void 0 !== cJ ? cJ : (0, WJ.b)(JJ))
                   }
-                } else st.current()
-            })).catch((tt => {
-              var bt;
-              (console.error("Failed to set up the character preview", tt), jt && Ot.current === dt) && (null === (bt = et.current) || void 0 === bt || bt.call(et))
+                } else VJ.current()
+            })).catch((JJ => {
+              var cJ;
+              (console.error("Failed to set up the character preview", JJ), ZJ && HJ.current === eJ) && (null === (cJ = kJ.current) || void 0 === cJ || cJ.call(kJ))
             }))
           };
-          bt(!1);
-          const dt = {
+          cJ(!1);
+          const eJ = {
             reopen: () => {
-              bt(!0)
+              cJ(!0)
             }
           };
-          return Vt.push(dt), () => {
-            jt = !1, tt();
-            const bt = Ot.current;
-            Jt === bt && (bt.resetCamera(), Jt = null), bt.close(), Ot.current = null;
-            const qt = Vt.indexOf(dt);
-            if (Vt.splice(qt, 1), qt === Vt.length && qt > 0) {
-              const tt = Vt[qt - 1];
+          return hJ.push(eJ), () => {
+            ZJ = !1, JJ();
+            const cJ = HJ.current;
+            iJ === cJ && (cJ.resetCamera(), iJ = null), cJ.close(), HJ.current = null;
+            const sJ = hJ.indexOf(eJ);
+            if (hJ.splice(sJ, 1), sJ === hJ.length && sJ > 0) {
+              const JJ = hJ[sJ - 1];
               queueMicrotask((() => {
-                Vt.at(-1) === tt && null === Jt && Dt.g.sharesCharacter() && tt.reopen()
+                hJ.at(-1) === JJ && null === iJ && PJ.f.sharesCharacter() && JJ.reopen()
               }))
             }
           }
-        }), []), (0, dt.useEffect)((() => {
-          Yt <= 0 || Nt <= 0 || Ot.current.resize(Yt, Nt)
-        }), [Yt, Nt]), (0, dt.useEffect)((() => {
-          if (!Ht) return;
-          const tt = Mt.current;
-          for (const jt of Kt.t) {
-            const bt = null === rt || void 0 === rt ? void 0 : rt[jt],
-              dt = tt[jt];
-            bt && bt !== dt ? Ot.current.setCosmetic(jt, bt) : !bt && dt && St.current[jt] && Ot.current.setCosmetic(jt, St.current[jt])
+        }), []), (0, eJ.useEffect)((() => {
+          AJ <= 0 || bJ <= 0 || HJ.current.resize(AJ, bJ)
+        }), [AJ, bJ]), (0, eJ.useEffect)((() => {
+          if (!zJ) return;
+          const JJ = vJ.current;
+          for (const ZJ of nJ.p) {
+            const cJ = null === pJ || void 0 === pJ ? void 0 : pJ[ZJ],
+              eJ = JJ[ZJ];
+            cJ && cJ !== eJ ? HJ.current.setCosmetic(ZJ, cJ) : !cJ && eJ && aJ.current[ZJ] && HJ.current.setCosmetic(ZJ, aJ.current[ZJ])
           }
-          Mt.current = {
-            ...rt
-          }, Zt.current = !0, Pt()
-        }), [rt, Ht, Pt]), (0, dt.useEffect)((() => {
-          Ht && Ot.current.playEmote(null !== it && void 0 !== it ? it : null)
-        }), [it, Rt, Ht]), (0, dt.useEffect)((() => {
-          Ht && ht.current && Ot.current.setNametag(null !== lt && void 0 !== lt ? lt : null)
-        }), [lt, Ht]), (0, dt.useEffect)((() => {
-          if (!Ht || null === zt) return;
-          const tt = Ot.current,
+          vJ.current = {
+            ...pJ
+          }, OJ.current = !0, KJ()
+        }), [pJ, zJ, KJ]), (0, eJ.useEffect)((() => {
+          zJ && HJ.current.playEmote(null !== qJ && void 0 !== qJ ? qJ : null)
+        }), [qJ, jJ, zJ]), (0, eJ.useEffect)((() => {
+          zJ && uJ.current && HJ.current.setNametag(null !== wJ && void 0 !== wJ ? wJ : null)
+        }), [wJ, zJ]), (0, eJ.useEffect)((() => {
+          if (!zJ || null === IJ) return;
+          const JJ = HJ.current,
             {
-              pitch: jt,
-              radius: bt
-            } = Dt.b[ot];
-          if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return tt.setOrbit({
-            yaw: zt + pt,
-            pitch: jt,
-            radius: bt
+              pitch: ZJ,
+              radius: cJ
+            } = PJ.b[gJ];
+          if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return JJ.setOrbit({
+            yaw: IJ + SJ,
+            pitch: ZJ,
+            radius: cJ
           }), () => {
-            Jt === tt && tt.resetCamera()
+            iJ === JJ && JJ.resetCamera()
           };
-          const dt = performance.now();
-          let qt = 0;
-          const Kt = Wt => {
-            Ot.current === tt && (tt.setOrbit({
-              yaw: zt + (Wt - dt) / 6e3 * 2 * Math.PI,
-              pitch: jt,
-              radius: bt
-            }), qt = requestAnimationFrame(Kt))
+          const eJ = performance.now();
+          let sJ = 0;
+          const nJ = WJ => {
+            HJ.current === JJ && (JJ.setOrbit({
+              yaw: IJ + (WJ - eJ) / 6e3 * 2 * Math.PI,
+              pitch: ZJ,
+              radius: cJ
+            }), sJ = requestAnimationFrame(nJ))
           };
-          return qt = requestAnimationFrame(Kt), () => {
-            cancelAnimationFrame(qt), Jt === tt && tt.resetCamera()
+          return sJ = requestAnimationFrame(nJ), () => {
+            cancelAnimationFrame(sJ), iJ === JJ && JJ.resetCamera()
           }
-        }), [Ht, zt]), (0, Ct.jsx)("div", {
+        }), [zJ, IJ]), (0, FJ.jsx)("div", {
           className: "CharCustomisationPreview",
-          ref: Bt
+          ref: LJ
         })
       })))
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

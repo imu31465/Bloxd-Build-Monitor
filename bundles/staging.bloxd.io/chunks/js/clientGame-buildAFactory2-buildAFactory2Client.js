@@ -1,187 +1,187 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  38134: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => ot,
-      f: () => rt,
-      j: () => pt,
-      m: () => Vt
+  38177: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => gJ,
+      g: () => pJ,
+      h: () => SJ,
+      i: () => hJ
     });
-    var dt = bt(35445),
-      qt = bt(3398),
-      Kt = bt(3406),
-      Wt = bt(9865),
-      Dt = bt(1539),
-      Qt = bt(44),
-      Ct = bt(64),
-      Jt = bt(1317);
+    var eJ = cJ(35462),
+      sJ = cJ(3511),
+      nJ = cJ(3516),
+      WJ = cJ(10020),
+      PJ = cJ(1532),
+      xJ = cJ(45),
+      FJ = cJ(56),
+      iJ = cJ(1317);
 
-    function Vt() {
-      var tt;
-      return (0, Dt.j)(qt.g, (0, qt.y)()), (0, Jt.jsx)(Jt.Fragment, {
-        children: null === (tt = (0, qt.y)()) || void 0 === tt ? void 0 : tt.content
+    function hJ() {
+      var JJ;
+      return (0, PJ.h)(sJ.g, (0, sJ.z)()), (0, iJ.jsx)(iJ.Fragment, {
+        children: null === (JJ = (0, sJ.z)()) || void 0 === JJ ? void 0 : JJ.content
       })
     }
 
-    function pt(tt) {
-      var jt;
+    function SJ(JJ) {
+      var ZJ;
       let {
-        show: bt
-      } = tt;
-      (0, Dt.j)(qt.g, (0, qt.y)());
-      const Ct = null === (jt = (0, qt.y)()) || void 0 === jt ? void 0 : jt.menu;
-      return (0, Qt.useEffect)((() => {
-        var tt;
-        bt || (null === Ct || void 0 === Ct || null === (tt = Ct.onClose) || void 0 === tt || tt.call(Ct), (0, Kt.p)())
-      }), [bt, Ct]), (0, Qt.useEffect)((() => bt ? (0, Wt.g)(Kt.y, Kt.h) : void 0), [bt]), (0, Jt.jsx)(dt.c, {
-        showing: bt,
+        show: cJ
+      } = JJ;
+      (0, PJ.h)(sJ.g, (0, sJ.z)());
+      const FJ = null === (ZJ = (0, sJ.z)()) || void 0 === ZJ ? void 0 : ZJ.menu;
+      return (0, xJ.useEffect)((() => {
+        var JJ;
+        cJ || (null === FJ || void 0 === FJ || null === (JJ = FJ.onClose) || void 0 === JJ || JJ.call(FJ), (0, nJ.p)())
+      }), [cJ, FJ]), (0, xJ.useEffect)((() => cJ ? (0, WJ.f)(nJ.x, nJ.h) : void 0), [cJ]), (0, iJ.jsx)(eJ.e, {
+        showing: cJ,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Ct || void 0 === Ct ? void 0 : Ct.content
+        children: null === FJ || void 0 === FJ ? void 0 : FJ.content
       })
     }
-    const It = new Map,
-      Tt = new Set;
+    const RJ = new Map,
+      CJ = new Set;
 
-    function nt(tt, jt) {
-      jt ? It.set(tt, jt) : It.delete(tt);
-      for (const bt of Tt) bt()
+    function tJ(JJ, ZJ) {
+      ZJ ? RJ.set(JJ, ZJ) : RJ.delete(JJ);
+      for (const cJ of CJ) cJ()
     }
 
-    function ot(tt) {
+    function gJ(JJ) {
       let {
-        placement: jt = "bottom"
-      } = tt;
-      const bt = (0, Qt.useRef)(null);
-      return (0, Qt.useLayoutEffect)((() => {
-        const tt = bt.current;
-        return nt(jt, tt), () => {
-          It.get(jt) === tt && nt(jt, null)
+        placement: ZJ = "bottom"
+      } = JJ;
+      const cJ = (0, xJ.useRef)(null);
+      return (0, xJ.useLayoutEffect)((() => {
+        const JJ = cJ.current;
+        return tJ(ZJ, JJ), () => {
+          RJ.get(ZJ) === JJ && tJ(ZJ, null)
         }
-      }), [jt]), (0, Jt.jsx)("div", {
-        ref: bt,
-        id: `clientGameHud-${jt}`,
+      }), [ZJ]), (0, iJ.jsx)("div", {
+        ref: cJ,
+        id: `clientGameHud-${ZJ}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function rt(tt) {
+    function pJ(JJ) {
       let {
-        children: jt,
-        placement: bt = "bottom"
-      } = tt;
-      const [dt, qt] = (0, Qt.useState)((() => {
-        var tt;
-        return null !== (tt = It.get(bt)) && void 0 !== tt ? tt : null
+        children: ZJ,
+        placement: cJ = "bottom"
+      } = JJ;
+      const [eJ, sJ] = (0, xJ.useState)((() => {
+        var JJ;
+        return null !== (JJ = RJ.get(cJ)) && void 0 !== JJ ? JJ : null
       }));
-      return (0, Qt.useEffect)((() => {
-        const tt = () => {
-          var tt;
-          qt(null !== (tt = It.get(bt)) && void 0 !== tt ? tt : null)
+      return (0, xJ.useEffect)((() => {
+        const JJ = () => {
+          var JJ;
+          sJ(null !== (JJ = RJ.get(cJ)) && void 0 !== JJ ? JJ : null)
         };
-        return Tt.add(tt), tt(), () => {
-          Tt.delete(tt)
+        return CJ.add(JJ), JJ(), () => {
+          CJ.delete(JJ)
         }
-      }), [bt]), dt ? (0, Ct.createPortal)(jt, dt) : null
+      }), [cJ]), eJ ? (0, FJ.createPortal)(ZJ, eJ) : null
     }
   },
-  35445: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Kt
+  35462: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => nJ
     });
-    var dt = bt(5287),
-      qt = bt(5289);
+    var eJ = cJ(5345),
+      sJ = cJ(5353);
 
-    function Kt(tt) {
+    function nJ(JJ) {
       let {
-        children: jt,
-        showing: bt,
-        globallyUniqueKey: Kt,
-        alwaysMountChildren: Wt = !1,
-        doGameplayStartStopOnShow: Dt = !0,
-        keepsMovement: Qt = !1
-      } = tt;
-      return (0, qt.c)(!0, bt, Kt, Qt), (0, dt.e)(Dt, bt), bt || Wt ? jt : null
+        children: ZJ,
+        showing: cJ,
+        globallyUniqueKey: nJ,
+        alwaysMountChildren: WJ = !1,
+        doGameplayStartStopOnShow: PJ = !0,
+        keepsMovement: xJ = !1
+      } = JJ;
+      return (0, sJ.c)(!0, cJ, nJ, xJ), (0, eJ.d)(PJ, cJ), cJ || WJ ? ZJ : null
     }
   },
-  9865: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Kt,
-      g: () => qt
+  10020: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => nJ,
+      f: () => sJ
     });
-    let dt = null;
-    const qt = function(tt) {
-        const jt = {
-          cycle: tt,
+    let eJ = null;
+    const sJ = function(JJ) {
+        const ZJ = {
+          cycle: JJ,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return dt = jt, () => {
-          dt === jt && (dt = null)
+        return eJ = ZJ, () => {
+          eJ === ZJ && (eJ = null)
         }
       },
-      Kt = () => {
-        var tt;
-        return null !== (tt = dt) && void 0 !== tt && tt.canCycle() ? dt.cycle : null
+      nJ = () => {
+        var JJ;
+        return null !== (JJ = eJ) && void 0 !== JJ && JJ.canCycle() ? eJ.cycle : null
       }
   },
-  38274: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => qt,
-      e: () => Kt
+  38307: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => sJ,
+      f: () => nJ
     });
-    const dt = new Map;
+    const eJ = new Map;
 
-    function qt(tt) {
-      var jt;
-      return null === tt ? null : null !== (jt = dt.get(tt)) && void 0 !== jt ? jt : null
+    function sJ(JJ) {
+      var ZJ;
+      return null === JJ ? null : null !== (ZJ = eJ.get(JJ)) && void 0 !== ZJ ? ZJ : null
     }
 
-    function Kt(tt, jt) {
-      return dt.set(tt, jt), () => {
-        dt.get(tt) === jt && dt.delete(tt)
+    function nJ(JJ, ZJ) {
+      return eJ.set(JJ, ZJ), () => {
+        eJ.get(JJ) === ZJ && eJ.delete(JJ)
       }
     }
   },
-  39880: (tt, jt, bt) => {
-    bt.d(jt, {
-      B: () => Bt,
-      E: () => Nt,
-      H: () => lt,
-      J: () => zt,
-      K: () => pt,
-      L: () => nt,
-      M: () => rt,
-      P: () => qt,
-      d: () => Jt,
-      g: () => Qt,
-      k: () => Rt,
-      n: () => Ct,
-      p: () => Dt,
-      r: () => Wt,
-      t: () => Kt,
-      x: () => Yt,
-      z: () => It
+  39916: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      A: () => bJ,
+      B: () => wJ,
+      F: () => IJ,
+      G: () => SJ,
+      J: () => tJ,
+      K: () => pJ,
+      N: () => sJ,
+      c: () => iJ,
+      e: () => xJ,
+      g: () => jJ,
+      h: () => FJ,
+      i: () => PJ,
+      k: () => WJ,
+      n: () => nJ,
+      r: () => AJ,
+      t: () => RJ,
+      x: () => LJ
     });
-    var dt = bt(5835);
+    var eJ = cJ(5919);
 
-    function qt(tt) {
-      return Math.floor(tt).toLocaleString("en-US")
+    function sJ(JJ) {
+      return Math.floor(JJ).toLocaleString("en-US")
     }
-    const Kt = 2e3,
-      Wt = .005,
-      Dt = .001,
-      Qt = 2,
-      Ct = "Fluid Tank",
-      Jt = "Coolant Mixer",
-      Vt = 144;
+    const nJ = 2e3,
+      WJ = .005,
+      PJ = .001,
+      xJ = 2,
+      FJ = "Fluid Tank",
+      iJ = "Coolant Mixer",
+      hJ = 144;
 
-    function pt(tt) {
-      const jt = tt.split("|")[0];
-      return (0, dt.i)(jt) ? jt === dt.c ? "cryo" : "water" : null
+    function SJ(JJ) {
+      const ZJ = JJ.split("|")[0];
+      return (0, eJ.m)(ZJ) ? ZJ === eJ.e ? "cryo" : "water" : null
     }
-    const It = [
+    const RJ = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -189,43 +189,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      Tt = 63;
+      CJ = 63;
 
-    function nt(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const bt = jt ? function(tt, jt, bt) {
-        const dt = It.findIndex((dt => {
-          let [qt, Kt, Wt] = dt;
-          return qt === tt && Kt === jt && Wt === bt
+    function tJ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const cJ = ZJ ? function(JJ, ZJ, cJ) {
+        const eJ = RJ.findIndex((eJ => {
+          let [sJ, nJ, WJ] = eJ;
+          return sJ === JJ && nJ === ZJ && WJ === cJ
         }));
-        return dt < 0 ? 0 : 1 << dt
-      }(jt[0], jt[1], jt[2]) : 0;
-      return "maker" === tt ? {
-        kind: tt,
-        faces: bt
-      } : "user" === tt ? {
-        kind: tt,
-        faces: Tt & ~bt
+        return eJ < 0 ? 0 : 1 << eJ
+      }(ZJ[0], ZJ[1], ZJ[2]) : 0;
+      return "maker" === JJ ? {
+        kind: JJ,
+        faces: cJ
+      } : "user" === JJ ? {
+        kind: JJ,
+        faces: CJ & ~cJ
       } : {
-        kind: tt,
-        faces: Tt
+        kind: JJ,
+        faces: CJ
       }
     }
 
-    function ot(tt) {
-      return "pipe" === tt || "tank" === tt || "maker" === tt
+    function gJ(JJ) {
+      return "pipe" === JJ || "tank" === JJ || "maker" === JJ
     }
 
-    function rt(tt, jt, bt) {
-      return 0 !== (tt.faces & 1 << bt) && 0 !== (jt.faces & 1 << (1 ^ bt)) && (ot(tt.kind) || ot(jt.kind))
+    function pJ(JJ, ZJ, cJ) {
+      return 0 !== (JJ.faces & 1 << cJ) && 0 !== (ZJ.faces & 1 << (1 ^ cJ)) && (gJ(JJ.kind) || gJ(ZJ.kind))
     }
-    const it = (tt, jt, bt, dt) => ({
-        input: tt,
-        inputAmount: dt,
-        output: jt,
-        outputAmount: bt
+    const qJ = (JJ, ZJ, cJ, eJ) => ({
+        input: JJ,
+        inputAmount: eJ,
+        output: ZJ,
+        outputAmount: cJ
       }),
-      Rt = {
+      jJ = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -244,7 +244,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [it("Uranium Grit", "Uranium Pellet", 1, 12), it("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [qJ("Uranium Grit", "Uranium Pellet", 1, 12), qJ("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -265,57 +265,57 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [it("Biomass", "", 0, 1)],
+          recipes: [qJ("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: Vt,
+          cryoMade: hJ,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function zt(tt, jt) {
-      return 1e3 * (null !== jt && void 0 !== jt ? jt : 0) / tt.opMs
+    function IJ(JJ, ZJ) {
+      return 1e3 * (null !== ZJ && void 0 !== ZJ ? ZJ : 0) / JJ.opMs
     }
 
-    function lt(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const bt = zt(Rt["Coolant Mixer"], Vt) * jt;
-      return tt <= 0 ? 0 : Math.ceil(tt / bt - 1e-9)
+    function wJ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const cJ = IJ(jJ["Coolant Mixer"], hJ) * ZJ;
+      return JJ <= 0 ? 0 : Math.ceil(JJ / cJ - 1e-9)
     }
-    const Bt = "baf2Water",
-      Yt = "baf2waterclose",
-      Nt = "baf2wateropen"
+    const LJ = "baf2Water",
+      AJ = "baf2waterclose",
+      bJ = "baf2wateropen"
   },
-  39875: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => vt,
-      i: () => zt,
-      l: () => Rt
+  39914: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => EJ,
+      g: () => IJ,
+      j: () => jJ
     });
-    var dt = bt(5751),
-      qt = bt(5770),
-      Kt = bt(5835),
-      Wt = bt(39880),
-      Dt = bt(5830);
-    const Qt = (0, Wt.L)("pipe"),
-      Ct = (0, Wt.L)("tank"),
-      Jt = (0, Wt.L)("port"),
-      Vt = "Reactor Port";
+    var eJ = cJ(5835),
+      sJ = cJ(5851),
+      nJ = cJ(5919),
+      WJ = cJ(39916),
+      PJ = cJ(5910);
+    const xJ = (0, WJ.J)("pipe"),
+      FJ = (0, WJ.J)("tank"),
+      iJ = (0, WJ.J)("port"),
+      hJ = "Reactor Port";
 
-    function pt(tt, jt, bt) {
-      const dt = new Set([Kt.d, Kt.c, Vt, ...jt, ...bt, ...tt ? [Wt.n] : []]);
+    function SJ(JJ, ZJ, cJ) {
+      const eJ = new Set([nJ.h, nJ.e, hJ, ...ZJ, ...cJ, ...JJ ? [WJ.h] : []]);
       return {
-        makers: new Set(jt),
-        roots: dt
+        makers: new Set(ZJ),
+        roots: eJ
       }
     }
-    const It = {
-        water: pt(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Wt.d]),
-        cryo: pt(!1, [Wt.d], [])
+    const RJ = {
+        water: SJ(!0, ["Condenser"], ["Centrifuge", "Synthesizer", WJ.c]),
+        cryo: SJ(!1, [WJ.c], [])
       },
-      Tt = new Set([...It.water.roots, ...It.cryo.roots]),
-      nt = {
+      CJ = new Set([...RJ.water.roots, ...RJ.cryo.roots]),
+      tJ = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -323,120 +323,120 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      ot = qt.d.map((tt => nt[tt])),
-      rt = ot.map((tt => {
-        let [jt, bt, dt] = tt;
-        return Wt.z.findIndex((tt => {
-          let [qt, Kt, Wt] = tt;
-          return qt === jt && Kt === bt && Wt === dt
+      gJ = sJ.d.map((JJ => tJ[JJ])),
+      pJ = gJ.map((JJ => {
+        let [ZJ, cJ, eJ] = JJ;
+        return WJ.t.findIndex((JJ => {
+          let [sJ, nJ, WJ] = JJ;
+          return sJ === ZJ && nJ === cJ && WJ === eJ
         }))
       }));
 
-    function it(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const bt = dt.h[tt],
-        qt = null === bt || void 0 === bt ? void 0 : bt.meta.rootName,
-        pt = It[jt];
-      if (!qt || !pt.roots.has(qt)) return null;
-      if ((0, Kt.i)(qt)) return (0, Wt.K)(bt.name) === jt ? Qt : null;
-      if (qt === Wt.n) return Ct;
-      if (qt === Vt) return bt.name.endsWith("|Water") ? Jt : null;
-      const [Tt, nt] = Dt.f[(bt.meta.rot || 1) - 1];
-      return (0, Wt.L)(pt.makers.has(qt) ? "maker" : "user", [-Tt, 0, -nt])
+    function qJ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const cJ = eJ.k[JJ],
+        sJ = null === cJ || void 0 === cJ ? void 0 : cJ.meta.rootName,
+        SJ = RJ[ZJ];
+      if (!sJ || !SJ.roots.has(sJ)) return null;
+      if ((0, nJ.m)(sJ)) return (0, WJ.G)(cJ.name) === ZJ ? xJ : null;
+      if (sJ === WJ.h) return FJ;
+      if (sJ === hJ) return cJ.name.endsWith("|Water") ? iJ : null;
+      const [CJ, tJ] = PJ.e[(cJ.meta.rot || 1) - 1];
+      return (0, WJ.J)(SJ.makers.has(sJ) ? "maker" : "user", [-CJ, 0, -tJ])
     }
 
-    function Rt(tt, jt, bt, qt) {
-      let Kt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function jJ(JJ, ZJ, cJ, sJ) {
+      let nJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: Dt
-      } = It[Kt];
-      return ot.some(((Ct, Jt) => {
-        var Vt, pt;
-        let [It, Tt, nt] = Ct;
-        const ot = tt(jt + It, bt + Tt, qt + nt),
-          Rt = it(ot, Kt);
-        return null !== Rt && Dt.has(null !== (Vt = null === (pt = dt.h[ot]) || void 0 === pt ? void 0 : pt.meta.rootName) && void 0 !== Vt ? Vt : "") && !(0, Wt.M)(Qt, Rt, rt[Jt])
+        makers: PJ
+      } = RJ[nJ];
+      return gJ.some(((FJ, iJ) => {
+        var hJ, SJ;
+        let [RJ, CJ, tJ] = FJ;
+        const gJ = JJ(ZJ + RJ, cJ + CJ, sJ + tJ),
+          jJ = qJ(gJ, nJ);
+        return null !== jJ && PJ.has(null !== (hJ = null === (SJ = eJ.k[gJ]) || void 0 === SJ ? void 0 : SJ.meta.rootName) && void 0 !== hJ ? hJ : "") && !(0, WJ.K)(xJ, jJ, pJ[iJ])
       }))
     }
 
-    function zt(tt) {
-      const jt = dt.h[tt];
-      return jt ? (0, Wt.K)(jt.name) : null
+    function IJ(JJ) {
+      const ZJ = eJ.k[JJ];
+      return ZJ ? (0, WJ.G)(ZJ.name) : null
     }
-    let lt = null;
+    let wJ = null;
 
-    function Bt(tt) {
-      if (!lt) {
-        lt = new Map;
-        for (const tt of ["water", "cryo"])
-          for (let jt = 0; jt < 64; jt++)
-            for (const bt of [!1, !0]) lt.set((0, Kt.l)(tt, jt, bt), {
-              zp: tt,
-              mask: jt,
-              full: bt
+    function LJ(JJ) {
+      if (!wJ) {
+        wJ = new Map;
+        for (const JJ of ["water", "cryo"])
+          for (let ZJ = 0; ZJ < 64; ZJ++)
+            for (const cJ of [!1, !0]) wJ.set((0, nJ.o)(JJ, ZJ, cJ), {
+              BR: JJ,
+              mask: ZJ,
+              full: cJ
             })
       }
-      return lt.get(tt)
+      return wJ.get(JJ)
     }
-    const Yt = new Map(Array.from({
-      length: Kt.h + 1
-    }, ((tt, jt) => [(0, Kt.o)(jt), jt])));
+    const AJ = new Map(Array.from({
+      length: nJ.j + 1
+    }, ((JJ, ZJ) => [(0, nJ.q)(ZJ), ZJ])));
 
-    function Nt(tt, jt, bt, qt, Kt, Wt) {
-      return ot.some(((Dt, Qt) => {
-        var Ct, Jt, Vt;
-        let [pt, It, Tt] = Dt;
-        if (0 === (Wt >> Qt & 1)) return !1;
-        const nt = null !== (Ct = null === (Jt = dt.h[tt(jt + pt, bt + It, qt + Tt)]) || void 0 === Jt ? void 0 : Jt.name) && void 0 !== Ct ? Ct : "",
-          ot = Bt(nt);
-        return ot ? ot.zp === Kt && ot.full : (null !== (Vt = function(tt) {
-          var jt;
-          return null !== (jt = Yt.get(tt)) && void 0 !== jt ? jt : null
-        }(nt)) && void 0 !== Vt ? Vt : 0) > 0
+    function bJ(JJ, ZJ, cJ, sJ, nJ, WJ) {
+      return gJ.some(((PJ, xJ) => {
+        var FJ, iJ, hJ;
+        let [SJ, RJ, CJ] = PJ;
+        if (0 === (WJ >> xJ & 1)) return !1;
+        const tJ = null !== (FJ = null === (iJ = eJ.k[JJ(ZJ + SJ, cJ + RJ, sJ + CJ)]) || void 0 === iJ ? void 0 : iJ.name) && void 0 !== FJ ? FJ : "",
+          gJ = LJ(tJ);
+        return gJ ? gJ.BR === nJ && gJ.full : (null !== (hJ = function(JJ) {
+          var ZJ;
+          return null !== (ZJ = AJ.get(JJ)) && void 0 !== ZJ ? ZJ : null
+        }(tJ)) && void 0 !== hJ ? hJ : 0) > 0
       }))
     }
-    class vt {
+    class EJ {
       constructor() {
-        this.reshapeOffsets = ot
+        this.reshapeOffsets = gJ
       }
-      handles(tt) {
-        return null !== zt(tt)
+      handles(JJ) {
+        return null !== IJ(JJ)
       }
-      affects(tt) {
-        var jt, bt;
-        return Tt.has(null !== (jt = null === (bt = dt.h[tt]) || void 0 === bt ? void 0 : bt.meta.rootName) && void 0 !== jt ? jt : "")
+      affects(JJ) {
+        var ZJ, cJ;
+        return CJ.has(null !== (ZJ = null === (cJ = eJ.k[JJ]) || void 0 === cJ ? void 0 : cJ.meta.rootName) && void 0 !== ZJ ? ZJ : "")
       }
-      placedBy(tt) {
-        var jt;
-        return (null === (jt = dt.h[tt]) || void 0 === jt ? void 0 : jt.meta.rootName) === Kt.c ? Kt.d : null
+      placedBy(JJ) {
+        var ZJ;
+        return (null === (ZJ = eJ.k[JJ]) || void 0 === ZJ ? void 0 : ZJ.meta.rootName) === nJ.e ? nJ.h : null
       }
-      shape(tt, jt, bt, qt, Dt, Ct) {
-        var Jt, Vt, pt;
-        const It = null !== (Jt = null === (Vt = dt.h[Dt]) || void 0 === Vt ? void 0 : Vt.name) && void 0 !== Jt ? Jt : "",
-          Tt = Ct || It !== Kt.d ? null !== (pt = (0, Wt.K)(It)) && void 0 !== pt ? pt : "water" : function(tt, jt, bt, dt) {
-            return ot.some(((qt, Kt) => {
-              let [Dt, Ct, Jt] = qt;
-              const Vt = it(tt(jt + Dt, bt + Ct, dt + Jt), "cryo");
-              return null !== Vt && "port" !== Vt.kind && (0, Wt.M)(Qt, Vt, rt[Kt])
+      shape(JJ, ZJ, cJ, sJ, PJ, FJ) {
+        var iJ, hJ, SJ;
+        const RJ = null !== (iJ = null === (hJ = eJ.k[PJ]) || void 0 === hJ ? void 0 : hJ.name) && void 0 !== iJ ? iJ : "",
+          CJ = FJ || RJ !== nJ.h ? null !== (SJ = (0, WJ.G)(RJ)) && void 0 !== SJ ? SJ : "water" : function(JJ, ZJ, cJ, eJ) {
+            return gJ.some(((sJ, nJ) => {
+              let [PJ, FJ, iJ] = sJ;
+              const hJ = qJ(JJ(ZJ + PJ, cJ + FJ, eJ + iJ), "cryo");
+              return null !== hJ && "port" !== hJ.kind && (0, WJ.K)(xJ, hJ, pJ[nJ])
             })) ? "cryo" : "water"
-          }(tt, jt, bt, qt),
-          nt = function(tt, jt, bt, dt) {
-            let qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              Kt = 0;
-            return ot.forEach(((Dt, Ct) => {
-              let [Jt, Vt, pt] = Dt;
-              const It = it(tt(jt + Jt, bt + Vt, dt + pt), qt);
-              It && (0, Wt.M)(Qt, It, rt[Ct]) && (Kt |= 1 << Ct)
-            })), Kt
-          }(tt, jt, bt, qt, Tt),
-          Rt = Ct ? function(tt) {
-            var jt;
-            return !0 === (null === (jt = Bt(tt)) || void 0 === jt ? void 0 : jt.full)
-          }(It) : Nt(tt, jt, bt, qt, Tt, nt);
-        return (0, dt.j)((0, Kt.l)(Tt, nt, Rt))
+          }(JJ, ZJ, cJ, sJ),
+          tJ = function(JJ, ZJ, cJ, eJ) {
+            let sJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              nJ = 0;
+            return gJ.forEach(((PJ, FJ) => {
+              let [iJ, hJ, SJ] = PJ;
+              const RJ = qJ(JJ(ZJ + iJ, cJ + hJ, eJ + SJ), sJ);
+              RJ && (0, WJ.K)(xJ, RJ, pJ[FJ]) && (nJ |= 1 << FJ)
+            })), nJ
+          }(JJ, ZJ, cJ, sJ, CJ),
+          jJ = FJ ? function(JJ) {
+            var ZJ;
+            return !0 === (null === (ZJ = LJ(JJ)) || void 0 === ZJ ? void 0 : ZJ.full)
+          }(RJ) : bJ(JJ, ZJ, cJ, sJ, CJ, tJ);
+        return (0, eJ.m)((0, nJ.o)(CJ, tJ, jJ))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

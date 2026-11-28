@@ -1,66 +1,66 @@
 export const id = 612;
 export const ids = [612];
 export const modules = {
-  53721: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      default: () => Fj
+  53883: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      default: () => BZ
     });
-    var dt = bt(53725),
-      qt = bt(53752),
-      Kt = bt(53758),
-      Wt = bt(44),
-      Dt = bt(64),
-      Qt = bt(53774),
-      Ct = bt(53780),
-      Jt = bt(5562),
-      Vt = bt(53788),
-      pt = bt(2037),
-      It = bt(53796),
-      Tt = bt(53809),
-      nt = bt.n(Tt),
-      ot = bt(53762),
-      rt = bt(53769),
-      it = bt(1427),
-      Rt = bt(38303),
-      zt = bt(1261),
-      lt = bt(3361),
-      Bt = bt(37689),
-      Yt = bt(1539),
-      Nt = bt(645),
-      vt = bt(1265),
-      Ot = bt(53848),
-      St = bt(53731),
-      Mt = bt(53733),
-      Ht = bt(2063),
-      ct = bt(2470),
-      st = bt(19),
-      mt = bt(1145);
-    const et = 1e4,
-      Ut = 250,
-      Gt = 250;
-    var xt = bt(53746);
-    const ht = 50,
-      Zt = 100;
-    const Pt = 2e3,
-      ut = St.B.define(),
-      gt = St.B.define(),
-      Xt = St.B.define();
-    class Et extends Mt.o {
-      constructor(tt, jt, bt) {
-        super(), this.colour = tt, this.playerName = jt, this.showName = bt
+    var eJ = cJ(53887),
+      sJ = cJ(53933),
+      nJ = cJ(53939),
+      WJ = cJ(45),
+      PJ = cJ(56),
+      xJ = cJ(53951),
+      FJ = cJ(53960),
+      iJ = cJ(5652),
+      hJ = cJ(53969),
+      SJ = cJ(2046),
+      RJ = cJ(53977),
+      CJ = cJ(53989),
+      tJ = cJ.n(CJ),
+      gJ = cJ(53941),
+      pJ = cJ(53944),
+      qJ = cJ(1400),
+      jJ = cJ(38320),
+      IJ = cJ(1266),
+      wJ = cJ(3479),
+      LJ = cJ(37753),
+      AJ = cJ(1532),
+      bJ = cJ(640),
+      EJ = cJ(1273),
+      HJ = cJ(54053),
+      aJ = cJ(53892),
+      vJ = cJ(53896),
+      zJ = cJ(2085),
+      QJ = cJ(2498),
+      VJ = cJ(18),
+      GJ = cJ(1140);
+    const kJ = 1e4,
+      dJ = 250,
+      MJ = 250;
+    var YJ = cJ(53914);
+    const uJ = 50,
+      OJ = 100;
+    const KJ = 2e3,
+      lJ = aJ.C.define(),
+      NJ = aJ.C.define(),
+      yJ = aJ.C.define();
+    class DJ extends vJ.m {
+      constructor(JJ, ZJ, cJ) {
+        super(), this.colour = JJ, this.playerName = ZJ, this.showName = cJ
       }
       toDOM() {
-        const tt = document.createElement("span");
-        tt.className = "cm-remote-cursor-wrapper", tt.style.borderLeftColor = this.colour;
-        const jt = document.createElement("span");
-        if (jt.className = "cm-remote-cursor", jt.style.borderLeftColor = this.colour, tt.appendChild(jt), this.showName) {
-          const jt = document.createElement("span");
-          jt.className = "cm-remote-cursor-name", jt.style.backgroundColor = this.colour, jt.textContent = this.playerName, tt.appendChild(jt)
+        const JJ = document.createElement("span");
+        JJ.className = "cm-remote-cursor-wrapper", JJ.style.borderLeftColor = this.colour;
+        const ZJ = document.createElement("span");
+        if (ZJ.className = "cm-remote-cursor", ZJ.style.borderLeftColor = this.colour, JJ.appendChild(ZJ), this.showName) {
+          const ZJ = document.createElement("span");
+          ZJ.className = "cm-remote-cursor-name", ZJ.style.backgroundColor = this.colour, ZJ.textContent = this.playerName, JJ.appendChild(ZJ)
         }
-        return tt
+        return JJ
       }
-      eq(tt) {
-        return this.colour === tt.colour && this.playerName === tt.playerName && this.showName === tt.showName
+      eq(JJ) {
+        return this.colour === JJ.colour && this.playerName === JJ.playerName && this.showName === JJ.showName
       }
       get estimatedHeight() {
         return -1
@@ -70,270 +70,270 @@ export const modules = {
       }
     }
 
-    function Ft(tt, jt) {
-      const bt = [],
-        dt = [];
-      for (const [, Wt] of tt) {
-        const tt = jt - Wt.lastMoved < Pt;
-        if (bt.push({
-            pos: Wt.head,
-            decoration: Mt.d.widget({
-              widget: new Et(Wt.colour, Wt.playerName, tt),
+    function BJ(JJ, ZJ) {
+      const cJ = [],
+        eJ = [];
+      for (const [, WJ] of JJ) {
+        const JJ = ZJ - WJ.lastMoved < KJ;
+        if (cJ.push({
+            pos: WJ.head,
+            decoration: vJ.e.widget({
+              widget: new DJ(WJ.colour, WJ.playerName, JJ),
               side: 1
             })
-          }), Wt.anchor !== Wt.head) {
-          const tt = Math.min(Wt.anchor, Wt.head),
-            jt = Math.max(Wt.anchor, Wt.head);
-          dt.push({
-            from: tt,
-            to: jt,
-            decoration: Mt.d.mark({
+          }), WJ.anchor !== WJ.head) {
+          const JJ = Math.min(WJ.anchor, WJ.head),
+            ZJ = Math.max(WJ.anchor, WJ.head);
+          eJ.push({
+            from: JJ,
+            to: ZJ,
+            decoration: vJ.e.mark({
               class: "cm-remote-selection",
               attributes: {
-                style: `background-color: ${Wt.colour}33`
+                style: `background-color: ${WJ.colour}33`
               }
             })
           })
         }
       }
-      const qt = new St.q,
-        Kt = [];
-      for (const Wt of bt) Kt.push({
+      const sJ = new aJ.u,
+        nJ = [];
+      for (const WJ of cJ) nJ.push({
         bias: 1,
-        deco: Wt.decoration,
-        from: Wt.pos,
-        to: Wt.pos
+        deco: WJ.decoration,
+        from: WJ.pos,
+        to: WJ.pos
       });
-      for (const Wt of dt) Kt.push({
+      for (const WJ of eJ) nJ.push({
         bias: 0,
-        deco: Wt.decoration,
-        from: Wt.from,
-        to: Wt.to
+        deco: WJ.decoration,
+        from: WJ.from,
+        to: WJ.to
       });
-      Kt.sort(((tt, jt) => tt.from - jt.from || tt.deco.startSide - jt.deco.startSide || tt.bias - jt.bias));
-      for (const Wt of Kt) qt.add(Wt.from, Wt.to, Wt.deco);
-      return qt.finish()
+      nJ.sort(((JJ, ZJ) => JJ.from - ZJ.from || JJ.deco.startSide - ZJ.deco.startSide || JJ.bias - ZJ.bias));
+      for (const WJ of nJ) sJ.add(WJ.from, WJ.to, WJ.deco);
+      return sJ.finish()
     }
-    const yt = St.F.define({
+    const rJ = aJ.E.define({
       create: () => ({
         cursors: new Map,
-        Yd: Mt.d.none
+        qe: vJ.e.none
       }),
-      update(tt, jt) {
-        let bt = tt.cursors,
-          dt = !1;
-        if (jt.docChanged) {
-          const tt = new Map;
-          for (const [dt, qt] of bt) tt.set(dt, {
-            ...qt,
-            anchor: jt.changes.mapPos(qt.anchor, 1),
-            head: jt.changes.mapPos(qt.head, 1)
+      update(JJ, ZJ) {
+        let cJ = JJ.cursors,
+          eJ = !1;
+        if (ZJ.docChanged) {
+          const JJ = new Map;
+          for (const [eJ, sJ] of cJ) JJ.set(eJ, {
+            ...sJ,
+            anchor: ZJ.changes.mapPos(sJ.anchor, 1),
+            head: ZJ.changes.mapPos(sJ.head, 1)
           });
-          bt = tt, dt = !0
+          cJ = JJ, eJ = !0
         }
-        for (const qt of jt.effects)
-          if (qt.is(ut)) {
-            if (!Number.isInteger(qt.value.anchor) || !Number.isInteger(qt.value.head)) {
-              console.warn(`Code Editor: ignored player ${qt.value.playerId}'s cursor at ${qt.value.anchor}-${qt.value.head}`);
+        for (const sJ of ZJ.effects)
+          if (sJ.is(lJ)) {
+            if (!Number.isInteger(sJ.value.anchor) || !Number.isInteger(sJ.value.head)) {
+              console.warn(`Code Editor: ignored player ${sJ.value.playerId}'s cursor at ${sJ.value.anchor}-${sJ.value.head}`);
               continue
             }
-            const Kt = jt.state.doc.length,
-              Wt = {
-                ...qt.value,
-                anchor: Math.min(qt.value.anchor, Kt),
-                head: Math.min(qt.value.head, Kt)
+            const nJ = ZJ.state.doc.length,
+              WJ = {
+                ...sJ.value,
+                anchor: Math.min(sJ.value.anchor, nJ),
+                head: Math.min(sJ.value.head, nJ)
               };
-            bt === tt.cursors && (bt = new Map(bt)), bt.set(Wt.playerId, Wt), dt = !0
-          } else qt.is(gt) ? bt.has(qt.value) && (bt === tt.cursors && (bt = new Map(bt)), bt.delete(qt.value), dt = !0) : qt.is(Xt) && (dt = !0);
-        return dt ? {
-          cursors: bt,
-          Yd: Ft(bt, Date.now())
-        } : tt
+            cJ === JJ.cursors && (cJ = new Map(cJ)), cJ.set(WJ.playerId, WJ), eJ = !0
+          } else sJ.is(NJ) ? cJ.has(sJ.value) && (cJ === JJ.cursors && (cJ = new Map(cJ)), cJ.delete(sJ.value), eJ = !0) : sJ.is(yJ) && (eJ = !0);
+        return eJ ? {
+          cursors: cJ,
+          qe: BJ(cJ, Date.now())
+        } : JJ
       },
-      provide: tt => Mt.h.Yd.from(tt, (tt => tt.Yd))
+      provide: JJ => vJ.h.qe.from(JJ, (JJ => JJ.qe))
     });
-    const Lt = St.B.define(),
-      kt = Mt.d.mark({
+    const mJ = aJ.C.define(),
+      fJ = vJ.e.mark({
         class: "CodeInsertFlash"
       }),
-      ft = St.F.define({
-        create: () => Mt.d.none,
-        update(tt, jt) {
-          let bt = tt.map(jt.changes);
-          for (const dt of jt.effects) dt.is(Lt) && (bt = dt.value ? Mt.d.set(kt.range(dt.value.from, dt.value.to)) : Mt.d.none);
-          return bt
+      XJ = aJ.E.define({
+        create: () => vJ.e.none,
+        update(JJ, ZJ) {
+          let cJ = JJ.map(ZJ.changes);
+          for (const eJ of ZJ.effects) eJ.is(mJ) && (cJ = eJ.value ? vJ.e.set(fJ.range(eJ.value.from, eJ.value.to)) : vJ.e.none);
+          return cJ
         },
-        provide: tt => Mt.h.Yd.from(tt)
+        provide: JJ => vJ.h.qe.from(JJ)
       }),
-      wt = St.F.define({
+      UJ = aJ.E.define({
         create: () => !1,
-        update: (tt, jt) => tt || void 0 !== jt.annotation(St.I.userEvent) && !jt.annotation(St.I.remote)
+        update: (JJ, ZJ) => JJ || void 0 !== ZJ.annotation(aJ.J.userEvent) && !ZJ.annotation(aJ.J.remote)
       }),
-      At = [ft, wt];
+      TJ = [XJ, UJ];
 
-    function tj(tt) {
-      return tt.field(wt)
+    function oJ(JJ) {
+      return JJ.field(UJ)
     }
-    const jj = 3e4;
+    const JZ = 3e4;
 
-    function bj(tt, jt) {
-      const bt = (0, Wt.useRef)(null);
-      (0, Wt.useEffect)((() => {
-        var tt;
-        (null === (tt = bt.current) || void 0 === tt ? void 0 : tt.path) !== jt && (bt.current = null)
-      }), [jt]);
-      const dt = tt => {
-        var dt;
-        const qt = bt.current;
-        if (null === tt || void 0 === tt || !tt.dom.isConnected || !qt || qt.path !== jt) return;
-        bt.current = null;
+    function ZZ(JJ, ZJ) {
+      const cJ = (0, WJ.useRef)(null);
+      (0, WJ.useEffect)((() => {
+        var JJ;
+        (null === (JJ = cJ.current) || void 0 === JJ ? void 0 : JJ.path) !== ZJ && (cJ.current = null)
+      }), [ZJ]);
+      const eJ = JJ => {
+        var eJ;
+        const sJ = cJ.current;
+        if (null === JJ || void 0 === JJ || !JJ.dom.isConnected || !sJ || sJ.path !== ZJ) return;
+        cJ.current = null;
         const {
-          tJ: Wt
-        } = qt;
-        if (Wt && null !== Wt.text && performance.now() - Wt.at < jj) {
-          const jt = function(tt, jt) {
-            if (tt === jt) return null;
-            const bt = Math.min(tt.length, jt.length);
-            let dt = 0;
-            for (; dt < bt && tt[dt] === jt[dt];) dt++;
-            let qt = 0;
-            for (; qt < bt - dt && tt[tt.length - 1 - qt] === jt[jt.length - 1 - qt];) qt++;
+          Ih: WJ
+        } = sJ;
+        if (WJ && null !== WJ.text && performance.now() - WJ.at < JZ) {
+          const ZJ = function(JJ, ZJ) {
+            if (JJ === ZJ) return null;
+            const cJ = Math.min(JJ.length, ZJ.length);
+            let eJ = 0;
+            for (; eJ < cJ && JJ[eJ] === ZJ[eJ];) eJ++;
+            let sJ = 0;
+            for (; sJ < cJ - eJ && JJ[JJ.length - 1 - sJ] === ZJ[ZJ.length - 1 - sJ];) sJ++;
             return {
-              from: dt,
-              to: tt.length - qt,
-              insert: jt.slice(dt, jt.length - qt)
+              from: eJ,
+              to: JJ.length - sJ,
+              insert: ZJ.slice(eJ, ZJ.length - sJ)
             }
-          }(tt.state.doc.toString(), Wt.text);
-          null !== jt && tt.dispatch({
-            changes: jt,
-            userEvent: Wt.placed ? "input" : void 0
+          }(JJ.state.doc.toString(), WJ.text);
+          null !== ZJ && JJ.dispatch({
+            changes: ZJ,
+            userEvent: WJ.placed ? "input" : void 0
           })
         }
         const {
-          doc: Dt
-        } = tt.state, Qt = Dt.line(Math.min(Math.max(qt.line, 1), Dt.lines)), Ct = Qt.from + Math.min(null !== (dt = qt.column) && void 0 !== dt ? dt : 0, Qt.length);
-        tt.dispatch({
+          doc: PJ
+        } = JJ.state, xJ = PJ.line(Math.min(Math.max(sJ.line, 1), PJ.lines)), FJ = xJ.from + Math.min(null !== (eJ = sJ.column) && void 0 !== eJ ? eJ : 0, xJ.length);
+        JJ.dispatch({
           selection: {
-            anchor: Ct
+            anchor: FJ
           },
-          effects: Kt.c.scrollIntoView(Ct, {
+          effects: nJ.e.scrollIntoView(FJ, {
             y: "center"
           }),
-          userEvent: null !== Wt && void 0 !== Wt && Wt.placed ? "select" : void 0
-        }), !1 !== (null === Wt || void 0 === Wt ? void 0 : Wt.focused) && tt.focus()
+          userEvent: null !== WJ && void 0 !== WJ && WJ.placed ? "select" : void 0
+        }), !1 !== (null === WJ || void 0 === WJ ? void 0 : WJ.focused) && JJ.focus()
       };
-      return (0, Yt.g)("CodeEditorGoToLine", (jt => {
-        bt.current = jt, dt(tt.current)
-      })), (0, Yt.g)("CodeEditorKeepEdits", (() => {
-        const dt = tt.current;
-        if (null === dt || !dt.dom.isConnected || null === jt) return;
+      return (0, AJ.f)("CodeEditorGoToLine", (ZJ => {
+        cJ.current = ZJ, eJ(JJ.current)
+      })), (0, AJ.f)("CodeEditorKeepEdits", (() => {
+        const eJ = JJ.current;
+        if (null === eJ || !eJ.dom.isConnected || null === ZJ) return;
         const {
-          doc: qt,
-          selection: Kt
-        } = dt.state, {
-          head: Wt
-        } = Kt.main, Dt = qt.lineAt(Wt), Qt = {
-          text: (0, Ot.l)(dt.state).length > 0 ? qt.toString() : null,
+          doc: sJ,
+          selection: nJ
+        } = eJ.state, {
+          head: WJ
+        } = nJ.main, PJ = sJ.lineAt(WJ), xJ = {
+          text: (0, HJ.o)(eJ.state).length > 0 ? sJ.toString() : null,
           at: performance.now(),
-          focused: dt.hasFocus,
-          placed: tj(dt.state)
+          focused: eJ.hasFocus,
+          placed: oJ(eJ.state)
         };
-        bt.current = {
-          path: jt,
-          line: Dt.number,
-          column: Wt - Dt.from,
-          tJ: Qt
+        cJ.current = {
+          path: ZJ,
+          line: PJ.number,
+          column: WJ - PJ.from,
+          Ih: xJ
         }
-      })), tt => {
-        var qt;
-        const Kt = bt.current;
-        !1 === (null === Kt || void 0 === Kt || null === (qt = Kt.tJ) || void 0 === qt ? void 0 : qt.focused) && Kt.path === jt || tt.focus(), dt(tt)
+      })), JJ => {
+        var sJ;
+        const nJ = cJ.current;
+        !1 === (null === nJ || void 0 === nJ || null === (sJ = nJ.Ih) || void 0 === sJ ? void 0 : sJ.focused) && nJ.path === ZJ || JJ.focus(), eJ(JJ)
       }
     }
-    var dj = bt(5085),
-      qj = bt(1204);
+    var cZ = cJ(5122),
+      eZ = cJ(1201);
 
-    function Kj(tt, jt) {
+    function sZ(JJ, ZJ) {
       const {
-        t: bt
-      } = (0, qj.J)();
-      (0, Yt.g)("CodeEditorInsertText", (dt => {
+        t: cJ
+      } = (0, eZ.y)();
+      (0, AJ.f)("CodeEditorInsertText", (eJ => {
         let {
-          text: qt,
-          focus: Kt
-        } = dt;
-        const Wt = tt.current,
-          Dt = null !== Wt && void 0 !== Wt && Wt.dom.isConnected ? function(tt, jt) {
-            if (!tj(tt)) return null;
+          text: sJ,
+          focus: nJ
+        } = eJ;
+        const WJ = JJ.current,
+          PJ = null !== WJ && void 0 !== WJ && WJ.dom.isConnected ? function(JJ, ZJ) {
+            if (!oJ(JJ)) return null;
             const {
-              from: bt,
-              to: dt
-            } = tt.selection.main, qt = bt + jt.length;
+              from: cJ,
+              to: eJ
+            } = JJ.selection.main, sJ = cJ + ZJ.length;
             return {
               changes: {
-                from: bt,
-                to: dt,
-                insert: jt
+                from: cJ,
+                to: eJ,
+                insert: ZJ
               },
               selection: {
-                anchor: qt
+                anchor: sJ
               },
-              effects: [Mt.h.scrollIntoView(qt, {
+              effects: [vJ.h.scrollIntoView(sJ, {
                 y: "center"
-              }), Lt.of({
-                from: bt,
-                to: qt
+              }), mJ.of({
+                from: cJ,
+                to: sJ
               })],
               userEvent: "input"
             }
-          }(Wt.state, qt) : null;
-        null !== Wt && null !== Dt ? (Wt.dispatch(Dt), Kt && Wt.focus(), setTimeout((() => {
-          Wt.dom.isConnected && Wt.dispatch({
-            effects: Lt.of(null)
+          }(WJ.state, sJ) : null;
+        null !== WJ && null !== PJ ? (WJ.dispatch(PJ), nJ && WJ.focus(), setTimeout((() => {
+          WJ.dom.isConnected && WJ.dispatch({
+            effects: mJ.of(null)
           })
-        }), 1500)) : (0, dj.d)(qt).then((() => {
-          jt({
-            message: bt("codeEditorWorld:pickCopied", {
-              coords: qt
+        }), 1500)) : (0, cZ.e)(sJ).then((() => {
+          ZJ({
+            message: cJ("codeEditorWorld:pickCopied", {
+              coords: sJ
             }),
             type: "success"
           })
-        }), (tt => {
-          console.error("Pick could not copy the coordinates", tt), jt({
-            message: bt("codeEditorWorld:pickPlaceCursor", {
-              coords: qt
+        }), (JJ => {
+          console.error("Pick could not copy the coordinates", JJ), ZJ({
+            message: cJ("codeEditorWorld:pickPlaceCursor", {
+              coords: sJ
             }),
             type: "warning"
           })
         }))
       }))
     }
-    var Wj = bt(53750);
-    const Dj = "#e45649",
-      aj = "#383a42",
-      Qj = "#696c77",
-      Cj = "#986801",
-      Jj = "#e5e5e6",
-      Vj = "#fafafa",
-      pj = "#eaeaeb",
-      Ij = "#526fff",
-      Tj = Mt.h.theme({
+    var nZ = cJ(53926);
+    const WZ = "#e45649",
+      PZ = "#383a42",
+      xZ = "#696c77",
+      FZ = "#986801",
+      iZ = "#e5e5e6",
+      hZ = "#fafafa",
+      SZ = "#eaeaeb",
+      RZ = "#526fff",
+      CZ = vJ.h.theme({
         "&": {
-          color: aj,
-          backgroundColor: Vj
+          color: PZ,
+          backgroundColor: hZ
         },
         ".cm-content": {
-          caretColor: Ij
+          caretColor: RZ
         },
         ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: Ij
+          borderLeftColor: RZ
         },
         "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
           backgroundColor: "#d7d8de"
         },
         ".cm-panels": {
           backgroundColor: "#f0f0f1",
-          color: aj
+          color: PZ
         },
         ".cm-panels.cm-panels-top": {
           borderBottom: "2px solid #d4d4d6"
@@ -358,12 +358,12 @@ export const modules = {
           backgroundColor: "#4078f233"
         },
         ".cm-gutters": {
-          backgroundColor: Vj,
-          color: Qj,
+          backgroundColor: hZ,
+          color: xZ,
           border: "none"
         },
         ".cm-activeLineGutter": {
-          backgroundColor: Jj
+          backgroundColor: iZ
         },
         ".cm-foldPlaceholder": {
           backgroundColor: "transparent",
@@ -372,88 +372,88 @@ export const modules = {
         },
         ".cm-tooltip": {
           border: "none",
-          backgroundColor: pj
+          backgroundColor: SZ
         },
         ".cm-tooltip .cm-tooltip-arrow:before": {
           borderTopColor: "transparent",
           borderBottomColor: "transparent"
         },
         ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: pj,
-          borderBottomColor: pj
+          borderTopColor: SZ,
+          borderBottomColor: SZ
         },
         ".cm-tooltip-autocomplete": {
           "& > ul > li[aria-selected]": {
-            backgroundColor: Jj,
-            color: aj
+            backgroundColor: iZ,
+            color: PZ
           }
         }
       }, {
         dark: !1
       }),
-      nj = xt.c.define([{
-        tag: Wj.g.keyword,
+      tZ = YJ.b.define([{
+        tag: nZ.i.keyword,
         color: "#a626a4"
       }, {
-        tag: [Wj.g.name, Wj.g.deleted, Wj.g.character, Wj.g.propertyName, Wj.g.macroName],
-        color: Dj
+        tag: [nZ.i.name, nZ.i.deleted, nZ.i.character, nZ.i.propertyName, nZ.i.macroName],
+        color: WZ
       }, {
-        tag: [Wj.g.function(Wj.g.variableName), Wj.g.labelName],
+        tag: [nZ.i.function(nZ.i.variableName), nZ.i.labelName],
         color: "#4078f2"
       }, {
-        tag: [Wj.g.color, Wj.g.constant(Wj.g.name), Wj.g.standard(Wj.g.name)],
-        color: Cj
+        tag: [nZ.i.color, nZ.i.constant(nZ.i.name), nZ.i.standard(nZ.i.name)],
+        color: FZ
       }, {
-        tag: [Wj.g.definition(Wj.g.name), Wj.g.separator],
-        color: aj
+        tag: [nZ.i.definition(nZ.i.name), nZ.i.separator],
+        color: PZ
       }, {
-        tag: [Wj.g.typeName, Wj.g.className, Wj.g.number, Wj.g.changed, Wj.g.annotation, Wj.g.modifier, Wj.g.self, Wj.g.namespace],
+        tag: [nZ.i.typeName, nZ.i.className, nZ.i.number, nZ.i.changed, nZ.i.annotation, nZ.i.modifier, nZ.i.self, nZ.i.namespace],
         color: "#c18401"
       }, {
-        tag: [Wj.g.operator, Wj.g.operatorKeyword, Wj.g.url, Wj.g.escape, Wj.g.regexp, Wj.g.link, Wj.g.special(Wj.g.string)],
+        tag: [nZ.i.operator, nZ.i.operatorKeyword, nZ.i.url, nZ.i.escape, nZ.i.regexp, nZ.i.link, nZ.i.special(nZ.i.string)],
         color: "#0184bc"
       }, {
-        tag: [Wj.g.meta, Wj.g.comment],
-        color: Qj
+        tag: [nZ.i.meta, nZ.i.comment],
+        color: xZ
       }, {
-        tag: Wj.g.strong,
+        tag: nZ.i.strong,
         fontWeight: "bold"
       }, {
-        tag: Wj.g.emphasis,
+        tag: nZ.i.emphasis,
         fontStyle: "italic"
       }, {
-        tag: Wj.g.strikethrough,
+        tag: nZ.i.strikethrough,
         textDecoration: "line-through"
       }, {
-        tag: Wj.g.link,
-        color: Qj,
+        tag: nZ.i.link,
+        color: xZ,
         textDecoration: "underline"
       }, {
-        tag: Wj.g.heading,
+        tag: nZ.i.heading,
         fontWeight: "bold",
-        color: Dj
+        color: WZ
       }, {
-        tag: [Wj.g.atom, Wj.g.bool, Wj.g.special(Wj.g.variableName)],
-        color: Cj
+        tag: [nZ.i.atom, nZ.i.bool, nZ.i.special(nZ.i.variableName)],
+        color: FZ
       }, {
-        tag: [Wj.g.processingInstruction, Wj.g.string, Wj.g.inserted],
+        tag: [nZ.i.processingInstruction, nZ.i.string, nZ.i.inserted],
         color: "#50a14f"
       }, {
-        tag: Wj.g.invalid,
+        tag: nZ.i.invalid,
         color: "#000000"
       }]),
-      oj = [Tj, (0, xt.eb)(nj)];
-    var rj = bt(38369),
-      ij = bt(53850);
-    const Rj = Kt.h.define(),
-      zj = Kt.k.define({
+      gZ = [CZ, (0, YJ.lb)(tZ)];
+    var pZ = cJ(38390),
+      qZ = cJ(54055);
+    const jZ = nJ.j.define(),
+      IZ = nJ.k.define({
         create: () => !1,
-        update(tt, jt) {
-          for (const bt of jt.effects) bt.is(Rj) && (tt = bt.value);
-          return tt
+        update(JJ, ZJ) {
+          for (const cJ of ZJ.effects) cJ.is(jZ) && (JJ = cJ.value);
+          return JJ
         }
       }),
-      lj = [{
+      wZ = [{
         action: "explain",
         label: "Explain this"
       }, {
@@ -464,68 +464,68 @@ export const modules = {
         label: "Change this\u2026"
       }];
 
-    function Bj(tt, jt) {
-      return [zj, Kt.n.fromClass(class {
-        constructor(tt) {
-          this.view = tt, this.onDown = tt => {
-            const jt = tt.target instanceof Element && null !== tt.target.closest(".cm-tooltip");
-            0 !== tt.button || jt || this.view.state.field(zj) || this.view.dispatch({
-              effects: Rj.of(!0)
+    function LZ(JJ, ZJ) {
+      return [IZ, nJ.l.fromClass(class {
+        constructor(JJ) {
+          this.view = JJ, this.onDown = JJ => {
+            const ZJ = JJ.target instanceof Element && null !== JJ.target.closest(".cm-tooltip");
+            0 !== JJ.button || ZJ || this.view.state.field(IZ) || this.view.dispatch({
+              effects: jZ.of(!0)
             })
           }, this.onUp = () => {
-            this.view.state.field(zj) && this.view.dispatch({
-              effects: Rj.of(!1)
+            this.view.state.field(IZ) && this.view.dispatch({
+              effects: jZ.of(!1)
             })
-          }, tt.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+          }, JJ.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
         }
         destroy() {
           this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
         }
-      }), Kt.v.compute(["selection", zj], (bt => function(tt, jt, bt) {
-        const dt = tt.selection.main;
-        return dt.empty || tt.field(zj) || tt.sliceDoc(dt.from, dt.to).trim().length < 2 ? null : {
-          pos: dt.from,
+      }), nJ.v.compute(["selection", IZ], (cJ => function(JJ, ZJ, cJ) {
+        const eJ = JJ.selection.main;
+        return eJ.empty || JJ.field(IZ) || JJ.sliceDoc(eJ.from, eJ.to).trim().length < 2 ? null : {
+          pos: eJ.from,
           above: !0,
-          create: tt => {
-            const dt = document.createElement("div");
-            dt.className = "CodeSelectionActions", dt.setAttribute("role", "toolbar"), dt.setAttribute("aria-label", "AI Helper: picked code");
+          create: JJ => {
+            const eJ = document.createElement("div");
+            eJ.className = "CodeSelectionActions", eJ.setAttribute("role", "toolbar"), eJ.setAttribute("aria-label", "AI Helper: picked code");
             for (const {
-                action: qt,
-                label: Kt
+                action: sJ,
+                label: nJ
               }
-              of lj) {
-              if (!bt && "explain" !== qt) continue;
-              const Wt = document.createElement("button");
-              Wt.type = "button", Wt.textContent = Kt, "change" !== qt && (Wt.title = ij.d, Wt.dataset.asksAi = "true"), Wt.addEventListener("mousedown", (tt => {
-                tt.preventDefault()
-              })), Wt.addEventListener("click", (() => {
-                const bt = tt.state.selection.main;
-                if (bt.empty) return;
-                const dt = {
-                  action: qt,
-                  path: jt,
-                  fromLine: tt.state.doc.lineAt(bt.from).number,
-                  toLine: tt.state.doc.lineAt(bt.to > bt.from && tt.state.doc.lineAt(bt.to).from === bt.to ? bt.to - 1 : bt.to).number,
-                  text: tt.state.sliceDoc(bt.from, bt.to)
+              of wZ) {
+              if (!cJ && "explain" !== sJ) continue;
+              const WJ = document.createElement("button");
+              WJ.type = "button", WJ.textContent = nJ, "change" !== sJ && (WJ.title = qZ.b, WJ.dataset.asksAi = "true"), WJ.addEventListener("mousedown", (JJ => {
+                JJ.preventDefault()
+              })), WJ.addEventListener("click", (() => {
+                const cJ = JJ.state.selection.main;
+                if (cJ.empty) return;
+                const eJ = {
+                  action: sJ,
+                  path: ZJ,
+                  fromLine: JJ.state.doc.lineAt(cJ.from).number,
+                  toLine: JJ.state.doc.lineAt(cJ.to > cJ.from && JJ.state.doc.lineAt(cJ.to).from === cJ.to ? cJ.to - 1 : cJ.to).number,
+                  text: JJ.state.sliceDoc(cJ.from, cJ.to)
                 };
-                st.k.kC("WorldCodeAiSelection", dt), tt.dispatch({
+                VJ.j.ph("WorldCodeAiSelection", eJ), JJ.dispatch({
                   selection: {
-                    anchor: bt.to
+                    anchor: cJ.to
                   }
                 })
-              })), dt.appendChild(Wt)
+              })), eJ.appendChild(WJ)
             }
             return {
-              dom: dt
+              dom: eJ
             }
           }
         }
-      }(bt, tt, jt)))]
+      }(cJ, JJ, ZJ)))]
     }
-    var Yj = bt(1317);
-    const Nj = new Set(["(", "{", "[", "<"]),
-      vj = new Set([")", "}", "]", ">"]),
-      Oj = {
+    var AZ = cJ(1317);
+    const bZ = new Set(["(", "{", "[", "<"]),
+      EZ = new Set([")", "}", "]", ">"]),
+      HZ = {
         text: "var(--codeTooltipText, white)",
         parameterName: "var(--codeTooltipParameterName, orange)",
         parameter: "var(--codeTooltipParameter, cyan)",
@@ -533,100 +533,100 @@ export const modules = {
         docs: "var(--codeTooltipDocs, gray)"
       };
 
-    function Sj(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+    function aZ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
 
-      function bt(tt, jt) {
-        let bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const dt = [];
-        for (const qt of tt) {
-          let tt;
-          tt = "punctuation" === qt.kind ? Oj.text : "parameterName" === qt.kind ? Oj.parameterName : jt, dt.push({
-            str: qt.text,
+      function cJ(JJ, ZJ) {
+        let cJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const eJ = [];
+        for (const sJ of JJ) {
+          let JJ;
+          JJ = "punctuation" === sJ.kind ? HZ.text : "parameterName" === sJ.kind ? HZ.parameterName : ZJ, eJ.push({
+            str: sJ.text,
             style: {
-              color: tt,
-              opacity: bt ? .5 : void 0
+              color: JJ,
+              opacity: cJ ? .5 : void 0
             }
           })
         }
-        return dt
+        return eJ
       }
-      const dt = [];
-      if (dt.push(...bt(tt.prefixDisplayParts, Oj.text)), tt.parameters.length > 0) {
-        dt.push("\n");
-        for (let qt = 0; qt < tt.parameters.length; qt++) {
-          const Kt = tt.parameters[qt];
-          dt.push("\t"), dt.push(...bt(Kt.displayParts, Oj.parameter, null !== jt && qt !== jt)), dt.push("\n")
+      const eJ = [];
+      if (eJ.push(...cJ(JJ.prefixDisplayParts, HZ.text)), JJ.parameters.length > 0) {
+        eJ.push("\n");
+        for (let sJ = 0; sJ < JJ.parameters.length; sJ++) {
+          const nJ = JJ.parameters[sJ];
+          eJ.push("\t"), eJ.push(...cJ(nJ.displayParts, HZ.parameter, null !== ZJ && sJ !== ZJ)), eJ.push("\n")
         }
       }
-      return dt.push(...bt(tt.suffixDisplayParts, Oj.suffix)), tt.documentation && (dt.push("\n\n"), dt.push(...bt(tt.documentation, Oj.docs))), dt
+      return eJ.push(...cJ(JJ.suffixDisplayParts, HZ.suffix)), JJ.documentation && (eJ.push("\n\n"), eJ.push(...cJ(JJ.documentation, HZ.docs))), eJ
     }
-    var Mj = function(tt) {
-      return tt[tt.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", tt[tt.DuplicateIdentifier = 2300] = "DuplicateIdentifier", tt
-    }(Mj || {});
-    const Hj = new Set([Mj.DuplicateIdentifier]),
-      cj = new Set([Mj.VariableDefinedElsewhere]),
-      sj = new Set([]),
-      mj = "/index.js";
+    var vZ = function(JJ) {
+      return JJ[JJ.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", JJ[JJ.DuplicateIdentifier = 2300] = "DuplicateIdentifier", JJ
+    }(vZ || {});
+    const zZ = new Set([vZ.DuplicateIdentifier]),
+      QZ = new Set([vZ.VariableDefinedElsewhere]),
+      VZ = new Set([]),
+      GZ = "/index.js";
 
-    function ej(tt) {
-      return "/" + tt
-    }
-
-    function Uj(tt, jt, bt) {
-      tt.getSourceFile(jt) && tt.deleteFile(jt), tt.createFile(jt, bt)
+    function kZ(JJ) {
+      return "/" + JJ
     }
 
-    function Gj(tt) {
-      return !!tt && ((0, lt.t)(tt) || (0, lt.q)(tt))
+    function dZ(JJ, ZJ, cJ) {
+      JJ.getSourceFile(ZJ) && JJ.deleteFile(ZJ), JJ.createFile(ZJ, cJ)
     }
 
-    function xj(tt, jt, bt) {
+    function MZ(JJ) {
+      return !!JJ && ((0, wJ.p)(JJ) || (0, wJ.l)(JJ))
+    }
+
+    function YZ(JJ, ZJ, cJ) {
       return () => {
-        let dt = [...jt.languageService.getSemanticDiagnostics(bt), ...jt.languageService.getSyntacticDiagnostics(bt)];
-        return dt = dt.filter((tt => !(0, Nt.C)(tt.start) && !(0, Nt.C)(tt.length) && !Hj.has(tt.code))), tt || (dt = dt.filter((tt => !cj.has(tt.code)))), dt.map((tt => ({
-          from: tt.start,
-          to: tt.start + tt.length,
-          message: "string" === typeof tt.messageText ? tt.messageText : tt.messageText.messageText,
-          severity: sj.has(tt.code) ? "warning" : "error"
+        let eJ = [...ZJ.languageService.getSemanticDiagnostics(cJ), ...ZJ.languageService.getSyntacticDiagnostics(cJ)];
+        return eJ = eJ.filter((JJ => !(0, bJ.G)(JJ.start) && !(0, bJ.G)(JJ.length) && !zZ.has(JJ.code))), JJ || (eJ = eJ.filter((JJ => !QZ.has(JJ.code)))), eJ.map((JJ => ({
+          from: JJ.start,
+          to: JJ.start + JJ.length,
+          message: "string" === typeof JJ.messageText ? JJ.messageText : JJ.messageText.messageText,
+          severity: VZ.has(JJ.code) ? "warning" : "error"
         })))
       }
     }
 
-    function hj(tt, jt) {
-      return bt => {
-        var dt, qt;
-        const Kt = tt.languageService.getCompletionsAtPosition(jt, bt.pos, {});
-        if (!Kt) return {
-          from: bt.pos,
+    function uZ(JJ, ZJ) {
+      return cJ => {
+        var eJ, sJ;
+        const nJ = JJ.languageService.getCompletionsAtPosition(ZJ, cJ.pos, {});
+        if (!nJ) return {
+          from: cJ.pos,
           options: []
         };
-        let Wt = null !== (dt = null === (qt = Kt.optionalReplacementSpan) || void 0 === qt ? void 0 : qt.start) && void 0 !== dt ? dt : bt.pos;
-        if (!Kt.optionalReplacementSpan) {
-          const tt = bt.state.doc.sliceString(0, bt.pos);
-          for (; Wt > 0 && /[\w$]/.test(tt[Wt - 1]);) Wt--
+        let WJ = null !== (eJ = null === (sJ = nJ.optionalReplacementSpan) || void 0 === sJ ? void 0 : sJ.start) && void 0 !== eJ ? eJ : cJ.pos;
+        if (!nJ.optionalReplacementSpan) {
+          const JJ = cJ.state.doc.sliceString(0, cJ.pos);
+          for (; WJ > 0 && /[\w$]/.test(JJ[WJ - 1]);) WJ--
         }
-        return Kt.entries = Kt.entries.filter((tt => tt.kind !== nt().ScriptElementKind.warning)), {
-          from: Wt,
-          options: Kt.entries.map((dt => {
-            var qt, Kt, Dt, Qt;
-            const Ct = tt.languageService.getCompletionEntryDetails(jt, bt.pos, dt.name, {}, dt.source, {}, dt.data),
-              Jt = null !== (qt = null === (Kt = dt.replacementSpan) || void 0 === Kt ? void 0 : Kt.start) && void 0 !== qt ? qt : Wt,
-              Vt = dt.replacementSpan ? dt.replacementSpan.start + dt.replacementSpan.length : bt.pos,
-              pt = null !== (Dt = dt.insertText) && void 0 !== Dt ? Dt : dt.name;
+        return nJ.entries = nJ.entries.filter((JJ => JJ.kind !== tJ().ScriptElementKind.warning)), {
+          from: WJ,
+          options: nJ.entries.map((eJ => {
+            var sJ, nJ, PJ, xJ;
+            const FJ = JJ.languageService.getCompletionEntryDetails(ZJ, cJ.pos, eJ.name, {}, eJ.source, {}, eJ.data),
+              iJ = null !== (sJ = null === (nJ = eJ.replacementSpan) || void 0 === nJ ? void 0 : nJ.start) && void 0 !== sJ ? sJ : WJ,
+              hJ = eJ.replacementSpan ? eJ.replacementSpan.start + eJ.replacementSpan.length : cJ.pos,
+              SJ = null !== (PJ = eJ.insertText) && void 0 !== PJ ? PJ : eJ.name;
             return {
-              label: dt.name,
-              detail: null === Ct || void 0 === Ct ? void 0 : Ct.displayParts.map((tt => tt.text)).join(""),
-              info: null === Ct || void 0 === Ct || null === (Qt = Ct.documentation) || void 0 === Qt ? void 0 : Qt.map((tt => tt.text)).join(""),
-              apply: tt => {
-                tt.dispatch({
+              label: eJ.name,
+              detail: null === FJ || void 0 === FJ ? void 0 : FJ.displayParts.map((JJ => JJ.text)).join(""),
+              info: null === FJ || void 0 === FJ || null === (xJ = FJ.documentation) || void 0 === xJ ? void 0 : xJ.map((JJ => JJ.text)).join(""),
+              apply: JJ => {
+                JJ.dispatch({
                   changes: {
-                    from: Jt,
-                    to: Vt,
-                    insert: pt
+                    from: iJ,
+                    to: hJ,
+                    insert: SJ
                   },
                   selection: {
-                    anchor: Jt + pt.length
+                    anchor: iJ + SJ.length
                   }
                 })
               }
@@ -636,114 +636,114 @@ export const modules = {
       }
     }
 
-    function Zj(tt) {
-      return jt => {
-        const bt = document.createElement("div");
-        bt.className = "CodeEditorTooltip";
-        let dt = !1;
+    function OZ(JJ) {
+      return ZJ => {
+        const cJ = document.createElement("div");
+        cJ.className = "CodeEditorTooltip";
+        let eJ = !1;
         return queueMicrotask((() => {
-          dt || (Dt.render((0, Yj.jsx)(pt.b, {
-            text: tt
-          }), bt), jt.requestMeasure())
+          eJ || (PJ.render((0, AZ.jsx)(SJ.b, {
+            text: JJ
+          }), cJ), ZJ.requestMeasure())
         })), {
-          dom: bt,
+          dom: cJ,
           destroy() {
-            dt = !0, queueMicrotask((() => {
-              Dt.unmountComponentAtNode(bt)
+            eJ = !0, queueMicrotask((() => {
+              PJ.unmountComponentAtNode(cJ)
             }))
           }
         }
       }
     }
 
-    function Pj(tt, jt, bt) {
-      return dt => {
-        var qt;
-        if (!jt) return [];
-        const Kt = null === (qt = dt.selection.Dn[0]) || void 0 === qt ? void 0 : qt.head;
-        if (void 0 === Kt) return [];
-        const Wt = tt.languageService.getSignatureHelpItems(bt, Kt, {});
-        if (!Wt || !Wt.items.length) return [];
-        const Dt = Wt.applicableSpan.start - Wt.items[0].prefixDisplayParts.map((tt => tt.text)).join("").length,
-          Qt = Wt.applicableSpan.start,
-          Ct = dt.doc.lineAt(Kt),
-          Jt = Ct.from,
-          Vt = Math.min(Ct.to, Kt);
-        let pt, It;
-        return Dt < Jt ? (pt = Jt, It = Vt) : (pt = Dt, It = Qt), [{
-          pos: pt,
-          end: It,
+    function KZ(JJ, ZJ, cJ) {
+      return eJ => {
+        var sJ;
+        if (!ZJ) return [];
+        const nJ = null === (sJ = eJ.selection.Mg[0]) || void 0 === sJ ? void 0 : sJ.head;
+        if (void 0 === nJ) return [];
+        const WJ = JJ.languageService.getSignatureHelpItems(cJ, nJ, {});
+        if (!WJ || !WJ.items.length) return [];
+        const PJ = WJ.applicableSpan.start - WJ.items[0].prefixDisplayParts.map((JJ => JJ.text)).join("").length,
+          xJ = WJ.applicableSpan.start,
+          FJ = eJ.doc.lineAt(nJ),
+          iJ = FJ.from,
+          hJ = Math.min(FJ.to, nJ);
+        let SJ, RJ;
+        return PJ < iJ ? (SJ = iJ, RJ = hJ) : (SJ = PJ, RJ = xJ), [{
+          pos: SJ,
+          end: RJ,
           above: !1,
-          create: Zj(Sj(Wt.items[0], Wt.argumentIndex))
+          create: OZ(aZ(WJ.items[0], WJ.argumentIndex))
         }]
       }
     }
 
-    function uj(tt, jt) {
-      return (bt, dt, qt) => {
-        const Kt = tt.languageService.getQuickInfoAtPosition(jt, dt);
-        if (!Kt) return [];
-        const Wt = Kt.textSpan.start,
-          Dt = Kt.textSpan.start + Kt.textSpan.length;
-        if (dt < Wt || dt >= Dt) return [];
-        if (Kt.kind === nt().ScriptElementKind.memberFunctionElement || Kt.kind === nt().ScriptElementKind.variableElement && "declare" === Kt.kindModifiers) {
-          const tt = Kt.displayParts.findIndex((tt => "space" === tt.kind)); - 1 !== tt && (Kt.displayParts = Kt.displayParts.slice(tt));
-          const jt = {
+    function lZ(JJ, ZJ) {
+      return (cJ, eJ, sJ) => {
+        const nJ = JJ.languageService.getQuickInfoAtPosition(ZJ, eJ);
+        if (!nJ) return [];
+        const WJ = nJ.textSpan.start,
+          PJ = nJ.textSpan.start + nJ.textSpan.length;
+        if (eJ < WJ || eJ >= PJ) return [];
+        if (nJ.kind === tJ().ScriptElementKind.memberFunctionElement || nJ.kind === tJ().ScriptElementKind.variableElement && "declare" === nJ.kindModifiers) {
+          const JJ = nJ.displayParts.findIndex((JJ => "space" === JJ.kind)); - 1 !== JJ && (nJ.displayParts = nJ.displayParts.slice(JJ));
+          const ZJ = {
               prefixDisplayParts: [],
               parameters: [],
               suffixDisplayParts: [],
               documentation: []
             },
-            bt = Kt.displayParts.findIndex((tt => "punctuation" === tt.kind && "(" === tt.text)); - 1 !== bt && (jt.prefixDisplayParts = Kt.displayParts.slice(0, bt + 1), Kt.displayParts = Kt.displayParts.slice(bt + 1));
-          const dt = Kt.displayParts.findLastIndex((tt => "punctuation" === tt.kind && ")" === tt.text)); - 1 !== dt && (jt.suffixDisplayParts = Kt.displayParts.slice(dt), Kt.displayParts = Kt.displayParts.slice(0, dt));
-          let qt = 0,
-            Qt = [];
-          for (const Wt of Kt.displayParts)
-            if (Nj.has(Wt.text) ? qt++ : vj.has(Wt.text) && qt--, "lineBreak" !== Wt.kind) {
-              if ("space" === Wt.kind) {
-                if (0 === Qt.length) continue;
-                Qt.push({
+            cJ = nJ.displayParts.findIndex((JJ => "punctuation" === JJ.kind && "(" === JJ.text)); - 1 !== cJ && (ZJ.prefixDisplayParts = nJ.displayParts.slice(0, cJ + 1), nJ.displayParts = nJ.displayParts.slice(cJ + 1));
+          const eJ = nJ.displayParts.findLastIndex((JJ => "punctuation" === JJ.kind && ")" === JJ.text)); - 1 !== eJ && (ZJ.suffixDisplayParts = nJ.displayParts.slice(eJ), nJ.displayParts = nJ.displayParts.slice(0, eJ));
+          let sJ = 0,
+            xJ = [];
+          for (const WJ of nJ.displayParts)
+            if (bZ.has(WJ.text) ? sJ++ : EZ.has(WJ.text) && sJ--, "lineBreak" !== WJ.kind) {
+              if ("space" === WJ.kind) {
+                if (0 === xJ.length) continue;
+                xJ.push({
                   kind: "space",
                   text: " "
                 })
-              } else Qt.push(Wt);
-              0 === qt && "," === Wt.text && (jt.parameters.push({
-                displayParts: Qt
-              }), Qt = [])
-            } return Qt.length > 0 && jt.parameters.push({
-            displayParts: Qt
-          }), jt.documentation = Kt.documentation, [{
-            pos: Wt,
-            end: Dt,
+              } else xJ.push(WJ);
+              0 === sJ && "," === WJ.text && (ZJ.parameters.push({
+                displayParts: xJ
+              }), xJ = [])
+            } return xJ.length > 0 && ZJ.parameters.push({
+            displayParts: xJ
+          }), ZJ.documentation = nJ.documentation, [{
+            pos: WJ,
+            end: PJ,
             above: !0,
-            create: Zj(Sj(jt))
+            create: OZ(aZ(ZJ))
           }]
         }
-        const Qt = [];
-        for (const tt of Kt.displayParts) Qt.push({
-          str: tt.text,
+        const xJ = [];
+        for (const JJ of nJ.displayParts) xJ.push({
+          str: JJ.text,
           style: {
-            color: Oj.text
+            color: HZ.text
           }
         });
-        if (Kt.documentation) {
-          Qt.push("\n\n");
-          for (const tt of Kt.documentation) Qt.push({
-            str: tt.text,
+        if (nJ.documentation) {
+          xJ.push("\n\n");
+          for (const JJ of nJ.documentation) xJ.push({
+            str: JJ.text,
             style: {
-              color: Oj.docs
+              color: HZ.docs
             }
           })
         }
         return [{
-          pos: Wt,
-          end: Dt,
+          pos: WJ,
+          end: PJ,
           above: !0,
-          create: Zj(Qt)
+          create: OZ(xJ)
         }]
       }
     }
-    const gj = {
+    const NZ = {
       indentSize: 4,
       tabSize: 4,
       newLineCharacter: "\n",
@@ -762,209 +762,209 @@ export const modules = {
       insertSpaceAfterTypeAssertion: !1,
       placeOpenBraceOnNewLineForFunctions: !1,
       placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: nt().SemicolonPreference.Insert
+      semicolons: tJ().SemicolonPreference.Insert
     };
-    const Xj = Kt.h.define(),
-      Ej = {
+    const yZ = nJ.j.define(),
+      DZ = {
         lineNumbers: !0,
         tabSize: 4
       };
 
-    function Fj(tt) {
+    function BZ(JJ) {
       let {
-        isLobbyCode: jt,
-        code: bt,
-        onChange: Dt,
-        canEditCode: pt,
-        setTemporaryMessage: Tt,
-        close: Nt,
-        showTooltips: Et,
-        lightMode: Ft,
-        collabState: Lt,
-        onRemoteDocChange: kt,
-        files: ft,
-        activePath: wt,
-        pluginName: tj,
-        pluginFile: jj,
-        pluginSource: dj,
-        setActiveDocReplacer: qj,
-        showAiHints: Wj,
-        canAiChangeCode: Dj = pt
-      } = tt;
-      const [aj, Qj] = (0, Wt.useState)(null), Cj = null === Lt || void 0 === Lt ? void 0 : Lt.version, Jj = null === Lt || void 0 === Lt ? void 0 : Lt.clientID, Vj = (0, Wt.useRef)({
-        isLobbyCode: jt,
-        files: ft,
-        code: bt,
-        activePath: wt
-      }), pj = (0, Wt.useRef)(kt);
-      pj.current = kt;
-      const Ij = (0, Wt.useRef)(null),
-        Tj = (0, Wt.useRef)(Lt);
-      Tj.current = Lt;
-      const nj = (0, Wt.useRef)(null),
-        ij = (0, Wt.useRef)(null),
-        Rj = (0, Wt.useRef)(null),
-        zj = (0, Wt.useRef)(Nt);
-      zj.current = Nt;
-      const lj = (0, Wt.useRef)(bt);
-      lj.current = bt;
-      const Nj = (0, Wt.useRef)(dj);
-      Nj.current = dj;
-      const vj = function(tt, jt, bt, dt) {
-        return bt ? `/plugin-preview/${bt}/${null!==dt&&void 0!==dt?dt:"index.ts"}` : tt ? ej(null !== jt && void 0 !== jt ? jt : zt.f) : mj
-      }(jt, wt, tj, jj);
-      (0, Wt.useEffect)((() => {
+        isLobbyCode: ZJ,
+        code: cJ,
+        onChange: PJ,
+        canEditCode: SJ,
+        setTemporaryMessage: CJ,
+        close: bJ,
+        showTooltips: DJ,
+        lightMode: BJ,
+        collabState: mJ,
+        onRemoteDocChange: fJ,
+        files: XJ,
+        activePath: UJ,
+        pluginName: oJ,
+        pluginFile: JZ,
+        pluginSource: cZ,
+        setActiveDocReplacer: eZ,
+        showAiHints: nZ,
+        canAiChangeCode: WZ = SJ
+      } = JJ;
+      const [PZ, xZ] = (0, WJ.useState)(null), FZ = null === mJ || void 0 === mJ ? void 0 : mJ.version, iZ = null === mJ || void 0 === mJ ? void 0 : mJ.clientID, hZ = (0, WJ.useRef)({
+        isLobbyCode: ZJ,
+        files: XJ,
+        code: cJ,
+        activePath: UJ
+      }), SZ = (0, WJ.useRef)(fJ);
+      SZ.current = fJ;
+      const RZ = (0, WJ.useRef)(null),
+        CZ = (0, WJ.useRef)(mJ);
+      CZ.current = mJ;
+      const tZ = (0, WJ.useRef)(null),
+        qZ = (0, WJ.useRef)(null),
+        jZ = (0, WJ.useRef)(null),
+        IZ = (0, WJ.useRef)(bJ);
+      IZ.current = bJ;
+      const wZ = (0, WJ.useRef)(cJ);
+      wZ.current = cJ;
+      const bZ = (0, WJ.useRef)(cZ);
+      bZ.current = cZ;
+      const EZ = function(JJ, ZJ, cJ, eJ) {
+        return cJ ? `/plugin-preview/${cJ}/${null!==eJ&&void 0!==eJ?eJ:"index.ts"}` : JJ ? kZ(null !== ZJ && void 0 !== ZJ ? ZJ : IJ.h) : GZ
+      }(ZJ, UJ, oJ, JZ);
+      (0, WJ.useEffect)((() => {
         !async function() {
           const {
-            isLobbyCode: tt,
-            files: jt,
-            code: bt,
-            activePath: dt
-          } = Vj.current, qt = {
+            isLobbyCode: JJ,
+            files: ZJ,
+            code: cJ,
+            activePath: eJ
+          } = hZ.current, sJ = {
             allowJs: !0,
             checkJs: !1,
             noLib: !0,
             strict: !1,
-            module: nt().ModuleKind.ESNext,
-            moduleResolution: nt().ModuleResolutionKind.Bundler,
-            target: nt().ScriptTarget.ES2015,
+            module: tJ().ModuleKind.ESNext,
+            moduleResolution: tJ().ModuleResolutionKind.Bundler,
+            target: tJ().ScriptTarget.ES2015,
             paths: {
               "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(Rt.c).map((tt => [tt.specifier, [tt.typesVfsPath]])))
+              ...Object.fromEntries(Object.values(jJ.h).map((JJ => [JJ.specifier, [JJ.typesVfsPath]])))
             }
-          }, Kt = new Map, Wt = [];
-          if (tt) {
-            const tt = null !== jt && void 0 !== jt ? jt : {
-              [zt.f]: bt || "\n"
+          }, nJ = new Map, WJ = [];
+          if (JJ) {
+            const JJ = null !== ZJ && void 0 !== ZJ ? ZJ : {
+              [IJ.h]: cJ || "\n"
             };
-            for (const [jt, bt] of Object.entries(tt)) {
-              const tt = ej(jt);
-              Kt.set(tt, bt || "\n"), Wt.push(tt)
+            for (const [ZJ, cJ] of Object.entries(JJ)) {
+              const JJ = kZ(ZJ);
+              nJ.set(JJ, cJ || "\n"), WJ.push(JJ)
             }
-            const qt = ej(null !== dt && void 0 !== dt ? dt : zt.f);
-            Kt.has(qt) ? Kt.set(qt, bt || "\n") : (Kt.set(qt, bt || "\n"), Wt.push(qt)), Kt.set("/node_modules/@bloxd/index.d.ts", Jt.default), Wt.push("/node_modules/@bloxd/index.d.ts");
-            for (const jt of Object.values(Rt.c)) {
-              Kt.set(jt.typesVfsPath, jt.types), Wt.push(jt.typesVfsPath);
-              for (const [tt, bt] of Object.entries(jt.files)) {
-                const dt = `/plugin-preview/${jt.name}/${tt}`;
-                Kt.set(dt, bt || "\n"), Wt.push(dt)
+            const sJ = kZ(null !== eJ && void 0 !== eJ ? eJ : IJ.h);
+            nJ.has(sJ) ? nJ.set(sJ, cJ || "\n") : (nJ.set(sJ, cJ || "\n"), WJ.push(sJ)), nJ.set("/node_modules/@bloxd/index.d.ts", iJ.default), WJ.push("/node_modules/@bloxd/index.d.ts");
+            for (const ZJ of Object.values(jJ.h)) {
+              nJ.set(ZJ.typesVfsPath, ZJ.types), WJ.push(ZJ.typesVfsPath);
+              for (const [JJ, cJ] of Object.entries(ZJ.files)) {
+                const eJ = `/plugin-preview/${ZJ.name}/${JJ}`;
+                nJ.set(eJ, cJ || "\n"), WJ.push(eJ)
               }
             }
-          } else Kt.set(mj, bt || "\n"), Wt.push(mj);
-          Kt.set("/globals.d.ts", tt ? Ct.c : Qt.e), Kt.set("/lib.d.ts", Vt.c), Wt.push("/globals.d.ts", "/lib.d.ts");
-          const Dt = It.b(Kt),
-            pt = It.e(Dt, Wt, nt(), qt);
-          Qj({
-            nJ: pt,
-            fsMap: Kt
+          } else nJ.set(GZ, cJ || "\n"), WJ.push(GZ);
+          nJ.set("/globals.d.ts", JJ ? FJ.d : xJ.e), nJ.set("/lib.d.ts", hJ.c), WJ.push("/globals.d.ts", "/lib.d.ts");
+          const PJ = RJ.d(nJ),
+            SJ = RJ.g(PJ, WJ, tJ(), sJ);
+          xZ({
+            uh: SJ,
+            fsMap: nJ
           })
         }()
-      }), []), (0, Wt.useEffect)((() => {
-        var tt, dt;
-        if (!aj || !jt) return;
+      }), []), (0, WJ.useEffect)((() => {
+        var JJ, eJ;
+        if (!PZ || !ZJ) return;
         const {
-          nJ: qt,
-          fsMap: Kt
-        } = aj;
-        if (function(tt, jt, bt) {
-            const dt = new Set;
-            for (const [qt, Kt] of Object.entries(bt)) {
-              const bt = ej(qt);
-              dt.add(bt);
-              const Wt = Kt || "\n";
-              jt.get(bt) !== Wt && (jt.set(bt, Wt), Uj(tt, bt, Wt))
+          uh: sJ,
+          fsMap: nJ
+        } = PZ;
+        if (function(JJ, ZJ, cJ) {
+            const eJ = new Set;
+            for (const [sJ, nJ] of Object.entries(cJ)) {
+              const cJ = kZ(sJ);
+              eJ.add(cJ);
+              const WJ = nJ || "\n";
+              ZJ.get(cJ) !== WJ && (ZJ.set(cJ, WJ), dZ(JJ, cJ, WJ))
             }
-            for (const qt of [...jt.keys()]) "/globals.d.ts" === qt || "/lib.d.ts" === qt || qt.startsWith("/node_modules/") || qt.startsWith("/plugin-preview/") || dt.has(qt) || (jt.delete(qt), tt.getSourceFile(qt) && tt.deleteFile(qt))
-          }(qt, Kt, null !== ft && void 0 !== ft ? ft : {
-            [zt.f]: bt || "\n"
-          }), tj) return void Uj(qt, vj, dj || "\n");
-        const Wt = null !== (tt = null === (dt = Ij.current) || void 0 === dt ? void 0 : dt.state.doc.toString()) && void 0 !== tt ? tt : bt;
-        Uj(qt, vj, Wt || "\n")
-      }), [ft, wt, aj, tj, dj, vj, bt, jt]), (0, Wt.useEffect)((() => {
-        if (!aj) return;
+            for (const sJ of [...ZJ.keys()]) "/globals.d.ts" === sJ || "/lib.d.ts" === sJ || sJ.startsWith("/node_modules/") || sJ.startsWith("/plugin-preview/") || eJ.has(sJ) || (ZJ.delete(sJ), JJ.getSourceFile(sJ) && JJ.deleteFile(sJ))
+          }(sJ, nJ, null !== XJ && void 0 !== XJ ? XJ : {
+            [IJ.h]: cJ || "\n"
+          }), oJ) return void dZ(sJ, EZ, cZ || "\n");
+        const WJ = null !== (JJ = null === (eJ = RZ.current) || void 0 === eJ ? void 0 : eJ.state.doc.toString()) && void 0 !== JJ ? JJ : cJ;
+        dZ(sJ, EZ, WJ || "\n")
+      }), [XJ, UJ, PZ, oJ, cZ, EZ, cJ, ZJ]), (0, WJ.useEffect)((() => {
+        if (!PZ) return;
         const {
-          nJ: tt
-        } = aj;
-        Uj(tt, vj, (tj ? dj : bt) || "\n")
-      }), [bt, tj, dj, vj, aj]), (0, Wt.useEffect)((() => () => {
-        ij.current && (ij.current(), ij.current = null)
-      }), []), (0, Wt.useEffect)((() => (qj(((tt, jt) => {
-        if (tj) return !1;
-        const bt = Ij.current,
-          dt = Tj.current,
-          qt = dt ? (0, lt.A)(dt.docKey) : null;
-        if (!bt || !dt || nj.current !== dt.clientID || tt !== qt) return !1;
-        const Kt = bt.state.doc.toString();
-        return Kt !== jt && bt.dispatch({
+          uh: JJ
+        } = PZ;
+        dZ(JJ, EZ, (oJ ? cZ : cJ) || "\n")
+      }), [cJ, oJ, cZ, EZ, PZ]), (0, WJ.useEffect)((() => () => {
+        qZ.current && (qZ.current(), qZ.current = null)
+      }), []), (0, WJ.useEffect)((() => (eZ(((JJ, ZJ) => {
+        if (oJ) return !1;
+        const cJ = RZ.current,
+          eJ = CZ.current,
+          sJ = eJ ? (0, wJ.v)(eJ.docKey) : null;
+        if (!cJ || !eJ || tZ.current !== eJ.clientID || JJ !== sJ) return !1;
+        const nJ = cJ.state.doc.toString();
+        return nJ !== ZJ && cJ.dispatch({
           changes: {
             from: 0,
-            to: Kt.length,
-            insert: jt
+            to: nJ.length,
+            insert: ZJ
           }
         }), !0
       })), () => {
-        Ij.current = null, nj.current = null, qj(null)
-      })), [qj, tj]);
-      const Oj = jt ? tj ? null : null !== wt && void 0 !== wt ? wt : zt.f : rj.e,
-        Sj = bj(Ij, Oj);
-      Kj(Ij, Tt), (0, Yt.g)("FormatCode", (() => {
-        if (!aj || !Ij.current || tj) return;
+        RZ.current = null, tZ.current = null, eZ(null)
+      })), [eZ, oJ]);
+      const HZ = ZJ ? oJ ? null : null !== UJ && void 0 !== UJ ? UJ : IJ.h : pZ.d,
+        aZ = ZZ(RZ, HZ);
+      sZ(RZ, CJ), (0, AJ.f)("FormatCode", (() => {
+        if (!PZ || !RZ.current || oJ) return;
         const {
-          nJ: tt,
-          fsMap: bt
-        } = aj, dt = tt.getSourceFile(vj).getFullText();
-        let qt = 0;
-        if (jt && ft)
-          for (const [jt, Dt] of Object.entries(ft)) jt !== (null !== wt && void 0 !== wt ? wt : zt.f) && (qt += Dt.length);
-        const Kt = function(tt, jt, bt, dt, qt) {
-          const Kt = tt.languageService.getFormattingEditsForDocument(dt, gj);
-          if (!Kt.length) return vt.b.error("Code is already formatted.");
-          Kt.sort(((tt, jt) => jt.span.start - tt.span.start));
-          let Wt = tt.getSourceFile(dt).getFullText();
-          for (const Dt of Kt) Wt = Wt.slice(0, Dt.span.start) + Dt.da + Wt.slice(Dt.span.start + Dt.span.length);
-          return Wt !== (bt ? (0, Bt.p)(Wt, qt) : (0, Bt.m)(Wt)) ? vt.b.error("Formatting the code will go beyond the character limit.") : vt.b.value(Wt)
-        }(tt, 0, jt, vj, qt);
-        if (Kt.isError()) return void Tt({
-          message: Kt.asError().message,
+          uh: JJ,
+          fsMap: cJ
+        } = PZ, eJ = JJ.getSourceFile(EZ).getFullText();
+        let sJ = 0;
+        if (ZJ && XJ)
+          for (const [ZJ, PJ] of Object.entries(XJ)) ZJ !== (null !== UJ && void 0 !== UJ ? UJ : IJ.h) && (sJ += PJ.length);
+        const nJ = function(JJ, ZJ, cJ, eJ, sJ) {
+          const nJ = JJ.languageService.getFormattingEditsForDocument(eJ, NZ);
+          if (!nJ.length) return EJ.b.error("Code is already formatted.");
+          nJ.sort(((JJ, ZJ) => ZJ.span.start - JJ.span.start));
+          let WJ = JJ.getSourceFile(eJ).getFullText();
+          for (const PJ of nJ) WJ = WJ.slice(0, PJ.span.start) + PJ.Ix + WJ.slice(PJ.span.start + PJ.span.length);
+          return WJ !== (cJ ? (0, LJ.j)(WJ, sJ) : (0, LJ.i)(WJ)) ? EJ.b.error("Formatting the code will go beyond the character limit.") : EJ.b.value(WJ)
+        }(JJ, 0, ZJ, EZ, sJ);
+        if (nJ.isError()) return void CJ({
+          message: nJ.asError().message,
           type: "warning"
         });
-        const Wt = Kt.getValue();
-        Wt && (Ij.current.dispatch({
+        const WJ = nJ.getValue();
+        WJ && (RZ.current.dispatch({
           changes: {
             from: 0,
-            to: dt.length,
-            insert: Wt
+            to: eJ.length,
+            insert: WJ
           },
           selection: {
-            anchor: Wt.length
+            anchor: WJ.length
           }
-        }), Uj(tt, vj, Wt), Dt(Wt))
+        }), dZ(JJ, EZ, WJ), PJ(WJ))
       }));
-      const Mj = (0, Wt.useMemo)((() => {
-        if (!aj) return [];
+      const vZ = (0, WJ.useMemo)((() => {
+        if (!PZ) return [];
         const {
-          nJ: tt,
-          fsMap: bt
-        } = aj;
-        ! function(tt, jt, bt, dt) {
-          if (tt.getSourceFile(bt)) return;
-          const qt = dt || "\n";
-          jt.set(bt, qt), tt.createFile(bt, qt)
-        }(tt, bt, vj, (tj ? Nj.current : lj.current) || "\n");
-        const Wt = jt && Gj(tj ? null !== jj && void 0 !== jj ? jj : "index.ts" : wt),
-          Dt = [(0, qt.c)({
+          uh: JJ,
+          fsMap: cJ
+        } = PZ;
+        ! function(JJ, ZJ, cJ, eJ) {
+          if (JJ.getSourceFile(cJ)) return;
+          const sJ = eJ || "\n";
+          ZJ.set(cJ, sJ), JJ.createFile(cJ, sJ)
+        }(JJ, cJ, EZ, (oJ ? bZ.current : wZ.current) || "\n");
+        const WJ = ZJ && MZ(oJ ? null !== JZ && void 0 !== JZ ? JZ : "index.ts" : UJ),
+          PJ = [(0, sJ.c)({
             jsx: !1,
-            typescript: Wt
-          }), Kt.d.highest(Kt.c.domEventHandlers({
-            keydown: tt => "Escape" === tt.key ? (zj.current(), tt.stopPropagation(), !0) : (tt.stopPropagation(), !1)
-          })), (0, dt.b)({
-            override: [hj(tt, vj)]
-          }), Mt.m.fromClass(class {
-            constructor(tt) {
-              this.view = tt, this.timeout = null, this.scheduleParse()
+            typescript: WJ
+          }), nJ.i.highest(nJ.e.domEventHandlers({
+            keydown: JJ => "Escape" === JJ.key ? (IZ.current(), JJ.stopPropagation(), !0) : (JJ.stopPropagation(), !1)
+          })), (0, eJ.b)({
+            override: [uZ(JJ, EZ)]
+          }), vJ.k.fromClass(class {
+            constructor(JJ) {
+              this.view = JJ, this.timeout = null, this.scheduleParse()
             }
-            update(tt) {
-              (tt.docChanged || tt.viewportChanged) && this.scheduleParse()
+            update(JJ) {
+              (JJ.docChanged || JJ.viewportChanged) && this.scheduleParse()
             }
             destroy() {
               null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
@@ -972,215 +972,215 @@ export const modules = {
             scheduleParse() {
               null === this.timeout && (this.timeout = setTimeout((() => {
                 this.timeout = null;
-                const tt = this.view.viewport.to;
-                (0, xt.gb)(this.view.state, tt) || (0, xt.I)(this.view, tt, ht) || this.scheduleParse()
-              }), Zt))
+                const JJ = this.view.viewport.to;
+                (0, YJ.mb)(this.view.state, JJ) || (0, YJ.N)(this.view, JJ, uJ) || this.scheduleParse()
+              }), OJ))
             }
-          }), ...At, Kt.c.lineWrapping, Kt.k.define({
-            create: Pj(tt, Et, vj),
-            update(jt, bt) {
-              const dt = bt.effects.some((tt => tt.is(Xj)));
-              return bt.docChanged || bt.selection || dt ? (Uj(tt, vj, bt.state.doc.toString() || " "), Pj(tt, Et, vj)(bt.state)) : jt
+          }), ...TJ, nJ.e.lineWrapping, nJ.k.define({
+            create: KZ(JJ, DJ, EZ),
+            update(ZJ, cJ) {
+              const eJ = cJ.effects.some((JJ => JJ.is(yZ)));
+              return cJ.docChanged || cJ.selection || eJ ? (dZ(JJ, EZ, cJ.state.doc.toString() || " "), KZ(JJ, DJ, EZ)(cJ.state)) : ZJ
             },
-            provide: tt => Kt.v.computeN([tt], (jt => jt.field(tt)))
-          }), (0, Kt.s)(uj(tt, vj)), (0, rt.h)(xj(jt, tt, vj)), Kt.n.fromClass(class {
-            constructor(tt) {
-              this.view = tt, this.searchPanel = null
+            provide: JJ => nJ.v.computeN([JJ], (ZJ => ZJ.field(JJ)))
+          }), (0, nJ.r)(lZ(JJ, EZ)), (0, pJ.i)(YZ(ZJ, JJ, EZ)), nJ.l.fromClass(class {
+            constructor(JJ) {
+              this.view = JJ, this.searchPanel = null
             }
-            update(tt) {
-              const jt = tt.view.dom.querySelector(".cm-search");
-              if (jt !== this.searchPanel) {
-                if (this.searchPanel = jt, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (tt => {
-                  "Escape" === tt.key && (0, ot.e)(this.view), tt.stopPropagation()
+            update(JJ) {
+              const ZJ = JJ.view.dom.querySelector(".cm-search");
+              if (ZJ !== this.searchPanel) {
+                if (this.searchPanel = ZJ, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (JJ => {
+                  "Escape" === JJ.key && (0, gJ.e)(this.view), JJ.stopPropagation()
                 }))
               }
             }
           })];
-        Wj && !tj && Dt.push(Bj(jt ? null !== wt && void 0 !== wt ? wt : zt.f : rj.e, Dj));
-        const Qt = Tj.current;
-        if (Qt && !tj) {
-          Dt.push(... function(tt, jt, bt, dt, qt) {
-            let Kt = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const Wt = (0, lt.A)(bt),
-              Dt = Mt.m.fromClass(class {
-                constructor(tt) {
-                  this.view = tt, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = st.k.subscribe("codeCollab", (tt => {
-                    tt.docKey === Wt && tt.type === lt.h.Updates && (tt.updates ? this.applyUpdates(tt.updates) : this.pull())
+        nZ && !oJ && PJ.push(LZ(ZJ ? null !== UJ && void 0 !== UJ ? UJ : IJ.h : pZ.d, WZ));
+        const xJ = CZ.current;
+        if (xJ && !oJ) {
+          PJ.push(... function(JJ, ZJ, cJ, eJ, sJ) {
+            let nJ = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const WJ = (0, wJ.v)(cJ),
+              PJ = vJ.k.fromClass(class {
+                constructor(JJ) {
+                  this.view = JJ, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = VJ.j.subscribe("codeCollab", (JJ => {
+                    JJ.docKey === WJ && JJ.type === wJ.d.Updates && (JJ.updates ? this.applyUpdates(JJ.updates) : this.pull())
                   })), this.pull()
                 }
-                applyUpdates(tt) {
-                  const jt = JSON.parse(tt).map((tt => ({
-                    clientID: tt.clientID,
-                    changes: St.ChangeSet.fromJSON(tt.changes)
+                applyUpdates(JJ) {
+                  const ZJ = JSON.parse(JJ).map((JJ => ({
+                    clientID: JJ.clientID,
+                    changes: aJ.ChangeSet.fromJSON(JJ.changes)
                   })));
-                  jt.length > 0 && (this.view.dispatch((0, Ot.j)(this.view.state, jt)), qt && qt(this.view.state.doc.toString())), this.clearPushState(), this.push()
+                  ZJ.length > 0 && (this.view.dispatch((0, HJ.l)(this.view.state, ZJ)), sJ && sJ(this.view.state.doc.toString())), this.clearPushState(), this.push()
                 }
                 clearPushState() {
                   this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
                 }
-                update(tt) {
-                  Kt && (tt.docChanged && this.push(), this.sendCursor())
+                update(JJ) {
+                  nJ && (JJ.docChanged && this.push(), this.sendCursor())
                 }
                 push() {
-                  const tt = (0, Ot.l)(this.view.state);
-                  if (this.pushing || !tt.length) return;
-                  const jt = Date.now() - this.lastPushTime;
-                  if (jt < Gt) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                  const JJ = (0, HJ.o)(this.view.state);
+                  if (this.pushing || !JJ.length) return;
+                  const ZJ = Date.now() - this.lastPushTime;
+                  if (ZJ < MJ) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
                     this.pushDelayTimeout = null, this.push()
-                  }), Gt - jt)));
+                  }), MJ - ZJ)));
                   this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
                     this.clearPushState(), this.push()
-                  }), et);
-                  const bt = (0, Ot.g)(this.view.state),
-                    qt = tt.map((tt => ({
-                      clientID: tt.clientID,
-                      changes: tt.changes.toJSON()
+                  }), kJ);
+                  const cJ = (0, HJ.h)(this.view.state),
+                    sJ = JJ.map((JJ => ({
+                      clientID: JJ.clientID,
+                      changes: JJ.changes.toJSON()
                     }))),
-                    Kt = JSON.stringify(qt);
-                  Kt.length <= lt.l ? Ht.gameBridge.send("sendCodeCollab", {
-                    sb: lt.d.Push,
-                    mb: Wt,
-                    eb: bt,
-                    xb: Kt
-                  }) : (0, mt.postJsonWithMetricsCookiesAndJsonResponse)(`${dt.gsUrl}/code/collab-push`, ct.p["collab-push"].toBuffer({
-                    gameNameWithVariation: dt.gameNameWithVariation,
-                    lobbyName: dt.lobbyName,
-                    docKey: Wt,
-                    version: bt,
-                    updates: Kt
+                    nJ = JSON.stringify(sJ);
+                  nJ.length <= wJ.f ? zJ.gameBridge.send("sendCodeCollab", {
+                    vc: wJ.c.Push,
+                    zc: WJ,
+                    Qc: cJ,
+                    kc: nJ
+                  }) : (0, GJ.postJsonWithMetricsCookiesAndJsonResponse)(`${eJ.gsUrl}/code/collab-push`, QJ.r["collab-push"].toBuffer({
+                    gameNameWithVariation: eJ.gameNameWithVariation,
+                    lobbyName: eJ.lobbyName,
+                    docKey: WJ,
+                    version: cJ,
+                    updates: nJ
                   }), {
                     retries: 0
-                  }).catch((tt => {
-                    console.error("[CodeCollab] HTTP push failed", tt)
+                  }).catch((JJ => {
+                    console.error("[CodeCollab] HTTP push failed", JJ)
                   }))
                 }
                 pull() {
                   if (this.destroyed) return;
                   if (this.pulling) return void(this.pullPending = !0);
                   this.pulling = !0, this.pullPending = !1;
-                  const tt = (0, Ot.g)(this.view.state);
-                  (0, mt.postJsonWithMetricsCookiesAndJsonResponse)(`${dt.gsUrl}/code/collab-pull`, ct.p["collab-pull"].toBuffer({
-                    gameNameWithVariation: dt.gameNameWithVariation,
-                    lobbyName: dt.lobbyName,
-                    docKey: Wt,
-                    fromVersion: tt
+                  const JJ = (0, HJ.h)(this.view.state);
+                  (0, GJ.postJsonWithMetricsCookiesAndJsonResponse)(`${eJ.gsUrl}/code/collab-pull`, QJ.r["collab-pull"].toBuffer({
+                    gameNameWithVariation: eJ.gameNameWithVariation,
+                    lobbyName: eJ.lobbyName,
+                    docKey: WJ,
+                    fromVersion: JJ
                   }), {
                     retries: 1
-                  }).then((tt => {
-                    this.destroyed || (tt.fullDoc ? st.k.kC("codeCollabRejoin", {
-                      docKey: Wt,
-                      doc: tt.fullDoc,
-                      version: tt.version
-                    }) : this.applyUpdates(tt.updates))
-                  })).catch((tt => {
-                    console.error("[CodeCollab] Pull failed", tt)
+                  }).then((JJ => {
+                    this.destroyed || (JJ.fullDoc ? VJ.j.ph("codeCollabRejoin", {
+                      docKey: WJ,
+                      doc: JJ.fullDoc,
+                      version: JJ.version
+                    }) : this.applyUpdates(JJ.updates))
+                  })).catch((JJ => {
+                    console.error("[CodeCollab] Pull failed", JJ)
                   })).finally((() => {
                     this.pulling = !1, this.pullPending && this.pull()
                   }))
                 }
                 sendCursor() {
-                  const tt = Date.now();
-                  if (tt - this.lastCursorSent < Ut) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                  const JJ = Date.now();
+                  if (JJ - this.lastCursorSent < dJ) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
                     this.cursorTimeout = null, this.sendCursor()
-                  }), Ut)));
-                  this.lastCursorSent = tt;
-                  const jt = this.view.state.selection.main;
-                  Ht.gameBridge.send("sendCodeCollab", {
-                    sb: lt.d.Cursor,
-                    mb: Wt,
-                    ub: jt.anchor,
-                    gb: jt.head
+                  }), dJ)));
+                  this.lastCursorSent = JJ;
+                  const ZJ = this.view.state.selection.main;
+                  zJ.gameBridge.send("sendCodeCollab", {
+                    vc: wJ.c.Cursor,
+                    zc: WJ,
+                    uc: ZJ.anchor,
+                    Oc: ZJ.head
                   })
                 }
                 destroy() {
-                  this.destroyed = !0, st.k.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                  this.destroyed = !0, VJ.j.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
                 }
               });
-            return [(0, Ot.d)({
-              startVersion: tt,
-              clientID: jt
-            }), Dt]
-          }(Cj, Jj, Qt.docKey, Qt.httpConfig, (tt => {
-            var jt;
-            null === (jt = pj.current) || void 0 === jt || jt.call(pj, tt)
-          }), pt));
-          const tt = function(tt, jt) {
-            const bt = (0, lt.A)(tt);
+            return [(0, HJ.e)({
+              startVersion: JJ,
+              clientID: ZJ
+            }), PJ]
+          }(FZ, iZ, xJ.docKey, xJ.httpConfig, (JJ => {
+            var ZJ;
+            null === (ZJ = SZ.current) || void 0 === ZJ || ZJ.call(SZ, JJ)
+          }), SJ));
+          const JJ = function(JJ, ZJ) {
+            const cJ = (0, wJ.v)(JJ);
             return {
-              extensions: [yt],
-              connect(tt) {
-                if (jt) {
-                  const bt = jt.map((tt => ut.of({
-                    playerId: tt.playerId,
-                    playerName: tt.playerName,
-                    colour: tt.colour,
-                    anchor: tt.anchor,
-                    head: tt.head,
+              extensions: [rJ],
+              connect(JJ) {
+                if (ZJ) {
+                  const cJ = ZJ.map((JJ => lJ.of({
+                    playerId: JJ.playerId,
+                    playerName: JJ.playerName,
+                    colour: JJ.colour,
+                    anchor: JJ.anchor,
+                    head: JJ.head,
                     lastMoved: Date.now()
                   })));
-                  bt.length > 0 && tt.dispatch({
-                    effects: bt
+                  cJ.length > 0 && JJ.dispatch({
+                    effects: cJ
                   })
                 }
-                const dt = st.k.subscribe("codeCollab", (jt => {
-                    if (jt.docKey === bt)
-                      if (jt.type === lt.h.RemoteCursor) tt.dispatch({
-                        effects: ut.of({
-                          playerId: jt.playerId,
-                          playerName: jt.playerName,
-                          colour: jt.colour,
-                          anchor: jt.anchor,
-                          head: jt.head,
+                const eJ = VJ.j.subscribe("codeCollab", (ZJ => {
+                    if (ZJ.docKey === cJ)
+                      if (ZJ.type === wJ.d.RemoteCursor) JJ.dispatch({
+                        effects: lJ.of({
+                          playerId: ZJ.playerId,
+                          playerName: ZJ.playerName,
+                          colour: ZJ.colour,
+                          anchor: ZJ.anchor,
+                          head: ZJ.head,
                           lastMoved: Date.now()
                         })
                       });
-                      else if (jt.type === lt.h.Presence) {
-                      const bt = JSON.parse(jt.peers),
-                        dt = new Set(bt.map((tt => tt.playerId))),
-                        qt = tt.state.field(yt),
-                        Kt = [];
-                      for (const [tt] of qt.cursors) dt.has(tt) || Kt.push(gt.of(tt));
-                      Kt.length > 0 && tt.dispatch({
-                        effects: Kt
+                      else if (ZJ.type === wJ.d.Presence) {
+                      const cJ = JSON.parse(ZJ.peers),
+                        eJ = new Set(cJ.map((JJ => JJ.playerId))),
+                        sJ = JJ.state.field(rJ),
+                        nJ = [];
+                      for (const [JJ] of sJ.cursors) eJ.has(JJ) || nJ.push(NJ.of(JJ));
+                      nJ.length > 0 && JJ.dispatch({
+                        effects: nJ
                       })
                     }
                   })),
-                  qt = setInterval((() => {
-                    tt.dom.isConnected ? tt.dispatch({
-                      effects: Xt.of(Date.now())
-                    }) : clearInterval(qt)
-                  }), Pt);
+                  sJ = setInterval((() => {
+                    JJ.dom.isConnected ? JJ.dispatch({
+                      effects: yJ.of(Date.now())
+                    }) : clearInterval(sJ)
+                  }), KJ);
                 return () => {
-                  st.k.unsubscribe(dt), clearInterval(qt)
+                  VJ.j.unsubscribe(eJ), clearInterval(sJ)
                 }
               }
             }
-          }(Qt.docKey, Qt.existingCursors);
-          Dt.push(...tt.extensions), Rj.current = tt.connect
-        } else Rj.current = null;
-        return Dt
-      }), [jt, aj, Et, Cj, Jj, vj, wt, tj, jj, pt, Wj, Dj]);
-      if (!aj || !Lt && !tj) return (0, Yj.jsx)("div", {
+          }(xJ.docKey, xJ.existingCursors);
+          PJ.push(...JJ.extensions), jZ.current = JJ.connect
+        } else jZ.current = null;
+        return PJ
+      }), [ZJ, PZ, DJ, FZ, iZ, EZ, UJ, oJ, JZ, SJ, nZ, WZ]);
+      if (!PZ || !mJ && !oJ) return (0, AZ.jsx)("div", {
         className: "CodeEditorContent",
-        children: (0, Yj.jsx)(it.b, {})
+        children: (0, AZ.jsx)(qJ.d, {})
       });
-      const Hj = tj ? `plugin-${tj}-${null!==jj&&void 0!==jj?jj:"index.ts"}` : Lt ? `collab-${Lt.clientID}` : `local-${jt}`;
-      return (0, Yj.jsx)(Kt.o, {
-        value: tj ? null !== dj && void 0 !== dj ? dj : "" : bt,
-        onChange: Dt,
-        extensions: Mj,
+      const zZ = oJ ? `plugin-${oJ}-${null!==JZ&&void 0!==JZ?JZ:"index.ts"}` : mJ ? `collab-${mJ.clientID}` : `local-${ZJ}`;
+      return (0, AZ.jsx)(nJ.p, {
+        value: oJ ? null !== cZ && void 0 !== cZ ? cZ : "" : cJ,
+        onChange: PJ,
+        extensions: vZ,
         className: "CodeEditorContent",
-        theme: Ft ? oj : "dark",
-        editable: pt && !tj,
-        basicSetup: Ej,
-        onCreateEditor: tt => {
-          var jt;
-          Ij.current = tt, nj.current = null !== (jt = null === Lt || void 0 === Lt ? void 0 : Lt.clientID) && void 0 !== jt ? jt : null, Sj(tt), ij.current && ij.current(), Rj.current && (ij.current = Rj.current(tt))
+        theme: BJ ? gZ : "dark",
+        editable: SJ && !oJ,
+        basicSetup: DZ,
+        onCreateEditor: JJ => {
+          var ZJ;
+          RZ.current = JJ, tZ.current = null !== (ZJ = null === mJ || void 0 === mJ ? void 0 : mJ.clientID) && void 0 !== ZJ ? ZJ : null, aZ(JJ), qZ.current && qZ.current(), jZ.current && (qZ.current = jZ.current(JJ))
         }
-      }, Hj)
+      }, zZ)
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

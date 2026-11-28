@@ -1,507 +1,507 @@
 export const id = 184;
 export const ids = [184];
 export const modules = {
-  9989: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Dt,
-      f: () => Ct,
-      h: () => Vt,
-      j: () => Jt,
-      l: () => Qt,
-      n: () => It
+  10124: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => PJ,
+      h: () => FJ,
+      i: () => hJ,
+      k: () => iJ,
+      l: () => xJ,
+      n: () => RJ
     });
-    var dt = bt(19),
-      qt = bt(2141),
-      Kt = bt(1511),
-      Wt = bt(1490);
-    const Dt = tt => {
-        var jt, bt;
-        return (0, Wt.i)() && null !== (jt = null === (bt = (0, Kt.g)()) || void 0 === bt ? void 0 : bt.getGlyphForNoaAction(tt)) && void 0 !== jt ? jt : null
+    var eJ = cJ(18),
+      sJ = cJ(2178),
+      nJ = cJ(1489),
+      WJ = cJ(1471);
+    const PJ = JJ => {
+        var ZJ, cJ;
+        return (0, WJ.h)() && null !== (ZJ = null === (cJ = (0, nJ.e)()) || void 0 === cJ ? void 0 : cJ.getGlyphForNoaAction(JJ)) && void 0 !== ZJ ? ZJ : null
       },
-      Qt = "controllerGlyph:",
-      Ct = tt => {
-        var jt, bt;
-        return null !== (jt = null === (bt = (0, Kt.g)()) || void 0 === bt ? void 0 : bt.getPadGlyphIconName(tt)) && void 0 !== jt ? jt : `${Qt}xbox/${tt}`
+      xJ = "controllerGlyph:",
+      FJ = JJ => {
+        var ZJ, cJ;
+        return null !== (ZJ = null === (cJ = (0, nJ.e)()) || void 0 === cJ ? void 0 : cJ.getPadGlyphIconName(JJ)) && void 0 !== ZJ ? ZJ : `${xJ}xbox/${JJ}`
       },
-      Jt = tt => tt.startsWith(Qt),
-      Vt = tt => {
-        var jt, bt;
-        return Jt(tt) && null !== (jt = null === (bt = (0, Kt.g)()) || void 0 === bt ? void 0 : bt.getPadGlyphIconUrl(tt)) && void 0 !== jt ? jt : null
+      iJ = JJ => JJ.startsWith(xJ),
+      hJ = JJ => {
+        var ZJ, cJ;
+        return iJ(JJ) && null !== (ZJ = null === (cJ = (0, nJ.e)()) || void 0 === cJ ? void 0 : cJ.getPadGlyphIconUrl(JJ)) && void 0 !== ZJ ? ZJ : null
       },
-      pt = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", Wt.d, qt.d, qt.b],
-      It = tt => {
-        const jt = pt.map((jt => dt.k.subscribe(jt, tt)));
+      SJ = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", WJ.d, sJ.f, sJ.d],
+      RJ = JJ => {
+        const ZJ = SJ.map((ZJ => eJ.j.subscribe(ZJ, JJ)));
         return () => {
-          for (const tt of jt) dt.k.unsubscribe(tt)
+          for (const JJ of ZJ) eJ.j.unsubscribe(JJ)
         }
       }
   },
-  43012: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      openCharacterPreview: () => Rj
+  43166: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      openCharacterPreview: () => jZ
     });
-    var dt = bt(39614),
-      qt = bt(2381),
-      Kt = bt(628),
-      Wt = bt(38614),
-      Dt = bt(3108),
-      Qt = bt(38603),
-      Ct = bt(41641),
-      Jt = bt(41896),
-      Vt = bt(42918),
-      pt = bt(38543),
-      It = bt(42063),
-      Tt = bt(38660),
-      nt = bt(42075),
-      ot = bt(42979),
-      rt = bt(38535),
-      it = bt(42951),
-      Rt = bt(42942),
-      zt = bt(38736),
-      lt = bt(40238),
-      Bt = bt(40611),
-      Yt = bt(40645),
-      Nt = bt(40639),
-      vt = bt(40614),
-      Ot = bt(4381),
-      St = bt(38998);
-    const Mt = [0, 1, 0];
-    class Ht {
-      constructor(tt) {
-        this.node = tt, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const jt of tt.getChildTransformNodes()) this.nodesByName.set(jt.name, jt), this.rests.set(jt.name, (0, St.j)(jt))
+    var eJ = cJ(39591),
+      sJ = cJ(2396),
+      nJ = cJ(631),
+      WJ = cJ(38655),
+      PJ = cJ(3200),
+      xJ = cJ(38643),
+      FJ = cJ(41786),
+      iJ = cJ(42033),
+      hJ = cJ(43053),
+      SJ = cJ(38576),
+      RJ = cJ(42198),
+      CJ = cJ(38699),
+      tJ = cJ(42221),
+      gJ = cJ(43109),
+      pJ = cJ(38570),
+      qJ = cJ(43081),
+      jJ = cJ(43073),
+      IJ = cJ(38763),
+      wJ = cJ(40319),
+      LJ = cJ(40730),
+      AJ = cJ(40777),
+      bJ = cJ(40772),
+      EJ = cJ(40738),
+      HJ = cJ(4468),
+      aJ = cJ(39035);
+    const vJ = [0, 1, 0];
+    class zJ {
+      constructor(JJ) {
+        this.node = JJ, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
+        for (const ZJ of JJ.getChildTransformNodes()) this.nodesByName.set(ZJ.name, ZJ), this.rests.set(ZJ.name, (0, aJ.f)(ZJ))
       }
-      play(tt, jt) {
-        const bt = this.clip(tt);
-        bt && (bt.pose.pose(jt), (0, St.q)(bt.pose, bt.nodes))
+      play(JJ, ZJ) {
+        const cJ = this.clip(JJ);
+        cJ && (cJ.pose.pose(ZJ), (0, aJ.j)(cJ.pose, cJ.nodes))
       }
-      clip(tt) {
-        let jt = this.clips.get(tt);
-        if (void 0 === jt) {
-          const bt = (0, St.l)(tt, (tt => {
-            var jt;
-            return null !== (jt = this.rests.get(tt)) && void 0 !== jt ? jt : null
+      clip(JJ) {
+        let ZJ = this.clips.get(JJ);
+        if (void 0 === ZJ) {
+          const cJ = (0, aJ.h)(JJ, (JJ => {
+            var ZJ;
+            return null !== (ZJ = this.rests.get(JJ)) && void 0 !== ZJ ? ZJ : null
           }));
-          jt = bt && {
-            pose: bt,
-            nodes: bt.boneNames.map((tt => this.nodesByName.get(tt)))
-          }, this.clips.set(tt, jt)
+          ZJ = cJ && {
+            pose: cJ,
+            nodes: cJ.boneNames.map((JJ => this.nodesByName.get(JJ)))
+          }, this.clips.set(JJ, ZJ)
         }
-        return jt
+        return ZJ
       }
     }
 
-    function ct(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new pt.sI(tt[0] * jt, tt[1] * jt, tt[2] * jt)
+    function QJ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      return new SJ.Jt(JJ[0] * ZJ, JJ[1] * ZJ, JJ[2] * ZJ)
     }
-    class st {
-      constructor(tt, jt) {
-        this.xT = tt, this.scale = jt, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
+    class VJ {
+      constructor(JJ, ZJ) {
+        this.hg = JJ, this.scale = ZJ, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
       }
-      async setPet(tt) {
-        var jt;
-        this.petName = tt, null === (jt = this.shownPet) || void 0 === jt || jt.node.TY(!1), this.shownPet = null;
-        const bt = (0, Bt.h)(tt);
-        if (!bt) return;
-        let dt;
+      async setPet(JJ) {
+        var ZJ;
+        this.petName = JJ, null === (ZJ = this.shownPet) || void 0 === ZJ || ZJ.node.Xw(!1), this.shownPet = null;
+        const cJ = (0, LJ.i)(JJ);
+        if (!cJ) return;
+        let eJ;
         try {
-          dt = await this.petNode(bt.model)
+          eJ = await this.petNode(cJ.model)
         } catch {
           return
         }
-        this.petName === tt && (dt.node.TY(!0), this.shownPet = dt)
+        this.petName === JJ && (eJ.node.Xw(!0), this.shownPet = eJ)
       }
-      setAura(tt) {
-        const jt = (0, Bt.g)(tt);
-        return tt === this.auraName && jt === this.auraTuning || (this.auraName = tt, this.auraTuning = jt, this.auraDrawn = this.showAura(tt, jt)), this.auraDrawn
+      setAura(JJ) {
+        const ZJ = (0, LJ.f)(JJ);
+        return JJ === this.auraName && ZJ === this.auraTuning || (this.auraName = JJ, this.auraTuning = ZJ, this.auraDrawn = this.showAura(JJ, ZJ)), this.auraDrawn
       }
-      async showAura(tt, jt) {
-        var bt, dt, qt;
-        const Kt = ++this.auraSeq;
-        if (null === (bt = this.aura) || void 0 === bt || bt.dispose(!1), this.aura = null, !jt) return;
-        const Wt = await (0, lt.f)().catch((jt => (console.error(`Couldn't load the preview's particles for ${tt}:`, jt), null)));
-        if (!Wt || Kt !== this.auraSeq) return;
+      async showAura(JJ, ZJ) {
+        var cJ, eJ, sJ;
+        const nJ = ++this.auraSeq;
+        if (null === (cJ = this.aura) || void 0 === cJ || cJ.dispose(!1), this.aura = null, !ZJ) return;
+        const WJ = await (0, wJ.d)().catch((ZJ => (console.error(`Couldn't load the preview's particles for ${JJ}:`, ZJ), null)));
+        if (!WJ || nJ !== this.auraSeq) return;
         const {
-          scale: Dt
+          scale: PJ
         } = this, {
-          opts: Qt,
-          half: Ct
-        } = (0, Nt.e)(jt), Jt = Wt(this.xT, `aura|${tt}`, Qt.EJ), Vt = this.particleTexture(jt.particles.texture);
-        Jt.texture = Vt, (0, vt.c)(Jt, {
-          ...Qt,
-          minSize: Qt.minSize * Dt,
-          maxSize: Qt.maxSize * Dt,
-          minEmitPower: Qt.minEmitPower * Dt,
-          maxEmitPower: Qt.maxEmitPower * Dt,
-          gravity: Qt.gravity && [Qt.gravity[0] * Dt, Qt.gravity[1] * Dt, Qt.gravity[2] * Dt]
-        }), Jt.emitRate = Qt.emitRate, Jt.createBoxEmitter(ct(null !== (dt = Qt.dir1) && void 0 !== dt ? dt : Mt), ct(null !== (qt = Qt.dir2) && void 0 !== qt ? qt : Mt), ct(Ct, -Dt), ct(Ct, Dt));
-        const [It, Tt, nt] = jt.offset;
-        Jt.emitter = new pt.sI(It * Dt, (Tt - 1) * Dt, nt * Dt), Jt.start(), this.aura = Jt;
-        const ot = Vt.mirror;
-        ot.isReady() || ot.loadingError || await new Promise((jt => {
-          ot.onLoadObservable.addOnce((() => {
-            jt()
-          })), ot.getInternalTexture().onErrorObservable.addOnce((bt => {
+          opts: xJ,
+          half: FJ
+        } = (0, bJ.c)(ZJ), iJ = WJ(this.hg, `aura|${JJ}`, xJ.tS), hJ = this.particleTexture(ZJ.particles.texture);
+        iJ.texture = hJ, (0, EJ.b)(iJ, {
+          ...xJ,
+          minSize: xJ.minSize * PJ,
+          maxSize: xJ.maxSize * PJ,
+          minEmitPower: xJ.minEmitPower * PJ,
+          maxEmitPower: xJ.maxEmitPower * PJ,
+          gravity: xJ.gravity && [xJ.gravity[0] * PJ, xJ.gravity[1] * PJ, xJ.gravity[2] * PJ]
+        }), iJ.emitRate = xJ.emitRate, iJ.createBoxEmitter(QJ(null !== (eJ = xJ.dir1) && void 0 !== eJ ? eJ : vJ), QJ(null !== (sJ = xJ.dir2) && void 0 !== sJ ? sJ : vJ), QJ(FJ, -PJ), QJ(FJ, PJ));
+        const [RJ, CJ, tJ] = ZJ.offset;
+        iJ.emitter = new SJ.Jt(RJ * PJ, (CJ - 1) * PJ, tJ * PJ), iJ.start(), this.aura = iJ;
+        const gJ = hJ.mirror;
+        gJ.isReady() || gJ.loadingError || await new Promise((ZJ => {
+          gJ.onLoadObservable.addOnce((() => {
+            ZJ()
+          })), gJ.getInternalTexture().onErrorObservable.addOnce((cJ => {
             let {
-              message: dt
-            } = bt;
-            console.error(`Preview aura ${tt}'s texture failed to load: ${dt}`), jt()
+              message: eJ
+            } = cJ;
+            console.error(`Preview aura ${JJ}'s texture failed to load: ${eJ}`), ZJ()
           }))
         }))
       }
-      writePose(tt) {
-        var jt;
+      writePose(JJ) {
+        var ZJ;
         if (!this.shownPet) return;
-        const bt = (0, Bt.h)(this.petName),
+        const cJ = (0, LJ.i)(this.petName),
           {
-            scale: dt
+            scale: eJ
           } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, bt);
-        const [qt, Kt, Wt] = bt.followOffset, {
-          node: Dt
+        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, cJ);
+        const [sJ, nJ, WJ] = cJ.followOffset, {
+          node: PJ
         } = this.shownPet;
-        Dt.position.set(qt * dt, (Kt + (0, Yt.d)(bt, tt) - 1) * dt, Wt * dt), Dt.rotation.y = bt.yawOffset, Dt.iJ.Ett(bt.scale * dt), null !== (jt = bt.clips) && void 0 !== jt && jt.fly && this.shownPet.play(bt.clips.fly, tt)
+        PJ.position.set(sJ * eJ, (nJ + (0, AJ.e)(cJ, JJ) - 1) * eJ, WJ * eJ), PJ.rotation.y = cJ.yawOffset, PJ.Nh.eJJ(cJ.scale * eJ), null !== (ZJ = cJ.clips) && void 0 !== ZJ && ZJ.fly && this.shownPet.play(cJ.clips.fly, JJ)
       }
       isolatePet() {
         this.petIsolated = !0
       }
-      writeIsolatedPose(tt, jt) {
-        var bt, dt, qt;
+      writeIsolatedPose(JJ, ZJ) {
+        var cJ, eJ, sJ;
         const {
-          node: Kt
-        } = tt;
-        Kt.position.Ett(0), Kt.rotation.y = jt.yawOffset, Kt.iJ.Ett(1);
-        const Wt = null !== (bt = null === (dt = jt.clips) || void 0 === dt ? void 0 : dt.perch) && void 0 !== bt ? bt : null === (qt = jt.clips) || void 0 === qt ? void 0 : qt.fly;
-        Wt && tt.play(Wt, 0);
+          node: nJ
+        } = JJ;
+        nJ.position.eJJ(0), nJ.rotation.y = ZJ.yawOffset, nJ.Nh.eJJ(1);
+        const WJ = null !== (cJ = null === (eJ = ZJ.clips) || void 0 === eJ ? void 0 : eJ.perch) && void 0 !== cJ ? cJ : null === (sJ = ZJ.clips) || void 0 === sJ ? void 0 : sJ.fly;
+        WJ && JJ.play(WJ, 0);
         const {
-          min: Dt,
-          max: Qt
-        } = Kt.getHierarchyBoundingVectors(!0), Ct = 2 * this.scale / (Qt.y - Dt.y);
-        Kt.iJ.Ett(Ct), Kt.position.set(-(Dt.x + Qt.x) / 2 * Ct, -(Dt.y + Qt.y) / 2 * Ct, -(Dt.z + Qt.z) / 2 * Ct)
+          min: PJ,
+          max: xJ
+        } = nJ.getHierarchyBoundingVectors(!0), FJ = 2 * this.scale / (xJ.y - PJ.y);
+        nJ.Nh.eJJ(FJ), nJ.position.set(-(PJ.x + xJ.x) / 2 * FJ, -(PJ.y + xJ.y) / 2 * FJ, -(PJ.z + xJ.z) / 2 * FJ)
       }
-      petNode(tt) {
-        let jt = this.petNodes.get(tt);
-        return jt || (jt = (0, it.e)(this.xT, tt, void 0, {
+      petNode(JJ) {
+        let ZJ = this.petNodes.get(JJ);
+        return ZJ || (ZJ = (0, qJ.e)(this.hg, JJ, void 0, {
           keepTransforms: !0,
           backFaceCulling: !0
-        }).then((jt => {
-          const bt = new Rt.c(`pet|${tt}`, this.xT);
-          bt.TY(!1);
-          for (const tt of jt.rootNodes) tt.parent = bt, (0, it.g)(tt, !0);
-          return new Ht(bt)
-        }), (jt => {
-          throw this.petNodes.delete(tt), console.error(`Failed to load preview pet ${tt}:`, jt), jt
-        })), this.petNodes.set(tt, jt)), jt
+        }).then((ZJ => {
+          const cJ = new jJ.c(`pet|${JJ}`, this.hg);
+          cJ.Xw(!1);
+          for (const JJ of ZJ.rootNodes) JJ.parent = cJ, (0, qJ.h)(JJ, !0);
+          return new zJ(cJ)
+        }), (ZJ => {
+          throw this.petNodes.delete(JJ), console.error(`Failed to load preview pet ${JJ}:`, ZJ), ZJ
+        })), this.petNodes.set(JJ, ZJ)), ZJ
       }
-      particleTexture(tt) {
-        let jt = this.particleTextures.get(tt);
-        return jt || (jt = (0, zt.o)(this.xT, (0, Ot.f)(tt)), this.particleTextures.set(tt, jt)), jt
+      particleTexture(JJ) {
+        let ZJ = this.particleTextures.get(JJ);
+        return ZJ || (ZJ = (0, IJ.s)(this.hg, (0, HJ.h)(JJ)), this.particleTextures.set(JJ, ZJ)), ZJ
       }
     }
-    var mt = bt(42224),
-      et = bt(42237),
-      Ut = bt(42256);
+    var GJ = cJ(42366),
+      kJ = cJ(42377),
+      dJ = cJ(42397);
 
-    function Gt(tt) {
-      const jt = [],
-        bt = [],
-        dt = [],
-        qt = [],
-        Kt = void 0 !== tt.width ? tt.width : void 0 !== tt.size ? tt.size : 1,
-        Wt = void 0 !== tt.height ? tt.height : void 0 !== tt.size ? tt.size : 1,
-        Dt = 0 === tt.sideOrientation ? 0 : tt.sideOrientation || et.d.DEFAULTSIDE,
-        Qt = Kt / 2,
-        Ct = Wt / 2;
-      bt.push(-Qt, -Ct, 0), dt.push(0, 0, -1), qt.push(0, Ut.c ? 1 : 0), bt.push(Qt, -Ct, 0), dt.push(0, 0, -1), qt.push(1, Ut.c ? 1 : 0), bt.push(Qt, Ct, 0), dt.push(0, 0, -1), qt.push(1, Ut.c ? 0 : 1), bt.push(-Qt, Ct, 0), dt.push(0, 0, -1), qt.push(0, Ut.c ? 0 : 1), jt.push(0), jt.push(1), jt.push(2), jt.push(0), jt.push(2), jt.push(3), et.d._ComputeSides(Dt, bt, jt, dt, qt, tt.frontUVs, tt.backUVs);
-      const Jt = new et.d;
-      return Jt.indices = jt, Jt.positions = bt, Jt.normals = dt, Jt.uvs = qt, Jt
+    function MJ(JJ) {
+      const ZJ = [],
+        cJ = [],
+        eJ = [],
+        sJ = [],
+        nJ = void 0 !== JJ.width ? JJ.width : void 0 !== JJ.size ? JJ.size : 1,
+        WJ = void 0 !== JJ.height ? JJ.height : void 0 !== JJ.size ? JJ.size : 1,
+        PJ = 0 === JJ.sideOrientation ? 0 : JJ.sideOrientation || kJ.b.DEFAULTSIDE,
+        xJ = nJ / 2,
+        FJ = WJ / 2;
+      cJ.push(-xJ, -FJ, 0), eJ.push(0, 0, -1), sJ.push(0, dJ.e ? 1 : 0), cJ.push(xJ, -FJ, 0), eJ.push(0, 0, -1), sJ.push(1, dJ.e ? 1 : 0), cJ.push(xJ, FJ, 0), eJ.push(0, 0, -1), sJ.push(1, dJ.e ? 0 : 1), cJ.push(-xJ, FJ, 0), eJ.push(0, 0, -1), sJ.push(0, dJ.e ? 0 : 1), ZJ.push(0), ZJ.push(1), ZJ.push(2), ZJ.push(0), ZJ.push(2), ZJ.push(3), kJ.b._ComputeSides(PJ, cJ, ZJ, eJ, sJ, JJ.frontUVs, JJ.backUVs);
+      const iJ = new kJ.b;
+      return iJ.indices = ZJ, iJ.positions = cJ, iJ.normals = eJ, iJ.uvs = sJ, iJ
     }
 
-    function xt(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const dt = new mt.d(tt, bt);
-      jt.sideOrientation = mt.d._GetDefaultSideOrientation(jt.sideOrientation), dt._originalBuilderSideOrientation = jt.sideOrientation;
-      return Gt(jt).applyToMesh(dt, jt.updatable), jt.sourcePlane && (dt.translate(jt.sourcePlane.normal, -jt.sourcePlane.d), dt.setDirection(jt.sourcePlane.normal.scale(-1))), dt
+    function YJ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const eJ = new GJ.b(JJ, cJ);
+      ZJ.sideOrientation = GJ.b._GetDefaultSideOrientation(ZJ.sideOrientation), eJ._originalBuilderSideOrientation = ZJ.sideOrientation;
+      return MJ(ZJ).applyToMesh(eJ, ZJ.updatable), ZJ.sourcePlane && (eJ.translate(ZJ.sourcePlane.normal, -ZJ.sourcePlane.d), eJ.setDirection(ZJ.sourcePlane.normal.scale(-1))), eJ
     }
-    let ht = !1;
-    ht || (ht = !0, et.d.CreatePlane = Gt, mt.d.CreatePlane = (tt, jt, bt, dt, qt) => xt(tt, {
-      size: jt,
-      width: jt,
-      height: jt,
-      sideOrientation: qt,
-      updatable: dt
-    }, bt));
-    var Zt = bt(43010),
-      Pt = bt(42999),
-      ut = bt(37613),
-      gt = bt(37631),
-      Xt = bt(37697),
-      Et = bt(40355),
-      Ft = bt(40373),
-      yt = bt(40358);
-    class Lt {
-      constructor(tt, jt) {
-        this.scale = jt, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new Zt.d("previewNametag", this.canvas, tt, !1, ot.b.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0;
-        const bt = new nt.StandardMaterial("previewNametag", tt);
-        bt.diffuseTexture = this.texture, bt.useAlphaFromDiffuseTexture = !0, bt.emissiveColor = Tt.Color3.White(), bt.disableLighting = !0, this.plane = xt("previewNametag", {
+    let uJ = !1;
+    uJ || (uJ = !0, kJ.b.CreatePlane = MJ, GJ.b.CreatePlane = (JJ, ZJ, cJ, eJ, sJ) => YJ(JJ, {
+      size: ZJ,
+      width: ZJ,
+      height: ZJ,
+      sideOrientation: sJ,
+      updatable: eJ
+    }, cJ));
+    var OJ = cJ(43158),
+      KJ = cJ(43146),
+      lJ = cJ(37665),
+      NJ = cJ(37679),
+      yJ = cJ(37758),
+      DJ = cJ(40449),
+      BJ = cJ(40462),
+      rJ = cJ(40454);
+    class mJ {
+      constructor(JJ, ZJ) {
+        this.scale = ZJ, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new OJ.d("previewNametag", this.canvas, JJ, !1, gJ.d.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0;
+        const cJ = new tJ.StandardMaterial("previewNametag", JJ);
+        cJ.diffuseTexture = this.texture, cJ.useAlphaFromDiffuseTexture = !0, cJ.emissiveColor = CJ.Color3.White(), cJ.disableLighting = !0, this.plane = YJ("previewNametag", {
           size: 1
-        }, tt), this.plane.material = bt, this.plane.billboardMode = Pt.c.BILLBOARDMODE_ALL, this.plane.renderingGroupId = yt.d, this.plane.ZT = !1, this.plane.TY(!1)
+        }, JJ), this.plane.material = cJ, this.plane.billboardMode = KJ.e.BILLBOARDMODE_ALL, this.plane.renderingGroupId = rJ.c, this.plane.Rg = !1, this.plane.Xw(!1)
       }
-      set(tt) {
-        var jt;
-        if (tt !== this.shown) {
-          if (this.shown = tt, null === (jt = this.stopRedrawing) || void 0 === jt || jt.call(this), this.stopRedrawing = null, null === tt || void 0 === tt || !tt.name) return this.heightPx = 0, void this.plane.TY(!1);
-          Xt.m.untilLoadedFor(tt.name).then((() => {
-            this.shown === tt && (this.draw(tt), this.stopRedrawing = (0, Xt.k)((() => {
-              this.draw(tt)
+      set(JJ) {
+        var ZJ;
+        if (JJ !== this.shown) {
+          if (this.shown = JJ, null === (ZJ = this.stopRedrawing) || void 0 === ZJ || ZJ.call(this), this.stopRedrawing = null, null === JJ || void 0 === JJ || !JJ.name) return this.heightPx = 0, void this.plane.Xw(!1);
+          yJ.i.untilLoadedFor(JJ.name).then((() => {
+            this.shown === JJ && (this.draw(JJ), this.stopRedrawing = (0, yJ.f)((() => {
+              this.draw(JJ)
             })))
           }))
         }
       }
-      update(tt) {
+      update(JJ) {
         if (0 === this.heightPx) return;
-        const jt = -this.scale,
-          bt = Ft.d * this.scale + jt,
-          dt = tt.position,
-          qt = Math.hypot(dt.x, dt.y - bt, dt.z) / this.scale,
-          Kt = 2 * qt * Math.tan(tt.fov / 2) * tt.HI().getAspectRatio(tt),
-          Wt = Math.min((0, Ft.g)(qt), .9 * Kt / (Et.f.TEXT_PLANE_RATIO * this.widthPx)),
-          Dt = Wt * Et.f.TEXT_PLANE_RATIO * this.heightPx;
-        this.plane.position.set(0, jt + (Ft.d + .5 * Dt - .05) * this.scale, 0);
-        const Qt = Wt * Et.f.TEXT_PLANE_RATIO * this.scale;
-        this.plane.iJ.set(Qt * this.widthPx, Qt * this.heightPx, 1)
+        const ZJ = -this.scale,
+          cJ = BJ.b * this.scale + ZJ,
+          eJ = JJ.position,
+          sJ = Math.hypot(eJ.x, eJ.y - cJ, eJ.z) / this.scale,
+          nJ = 2 * sJ * Math.tan(JJ.fov / 2) * JJ.TC().getAspectRatio(JJ),
+          WJ = Math.min((0, BJ.d)(sJ), .9 * nJ / (DJ.d.TEXT_PLANE_RATIO * this.widthPx)),
+          PJ = WJ * DJ.d.TEXT_PLANE_RATIO * this.heightPx;
+        this.plane.position.set(0, ZJ + (BJ.b + .5 * PJ - .05) * this.scale, 0);
+        const xJ = WJ * DJ.d.TEXT_PLANE_RATIO * this.scale;
+        this.plane.Nh.set(xJ * this.widthPx, xJ * this.heightPx, 1)
       }
-      draw(tt) {
-        const jt = (0, ut.d)(this.canvas),
-          bt = (0, gt.e)({
-            name: tt.name,
-            ranks: tt.ranks,
-            colour: tt.nameColour,
+      draw(JJ) {
+        const ZJ = (0, lJ.b)(this.canvas),
+          cJ = (0, NJ.c)({
+            name: JJ.name,
+            ranks: JJ.ranks,
+            colour: JJ.nameColour,
             mesh: !0
-          }, jt, Xt.t);
-        if (null === bt) return this.heightPx = 0, void this.plane.TY(!1);
-        this.texture.scaleTo(Math.ceil(2 * bt.width), Math.ceil(2 * bt.height)), jt.scale(2, 2), bt.draw(jt), this.texture.update(), this.widthPx = bt.width, this.heightPx = bt.height, this.plane.TY(!0)
+          }, ZJ, yJ.n);
+        if (null === cJ) return this.heightPx = 0, void this.plane.Xw(!1);
+        this.texture.scaleTo(Math.ceil(2 * cJ.width), Math.ceil(2 * cJ.height)), ZJ.scale(2, 2), cJ.draw(ZJ), this.texture.update(), this.widthPx = cJ.width, this.heightPx = cJ.height, this.plane.Xw(!0)
       }
     }
-    var kt = bt(38625),
-      ft = (bt(42960), bt(42303), bt(42963), bt(35510)),
-      wt = bt(37602),
-      At = bt(43016);
-    let tj, jj, bj, dj, qj, Kj, Wj, Dj, aj, Qj, Cj, Jj;
-    const Vj = document.createElement("canvas");
-    async function pj() {
-      await new Promise((tt => {
+    var fJ = cJ(38668),
+      XJ = (cJ(43084), cJ(42458), cJ(43089), cJ(35516)),
+      UJ = cJ(37647),
+      TJ = cJ(43174);
+    let oJ, JZ, ZZ, cZ, eZ, sZ, nZ, WZ, PZ, xZ, FZ, iZ;
+    const hZ = document.createElement("canvas");
+    async function SZ() {
+      await new Promise((JJ => {
         setTimeout((() => {
-          tt()
+          JJ()
         }), 100)
       }))
     }
-    Vj.classList.add("CharCustomisationPreviewCanvas");
-    const Ij = {};
+    hZ.classList.add("CharCustomisationPreviewCanvas");
+    const RZ = {};
 
-    function Tj(tt, jt) {
-      if (!dj) return;
-      const Wt = (0, qt.g)();
-      if (Wt.jU(!1), dt.b.Player.meshApi.updatePlayerCosmetic(Wt.xG, Wj, tt, jt, !0), "cape" === tt)
-        if (jt === Kt.f) qj.TY(!1);
+    function CZ(JJ, ZJ) {
+      if (!cZ) return;
+      const WJ = (0, sJ.e)();
+      if (WJ.oV(!1), eJ.b.Player.meshApi.updatePlayerCosmetic(WJ.Yk, nZ, JJ, ZJ, !0), "cape" === JJ)
+        if (ZJ === nJ.f) eZ.Xw(!1);
         else {
-          qj.TY(!0);
-          qj.material.diffuseTexture = new ot.b(bt(40305)(`./cape_${jt}.png`), qj.Hx(), {
+          eZ.Xw(!0);
+          eZ.material.diffuseTexture = new gJ.d(cJ(40393)(`./cape_${ZJ}.png`), eZ.rM(), {
             invertY: !1,
-            samplingMode: ot.b.NEAREST_NEAREST_MIPLINEAR
+            samplingMode: gJ.d.NEAREST_NEAREST_MIPLINEAR
           })
         }
-      "pet" === tt ? Ij.pet = Qj.setPet(jt) : "aura" === tt ? Ij.aura = Qj.setAura(jt) : Ij[tt] = aj.update(tt, jt)
+      "pet" === JJ ? RZ.pet = xZ.setPet(ZJ) : "aura" === JJ ? RZ.aura = xZ.setAura(ZJ) : RZ[JJ] = PZ.update(JJ, ZJ)
     }
 
-    function nj(tt, jt) {
-      const [bt, dt] = (0, wt.c)(tt, jt, window.devicePixelRatio);
-      tj.setSize(Math.max(bt, Math.floor(tt)), Math.max(dt, Math.floor(jt)))
+    function tZ(JJ, ZJ) {
+      const [cJ, eJ] = (0, UJ.d)(JJ, ZJ, window.devicePixelRatio);
+      oJ.setSize(Math.max(cJ, Math.floor(JJ)), Math.max(eJ, Math.floor(ZJ)))
     }
-    let oj = 0;
-    class rj {
-      constructor(tt, jt) {
-        var bt;
-        this.framing = jt, this.ready = Jj, this.dev = {
-          canvas: () => Vj,
-          captureFrame: tt => (0, At.e)((() => this.closed ? null : Vj), (tt => {
-            const jt = bj.onAfterRenderObservable.addOnce(tt);
+    let gZ = 0;
+    class pZ {
+      constructor(JJ, ZJ) {
+        var cJ;
+        this.framing = ZJ, this.ready = iZ, this.dev = {
+          canvas: () => hZ,
+          captureFrame: JJ => (0, TJ.b)((() => this.closed ? null : hZ), (JJ => {
+            const ZJ = ZZ.onAfterRenderObservable.addOnce(JJ);
             return () => {
-              bj.onAfterRenderObservable.remove(jt)
+              ZZ.onAfterRenderObservable.remove(ZJ)
             }
-          }), tt),
-          isolateHead(tt) {
-            const jt = Kj.getNodeNames(Wj);
-            for (let bt = 0; bt < jt.length; bt++) "HeadMesh" !== jt[bt] && "__root__" !== jt[bt] && "TorsoNode" !== jt[bt] && Kj.setNodeEnabled(Wj, bt, !1);
-            if (tt) {
-              const tt = Kj.getNamedNode(Wj, "HeadMesh");
-              Kj.setNodeDisableColorWrite(Wj, tt, !0, (tt => {
-                const jt = new nt.StandardMaterial(`${tt.name}_depthOnly`, tt.Hx());
-                return jt.disableColorWrite = !0, jt
+          }), JJ),
+          isolateHead(JJ) {
+            const ZJ = sZ.getNodeNames(nZ);
+            for (let cJ = 0; cJ < ZJ.length; cJ++) "HeadMesh" !== ZJ[cJ] && "__root__" !== ZJ[cJ] && "TorsoNode" !== ZJ[cJ] && sZ.setNodeEnabled(nZ, cJ, !1);
+            if (JJ) {
+              const JJ = sZ.getNamedNode(nZ, "HeadMesh");
+              sZ.setNodeDisableColorWrite(nZ, JJ, !0, (JJ => {
+                const ZJ = new tJ.StandardMaterial(`${JJ.name}_depthOnly`, JJ.rM());
+                return ZJ.disableColorWrite = !0, ZJ
               }))
             }
-            Kj.setPosition(Wj, 0, -12, 0), Cj.set(null), Tj("pet", "pet_none"), Tj("aura", "aura_none")
+            sZ.setPosition(nZ, 0, -12, 0), FZ.set(null), CZ("pet", "pet_none"), CZ("aura", "aura_none")
           },
           isolatePet() {
-            const tt = Kj.getNodeNames(Wj).length;
-            for (let jt = 0; jt < tt; jt++) Kj.setNodeEnabled(Wj, jt, !1);
-            qj.TY(!1), Tj("aura", "aura_none"), Cj.set(null), Qj.isolatePet()
+            const JJ = sZ.getNodeNames(nZ).length;
+            for (let ZJ = 0; ZJ < JJ; ZJ++) sZ.setNodeEnabled(nZ, ZJ, !1);
+            eZ.Xw(!1), CZ("aura", "aura_none"), FZ.set(null), xZ.isolatePet()
           }
-        }, this.closed = !1, this.resetCamera(), null === (bt = Cj) || void 0 === bt || bt.set(null);
-        const dt = tt.getBoundingClientRect();
-        nj(dt.width, dt.height), oj++, tj.stopRenderLoop(), tj.runRenderLoop((() => {
-          var tt, jt, bt, dt;
-          null === (tt = Dj) || void 0 === tt || tt.render(tj.getDeltaTime());
-          const qt = performance.now() / 1e3;
-          null === (jt = aj) || void 0 === jt || jt.writePoses(qt), null === (bt = Qj) || void 0 === bt || bt.writePose(qt), null === (dt = Cj) || void 0 === dt || dt.update(jj), bj.render()
+        }, this.closed = !1, this.resetCamera(), null === (cJ = FZ) || void 0 === cJ || cJ.set(null);
+        const eJ = JJ.getBoundingClientRect();
+        tZ(eJ.width, eJ.height), gZ++, oJ.stopRenderLoop(), oJ.runRenderLoop((() => {
+          var JJ, ZJ, cJ, eJ;
+          null === (JJ = WZ) || void 0 === JJ || JJ.render(oJ.getDeltaTime());
+          const sJ = performance.now() / 1e3;
+          null === (ZJ = PZ) || void 0 === ZJ || ZJ.writePoses(sJ), null === (cJ = xZ) || void 0 === cJ || cJ.writePose(sJ), null === (eJ = FZ) || void 0 === eJ || eJ.update(JZ), ZZ.render()
         }))
       }
       isReady() {
-        return !!dj
+        return !!cZ
       }
-      setCosmetic(tt, jt) {
-        Tj(tt, jt)
+      setCosmetic(JJ, ZJ) {
+        CZ(JJ, ZJ)
       }
-      setNametag(tt) {
-        var jt;
-        null === (jt = Cj) || void 0 === jt || jt.set(tt)
+      setNametag(JJ) {
+        var ZJ;
+        null === (ZJ = FZ) || void 0 === ZJ || ZJ.set(JJ)
       }
-      playEmote(tt) {
-        if (!Dj) return;
-        if (!tt) return void Dj.stopAnimation(Qt.e.Emote);
-        const jt = (0, Wt.e)((0, Dt.h)(tt).animation);
-        Dj.startAnimation(jt, Qt.e.Emote, 0, Dt.e)
+      playEmote(JJ) {
+        if (!WZ) return;
+        if (!JJ) return void WZ.stopAnimation(xJ.c.Emote);
+        const ZJ = (0, WJ.i)((0, PJ.f)(JJ).animation);
+        WZ.startAnimation(ZJ, xJ.c.Emote, 0, PJ.d)
       }
-      async untilDrawn(tt) {
-        if (await pj(), "cape" === tt && qj) {
-          const tt = qj.material,
-            jt = null === tt || void 0 === tt ? void 0 : tt.diffuseTexture;
-          jt && !jt.isReady() && (await new Promise((tt => {
-            jt.onLoadObservable.addOnce((() => {
-              tt()
+      async untilDrawn(JJ) {
+        if (await SZ(), "cape" === JJ && eZ) {
+          const JJ = eZ.material,
+            ZJ = null === JJ || void 0 === JJ ? void 0 : JJ.diffuseTexture;
+          ZJ && !ZJ.isReady() && (await new Promise((JJ => {
+            ZJ.onLoadObservable.addOnce((() => {
+              JJ()
             }))
-          })), await pj())
+          })), await SZ())
         }
-        Ij[tt] && (await Ij[tt], await pj()), await bj.whenReadyAsync(), await new Promise((tt => {
-          bj.onAfterRenderObservable.addOnce((() => {
-            tt()
+        RZ[JJ] && (await RZ[JJ], await SZ()), await ZZ.whenReadyAsync(), await new Promise((JJ => {
+          ZZ.onAfterRenderObservable.addOnce((() => {
+            JJ()
           }))
         }))
       }
-      setOrbit(tt) {
-        ij(tt)
+      setOrbit(JJ) {
+        qZ(JJ)
       }
       resetCamera() {
-        jj.inertialAlphaOffset = 0, jj.inertialBetaOffset = 0, jj.inertialRadiusOffset = 0, ij(ft.b[this.framing])
+        JZ.inertialAlphaOffset = 0, JZ.inertialBetaOffset = 0, JZ.inertialRadiusOffset = 0, qZ(XJ.b[this.framing])
       }
-      resize(tt, jt) {
-        nj(tt, jt)
+      resize(JJ, ZJ) {
+        tZ(JJ, ZJ)
       }
       close() {
-        var tt;
-        this.closed || (this.closed = !0, oj--, 0 === oj && (tj.stopRenderLoop(), null === (tt = Cj) || void 0 === tt || tt.set(null)))
+        var JJ;
+        this.closed || (this.closed = !0, gZ--, 0 === gZ && (oJ.stopRenderLoop(), null === (JJ = FZ) || void 0 === JJ || JJ.set(null)))
       }
     }
 
-    function ij(tt) {
+    function qZ(JJ) {
       let {
-        yaw: jt,
-        pitch: bt,
-        radius: dt,
-        target: qt
-      } = tt;
-      jj.alpha = jt, jj.beta = bt, dt && (jj.radius = dt), qt && jj.target.set(qt[0], qt[1], qt[2])
+        yaw: ZJ,
+        pitch: cJ,
+        radius: eJ,
+        target: sJ
+      } = JJ;
+      JZ.alpha = ZJ, JZ.beta = cJ, eJ && (JZ.radius = eJ), sJ && JZ.target.set(sJ[0], sJ[1], sJ[2])
     }
 
-    function Rj(tt, jt) {
-      return tt.appendChild(Vj), tj || function() {
-        tj = new Ct.c(Vj, !0, {
+    function jZ(JJ, ZJ) {
+      return JJ.appendChild(hZ), oJ || function() {
+        oJ = new FJ.d(hZ, !0, {
           preserveDrawingBuffer: !0
         });
-        const tt = (0, qt.g)();
-        tj.Pqt = tt.zJ.engine.Pqt, bj = new Jt.c(tj), bj.clearColor = new Tt.d(0, 0, 0, 0), bj.ambientColor = new Tt.Color3(1, 1, 1), jj = new Vt.c("jo", 0, 0, 1, pt.sI.Zero(), bj), jj.attachControl(Vj, !0), jj.panningSensibility = 0, Jj = (0, dt.q)("Player", bj, !0).then((jt => {
-          dj = jt.meshApi, qj = jt.capeMesh, Kj = tt.zJ.bZ;
-          const bt = 8.33;
-          Wj = (0, dt.e)("Player", bt, !0, !0), Kj.setPosition(Wj, 0, -8.33, 0);
-          const qt = Kj.getNamedNode(Wj, "BodyMesh");
-          Kj.attachTransformNode(qj, Wj, qt), Kj.set(Wj, "aOpacity", 1), Kj.QE(Wj, "aOpacity", 1), aj = new it.c(bj, Kj, Wj), Qj = new st(bj, bt), Cj = new Lt(bj, bt), Dj = new rt.AnimatorState, Dj.BV = tt, Dj.thinInstMgr = Kj, Dj.iZ = Wj, Dj.pqt = Kj.Nqt(Wj, 0), Dj.modelLifeformType = "Player", Dj.nodeNameAliases = (0, kt.e)("Player").nodeNameAliases;
-          const Kt = qj.aE().boundingBox;
-          qj.position.y = ((24 - Kt.maximum.y + Kt.minimum.y) / 2 - 1 / 32) / bt, qj.position.z = -1 / bt, qj.rotationQuaternion = null;
-          const Wt = Math.PI / 18,
-            Dt = Kt.maximum.y / bt;
-          qj.rotation.x = Wt;
-          const Qt = Math.cos(Wt),
-            Ct = Math.sin(Wt);
-          qj.position.y += Dt * (1 - Qt) + 0 * Ct, qj.position.z -= Dt * Ct + 0 * (1 - Qt);
-          const Jt = new nt.StandardMaterial("capeMaterial", qj.Hx());
-          qj.material = Jt;
-          const Vt = new Tt.Color3(1, 1, 1);
-          Jt.diffuseColor = new Tt.Color3, Jt.specularColor = new Tt.Color3, Jt.emissiveColor = new Tt.Color3, Jt.ambientColor = new Tt.Color3, Vt.scaleToRef(.43, Jt.diffuseColor), Vt.scaleToRef(1.75, Jt.ambientColor), Jt.freeze();
-          const ot = new It.c("light", new pt.sI(-.1, 1, -.3), bj);
-          ot.diffuse = new Tt.Color3(1, 1, 1), ot.specular = new Tt.Color3(1, 1, 1), ot.groundColor = new Tt.Color3(.5, .5, .5)
+        const JJ = (0, sJ.e)();
+        oJ.YeJ = JJ.Dh.engine.YeJ, ZZ = new iJ.c(oJ), ZZ.clearColor = new CJ.b(0, 0, 0, 0), ZZ.ambientColor = new CJ.Color3(1, 1, 1), JZ = new hJ.d("Cp", 0, 0, 1, SJ.Jt.Zero(), ZZ), JZ.attachControl(hZ, !0), JZ.panningSensibility = 0, iZ = (0, eJ.p)("Player", ZZ, !0).then((ZJ => {
+          cZ = ZJ.meshApi, eZ = ZJ.capeMesh, sZ = JJ.Dh.ZY;
+          const cJ = 8.33;
+          nZ = (0, eJ.j)("Player", cJ, !0, !0), sZ.setPosition(nZ, 0, -8.33, 0);
+          const sJ = sZ.getNamedNode(nZ, "BodyMesh");
+          sZ.attachTransformNode(eZ, nZ, sJ), sZ.set(nZ, "aOpacity", 1), sZ.LO(nZ, "aOpacity", 1), PZ = new qJ.b(ZZ, sZ, nZ), xZ = new VJ(ZZ, cJ), FZ = new mJ(ZZ, cJ), WZ = new pJ.AnimatorState, WZ.mS = JJ, WZ.thinInstMgr = sZ, WZ.FY = nZ, WZ.FeJ = sZ.weJ(nZ, 0), WZ.modelLifeformType = "Player", WZ.nodeNameAliases = (0, fJ.d)("Player").nodeNameAliases;
+          const nJ = eZ.TY().boundingBox;
+          eZ.position.y = ((24 - nJ.maximum.y + nJ.minimum.y) / 2 - 1 / 32) / cJ, eZ.position.z = -1 / cJ, eZ.rotationQuaternion = null;
+          const WJ = Math.PI / 18,
+            PJ = nJ.maximum.y / cJ;
+          eZ.rotation.x = WJ;
+          const xJ = Math.cos(WJ),
+            FJ = Math.sin(WJ);
+          eZ.position.y += PJ * (1 - xJ) + 0 * FJ, eZ.position.z -= PJ * FJ + 0 * (1 - xJ);
+          const iJ = new tJ.StandardMaterial("capeMaterial", eZ.rM());
+          eZ.material = iJ;
+          const hJ = new CJ.Color3(1, 1, 1);
+          iJ.diffuseColor = new CJ.Color3, iJ.specularColor = new CJ.Color3, iJ.emissiveColor = new CJ.Color3, iJ.ambientColor = new CJ.Color3, hJ.scaleToRef(.43, iJ.diffuseColor), hJ.scaleToRef(1.75, iJ.ambientColor), iJ.freeze();
+          const gJ = new RJ.b("light", new SJ.Jt(-.1, 1, -.3), ZZ);
+          gJ.diffuse = new CJ.Color3(1, 1, 1), gJ.specular = new CJ.Color3(1, 1, 1), gJ.groundColor = new CJ.Color3(.5, .5, .5)
         }))
-      }(), new rj(tt, jt)
+      }(), new pZ(JJ, ZJ)
     }
   },
-  37710: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Dt,
-      f: () => Wt
+  37775: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => PJ,
+      i: () => WJ
     });
-    var dt = bt(4512);
-    let qt = null,
-      Kt = null;
+    var eJ = cJ(4593);
+    let sJ = null,
+      nJ = null;
 
-    function Wt() {
-      return Kt ??= bt.e(242).then((() => bt(37589))).then((tt => {
+    function WJ() {
+      return nJ ??= cJ.e(242).then((() => cJ(37633))).then((JJ => {
         let {
-          ITEM_SPRITES: jt,
-          ITEM_SPRITES_WITHOUT_FILE: bt,
-          ITEM_FILES_WITHOUT_SPRITE: Kt
-        } = tt;
-        qt = function(tt, jt, bt) {
-          const qt = new Set,
-            Kt = (0, dt.w)(jt);
-          let Wt = 0;
-          for (const [dt, Dt] of tt.entries()) dt === Kt[Wt] ? Wt++ : qt.add(Dt);
-          if ("" !== bt)
-            for (const Dt of bt.split(dt.t)) qt.add(Dt);
-          return qt
-        }(jt.split(dt.t), bt, Kt)
-      }), (tt => {
-        throw Kt = null, tt
-      })), Kt
+          ITEM_SPRITES: ZJ,
+          ITEM_SPRITES_WITHOUT_FILE: cJ,
+          ITEM_FILES_WITHOUT_SPRITE: nJ
+        } = JJ;
+        sJ = function(JJ, ZJ, cJ) {
+          const sJ = new Set,
+            nJ = (0, eJ.r)(ZJ);
+          let WJ = 0;
+          for (const [eJ, PJ] of JJ.entries()) eJ === nJ[WJ] ? WJ++ : sJ.add(PJ);
+          if ("" !== cJ)
+            for (const PJ of cJ.split(eJ.n)) sJ.add(PJ);
+          return sJ
+        }(ZJ.split(eJ.n), cJ, nJ)
+      }), (JJ => {
+        throw nJ = null, JJ
+      })), nJ
     }
 
-    function Dt(tt) {
-      var jt, bt;
-      return null !== (jt = null === (bt = qt) || void 0 === bt ? void 0 : bt.has(tt)) && void 0 !== jt && jt
+    function PJ(JJ) {
+      var ZJ, cJ;
+      return null !== (ZJ = null === (cJ = sJ) || void 0 === cJ ? void 0 : cJ.has(JJ)) && void 0 !== ZJ && ZJ
     }
   },
-  35396: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Kt
+  35413: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => nJ
     });
-    var dt = bt(1344);
+    var eJ = cJ(1334);
 
-    function qt() {
-      var tt, jt;
-      return null !== (tt = null === (jt = screen.orientation) || void 0 === jt ? void 0 : jt.type) && void 0 !== tt ? tt : innerWidth > innerHeight ? "landscape" : "portrait"
+    function sJ() {
+      var JJ, ZJ;
+      return null !== (JJ = null === (ZJ = screen.orientation) || void 0 === ZJ ? void 0 : ZJ.type) && void 0 !== JJ ? JJ : innerWidth > innerHeight ? "landscape" : "portrait"
     }
-    const Kt = new class {
+    const nJ = new class {
       constructor() {
         this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
           document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
         }
       }
       isHeld() {
-        return this.holding && qt() !== this.heldOrientation && (this.holding = !1), this.holding
+        return this.holding && sJ() !== this.heldOrientation && (this.holding = !1), this.holding
       }
       hold() {
-        this.heldOrientation = qt(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
-          this.holding && (0, dt.zT)(new Error("Game view size held for 60 s"))
+        this.heldOrientation = sJ(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
+          this.holding && (0, eJ.ft)(new Error("Game view size held for 60 s"))
         }), 6e4)
       }
       release() {
@@ -509,131 +509,131 @@ export const modules = {
           if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
           else {
             this.holding = !1;
-            for (const tt of this.resizers) tt()
+            for (const JJ of this.resizers) JJ()
           }
         }), 1e3)
       }
-      heldSizer(tt) {
-        let jt = !1;
+      heldSizer(JJ) {
+        let ZJ = !1;
         return () => {
-          if (jt && this.isHeld()) return null;
-          const bt = tt();
-          return jt ||= null !== bt, bt
+          if (ZJ && this.isHeld()) return null;
+          const cJ = JJ();
+          return ZJ ||= null !== cJ, cJ
         }
       }
-      onRelease(tt) {
-        return this.resizers.add(tt), () => {
-          this.resizers.delete(tt)
+      onRelease(JJ) {
+        return this.resizers.add(JJ), () => {
+          this.resizers.delete(JJ)
         }
       }
     }
   },
-  37613: (tt, jt, bt) => {
-    function dt(tt, jt, bt) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(tt, jt).getContext("2d", bt);
-      const dt = document.createElement("canvas");
-      return dt.width = tt, dt.height = jt, dt.getContext("2d", bt)
+  37665: (JJ, ZJ, cJ) => {
+    function eJ(JJ, ZJ, cJ) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(JJ, ZJ).getContext("2d", cJ);
+      const eJ = document.createElement("canvas");
+      return eJ.width = JJ, eJ.height = ZJ, eJ.getContext("2d", cJ)
     }
 
-    function qt(tt, jt) {
-      return tt.getContext("2d", jt)
+    function sJ(JJ, ZJ) {
+      return JJ.getContext("2d", ZJ)
     }
-    bt.d(jt, {
-      d: () => qt,
-      h: () => dt
+    cJ.d(ZJ, {
+      b: () => sJ,
+      c: () => eJ
     })
   },
-  43016: (tt, jt, bt) => {
-    function dt(tt, jt, bt) {
-      return new Promise((dt => {
-        const qt = setTimeout((() => {
-            Kt(), dt(null)
-          }), bt),
-          Kt = jt((() => {
-            clearTimeout(qt);
-            const jt = tt();
-            dt(null === jt ? null : function(tt) {
-              if (0 === tt.width || 0 === tt.height) return null;
-              const jt = document.createElement("canvas");
-              jt.width = tt.width, jt.height = tt.height;
-              const bt = jt.getContext("2d");
-              return bt ? (bt.drawImage(tt, 0, 0), jt) : null
-            }(jt))
+  43174: (JJ, ZJ, cJ) => {
+    function eJ(JJ, ZJ, cJ) {
+      return new Promise((eJ => {
+        const sJ = setTimeout((() => {
+            nJ(), eJ(null)
+          }), cJ),
+          nJ = ZJ((() => {
+            clearTimeout(sJ);
+            const ZJ = JJ();
+            eJ(null === ZJ ? null : function(JJ) {
+              if (0 === JJ.width || 0 === JJ.height) return null;
+              const ZJ = document.createElement("canvas");
+              ZJ.width = JJ.width, ZJ.height = JJ.height;
+              const cJ = ZJ.getContext("2d");
+              return cJ ? (cJ.drawImage(JJ, 0, 0), ZJ) : null
+            }(ZJ))
           }))
       }))
     }
-    bt.d(jt, {
-      e: () => dt
+    cJ.d(ZJ, {
+      b: () => eJ
     })
   },
-  37602: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Kt
+  37647: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => nJ
     });
-    const dt = 4e5,
-      qt = 2;
+    const eJ = 4e5,
+      sJ = 2;
 
-    function Kt(tt, jt, bt) {
-      let [Kt, Wt] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [tt, jt], Dt = Math.min(Number.isFinite(bt) && bt > 0 ? bt : 1, qt);
-      const Qt = Math.max(0, Kt, tt) * Math.max(0, Wt, jt) * Dt * Dt;
-      return Qt > dt && (Dt *= Math.sqrt(dt / Qt)), [Math.max(1, Math.floor(Math.max(0, tt) * Dt)), Math.max(1, Math.floor(Math.max(0, jt) * Dt))]
+    function nJ(JJ, ZJ, cJ) {
+      let [nJ, WJ] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [JJ, ZJ], PJ = Math.min(Number.isFinite(cJ) && cJ > 0 ? cJ : 1, sJ);
+      const xJ = Math.max(0, nJ, JJ) * Math.max(0, WJ, ZJ) * PJ * PJ;
+      return xJ > eJ && (PJ *= Math.sqrt(eJ / xJ)), [Math.max(1, Math.floor(Math.max(0, JJ) * PJ)), Math.max(1, Math.floor(Math.max(0, ZJ) * PJ))]
     }
   },
-  37638: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Bt,
-      g: () => St,
-      k: () => Mt,
-      n: () => Ht
+  37688: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => LJ,
+      d: () => aJ,
+      g: () => vJ,
+      j: () => zJ
     });
-    var dt = bt(37641),
-      qt = bt(7890),
-      Kt = bt(7972),
-      Wt = bt(37644),
-      Dt = bt(37646),
-      Qt = bt(37650),
-      Ct = bt(8296),
-      Jt = bt(8413),
-      Vt = bt(37657),
-      pt = bt(8615),
-      It = bt(7752),
-      Tt = bt(8865),
-      nt = bt(37660),
-      ot = bt(37666),
-      rt = bt(8904),
-      it = bt(37668),
-      Rt = bt(37674),
-      zt = bt(348);
-    const lt = {
-        redTeam: Kt.f,
-        blueTeam: ot.i,
-        greenTeam: Rt.e,
-        yellowTeam: rt.f,
-        cyanTeam: Qt.f,
-        whiteTeam: It.faPlus,
-        pinkTeam: Jt.e,
-        grayTeam: Vt.f,
-        blackTeam: nt.e,
-        orangeTeam: it.f,
-        lilacTeam: Wt.g,
-        purpleTeam: pt.f,
-        magentaTeam: Dt.g,
-        brownTeam: dt.d,
-        limeTeam: qt.faBolt,
-        lightGrayTeam: Ct.i,
-        lightBlueTeam: Tt.f
+    var eJ = cJ(37694),
+      sJ = cJ(8030),
+      nJ = cJ(8106),
+      WJ = cJ(37698),
+      PJ = cJ(37700),
+      xJ = cJ(37705),
+      FJ = cJ(8440),
+      iJ = cJ(8570),
+      hJ = cJ(37714),
+      SJ = cJ(8789),
+      RJ = cJ(7870),
+      CJ = cJ(9051),
+      tJ = cJ(37722),
+      gJ = cJ(37725),
+      pJ = cJ(9084),
+      qJ = cJ(37732),
+      jJ = cJ(37741),
+      IJ = cJ(378);
+    const wJ = {
+        redTeam: nJ.h,
+        blueTeam: gJ.g,
+        greenTeam: jJ.g,
+        yellowTeam: pJ.f,
+        cyanTeam: xJ.e,
+        whiteTeam: RJ.faPlus,
+        pinkTeam: iJ.g,
+        grayTeam: hJ.d,
+        blackTeam: tJ.e,
+        orangeTeam: qJ.f,
+        lilacTeam: WJ.e,
+        purpleTeam: SJ.f,
+        magentaTeam: PJ.g,
+        brownTeam: eJ.f,
+        limeTeam: sJ.faBolt,
+        lightGrayTeam: FJ.e,
+        lightBlueTeam: CJ.f
       },
-      Bt = Object.fromEntries(Object.values(lt).map((tt => [Yt(tt), tt])));
+      LJ = Object.fromEntries(Object.values(wJ).map((JJ => [AJ(JJ), JJ])));
 
-    function Yt(tt) {
-      return `team-${tt.iconName}`
+    function AJ(JJ) {
+      return `team-${JJ.iconName}`
     }
-    const Nt = new Map;
-    for (const [ct, st] of Object.entries(lt)) {
-      const tt = Yt(st),
-        jt = zt.M[ct];
-      jt && Nt.set(jt.toLowerCase(), {
-        icon: tt,
+    const bJ = new Map;
+    for (const [QJ, VJ] of Object.entries(wJ)) {
+      const JJ = AJ(VJ),
+        ZJ = IJ.L[QJ];
+      ZJ && bJ.set(ZJ.toLowerCase(), {
+        icon: JJ,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -643,94 +643,94 @@ export const modules = {
         visible: !0
       })
     }
-    let vt = !1;
-    const Ot = new Set;
+    let EJ = !1;
+    const HJ = new Set;
 
-    function St(tt) {
-      if (tt !== vt) {
-        vt = tt;
-        for (const tt of Ot) tt()
+    function aJ(JJ) {
+      if (JJ !== EJ) {
+        EJ = JJ;
+        for (const JJ of HJ) JJ()
       }
     }
 
-    function Mt(tt) {
-      var jt;
-      return "string" === typeof tt && vt && null !== (jt = Nt.get(tt.toLowerCase())) && void 0 !== jt ? jt : null
+    function vJ(JJ) {
+      var ZJ;
+      return "string" === typeof JJ && EJ && null !== (ZJ = bJ.get(JJ.toLowerCase())) && void 0 !== ZJ ? ZJ : null
     }
 
-    function Ht(tt) {
-      return Ot.add(tt), () => {
-        Ot.delete(tt)
+    function zJ(JJ) {
+      return HJ.add(JJ), () => {
+        HJ.delete(JJ)
       }
     }
   },
-  37701: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Jt,
-      d: () => Qt,
-      e: () => Dt,
-      h: () => Ct
+  37761: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => iJ,
+      e: () => xJ,
+      i: () => PJ,
+      l: () => FJ
     });
-    var dt = bt(2067);
-    let qt = null,
-      Kt = 0;
-    const Wt = new Set;
+    var eJ = cJ(2094);
+    let sJ = null,
+      nJ = 0;
+    const WJ = new Set;
 
-    function Dt() {
-      return qt
+    function PJ() {
+      return sJ
     }
 
-    function Qt() {
-      return Kt
+    function xJ() {
+      return nJ
     }
 
-    function Ct(tt) {
-      qt = tt, Kt++, (0, dt.b)();
-      for (const jt of Wt) jt()
+    function FJ(JJ) {
+      sJ = JJ, nJ++, (0, eJ.d)();
+      for (const ZJ of WJ) ZJ()
     }
 
-    function Jt(tt) {
-      Wt.add(tt)
+    function iJ(JJ) {
+      WJ.add(JJ)
     }
   },
-  37707: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Wt,
-      d: () => Dt
+  37768: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => WJ,
+      g: () => PJ
     });
-    var dt = bt(37710);
-    let qt = null,
-      Kt = null;
+    var eJ = cJ(37775);
+    let sJ = null,
+      nJ = null;
 
-    function Wt() {
-      return qt ??= bt.e(74).then((() => bt(43018))).catch((tt => {
-        throw qt = null, tt
-      })), qt
+    function WJ() {
+      return sJ ??= cJ.e(74).then((() => cJ(43176))).catch((JJ => {
+        throw sJ = null, JJ
+      })), sJ
     }
 
-    function Dt() {
-      return Kt ??= Promise.all([Wt(), (0, dt.f)()]).then((tt => {
-        let [jt] = tt;
-        return jt
-      }), (tt => {
-        throw Kt = null, tt
-      })), Kt
+    function PJ() {
+      return nJ ??= Promise.all([WJ(), (0, eJ.i)()]).then((JJ => {
+        let [ZJ] = JJ;
+        return ZJ
+      }), (JJ => {
+        throw nJ = null, JJ
+      })), nJ
     }
   },
-  37631: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => Bt
+  37679: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => LJ
     });
-    var dt = bt(5224),
-      qt = bt(1295),
-      Kt = bt(628),
-      Wt = bt(2167),
-      Dt = bt(37638),
-      Qt = bt(37628);
-    const Ct = 10,
-      Jt = 3,
-      Vt = 3,
-      pt = [{
+    var eJ = cJ(5274),
+      sJ = cJ(1297),
+      nJ = cJ(631),
+      WJ = cJ(2202),
+      PJ = cJ(37688),
+      xJ = cJ(37675);
+    const FJ = 10,
+      iJ = 3,
+      hJ = 3,
+      SJ = [{
         healthFraction: .25,
         colour: "#ff0000"
       }, {
@@ -740,10 +740,10 @@ export const modules = {
         healthFraction: 1,
         colour: "#00ff00"
       }],
-      It = 64,
-      Tt = 69,
-      nt = {
-        icon: Wt.e,
+      RJ = 64,
+      CJ = 69,
+      tJ = {
+        icon: WJ.c,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -753,187 +753,187 @@ export const modules = {
         visible: !0
       };
 
-    function ot(tt) {
-      return "object" !== typeof tt || null === tt || Array.isArray(tt) ? void 0 : tt
+    function gJ(JJ) {
+      return "object" !== typeof JJ || null === JJ || Array.isArray(JJ) ? void 0 : JJ
     }
-    const rt = new Set(dt.e);
+    const pJ = new Set(eJ.c);
 
-    function it(tt, jt) {
-      return "string" === typeof tt ? (0, Qt.t)(tt, jt) : jt
-    }
-
-    function Rt(tt) {
-      return it(tt.width, Jt)
+    function qJ(JJ, ZJ) {
+      return "string" === typeof JJ ? (0, xJ.s)(JJ, ZJ) : ZJ
     }
 
-    function zt(tt, jt) {
-      var bt;
-      const dt = null !== (bt = tt.applyTo) && void 0 !== bt ? bt : "both";
-      return "both" === dt || dt === jt
+    function jJ(JJ) {
+      return qJ(JJ.width, iJ)
     }
 
-    function lt(tt) {
-      const jt = Rt(tt);
-      return "glow" === tt.style ? jt * Vt : Math.ceil(jt / 2) + 1
+    function IJ(JJ, ZJ) {
+      var cJ;
+      const eJ = null !== (cJ = JJ.applyTo) && void 0 !== cJ ? cJ : "both";
+      return "both" === eJ || eJ === ZJ
     }
 
-    function Bt(tt, jt, bt) {
-      var dt, Wt;
-      const Jt = null !== (dt = ot(tt.info)) && void 0 !== dt ? dt : {},
-        Bt = "string" === typeof tt.name ? tt.name : "",
-        Yt = Jt.subtitle;
-      if (Array.isArray(Jt.content) && 0 === Jt.content.length && !(Array.isArray(Yt) && Yt.length > 0)) return null;
-      const Nt = "number" === typeof tt.hideNameSeed ? tt.hideNameSeed : null,
-        vt = "" === Bt || !0 === tt.mesh ? Bt : (0, qt.d)(Bt, !bt.canSeeRealPlayerNames, Nt);
-      if (!vt && !Jt.content) return null;
-      const Ot = "string" === typeof tt.colour ? tt.colour : "default",
-        St = Object.hasOwn(Kt.w, Ot) ? Kt.w[Ot] : void 0,
-        Mt = Jt.content ? (0, Qt.i)(Jt.content, Qt.e.DEFAULT_FONT_SIZE, bt, St) : [{
+    function wJ(JJ) {
+      const ZJ = jJ(JJ);
+      return "glow" === JJ.style ? ZJ * hJ : Math.ceil(ZJ / 2) + 1
+    }
+
+    function LJ(JJ, ZJ, cJ) {
+      var eJ, WJ;
+      const iJ = null !== (eJ = gJ(JJ.info)) && void 0 !== eJ ? eJ : {},
+        LJ = "string" === typeof JJ.name ? JJ.name : "",
+        AJ = iJ.subtitle;
+      if (Array.isArray(iJ.content) && 0 === iJ.content.length && !(Array.isArray(AJ) && AJ.length > 0)) return null;
+      const bJ = "number" === typeof JJ.hideNameSeed ? JJ.hideNameSeed : null,
+        EJ = "" === LJ || !0 === JJ.mesh ? LJ : (0, sJ.e)(LJ, !cJ.canSeeRealPlayerNames, bJ);
+      if (!EJ && !iJ.content) return null;
+      const HJ = "string" === typeof JJ.colour ? JJ.colour : "default",
+        aJ = Object.hasOwn(nJ.x, HJ) ? nJ.x[HJ] : void 0,
+        vJ = iJ.content ? (0, xJ.h)(iJ.content, xJ.e.DEFAULT_FONT_SIZE, cJ, aJ) : [{
           kind: "text",
-          text: vt,
-          size: Qt.e.DEFAULT_FONT_SIZE,
-          colour: St
+          text: EJ,
+          size: xJ.e.DEFAULT_FONT_SIZE,
+          colour: aJ
         }],
-        Ht = [],
-        ct = "boolean" === typeof tt.player ? tt.player : Array.isArray(tt.ranks),
-        st = ct ? (0, Dt.k)(Jt.backgroundColor) : null;
-      st && Ht.push({
+        zJ = [],
+        QJ = "boolean" === typeof JJ.player ? JJ.player : Array.isArray(JJ.ranks),
+        VJ = QJ ? (0, PJ.g)(iJ.backgroundColor) : null;
+      VJ && zJ.push({
         kind: "rank",
-        rank: st
+        rank: VJ
       });
-      for (const qt of Array.isArray(tt.ranks) ? tt.ranks : []) {
-        const tt = (0, Qt.w)(qt);
-        null !== tt && void 0 !== tt && tt.nameTag && tt.visible && Ht.push({
+      for (const sJ of Array.isArray(JJ.ranks) ? JJ.ranks : []) {
+        const JJ = (0, xJ.u)(sJ);
+        null !== JJ && void 0 !== JJ && JJ.nameTag && JJ.visible && zJ.push({
           kind: "rank",
-          rank: tt
+          rank: JJ
         })
       }
-      Ht.push(...Mt), ct && "" !== Bt && bt.isFriend(Bt) && Ht.push({
+      zJ.push(...vJ), QJ && "" !== LJ && cJ.isFriend(LJ) && zJ.push({
         kind: "rank",
-        rank: nt
-      }), "number" === typeof tt.OW && Ht.push({
+        rank: tJ
+      }), "number" === typeof JJ.NW && zJ.push({
         kind: "text",
-        text: ` ${tt.OW}m`,
-        size: Qt.e.DEFAULT_FONT_SIZE,
+        text: ` ${JJ.NW}m`,
+        size: xJ.e.DEFAULT_FONT_SIZE,
         colour: "#cef3ff"
       });
-      const mt = Yt ? (0, Qt.i)(Yt, Qt.e.DEFAULT_SUBTITLE_FONT_SIZE, bt) : null,
-        et = "string" === typeof Jt.backgroundColor ? Jt.backgroundColor : "#22283b",
-        Ut = "string" === typeof Jt.subtitleBackgroundColor ? Jt.subtitleBackgroundColor : "#1a1e2d",
-        Gt = ot(Jt.healthbar),
-        xt = ot(Jt.border),
-        ht = Array.isArray(tt.effects) ? tt.effects.filter((tt => "string" === typeof tt && rt.has(tt))) : [],
-        Zt = "number" === typeof tt.health ? Math.max(0, Math.min(1, tt.health)) : null,
-        Pt = (0, Qt.f)(Ht, jt, bt),
-        ut = (0, Qt.f)(null !== mt && void 0 !== mt ? mt : [], jt, bt),
-        gt = {
-          width: Qt.e.EFFECT_ICON_SIZE * ht.length,
-          height: ht.length > 0 ? Qt.e.EFFECT_ICON_SIZE : 0
+      const GJ = AJ ? (0, xJ.h)(AJ, xJ.e.DEFAULT_SUBTITLE_FONT_SIZE, cJ) : null,
+        kJ = "string" === typeof iJ.backgroundColor ? iJ.backgroundColor : "#22283b",
+        dJ = "string" === typeof iJ.subtitleBackgroundColor ? iJ.subtitleBackgroundColor : "#1a1e2d",
+        MJ = gJ(iJ.healthbar),
+        YJ = gJ(iJ.border),
+        uJ = Array.isArray(JJ.effects) ? JJ.effects.filter((JJ => "string" === typeof JJ && pJ.has(JJ))) : [],
+        OJ = "number" === typeof JJ.health ? Math.max(0, Math.min(1, JJ.health)) : null,
+        KJ = (0, xJ.f)(zJ, ZJ, cJ),
+        lJ = (0, xJ.f)(null !== GJ && void 0 !== GJ ? GJ : [], ZJ, cJ),
+        NJ = {
+          width: xJ.e.EFFECT_ICON_SIZE * uJ.length,
+          height: uJ.length > 0 ? xJ.e.EFFECT_ICON_SIZE : 0
         },
-        Xt = xt && zt(xt, "nametag") ? lt(xt) : 0,
-        Et = it(null === Gt || void 0 === Gt ? void 0 : Gt.height, Ct),
-        Ft = xt && zt(xt, "healthbar") ? lt(xt) : 0,
-        yt = "never" === (null !== (Wt = null === Gt || void 0 === Gt ? void 0 : Gt.display) && void 0 !== Wt ? Wt : "onDamage") ? 0 : Et + Ft,
-        Lt = Math.max(gt.height, Xt),
-        kt = Math.max(Qt.e.VERTICAL_PADDING, yt, Xt);
-      let ft = Math.max(Pt.width, ut.width, gt.width);
-      if (xt) {
-        const tt = lt(xt) + Qt.e.HORIZONTAL_PADDING / 2;
-        ft = Math.max(ft, Math.max(Pt.width, ut.width) + Qt.e.HORIZONTAL_PADDING + 2 * tt)
+        yJ = YJ && IJ(YJ, "nametag") ? wJ(YJ) : 0,
+        DJ = qJ(null === MJ || void 0 === MJ ? void 0 : MJ.height, FJ),
+        BJ = YJ && IJ(YJ, "healthbar") ? wJ(YJ) : 0,
+        rJ = "never" === (null !== (WJ = null === MJ || void 0 === MJ ? void 0 : MJ.display) && void 0 !== WJ ? WJ : "onDamage") ? 0 : DJ + BJ,
+        mJ = Math.max(NJ.height, yJ),
+        fJ = Math.max(xJ.e.VERTICAL_PADDING, rJ, yJ);
+      let XJ = Math.max(KJ.width, lJ.width, NJ.width);
+      if (YJ) {
+        const JJ = wJ(YJ) + xJ.e.HORIZONTAL_PADDING / 2;
+        XJ = Math.max(XJ, Math.max(KJ.width, lJ.width) + xJ.e.HORIZONTAL_PADDING + 2 * JJ)
       }
-      const wt = Pt.height + ut.height + Lt + kt,
-        At = Pt.width + Qt.e.HORIZONTAL_PADDING,
-        tj = ut.width + Qt.e.HORIZONTAL_PADDING,
-        jj = Math.max(At, tj),
-        bj = (ft - jj) / 2,
-        dj = Math.max(gt.height, Xt);
+      const UJ = KJ.height + lJ.height + mJ + fJ,
+        TJ = KJ.width + xJ.e.HORIZONTAL_PADDING,
+        oJ = lJ.width + xJ.e.HORIZONTAL_PADDING,
+        JZ = Math.max(TJ, oJ),
+        ZZ = (XJ - JZ) / 2,
+        cZ = Math.max(NJ.height, yJ);
       return {
-        width: ft,
-        height: wt,
-        draw: tt => {
-          const jt = [];
-          if (tt.fillStyle = et, tt.fillRect(bj, dj, jj, Pt.height), (0, Qt.q)(Ht, (ft - At) / 2 + Qt.e.HORIZONTAL_PADDING / 2, dj, Pt.height, tt, bt, jt), mt) {
-            const dt = dj + Pt.height;
-            tt.fillStyle = Ut, tt.fillRect(bj, dt, jj, ut.height), (0, Qt.q)(mt, (ft - tj) / 2 + Qt.e.HORIZONTAL_PADDING / 2, dt, ut.height, tt, bt, jt)
+        width: XJ,
+        height: UJ,
+        draw: JJ => {
+          const ZJ = [];
+          if (JJ.fillStyle = kJ, JJ.fillRect(ZZ, cZ, JZ, KJ.height), (0, xJ.o)(zJ, (XJ - TJ) / 2 + xJ.e.HORIZONTAL_PADDING / 2, cZ, KJ.height, JJ, cJ, ZJ), GJ) {
+            const eJ = cZ + KJ.height;
+            JJ.fillStyle = dJ, JJ.fillRect(ZZ, eJ, JZ, lJ.height), (0, xJ.o)(GJ, (XJ - oJ) / 2 + xJ.e.HORIZONTAL_PADDING / 2, eJ, lJ.height, JJ, cJ, ZJ)
           }
-          let dt = null;
-          if (null !== Zt) {
-            const jt = wt - Et - Ft;
-            null !== Gt && void 0 !== Gt && Gt.backgroundColour && (tt.fillStyle = Gt.backgroundColour, tt.fillRect(bj, jt, jj, Et)), tt.fillStyle = function(tt, jt) {
-              const bt = null === tt || void 0 === tt ? void 0 : tt.foregroundColour;
-              if ("string" === typeof bt) return bt;
-              const dt = [...Array.isArray(bt) && bt.length > 0 ? bt : pt].sort(((tt, jt) => tt.healthFraction - jt.healthFraction)),
-                qt = dt.find((tt => jt <= tt.healthFraction));
-              return (null !== qt && void 0 !== qt ? qt : dt[dt.length - 1]).colour
-            }(Gt, Zt), tt.fillRect(bj, jt, Math.round(jj * Zt), Et), dt = {
-              x: bj,
-              y: jt,
-              width: jj,
-              height: Et
+          let eJ = null;
+          if (null !== OJ) {
+            const ZJ = UJ - DJ - BJ;
+            null !== MJ && void 0 !== MJ && MJ.backgroundColour && (JJ.fillStyle = MJ.backgroundColour, JJ.fillRect(ZZ, ZJ, JZ, DJ)), JJ.fillStyle = function(JJ, ZJ) {
+              const cJ = null === JJ || void 0 === JJ ? void 0 : JJ.foregroundColour;
+              if ("string" === typeof cJ) return cJ;
+              const eJ = [...Array.isArray(cJ) && cJ.length > 0 ? cJ : SJ].sort(((JJ, ZJ) => JJ.healthFraction - ZJ.healthFraction)),
+                sJ = eJ.find((JJ => ZJ <= JJ.healthFraction));
+              return (null !== sJ && void 0 !== sJ ? sJ : eJ[eJ.length - 1]).colour
+            }(MJ, OJ), JJ.fillRect(ZZ, ZJ, Math.round(JZ * OJ), DJ), eJ = {
+              x: ZZ,
+              y: ZJ,
+              width: JZ,
+              height: DJ
             }
           }
-          if (xt) {
-            const jt = [];
-            zt(xt, "nametag") && jt.push({
-              x: bj,
-              y: dj,
-              width: jj,
-              height: Pt.height + (mt ? ut.height : 0)
-            }), dt && zt(xt, "healthbar") && jt.push(dt), jt.length > 0 && function(tt, jt, bt) {
-              const dt = Rt(jt),
-                qt = dt / 2,
-                Kt = tt => tt.width > 0 && tt.height > 0,
-                Wt = bt.map((tt => ({
-                  x: tt.x + qt,
-                  y: tt.y + qt,
-                  width: tt.width - dt,
-                  height: tt.height - dt
-                }))).filter(Kt);
-              if (0 === Wt.length) return;
-              const Dt = jt => {
-                const bt = jt.filter(Kt);
-                if (0 !== bt.length) {
-                  tt.beginPath();
-                  for (const jt of bt) tt.rect(jt.x, jt.y, jt.width, jt.height);
-                  tt.stroke()
+          if (YJ) {
+            const ZJ = [];
+            IJ(YJ, "nametag") && ZJ.push({
+              x: ZZ,
+              y: cZ,
+              width: JZ,
+              height: KJ.height + (GJ ? lJ.height : 0)
+            }), eJ && IJ(YJ, "healthbar") && ZJ.push(eJ), ZJ.length > 0 && function(JJ, ZJ, cJ) {
+              const eJ = jJ(ZJ),
+                sJ = eJ / 2,
+                nJ = JJ => JJ.width > 0 && JJ.height > 0,
+                WJ = cJ.map((JJ => ({
+                  x: JJ.x + sJ,
+                  y: JJ.y + sJ,
+                  width: JJ.width - eJ,
+                  height: JJ.height - eJ
+                }))).filter(nJ);
+              if (0 === WJ.length) return;
+              const PJ = ZJ => {
+                const cJ = ZJ.filter(nJ);
+                if (0 !== cJ.length) {
+                  JJ.beginPath();
+                  for (const ZJ of cJ) JJ.rect(ZJ.x, ZJ.y, ZJ.width, ZJ.height);
+                  JJ.stroke()
                 }
               };
-              if (tt.save(), tt.strokeStyle = jt.colour, tt.lineWidth = dt, tt.lineJoin = "round", "glow" === jt.style) tt.shadowColor = jt.colour, tt.shadowBlur = dt * Vt, Dt(Wt), Dt(Wt);
-              else if ("double" === jt.style) {
-                Dt(Wt);
-                const tt = dt + 2;
-                Dt(Wt.map((jt => ({
-                  x: jt.x + tt,
-                  y: jt.y + tt,
-                  width: jt.width - 2 * tt,
-                  height: jt.height - 2 * tt
+              if (JJ.save(), JJ.strokeStyle = ZJ.colour, JJ.lineWidth = eJ, JJ.lineJoin = "round", "glow" === ZJ.style) JJ.shadowColor = ZJ.colour, JJ.shadowBlur = eJ * hJ, PJ(WJ), PJ(WJ);
+              else if ("double" === ZJ.style) {
+                PJ(WJ);
+                const JJ = eJ + 2;
+                PJ(WJ.map((ZJ => ({
+                  x: ZJ.x + JJ,
+                  y: ZJ.y + JJ,
+                  width: ZJ.width - 2 * JJ,
+                  height: ZJ.height - 2 * JJ
                 }))))
-              } else Dt(Wt);
-              tt.restore()
-            }(tt, xt, jt)
-          }(0, Qt.m)(jt, tt);
-          for (let qt = 0; qt < ht.length; qt++) {
-            const jt = bt.effectImage(ht[qt]);
-            jt && (tt.imageSmoothingEnabled = !1, tt.drawImage(jt, 5 + Tt * qt, 5, It, It))
+              } else PJ(WJ);
+              JJ.restore()
+            }(JJ, YJ, ZJ)
+          }(0, xJ.i)(ZJ, JJ);
+          for (let sJ = 0; sJ < uJ.length; sJ++) {
+            const ZJ = cJ.effectImage(uJ[sJ]);
+            ZJ && (JJ.imageSmoothingEnabled = !1, JJ.drawImage(ZJ, 5 + CJ * sJ, 5, RJ, RJ))
           }
         }
       }
     }
   },
-  37628: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => Kt,
-      f: () => it,
-      i: () => It,
-      m: () => lt,
-      p: () => zt,
-      q: () => Rt,
-      t: () => Ct,
-      w: () => Vt
+  37675: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => nJ,
+      f: () => qJ,
+      h: () => RJ,
+      i: () => wJ,
+      m: () => IJ,
+      o: () => jJ,
+      s: () => FJ,
+      u: () => hJ
     });
-    var dt = bt(628),
-      qt = bt(331);
-    const Kt = {
+    var eJ = cJ(631),
+      sJ = cJ(365);
+    const nJ = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -942,496 +942,496 @@ export const modules = {
         LINE_SPACING: 8,
         EFFECT_ICON_SIZE: 70
       },
-      Wt = 41;
+      WJ = 41;
 
-    function Dt(tt) {
-      return `bolder ${tt}px 'Jetbrains Mono'`
+    function PJ(JJ) {
+      return `bolder ${JJ}px 'Jetbrains Mono'`
     }
 
-    function Qt(tt) {
-      return "object" === typeof tt && null !== tt
+    function xJ(JJ) {
+      return "object" === typeof JJ && null !== JJ
     }
 
-    function Ct(tt, jt) {
-      const bt = "number" === typeof tt ? tt : "string" === typeof tt ? Number(tt.replace("px", "")) : NaN;
-      return Number.isFinite(bt) && bt > 0 ? bt : jt
+    function FJ(JJ, ZJ) {
+      const cJ = "number" === typeof JJ ? JJ : "string" === typeof JJ ? Number(JJ.replace("px", "")) : NaN;
+      return Number.isFinite(cJ) && cJ > 0 ? cJ : ZJ
     }
 
-    function Jt(tt) {
-      return Qt(tt) ? tt : void 0
+    function iJ(JJ) {
+      return xJ(JJ) ? JJ : void 0
     }
 
-    function Vt(tt) {
-      const jt = "number" === typeof tt ? dt.A[tt] : tt;
-      return "string" === typeof jt && Object.hasOwn(dt.k, jt) ? dt.k[jt] : void 0
+    function hJ(JJ) {
+      const ZJ = "number" === typeof JJ ? eJ.z[JJ] : JJ;
+      return "string" === typeof ZJ && Object.hasOwn(eJ.l, ZJ) ? eJ.l[ZJ] : void 0
     }
 
-    function pt(tt, jt) {
-      return "string" === typeof tt ? tt : Qt(tt) ? "string" === typeof tt.translationKey ? jt.translate(tt.translationKey, tt.params).map((tt => "string" === typeof tt ? tt : tt.icon)).join("") : "string" === typeof tt.entityName ? jt.shownPlayerName(tt.entityName) : "" : void 0 === tt || null === tt ? "" : String(tt)
+    function SJ(JJ, ZJ) {
+      return "string" === typeof JJ ? JJ : xJ(JJ) ? "string" === typeof JJ.translationKey ? ZJ.translate(JJ.translationKey, JJ.params).map((JJ => "string" === typeof JJ ? JJ : JJ.icon)).join("") : "string" === typeof JJ.entityName ? ZJ.shownPlayerName(JJ.entityName) : "" : void 0 === JJ || null === JJ ? "" : String(JJ)
     }
 
-    function It(tt, jt, bt, dt) {
-      if (!Array.isArray(tt)) return [];
-      const Wt = [];
-      for (const Tt of tt) {
-        var Dt, Vt;
-        if (Qt(Tt) && "chatTag" in Tt) {
-          Wt.push({
+    function RJ(JJ, ZJ, cJ, eJ) {
+      if (!Array.isArray(JJ)) return [];
+      const WJ = [];
+      for (const CJ of JJ) {
+        var PJ, hJ;
+        if (xJ(CJ) && "chatTag" in CJ) {
+          WJ.push({
             kind: "rank",
-            rank: Tt
+            rank: CJ
           });
           continue
         }
-        if (Qt(Tt) && "icon" in Tt && !("mainRGB" in Tt)) {
-          var It;
-          Wt.push({
+        if (xJ(CJ) && "icon" in CJ && !("mainRGB" in CJ)) {
+          var RJ;
+          WJ.push({
             kind: "icon",
-            icon: String(Tt.icon),
-            size: Ct(null === (It = Jt(Tt.style)) || void 0 === It ? void 0 : It.fontSize, Kt.DEFAULT_FONT_SIZE)
+            icon: String(CJ.icon),
+            size: FJ(null === (RJ = iJ(CJ.style)) || void 0 === RJ ? void 0 : RJ.fontSize, nJ.DEFAULT_FONT_SIZE)
           });
           continue
         }
-        if (Qt(Tt) && (0, qt.Db)(Tt)) {
-          Wt.push({
+        if (xJ(CJ) && (0, sJ.xb)(CJ)) {
+          WJ.push({
             kind: "text",
             text: "",
-            size: jt,
-            colour: dt
+            size: ZJ,
+            colour: eJ
           });
           continue
         }
-        let tt, nt;
-        Qt(Tt) && (0, qt.zb)(Tt) ? (tt = bt.keyBindingText(String(Tt.action)), nt = Jt(Tt.style)) : Qt(Tt) && "str" in Tt ? (tt = Tt.str, nt = Jt(Tt.style)) : tt = Tt;
-        const ot = Ct(null === (Dt = nt) || void 0 === Dt ? void 0 : Dt.fontSize, jt),
-          rt = null !== (Vt = (0, qt.fc)(nt)) && void 0 !== Vt ? Vt : dt;
-        if (Qt(tt) && "string" === typeof tt.translationKey) {
-          const jt = bt.translate(tt.translationKey, tt.params);
-          if (jt.some((tt => "string" !== typeof tt))) {
-            for (const tt of jt) Wt.push("string" === typeof tt ? {
+        let JJ, tJ;
+        xJ(CJ) && (0, sJ.vb)(CJ) ? (JJ = cJ.keyBindingText(String(CJ.action)), tJ = iJ(CJ.style)) : xJ(CJ) && "str" in CJ ? (JJ = CJ.str, tJ = iJ(CJ.style)) : JJ = CJ;
+        const gJ = FJ(null === (PJ = tJ) || void 0 === PJ ? void 0 : PJ.fontSize, ZJ),
+          pJ = null !== (hJ = (0, sJ.$b)(tJ)) && void 0 !== hJ ? hJ : eJ;
+        if (xJ(JJ) && "string" === typeof JJ.translationKey) {
+          const ZJ = cJ.translate(JJ.translationKey, JJ.params);
+          if (ZJ.some((JJ => "string" !== typeof JJ))) {
+            for (const JJ of ZJ) WJ.push("string" === typeof JJ ? {
               kind: "text",
-              text: tt,
-              size: ot,
-              colour: rt
+              text: JJ,
+              size: gJ,
+              colour: pJ
             } : {
               kind: "icon",
-              icon: tt.icon,
-              size: ot
+              icon: JJ.icon,
+              size: gJ
             });
             continue
           }
         }
-        Wt.push({
+        WJ.push({
           kind: "text",
-          text: pt(tt, bt),
-          size: ot,
-          colour: rt
+          text: SJ(JJ, cJ),
+          size: gJ,
+          colour: pJ
         })
       }
-      return Wt
+      return WJ
     }
 
-    function Tt(tt) {
-      return void 0 !== tt && "rank" !== tt.kind
+    function CJ(JJ) {
+      return void 0 !== JJ && "rank" !== JJ.kind
     }
 
-    function nt(tt, jt) {
-      const bt = Tt(tt),
-        dt = Tt(jt);
-      return void 0 === tt && !dt || !bt && void 0 === jt ? 0 : bt !== dt ? .5 * Kt.HORIZONTAL_PADDING : 0
+    function tJ(JJ, ZJ) {
+      const cJ = CJ(JJ),
+        eJ = CJ(ZJ);
+      return void 0 === JJ && !eJ || !cJ && void 0 === ZJ ? 0 : cJ !== eJ ? .5 * nJ.HORIZONTAL_PADDING : 0
     }
 
-    function ot(tt) {
-      return "rank" === tt.kind ? Kt.DEFAULT_FONT_SIZE : tt.size
+    function gJ(JJ) {
+      return "rank" === JJ.kind ? nJ.DEFAULT_FONT_SIZE : JJ.size
     }
 
-    function rt(tt, jt, bt) {
-      return "icon" === tt.kind ? tt.size : "rank" === tt.kind ? function(tt, jt) {
-        const bt = jt.rankIcon(tt.rank.icon);
-        return bt ? Wt * (bt.width / bt.height) : Wt
-      }(tt, bt) + Kt.HORIZONTAL_PADDING : (bt.glyphsShown(tt.text), jt.font = Dt(tt.size), jt.measureText(tt.text).width)
+    function pJ(JJ, ZJ, cJ) {
+      return "icon" === JJ.kind ? JJ.size : "rank" === JJ.kind ? function(JJ, ZJ) {
+        const cJ = ZJ.rankIcon(JJ.rank.icon);
+        return cJ ? WJ * (cJ.width / cJ.height) : WJ
+      }(JJ, cJ) + nJ.HORIZONTAL_PADDING : (cJ.glyphsShown(JJ.text), ZJ.font = PJ(JJ.size), ZJ.measureText(JJ.text).width)
     }
 
-    function it(tt, jt, bt) {
-      if (0 === tt.length) return {
+    function qJ(JJ, ZJ, cJ) {
+      if (0 === JJ.length) return {
         width: 0,
         height: 0,
         sizes: []
       };
-      let dt = 0;
-      for (const Kt of tt) dt = Math.max(dt, ot(Kt));
-      const qt = [];
-      let Wt = nt(void 0, tt[0]);
-      for (let Kt = 0; Kt < tt.length; Kt++) {
-        const dt = Wt;
-        Wt += rt(tt[Kt], jt, bt), Wt += nt(tt[Kt], tt[Kt + 1]), qt.push({
-          x: dt,
-          width: Wt - dt
+      let eJ = 0;
+      for (const nJ of JJ) eJ = Math.max(eJ, gJ(nJ));
+      const sJ = [];
+      let WJ = tJ(void 0, JJ[0]);
+      for (let nJ = 0; nJ < JJ.length; nJ++) {
+        const eJ = WJ;
+        WJ += pJ(JJ[nJ], ZJ, cJ), WJ += tJ(JJ[nJ], JJ[nJ + 1]), sJ.push({
+          x: eJ,
+          width: WJ - eJ
         })
       }
       return {
-        width: Wt,
-        height: dt + Kt.VERTICAL_PADDING,
-        sizes: qt
+        width: WJ,
+        height: eJ + nJ.VERTICAL_PADDING,
+        sizes: sJ
       }
     }
 
-    function Rt(tt, jt, bt, dt, qt, Kt, Wt) {
-      jt += nt(void 0, tt[0]);
-      for (let Dt = 0; Dt < tt.length; Dt++) {
-        const Qt = zt(tt[Dt], jt, bt, dt, qt, Kt, Wt);
-        jt += 0 === Qt ? 0 : Qt + nt(tt[Dt], tt[Dt + 1])
+    function jJ(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
+      ZJ += tJ(void 0, JJ[0]);
+      for (let PJ = 0; PJ < JJ.length; PJ++) {
+        const xJ = IJ(JJ[PJ], ZJ, cJ, eJ, sJ, nJ, WJ);
+        ZJ += 0 === xJ ? 0 : xJ + tJ(JJ[PJ], JJ[PJ + 1])
       }
     }
 
-    function zt(tt, jt, bt, dt, qt, Qt, Ct, Jt) {
-      var Vt;
-      if ("icon" === tt.kind) {
-        const dt = Qt.iconImage(tt.icon);
-        return dt && Ct.push({
-          image: dt,
-          x: jt,
-          y: bt + Kt.VERTICAL_PADDING / 2,
-          size: tt.size
-        }), tt.size
+    function IJ(JJ, ZJ, cJ, eJ, sJ, xJ, FJ, iJ) {
+      var hJ;
+      if ("icon" === JJ.kind) {
+        const eJ = xJ.iconImage(JJ.icon);
+        return eJ && FJ.push({
+          image: eJ,
+          x: ZJ,
+          y: cJ + nJ.VERTICAL_PADDING / 2,
+          size: JJ.size
+        }), JJ.size
       }
-      if ("rank" === tt.kind) {
-        const Dt = null !== Jt && void 0 !== Jt ? Jt : rt(tt, qt, Qt);
-        return function(tt, jt, bt, dt, qt, Dt, Qt) {
-          var Ct, Jt;
+      if ("rank" === JJ.kind) {
+        const PJ = null !== iJ && void 0 !== iJ ? iJ : pJ(JJ, sJ, xJ);
+        return function(JJ, ZJ, cJ, eJ, sJ, PJ, xJ) {
+          var FJ, iJ;
           const {
-            rank: Vt
-          } = tt;
-          Dt.fillStyle = Vt.mainRGB, Dt.fillRect(jt, bt, dt, qt);
-          const pt = Qt.rankIcon(Vt.icon);
-          if (!pt) return;
-          const It = Wt / pt.height,
-            Tt = jt + (dt - pt.width * It) / 2,
-            nt = bt + (qt - Wt) / 2,
-            ot = new Path2D(pt.path),
-            rt = Kt.TEXT_SHADOW_WIDTH,
-            it = (null === (Ct = Vt.nameTag) || void 0 === Ct ? void 0 : Ct.iconShadowRGB) || "black";
-          for (const Kt of [-1, 1])
-            for (const tt of [-1, 1]) Bt(Dt, ot, Tt + rt * Kt, nt + rt * tt, It, it);
-          Bt(Dt, ot, Tt, nt, It, (null === (Jt = Vt.nameTag) || void 0 === Jt ? void 0 : Jt.iconRGB) || "white")
-        }(tt, jt, bt, Dt, dt, qt, Qt), Dt
+            rank: hJ
+          } = JJ;
+          PJ.fillStyle = hJ.mainRGB, PJ.fillRect(ZJ, cJ, eJ, sJ);
+          const SJ = xJ.rankIcon(hJ.icon);
+          if (!SJ) return;
+          const RJ = WJ / SJ.height,
+            CJ = ZJ + (eJ - SJ.width * RJ) / 2,
+            tJ = cJ + (sJ - WJ) / 2,
+            gJ = new Path2D(SJ.path),
+            pJ = nJ.TEXT_SHADOW_WIDTH,
+            qJ = (null === (FJ = hJ.nameTag) || void 0 === FJ ? void 0 : FJ.iconShadowRGB) || "black";
+          for (const nJ of [-1, 1])
+            for (const JJ of [-1, 1]) LJ(PJ, gJ, CJ + pJ * nJ, tJ + pJ * JJ, RJ, qJ);
+          LJ(PJ, gJ, CJ, tJ, RJ, (null === (iJ = hJ.nameTag) || void 0 === iJ ? void 0 : iJ.iconRGB) || "white")
+        }(JJ, ZJ, cJ, PJ, eJ, sJ, xJ), PJ
       }
-      if (0 === tt.text.length) return 0;
-      const pt = Dt(tt.size);
-      qt.font = pt;
-      const It = null !== Jt && void 0 !== Jt ? Jt : qt.measureText(tt.text).width;
-      return function(tt, jt, bt, dt, qt, Wt) {
-        const Dt = Kt.TEXT_SHADOW_WIDTH;
-        Wt.font = dt, Wt.fillStyle = "black";
-        for (const Kt of [-1, 1])
-          for (const dt of [-1, 1]) Wt.fillText(tt, jt + Dt * Kt, bt + Dt * dt);
-        Wt.fillStyle = qt, Wt.fillText(tt, jt, bt)
-      }(tt.text, jt, bt + dt - Kt.VERTICAL_PADDING + 5, pt, null !== (Vt = tt.colour) && void 0 !== Vt ? Vt : "white", qt), It
+      if (0 === JJ.text.length) return 0;
+      const SJ = PJ(JJ.size);
+      sJ.font = SJ;
+      const RJ = null !== iJ && void 0 !== iJ ? iJ : sJ.measureText(JJ.text).width;
+      return function(JJ, ZJ, cJ, eJ, sJ, WJ) {
+        const PJ = nJ.TEXT_SHADOW_WIDTH;
+        WJ.font = eJ, WJ.fillStyle = "black";
+        for (const nJ of [-1, 1])
+          for (const eJ of [-1, 1]) WJ.fillText(JJ, ZJ + PJ * nJ, cJ + PJ * eJ);
+        WJ.fillStyle = sJ, WJ.fillText(JJ, ZJ, cJ)
+      }(JJ.text, ZJ, cJ + eJ - nJ.VERTICAL_PADDING + 5, SJ, null !== (hJ = JJ.colour) && void 0 !== hJ ? hJ : "white", sJ), RJ
     }
 
-    function lt(tt, jt) {
+    function wJ(JJ, ZJ) {
       for (const {
-          image: bt,
-          x: dt,
-          y: qt,
-          size: Kt
+          image: cJ,
+          x: eJ,
+          y: sJ,
+          size: nJ
         }
-        of tt) jt.imageSmoothingEnabled = !1, jt.drawImage(bt, dt, qt, Kt, Kt)
+        of JJ) ZJ.imageSmoothingEnabled = !1, ZJ.drawImage(cJ, eJ, sJ, nJ, nJ)
     }
 
-    function Bt(tt, jt, bt, dt, qt, Kt) {
-      tt.save(), tt.translate(bt, dt), tt.scale(qt, qt), tt.fillStyle = Kt, tt.fill(jt), tt.restore()
+    function LJ(JJ, ZJ, cJ, eJ, sJ, nJ) {
+      JJ.save(), JJ.translate(cJ, eJ), JJ.scale(sJ, sJ), JJ.fillStyle = nJ, JJ.fill(ZJ), JJ.restore()
     }
   },
-  37697: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => kt,
-      h: () => bj,
-      k: () => Xt,
-      m: () => Ft,
-      o: () => yt,
-      s: () => Lt,
-      t: () => Kj,
-      x: () => Et,
-      A: () => ut
+  37758: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => fJ,
+      e: () => ZZ,
+      f: () => yJ,
+      i: () => BJ,
+      j: () => rJ,
+      m: () => mJ,
+      n: () => sZ,
+      q: () => DJ,
+      s: () => lJ
     });
-    var dt = bt(5224),
-      qt = bt(5251),
-      Kt = bt(35472),
-      Wt = bt(4507),
-      Dt = bt(4504),
-      Qt = bt(1452),
-      Ct = bt(37613),
-      Jt = bt(75),
-      Vt = bt(1290),
-      pt = bt(37638),
-      It = bt(37701),
-      Tt = bt(37707),
-      nt = bt(9289),
-      ot = bt(8702),
-      rt = bt(8882),
-      it = bt(9007),
-      Rt = bt(9159),
-      zt = bt(9176);
-    const lt = {
-      youtube: nt.h,
-      "person-military-pointing": ot.i,
-      sparkle: rt.h,
-      user: it.i,
-      wrench: Rt.f,
-      zap: zt.g,
-      ...pt.c
+    var eJ = cJ(5274),
+      sJ = cJ(5298),
+      nJ = cJ(35483),
+      WJ = cJ(4588),
+      PJ = cJ(4582),
+      xJ = cJ(1416),
+      FJ = cJ(37665),
+      iJ = cJ(80),
+      hJ = cJ(1294),
+      SJ = cJ(37688),
+      RJ = cJ(37761),
+      CJ = cJ(37768),
+      tJ = cJ(9455),
+      gJ = cJ(8886),
+      pJ = cJ(9061),
+      qJ = cJ(9191),
+      jJ = cJ(9330),
+      IJ = cJ(9342);
+    const wJ = {
+      youtube: tJ.h,
+      "person-military-pointing": gJ.e,
+      sparkle: pJ.f,
+      user: qJ.g,
+      wrench: jJ.f,
+      zap: IJ.f,
+      ...SJ.c
     };
 
-    function Bt(tt) {
-      const [jt, bt, , , dt] = tt.icon;
+    function LJ(JJ) {
+      const [ZJ, cJ, , , eJ] = JJ.icon;
       return {
-        width: jt,
-        height: bt,
-        path: "string" === typeof dt ? dt : dt.join(" ")
+        width: ZJ,
+        height: cJ,
+        path: "string" === typeof eJ ? eJ : eJ.join(" ")
       }
     }
-    const Yt = new Map(Object.entries(lt).map((tt => {
-      let [jt, bt] = tt;
-      return [jt, Bt(bt)]
+    const AJ = new Map(Object.entries(wJ).map((JJ => {
+      let [ZJ, cJ] = JJ;
+      return [ZJ, LJ(cJ)]
     })));
-    let Nt = !1;
-    const vt = new Set;
-    var Ot = bt(37713);
-    const St = "Jetbrains Mono",
-      Mt = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      Ht = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    let bJ = !1;
+    const EJ = new Set;
+    var HJ = cJ(37780);
+    const aJ = "Jetbrains Mono",
+      vJ = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
+      zJ = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
 
-    function ct(tt) {
-      return tt.split(",").map((tt => {
-        const [jt, bt = jt] = tt.slice(2).split("-");
-        return [parseInt(jt, 16), parseInt(bt, 16)]
+    function QJ(JJ) {
+      return JJ.split(",").map((JJ => {
+        const [ZJ, cJ = ZJ] = JJ.slice(2).split("-");
+        return [parseInt(ZJ, 16), parseInt(cJ, 16)]
       }))
     }
-    const st = {
-        latin: ct(Mt),
-        rest: ct(Ht)
+    const VJ = {
+        latin: QJ(vJ),
+        rest: QJ(zJ)
       },
-      mt = new RegExp(`[${st.rest.map((tt=>{let[jt,bt]=tt;return`\\u{${jt.toString(16)}}-\\u{${bt.toString(16)}}`})).join("")}]`, "u");
+      GJ = new RegExp(`[${VJ.rest.map((JJ=>{let[ZJ,cJ]=JJ;return`\\u{${ZJ.toString(16)}}-\\u{${cJ.toString(16)}}`})).join("")}]`, "u");
 
-    function et(tt) {
-      return jt => {
-        console.warn(`[bloxd-wasm-client] the text font's ${tt} file did not load`, jt)
+    function kJ(JJ) {
+      return ZJ => {
+        console.warn(`[bloxd-wasm-client] the text font's ${JJ} file did not load`, ZJ)
       }
     }
-    const Ut = 397,
-      Gt = 1,
-      xt = {
-        translate: tt => [tt],
-        keyBindingText: tt => tt,
+    const dJ = 397,
+      MJ = 1,
+      YJ = {
+        translate: JJ => [JJ],
+        keyBindingText: JJ => JJ,
         isFriend: () => !1,
         hiddenNames: {},
         loadsFontRest: !1
       };
-    let ht = null,
-      Zt = 0,
-      Pt = "none";
+    let uJ = null,
+      OJ = 0,
+      KJ = "none";
 
-    function ut() {
-      return Zt
+    function lJ() {
+      return OJ
     }
-    const gt = new Set;
+    const NJ = new Set;
 
-    function Xt(tt) {
-      return gt.add(tt), () => {
-        gt.delete(tt)
+    function yJ(JJ) {
+      return NJ.add(JJ), () => {
+        NJ.delete(JJ)
       }
     }
 
-    function Et() {
-      Zt++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? Pt = "all" : "none" === Pt && (Pt = "notBoards");
-      for (const tt of gt) tt()
-    }(0, pt.n)((() => {
-      Et(!1)
-    })), (0, Qt.y)((() => {
+    function DJ() {
+      OJ++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? KJ = "all" : "none" === KJ && (KJ = "notBoards");
+      for (const JJ of NJ) JJ()
+    }(0, SJ.j)((() => {
+      DJ(!1)
+    })), (0, xJ.u)((() => {
       (function() {
-        const tt = Nt;
-        return Nt = !1, tt
-      })() && Et(!1)
+        const JJ = bJ;
+        return bJ = !1, JJ
+      })() && DJ(!1)
     }));
-    const Ft = new class {
-      constructor(tt) {
-        this.loaded = tt, this.latin = null, this.rest = null, this.restWanted = !1
+    const BJ = new class {
+      constructor(JJ) {
+        this.loaded = JJ, this.latin = null, this.rest = null, this.restWanted = !1
       }
       load() {
         if (null === this.latin) {
-          this.latin = new FontFace(St, `url(${(0,Ot.g)()}) format("woff2")`, {
-            unicodeRange: Mt
-          }).load().then((tt => {
-            document.fonts.add(tt), this.loaded()
-          }), et("Latin"));
-          const tt = new FontFace(St, `url(${(0,Ot.h)()}) format("woff2")`, {
-            unicodeRange: Ht,
+          this.latin = new FontFace(aJ, `url(${(0,HJ.c)()}) format("woff2")`, {
+            unicodeRange: vJ
+          }).load().then((JJ => {
+            document.fonts.add(JJ), this.loaded()
+          }), kJ("Latin"));
+          const JJ = new FontFace(aJ, `url(${(0,HJ.e)()}) format("woff2")`, {
+            unicodeRange: zJ,
             display: "swap"
           });
-          document.fonts.add(tt), tt.loaded.then((() => {
+          document.fonts.add(JJ), JJ.loaded.then((() => {
             this.loaded()
-          }), et("rest")), this.rest = tt, this.restWanted && tt.load()
+          }), kJ("rest")), this.rest = JJ, this.restWanted && JJ.load()
         }
         return this.latin
       }
       loadRest() {
-        var tt;
-        this.restWanted || (this.restWanted = !0, null === (tt = this.rest) || void 0 === tt || tt.load())
+        var JJ;
+        this.restWanted || (this.restWanted = !0, null === (JJ = this.rest) || void 0 === JJ || JJ.load())
       }
-      async untilLoadedFor(tt) {
-        await this.load(), this.loadFor(tt), await document.fonts.load(`16px '${St}'`, tt).catch((jt => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", tt, jt)
+      async untilLoadedFor(JJ) {
+        await this.load(), this.loadFor(JJ), await document.fonts.load(`16px '${aJ}'`, JJ).catch((ZJ => {
+          console.warn("[bloxd-wasm-client] the text font did not load for", JJ, ZJ)
         }))
       }
-      loadFor(tt) {
-        !this.restWanted && mt.test(tt) && this.loadRest()
+      loadFor(JJ) {
+        !this.restWanted && GJ.test(JJ) && this.loadRest()
       }
-    }(Et);
+    }(DJ);
 
-    function yt(tt) {
-      Object.assign(xt, tt), xt.loadsFontRest && Ft.loadRest(), Et(!1)
+    function rJ(JJ) {
+      Object.assign(YJ, JJ), YJ.loadsFontRest && BJ.loadRest(), DJ(!1)
     }
 
-    function Lt(tt) {
-      tt !== ht && (ht = tt, Et())
+    function mJ(JJ) {
+      JJ !== uJ && (uJ = JJ, DJ())
     }
 
-    function kt(tt) {
-      if ("none" === Pt || null === tt) return;
-      tt(Ut, "all" === Pt ? 0 : Gt, new Uint8Array(0)) && (Pt = "none")
+    function fJ(JJ) {
+      if ("none" === KJ || null === JJ) return;
+      JJ(dJ, "all" === KJ ? 0 : MJ, new Uint8Array(0)) && (KJ = "none")
     }
-    const ft = new Map,
-      wt = new Map;
+    const XJ = new Map,
+      UJ = new Map;
 
-    function At(tt, jt, bt) {
-      var dt;
-      const qt = bt ? `${tt}#${bt.join(",")}` : tt,
-        Kt = ft.get(qt);
-      if (Kt) return Kt.image;
-      const Wt = {
-        image: null !== (dt = wt.get(qt)) && void 0 !== dt ? dt : null
+    function TJ(JJ, ZJ, cJ) {
+      var eJ;
+      const sJ = cJ ? `${JJ}#${cJ.join(",")}` : JJ,
+        nJ = XJ.get(sJ);
+      if (nJ) return nJ.image;
+      const WJ = {
+        image: null !== (eJ = UJ.get(sJ)) && void 0 !== eJ ? eJ : null
       };
-      return ft.set(qt, Wt), jt().then((async tt => {
-        if (null === tt) return null;
-        const jt = new Image;
-        jt.crossOrigin = "anonymous", jt.src = tt, await jt.decode();
-        const dt = await createImageBitmap(jt);
-        if (!bt) return dt;
+      return XJ.set(sJ, WJ), ZJ().then((async JJ => {
+        if (null === JJ) return null;
+        const ZJ = new Image;
+        ZJ.crossOrigin = "anonymous", ZJ.src = JJ, await ZJ.decode();
+        const eJ = await createImageBitmap(ZJ);
+        if (!cJ) return eJ;
         try {
-          return function(tt, jt) {
-            let [bt, dt, qt] = jt;
-            const Kt = (0, Ct.h)(tt.width, tt.height),
+          return function(JJ, ZJ) {
+            let [cJ, eJ, sJ] = ZJ;
+            const nJ = (0, FJ.c)(JJ.width, JJ.height),
               {
-                canvas: Wt
-              } = Kt;
-            return Kt.drawImage(tt, 0, 0), Kt.globalCompositeOperation = "multiply", Kt.fillStyle = `rgb(${bt}, ${dt}, ${qt})`, Kt.fillRect(0, 0, Wt.width, Wt.height), Kt.globalCompositeOperation = "destination-in", Kt.drawImage(tt, 0, 0), Wt
-          }(dt, bt)
+                canvas: WJ
+              } = nJ;
+            return nJ.drawImage(JJ, 0, 0), nJ.globalCompositeOperation = "multiply", nJ.fillStyle = `rgb(${cJ}, ${eJ}, ${sJ})`, nJ.fillRect(0, 0, WJ.width, WJ.height), nJ.globalCompositeOperation = "destination-in", nJ.drawImage(JJ, 0, 0), WJ
+          }(eJ, cJ)
         } finally {
-          dt.close()
+          eJ.close()
         }
-      })).then((tt => {
-        ft.get(qt) === Wt && wt.delete(qt), tt !== Wt.image && (Wt.image = tt, Et(!1))
-      }), (jt => {
-        console.warn(`[bloxd-wasm-client] text icon ${tt} did not load`, jt), ft.get(qt) === Wt && (ft.delete(qt), wt.delete(qt), null !== Wt.image && Et(!1))
-      })), Wt.image
-    }(0, It.b)((() => {
-      wt.clear();
-      for (const [tt, {
-          image: jt
-        }] of ft) null !== jt && wt.set(tt, jt);
-      ft.clear(), Et(!1)
+      })).then((JJ => {
+        XJ.get(sJ) === WJ && UJ.delete(sJ), JJ !== WJ.image && (WJ.image = JJ, DJ(!1))
+      }), (ZJ => {
+        console.warn(`[bloxd-wasm-client] text icon ${JJ} did not load`, ZJ), XJ.get(sJ) === WJ && (XJ.delete(sJ), UJ.delete(sJ), null !== WJ.image && DJ(!1))
+      })), WJ.image
+    }(0, RJ.c)((() => {
+      UJ.clear();
+      for (const [JJ, {
+          image: ZJ
+        }] of XJ) null !== ZJ && UJ.set(JJ, ZJ);
+      XJ.clear(), DJ(!1)
     }));
-    const tj = new Set(dt.e),
-      jj = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
+    const oJ = new Set(eJ.c),
+      JZ = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
 
-    function bj() {
-      (0, Tt.d)().catch((() => {}))
+    function ZZ() {
+      (0, CJ.g)().catch((() => {}))
     }
 
-    function dj(tt) {
-      return tj.has(tt) ? At(`icon:${tt}`, (async () => {
-        var jt, bt;
-        return null !== (jt = null === (bt = (0, It.e)()) || void 0 === bt ? void 0 : bt.textureUrl(tt)) && void 0 !== jt ? jt : (await (0, Tt.b)()).ingameIconUrl(tt)
+    function cZ(JJ) {
+      return oJ.has(JJ) ? TJ(`icon:${JJ}`, (async () => {
+        var ZJ, cJ;
+        return null !== (ZJ = null === (cJ = (0, RJ.i)()) || void 0 === cJ ? void 0 : cJ.textureUrl(JJ)) && void 0 !== ZJ ? ZJ : (await (0, CJ.e)()).ingameIconUrl(JJ)
       })) : null
     }
-    let qj = "unasked";
-    const Kj = {
+    let eZ = "unasked";
+    const sZ = {
       get canSeeRealPlayerNames() {
-        return Jt.featureFlags.canSeeRealPlayerNames
+        return iJ.featureFlags.canSeeRealPlayerNames
       },
       get canSeePlayerWrittenText() {
-        return Jt.featureFlags.canSeePlayerWrittenText
+        return iJ.featureFlags.canSeePlayerWrittenText
       },
       get localPlayerDbId() {
-        return ht
+        return uJ
       },
-      shownPlayerName: tt => (0, Vt.g)(tt, xt.hiddenNames),
-      translate: (tt, jt) => {
-        const bt = "object" === typeof jt && null !== jt ? jt : void 0;
-        return xt.translate(tt, (0, Vt.h)(bt, xt.hiddenNames))
+      shownPlayerName: JJ => (0, hJ.f)(JJ, YJ.hiddenNames),
+      translate: (JJ, ZJ) => {
+        const cJ = "object" === typeof ZJ && null !== ZJ ? ZJ : void 0;
+        return YJ.translate(JJ, (0, hJ.h)(cJ, YJ.hiddenNames))
       },
-      keyBindingText: tt => xt.keyBindingText(tt),
-      isFriend: tt => xt.isFriend(tt, xt.hiddenNames),
-      iconImage: function(tt) {
-        if (tj.has(tt)) return dj(tt);
-        if ("unasked" === qj && (qj = "loading", (0, Dt.e)().then((() => {
-            qj = "in", Et(!1)
-          }), (tt => {
-            qj = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", tt)
-          }))), "in" !== qj) return null;
-        const jt = (0, Wt.b)(tt),
-          bt = void 0 === jt ? void 0 : (0, Kt.itemTypeNameOf)(jt);
-        if ("Gun" === bt) return null;
-        const dt = (0, Dt.b)(tt),
-          Qt = void 0 !== bt && jj.has(bt);
-        if (Qt && void 0 === dt) return null;
-        const Ct = void 0 !== jt && "GrayscaleArmour" === (0, Kt.itemTypeOf)(jt) || Object.hasOwn(qt.e, tt),
-          Jt = null !== dt && void 0 !== dt ? dt : tt;
-        return At(Qt ? `block:${Jt}` : `item:${Jt}`, (async () => {
-          var tt, jt;
-          const bt = (0, It.e)(),
-            dt = await (0, Tt.d)();
-          return null !== (tt = null !== (jt = null === bt || void 0 === bt ? void 0 : bt.textureUrl(Jt)) && void 0 !== jt ? jt : dt.itemSpriteUrl(Jt)) && void 0 !== tt ? tt : Qt ? null : dt.notFoundUrl()
-        }), Ct ? (0, qt.f)(tt) : void 0)
+      keyBindingText: JJ => YJ.keyBindingText(JJ),
+      isFriend: JJ => YJ.isFriend(JJ, YJ.hiddenNames),
+      iconImage: function(JJ) {
+        if (oJ.has(JJ)) return cZ(JJ);
+        if ("unasked" === eZ && (eZ = "loading", (0, PJ.e)().then((() => {
+            eZ = "in", DJ(!1)
+          }), (JJ => {
+            eZ = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", JJ)
+          }))), "in" !== eZ) return null;
+        const ZJ = (0, WJ.d)(JJ),
+          cJ = void 0 === ZJ ? void 0 : (0, nJ.itemTypeNameOf)(ZJ);
+        if ("Gun" === cJ) return null;
+        const eJ = (0, PJ.d)(JJ),
+          xJ = void 0 !== cJ && JZ.has(cJ);
+        if (xJ && void 0 === eJ) return null;
+        const FJ = void 0 !== ZJ && "GrayscaleArmour" === (0, nJ.itemTypeOf)(ZJ) || Object.hasOwn(sJ.c, JJ),
+          iJ = null !== eJ && void 0 !== eJ ? eJ : JJ;
+        return TJ(xJ ? `block:${iJ}` : `item:${iJ}`, (async () => {
+          var JJ, ZJ;
+          const cJ = (0, RJ.i)(),
+            eJ = await (0, CJ.g)();
+          return null !== (JJ = null !== (ZJ = null === cJ || void 0 === cJ ? void 0 : cJ.textureUrl(iJ)) && void 0 !== ZJ ? ZJ : eJ.itemSpriteUrl(iJ)) && void 0 !== JJ ? JJ : xJ ? null : eJ.notFoundUrl()
+        }), FJ ? (0, sJ.d)(JJ) : void 0)
       },
-      effectImage: dj,
-      rankIcon: function(tt) {
-        const jt = Yt.get(tt);
-        if (jt) return jt;
-        const bt = (0, Qt.i)(tt, (0, Qt.n)(tt));
-        if (!bt) return (0, Qt.m)("brands") && (0, Qt.m)("solid") ? vt.has(tt) || (vt.add(tt), console.warn(`[bloxd-wasm-client] unknown rank icon "${tt}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : Nt = !0, null;
-        const dt = Bt(bt);
-        return Yt.set(tt, dt), dt
+      effectImage: cZ,
+      rankIcon: function(JJ) {
+        const ZJ = AJ.get(JJ);
+        if (ZJ) return ZJ;
+        const cJ = (0, xJ.e)(JJ, (0, xJ.k)(JJ));
+        if (!cJ) return (0, xJ.h)("brands") && (0, xJ.h)("solid") ? EJ.has(JJ) || (EJ.add(JJ), console.warn(`[bloxd-wasm-client] unknown rank icon "${JJ}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : bJ = !0, null;
+        const eJ = LJ(cJ);
+        return AJ.set(JJ, eJ), eJ
       },
-      glyphsShown: tt => {
-        Ft.loadFor(tt)
+      glyphsShown: JJ => {
+        BJ.loadFor(JJ)
       }
     }
   },
-  37713: (tt, jt, bt) => {
-    function dt() {
-      return bt(37717)
+  37780: (JJ, ZJ, cJ) => {
+    function eJ() {
+      return cJ(37786)
     }
 
-    function qt() {
-      return bt(37725)
+    function sJ() {
+      return cJ(37790)
     }
 
-    function Kt(tt) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(tt)
+    function nJ(JJ) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(JJ)
     }
-    bt.d(jt, {
-      e: () => Kt,
-      g: () => dt,
-      h: () => qt
+    cJ.d(ZJ, {
+      b: () => nJ,
+      c: () => eJ,
+      e: () => sJ
     })
   },
-  37717: (tt, jt, bt) => {
-    tt.exports = bt.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  37786: (JJ, ZJ, cJ) => {
+    JJ.exports = cJ.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  37725: (tt, jt, bt) => {
-    tt.exports = bt.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  37790: (JJ, ZJ, cJ) => {
+    JJ.exports = cJ.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

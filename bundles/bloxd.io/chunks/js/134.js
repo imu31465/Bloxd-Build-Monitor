@@ -1,238 +1,238 @@
 export const id = 134;
 export const ids = [134];
 export const modules = {
-  5922: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => Tt,
-      g: () => zt,
-      j: () => nt,
-      m: () => Rt
+  6009: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => CJ,
+      c: () => IJ,
+      f: () => tJ,
+      h: () => jJ
     });
-    var dt = bt(44),
-      qt = bt(5927),
-      Kt = bt(5088),
-      Wt = bt(1473),
-      Dt = bt(4216),
-      Qt = bt(1116),
-      Ct = bt.n(Qt),
-      Jt = bt(1461),
-      Vt = bt(1880),
-      pt = bt(5949),
-      It = bt(1317);
+    var eJ = cJ(45),
+      sJ = cJ(6012),
+      nJ = cJ(5128),
+      WJ = cJ(1440),
+      PJ = cJ(4317),
+      xJ = cJ(1116),
+      FJ = cJ.n(xJ),
+      iJ = cJ(1427),
+      hJ = cJ(1880),
+      SJ = cJ(6030),
+      RJ = cJ(1317);
 
-    function Tt(tt) {
+    function CJ(JJ) {
       let {
-        label: jt,
-        onClick: bt,
-        checked: dt,
-        circleInfoText: qt,
-        className: Dt,
-        disabled: Qt,
-        note: Jt
-      } = tt;
-      return (0, It.jsxs)("div", {
-        "aria-disabled": Qt || void 0,
+        label: ZJ,
+        onClick: cJ,
+        checked: eJ,
+        circleInfoText: sJ,
+        className: PJ,
+        disabled: xJ,
+        note: iJ
+      } = JJ;
+      return (0, RJ.jsxs)("div", {
+        "aria-disabled": xJ || void 0,
         "data-pad-focusable": !0,
-        className: Ct()("SettingBox CheckboxContainer", {
-          [Dt]: Dt,
-          SettingBoxDisabled: Qt
+        className: FJ()("SettingBox CheckboxContainer", {
+          [PJ]: PJ,
+          SettingBoxDisabled: xJ
         }),
         onClick: () => {
-          Qt || bt(!dt)
+          xJ || cJ(!eJ)
         },
-        children: [(0, It.jsxs)("div", {
+        children: [(0, RJ.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, It.jsx)("label", {
+          children: [(0, RJ.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, It.jsx)(Kt.e, {
+            children: (0, RJ.jsx)(nJ.b, {
               className: "SettingsCheckbox",
-              checked: dt,
-              disabled: Qt,
+              checked: eJ,
+              disabled: xJ,
               onChange: () => {}
             })
-          }), (0, It.jsxs)("div", {
+          }), (0, RJ.jsxs)("div", {
             className: "CheckboxText",
-            children: [jt, qt && (0, It.jsx)("span", {
-              onClick: tt => tt.stopPropagation(),
-              children: (0, It.jsx)(Wt.b, {
+            children: [ZJ, sJ && (0, RJ.jsx)("span", {
+              onClick: JJ => JJ.stopPropagation(),
+              children: (0, RJ.jsx)(WJ.c, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: qt
+                hoverInfo: sJ
               })
             })]
           })]
-        }), Jt && (0, It.jsx)("div", {
+        }), iJ && (0, RJ.jsx)("div", {
           className: "SettingNote",
-          children: Jt
+          children: iJ
         })]
       })
     }
 
-    function nt(tt) {
+    function tJ(JJ) {
       let {
-        name: jt,
-        onChange: bt,
-        min: qt,
-        max: Kt,
-        step: Dt,
-        initValue: Qt,
-        circleInfoText: Jt,
-        format: Vt,
-        className: pt,
-        padStep: Tt,
-        disabled: nt = !1,
-        selectableMax: ot,
-        cappedNote: rt,
-        note: Rt,
-        onChangeComplete: zt
-      } = tt;
-      const [lt, Bt] = (0, dt.useState)(Qt), Yt = (0, dt.useRef)(Qt);
-      (0, dt.useEffect)((() => {
-        Yt.current = Qt, Bt(Qt)
-      }), [Qt]);
-      const Nt = void 0 !== ot && ot < Kt,
-        vt = Nt ? {
-          "--slider-selectable": (ot - qt) / (Kt - qt)
+        name: ZJ,
+        onChange: cJ,
+        min: sJ,
+        max: nJ,
+        step: PJ,
+        initValue: xJ,
+        circleInfoText: iJ,
+        format: hJ,
+        className: SJ,
+        padStep: CJ,
+        disabled: tJ = !1,
+        selectableMax: gJ,
+        cappedNote: pJ,
+        note: jJ,
+        onChangeComplete: IJ
+      } = JJ;
+      const [wJ, LJ] = (0, eJ.useState)(xJ), AJ = (0, eJ.useRef)(xJ);
+      (0, eJ.useEffect)((() => {
+        AJ.current = xJ, LJ(xJ)
+      }), [xJ]);
+      const bJ = void 0 !== gJ && gJ < nJ,
+        EJ = bJ ? {
+          "--slider-selectable": (gJ - sJ) / (nJ - sJ)
         } : void 0,
-        Ot = Nt && rt ? rt : Rt;
-      return (0, It.jsxs)("div", {
-        className: Ct()("SettingBox SettingsSliderDiv", {
-          [pt]: pt,
-          SettingBoxDisabled: nt,
-          SliderCapped: Nt
+        HJ = bJ && pJ ? pJ : jJ;
+      return (0, RJ.jsxs)("div", {
+        className: FJ()("SettingBox SettingsSliderDiv", {
+          [SJ]: SJ,
+          SettingBoxDisabled: tJ,
+          SliderCapped: bJ
         }),
-        style: vt,
-        children: [(0, It.jsxs)("div", {
+        style: EJ,
+        children: [(0, RJ.jsxs)("div", {
           className: "SliderText",
-          children: [`${jt}: ${Vt?Vt(lt):lt}`, Jt && (0, It.jsx)(Wt.b, {
+          children: [`${ZJ}: ${hJ?hJ(wJ):wJ}`, iJ && (0, RJ.jsx)(WJ.c, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: Jt
+            hoverInfo: iJ
           })]
-        }), (0, It.jsx)("div", {
+        }), (0, RJ.jsx)("div", {
           className: "SliderDiv",
-          children: (0, It.jsx)(it, {
-            value: lt,
-            min: qt,
-            max: Kt,
-            step: Dt,
-            onChange: tt => {
-              if (Nt && tt >= ot && lt === ot) return;
-              const jt = Nt ? Math.min(tt, ot) : tt;
-              Yt.current = jt, Bt(jt), bt(jt)
+          children: (0, RJ.jsx)(qJ, {
+            value: wJ,
+            min: sJ,
+            max: nJ,
+            step: PJ,
+            onChange: JJ => {
+              if (bJ && JJ >= gJ && wJ === gJ) return;
+              const ZJ = bJ ? Math.min(JJ, gJ) : JJ;
+              AJ.current = ZJ, LJ(ZJ), cJ(ZJ)
             },
-            onChangeComplete: zt && (() => {
-              zt(Yt.current)
+            onChangeComplete: IJ && (() => {
+              IJ(AJ.current)
             }),
-            format: Vt,
-            padStep: Tt,
-            disabled: nt
+            format: hJ,
+            padStep: CJ,
+            disabled: tJ
           })
-        }), Ot && (0, It.jsx)("div", {
+        }), HJ && (0, RJ.jsx)("div", {
           className: "SettingNote",
-          children: Ot
+          children: HJ
         })]
       })
     }
-    const ot = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const gJ = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function rt(tt) {
-      var jt;
-      return (null !== (jt = String(tt).split(".")[1]) && void 0 !== jt ? jt : "").length
+    function pJ(JJ) {
+      var ZJ;
+      return (null !== (ZJ = String(JJ).split(".")[1]) && void 0 !== ZJ ? ZJ : "").length
     }
 
-    function it(tt) {
+    function qJ(JJ) {
       let {
-        value: jt,
-        min: bt,
-        max: Kt,
-        step: Wt,
-        onChange: Dt,
-        orientation: Qt,
-        reverse: Ct,
-        setIsChanging: Jt,
-        tooltip: Vt,
-        labels: Tt,
-        handleLabel: nt,
-        format: it,
-        onChangeStart: Rt,
-        onChangeComplete: zt,
-        padStep: lt,
-        disabled: Bt = !1
-      } = tt;
-      const Yt = (0, dt.useRef)(null),
-        Nt = (0, dt.useRef)(null);
-      (0, dt.useLayoutEffect)((() => {
-        var tt, jt, bt;
-        const dt = null !== (tt = null === (jt = Yt.current) || void 0 === jt ? void 0 : jt.querySelector(".rangeslider")) && void 0 !== tt ? tt : null;
-        null === dt || void 0 === dt || dt.setAttribute("data-pad-slider", ""), null === dt || void 0 === dt || dt.setAttribute("data-pad-focusable", ""), null === dt || void 0 === dt || null === (bt = dt.querySelector(".rangeslider__handle")) || void 0 === bt || bt.setAttribute("data-pad-slider-handle", ""), Nt.current = dt
-      }), []), (0, dt.useLayoutEffect)((() => {
-        var tt, jt;
-        Bt ? null === (tt = Nt.current) || void 0 === tt || tt.setAttribute("aria-disabled", "true") : null === (jt = Nt.current) || void 0 === jt || jt.removeAttribute("aria-disabled")
-      }), [Bt]);
-      const vt = Math.max(rt(Wt), rt(bt)),
-        Ot = tt => {
-          if (tt >= Kt) return Kt;
-          if (tt <= bt) return bt;
-          const jt = Number((Math.round((tt - bt) / Wt) * Wt + bt).toFixed(vt));
-          return Math.min(Kt, Math.max(bt, jt))
+        value: ZJ,
+        min: cJ,
+        max: nJ,
+        step: WJ,
+        onChange: PJ,
+        orientation: xJ,
+        reverse: FJ,
+        setIsChanging: iJ,
+        tooltip: hJ,
+        labels: CJ,
+        handleLabel: tJ,
+        format: qJ,
+        onChangeStart: jJ,
+        onChangeComplete: IJ,
+        padStep: wJ,
+        disabled: LJ = !1
+      } = JJ;
+      const AJ = (0, eJ.useRef)(null),
+        bJ = (0, eJ.useRef)(null);
+      (0, eJ.useLayoutEffect)((() => {
+        var JJ, ZJ, cJ;
+        const eJ = null !== (JJ = null === (ZJ = AJ.current) || void 0 === ZJ ? void 0 : ZJ.querySelector(".rangeslider")) && void 0 !== JJ ? JJ : null;
+        null === eJ || void 0 === eJ || eJ.setAttribute("data-pad-slider", ""), null === eJ || void 0 === eJ || eJ.setAttribute("data-pad-focusable", ""), null === eJ || void 0 === eJ || null === (cJ = eJ.querySelector(".rangeslider__handle")) || void 0 === cJ || cJ.setAttribute("data-pad-slider-handle", ""), bJ.current = eJ
+      }), []), (0, eJ.useLayoutEffect)((() => {
+        var JJ, ZJ;
+        LJ ? null === (JJ = bJ.current) || void 0 === JJ || JJ.setAttribute("aria-disabled", "true") : null === (ZJ = bJ.current) || void 0 === ZJ || ZJ.removeAttribute("aria-disabled")
+      }), [LJ]);
+      const EJ = Math.max(pJ(WJ), pJ(cJ)),
+        HJ = JJ => {
+          if (JJ >= nJ) return nJ;
+          if (JJ <= cJ) return cJ;
+          const ZJ = Number((Math.round((JJ - cJ) / WJ) * WJ + cJ).toFixed(EJ));
+          return Math.min(nJ, Math.max(cJ, ZJ))
         },
-        St = (0, dt.useRef)(zt);
-      St.current = zt, (0, dt.useEffect)((() => {
-        const tt = Yt.current;
-        if (!tt) return;
-        const jt = tt => {
-          var jt;
-          ot.has(tt.key) && (null === (jt = St.current) || void 0 === jt || jt.call(St))
+        aJ = (0, eJ.useRef)(IJ);
+      aJ.current = IJ, (0, eJ.useEffect)((() => {
+        const JJ = AJ.current;
+        if (!JJ) return;
+        const ZJ = JJ => {
+          var ZJ;
+          gJ.has(JJ.key) && (null === (ZJ = aJ.current) || void 0 === ZJ || ZJ.call(aJ))
         };
-        return tt.addEventListener("keyup", jt), () => {
-          tt.removeEventListener("keyup", jt)
+        return JJ.addEventListener("keyup", ZJ), () => {
+          JJ.removeEventListener("keyup", ZJ)
         }
       }), []);
-      const Mt = (0, dt.useRef)(!1);
-      return (0, pt.f)(Nt, {
-        adjust: tt => {
-          if (Bt) return;
-          const dt = null !== lt && void 0 !== lt ? lt : Math.max(Wt, Math.round((Kt - bt) / 20 / Wt) * Wt),
-            qt = Ot(jt + tt * dt * (Ct ? -1 : 1));
-          qt !== jt && (null === Rt || void 0 === Rt || Rt(), Dt(qt), null === zt || void 0 === zt || zt())
+      const vJ = (0, eJ.useRef)(!1);
+      return (0, SJ.i)(bJ, {
+        adjust: JJ => {
+          if (LJ) return;
+          const eJ = null !== wJ && void 0 !== wJ ? wJ : Math.max(WJ, Math.round((nJ - cJ) / 20 / WJ) * WJ),
+            sJ = HJ(ZJ + JJ * eJ * (FJ ? -1 : 1));
+          sJ !== ZJ && (null === jJ || void 0 === jJ || jJ(), PJ(sJ), null === IJ || void 0 === IJ || IJ())
         },
-        setFraction: tt => {
-          if (Bt) return;
-          const dt = Ot(bt + (Ct ? 1 - tt : tt) * (Kt - bt));
-          dt !== jt && (Mt.current || (Mt.current = !0, null === Rt || void 0 === Rt || Rt()), Dt(dt))
+        setFraction: JJ => {
+          if (LJ) return;
+          const eJ = HJ(cJ + (FJ ? 1 - JJ : JJ) * (nJ - cJ));
+          eJ !== ZJ && (vJ.current || (vJ.current = !0, null === jJ || void 0 === jJ || jJ()), PJ(eJ))
         },
         endDrag: () => {
-          Mt.current && (Mt.current = !1, null === zt || void 0 === zt || zt())
+          vJ.current && (vJ.current = !1, null === IJ || void 0 === IJ || IJ())
         }
-      }), (0, It.jsx)("div", {
-        ref: Yt,
+      }), (0, RJ.jsx)("div", {
+        ref: AJ,
         style: {
           display: "contents"
         },
-        children: (0, It.jsx)(qt.d, {
-          value: jt,
-          min: bt,
-          max: Kt,
-          step: Wt,
-          onChange: tt => {
-            Dt(Ot(tt))
+        children: (0, RJ.jsx)(sJ.b, {
+          value: ZJ,
+          min: cJ,
+          max: nJ,
+          step: WJ,
+          onChange: JJ => {
+            PJ(HJ(JJ))
           },
-          orientation: Qt,
-          reverse: Ct,
-          tooltip: Vt,
-          labels: Tt,
-          handleLabel: nt,
-          format: it,
+          orientation: xJ,
+          reverse: FJ,
+          tooltip: hJ,
+          labels: CJ,
+          handleLabel: tJ,
+          format: qJ,
           onChangeStart: () => {
-            null === Rt || void 0 === Rt || Rt(), null === Jt || void 0 === Jt || Jt(!0)
+            null === jJ || void 0 === jJ || jJ(), null === iJ || void 0 === iJ || iJ(!0)
           },
           onChangeComplete: () => {
-            null === Jt || void 0 === Jt || Jt(!1), null === zt || void 0 === zt || zt()
+            null === iJ || void 0 === iJ || iJ(!1), null === IJ || void 0 === IJ || IJ()
           }
         })
       })
     }
-    async function Rt() {
-      const tt = Jt.NotificationProvider.showPromptPopup({
+    async function jJ() {
+      const JJ = iJ.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -240,456 +240,456 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: ""
       });
-      !0 === await tt.getResult() && (0, Vt.reloadBloxd)()
+      !0 === await JJ.getResult() && (0, hJ.reloadBloxd)()
     }
 
-    function zt(tt) {
+    function IJ(JJ) {
       let {
-        label: jt,
-        options: bt,
-        value: dt,
-        onChange: qt,
-        circleInfoText: Kt
-      } = tt;
-      return (0, It.jsxs)("div", {
+        label: ZJ,
+        options: cJ,
+        value: eJ,
+        onChange: sJ,
+        circleInfoText: nJ
+      } = JJ;
+      return (0, RJ.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, It.jsxs)("div", {
+        children: [(0, RJ.jsxs)("div", {
           className: "SliderText",
-          children: [jt, Kt && (0, It.jsx)(Wt.b, {
+          children: [ZJ, nJ && (0, RJ.jsx)(WJ.c, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: Kt
+            hoverInfo: nJ
           })]
-        }), (0, It.jsx)(Dt.d, {
-          ariaLabel: jt,
-          options: bt,
-          value: dt,
-          onChange: qt
+        }), (0, RJ.jsx)(PJ.c, {
+          ariaLabel: ZJ,
+          options: cJ,
+          value: eJ,
+          onChange: sJ
         })]
       })
     }
   },
-  7631: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      default: () => wt
+  7737: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      default: () => UJ
     });
-    var dt = bt(44),
-      qt = bt(1616),
-      Kt = bt(7528),
-      Wt = bt(1246),
-      Dt = bt(348),
-      Qt = bt(1639),
-      Ct = bt(1427),
-      Jt = bt(1600),
-      Vt = bt(1545),
-      pt = bt(1473),
-      It = bt(1720),
-      Tt = bt(3685),
-      nt = bt(3815),
-      ot = bt(5295),
-      rt = bt(1136),
-      it = bt(1590),
-      Rt = bt(75),
-      zt = bt(1204);
-    const lt = bt.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
-    var Bt = bt(1116),
-      Yt = bt.n(Bt),
-      Nt = bt(1434),
-      vt = bt(1461),
-      Ot = bt(7522),
-      St = bt(1317);
-    const Mt = (0, dt.lazy)((() => Promise.all([bt.e(128), bt.e(91), bt.e(157), bt.e(156), bt.e(135), bt.e(716)]).then((() => bt(7556))).then((tt => ({
-      default: tt.ShaderPackPublishForm
+    var eJ = cJ(45),
+      sJ = cJ(1623),
+      nJ = cJ(7638),
+      WJ = cJ(1247),
+      PJ = cJ(378),
+      xJ = cJ(1646),
+      FJ = cJ(1400),
+      iJ = cJ(1610),
+      hJ = cJ(1536),
+      SJ = cJ(1440),
+      RJ = cJ(1725),
+      CJ = cJ(3768),
+      tJ = cJ(3904),
+      gJ = cJ(5369),
+      pJ = cJ(1138),
+      qJ = cJ(1591),
+      jJ = cJ(80),
+      IJ = cJ(1201);
+    const wJ = cJ.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
+    var LJ = cJ(1116),
+      AJ = cJ.n(LJ),
+      bJ = cJ(1409),
+      EJ = cJ(1427),
+      HJ = cJ(7630),
+      aJ = cJ(1317);
+    const vJ = (0, eJ.lazy)((() => Promise.all([cJ.e(128), cJ.e(91), cJ.e(157), cJ.e(156), cJ.e(135), cJ.e(716)]).then((() => cJ(7668))).then((JJ => ({
+      default: JJ.ShaderPackPublishForm
     })))));
 
-    function Ht(tt) {
+    function zJ(JJ) {
       let {
-        details: jt,
-        owner: bt,
-        onChanged: qt
-      } = tt;
+        details: ZJ,
+        owner: cJ,
+        onChanged: sJ
+      } = JJ;
       const {
-        t: Wt
-      } = (0, zt.J)(), Dt = (0, Jt.useNavigatePreserveSearch)(), {
-        userContext: Qt
-      } = (0, rt.d)(), [pt, It] = (0, dt.useState)(!1), [Tt, nt] = (0, dt.useState)(null), [ot, Rt] = (0, dt.useState)(!1), {
-        packId: lt,
-        name: Bt,
-        description: Ht,
-        live: ct
-      } = jt;
-      async function st(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qt;
-        It(!0), nt(null);
+        t: WJ
+      } = (0, IJ.y)(), PJ = (0, iJ.useNavigatePreserveSearch)(), {
+        userContext: xJ
+      } = (0, pJ.b)(), [SJ, RJ] = (0, eJ.useState)(!1), [CJ, tJ] = (0, eJ.useState)(null), [gJ, jJ] = (0, eJ.useState)(!1), {
+        packId: wJ,
+        name: LJ,
+        description: zJ,
+        live: QJ
+      } = ZJ;
+      async function VJ(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sJ;
+        RJ(!0), tJ(null);
         try {
-          await tt(), jt()
-        } catch (bt) {
-          console.error("Failed to change a shader pack", bt), nt((0, Ot.w)(bt, Wt, "shaderPackListing:ownerActionFailed"))
+          await JJ(), ZJ()
+        } catch (cJ) {
+          console.error("Failed to change a shader pack", cJ), tJ((0, HJ.A)(cJ, WJ, "shaderPackListing:ownerActionFailed"))
         } finally {
-          It(!1)
+          RJ(!1)
         }
       }
-      const mt = (0, Ot.r)(Qt);
-      return (0, St.jsxs)("section", {
+      const GJ = (0, HJ.v)(xJ);
+      return (0, aJ.jsxs)("section", {
         className: "ShaderPackOwnerPanel",
-        children: [(0, St.jsx)("h2", {
+        children: [(0, aJ.jsx)("h2", {
           className: "ShaderPackSectionTitle",
-          children: Wt("general:manage")
-        }), (0, Ot.R)(bt, !(null === ct || void 0 === ct || !ct.renderId), Date.now(), Wt).map((tt => (0, St.jsxs)("div", {
-          className: Yt()("ShaderPackOwnerNotice", {
-            Warning: "warning" === tt.tone
+          children: WJ("general:manage")
+        }), (0, HJ._)(cJ, !(null === QJ || void 0 === QJ || !QJ.renderId), Date.now(), WJ).map((JJ => (0, aJ.jsxs)("div", {
+          className: AJ()("ShaderPackOwnerNotice", {
+            Warning: "warning" === JJ.tone
           }),
-          children: [(0, St.jsx)(Nt.d, {
-            name: "warning" === tt.tone ? "triangle-exclamation" : "circle-info"
-          }), (0, St.jsxs)("div", {
-            children: [tt.text, tt.detail && (0, St.jsx)("pre", {
+          children: [(0, aJ.jsx)(bJ.e, {
+            name: "warning" === JJ.tone ? "triangle-exclamation" : "circle-info"
+          }), (0, aJ.jsxs)("div", {
+            children: [JJ.text, JJ.detail && (0, aJ.jsx)("pre", {
               className: "ShaderPackOwnerNoticeDetail",
-              children: tt.detail
+              children: JJ.detail
             })]
           })]
-        }, tt.text))), jt.ban && (0, St.jsxs)("div", {
+        }, JJ.text))), ZJ.ban && (0, aJ.jsxs)("div", {
           className: "ShaderPackOwnerNotice Warning",
-          children: [(0, St.jsx)(Nt.d, {
+          children: [(0, aJ.jsx)(bJ.e, {
             name: "ban"
-          }), (0, St.jsxs)("div", {
-            children: ["Banned by ", jt.ban.byName, " on ", new Date(jt.ban.at).toLocaleString()]
+          }), (0, aJ.jsxs)("div", {
+            children: ["Banned by ", ZJ.ban.byName, " on ", new Date(ZJ.ban.at).toLocaleString()]
           })]
-        }), Tt && (0, St.jsx)("div", {
+        }), CJ && (0, aJ.jsx)("div", {
           className: "ShaderPackOwnerError",
-          children: Tt
-        }), (0, St.jsxs)("div", {
+          children: CJ
+        }), (0, aJ.jsxs)("div", {
           className: "ShaderPackOwnerActions",
-          children: [(0, St.jsxs)(Vt.P, {
-            disabled: pt,
+          children: [(0, aJ.jsxs)(hJ.X, {
+            disabled: SJ,
             onClick: () => {
               !async function() {
-                const tt = await vt.NotificationProvider.showInputPopup({
+                const JJ = await EJ.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:renameTitle",
-                  initialValue: Bt,
-                  maxLength: Kt.A,
+                  initialValue: LJ,
+                  maxLength: nJ.z,
                   submitText: "general:save",
-                  validate: tt => tt.trim().length < Kt.E ? Wt("shaderPackListing:nameTooShort", {
-                    min: String(Kt.E)
+                  validate: JJ => JJ.trim().length < nJ.C ? WJ("shaderPackListing:nameTooShort", {
+                    min: String(nJ.C)
                   }) : null
                 }).getResult();
-                "notificationTornDown" !== tt && "submit" === (null === tt || void 0 === tt ? void 0 : tt.type) && tt.value.trim() !== Bt && await st((() => it.c.updateShaderPack(Qt, {
-                  packId: lt,
-                  name: tt.value.trim()
+                "notificationTornDown" !== JJ && "submit" === (null === JJ || void 0 === JJ ? void 0 : JJ.type) && JJ.value.trim() !== LJ && await VJ((() => qJ.b.updateShaderPack(xJ, {
+                  packId: wJ,
+                  name: JJ.value.trim()
                 })))
               }()
             },
-            children: [(0, St.jsx)(Nt.d, {
+            children: [(0, aJ.jsx)(bJ.e, {
               name: "pen"
-            }), " ", Wt("shaderPackListing:rename")]
-          }), (0, St.jsxs)(Vt.P, {
-            disabled: pt,
+            }), " ", WJ("shaderPackListing:rename")]
+          }), (0, aJ.jsxs)(hJ.X, {
+            disabled: SJ,
             onClick: () => {
               !async function() {
-                const tt = await vt.NotificationProvider.showInputPopup({
+                const JJ = await EJ.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:editDescription",
-                  initialValue: Ht,
-                  maxLength: Kt.w,
+                  initialValue: zJ,
+                  maxLength: nJ.p,
                   multiline: !0,
                   allowEmptySubmit: !0,
                   submitText: "general:save"
                 }).getResult();
-                "notificationTornDown" !== tt && "submit" === (null === tt || void 0 === tt ? void 0 : tt.type) && tt.value.trim() !== Ht && await st((() => it.c.updateShaderPack(Qt, {
-                  packId: lt,
-                  description: tt.value.trim()
+                "notificationTornDown" !== JJ && "submit" === (null === JJ || void 0 === JJ ? void 0 : JJ.type) && JJ.value.trim() !== zJ && await VJ((() => qJ.b.updateShaderPack(xJ, {
+                  packId: wJ,
+                  description: JJ.value.trim()
                 })))
               }()
             },
-            children: [(0, St.jsx)(Nt.d, {
+            children: [(0, aJ.jsx)(bJ.e, {
               name: "file-lines"
-            }), " ", Wt("shaderPackListing:editDescription")]
-          }), (0, St.jsxs)(Vt.P, {
-            disabled: pt || bt.isBanned && !bt.listed,
+            }), " ", WJ("shaderPackListing:editDescription")]
+          }), (0, aJ.jsxs)(hJ.X, {
+            disabled: SJ || cJ.isBanned && !cJ.listed,
             onClick: () => {
-              st((() => it.c.updateShaderPack(Qt, {
-                packId: lt,
-                listed: !bt.listed
+              VJ((() => qJ.b.updateShaderPack(xJ, {
+                packId: wJ,
+                listed: !cJ.listed
               })))
             },
-            children: [(0, St.jsx)(Nt.d, {
-              name: bt.listed ? "eye-slash" : "eye"
-            }), " ", Wt(bt.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
-          }), !bt.isBanned && (0, St.jsxs)(Vt.f, {
-            disabled: pt,
+            children: [(0, aJ.jsx)(bJ.e, {
+              name: cJ.listed ? "eye-slash" : "eye"
+            }), " ", WJ(cJ.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
+          }), !cJ.isBanned && (0, aJ.jsxs)(hJ.e, {
+            disabled: SJ,
             onClick: () => {
-              Rt(!ot)
+              jJ(!gJ)
             },
-            children: [(0, St.jsx)(Nt.d, {
+            children: [(0, aJ.jsx)(bJ.e, {
               name: "upload"
-            }), " ", Wt("shaderPackListing:uploadVersion")]
-          }), (0, St.jsxs)(Vt.I, {
-            disabled: pt || bt.isBanned,
+            }), " ", WJ("shaderPackListing:uploadVersion")]
+          }), (0, aJ.jsxs)(hJ.S, {
+            disabled: SJ || cJ.isBanned,
             onClick: () => {
               !async function() {
-                !0 === await vt.NotificationProvider.showPromptPopup({
+                !0 === await EJ.NotificationProvider.showPromptPopup({
                   title: "shaderPackListing:deleteTitle",
                   subtitle: "shaderPackListing:deleteSubtitle",
                   confirmText: "general:delete",
                   cancelText: "general:cancel",
                   destructive: !0
-                }).getResult() && await st((() => it.c.deleteShaderPack(Qt, lt)), (() => {
-                  Dt(`${Ot.Q}?section=mine`, {
+                }).getResult() && await VJ((() => qJ.b.deleteShaderPack(xJ, wJ)), (() => {
+                  PJ(`${HJ.W}?section=mine`, {
                     replace: !0
                   })
                 }))
               }()
             },
-            children: [(0, St.jsx)(Nt.d, {
+            children: [(0, aJ.jsx)(bJ.e, {
               name: "trash-can"
-            }), " ", Wt("general:delete")]
-          }), mt && (0, St.jsxs)(Vt.I, {
-            disabled: pt,
+            }), " ", WJ("general:delete")]
+          }), GJ && (0, aJ.jsxs)(hJ.S, {
+            disabled: SJ,
             onClick: () => {
-              st((() => it.c.setShaderPackBanned(Qt, lt, !bt.isBanned)))
+              VJ((() => qJ.b.setShaderPackBanned(xJ, wJ, !cJ.isBanned)))
             },
-            children: [(0, St.jsx)(Nt.d, {
-              name: bt.isBanned ? "circle-check" : "ban"
-            }), " ", bt.isBanned ? "Unban" : "Ban"]
+            children: [(0, aJ.jsx)(bJ.e, {
+              name: cJ.isBanned ? "circle-check" : "ban"
+            }), " ", cJ.isBanned ? "Unban" : "Ban"]
           })]
-        }), ot && (0, St.jsx)(dt.Suspense, {
-          fallback: (0, St.jsx)(Ct.b, {}),
-          children: (0, St.jsx)(Mt, {
+        }), gJ && (0, aJ.jsx)(eJ.Suspense, {
+          fallback: (0, aJ.jsx)(FJ.d, {}),
+          children: (0, aJ.jsx)(vJ, {
             existing: {
-              packId: lt,
-              name: Bt,
-              description: Ht
+              packId: wJ,
+              name: LJ,
+              description: zJ
             },
             onPublished: () => {
-              Rt(!1), qt()
+              jJ(!1), sJ()
             }
           })
         })]
       })
     }
-    var ct = bt(64),
-      st = bt(2031),
-      mt = bt(1308),
-      et = bt(5949),
-      Ut = bt(1215),
-      Gt = bt(7532),
-      xt = bt(7530),
-      ht = bt(7543);
+    var QJ = cJ(56),
+      VJ = cJ(2040),
+      GJ = cJ(1308),
+      kJ = cJ(6030),
+      dJ = cJ(1215),
+      MJ = cJ(7650),
+      YJ = cJ(7646),
+      uJ = cJ(7656);
 
-    function Zt(tt) {
+    function OJ(JJ) {
       let {
-        item: jt
-      } = tt;
+        item: ZJ
+      } = JJ;
       const {
-        t: bt
-      } = (0, zt.J)(), [qt] = (0, Gt.f)(), [Wt, Dt] = (0, dt.useState)(qt), [Qt, Ct] = (0, dt.useState)(!1), [Jt, Vt] = (0, dt.useState)(!1), {
-        s3Url: pt
-      } = Ut.clientSideServerUrls, {
-        width: It,
-        height: Tt
-      } = Kt.x.large, nt = (0, Kt.y)(pt, jt, Wt, "large"), {
-        renderVersion: ot
-      } = jt;
-      return (0, St.jsxs)("div", {
+        t: cJ
+      } = (0, IJ.y)(), [sJ] = (0, MJ.e)(), [WJ, PJ] = (0, eJ.useState)(sJ), [xJ, FJ] = (0, eJ.useState)(!1), [iJ, hJ] = (0, eJ.useState)(!1), {
+        s3Url: SJ
+      } = dJ.clientSideServerUrls, {
+        width: RJ,
+        height: CJ
+      } = nJ.s.large, tJ = (0, nJ.w)(SJ, ZJ, WJ, "large"), {
+        renderVersion: gJ
+      } = ZJ;
+      return (0, aJ.jsxs)("div", {
         className: "ShaderPackPreviews",
-        children: [(0, St.jsx)(ht.e, {
-          selected: Wt,
-          onSelect: tt => {
-            Dt(tt), Ct(!1)
+        children: [(0, aJ.jsx)(uJ.c, {
+          selected: WJ,
+          onSelect: JJ => {
+            PJ(JJ), FJ(!1)
           },
-          imageUrl: tt => (0, Kt.y)(pt, jt, tt, "thumb")
-        }), (0, St.jsxs)("div", {
+          imageUrl: JJ => (0, nJ.w)(SJ, ZJ, JJ, "thumb")
+        }), (0, aJ.jsxs)("div", {
           className: "ShaderPackPreviewStage",
-          children: [!Qt && (0, St.jsxs)("button", {
+          children: [!xJ && (0, aJ.jsxs)("button", {
             type: "button",
             className: "ShaderPackPreviewMain",
-            title: null === ot ? void 0 : bt("shaderPackListing:fullSize"),
-            disabled: null === ot,
+            title: null === gJ ? void 0 : cJ("shaderPackListing:fullSize"),
+            disabled: null === gJ,
             onClick: () => {
-              Vt(!0)
+              hJ(!0)
             },
-            children: [(0, St.jsx)("img", {
-              src: nt,
-              width: It,
-              height: Tt,
-              alt: bt(Ot.ab[Wt]),
+            children: [(0, aJ.jsx)("img", {
+              src: tJ,
+              width: RJ,
+              height: CJ,
+              alt: cJ(HJ.gb[WJ]),
               draggable: !1
-            }), (0, St.jsx)(xt.b, {
-              item: jt
+            }), (0, aJ.jsx)(YJ.e, {
+              item: ZJ
             })]
-          }), !Qt && null !== ot && (0, St.jsxs)(Xt, {
+          }), !xJ && null !== gJ && (0, aJ.jsxs)(yJ, {
             side: "Right",
             onClick: () => {
-              Ct(!0)
+              FJ(!0)
             },
-            children: [(0, St.jsx)(Nt.d, {
+            children: [(0, aJ.jsx)(bJ.e, {
               name: "arrows-left-right"
-            }), " ", bt("shaderPackListing:compare")]
-          }), Qt && null !== ot && (0, St.jsx)(gt, {
-            item: jt,
-            packUrl: nt,
-            baselineUrl: (0, Kt.s)(pt, ot, Wt, "large")
-          }), Qt && (0, St.jsx)(Xt, {
+            }), " ", cJ("shaderPackListing:compare")]
+          }), xJ && null !== gJ && (0, aJ.jsx)(NJ, {
+            item: ZJ,
+            packUrl: tJ,
+            baselineUrl: (0, nJ.l)(SJ, gJ, WJ, "large")
+          }), xJ && (0, aJ.jsx)(yJ, {
             side: "Left",
             onClick: () => {
-              Ct(!1)
+              FJ(!1)
             },
-            children: bt("shaderPackListing:withPack")
-          }), Qt && (0, St.jsx)(Xt, {
+            children: cJ("shaderPackListing:withPack")
+          }), xJ && (0, aJ.jsx)(yJ, {
             side: "Right",
             onClick: () => {
-              Ct(!1)
+              FJ(!1)
             },
-            children: bt("shaderPackListing:withoutPack")
+            children: cJ("shaderPackListing:withoutPack")
           })]
-        }), Jt && (0, St.jsx)(Pt, {
-          fullUrl: (0, Kt.y)(pt, jt, Wt, "full"),
-          largeUrl: nt,
-          alt: bt(Ot.ab[Wt]),
+        }), iJ && (0, aJ.jsx)(KJ, {
+          fullUrl: (0, nJ.w)(SJ, ZJ, WJ, "full"),
+          largeUrl: tJ,
+          alt: cJ(HJ.gb[WJ]),
           onClose: () => {
-            Vt(!1)
+            hJ(!1)
           }
         })]
       })
     }
 
-    function Pt(tt) {
+    function KJ(JJ) {
       let {
-        fullUrl: jt,
-        largeUrl: bt,
-        alt: qt,
-        onClose: Kt
-      } = tt;
-      const Wt = (0, dt.useRef)(null);
-      return (0, mt.m)("popup", Wt, Kt), (0, dt.useEffect)((() => {
-        function tt(tt) {
-          "Escape" === tt.key && (tt.stopPropagation(), Kt())
+        fullUrl: ZJ,
+        largeUrl: cJ,
+        alt: sJ,
+        onClose: nJ
+      } = JJ;
+      const WJ = (0, eJ.useRef)(null);
+      return (0, GJ.r)("popup", WJ, nJ), (0, eJ.useEffect)((() => {
+        function JJ(JJ) {
+          "Escape" === JJ.key && (JJ.stopPropagation(), nJ())
         }
-        return window.addEventListener("keydown", tt, !0), () => {
-          window.removeEventListener("keydown", tt, !0)
+        return window.addEventListener("keydown", JJ, !0), () => {
+          window.removeEventListener("keydown", JJ, !0)
         }
-      }), [Kt]), (0, ct.createPortal)((0, St.jsxs)("div", {
-        ref: Wt,
+      }), [nJ]), (0, QJ.createPortal)((0, aJ.jsxs)("div", {
+        ref: WJ,
         className: "ShaderPackFullSize",
-        onClick: Kt,
-        children: [(0, St.jsx)("img", {
+        onClick: nJ,
+        children: [(0, aJ.jsx)("img", {
           className: "ShaderPackFullSizeImage",
-          src: jt,
-          alt: qt,
+          src: ZJ,
+          alt: sJ,
           draggable: !1,
           style: {
-            backgroundImage: `url(${bt})`
+            backgroundImage: `url(${cJ})`
           }
-        }), (0, St.jsx)(Vt.n, {
+        }), (0, aJ.jsx)(hJ.m, {
           className: "ShaderPackFullSizeClose",
-          onClick: Kt
+          onClick: nJ
         })]
       }), document.body)
     }
-    const ut = 5;
+    const lJ = 5;
 
-    function gt(tt) {
+    function NJ(JJ) {
       let {
-        item: jt,
-        packUrl: bt,
-        baselineUrl: qt
-      } = tt;
+        item: ZJ,
+        packUrl: cJ,
+        baselineUrl: sJ
+      } = JJ;
       const {
-        t: Wt
-      } = (0, zt.J)(), [Dt, Qt] = (0, dt.useState)(50), Ct = (0, dt.useRef)(!1), Jt = (0, dt.useRef)(null), {
-        width: Vt,
-        height: pt
-      } = Kt.x.large;
+        t: WJ
+      } = (0, IJ.y)(), [PJ, xJ] = (0, eJ.useState)(50), FJ = (0, eJ.useRef)(!1), iJ = (0, eJ.useRef)(null), {
+        width: hJ,
+        height: SJ
+      } = nJ.s.large;
 
-      function It(tt) {
-        Qt((jt => (0, st.h)(jt + tt, 0, 100)))
+      function RJ(JJ) {
+        xJ((ZJ => (0, VJ.d)(ZJ + JJ, 0, 100)))
       }
 
-      function Tt(tt) {
-        const jt = tt.currentTarget.getBoundingClientRect();
-        Qt((0, st.h)((tt.clientX - jt.left) / jt.width * 100, 0, 100))
+      function CJ(JJ) {
+        const ZJ = JJ.currentTarget.getBoundingClientRect();
+        xJ((0, VJ.d)((JJ.clientX - ZJ.left) / ZJ.width * 100, 0, 100))
       }
-      return (0, et.f)(Jt, {
-        adjust: tt => {
-          It(tt * ut)
+      return (0, kJ.i)(iJ, {
+        adjust: JJ => {
+          RJ(JJ * lJ)
         },
-        setFraction: tt => {
-          Qt(100 * tt)
+        setFraction: JJ => {
+          xJ(100 * JJ)
         },
         endDrag: () => {}
-      }), (0, St.jsxs)("div", {
-        ref: Jt,
+      }), (0, aJ.jsxs)("div", {
+        ref: iJ,
         className: "ShaderPackCompare",
         "data-pad-slider": "",
         "data-pad-focusable": "",
         role: "slider",
         tabIndex: 0,
-        "aria-label": Wt("shaderPackListing:compare"),
+        "aria-label": WJ("shaderPackListing:compare"),
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(Dt),
+        "aria-valuenow": Math.round(PJ),
         style: {
-          "--split": `${Dt}%`
+          "--split": `${PJ}%`
         },
-        onKeyDown: function(tt) {
-          const jt = "ArrowLeft" === tt.key ? -ut : "ArrowRight" === tt.key ? ut : 0;
-          0 !== jt && (tt.preventDefault(), It(jt))
+        onKeyDown: function(JJ) {
+          const ZJ = "ArrowLeft" === JJ.key ? -lJ : "ArrowRight" === JJ.key ? lJ : 0;
+          0 !== ZJ && (JJ.preventDefault(), RJ(ZJ))
         },
-        onPointerDown: tt => {
-          Ct.current = !0, tt.currentTarget.setPointerCapture(tt.pointerId), Tt(tt)
+        onPointerDown: JJ => {
+          FJ.current = !0, JJ.currentTarget.setPointerCapture(JJ.pointerId), CJ(JJ)
         },
-        onPointerMove: tt => {
-          Ct.current && Tt(tt)
+        onPointerMove: JJ => {
+          FJ.current && CJ(JJ)
         },
         onPointerUp: () => {
-          Ct.current = !1
+          FJ.current = !1
         },
         onPointerCancel: () => {
-          Ct.current = !1
+          FJ.current = !1
         },
-        children: [(0, St.jsx)("img", {
+        children: [(0, aJ.jsx)("img", {
           className: "ShaderPackCompareBaseline",
-          src: qt,
-          width: Vt,
-          height: pt,
+          src: sJ,
+          width: hJ,
+          height: SJ,
           alt: "",
           draggable: !1,
           style: {
-            backgroundImage: `url(${bt})`
+            backgroundImage: `url(${cJ})`
           }
-        }), (0, St.jsx)("div", {
+        }), (0, aJ.jsx)("div", {
           className: "ShaderPackCompareLine"
-        }), (0, St.jsx)("img", {
+        }), (0, aJ.jsx)("img", {
           className: "ShaderPackComparePack",
-          src: bt,
-          width: Vt,
-          height: pt,
+          src: cJ,
+          width: hJ,
+          height: SJ,
           alt: "",
           draggable: !1
-        }), (0, St.jsx)(xt.b, {
-          item: jt,
+        }), (0, aJ.jsx)(YJ.e, {
+          item: ZJ,
           className: "ShaderPackCompareNotice"
         })]
       })
     }
 
-    function Xt(tt) {
+    function yJ(JJ) {
       let {
-        side: jt,
-        onClick: bt,
-        children: dt
-      } = tt;
-      return (0, St.jsx)("button", {
+        side: ZJ,
+        onClick: cJ,
+        children: eJ
+      } = JJ;
+      return (0, aJ.jsx)("button", {
         type: "button",
-        className: `ShaderPackStageButton ${jt}`,
-        onClick: bt,
-        children: (0, St.jsx)("span", {
+        className: `ShaderPackStageButton ${ZJ}`,
+        onClick: cJ,
+        children: (0, aJ.jsx)("span", {
           className: "ShaderPackStageButtonFace SmallTextBold",
-          children: dt
+          children: eJ
         })
       })
     }
-    var Et = bt(5922),
-      Ft = bt(319),
-      yt = bt(7629);
-    const Lt = {
+    var DJ = cJ(6009),
+      BJ = cJ(351),
+      rJ = cJ(7729);
+    const mJ = {
       compiler: "shaderPack:compilerUnavailable",
       download: "shaderPackListing:useDownloadFailed",
       apiVersion: "shaderPackListing:useOtherApiVersion",
@@ -698,349 +698,349 @@ export const modules = {
       save: "shaderPack:saveFailed"
     };
 
-    function kt(tt) {
+    function fJ(JJ) {
       const {
-        userContext: jt
-      } = (0, rt.d)(), [qt, Kt] = (0, dt.useState)(null), [Wt, Dt] = (0, dt.useState)(!1), [Qt, Ct] = (0, dt.useState)(!1), [Jt, Vt] = (0, dt.useState)(null), pt = null === tt || void 0 === tt ? void 0 : tt.packId, It = null === tt || void 0 === tt ? void 0 : tt.sourceHash;
-      return (0, dt.useEffect)((() => {
-        if (Dt(!1), Vt(null), void 0 === pt) return;
-        let tt = !1;
-        return Promise.all([(0, Rt.hasUsableWebGpuAdapter)(), (0, yt.h)()]).then((jt => {
-          let [bt, dt] = jt;
-          var qt;
-          tt || (Kt(bt), Dt((null === dt || void 0 === dt || null === (qt = dt.listing) || void 0 === qt ? void 0 : qt.packId) === pt && dt.listing.sourceHash === It))
-        })).catch((jt => {
-          console.error("Failed to check whether this shader pack can be used", jt), tt || Kt(!1)
+        userContext: ZJ
+      } = (0, pJ.b)(), [sJ, nJ] = (0, eJ.useState)(null), [WJ, PJ] = (0, eJ.useState)(!1), [xJ, FJ] = (0, eJ.useState)(!1), [iJ, hJ] = (0, eJ.useState)(null), SJ = null === JJ || void 0 === JJ ? void 0 : JJ.packId, RJ = null === JJ || void 0 === JJ ? void 0 : JJ.sourceHash;
+      return (0, eJ.useEffect)((() => {
+        if (PJ(!1), hJ(null), void 0 === SJ) return;
+        let JJ = !1;
+        return Promise.all([(0, jJ.hasUsableWebGpuAdapter)(), (0, rJ.f)()]).then((ZJ => {
+          let [cJ, eJ] = ZJ;
+          var sJ;
+          JJ || (nJ(cJ), PJ((null === eJ || void 0 === eJ || null === (sJ = eJ.listing) || void 0 === sJ ? void 0 : sJ.packId) === SJ && eJ.listing.sourceHash === RJ))
+        })).catch((ZJ => {
+          console.error("Failed to check whether this shader pack can be used", ZJ), JJ || nJ(!1)
         })), () => {
-          tt = !0
+          JJ = !0
         }
-      }), [pt, It]), {
-        webGpuUsable: qt,
-        inUse: Wt,
-        busy: Qt,
-        errorKey: Jt,
+      }), [SJ, RJ]), {
+        webGpuUsable: sJ,
+        inUse: WJ,
+        busy: xJ,
+        errorKey: iJ,
         use: () => {
-          null !== tt && async function(tt) {
-            Ct(!0), Vt(null);
+          null !== JJ && async function(JJ) {
+            FJ(!0), hJ(null);
             try {
               const {
-                installListedShaderPack: dt
-              } = await Promise.all([bt.e(91), bt.e(157), bt.e(136)]).then((() => bt(42331))), qt = await dt({
-                packId: tt.packId,
-                sourceHash: tt.sourceHash,
-                name: tt.name,
-                ownerName: tt.ownerName,
-                description: tt.description
+                installListedShaderPack: eJ
+              } = await Promise.all([cJ.e(91), cJ.e(157), cJ.e(136)]).then((() => cJ(42476))), sJ = await eJ({
+                packId: JJ.packId,
+                sourceHash: JJ.sourceHash,
+                name: JJ.name,
+                ownerName: JJ.ownerName,
+                description: JJ.description
               });
-              if ("failed" === qt.kind) return void Vt(Lt[qt.reason]);
-              Dt(!0), it.c.recordShaderPackDownload(jt, tt.packId).catch((tt => {
-                console.error("Failed to count a shader pack's download", tt)
-              })), (0, Et.m)()
-            } catch (dt) {
-              console.error("Failed to use the shader pack", dt), Vt("shaderPack:unexpectedError")
+              if ("failed" === sJ.kind) return void hJ(mJ[sJ.reason]);
+              PJ(!0), qJ.b.recordShaderPackDownload(ZJ, JJ.packId).catch((JJ => {
+                console.error("Failed to count a shader pack's download", JJ)
+              })), (0, DJ.h)()
+            } catch (eJ) {
+              console.error("Failed to use the shader pack", eJ), hJ("shaderPack:unexpectedError")
             } finally {
-              Ct(!1)
+              FJ(!1)
             }
-          }(tt)
+          }(JJ)
         }
       }
     }
 
-    function ft(tt) {
+    function XJ(JJ) {
       let {
-        packUse: jt
-      } = tt;
+        packUse: ZJ
+      } = JJ;
       const {
-        t: bt
-      } = (0, zt.J)(), {
-        webGpuUsable: dt,
-        inUse: qt,
-        busy: Kt,
-        errorKey: Wt,
-        use: Dt
-      } = jt;
-      return (0, St.jsxs)("div", {
+        t: cJ
+      } = (0, IJ.y)(), {
+        webGpuUsable: eJ,
+        inUse: sJ,
+        busy: nJ,
+        errorKey: WJ,
+        use: PJ
+      } = ZJ;
+      return (0, aJ.jsxs)("div", {
         className: "ShaderPackUse",
-        children: [(0, St.jsxs)(Vt.q, {
-          disabled: !0 !== dt || qt,
-          loading: Kt,
-          onClick: Dt,
-          children: [(0, St.jsx)(Nt.d, {
-            name: qt ? "check" : "download"
-          }), " ", bt(qt ? "shaderPackListing:inUse" : "shaderPackListing:use")]
-        }), !1 === dt && (0, St.jsx)("div", {
+        children: [(0, aJ.jsxs)(hJ.o, {
+          disabled: !0 !== eJ || sJ,
+          loading: nJ,
+          onClick: PJ,
+          children: [(0, aJ.jsx)(bJ.e, {
+            name: sJ ? "check" : "download"
+          }), " ", cJ(sJ ? "shaderPackListing:inUse" : "shaderPackListing:use")]
+        }), !1 === eJ && (0, aJ.jsx)("div", {
           className: "ShaderPackUseNote",
-          children: bt((0, Ft.o)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
-        }), Wt && (0, St.jsx)("div", {
+          children: cJ((0, BJ.o)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
+        }), WJ && (0, aJ.jsx)("div", {
           className: "ShaderPackUseNote Error",
-          children: bt(Wt)
+          children: cJ(WJ)
         })]
       })
     }
 
-    function wt() {
-      var tt;
+    function UJ() {
+      var JJ;
       const {
-        t: jt
-      } = (0, zt.J)(), bt = (0, Jt.useNavigatePreserveSearch)(), {
-        packId: Kt
-      } = (0, qt.C)(), {
-        userContext: Wt,
-        isUserContextUpdating: Dt
-      } = (0, rt.d)(), [pt, Tt] = (0, dt.useState)(null), [nt, Rt] = (0, dt.useState)(null), [lt, Bt] = (0, dt.useState)(0), Yt = (0, dt.useRef)(0);
+        t: ZJ
+      } = (0, IJ.y)(), cJ = (0, iJ.useNavigatePreserveSearch)(), {
+        packId: nJ
+      } = (0, sJ.y)(), {
+        userContext: WJ,
+        isUserContextUpdating: PJ
+      } = (0, pJ.b)(), [SJ, CJ] = (0, eJ.useState)(null), [tJ, jJ] = (0, eJ.useState)(null), [wJ, LJ] = (0, eJ.useState)(0), AJ = (0, eJ.useRef)(0);
 
-      function Nt() {
-        var tt;
-        null !== (tt = (0, Jt.getPreviousLocation)()) && void 0 !== tt && tt.startsWith(Ot.Q) ? bt(-1) : bt(Ot.Q)
-      }(0, ot.b)(Nt), (0, Gt.b)(), (0, dt.useEffect)((() => {
-        if (Dt || void 0 === Kt) return;
-        const tt = ++Yt.current;
-        Rt(null), it.c.getShaderPack(Wt, Kt).then((jt => {
-          Yt.current === tt && Tt(jt)
-        })).catch((jt => {
-          Yt.current === tt && (console.error("Failed to get the shader pack", jt), Tt(null), Rt({
-            error: jt
+      function bJ() {
+        var JJ;
+        null !== (JJ = (0, iJ.getPreviousLocation)()) && void 0 !== JJ && JJ.startsWith(HJ.W) ? cJ(-1) : cJ(HJ.W)
+      }(0, gJ.c)(bJ), (0, MJ.b)(), (0, eJ.useEffect)((() => {
+        if (PJ || void 0 === nJ) return;
+        const JJ = ++AJ.current;
+        jJ(null), qJ.b.getShaderPack(WJ, nJ).then((ZJ => {
+          AJ.current === JJ && CJ(ZJ)
+        })).catch((ZJ => {
+          AJ.current === JJ && (console.error("Failed to get the shader pack", ZJ), CJ(null), jJ({
+            error: ZJ
           }))
         }))
-      }), [Kt, Wt, Dt, lt]);
-      const vt = () => {
-          Bt((tt => tt + 1))
+      }), [nJ, WJ, PJ, wJ]);
+      const EJ = () => {
+          LJ((JJ => JJ + 1))
         },
-        Mt = (null === pt || void 0 === pt ? void 0 : pt.packId) === Kt ? pt : null,
-        ct = (0, Gt.h)(),
-        st = kt(null !== (tt = null === Mt || void 0 === Mt ? void 0 : Mt.live) && void 0 !== tt ? tt : null),
-        mt = null !== Mt && void 0 !== Mt && Mt.live ? (0, St.jsx)(At, {
-          item: Mt.live,
-          favourites: ct,
-          packUse: st
+        vJ = (null === SJ || void 0 === SJ ? void 0 : SJ.packId) === nJ ? SJ : null,
+        QJ = (0, MJ.h)(),
+        VJ = fJ(null !== (JJ = null === vJ || void 0 === vJ ? void 0 : vJ.live) && void 0 !== JJ ? JJ : null),
+        GJ = null !== vJ && void 0 !== vJ && vJ.live ? (0, aJ.jsx)(TJ, {
+          item: vJ.live,
+          favourites: QJ,
+          packUse: VJ
         }) : null;
-      return (0, St.jsxs)("article", {
+      return (0, aJ.jsxs)("article", {
         className: "ShaderPackInformation AnimFadeIn",
-        children: [null !== Mt && (0, St.jsx)(It.d, {
-          meta: (0, Qt.O)(Mt.name)
-        }), (0, St.jsx)(Vt.d, {
-          onClick: Nt,
-          children: jt("shaderPackListing:backToPacks")
-        }), null === Mt && null === nt && (0, St.jsx)("div", {
+        children: [null !== vJ && (0, aJ.jsx)(RJ.d, {
+          meta: (0, xJ.V)(vJ.name)
+        }), (0, aJ.jsx)(hJ.c, {
+          onClick: bJ,
+          children: ZJ("shaderPackListing:backToPacks")
+        }), null === vJ && null === tJ && (0, aJ.jsx)("div", {
           className: "ShaderPackInformationMessage",
-          children: (0, St.jsx)(Ct.b, {})
-        }), null !== nt && (0, St.jsxs)("div", {
+          children: (0, aJ.jsx)(FJ.d, {})
+        }), null !== tJ && (0, aJ.jsxs)("div", {
           className: "ShaderPackInformationMessage",
-          children: [(0, Ot.w)(nt.error, jt, "shaderPackListing:loadPackFailed"), (0, St.jsx)(Vt.f, {
-            onClick: vt,
-            children: jt("general:tryAgain")
+          children: [(0, HJ.A)(tJ.error, ZJ, "shaderPackListing:loadPackFailed"), (0, aJ.jsx)(hJ.e, {
+            onClick: EJ,
+            children: ZJ("general:tryAgain")
           })]
-        }), null !== Mt && null === nt && (0, St.jsxs)("div", {
+        }), null !== vJ && null === tJ && (0, aJ.jsxs)("div", {
           className: "ShaderPackInformationBody",
-          children: [(0, St.jsxs)("header", {
+          children: [(0, aJ.jsxs)("header", {
             className: "ShaderPackInformationHeader",
-            children: [(0, St.jsx)("h1", {
+            children: [(0, aJ.jsx)("h1", {
               className: "FullyFancyText",
-              children: Mt.name
-            }), mt]
-          }), Mt.live && (0, St.jsx)(Zt, {
-            item: Mt.live
-          }), Mt.live && (0, St.jsx)(tj, {
-            item: Mt.live,
-            ownerPreview: Mt.ownerPreview,
-            bloxdhubSlug: Mt.bloxdhubSlug,
-            actions: mt
-          }), Mt.owner && (0, St.jsx)(Ht, {
-            details: Mt,
-            owner: Mt.owner,
-            onChanged: vt
+              children: vJ.name
+            }), GJ]
+          }), vJ.live && (0, aJ.jsx)(OJ, {
+            item: vJ.live
+          }), vJ.live && (0, aJ.jsx)(oJ, {
+            item: vJ.live,
+            ownerPreview: vJ.ownerPreview,
+            bloxdhubSlug: vJ.bloxdhubSlug,
+            actions: GJ
+          }), vJ.owner && (0, aJ.jsx)(zJ, {
+            details: vJ,
+            owner: vJ.owner,
+            onChanged: EJ
           })]
         })]
       })
     }
 
-    function At(tt) {
+    function TJ(JJ) {
       let {
-        item: jt,
-        favourites: bt,
-        packUse: dt
-      } = tt;
-      const qt = bt.isFavourite(jt.packId);
-      return (0, St.jsxs)("div", {
+        item: ZJ,
+        favourites: cJ,
+        packUse: eJ
+      } = JJ;
+      const sJ = cJ.isFavourite(ZJ.packId);
+      return (0, aJ.jsxs)("div", {
         className: "ShaderPackInformationActions",
-        children: [Rt.featureFlags.settings.canUseShaderPacks && (0, St.jsx)(ft, {
-          packUse: dt
-        }), (0, St.jsx)(Vt.w, {
+        children: [jJ.featureFlags.settings.canUseShaderPacks && (0, aJ.jsx)(XJ, {
+          packUse: eJ
+        }), (0, aJ.jsx)(hJ.z, {
           className: "ShaderPackInformationLike",
           onClick: () => {
-            bt.toggle(jt.packId)
+            cJ.toggle(ZJ.packId)
           },
-          isLiked: !0 === qt,
-          isLoading: null === qt
+          isLiked: !0 === sJ,
+          isLoading: null === sJ
         })]
       })
     }
 
-    function tj(tt) {
+    function oJ(JJ) {
       let {
-        item: jt,
-        ownerPreview: bt,
-        bloxdhubSlug: dt,
-        actions: qt
-      } = tt;
+        item: ZJ,
+        ownerPreview: cJ,
+        bloxdhubSlug: eJ,
+        actions: sJ
+      } = JJ;
       const {
-        t: Dt
-      } = (0, zt.J)(), Qt = (0, nt.l)(), Ct = null === dt ? null : (0, Kt.f)(dt);
-      return (0, St.jsxs)("div", {
+        t: PJ
+      } = (0, IJ.y)(), xJ = (0, tJ.t)(), FJ = null === eJ ? null : (0, nJ.g)(eJ);
+      return (0, aJ.jsxs)("div", {
         className: "ShaderPackFacts",
-        children: [jt.description && (0, St.jsx)("p", {
+        children: [ZJ.description && (0, aJ.jsx)("p", {
           className: "ShaderPackDescription",
-          children: jt.description
-        }), (0, St.jsxs)("div", {
+          children: ZJ.description
+        }), (0, aJ.jsxs)("div", {
           className: "ShaderPackFeatureList",
-          children: [(null !== bt || null !== Ct) && (0, St.jsx)("div", {
+          children: [(null !== cJ || null !== FJ) && (0, aJ.jsx)("div", {
             className: "ShaderPackAuthor",
-            children: null !== bt ? (0, St.jsxs)(St.Fragment, {
-              children: [(0, St.jsx)(Tt.c, {
-                playerSocialPreview: bt,
+            children: null !== cJ ? (0, aJ.jsxs)(aJ.Fragment, {
+              children: [(0, aJ.jsx)(CJ.f, {
+                playerSocialPreview: cJ,
                 showLocation: !1,
                 linkToProfile: !0
-              }), null !== Ct && (0, St.jsx)("a", {
+              }), null !== FJ && (0, aJ.jsx)("a", {
                 className: "ShaderPackBloxdhubLogo",
-                href: Ct,
+                href: FJ,
                 target: "_blank",
                 rel: "noopener noreferrer",
-                children: (0, St.jsx)("img", {
-                  src: lt,
-                  alt: Kt.c
+                children: (0, aJ.jsx)("img", {
+                  src: wJ,
+                  alt: nJ.c
                 })
               })]
-            }) : (0, St.jsxs)("a", {
+            }) : (0, aJ.jsxs)("a", {
               className: "ShaderPackBloxdhubName",
-              href: Ct,
+              href: FJ,
               target: "_blank",
               rel: "noopener noreferrer",
-              children: [Kt.c, (0, St.jsx)("img", {
-                src: lt,
+              children: [nJ.c, (0, aJ.jsx)("img", {
+                src: wJ,
                 alt: ""
               })]
             })
-          }), Ot.z.filter((tt => jt.features.includes(tt))).map((tt => (0, St.jsx)(Jt.LinkPreserveSearch, {
+          }), HJ.D.filter((JJ => ZJ.features.includes(JJ))).map((JJ => (0, aJ.jsx)(iJ.LinkPreserveSearch, {
             className: "ShaderPackFeature",
-            to: (0, Ot.J)(tt),
-            children: Dt(Ot.K[tt])
-          }, tt)))]
-        }), qt, (0, St.jsxs)("dl", {
+            to: (0, HJ.O)(JJ),
+            children: PJ(HJ.P[JJ])
+          }, JJ)))]
+        }), sJ, (0, aJ.jsxs)("dl", {
           className: "ShaderPackFactList",
-          children: [(0, St.jsxs)("div", {
-            children: [(0, St.jsx)("dt", {
-              children: Dt("shaderPackListing:downloads")
-            }), (0, St.jsx)("dd", {
-              children: (0, Wt.N)(jt.downloads)
+          children: [(0, aJ.jsxs)("div", {
+            children: [(0, aJ.jsx)("dt", {
+              children: PJ("shaderPackListing:downloads")
+            }), (0, aJ.jsx)("dd", {
+              children: (0, WJ.N)(ZJ.downloads)
             })]
-          }), (0, St.jsx)(jj, {
-            label: Dt("shaderPackListing:updated"),
-            time: jt.listedUpdatedAt,
-            now: Qt
-          }), (0, St.jsx)(jj, {
-            label: Dt("shaderPackListing:created"),
-            time: jt.publishedAt,
-            now: Qt
-          }), null !== jt.gpuCost && (0, St.jsxs)("div", {
-            children: [(0, St.jsx)("dt", {
-              children: Dt("shaderPackListing:lag")
-            }), (0, St.jsx)("dd", {
-              children: Dt("shaderPackListing:lagPercent", {
-                percent: String((0, Ot.N)(jt.gpuCost))
+          }), (0, aJ.jsx)(JZ, {
+            label: PJ("shaderPackListing:updated"),
+            time: ZJ.listedUpdatedAt,
+            now: xJ
+          }), (0, aJ.jsx)(JZ, {
+            label: PJ("shaderPackListing:created"),
+            time: ZJ.publishedAt,
+            now: xJ
+          }), null !== ZJ.gpuCost && (0, aJ.jsxs)("div", {
+            children: [(0, aJ.jsx)("dt", {
+              children: PJ("shaderPackListing:lag")
+            }), (0, aJ.jsx)("dd", {
+              children: PJ("shaderPackListing:lagPercent", {
+                percent: String((0, HJ.U)(ZJ.gpuCost))
               })
             })]
-          }), (0, St.jsxs)("div", {
-            children: [(0, St.jsx)("dt", {
-              children: Dt("shaderPackListing:size")
-            }), (0, St.jsx)("dd", {
-              children: Dt("shaderPackListing:sizeValue", {
-                kilobytes: String((0, Ot.L)(jt.sourceBytes))
+          }), (0, aJ.jsxs)("div", {
+            children: [(0, aJ.jsx)("dt", {
+              children: PJ("shaderPackListing:size")
+            }), (0, aJ.jsx)("dd", {
+              children: PJ("shaderPackListing:sizeValue", {
+                kilobytes: String((0, HJ.S)(ZJ.sourceBytes))
               })
             })]
-          }), (0, St.jsxs)("div", {
-            children: [(0, St.jsx)("dt", {
-              children: Dt("shaderPackListing:files")
-            }), (0, St.jsx)("dd", {
-              children: jt.fileCount
+          }), (0, aJ.jsxs)("div", {
+            children: [(0, aJ.jsx)("dt", {
+              children: PJ("shaderPackListing:files")
+            }), (0, aJ.jsx)("dd", {
+              children: ZJ.fileCount
             })]
           })]
         })]
       })
     }
 
-    function jj(tt) {
+    function JZ(JJ) {
       let {
-        label: jt,
-        time: bt,
-        now: dt
-      } = tt;
+        label: ZJ,
+        time: cJ,
+        now: eJ
+      } = JJ;
       const {
-        t: qt,
-        selectedLanguage: Kt
-      } = (0, zt.J)(), Wt = new Date(bt);
-      let Qt = Wt.toLocaleDateString();
-      if (dt - bt <= 30 * Dt.j) {
-        const tt = (0, zt.r)(Kt.code, "shaderPackListing:timeAgo");
-        Qt = qt("shaderPackListing:timeAgo", {
-          time: (0, Dt.eb)(tt, bt, dt)
+        t: sJ,
+        selectedLanguage: nJ
+      } = (0, IJ.y)(), WJ = new Date(cJ);
+      let xJ = WJ.toLocaleDateString();
+      if (eJ - cJ <= 30 * PJ.j) {
+        const JJ = (0, IJ.l)(nJ.code, "shaderPackListing:timeAgo");
+        xJ = sJ("shaderPackListing:timeAgo", {
+          time: (0, PJ.fb)(JJ, cJ, eJ)
         })
       }
-      return (0, St.jsx)(pt.f, {
-        tooltipInner: Wt.toLocaleString(),
-        children: (0, St.jsxs)("div", {
-          children: [(0, St.jsx)("dt", {
-            children: jt
-          }), (0, St.jsx)("dd", {
-            children: Qt
+      return (0, aJ.jsx)(SJ.e, {
+        tooltipInner: WJ.toLocaleString(),
+        children: (0, aJ.jsxs)("div", {
+          children: [(0, aJ.jsx)("dt", {
+            children: ZJ
+          }), (0, aJ.jsx)("dd", {
+            children: xJ
           })]
         })
       })
     }
   },
-  5949: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Kt,
-      f: () => Wt
+  6030: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => nJ,
+      i: () => WJ
     });
-    var dt = bt(44);
-    const qt = new WeakMap,
-      Kt = tt => {
-        var jt;
-        const bt = tt.closest("[data-pad-slider]");
-        return bt && null !== (jt = qt.get(bt)) && void 0 !== jt ? jt : null
+    var eJ = cJ(45);
+    const sJ = new WeakMap,
+      nJ = JJ => {
+        var ZJ;
+        const cJ = JJ.closest("[data-pad-slider]");
+        return cJ && null !== (ZJ = sJ.get(cJ)) && void 0 !== ZJ ? ZJ : null
       },
-      Wt = (tt, jt) => {
-        const bt = (0, dt.useRef)(jt);
-        bt.current = jt, (0, dt.useEffect)((() => {
-          if (tt.current) return ((tt, jt) => (qt.set(tt, jt), () => {
-            qt.get(tt) === jt && qt.delete(tt)
-          }))(tt.current, {
-            adjust: tt => {
-              bt.current.adjust(tt)
+      WJ = (JJ, ZJ) => {
+        const cJ = (0, eJ.useRef)(ZJ);
+        cJ.current = ZJ, (0, eJ.useEffect)((() => {
+          if (JJ.current) return ((JJ, ZJ) => (sJ.set(JJ, ZJ), () => {
+            sJ.get(JJ) === ZJ && sJ.delete(JJ)
+          }))(JJ.current, {
+            adjust: JJ => {
+              cJ.current.adjust(JJ)
             },
-            setFraction: tt => {
-              bt.current.setFraction(tt)
+            setFraction: JJ => {
+              cJ.current.setFraction(JJ)
             },
             endDrag: () => {
-              bt.current.endDrag()
+              cJ.current.endDrag()
             }
           })
-        }), [tt])
+        }), [JJ])
       }
   },
-  7629: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => qt,
-      h: () => Kt
+  7729: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => sJ,
+      f: () => nJ
     });
-    var dt = bt(27);
-    const qt = "shaderPack";
-    async function Kt() {
-      var tt;
-      let jt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (tt = await dt.e.getItem(qt, jt)) && void 0 !== tt ? tt : null
+    var eJ = cJ(31);
+    const sJ = "shaderPack";
+    async function nJ() {
+      var JJ;
+      let ZJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (JJ = await eJ.h.getItem(sJ, ZJ)) && void 0 !== JJ ? JJ : null
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

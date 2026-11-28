@@ -1,394 +1,394 @@
 export const id = 267;
 export const ids = [267];
 export const modules = {
-  38621: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Dt,
-      g: () => Wt,
-      k: () => qt
+  38661: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => PJ,
+      g: () => WJ,
+      j: () => sJ
     });
-    const dt = 1024,
-      qt = 16,
-      Kt = 36e4;
-    class Wt {
-      constructor(tt) {
-        this.boneCount = tt, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * tt), this.position = new Float64Array(3 * tt), this.scale = new Float64Array(3 * tt).fill(1), this.touched = new Uint8Array(tt)
+    const eJ = 1024,
+      sJ = 16,
+      nJ = 36e4;
+    class WJ {
+      constructor(JJ) {
+        this.boneCount = JJ, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * JJ), this.position = new Float64Array(3 * JJ), this.scale = new Float64Array(3 * JJ).fill(1), this.touched = new Uint8Array(JJ)
       }
       clampToLimits() {
-        for (let tt = 0; tt < this.boneCount; tt++)
-          if (0 !== this.touched[tt])
-            for (let jt = 3 * tt; jt < 3 * tt + 3; jt++) {
-              const tt = this.rotation[jt],
-                bt = this.position[jt],
-                Wt = this.scale[jt];
-              tt >= -36e4 && tt <= Kt || (this.rotation[jt] = Qt(tt, Kt)), bt >= -1024 && bt <= dt || (this.position[jt] = Qt(bt, dt)), Wt >= -qt && Wt <= qt || (this.scale[jt] = Qt(Wt, qt, 1))
+        for (let JJ = 0; JJ < this.boneCount; JJ++)
+          if (0 !== this.touched[JJ])
+            for (let ZJ = 3 * JJ; ZJ < 3 * JJ + 3; ZJ++) {
+              const JJ = this.rotation[ZJ],
+                cJ = this.position[ZJ],
+                WJ = this.scale[ZJ];
+              JJ >= -36e4 && JJ <= nJ || (this.rotation[ZJ] = xJ(JJ, nJ)), cJ >= -1024 && cJ <= eJ || (this.position[ZJ] = xJ(cJ, eJ)), WJ >= -sJ && WJ <= sJ || (this.scale[ZJ] = xJ(WJ, sJ, 1))
             }
       }
       reset() {
-        for (let tt = 0; tt < this.boneCount; tt++)
-          if (0 !== this.touched[tt]) {
-            this.touched[tt] = 0;
-            for (let jt = 3 * tt; jt < 3 * tt + 3; jt++) this.rotation[jt] = 0, this.position[jt] = 0, this.scale[jt] = 1
+        for (let JJ = 0; JJ < this.boneCount; JJ++)
+          if (0 !== this.touched[JJ]) {
+            this.touched[JJ] = 0;
+            for (let ZJ = 3 * JJ; ZJ < 3 * JJ + 3; ZJ++) this.rotation[ZJ] = 0, this.position[ZJ] = 0, this.scale[ZJ] = 1
           }
       }
     }
-    class Dt {
-      constructor(tt) {
-        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * tt), this.position = new Float64Array(3 * tt), this.scaleDelta = new Float64Array(3 * tt), this.boneWeight = new Float64Array(tt), this.touched = new Uint8Array(tt), this.overrides = new Uint8Array(tt), this.touchedBones = new Int32Array(tt)
+    class PJ {
+      constructor(JJ) {
+        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * JJ), this.position = new Float64Array(3 * JJ), this.scaleDelta = new Float64Array(3 * JJ), this.boneWeight = new Float64Array(JJ), this.touched = new Uint8Array(JJ), this.overrides = new Uint8Array(JJ), this.touchedBones = new Int32Array(JJ)
       }
-      touch(tt, jt, bt) {
-        0 === this.touched[tt] && (this.touched[tt] = 1, this.touchedBones[this.touchedCount++] = tt), this.boneWeight[tt] += jt, bt && (this.overrides[tt] = 1)
+      touch(JJ, ZJ, cJ) {
+        0 === this.touched[JJ] && (this.touched[JJ] = 1, this.touchedBones[this.touchedCount++] = JJ), this.boneWeight[JJ] += ZJ, cJ && (this.overrides[JJ] = 1)
       }
-      applyTo(tt, jt, bt) {
-        let dt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        for (let qt = 0; qt < this.touchedCount; qt++) {
-          const Kt = this.touchedBones[qt],
-            Wt = this.boneWeight[Kt];
-          if (bt || 1 === this.overrides[Kt]) {
-            const bt = jt * Math.min(1, Wt);
-            for (let jt = 3 * Kt; jt < 3 * Kt + 3; jt++) tt.rotation[jt] += (this.rotation[jt] / Wt - tt.rotation[jt]) * bt, tt.position[jt] += (this.position[jt] / Wt - tt.position[jt]) * bt, tt.scale[jt] += (1 + this.scaleDelta[jt] / Wt - tt.scale[jt]) * bt
+      applyTo(JJ, ZJ, cJ) {
+        let eJ = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        for (let sJ = 0; sJ < this.touchedCount; sJ++) {
+          const nJ = this.touchedBones[sJ],
+            WJ = this.boneWeight[nJ];
+          if (cJ || 1 === this.overrides[nJ]) {
+            const cJ = ZJ * Math.min(1, WJ);
+            for (let ZJ = 3 * nJ; ZJ < 3 * nJ + 3; ZJ++) JJ.rotation[ZJ] += (this.rotation[ZJ] / WJ - JJ.rotation[ZJ]) * cJ, JJ.position[ZJ] += (this.position[ZJ] / WJ - JJ.position[ZJ]) * cJ, JJ.scale[ZJ] += (1 + this.scaleDelta[ZJ] / WJ - JJ.scale[ZJ]) * cJ
           } else {
-            const bt = dt && Wt > 1 ? jt / Wt : jt;
-            for (let jt = 3 * Kt; jt < 3 * Kt + 3; jt++) tt.rotation[jt] += this.rotation[jt] * bt, tt.position[jt] += this.position[jt] * bt, tt.scale[jt] *= 1 + this.scaleDelta[jt] * bt
+            const cJ = eJ && WJ > 1 ? ZJ / WJ : ZJ;
+            for (let ZJ = 3 * nJ; ZJ < 3 * nJ + 3; ZJ++) JJ.rotation[ZJ] += this.rotation[ZJ] * cJ, JJ.position[ZJ] += this.position[ZJ] * cJ, JJ.scale[ZJ] *= 1 + this.scaleDelta[ZJ] * cJ
           }
-          tt.touched[Kt] = 1
+          JJ.touched[nJ] = 1
         }
       }
       clear() {
-        for (let tt = 0; tt < this.touchedCount; tt++) {
-          const jt = this.touchedBones[tt];
-          this.touched[jt] = 0, this.overrides[jt] = 0, this.boneWeight[jt] = 0;
-          for (let tt = 3 * jt; tt < 3 * jt + 3; tt++) this.rotation[tt] = 0, this.position[tt] = 0, this.scaleDelta[tt] = 0
+        for (let JJ = 0; JJ < this.touchedCount; JJ++) {
+          const ZJ = this.touchedBones[JJ];
+          this.touched[ZJ] = 0, this.overrides[ZJ] = 0, this.boneWeight[ZJ] = 0;
+          for (let JJ = 3 * ZJ; JJ < 3 * ZJ + 3; JJ++) this.rotation[JJ] = 0, this.position[JJ] = 0, this.scaleDelta[JJ] = 0
         }
         this.touchedCount = 0
       }
     }
 
-    function Qt(tt, jt) {
-      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return Number.isNaN(tt) ? bt : Math.min(jt, Math.max(-jt, tt))
+    function xJ(JJ, ZJ) {
+      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return Number.isNaN(JJ) ? cJ : Math.min(ZJ, Math.max(-ZJ, JJ))
     }
   },
-  38614: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Qt,
-      e: () => Dt
+  38655: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => xJ,
+      i: () => PJ
     });
-    var dt = bt(38603),
-      qt = bt(348),
-      Kt = bt(2031),
-      Wt = bt(38621);
+    var eJ = cJ(38643),
+      sJ = cJ(378),
+      nJ = cJ(2040),
+      WJ = cJ(38661);
 
-    function Dt(tt) {
-      if ("Rb" in tt) return vt.createAnimationScript(tt);
-      return new Jt(tt).createAnimationScript()
+    function PJ(JJ) {
+      if ("tc" in JJ) return EJ.createAnimationScript(JJ);
+      return new iJ(JJ).createAnimationScript()
     }
 
-    function Qt(tt, jt, bt, qt) {
-      const Kt = tt.Rb <= 0 ? 1 : jt + bt * Math.max(0, qt) / tt.Rb;
-      return tt.zb === dt.h.LoopOnLastFrame ? Kt % 1 : tt.zb === dt.h.NoLoop && Kt >= 1 ? null : Math.min(1, Kt)
+    function xJ(JJ, ZJ, cJ, sJ) {
+      const nJ = JJ.tc <= 0 ? 1 : ZJ + cJ * Math.max(0, sJ) / JJ.tc;
+      return JJ.gc === eJ.i.LoopOnLastFrame ? nJ % 1 : JJ.gc === eJ.i.NoLoop && nJ >= 1 ? null : Math.min(1, nJ)
     }
-    class Ct {
-      createAnimationScript(tt) {
+    class FJ {
+      createAnimationScript(JJ) {
         const {
-          Rb: jt,
-          loop: bt,
-          lb: dt
-        } = tt;
+          tc: ZJ,
+          loop: cJ,
+          qc: eJ
+        } = JJ;
         return {
-          Rb: Math.round(jt),
-          zb: this.createLoopMode(null !== bt && void 0 !== bt && bt),
-          lb: this.createNodeSkeletonAnimationScript(null !== dt && void 0 !== dt ? dt : null)
+          tc: Math.round(ZJ),
+          gc: this.createLoopMode(null !== cJ && void 0 !== cJ && cJ),
+          qc: this.createNodeSkeletonAnimationScript(null !== eJ && void 0 !== eJ ? eJ : null)
         }
       }
-      createLoopMode(tt) {
-        switch (tt) {
+      createLoopMode(JJ) {
+        switch (JJ) {
           case !1:
-            return dt.h.NoLoop;
+            return eJ.i.NoLoop;
           case !0:
-            return dt.h.LoopOnLastFrame;
+            return eJ.i.LoopOnLastFrame;
           case "hold-on-last-frame":
-            return dt.h.HoldOnLastFrame
+            return eJ.i.HoldOnLastFrame
         }
-        throw new Error(`Invalid loop mode schema: ${tt}`)
+        throw new Error(`Invalid loop mode schema: ${JJ}`)
       }
-      createNodeSkeletonAnimationScript(tt) {
-        if (null === tt) return null;
-        const jt = {};
-        for (const bt in tt) {
-          const dt = tt[bt];
-          jt[bt] = this.createNodeAnimationScript(dt)
+      createNodeSkeletonAnimationScript(JJ) {
+        if (null === JJ) return null;
+        const ZJ = {};
+        for (const cJ in JJ) {
+          const eJ = JJ[cJ];
+          ZJ[cJ] = this.createNodeAnimationScript(eJ)
         }
-        return jt
+        return ZJ
       }
-      createNodeAnimationScript(tt) {
+      createNodeAnimationScript(JJ) {
         const {
-          timeline: jt
-        } = tt, bt = jt.filter((tt => Number.isFinite(tt.timeFraction)));
-        return bt.sort(((tt, jt) => tt.timeFraction - jt.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(bt, "rotation", It),
-          position: this.createTimelineFromKeyframes(bt, "position", nt),
-          scale: this.createTimelineFromKeyframes(bt, "scale", nt, rt)
+          timeline: ZJ
+        } = JJ, cJ = ZJ.filter((JJ => Number.isFinite(JJ.timeFraction)));
+        return cJ.sort(((JJ, ZJ) => JJ.timeFraction - ZJ.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(cJ, "rotation", RJ),
+          position: this.createTimelineFromKeyframes(cJ, "position", tJ),
+          scale: this.createTimelineFromKeyframes(cJ, "scale", tJ, pJ)
         }
       }
-      createTimelineFromKeyframes(tt, jt, bt) {
-        let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : tt => tt;
-        const qt = [];
-        for (const Ct of tt) {
-          const tt = Ct[jt];
-          if (tt) {
-            const jt = this.createAnimationFrameWithoutPrecomputes(Ct.timeFraction, tt, dt);
-            Vt(jt) && qt.push(jt)
+      createTimelineFromKeyframes(JJ, ZJ, cJ) {
+        let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : JJ => JJ;
+        const sJ = [];
+        for (const FJ of JJ) {
+          const JJ = FJ[ZJ];
+          if (JJ) {
+            const ZJ = this.createAnimationFrameWithoutPrecomputes(FJ.timeFraction, JJ, eJ);
+            hJ(ZJ) && sJ.push(ZJ)
           }
         }
-        const Kt = [];
-        for (let Ct = 0; Ct < qt.length; Ct++) {
-          var Wt, Dt, Qt;
-          const tt = qt[Ct],
-            jt = null !== (Wt = qt[Ct - 1]) && void 0 !== Wt ? Wt : tt,
-            dt = null !== (Dt = qt[Ct + 1]) && void 0 !== Dt ? Dt : tt,
-            Jt = null !== (Qt = qt[Ct + 2]) && void 0 !== Qt ? Qt : dt;
-          Kt.push({
-            ...tt,
-            ...bt(jt.post, jt.timeFraction, tt.post, tt.timeFraction, dt.pre, dt.timeFraction, Jt.pre, Jt.timeFraction)
+        const nJ = [];
+        for (let FJ = 0; FJ < sJ.length; FJ++) {
+          var WJ, PJ, xJ;
+          const JJ = sJ[FJ],
+            ZJ = null !== (WJ = sJ[FJ - 1]) && void 0 !== WJ ? WJ : JJ,
+            eJ = null !== (PJ = sJ[FJ + 1]) && void 0 !== PJ ? PJ : JJ,
+            iJ = null !== (xJ = sJ[FJ + 2]) && void 0 !== xJ ? xJ : eJ;
+          nJ.push({
+            ...JJ,
+            ...cJ(ZJ.post, ZJ.timeFraction, JJ.post, JJ.timeFraction, eJ.pre, eJ.timeFraction, iJ.pre, iJ.timeFraction)
           })
         }
-        return Kt
+        return nJ
       }
-      createAnimationFrameWithoutPrecomputes(tt, jt, bt) {
-        let dt, qt, Kt = null;
-        var Wt;
-        if ("object" === typeof jt && "point" in jt) Kt = null !== (Wt = jt.Nb) && void 0 !== Wt ? Wt : null, dt = jt.point, qt = jt.point;
-        else if ("object" === typeof jt && "pre" in jt) {
-          var Dt;
-          Kt = null !== (Dt = jt.Nb) && void 0 !== Dt ? Dt : null, dt = jt.pre, qt = jt.post
-        } else dt = jt, qt = jt;
+      createAnimationFrameWithoutPrecomputes(JJ, ZJ, cJ) {
+        let eJ, sJ, nJ = null;
+        var WJ;
+        if ("object" === typeof ZJ && "point" in ZJ) nJ = null !== (WJ = ZJ.wc) && void 0 !== WJ ? WJ : null, eJ = ZJ.point, sJ = ZJ.point;
+        else if ("object" === typeof ZJ && "pre" in ZJ) {
+          var PJ;
+          nJ = null !== (PJ = ZJ.wc) && void 0 !== PJ ? PJ : null, eJ = ZJ.pre, sJ = ZJ.post
+        } else eJ = ZJ, sJ = ZJ;
         return {
-          timeFraction: tt,
-          Nb: this.createLerpMode(Kt),
-          pre: bt(dt),
-          post: bt(qt)
+          timeFraction: JJ,
+          wc: this.createLerpMode(nJ),
+          pre: cJ(eJ),
+          post: cJ(sJ)
         }
       }
-      createLerpMode(tt) {
-        return null === tt ? dt.f.Linear : Ct.LERP_MODE_SCHEMA_MAPPING[tt]
+      createLerpMode(JJ) {
+        return null === JJ ? eJ.f.Linear : FJ.LERP_MODE_SCHEMA_MAPPING[JJ]
       }
     }
-    Ct.LERP_MODE_SCHEMA_MAPPING = {
-      linear: dt.f.Linear,
-      "catmull-rom-spline": dt.f.CatmullRomSpline
+    FJ.LERP_MODE_SCHEMA_MAPPING = {
+      linear: eJ.f.Linear,
+      "catmull-rom-spline": eJ.f.CatmullRomSpline
     };
-    class Jt {
-      constructor(tt) {
-        this.animationSchema = tt
+    class iJ {
+      constructor(JJ) {
+        this.animationSchema = JJ
       }
       createAnimationScript() {
         const {
-          animation_length: tt,
-          loop: jt,
-          bones: bt
+          animation_length: JJ,
+          loop: ZJ,
+          bones: cJ
         } = this.animationSchema;
         return {
-          Rb: Math.round(1e3 * tt),
-          zb: this.createLoopMode(null !== jt && void 0 !== jt && jt),
-          lb: this.createNodeSkeletonAnimationScript(null !== bt && void 0 !== bt ? bt : null)
+          tc: Math.round(1e3 * JJ),
+          gc: this.createLoopMode(null !== ZJ && void 0 !== ZJ && ZJ),
+          qc: this.createNodeSkeletonAnimationScript(null !== cJ && void 0 !== cJ ? cJ : null)
         }
       }
-      createLoopMode(tt) {
-        switch (tt) {
+      createLoopMode(JJ) {
+        switch (JJ) {
           case !1:
-            return dt.h.NoLoop;
+            return eJ.i.NoLoop;
           case !0:
-            return dt.h.LoopOnLastFrame;
+            return eJ.i.LoopOnLastFrame;
           case "hold_on_last_frame":
-            return dt.h.HoldOnLastFrame
+            return eJ.i.HoldOnLastFrame
         }
-        throw new Error(`Invalid Blockbench loop mode schema: ${tt}`)
+        throw new Error(`Invalid Blockbench loop mode schema: ${JJ}`)
       }
-      createNodeSkeletonAnimationScript(tt) {
-        if (null === tt) return null;
-        const jt = {};
-        for (const bt in tt) {
-          const dt = tt[bt];
-          jt[bt] = this.createNodeAnimationScript(dt)
+      createNodeSkeletonAnimationScript(JJ) {
+        if (null === JJ) return null;
+        const ZJ = {};
+        for (const cJ in JJ) {
+          const eJ = JJ[cJ];
+          ZJ[cJ] = this.createNodeAnimationScript(eJ)
         }
-        return jt
+        return ZJ
       }
-      createNodeAnimationScript(tt) {
+      createNodeAnimationScript(JJ) {
         const {
-          rotation: jt,
-          position: bt,
-          scale: dt
-        } = tt;
+          rotation: ZJ,
+          position: cJ,
+          scale: eJ
+        } = JJ;
         return {
-          rotation: this.createAnimationTimeline(null !== jt && void 0 !== jt ? jt : null, Rt, It, !0),
-          position: this.createAnimationTimeline(null !== bt && void 0 !== bt ? bt : null, lt, nt, !1),
-          scale: this.createAnimationTimeline(null !== dt && void 0 !== dt ? dt : null, ot, nt, !1)
+          rotation: this.createAnimationTimeline(null !== ZJ && void 0 !== ZJ ? ZJ : null, jJ, RJ, !0),
+          position: this.createAnimationTimeline(null !== cJ && void 0 !== cJ ? cJ : null, wJ, tJ, !1),
+          scale: this.createAnimationTimeline(null !== eJ && void 0 !== eJ ? eJ : null, gJ, tJ, !1)
         }
       }
-      createAnimationTimeline(tt, jt, bt, dt) {
-        if (null === tt) return [];
-        (Array.isArray(tt) || "number" === typeof tt) && (tt = {
-          "0.0": tt
+      createAnimationTimeline(JJ, ZJ, cJ, eJ) {
+        if (null === JJ) return [];
+        (Array.isArray(JJ) || "number" === typeof JJ) && (JJ = {
+          "0.0": JJ
         });
-        const qt = Object.entries(tt).map((tt => {
-          let [bt, dt] = tt;
-          const qt = Number(bt) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(qt, dt, jt)
-        })).filter(Vt);
-        qt.sort(((tt, jt) => tt.timeFraction - jt.timeFraction)), dt && function(tt) {
-          for (let jt = 1; jt < tt.length; jt++) {
-            const bt = tt[jt - 1].post,
-              dt = tt[jt],
-              qt = Bt(dt.pre),
-              Kt = Bt(dt.post),
-              Wt = Nt(bt, dt.pre);
-            Nt(bt, qt) < Wt && (tt[jt] = {
-              ...dt,
-              pre: qt,
-              post: Kt
+        const sJ = Object.entries(JJ).map((JJ => {
+          let [cJ, eJ] = JJ;
+          const sJ = Number(cJ) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(sJ, eJ, ZJ)
+        })).filter(hJ);
+        sJ.sort(((JJ, ZJ) => JJ.timeFraction - ZJ.timeFraction)), eJ && function(JJ) {
+          for (let ZJ = 1; ZJ < JJ.length; ZJ++) {
+            const cJ = JJ[ZJ - 1].post,
+              eJ = JJ[ZJ],
+              sJ = LJ(eJ.pre),
+              nJ = LJ(eJ.post),
+              WJ = bJ(cJ, eJ.pre);
+            bJ(cJ, sJ) < WJ && (JJ[ZJ] = {
+              ...eJ,
+              pre: sJ,
+              post: nJ
             })
           }
-        }(qt);
-        const Kt = [];
-        for (let Ct = 0; Ct < qt.length; Ct++) {
-          var Wt, Dt, Qt;
-          const tt = qt[Ct],
-            jt = null !== (Wt = qt[Ct - 1]) && void 0 !== Wt ? Wt : tt,
-            dt = null !== (Dt = qt[Ct + 1]) && void 0 !== Dt ? Dt : tt,
-            Jt = null !== (Qt = qt[Ct + 2]) && void 0 !== Qt ? Qt : dt;
-          Kt.push({
-            ...tt,
-            ...bt(jt.post, jt.timeFraction, tt.post, tt.timeFraction, dt.pre, dt.timeFraction, Jt.pre, Jt.timeFraction)
+        }(sJ);
+        const nJ = [];
+        for (let FJ = 0; FJ < sJ.length; FJ++) {
+          var WJ, PJ, xJ;
+          const JJ = sJ[FJ],
+            ZJ = null !== (WJ = sJ[FJ - 1]) && void 0 !== WJ ? WJ : JJ,
+            eJ = null !== (PJ = sJ[FJ + 1]) && void 0 !== PJ ? PJ : JJ,
+            iJ = null !== (xJ = sJ[FJ + 2]) && void 0 !== xJ ? xJ : eJ;
+          nJ.push({
+            ...JJ,
+            ...cJ(ZJ.post, ZJ.timeFraction, JJ.post, JJ.timeFraction, eJ.pre, eJ.timeFraction, iJ.pre, iJ.timeFraction)
           })
         }
-        return Kt
+        return nJ
       }
-      createAnimationFrameWithoutPrecomputes(tt, jt, bt) {
-        let dt, qt, Kt = null;
-        if ("object" === typeof jt && "post" in jt) {
-          var Wt;
-          Kt = null !== (Wt = jt.lerp_mode) && void 0 !== Wt ? Wt : null, qt = bt(jt.post), dt = void 0 !== jt.pre ? bt(jt.pre) : qt
+      createAnimationFrameWithoutPrecomputes(JJ, ZJ, cJ) {
+        let eJ, sJ, nJ = null;
+        if ("object" === typeof ZJ && "post" in ZJ) {
+          var WJ;
+          nJ = null !== (WJ = ZJ.lerp_mode) && void 0 !== WJ ? WJ : null, sJ = cJ(ZJ.post), eJ = void 0 !== ZJ.pre ? cJ(ZJ.pre) : sJ
         } else {
-          const tt = bt(jt);
-          qt = tt, dt = tt
+          const JJ = cJ(ZJ);
+          sJ = JJ, eJ = JJ
         }
         return {
-          timeFraction: tt,
-          Nb: this.createLerpMode(Kt),
-          pre: dt,
-          post: qt
+          timeFraction: JJ,
+          wc: this.createLerpMode(nJ),
+          pre: eJ,
+          post: sJ
         }
       }
-      createLerpMode(tt) {
-        return null === tt ? dt.f.Linear : Jt.LERP_MODE_SCHEMA_MAPPING[tt]
+      createLerpMode(JJ) {
+        return null === JJ ? eJ.f.Linear : iJ.LERP_MODE_SCHEMA_MAPPING[JJ]
       }
     }
 
-    function Vt(tt) {
-      return Number.isFinite(tt.timeFraction) && pt(tt.pre) && pt(tt.post)
+    function hJ(JJ) {
+      return Number.isFinite(JJ.timeFraction) && SJ(JJ.pre) && SJ(JJ.post)
     }
 
-    function pt(tt) {
-      return Number.isFinite(tt[0]) && Number.isFinite(tt[1]) && Number.isFinite(tt[2])
+    function SJ(JJ) {
+      return Number.isFinite(JJ[0]) && Number.isFinite(JJ[1]) && Number.isFinite(JJ[2])
     }
 
-    function It(tt, jt, bt, dt, qt, Kt, Wt, Dt) {
-      const Qt = Kt - jt,
-        Ct = Kt - dt,
-        Jt = Dt - dt,
-        Vt = [null, null, null];
-      for (let pt = 0; pt < Vt.length; pt++) Vt[pt] = Tt(tt[pt], bt[pt], qt[pt], Wt[pt], Qt, Jt);
+    function RJ(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ) {
+      const xJ = nJ - ZJ,
+        FJ = nJ - eJ,
+        iJ = PJ - eJ,
+        hJ = [null, null, null];
+      for (let SJ = 0; SJ < hJ.length; SJ++) hJ[SJ] = CJ(JJ[SJ], cJ[SJ], sJ[SJ], WJ[SJ], xJ, iJ);
       return {
-        Ob: Ct,
-        Sb: Vt
+        Lc: FJ,
+        Ac: hJ
       }
     }
 
-    function Tt(tt, jt, bt, dt, Kt, Wt) {
+    function CJ(JJ, ZJ, cJ, eJ, nJ, WJ) {
       return {
-        Hb: qt.e.computeShortestRotation(tt, bt) / Kt,
-        cb: qt.e.computeShortestRotation(jt, dt) / Wt,
-        delta: qt.e.computeShortestRotation(jt, bt)
+        Ec: sJ.e.computeShortestRotation(JJ, cJ) / nJ,
+        Hc: sJ.e.computeShortestRotation(ZJ, eJ) / WJ,
+        delta: sJ.e.computeShortestRotation(ZJ, cJ)
       }
     }
 
-    function nt(tt, jt, bt, dt, qt, Kt, Wt, Dt) {
-      const Qt = Kt - jt,
-        Ct = Kt - dt,
-        Jt = Dt - dt,
-        Vt = [null, null, null];
-      for (let pt = 0; pt < Vt.length; pt++) Vt[pt] = {
-        Hb: (qt[pt] - tt[pt]) / Qt,
-        cb: (Wt[pt] - bt[pt]) / Jt,
-        delta: qt[pt] - bt[pt]
+    function tJ(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ) {
+      const xJ = nJ - ZJ,
+        FJ = nJ - eJ,
+        iJ = PJ - eJ,
+        hJ = [null, null, null];
+      for (let SJ = 0; SJ < hJ.length; SJ++) hJ[SJ] = {
+        Ec: (sJ[SJ] - JJ[SJ]) / xJ,
+        Hc: (WJ[SJ] - cJ[SJ]) / iJ,
+        delta: sJ[SJ] - cJ[SJ]
       };
       return {
-        Ob: Ct,
-        Sb: Vt
+        Lc: FJ,
+        Ac: hJ
       }
     }
 
-    function ot(tt) {
-      return rt("number" === typeof tt ? [tt, tt, tt] : tt)
+    function gJ(JJ) {
+      return pJ("number" === typeof JJ ? [JJ, JJ, JJ] : JJ)
     }
 
-    function rt(tt) {
-      return [it(tt[0]), it(tt[1]), it(tt[2])]
+    function pJ(JJ) {
+      return [qJ(JJ[0]), qJ(JJ[1]), qJ(JJ[2])]
     }
 
-    function it(tt) {
-      return Number.isFinite(tt) ? Math.min(Wt.k, Math.max(-Wt.k, tt)) : tt
+    function qJ(JJ) {
+      return Number.isFinite(JJ) ? Math.min(WJ.j, Math.max(-WJ.j, JJ)) : JJ
     }
 
-    function Rt(tt) {
-      const [jt, bt, dt] = tt, Wt = -(0, Kt.k)(jt), Dt = -(0, Kt.k)(bt), Qt = (0, Kt.k)(dt), Ct = qt.e.quaternionFromEulerZYX(Wt, Dt, Qt);
-      return qt.e.eulerYXZFromQuaternion(Ct)
+    function jJ(JJ) {
+      const [ZJ, cJ, eJ] = JJ, WJ = -(0, nJ.i)(ZJ), PJ = -(0, nJ.i)(cJ), xJ = (0, nJ.i)(eJ), FJ = sJ.e.quaternionFromEulerZYX(WJ, PJ, xJ);
+      return sJ.e.eulerYXZFromQuaternion(FJ)
     }
-    Jt.LERP_MODE_SCHEMA_MAPPING = {
-      linear: dt.f.Linear,
-      catmullrom: dt.f.CatmullRomSpline
+    iJ.LERP_MODE_SCHEMA_MAPPING = {
+      linear: eJ.f.Linear,
+      catmullrom: eJ.f.CatmullRomSpline
     };
-    const zt = 1 / 16;
+    const IJ = 1 / 16;
 
-    function lt(tt) {
-      return [-tt[0] * zt, tt[1] * zt, tt[2] * zt]
+    function wJ(JJ) {
+      return [-JJ[0] * IJ, JJ[1] * IJ, JJ[2] * IJ]
     }
 
-    function Bt(tt) {
-      const [jt, bt, dt] = tt;
-      return [jt >= 0 ? Math.PI - jt : -Math.PI - jt, Yt(bt + Math.PI), Yt(dt + Math.PI)]
+    function LJ(JJ) {
+      const [ZJ, cJ, eJ] = JJ;
+      return [ZJ >= 0 ? Math.PI - ZJ : -Math.PI - ZJ, AJ(cJ + Math.PI), AJ(eJ + Math.PI)]
     }
 
-    function Yt(tt) {
-      return qt.e.mod(tt + Math.PI, 2 * Math.PI) - Math.PI
+    function AJ(JJ) {
+      return sJ.e.mod(JJ + Math.PI, 2 * Math.PI) - Math.PI
     }
 
-    function Nt(tt, jt) {
-      return Math.abs(qt.e.computeShortestRotation(tt[0], jt[0])) + Math.abs(qt.e.computeShortestRotation(tt[1], jt[1])) + Math.abs(qt.e.computeShortestRotation(tt[2], jt[2]))
+    function bJ(JJ, ZJ) {
+      return Math.abs(sJ.e.computeShortestRotation(JJ[0], ZJ[0])) + Math.abs(sJ.e.computeShortestRotation(JJ[1], ZJ[1])) + Math.abs(sJ.e.computeShortestRotation(JJ[2], ZJ[2]))
     }
-    const vt = new Ct
+    const EJ = new FJ
   },
-  38603: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Wt,
-      e: () => Kt,
-      f: () => dt,
-      h: () => qt
+  38643: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => WJ,
+      c: () => nJ,
+      f: () => eJ,
+      i: () => sJ
     });
-    let dt = function(tt) {
-        return tt[tt.Linear = 0] = "Linear", tt[tt.CatmullRomSpline = 1] = "CatmullRomSpline", tt
+    let eJ = function(JJ) {
+        return JJ[JJ.Linear = 0] = "Linear", JJ[JJ.CatmullRomSpline = 1] = "CatmullRomSpline", JJ
       }({}),
-      qt = function(tt) {
-        return tt[tt.NoLoop = 0] = "NoLoop", tt[tt.LoopOnLastFrame = 1] = "LoopOnLastFrame", tt[tt.HoldOnLastFrame = 2] = "HoldOnLastFrame", tt
+      sJ = function(JJ) {
+        return JJ[JJ.NoLoop = 0] = "NoLoop", JJ[JJ.LoopOnLastFrame = 1] = "LoopOnLastFrame", JJ[JJ.HoldOnLastFrame = 2] = "HoldOnLastFrame", JJ
       }({}),
-      Kt = function(tt) {
-        return tt[tt.Movement = 0] = "Movement", tt[tt.Action = 1] = "Action", tt[tt.Emote = 2] = "Emote", tt[tt.Custom = 3] = "Custom", tt
+      nJ = function(JJ) {
+        return JJ[JJ.Movement = 0] = "Movement", JJ[JJ.Action = 1] = "Action", JJ[JJ.Emote = 2] = "Emote", JJ[JJ.Custom = 3] = "Custom", JJ
       }({}),
-      Wt = function(tt) {
-        return tt[tt.Start = 0] = "Start", tt[tt.Stop = 1] = "Stop", tt
+      WJ = function(JJ) {
+        return JJ[JJ.Start = 0] = "Start", JJ[JJ.Stop = 1] = "Stop", JJ
       }({})
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

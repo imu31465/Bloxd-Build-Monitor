@@ -1,68 +1,68 @@
 export const id = 33;
 export const ids = [33];
 export const modules = {
-  40639: (tt, jt, bt) => {
-    function dt(tt) {
-      return void 0 === tt ? void 0 : [tt[0], tt[1], tt[2]]
+  40772: (JJ, ZJ, cJ) => {
+    function eJ(JJ) {
+      return void 0 === JJ ? void 0 : [JJ[0], JJ[1], JJ[2]]
     }
 
-    function qt(tt) {
-      const jt = tt.particles;
+    function sJ(JJ) {
+      const ZJ = JJ.particles;
       return {
         opts: {
-          texture: jt.texture,
-          EJ: jt.EJ,
-          minLifeTime: jt.minLifeTime,
-          maxLifeTime: jt.maxLifeTime,
-          minSize: jt.minSize,
-          maxSize: jt.maxSize,
-          minEmitPower: jt.minEmitPower,
-          maxEmitPower: jt.maxEmitPower,
-          emitRate: jt.emitRate,
-          gravity: dt(jt.gravity),
-          dir1: dt(jt.dir1),
-          dir2: dt(jt.dir2),
-          colorGradients: jt.colorGradients,
-          blendMode: jt.blendMode
+          texture: ZJ.texture,
+          tS: ZJ.tS,
+          minLifeTime: ZJ.minLifeTime,
+          maxLifeTime: ZJ.maxLifeTime,
+          minSize: ZJ.minSize,
+          maxSize: ZJ.maxSize,
+          minEmitPower: ZJ.minEmitPower,
+          maxEmitPower: ZJ.maxEmitPower,
+          emitRate: ZJ.emitRate,
+          gravity: eJ(ZJ.gravity),
+          dir1: eJ(ZJ.dir1),
+          dir2: eJ(ZJ.dir2),
+          colorGradients: ZJ.colorGradients,
+          blendMode: ZJ.blendMode
         },
-        half: [jt.width / 2, jt.height / 2, jt.depth / 2]
+        half: [ZJ.width / 2, ZJ.height / 2, ZJ.depth / 2]
       }
     }
-    bt.d(jt, {
-      e: () => qt
+    cJ.d(ZJ, {
+      c: () => sJ
     })
   },
-  40611: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Kt,
-      g: () => Ct,
-      h: () => Qt,
-      j: () => Wt
+  40730: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => nJ,
+      f: () => FJ,
+      i: () => xJ,
+      l: () => WJ
     });
-    var dt = bt(193);
-    const qt = JSON.parse('{"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
-      Kt = "PetRoot";
-    let Wt = JSON.parse('{"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      Dt = qt;
+    var eJ = cJ(202);
+    const sJ = JSON.parse('{"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
+      nJ = "PetRoot";
+    let WJ = JSON.parse('{"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      PJ = sJ;
     new Map, new Map;
 
-    function Qt(tt) {
-      var jt;
-      return null !== (jt = (0, dt.d)(Wt, tt)) && void 0 !== jt ? jt : null
+    function xJ(JJ) {
+      var ZJ;
+      return null !== (ZJ = (0, eJ.b)(WJ, JJ)) && void 0 !== ZJ ? ZJ : null
     }
 
-    function Ct(tt) {
-      var jt;
-      return null !== (jt = (0, dt.d)(Dt, tt)) && void 0 !== jt ? jt : null
+    function FJ(JJ) {
+      var ZJ;
+      return null !== (ZJ = (0, eJ.b)(PJ, JJ)) && void 0 !== ZJ ? ZJ : null
     }
   },
-  40645: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => dt,
-      d: () => qt,
-      e: () => Kt
+  40777: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => eJ,
+      e: () => sJ,
+      h: () => nJ
     });
-    class dt {
+    class eJ {
       constructor() {
         this.pose = {
           pos: [0, 0, 0],
@@ -70,355 +70,355 @@ export const modules = {
           mode: "flying",
           seated: !1,
           clip: void 0
-        }, this.Vn = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0
+        }, this.Kg = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0
       }
-      step(tt) {
-        var jt;
+      step(JJ) {
+        var ZJ;
         const {
-          feet: bt,
-          heading: dt,
-          tuning: Wt
-        } = tt, Dt = Math.min(Math.max(tt.dt, 0), .1), {
-          pose: Qt,
-          Vn: Ct,
-          target: Jt
+          feet: cJ,
+          heading: eJ,
+          tuning: WJ
+        } = JJ, PJ = Math.min(Math.max(JJ.dt, 0), .1), {
+          pose: xJ,
+          Kg: FJ,
+          target: iJ
         } = this;
-        if (this.started && Dt > 0) {
-          const tt = Math.hypot(bt[0] - this.lastFeet[0], bt[1] - this.lastFeet[1], bt[2] - this.lastFeet[2]);
-          this.speed += (tt / Dt - this.speed) * Math.min(Dt / .15, 1)
+        if (this.started && PJ > 0) {
+          const JJ = Math.hypot(cJ[0] - this.lastFeet[0], cJ[1] - this.lastFeet[1], cJ[2] - this.lastFeet[2]);
+          this.speed += (JJ / PJ - this.speed) * Math.min(PJ / .15, 1)
         }
-        this.lastFeet[0] = bt[0], this.lastFeet[1] = bt[1], this.lastFeet[2] = bt[2], this.stillS = this.speed > .3 ? 0 : this.stillS + Dt;
-        const Vt = this.stillS >= .6 ? "perched" : "flying";
-        "flying" === Vt && "perched" === Qt.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += Dt, Qt.mode = Vt;
-        const pt = Math.sin(dt),
-          It = Math.cos(dt);
-        "perched" === Vt ? (Kt(Jt, bt, Wt.perchOffset, pt, It), Jt[1] += tt.headTopY - bt[1]) : (Kt(Jt, bt, Wt.followOffset, pt, It), Jt[1] += qt(Wt, tt.timeS));
+        this.lastFeet[0] = cJ[0], this.lastFeet[1] = cJ[1], this.lastFeet[2] = cJ[2], this.stillS = this.speed > .3 ? 0 : this.stillS + PJ;
+        const hJ = this.stillS >= .6 ? "perched" : "flying";
+        "flying" === hJ && "perched" === xJ.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += PJ, xJ.mode = hJ;
+        const SJ = Math.sin(eJ),
+          RJ = Math.cos(eJ);
+        "perched" === hJ ? (nJ(iJ, cJ, WJ.perchOffset, SJ, RJ), iJ[1] += JJ.headTopY - cJ[1]) : (nJ(iJ, cJ, WJ.followOffset, SJ, RJ), iJ[1] += sJ(WJ, JJ.timeS));
         const {
-          pos: Tt
-        } = Qt, nt = Math.hypot(Jt[0] - Tt[0], Jt[1] - Tt[1], Jt[2] - Tt[2]);
-        if (!this.started || nt > 8 || "perched" === Vt && (this.perchLocked || nt < .05)) this.perchLocked = this.started && "perched" === Vt, Tt[0] = Jt[0], Tt[1] = Jt[1], Tt[2] = Jt[2], Ct[0] = Ct[1] = Ct[2] = 0;
+          pos: CJ
+        } = xJ, tJ = Math.hypot(iJ[0] - CJ[0], iJ[1] - CJ[1], iJ[2] - CJ[2]);
+        if (!this.started || tJ > 8 || "perched" === hJ && (this.perchLocked || tJ < .05)) this.perchLocked = this.started && "perched" === hJ, CJ[0] = iJ[0], CJ[1] = iJ[1], CJ[2] = iJ[2], FJ[0] = FJ[1] = FJ[2] = 0;
         else {
-          const tt = Wt.followStiffness;
-          for (let jt = 0; jt < 3; jt++) Ct[jt] += (tt * tt * (Jt[jt] - Tt[jt]) - 2 * tt * Ct[jt]) * Dt, Tt[jt] += Ct[jt] * Dt
+          const JJ = WJ.followStiffness;
+          for (let ZJ = 0; ZJ < 3; ZJ++) FJ[ZJ] += (JJ * JJ * (iJ[ZJ] - CJ[ZJ]) - 2 * JJ * FJ[ZJ]) * PJ, CJ[ZJ] += FJ[ZJ] * PJ
         }
-        const ot = dt + Wt.yawOffset;
-        var rt;
-        return this.started ? Qt.yaw += ((rt = ot - Qt.yaw) - 2 * Math.PI * Math.round(rt / (2 * Math.PI))) * Math.min(8 * Dt, 1) : Qt.yaw = ot, this.started = !0, Qt.seated = "perched" === Vt && this.perchLocked, Qt.clip = null === (jt = Wt.clips) || void 0 === jt ? void 0 : jt[this.ob(Vt)], Qt
+        const gJ = eJ + WJ.yawOffset;
+        var pJ;
+        return this.started ? xJ.yaw += ((pJ = gJ - xJ.yaw) - 2 * Math.PI * Math.round(pJ / (2 * Math.PI))) * Math.min(8 * PJ, 1) : xJ.yaw = gJ, this.started = !0, xJ.seated = "perched" === hJ && this.perchLocked, xJ.clip = null === (ZJ = WJ.clips) || void 0 === ZJ ? void 0 : ZJ[this.Sc(hJ)], xJ
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.pose.mode = "flying", this.pose.seated = !1
       }
-      ob(tt) {
-        return "perched" === tt ? this.perchLocked ? "perch" : "land" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      Sc(JJ) {
+        return "perched" === JJ ? this.perchLocked ? "perch" : "land" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function qt(tt, jt) {
-      return tt.bobAmplitude * Math.sin(2 * Math.PI * tt.bobHz * jt)
+    function sJ(JJ, ZJ) {
+      return JJ.bobAmplitude * Math.sin(2 * Math.PI * JJ.bobHz * ZJ)
     }
 
-    function Kt(tt, jt, bt, dt, qt) {
-      const [Kt, Wt, Dt] = bt;
-      tt[0] = jt[0] + Kt * qt + Dt * dt, tt[1] = jt[1] + Wt, tt[2] = jt[2] - Kt * dt + Dt * qt
+    function nJ(JJ, ZJ, cJ, eJ, sJ) {
+      const [nJ, WJ, PJ] = cJ;
+      JJ[0] = ZJ[0] + nJ * sJ + PJ * eJ, JJ[1] = ZJ[1] + WJ, JJ[2] = ZJ[2] - nJ * eJ + PJ * sJ
     }
   },
-  5629: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => et,
-      f: () => mt
+  5717: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => kJ,
+      e: () => GJ
     });
-    var dt = bt(5634),
-      qt = bt(331);
-    const Kt = 120,
-      Wt = 260,
-      Dt = 1.15,
-      Qt = 1.2,
-      Ct = 2,
-      Jt = 1.08,
-      Vt = .8,
-      pt = .95,
-      It = 8,
-      Tt = "[\"')\\]\u300d\u300f\uff09]*",
-      nt = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Tt}$`),
-      ot = new RegExp(`[?\uff1f]${Tt}$`),
-      rt = new RegExp(`[!\uff01]${Tt}$`),
-      it = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      Rt = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      zt = new RegExp(`[${Rt}]`),
-      lt = new RegExp(`[${Rt}]|[^${Rt}]+`, "g"),
-      Bt = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var eJ = cJ(5719),
+      sJ = cJ(365);
+    const nJ = 120,
+      WJ = 260,
+      PJ = 1.15,
+      xJ = 1.2,
+      FJ = 2,
+      iJ = 1.08,
+      hJ = .8,
+      SJ = .95,
+      RJ = 8,
+      CJ = "[\"')\\]\u300d\u300f\uff09]*",
+      tJ = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${CJ}$`),
+      gJ = new RegExp(`[?\uff1f]${CJ}$`),
+      pJ = new RegExp(`[!\uff01]${CJ}$`),
+      qJ = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      jJ = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      IJ = new RegExp(`[${jJ}]`),
+      wJ = new RegExp(`[${jJ}]|[^${jJ}]+`, "g"),
+      LJ = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function Yt(tt) {
-      let jt = 2166136261;
-      for (let bt = 0; bt < tt.length; bt++) jt ^= tt.charCodeAt(bt), jt = Math.imul(jt, 16777619);
-      return (jt >>> 0) / 4294967295 * 2 - 1
+    function AJ(JJ) {
+      let ZJ = 2166136261;
+      for (let cJ = 0; cJ < JJ.length; cJ++) ZJ ^= JJ.charCodeAt(cJ), ZJ = Math.imul(ZJ, 16777619);
+      return (ZJ >>> 0) / 4294967295 * 2 - 1
     }
 
-    function Nt(tt) {
-      var jt;
-      if (zt.test(tt)) return 1;
-      const bt = tt.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        dt = bt.replace(/[^0-9]/g, "");
-      if (dt.length > 0 && !/\p{L}/u.test(bt)) return Math.min(dt.length, 4);
-      const qt = null !== (jt = bt.match(Bt)) && void 0 !== jt ? jt : [];
-      if (0 === qt.length) {
-        var Kt, Wt;
-        const tt = null !== (Kt = null === (Wt = bt.match(/\p{L}/gu)) || void 0 === Wt ? void 0 : Wt.length) && void 0 !== Kt ? Kt : 0;
-        return 0 === tt ? 0 : Math.min(Math.max(1, Math.round(tt / 2.5)), It)
+    function bJ(JJ) {
+      var ZJ;
+      if (IJ.test(JJ)) return 1;
+      const cJ = JJ.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        eJ = cJ.replace(/[^0-9]/g, "");
+      if (eJ.length > 0 && !/\p{L}/u.test(cJ)) return Math.min(eJ.length, 4);
+      const sJ = null !== (ZJ = cJ.match(LJ)) && void 0 !== ZJ ? ZJ : [];
+      if (0 === sJ.length) {
+        var nJ, WJ;
+        const JJ = null !== (nJ = null === (WJ = cJ.match(/\p{L}/gu)) || void 0 === WJ ? void 0 : WJ.length) && void 0 !== nJ ? nJ : 0;
+        return 0 === JJ ? 0 : Math.min(Math.max(1, Math.round(JJ / 2.5)), RJ)
       }
-      const Dt = bt.replace(/[^\p{L}]/gu, ""),
-        Qt = qt.length > 1 && "e" === qt.at(-1) && Dt.endsWith("e") && !Dt.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(tt.replace(/[^\p{L}]/gu, ""));
-      return Math.min(qt.length - (Qt ? 1 : 0), It)
+      const PJ = cJ.replace(/[^\p{L}]/gu, ""),
+        xJ = sJ.length > 1 && "e" === sJ.at(-1) && PJ.endsWith("e") && !PJ.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(JJ.replace(/[^\p{L}]/gu, ""));
+      return Math.min(sJ.length - (xJ ? 1 : 0), RJ)
     }
 
-    function vt(tt) {
-      return tt.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function EJ(JJ) {
+      return JJ.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function Ot(tt) {
-      const jt = tt.replace(/[^\p{L}]/gu, "");
-      return jt.length >= 2 && jt === jt.toUpperCase() && jt !== jt.toLowerCase()
+    function HJ(JJ) {
+      const ZJ = JJ.replace(/[^\p{L}]/gu, "");
+      return ZJ.length >= 2 && ZJ === ZJ.toUpperCase() && ZJ !== ZJ.toLowerCase()
     }
 
-    function St(tt, jt) {
-      var bt;
-      const It = jt && (0, dt.n)(jt),
-        Tt = null !== (bt = null === It || void 0 === It ? void 0 : It.syllableMs) && void 0 !== bt ? bt : dt.d,
-        Rt = function(tt) {
-          const jt = [];
-          for (const dt of (0, qt.kc)(tt))
-            if ("string" === typeof dt)
-              for (const tt of dt.split(/(\s+)/)) {
-                if ("" === tt) continue;
-                if (/^\s+$/.test(tt)) {
-                  jt.push({
+    function aJ(JJ, ZJ) {
+      var cJ;
+      const RJ = ZJ && (0, eJ.k)(ZJ),
+        CJ = null !== (cJ = null === RJ || void 0 === RJ ? void 0 : RJ.syllableMs) && void 0 !== cJ ? cJ : eJ.c,
+        jJ = function(JJ) {
+          const ZJ = [];
+          for (const eJ of (0, sJ.ic)(JJ))
+            if ("string" === typeof eJ)
+              for (const JJ of eJ.split(/(\s+)/)) {
+                if ("" === JJ) continue;
+                if (/^\s+$/.test(JJ)) {
+                  ZJ.push({
                     kind: "space",
-                    text: tt
+                    text: JJ
                   });
                   continue
                 }
-                if (!zt.test(tt)) {
-                  jt.push({
+                if (!IJ.test(JJ)) {
+                  ZJ.push({
                     kind: "word",
-                    text: tt,
+                    text: JJ,
                     delayMs: 0
                   });
                   continue
                 }
-                let dt = !0;
-                for (const qt of null !== (bt = tt.match(lt)) && void 0 !== bt ? bt : []) {
-                  var bt;
-                  const tt = jt.at(-1);
-                  dt || "word" !== (null === tt || void 0 === tt ? void 0 : tt.kind) || zt.test(qt) || /[\p{L}\p{N}]/u.test(qt) ? (dt || jt.push({
+                let eJ = !0;
+                for (const sJ of null !== (cJ = JJ.match(wJ)) && void 0 !== cJ ? cJ : []) {
+                  var cJ;
+                  const JJ = ZJ.at(-1);
+                  eJ || "word" !== (null === JJ || void 0 === JJ ? void 0 : JJ.kind) || IJ.test(sJ) || /[\p{L}\p{N}]/u.test(sJ) ? (eJ || ZJ.push({
                     kind: "space",
                     text: "\u200b"
-                  }), jt.push({
+                  }), ZJ.push({
                     kind: "word",
-                    text: qt,
+                    text: sJ,
                     delayMs: 0
-                  }), dt = !1) : tt.text += qt
+                  }), eJ = !1) : JJ.text += sJ
                 }
-              } else jt.push({
+              } else ZJ.push({
                 kind: "icon",
-                text: dt.icon,
+                text: eJ.icon,
                 delayMs: 0
               });
-          return jt
-        }(tt),
-        Bt = [];
-      let St = [];
-      for (const dt of Rt) "space" !== dt.kind && (St.push(dt), nt.test(dt.text) && (Bt.push(St), St = []));
-      Bt.push(St);
-      const Mt = [];
-      let Ht = 0;
-      for (const dt of Bt) {
-        var ct, st;
-        const tt = null !== (ct = null === (st = dt.at(-1)) || void 0 === st ? void 0 : st.text) && void 0 !== ct ? ct : "",
-          jt = ot.test(tt),
-          bt = rt.test(tt),
-          qt = dt.map((tt => "word" === tt.kind ? Nt(tt.text) : 1)),
-          Rt = qt.findLastIndex((tt => tt > 0));
-        for (const [ot, rt] of dt.entries()) {
-          const tt = "word" === rt.kind,
-            dt = qt[ot];
-          rt.delayMs = Ht;
-          for (let qt = 0; It && qt < dt; qt++) {
+          return ZJ
+        }(JJ),
+        LJ = [];
+      let aJ = [];
+      for (const eJ of jJ) "space" !== eJ.kind && (aJ.push(eJ), tJ.test(eJ.text) && (LJ.push(aJ), aJ = []));
+      LJ.push(aJ);
+      const vJ = [];
+      let zJ = 0;
+      for (const eJ of LJ) {
+        var QJ, VJ;
+        const JJ = null !== (QJ = null === (VJ = eJ.at(-1)) || void 0 === VJ ? void 0 : VJ.text) && void 0 !== QJ ? QJ : "",
+          ZJ = gJ.test(JJ),
+          cJ = pJ.test(JJ),
+          sJ = eJ.map((JJ => "word" === JJ.kind ? bJ(JJ.text) : 1)),
+          jJ = sJ.findLastIndex((JJ => JJ > 0));
+        for (const [gJ, pJ] of eJ.entries()) {
+          const JJ = "word" === pJ.kind,
+            eJ = sJ[gJ];
+          pJ.delayMs = zJ;
+          for (let sJ = 0; RJ && sJ < eJ; sJ++) {
             const {
-              intonation: Kt
-            } = It;
-            let Wt = Rt > 0 ? -Kt.declineSemitones * (ot / Rt) : 0;
-            Wt += Yt(`${vt(rt.text)}|${qt}`) * Kt.variationSemitones;
-            const nt = Math.min(1, Kt.variationSemitones);
-            let it = It.glideSemitones,
-              zt = 1;
-            bt && (Wt += Kt.exclaimLiftSemitones, zt *= Dt), jt && ot === Rt && (Wt += Kt.questionRiseSemitones * (dt > 1 ? .5 + .5 * qt / (dt - 1) : 1), qt === dt - 1 && (it = Math.abs(it) + Kt.questionRiseSemitones / 2)), tt && Ot(rt.text) && (Wt += Ct * nt, zt *= Qt), dt > 1 && 0 === qt && (Wt += Vt * nt, zt *= Jt), Mt.push({
-              atMs: Ht + qt * Tt,
-              semitones: Wt,
-              glideSemitones: it,
-              durationMs: qt < dt - 1 ? Math.min(It.durationMs, Tt * pt) : It.durationMs,
-              level: zt
+              intonation: nJ
+            } = RJ;
+            let WJ = jJ > 0 ? -nJ.declineSemitones * (gJ / jJ) : 0;
+            WJ += AJ(`${EJ(pJ.text)}|${sJ}`) * nJ.variationSemitones;
+            const tJ = Math.min(1, nJ.variationSemitones);
+            let qJ = RJ.glideSemitones,
+              IJ = 1;
+            cJ && (WJ += nJ.exclaimLiftSemitones, IJ *= PJ), ZJ && gJ === jJ && (WJ += nJ.questionRiseSemitones * (eJ > 1 ? .5 + .5 * sJ / (eJ - 1) : 1), sJ === eJ - 1 && (qJ = Math.abs(qJ) + nJ.questionRiseSemitones / 2)), JJ && HJ(pJ.text) && (WJ += FJ * tJ, IJ *= xJ), eJ > 1 && 0 === sJ && (WJ += hJ * tJ, IJ *= iJ), vJ.push({
+              atMs: zJ + sJ * CJ,
+              semitones: WJ,
+              glideSemitones: qJ,
+              durationMs: sJ < eJ - 1 ? Math.min(RJ.durationMs, CJ * SJ) : RJ.durationMs,
+              level: IJ
             })
           }
-          Ht += dt * Tt + (nt.test(rt.text) ? Wt : it.test(rt.text) ? Kt : 0)
+          zJ += eJ * CJ + (tJ.test(pJ.text) ? WJ : qJ.test(pJ.text) ? nJ : 0)
         }
       }
       return {
-        pieces: Rt.map((tt => "space" === tt.kind ? tt : "icon" === tt.kind ? {
+        pieces: jJ.map((JJ => "space" === JJ.kind ? JJ : "icon" === JJ.kind ? {
           kind: "icon",
-          icon: tt.text,
-          delayMs: tt.delayMs
+          icon: JJ.text,
+          delayMs: JJ.delayMs
         } : {
           kind: "word",
-          text: tt.text,
-          delayMs: tt.delayMs
+          text: JJ.text,
+          delayMs: JJ.delayMs
         })),
-        blips: Mt
+        blips: vJ
       }
     }
-    var Mt = bt(1204),
-      Ht = bt(1274),
-      ct = bt(2065);
+    var vJ = cJ(1201),
+      zJ = cJ(1278),
+      QJ = cJ(2092);
 
-    function st(tt) {
-      if ("string" === typeof tt) return tt;
-      const jt = Ht.g.get().getCurrentLanguageCode();
-      return (0, Mt.w)(jt, tt.translationKey, (0, Mt.u)(tt.params, ct.d.shown))
+    function VJ(JJ) {
+      if ("string" === typeof JJ) return JJ;
+      const ZJ = zJ.d.get().getCurrentLanguageCode();
+      return (0, vJ.q)(ZJ, JJ.translationKey, (0, vJ.p)(JJ.params, QJ.d.shown))
     }
 
-    function mt(tt) {
-      const jt = void 0 === tt.voice ? null : (0, dt.r)(tt.voice),
-        bt = jt && (0, dt.n)(jt);
+    function GJ(JJ) {
+      const ZJ = void 0 === JJ.voice ? null : (0, eJ.o)(JJ.voice),
+        cJ = ZJ && (0, eJ.k)(ZJ);
       return {
-        plan: St(st(tt.line), bt),
-        synth: bt
+        plan: aJ(VJ(JJ.line), cJ),
+        synth: cJ
       }
     }
 
-    function et(tt) {
-      const jt = [];
-      let bt = [];
-      for (const [qt, Kt] of tt.entries()) {
-        var dt;
-        "space" === Kt.kind && (" " !== Kt.text || "icon" !== (null === (dt = tt[qt + 1]) || void 0 === dt ? void 0 : dt.kind)) ? (bt.length > 0 && jt.push(bt), jt.push([Kt]), bt = []) : bt.push(Kt)
+    function kJ(JJ) {
+      const ZJ = [];
+      let cJ = [];
+      for (const [sJ, nJ] of JJ.entries()) {
+        var eJ;
+        "space" === nJ.kind && (" " !== nJ.text || "icon" !== (null === (eJ = JJ[sJ + 1]) || void 0 === eJ ? void 0 : eJ.kind)) ? (cJ.length > 0 && ZJ.push(cJ), ZJ.push([nJ]), cJ = []) : cJ.push(nJ)
       }
-      return bt.length > 0 && jt.push(bt), jt
+      return cJ.length > 0 && ZJ.push(cJ), ZJ
     }
   },
-  5638: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Jt,
-      f: () => Vt
+  5726: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => iJ,
+      e: () => hJ
     });
-    var dt = bt(5645),
-      qt = bt(16);
-    const Kt = .25,
-      Wt = .85,
-      Dt = .02,
-      Qt = .01;
+    var eJ = cJ(5730),
+      sJ = cJ(16);
+    const nJ = .25,
+      WJ = .85,
+      PJ = .02,
+      xJ = .01;
 
-    function Ct(tt, jt, bt, dt, qt, Kt, Dt) {
+    function FJ(JJ, ZJ, cJ, eJ, sJ, nJ, PJ) {
       const {
-        waveform: Qt,
-        pitchHz: Ct,
-        attackMs: Jt,
-        releaseMs: Vt,
-        lowpassHz: pt
-      } = bt, It = qt + dt.durationMs / 1e3, Tt = Ct * 2 ** (dt.semitones / 12), nt = tt.createOscillator();
-      nt.type = Qt, nt.frequency.setValueAtTime(Tt, qt), nt.frequency.exponentialRampToValueAtTime(Tt * 2 ** (dt.glideSemitones / 12), It);
-      const ot = qt + Math.min(Jt, dt.durationMs) / 1e3,
-        rt = tt.createGain();
-      rt.gain.setValueAtTime(0, qt), rt.gain.linearRampToValueAtTime(Kt, ot), rt.gain.linearRampToValueAtTime(Kt * Wt, Math.max(ot, It - Vt / 1e3)), rt.gain.linearRampToValueAtTime(0, It);
-      const it = [nt];
-      if (null !== pt) {
-        const jt = tt.createBiquadFilter();
-        jt.type = "lowpass", jt.frequency.value = pt, it.push(jt)
+        waveform: xJ,
+        pitchHz: FJ,
+        attackMs: iJ,
+        releaseMs: hJ,
+        lowpassHz: SJ
+      } = cJ, RJ = sJ + eJ.durationMs / 1e3, CJ = FJ * 2 ** (eJ.semitones / 12), tJ = JJ.createOscillator();
+      tJ.type = xJ, tJ.frequency.setValueAtTime(CJ, sJ), tJ.frequency.exponentialRampToValueAtTime(CJ * 2 ** (eJ.glideSemitones / 12), RJ);
+      const gJ = sJ + Math.min(iJ, eJ.durationMs) / 1e3,
+        pJ = JJ.createGain();
+      pJ.gain.setValueAtTime(0, sJ), pJ.gain.linearRampToValueAtTime(nJ, gJ), pJ.gain.linearRampToValueAtTime(nJ * WJ, Math.max(gJ, RJ - hJ / 1e3)), pJ.gain.linearRampToValueAtTime(0, RJ);
+      const qJ = [tJ];
+      if (null !== SJ) {
+        const ZJ = JJ.createBiquadFilter();
+        ZJ.type = "lowpass", ZJ.frequency.value = SJ, qJ.push(ZJ)
       }
-      it.push(rt, jt);
-      for (let Wt = 1; Wt < it.length; Wt++) it[Wt - 1].connect(it[Wt]);
-      return nt.onended = () => {
-        for (const tt of it.slice(0, -1)) tt.disconnect();
-        Dt()
-      }, nt.start(qt), nt.stop(It), nt
+      qJ.push(pJ, ZJ);
+      for (let WJ = 1; WJ < qJ.length; WJ++) qJ[WJ - 1].connect(qJ[WJ]);
+      return tJ.onended = () => {
+        for (const JJ of qJ.slice(0, -1)) JJ.disconnect();
+        PJ()
+      }, tJ.start(sJ), tJ.stop(RJ), tJ
     }
 
-    function Jt(tt, jt, bt, dt, qt, Wt) {
-      if (0 === dt.length) return Wt(), () => {};
-      const Jt = Kt * bt.volume * qt,
-        Vt = tt.createGain();
-      Vt.connect(jt);
-      const pt = tt.currentTime + Dt,
-        It = new Set;
-      for (const Kt of dt) {
-        const jt = Ct(tt, Vt, bt, Kt, pt + Kt.atMs / 1e3, Jt * Kt.level, (() => {
-          It.delete(jt), 0 === It.size && (Vt.disconnect(), Wt())
+    function iJ(JJ, ZJ, cJ, eJ, sJ, WJ) {
+      if (0 === eJ.length) return WJ(), () => {};
+      const iJ = nJ * cJ.volume * sJ,
+        hJ = JJ.createGain();
+      hJ.connect(ZJ);
+      const SJ = JJ.currentTime + PJ,
+        RJ = new Set;
+      for (const nJ of eJ) {
+        const ZJ = FJ(JJ, hJ, cJ, nJ, SJ + nJ.atMs / 1e3, iJ * nJ.level, (() => {
+          RJ.delete(ZJ), 0 === RJ.size && (hJ.disconnect(), WJ())
         }));
-        It.add(jt)
+        RJ.add(ZJ)
       }
       return () => {
-        const jt = tt.currentTime;
-        Vt.gain.setTargetAtTime(0, jt, Qt);
-        for (const tt of It) try {
-          tt.stop(jt + 5 * Qt)
+        const ZJ = JJ.currentTime;
+        hJ.gain.setTargetAtTime(0, ZJ, xJ);
+        for (const JJ of RJ) try {
+          JJ.stop(ZJ + 5 * xJ)
         } catch {}
       }
     }
 
-    function Vt(tt, jt) {
-      var bt;
-      const Kt = dt.Howler.ctx,
-        Wt = dt.Howler.masterGain;
-      if (!Kt || !Wt || !qt.e.get("soundOnFromAd")) return () => {};
-      const Dt = dt.Howler;
-      return null === (bt = Dt._autoResume) || void 0 === bt || bt.call(Dt), Jt(Kt, Wt, tt, jt, qt.e.get("soundVolume"), (() => {
-        var tt;
-        null === (tt = Dt._autoSuspend) || void 0 === tt || tt.call(Dt)
+    function hJ(JJ, ZJ) {
+      var cJ;
+      const nJ = eJ.Howler.ctx,
+        WJ = eJ.Howler.masterGain;
+      if (!nJ || !WJ || !sJ.d.get("soundOnFromAd")) return () => {};
+      const PJ = eJ.Howler;
+      return null === (cJ = PJ._autoResume) || void 0 === cJ || cJ.call(PJ), iJ(nJ, WJ, JJ, ZJ, sJ.d.get("soundVolume"), (() => {
+        var JJ;
+        null === (JJ = PJ._autoSuspend) || void 0 === JJ || JJ.call(PJ)
       }))
     }
   },
-  40628: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      closeClientGame: () => Vj,
-      createDefaultClientPlugins: () => Jj
+  40757: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      closeClientGame: () => hZ,
+      createDefaultClientPlugins: () => iZ
     });
-    var dt = bt(348);
+    var eJ = cJ(378);
 
-    function qt() {
-      let tt;
+    function sJ() {
+      let JJ;
       return {
-        onCreate(jt) {
-          tt = jt
+        onCreate(ZJ) {
+          JJ = ZJ
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(jt, bt, qt, Kt, Wt, Dt) {
-          var Qt, Ct;
-          if ("Iron Chest" !== tt.getMetaInfo(Wt).rootName) return;
-          if (!tt.hasEffect(jt, "Thief")) return;
-          const Jt = tt.getBlockData(bt, qt, Kt);
-          return tt.getPlayerDbId(jt) !== (null === Jt || void 0 === Jt || null === (Qt = Jt.persisted) || void 0 === Qt || null === (Ct = Qt.shared) || void 0 === Ct ? void 0 : Ct.ownerDbId) ? (tt.sendMessage(jt, [{
+        onPlayerAttemptAltAction(ZJ, cJ, sJ, nJ, WJ, PJ) {
+          var xJ, FJ;
+          if ("Iron Chest" !== JJ.getMetaInfo(WJ).rootName) return;
+          if (!JJ.hasEffect(ZJ, "Thief")) return;
+          const iJ = JJ.getBlockData(cJ, sJ, nJ);
+          return JJ.getPlayerDbId(ZJ) !== (null === iJ || void 0 === iJ || null === (xJ = iJ.persisted) || void 0 === xJ || null === (FJ = xJ.shared) || void 0 === FJ ? void 0 : FJ.ownerDbId) ? (JJ.sendMessage(ZJ, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: dt.M.redUiText
+              color: eJ.L.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var Kt = bt(2957),
-      Wt = bt(1261);
-    const Dt = 8.4,
-      Qt = 1e-4,
-      Ct = .15,
-      Jt = .04,
-      Vt = [.12, .04, .12],
-      pt = 26,
-      It = {
+    var nJ = cJ(3034),
+      WJ = cJ(1266);
+    const PJ = 8.4,
+      xJ = 1e-4,
+      FJ = .15,
+      iJ = .04,
+      hJ = [.12, .04, .12],
+      SJ = 26,
+      RJ = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
-        EJ: 1,
-        minLifeTime: Qt,
-        maxLifeTime: Qt,
+        tS: 1,
+        minLifeTime: xJ,
+        maxLifeTime: xJ,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -431,19 +431,19 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: Kt.f.Standard
+        blendMode: nJ.g.Standard
       },
-      Tt = {
+      CJ = {
         texture: "bubble",
         mipmaps: !1,
-        EJ: 96,
+        tS: 96,
         minLifeTime: .3,
         maxLifeTime: .65,
         minSize: .08,
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: pt,
+        emitRate: SJ,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -457,159 +457,159 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: Kt.f.Standard
+        blendMode: nJ.g.Standard
       },
-      nt = [0, 0, 0],
-      ot = [0, 0, 0];
+      tJ = [0, 0, 0],
+      gJ = [0, 0, 0];
 
-    function rt(tt) {
-      const jt = new Map;
-      let bt = null;
+    function pJ(JJ) {
+      const ZJ = new Map;
+      let cJ = null;
 
-      function dt(tt) {
-        var jt, bt;
-        null === (jt = tt.bubbles) || void 0 === jt || jt.stop(), null === (bt = tt.fish) || void 0 === bt || bt.stop()
+      function eJ(JJ) {
+        var ZJ, cJ;
+        null === (ZJ = JJ.bubbles) || void 0 === ZJ || ZJ.stop(), null === (cJ = JJ.fish) || void 0 === cJ || cJ.stop()
       }
 
-      function qt(bt) {
-        if (!bt.readDrawnPosition(tt, ot)) {
-          for (const tt of jt.values()) {
-            var dt;
-            null === (dt = tt.bubbles) || void 0 === dt || dt.setEmitRate(0)
+      function sJ(cJ) {
+        if (!cJ.readDrawnPosition(JJ, gJ)) {
+          for (const JJ of ZJ.values()) {
+            var eJ;
+            null === (eJ = JJ.bubbles) || void 0 === eJ || eJ.setEmitRate(0)
           }
           return
         }
-        const qt = performance.now();
-        for (const [tt, Wt] of jt) {
-          var Kt;
-          if (null === (Kt = Wt.bubbles) || void 0 === Kt || Kt.setEmitRate(0), !bt.readDrawnPosition(tt, nt)) continue;
-          if (!((nt[0] - ot[0]) ** 2 + (nt[1] - ot[1]) ** 2 + (nt[2] - ot[2]) ** 2 < 900)) continue;
-          const jt = Math.max(0, Wt.biteAt - qt),
-            dt = Wt.approachDurationMs > 0 ? Math.min(1, 1 - jt / Wt.approachDurationMs) : 1,
-            Qt = (Wt.approachDurationMs - jt) / 1e3,
-            rt = Wt.phase + .25 * Math.sin(1.7 * Qt + Wt.phase),
-            it = Math.min(Wt.approachDurationMs / 3e3 * 2.8, Dt) * (1 - dt) * (1 + .15 * Math.sin(2.1 * Qt + Wt.phase)),
-            Rt = Math.min(1, 4 * (1 - dt)),
-            zt = (.45 * Math.sin(4.1 * Qt + Wt.phase) + .18 * Math.sin(9.7 * Qt + 2 * Wt.phase)) * Rt,
-            lt = nt[0] + Math.cos(rt) * it - Math.sin(rt) * zt,
-            Bt = Math.ceil(Wt.surfaceY),
-            Yt = nt[2] + Math.sin(rt) * it + Math.cos(rt) * zt,
+        const sJ = performance.now();
+        for (const [JJ, WJ] of ZJ) {
+          var nJ;
+          if (null === (nJ = WJ.bubbles) || void 0 === nJ || nJ.setEmitRate(0), !cJ.readDrawnPosition(JJ, tJ)) continue;
+          if (!((tJ[0] - gJ[0]) ** 2 + (tJ[1] - gJ[1]) ** 2 + (tJ[2] - gJ[2]) ** 2 < 900)) continue;
+          const ZJ = Math.max(0, WJ.biteAt - sJ),
+            eJ = WJ.approachDurationMs > 0 ? Math.min(1, 1 - ZJ / WJ.approachDurationMs) : 1,
+            xJ = (WJ.approachDurationMs - ZJ) / 1e3,
+            pJ = WJ.phase + .25 * Math.sin(1.7 * xJ + WJ.phase),
+            qJ = Math.min(WJ.approachDurationMs / 3e3 * 2.8, PJ) * (1 - eJ) * (1 + .15 * Math.sin(2.1 * xJ + WJ.phase)),
+            jJ = Math.min(1, 4 * (1 - eJ)),
+            IJ = (.45 * Math.sin(4.1 * xJ + WJ.phase) + .18 * Math.sin(9.7 * xJ + 2 * WJ.phase)) * jJ,
+            wJ = tJ[0] + Math.cos(pJ) * qJ - Math.sin(pJ) * IJ,
+            LJ = Math.ceil(WJ.surfaceY),
+            AJ = tJ[2] + Math.sin(pJ) * qJ + Math.cos(pJ) * IJ,
             {
-              fishAt: Nt,
-              bubblesAt: vt
-            } = Wt;
-          Nt[0] = vt[0] = lt, Nt[1] = Bt + Ct, vt[1] = Bt + Jt, Nt[2] = vt[2] = Yt, Wt.fish ??= bt.createParticles(It, {
-            pos: Nt
-          }), Wt.fish.moveTo(Nt), Wt.fish.emit(1), Wt.bubbles ??= bt.createParticles(Tt, {
-            pos: vt,
-            half: Vt
-          }), Wt.bubbles.moveTo(vt), Wt.bubbles.setEmitRate(pt + 32 * (.5 + .5 * Math.sin(9 * Qt + Wt.phase)) ** 4 + 13 * dt)
+              fishAt: bJ,
+              bubblesAt: EJ
+            } = WJ;
+          bJ[0] = EJ[0] = wJ, bJ[1] = LJ + FJ, EJ[1] = LJ + iJ, bJ[2] = EJ[2] = AJ, WJ.fish ??= cJ.createParticles(RJ, {
+            pos: bJ
+          }), WJ.fish.moveTo(bJ), WJ.fish.emit(1), WJ.bubbles ??= cJ.createParticles(CJ, {
+            pos: EJ,
+            half: hJ
+          }), WJ.bubbles.moveTo(EJ), WJ.bubbles.setEmitRate(SJ + 32 * (.5 + .5 * Math.sin(9 * xJ + WJ.phase)) ** 4 + 13 * eJ)
         }
       }
       return {
-        onCreate(tt) {
-          bt = tt
+        onCreate(JJ) {
+          cJ = JJ
         },
         onAfterRender() {
-          bt && qt(bt)
+          cJ && sJ(cJ)
         },
         onClose() {
-          for (const tt of jt.values()) dt(tt);
-          jt.clear(), bt = null
+          for (const JJ of ZJ.values()) eJ(JJ);
+          ZJ.clear(), cJ = null
         },
-        onReceivedMessageFromServer(tt, bt) {
-          if (tt !== Wt.z) return;
+        onReceivedMessageFromServer(JJ, cJ) {
+          if (JJ !== WJ.v) return;
           const {
-            hookId: qt,
-            waiting: Kt
-          } = bt;
-          if (Kt) jt.has(qt) || jt.set(qt, {
+            hookId: sJ,
+            waiting: nJ
+          } = cJ;
+          if (nJ) ZJ.has(sJ) || ZJ.set(sJ, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + Kt.remainingMs,
-            approachDurationMs: Kt.durationMs,
-            surfaceY: Kt.surfaceY,
+            biteAt: performance.now() + nJ.remainingMs,
+            approachDurationMs: nJ.durationMs,
+            surfaceY: nJ.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const tt = jt.get(qt);
-            tt && dt(tt), jt.delete(qt)
+            const JJ = ZJ.get(sJ);
+            JJ && eJ(JJ), ZJ.delete(sJ)
           }
         }
       }
     }
-    var it = bt(5638),
-      Rt = bt(5629);
+    var qJ = cJ(5726),
+      jJ = cJ(5717);
 
-    function zt(tt) {
-      let jt, bt = null,
-        dt = null;
-      const qt = () => {
-        var tt;
-        null === (tt = dt) || void 0 === tt || tt(), dt = null
+    function IJ(JJ) {
+      let ZJ, cJ = null,
+        eJ = null;
+      const sJ = () => {
+        var JJ;
+        null === (JJ = eJ) || void 0 === JJ || JJ(), eJ = null
       };
       return {
-        onCreate(dt) {
-          jt = dt, bt = jt.getClientOption(tt, "dialogue")
+        onCreate(eJ) {
+          ZJ = eJ, cJ = ZJ.getClientOption(JJ, "dialogue")
         },
         onAfterRender() {
-          if (!jt) return;
-          const Kt = jt.getClientOption(tt, "dialogue");
-          if (Kt === bt) return;
-          if (bt = Kt, qt(), !Kt || !1 === Kt.animateIn) return;
+          if (!ZJ) return;
+          const nJ = ZJ.getClientOption(JJ, "dialogue");
+          if (nJ === cJ) return;
+          if (cJ = nJ, sJ(), !nJ || !1 === nJ.animateIn) return;
           const {
-            plan: Wt,
-            synth: Dt
-          } = (0, Rt.f)(Kt);
-          Dt && (dt = (0, it.f)(Dt, Wt.blips))
+            plan: WJ,
+            synth: PJ
+          } = (0, jJ.e)(nJ);
+          PJ && (eJ = (0, qJ.e)(PJ, WJ.blips))
         },
-        onClose: qt
+        onClose: sJ
       }
     }
-    var lt = bt(40637);
-    const Bt = [
+    var wJ = cJ(40764);
+    const LJ = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      Yt = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      Nt = [0, 1, 2, 0, 2, 3];
+      AJ = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      bJ = [0, 1, 2, 0, 2, 3];
 
-    function vt(tt, jt, bt) {
-      var dt;
-      let [qt, Kt, Wt] = jt;
-      if (tt.hasPackModel("Furnace")) return null;
-      const Dt = ((null !== (dt = tt.getMetaInfo(bt).rot) && void 0 !== dt ? dt : 1) - 1) * Math.PI / 2,
-        Qt = Math.PI + Dt,
-        Ct = Math.cos(Qt),
-        Jt = Math.sin(Qt),
-        Vt = [];
-      for (const [Tt, nt] of Bt) Vt.push(Tt * Ct, nt, -Tt * Jt);
-      const pt = {
-          positions: Vt,
-          indices: Nt,
-          uvs: Yt
+    function EJ(JJ, ZJ, cJ) {
+      var eJ;
+      let [sJ, nJ, WJ] = ZJ;
+      if (JJ.hasPackModel("Furnace")) return null;
+      const PJ = ((null !== (eJ = JJ.getMetaInfo(cJ).rot) && void 0 !== eJ ? eJ : 1) - 1) * Math.PI / 2,
+        xJ = Math.PI + PJ,
+        FJ = Math.cos(xJ),
+        iJ = Math.sin(xJ),
+        hJ = [];
+      for (const [CJ, tJ] of LJ) hJ.push(CJ * FJ, tJ, -CJ * iJ);
+      const SJ = {
+          positions: hJ,
+          indices: bJ,
+          uvs: AJ
         },
-        It = [qt + .5 + .51 * Math.sin(Dt), Kt + .375, Wt + .5 + .51 * Math.cos(Dt)];
-      return tt.createGameMesh(pt, {
+        RJ = [sJ + .5 + .51 * Math.sin(PJ), nJ + .375, WJ + .5 + .51 * Math.cos(PJ)];
+      return JJ.createGameMesh(SJ, {
         kind: "furnaceFire"
-      }, It)
+      }, RJ)
     }
 
-    function Ot(tt) {
-      return Math.floor(tt / 200) % 3
+    function HJ(JJ) {
+      return Math.floor(JJ / 200) % 3
     }
 
-    function St(tt, jt, bt) {
-      tt.setGameMesh(jt, {
-        uvOffset: [0, bt / 3]
+    function aJ(JJ, ZJ, cJ) {
+      JJ.setGameMesh(ZJ, {
+        uvOffset: [0, cJ / 3]
       })
     }
-    const Mt = [.12, .025, .12],
-      Ht = [{
+    const vJ = [.12, .025, .12],
+      zJ = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -622,7 +622,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: Kt.f.Standard,
+          blendMode: nJ.g.Standard,
           soft: !0
         },
         perSecond: 7
@@ -639,140 +639,140 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: Kt.f.Add,
+          blendMode: nJ.g.Add,
           soft: !1
         },
         perSecond: 6
       }];
-    class ct {
+    class QJ {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(tt, jt) {
-        const bt = tt.getBlockId(jt[0], jt[1], jt[2]);
-        if ("Furnace" !== tt.getMetaInfo(bt).rootName) return;
-        const dt = performance.now();
-        let qt = this.smokes.find((tt => tt.pos[0] === jt[0] && tt.pos[1] === jt[1] && tt.pos[2] === jt[2] && tt.WD === bt));
-        if (qt || (qt = {
-            pos: [jt[0], jt[1], jt[2]],
-            WD: bt,
-            endMs: dt,
+      start(JJ, ZJ) {
+        const cJ = JJ.getBlockId(ZJ[0], ZJ[1], ZJ[2]);
+        if ("Furnace" !== JJ.getMetaInfo(cJ).rootName) return;
+        const eJ = performance.now();
+        let sJ = this.smokes.find((JJ => JJ.pos[0] === ZJ[0] && JJ.pos[1] === ZJ[1] && JJ.pos[2] === ZJ[2] && JJ.IP === cJ));
+        if (sJ || (sJ = {
+            pos: [ZJ[0], ZJ[1], ZJ[2]],
+            IP: cJ,
+            endMs: eJ,
             lastBurstMs: -1 / 0,
-            pending: new Array(Ht.length).fill(0),
-            fire: vt(tt, jt, bt)
-          }, this.smokes.push(qt), null !== qt.fire && (St(tt, qt.fire, Ot(dt)), this.shownFireFrame = -1)), qt.endMs = dt + 6e3, this.smokes.length > 4) {
-          const jt = this.smokes.reduce(((tt, jt) => jt.endMs < tt.endMs ? jt : tt));
-          st(tt, jt), this.smokes.splice(this.smokes.indexOf(jt), 1)
+            pending: new Array(zJ.length).fill(0),
+            fire: EJ(JJ, ZJ, cJ)
+          }, this.smokes.push(sJ), null !== sJ.fire && (aJ(JJ, sJ.fire, HJ(eJ)), this.shownFireFrame = -1)), sJ.endMs = eJ + 6e3, this.smokes.length > 4) {
+          const ZJ = this.smokes.reduce(((JJ, ZJ) => ZJ.endMs < JJ.endMs ? ZJ : JJ));
+          VJ(JJ, ZJ), this.smokes.splice(this.smokes.indexOf(ZJ), 1)
         }
-        dt - qt.lastBurstMs >= 300 && (qt.lastBurstMs = dt, Ht.forEach(((tt, jt) => {
-          qt.pending[jt] += tt.style.count
+        eJ - sJ.lastBurstMs >= 300 && (sJ.lastBurstMs = eJ, zJ.forEach(((JJ, ZJ) => {
+          sJ.pending[ZJ] += JJ.style.count
         })))
       }
-      onAfterRender(tt, jt) {
+      onAfterRender(JJ, ZJ) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const bt = performance.now();
-        this.smokes = this.smokes.filter((jt => {
-          const [dt, qt, Kt] = jt.pos, Wt = bt < jt.endMs && tt.getBlockId(dt, qt, Kt) === jt.WD;
-          return Wt || st(tt, jt), Wt
+        const cJ = performance.now();
+        this.smokes = this.smokes.filter((ZJ => {
+          const [eJ, sJ, nJ] = ZJ.pos, WJ = cJ < ZJ.endMs && JJ.getBlockId(eJ, sJ, nJ) === ZJ.IP;
+          return WJ || VJ(JJ, ZJ), WJ
         }));
-        const dt = Ot(bt);
-        if (dt !== this.shownFireFrame) {
-          this.shownFireFrame = dt;
-          for (const jt of this.smokes) null !== jt.fire && St(tt, jt.fire, dt)
+        const eJ = HJ(cJ);
+        if (eJ !== this.shownFireFrame) {
+          this.shownFireFrame = eJ;
+          for (const ZJ of this.smokes) null !== ZJ.fire && aJ(JJ, ZJ.fire, eJ)
         }
-        if (!tt.particlesEnabled()) {
-          for (const tt of this.smokes) tt.pending.fill(0);
+        if (!JJ.particlesEnabled()) {
+          for (const JJ of this.smokes) JJ.pending.fill(0);
           return
         }
-        const qt = Math.min(jt, 250) / 1e3;
-        for (const Kt of this.smokes) {
-          const [jt, dt, Wt] = Kt.pos;
-          if (0 !== tt.getBlockId(jt, dt + 1, Wt)) {
-            Kt.pending.fill(0);
+        const sJ = Math.min(ZJ, 250) / 1e3;
+        for (const nJ of this.smokes) {
+          const [ZJ, eJ, WJ] = nJ.pos;
+          if (0 !== JJ.getBlockId(ZJ, eJ + 1, WJ)) {
+            nJ.pending.fill(0);
             continue
           }
-          const Dt = (Kt.endMs - bt) / 6e3,
-            Qt = this.centre;
-          Qt[0] = jt + .5, Qt[1] = dt + 1.275, Qt[2] = Wt + .5, Ht.forEach(((jt, bt) => {
-            Kt.pending[bt] += jt.perSecond * Dt * qt;
-            const dt = Math.floor(Kt.pending[bt]);
-            dt > 0 && this.emit(tt, bt, Qt, dt) && (Kt.pending[bt] -= dt)
+          const PJ = (nJ.endMs - cJ) / 6e3,
+            xJ = this.centre;
+          xJ[0] = ZJ + .5, xJ[1] = eJ + 1.275, xJ[2] = WJ + .5, zJ.forEach(((ZJ, cJ) => {
+            nJ.pending[cJ] += ZJ.perSecond * PJ * sJ;
+            const eJ = Math.floor(nJ.pending[cJ]);
+            eJ > 0 && this.emit(JJ, cJ, xJ, eJ) && (nJ.pending[cJ] -= eJ)
           }))
         }
       }
-      dispose(tt) {
-        for (const bt of this.smokes) st(tt, bt);
+      dispose(JJ) {
+        for (const cJ of this.smokes) VJ(JJ, cJ);
         this.smokes = [];
-        for (const bt of null !== (jt = this.puffers) && void 0 !== jt ? jt : []) {
-          var jt;
-          bt.dispose()
+        for (const cJ of null !== (ZJ = this.puffers) && void 0 !== ZJ ? ZJ : []) {
+          var ZJ;
+          cJ.dispose()
         }
         this.puffers = null
       }
-      emit(tt, jt, bt, dt) {
-        return this.puffers ??= Ht.map((tt => {
+      emit(JJ, ZJ, cJ, eJ) {
+        return this.puffers ??= zJ.map((JJ => {
           let {
-            style: jt,
-            perSecond: bt
-          } = tt;
-          const dt = (jt.count / .3 + bt) * jt.life[1];
-          return new lt.d(jt, Math.ceil(4 * dt), Mt)
-        })), this.puffers[jt].emit(tt, bt, this.renderFrame, dt)
+            style: ZJ,
+            perSecond: cJ
+          } = JJ;
+          const eJ = (ZJ.count / .3 + cJ) * ZJ.life[1];
+          return new wJ.f(ZJ, Math.ceil(4 * eJ), vJ)
+        })), this.puffers[ZJ].emit(JJ, cJ, this.renderFrame, eJ)
       }
     }
 
-    function st(tt, jt) {
-      null !== jt.fire && (tt.disposeGameMesh(jt.fire), jt.fire = null)
+    function VJ(JJ, ZJ) {
+      null !== ZJ.fire && (JJ.disposeGameMesh(ZJ.fire), ZJ.fire = null)
     }
 
-    function mt() {
-      let tt;
-      const jt = new ct;
+    function GJ() {
+      let JJ;
+      const ZJ = new QJ;
       return {
-        onCreate(jt) {
-          tt = jt
+        onCreate(ZJ) {
+          JJ = ZJ
         },
-        onReceivedMessageFromServer(bt, dt) {
-          bt === Wt.C && jt.start(tt, dt)
+        onReceivedMessageFromServer(cJ, eJ) {
+          cJ === WJ.z && ZJ.start(JJ, eJ)
         },
-        onAfterRender(bt) {
-          jt.onAfterRender(tt, bt)
+        onAfterRender(cJ) {
+          ZJ.onAfterRender(JJ, cJ)
         },
         onClose() {
-          jt.dispose(tt)
+          ZJ.dispose(JJ)
         }
       }
     }
-    var et = bt(182),
-      Ut = bt(40611),
-      Gt = bt(40639),
-      xt = bt(40645);
-    class ht {
-      constructor(tt, jt, bt) {
-        this.api = tt, this.wearer = jt, this.name = bt, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new xt.b, this.shown = !1, this.raised = 0
+    var kJ = cJ(186),
+      dJ = cJ(40730),
+      MJ = cJ(40772),
+      YJ = cJ(40777);
+    class uJ {
+      constructor(JJ, ZJ, cJ) {
+        this.api = JJ, this.wearer = ZJ, this.name = cJ, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new YJ.b, this.shown = !1, this.raised = 0
       }
-      update(tt) {
-        var jt;
-        const bt = (0, Ut.h)(this.name);
-        if (!bt) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === bt.model && this.madeFrom.scale === bt.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(bt.model, bt.scale), this.madeFrom = bt, !this.model)) return void this.raiseNametag(0);
-        if (!(tt.drawn && !tt.ownFirstPerson)) return this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const dt = this.motion.step({
-          dt: tt.dt,
-          feet: tt.feet,
-          heading: tt.heading,
-          headTopY: tt.headTopY,
-          tuning: bt,
-          timeS: tt.timeS
+      update(JJ) {
+        var ZJ;
+        const cJ = (0, dJ.i)(this.name);
+        if (!cJ) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === cJ.model && this.madeFrom.scale === cJ.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(cJ.model, cJ.scale), this.madeFrom = cJ, !this.model)) return void this.raiseNametag(0);
+        if (!(JJ.drawn && !JJ.ownFirstPerson)) return this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const eJ = this.motion.step({
+          dt: JJ.dt,
+          feet: JJ.feet,
+          heading: JJ.heading,
+          headTopY: JJ.headTopY,
+          tuning: cJ,
+          timeS: JJ.timeS
         });
-        this.model.setPose(dt.pos, dt.yaw + Math.PI), this.model.setClip(null !== (jt = dt.clip) && void 0 !== jt ? jt : null);
-        const qt = dt.seated ? bt : null;
-        qt !== this.perchedWith && (this.perchedWith = qt, this.model.setPerch(qt && {
-          pb: this.wearer,
-          offset: qt.perchOffset,
-          yaw: qt.yawOffset
-        })), this.setShown(!0), this.raiseNametag(bt.nametagRaise)
+        this.model.setPose(eJ.pos, eJ.yaw + Math.PI), this.model.setClip(null !== (ZJ = eJ.clip) && void 0 !== ZJ ? ZJ : null);
+        const sJ = eJ.seated ? cJ : null;
+        sJ !== this.perchedWith && (this.perchedWith = sJ, this.model.setPerch(sJ && {
+          Pc: this.wearer,
+          offset: sJ.perchOffset,
+          yaw: sJ.yawOffset
+        })), this.setShown(!0), this.raiseNametag(cJ.nametagRaise)
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -780,66 +780,66 @@ export const modules = {
       dispose() {
         this.freeModel(), this.raiseNametag(0)
       }
-      raiseNametag(tt) {
-        tt !== this.raised && (this.raised = tt, this.api.setNametagOffset(this.wearer, tt))
+      raiseNametag(JJ) {
+        JJ !== this.raised && (this.raised = JJ, this.api.setNametagOffset(this.wearer, JJ))
       }
       freeModel() {
-        var tt;
-        null === (tt = this.model) || void 0 === tt || tt.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var JJ;
+        null === (JJ = this.model) || void 0 === JJ || JJ.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
-      setShown(tt) {
-        this.model && tt !== this.shown && (this.shown = tt, this.model.setVisible(tt))
+      setShown(JJ) {
+        this.model && JJ !== this.shown && (this.shown = JJ, this.model.setVisible(JJ))
       }
     }
-    class Zt {
-      constructor(tt, jt) {
-        this.api = tt, this.name = jt, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !0, this.centre = [0, 0, 0]
+    class OJ {
+      constructor(JJ, ZJ) {
+        this.api = JJ, this.name = ZJ, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !0, this.centre = [0, 0, 0]
       }
-      update(tt) {
-        const jt = (0, Ut.g)(this.name);
-        if (jt !== this.madeFrom && this.stop(), !jt) return;
-        const bt = tt.ownFirstPerson ? jt.ownInFirstPerson : tt.drawn;
-        if (bt) {
+      update(JJ) {
+        const ZJ = (0, dJ.f)(this.name);
+        if (ZJ !== this.madeFrom && this.stop(), !ZJ) return;
+        const cJ = JJ.ownFirstPerson ? ZJ.ownInFirstPerson : JJ.drawn;
+        if (cJ) {
           const {
-            centre: bt
+            centre: cJ
           } = this;
-          if ((0, xt.e)(bt, tt.feet, jt.offset, Math.sin(tt.heading), Math.cos(tt.heading)), this.particles) this.particles.moveTo(bt, this.half);
+          if ((0, YJ.h)(cJ, JJ.feet, ZJ.offset, Math.sin(JJ.heading), Math.cos(JJ.heading)), this.particles) this.particles.moveTo(cJ, this.half);
           else {
-            const tt = (0, Gt.e)(jt);
-            this.half = tt.half, this.particles = this.api.createParticles(tt.opts, {
-              pos: bt,
-              half: tt.half
-            }), this.madeFrom = jt, this.emitting = !0
+            const JJ = (0, MJ.c)(ZJ);
+            this.half = JJ.half, this.particles = this.api.createParticles(JJ.opts, {
+              pos: cJ,
+              half: JJ.half
+            }), this.madeFrom = ZJ, this.emitting = !0
           }
         }
-        this.particles && bt !== this.emitting && (this.emitting = bt, this.particles.setEmitRate(bt ? jt.particles.emitRate : 0))
+        this.particles && cJ !== this.emitting && (this.emitting = cJ, this.particles.setEmitRate(cJ ? ZJ.particles.emitRate : 0))
       }
       stop() {
-        var tt;
-        null === (tt = this.particles) || void 0 === tt || tt.stop(), this.particles = null, this.madeFrom = null
+        var JJ;
+        null === (JJ = this.particles) || void 0 === JJ || JJ.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    const Pt = .25,
-      ut = 48,
-      gt = 4,
-      Xt = 24,
-      Et = 12,
-      Ft = .6,
-      yt = 1 / et.e.playerEyeToHeightRatio;
+    const KJ = .25,
+      lJ = 48,
+      NJ = 4,
+      yJ = 24,
+      DJ = 12,
+      BJ = .6,
+      rJ = 1 / kJ.h.playerEyeToHeightRatio;
 
-    function Lt(tt, jt, bt) {
-      const dt = tt.filter((tt => tt[jt] <= ut));
-      return dt.sort(((tt, bt) => tt[jt] - bt[jt])), new Set(dt.slice(0, bt).map((tt => tt.id)))
+    function mJ(JJ, ZJ, cJ) {
+      const eJ = JJ.filter((JJ => JJ[ZJ] <= lJ));
+      return eJ.sort(((JJ, cJ) => JJ[ZJ] - cJ[ZJ])), new Set(eJ.slice(0, cJ).map((JJ => JJ.id)))
     }
 
-    function kt() {
-      let tt;
-      const jt = new Map;
-      let bt = 0,
-        dt = 0;
-      const qt = [0, 0, 0],
-        Kt = {
-          feet: qt,
+    function fJ() {
+      let JJ;
+      const ZJ = new Map;
+      let cJ = 0,
+        eJ = 0;
+      const sJ = [0, 0, 0],
+        nJ = {
+          feet: sJ,
           heading: 0,
           headTopY: 0,
           drawn: !1,
@@ -848,96 +848,96 @@ export const modules = {
           timeS: 0
         };
 
-      function Wt(tt) {
-        var jt, bt;
-        null === (jt = tt.pet) || void 0 === jt || jt.dispose(), null === (bt = tt.aura) || void 0 === bt || bt.stop()
+      function WJ(JJ) {
+        var ZJ, cJ;
+        null === (ZJ = JJ.pet) || void 0 === ZJ || ZJ.dispose(), null === (cJ = JJ.aura) || void 0 === cJ || cJ.stop()
       }
 
-      function Dt(jt, bt) {
-        var dt, Wt;
+      function PJ(ZJ, cJ) {
+        var eJ, WJ;
         const {
-          id: Dt
-        } = jt, Qt = tt.readDrawnPosition(Dt, qt) ? tt.getDrawnHeading(Dt) : null, Ct = null === Qt ? null : tt.getDrawnEyeHeight(Dt);
-        if (null === Qt || null === Ct) Kt.drawn = !1, Kt.ownFirstPerson = !1;
+          id: PJ
+        } = ZJ, xJ = JJ.readDrawnPosition(PJ, sJ) ? JJ.getDrawnHeading(PJ) : null, FJ = null === xJ ? null : JJ.getDrawnEyeHeight(PJ);
+        if (null === xJ || null === FJ) nJ.drawn = !1, nJ.ownFirstPerson = !1;
         else {
-          const jt = bt.cameraPosition;
-          Kt.heading = Qt, Kt.headTopY = qt[1] + Ct * yt, Kt.drawn = tt.isAlive(Dt) && tt.isEntityDrawn(Dt), Kt.ownFirstPerson = tt.isLocalPlayer(Dt) && tt.isAlive(Dt) && Math.hypot(jt[0] - qt[0], jt[1] - qt[1] - Ct, jt[2] - qt[2]) < Ft
+          const ZJ = cJ.cameraPosition;
+          nJ.heading = xJ, nJ.headTopY = sJ[1] + FJ * rJ, nJ.drawn = JJ.isAlive(PJ) && JJ.isEntityDrawn(PJ), nJ.ownFirstPerson = JJ.isLocalPlayer(PJ) && JJ.isAlive(PJ) && Math.hypot(ZJ[0] - sJ[0], ZJ[1] - sJ[1] - FJ, ZJ[2] - sJ[2]) < BJ
         }
-        null === (dt = jt.pet) || void 0 === dt || dt.update(Kt), null === (Wt = jt.aura) || void 0 === Wt || Wt.update(Kt)
+        null === (eJ = ZJ.pet) || void 0 === eJ || eJ.update(nJ), null === (WJ = ZJ.aura) || void 0 === WJ || WJ.update(nJ)
       }
       return {
-        onCreate(jt) {
-          tt = jt
+        onCreate(ZJ) {
+          JJ = ZJ
         },
-        onAfterRender(Qt, Ct) {
-          const Jt = Qt / 1e3;
-          dt += Jt, bt -= Jt, bt <= 0 && (bt = Pt, function(bt) {
-            const dt = [];
-            for (const Wt of tt.getPlayerIds()) {
-              const Kt = tt.getPlayerCosmetics(Wt),
-                Dt = void 0 !== (null === Kt || void 0 === Kt ? void 0 : Kt.pet) && (0, Ut.h)(Kt.pet) ? Kt.pet : null,
-                Qt = void 0 !== (null === Kt || void 0 === Kt ? void 0 : Kt.aura) && (0, Ut.g)(Kt.aura) ? Kt.aura : null;
-              if (null === Dt && null === Qt || !tt.readDrawnPosition(Wt, qt)) continue;
-              const Ct = Math.hypot(qt[0] - bt[0], qt[1] - bt[1], qt[2] - bt[2]),
-                Jt = jt.get(Wt);
-              dt.push({
-                id: Wt,
-                pet: Dt,
-                aura: Qt,
-                petDist: null === Dt ? 1 / 0 : Ct - (null !== Jt && void 0 !== Jt && Jt.pet ? gt : 0),
-                auraDist: null === Qt ? 1 / 0 : Ct - (null !== Jt && void 0 !== Jt && Jt.aura ? gt : 0)
+        onAfterRender(xJ, FJ) {
+          const iJ = xJ / 1e3;
+          eJ += iJ, cJ -= iJ, cJ <= 0 && (cJ = KJ, function(cJ) {
+            const eJ = [];
+            for (const WJ of JJ.getPlayerIds()) {
+              const nJ = JJ.getPlayerCosmetics(WJ),
+                PJ = void 0 !== (null === nJ || void 0 === nJ ? void 0 : nJ.pet) && (0, dJ.i)(nJ.pet) ? nJ.pet : null,
+                xJ = void 0 !== (null === nJ || void 0 === nJ ? void 0 : nJ.aura) && (0, dJ.f)(nJ.aura) ? nJ.aura : null;
+              if (null === PJ && null === xJ || !JJ.readDrawnPosition(WJ, sJ)) continue;
+              const FJ = Math.hypot(sJ[0] - cJ[0], sJ[1] - cJ[1], sJ[2] - cJ[2]),
+                iJ = ZJ.get(WJ);
+              eJ.push({
+                id: WJ,
+                pet: PJ,
+                aura: xJ,
+                petDist: null === PJ ? 1 / 0 : FJ - (null !== iJ && void 0 !== iJ && iJ.pet ? NJ : 0),
+                auraDist: null === xJ ? 1 / 0 : FJ - (null !== iJ && void 0 !== iJ && iJ.aura ? NJ : 0)
               })
             }
-            const Kt = Lt(dt, "petDist", Xt),
-              Dt = tt.particlesEnabled() ? Lt(dt, "auraDist", Et) : new Set,
-              Qt = new Set;
+            const nJ = mJ(eJ, "petDist", yJ),
+              PJ = JJ.particlesEnabled() ? mJ(eJ, "auraDist", DJ) : new Set,
+              xJ = new Set;
             for (const {
-                id: qt,
-                pet: Wt,
-                aura: nt
+                id: sJ,
+                pet: WJ,
+                aura: tJ
               }
-              of dt) {
-              var Ct, Jt, Vt;
-              const bt = null !== (Ct = jt.get(qt)) && void 0 !== Ct ? Ct : {
-                  id: qt,
+              of eJ) {
+              var FJ, iJ, hJ;
+              const cJ = null !== (FJ = ZJ.get(sJ)) && void 0 !== FJ ? FJ : {
+                  id: sJ,
                   pet: null,
                   aura: null
                 },
-                dt = Kt.has(qt) ? Wt : null,
-                ot = Dt.has(qt) ? nt : null;
-              var pt, It, Tt;
-              (null === (Jt = bt.pet) || void 0 === Jt ? void 0 : Jt.name) !== dt ? (null === (pt = bt.pet) || void 0 === pt || pt.dispose(), bt.pet = null === dt ? null : new ht(tt, qt, dt)) : null === (It = bt.pet) || void 0 === It || It.refreshNametag(), (null === (Vt = bt.aura) || void 0 === Vt ? void 0 : Vt.name) !== ot && (null === (Tt = bt.aura) || void 0 === Tt || Tt.stop(), bt.aura = null === ot ? null : new Zt(tt, ot)), (bt.pet || bt.aura) && (jt.set(qt, bt), Qt.add(qt))
+                eJ = nJ.has(sJ) ? WJ : null,
+                gJ = PJ.has(sJ) ? tJ : null;
+              var SJ, RJ, CJ;
+              (null === (iJ = cJ.pet) || void 0 === iJ ? void 0 : iJ.name) !== eJ ? (null === (SJ = cJ.pet) || void 0 === SJ || SJ.dispose(), cJ.pet = null === eJ ? null : new uJ(JJ, sJ, eJ)) : null === (RJ = cJ.pet) || void 0 === RJ || RJ.refreshNametag(), (null === (hJ = cJ.aura) || void 0 === hJ ? void 0 : hJ.name) !== gJ && (null === (CJ = cJ.aura) || void 0 === CJ || CJ.stop(), cJ.aura = null === gJ ? null : new OJ(JJ, gJ)), (cJ.pet || cJ.aura) && (ZJ.set(sJ, cJ), xJ.add(sJ))
             }
-            for (const [tt, qt] of jt) Qt.has(tt) || (Wt(qt), jt.delete(tt))
-          }(Ct.cameraPosition)), Kt.dt = Jt, Kt.timeS = dt;
-          for (const tt of jt.values()) Dt(tt, Ct)
+            for (const [JJ, sJ] of ZJ) xJ.has(JJ) || (WJ(sJ), ZJ.delete(JJ))
+          }(FJ.cameraPosition)), nJ.dt = iJ, nJ.timeS = eJ;
+          for (const JJ of ZJ.values()) PJ(JJ, FJ)
         },
         onClose() {
-          for (const tt of jt.values()) Wt(tt);
-          jt.clear()
+          for (const JJ of ZJ.values()) WJ(JJ);
+          ZJ.clear()
         }
       }
     }
-    var ft = bt(9876);
-    const wt = "skyblockLoot",
-      At = "autoPickupClick";
-    var tj = bt(1791);
+    var XJ = cJ(10028);
+    const UJ = "skyblockLoot",
+      TJ = "autoPickupClick";
+    var oJ = cJ(1789);
 
-    function jj(tt, jt) {
+    function JZ(JJ, ZJ) {
       return [{
         timeFraction: 0,
-        minColor: [255 * tt[0], 255 * tt[1], 255 * tt[2], 1],
-        maxColor: [255 * jt[0], 255 * jt[1], 255 * jt[2], 1]
+        minColor: [255 * JJ[0], 255 * JJ[1], 255 * JJ[2], 1],
+        maxColor: [255 * ZJ[0], 255 * ZJ[1], 255 * ZJ[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const bj = [0, 0, 0],
-      dj = {
+    const ZZ = [0, 0, 0],
+      cZ = {
         texture: "glint",
         mipmaps: !1,
-        EJ: 24,
+        tS: 24,
         minLifeTime: .18,
         maxLifeTime: .35,
         minSize: .07,
@@ -945,23 +945,23 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: bj,
-        dir2: bj,
-        blendMode: Kt.f.OneOne
+        dir1: ZZ,
+        dir2: ZZ,
+        blendMode: nJ.g.OneOne
       },
-      qj = {
-        ...dj,
-        colorGradients: jj([1, .88, .38], [1, .65, .15])
+      eZ = {
+        ...cZ,
+        colorGradients: JZ([1, .88, .38], [1, .65, .15])
       },
-      Kj = {
-        ...dj,
-        colorGradients: jj([.55, .95, 1], [.9, 1, 1])
+      sZ = {
+        ...cZ,
+        colorGradients: JZ([.55, .95, 1], [.9, 1, 1])
       },
-      Wj = [.5, .5, .5],
-      Dj = {
+      nZ = [.5, .5, .5],
+      WZ = {
         texture: "glint",
         mipmaps: !1,
-        EJ: 24,
+        tS: 24,
         minLifeTime: .2,
         maxLifeTime: .4,
         minSize: .12,
@@ -969,24 +969,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: jj([1, .12, .12], [1, .35, .2]),
-        blendMode: Kt.f.OneOne
+        colorGradients: JZ([1, .12, .12], [1, .35, .2]),
+        blendMode: nJ.g.OneOne
       };
-    class aj {
+    class PZ {
       constructor() {
         this.drops = new Map
       }
-      RJ(tt, jt) {
-        if ("overflowFlash" === jt.kind) {
-          const [bt, dt, qt] = jt.position, Kt = tt.createParticles(Dj, {
-            pos: [bt, dt, qt],
-            half: Wj
+      yh(JJ, ZJ) {
+        if ("overflowFlash" === ZJ.kind) {
+          const [cJ, eJ, sJ] = ZJ.position, nJ = JJ.createParticles(WZ, {
+            pos: [cJ, eJ, sJ],
+            half: nZ
           });
-          return Kt.emit(18), void Kt.stop()
+          return nJ.emit(18), void nJ.stop()
         }
-        this.drops.has(jt.itemId) || this.drops.set(jt.itemId, {
-          owner: jt.owner,
-          cosmetic: jt.cosmetic,
+        this.drops.has(ZJ.itemId) || this.drops.set(ZJ.itemId, {
+          owner: ZJ.owner,
+          cosmetic: ZJ.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -995,168 +995,168 @@ export const modules = {
           particles: null
         })
       }
-      BJ(tt) {
+      rh(JJ) {
         if (0 === this.drops.size) return;
-        const jt = performance.now(),
-          bt = tt.getCameraPosition();
-        let dt = 0;
-        for (const Kt of this.drops.values()) null !== Kt.particles && dt++;
-        for (const [Kt, Wt] of this.drops) {
-          const Dt = tt.getPositionView(Kt);
-          if (null === Dt) {
-            var qt;
-            if (Wt.seen || jt - Wt.markedAt > 5e3) null !== Wt.particles && dt--, null === (qt = Wt.particles) || void 0 === qt || qt.stop(), this.drops.delete(Kt);
+        const ZJ = performance.now(),
+          cJ = JJ.getCameraPosition();
+        let eJ = 0;
+        for (const nJ of this.drops.values()) null !== nJ.particles && eJ++;
+        for (const [nJ, WJ] of this.drops) {
+          const PJ = JJ.getPositionView(nJ);
+          if (null === PJ) {
+            var sJ;
+            if (WJ.seen || ZJ - WJ.markedAt > 5e3) null !== WJ.particles && eJ--, null === (sJ = WJ.particles) || void 0 === sJ || sJ.stop(), this.drops.delete(nJ);
             continue
           }
-          Wt.cosmetic || !tt.isLocalPlayer(Wt.owner) || Wt.pickupDelayCleared || (tt.clearPickupDelay(Kt), Wt.pickupDelayCleared = !0);
-          const Qt = Wt.lastPosition,
-            Ct = Wt.seen && (Dt[0] - Qt[0]) ** 2 + (Dt[1] - Qt[1]) ** 2 + (Dt[2] - Qt[2]) ** 2 > 4e-4,
-            Jt = (Dt[0] - bt[0]) ** 2 + (Dt[1] - bt[1]) ** 2 + (Dt[2] - bt[2]) ** 2 < 2025;
-          Wt.seen = !0, Qt[0] = Dt[0], Qt[1] = Dt[1], Qt[2] = Dt[2], Ct && (Wt.lastMovingAt = jt), null !== Wt.particles && (!Jt || jt - Wt.lastMovingAt > 500) && (Wt.particles.stop(), Wt.particles = null, dt--), Ct && Jt && null === Wt.particles && dt < 32 && (Wt.particles = tt.createParticles(Wt.cosmetic ? Kj : qj, {
-            pos: Dt
-          }), dt++), null !== Wt.particles && (Wt.particles.moveTo(Dt), Wt.particles.setEmitRate(Ct ? 12 : 0)), !Ct && null === Wt.particles && jt - Math.max(Wt.lastMovingAt, Wt.markedAt) > 2e3 && this.drops.delete(Kt)
+          WJ.cosmetic || !JJ.isLocalPlayer(WJ.owner) || WJ.pickupDelayCleared || (JJ.clearPickupDelay(nJ), WJ.pickupDelayCleared = !0);
+          const xJ = WJ.lastPosition,
+            FJ = WJ.seen && (PJ[0] - xJ[0]) ** 2 + (PJ[1] - xJ[1]) ** 2 + (PJ[2] - xJ[2]) ** 2 > 4e-4,
+            iJ = (PJ[0] - cJ[0]) ** 2 + (PJ[1] - cJ[1]) ** 2 + (PJ[2] - cJ[2]) ** 2 < 2025;
+          WJ.seen = !0, xJ[0] = PJ[0], xJ[1] = PJ[1], xJ[2] = PJ[2], FJ && (WJ.lastMovingAt = ZJ), null !== WJ.particles && (!iJ || ZJ - WJ.lastMovingAt > 500) && (WJ.particles.stop(), WJ.particles = null, eJ--), FJ && iJ && null === WJ.particles && eJ < 32 && (WJ.particles = JJ.createParticles(WJ.cosmetic ? sZ : eZ, {
+            pos: PJ
+          }), eJ++), null !== WJ.particles && (WJ.particles.moveTo(PJ), WJ.particles.setEmitRate(FJ ? 12 : 0)), !FJ && null === WJ.particles && ZJ - Math.max(WJ.lastMovingAt, WJ.markedAt) > 2e3 && this.drops.delete(nJ)
         }
       }
       dispose() {
-        for (const jt of this.drops.values()) {
-          var tt;
-          null === (tt = jt.particles) || void 0 === tt || tt.stop()
+        for (const ZJ of this.drops.values()) {
+          var JJ;
+          null === (JJ = ZJ.particles) || void 0 === JJ || JJ.stop()
         }
         this.drops.clear()
       }
     }
-    const Qj = new Set;
+    const xZ = new Set;
 
-    function Cj() {
-      let tt;
-      const jt = new aj;
+    function FZ() {
+      let JJ;
+      const ZJ = new PZ;
       return {
-        onCreate(jt) {
-          tt = jt
+        onCreate(ZJ) {
+          JJ = ZJ
         },
-        onReceivedMessageFromServer(bt, dt) {
-          if (bt === wt) jt.RJ(tt, dt);
-          else if (bt === At) {
-            const tt = dt,
-              jt = `${tt.id}|${tt.value}`;
-            Qj.has(jt) || (Qj.add(jt), (0, tj.e)({
-              id: tt.id,
-              value: tt.value
+        onReceivedMessageFromServer(cJ, eJ) {
+          if (cJ === UJ) ZJ.yh(JJ, eJ);
+          else if (cJ === TJ) {
+            const JJ = eJ,
+              ZJ = `${JJ.id}|${JJ.value}`;
+            xZ.has(ZJ) || (xZ.add(ZJ), (0, oJ.f)({
+              id: JJ.id,
+              value: JJ.value
             }))
           }
         },
-        BJ() {
-          jt.BJ(tt)
+        rh() {
+          ZJ.rh(JJ)
         },
         onClose() {
-          jt.dispose()
+          ZJ.dispose()
         }
       }
     }
 
-    function Jj(tt, jt, bt, dt) {
+    function iZ(JJ, ZJ, cJ, eJ) {
       return {
-        cosmeticCompanions: kt(),
-        dialogue: zt(dt.localPlayerId),
-        fishing: rt(dt.localPlayerId),
-        furnaceSmoke: mt(),
-        ironChest: qt(),
-        localBlockBroken: (0, ft.b)(),
-        magnetLoot: Cj()
+        cosmeticCompanions: fJ(),
+        dialogue: IJ(eJ.localPlayerId),
+        fishing: pJ(eJ.localPlayerId),
+        furnaceSmoke: GJ(),
+        ironChest: sJ(),
+        localBlockBroken: (0, XJ.b)(),
+        magnetLoot: FZ()
       }
     }
 
-    function Vj(tt, jt) {
-      for (const qt of [tt, ...null !== jt && void 0 !== jt ? jt : []]) try {
-        var bt;
-        null === qt || void 0 === qt || null === (bt = qt.onClose) || void 0 === bt || bt.call(qt)
-      } catch (dt) {
-        console.error("Error in client onClose callback", dt)
+    function hZ(JJ, ZJ) {
+      for (const sJ of [JJ, ...null !== ZJ && void 0 !== ZJ ? ZJ : []]) try {
+        var cJ;
+        null === sJ || void 0 === sJ || null === (cJ = sJ.onClose) || void 0 === cJ || cJ.call(sJ)
+      } catch (eJ) {
+        console.error("Error in client onClose callback", eJ)
       }
     }
   },
-  9876: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Kt,
-      c: () => qt
+  10028: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => nJ,
+      f: () => sJ
     });
-    var dt = bt(19);
-    const qt = "localBlockBroken";
+    var eJ = cJ(18);
+    const sJ = "localBlockBroken";
 
-    function Kt() {
+    function nJ() {
       return {
-        onPlayerChangeBlock(tt, jt, bt, Kt, Wt, Dt) {
-          "Air" === Dt && dt.k.kC(qt)
+        onPlayerChangeBlock(JJ, ZJ, cJ, nJ, WJ, PJ) {
+          "Air" === PJ && eJ.j.ph(sJ)
         }
       }
     }
   },
-  40637: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => dt,
-      d: () => Kt
+  40764: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => eJ,
+      f: () => nJ
     });
-    const dt = 1 / .6,
-      qt = {
+    const eJ = 1 / .6,
+      sJ = {
         kind: "smokePuff"
       };
-    class Kt {
-      constructor(tt, jt, bt) {
-        this.style = tt, this.EJ = jt, this.half = bt, this.particles = null, this.lastFrame = -1
+    class nJ {
+      constructor(JJ, ZJ, cJ) {
+        this.style = JJ, this.tS = ZJ, this.half = cJ, this.particles = null, this.lastFrame = -1
       }
-      emit(tt, jt, bt) {
-        let Kt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        return bt !== this.lastFrame && (this.lastFrame = bt, this.particles || (this.particles = tt.createParticles(function(tt, jt) {
+      emit(JJ, ZJ, cJ) {
+        let nJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        return cJ !== this.lastFrame && (this.lastFrame = cJ, this.particles || (this.particles = JJ.createParticles(function(JJ, ZJ) {
           const [
-            [bt, Kt, Wt],
-            [Dt, Qt, Ct]
-          ] = tt.colours;
+            [cJ, nJ, WJ],
+            [PJ, xJ, FJ]
+          ] = JJ.colours;
           return {
-            texture: tt.soft ? qt : "square_particle",
-            EJ: jt,
-            minLifeTime: tt.life[0] / dt,
-            maxLifeTime: tt.life[1] / dt,
-            minEmitPower: tt.power[0] * dt,
-            maxEmitPower: tt.power[1] * dt,
-            minSize: tt.size[0],
-            maxSize: tt.size[1],
+            texture: JJ.soft ? sJ : "square_particle",
+            tS: ZJ,
+            minLifeTime: JJ.life[0] / eJ,
+            maxLifeTime: JJ.life[1] / eJ,
+            minEmitPower: JJ.power[0] * eJ,
+            maxEmitPower: JJ.power[1] * eJ,
+            minSize: JJ.size[0],
+            maxSize: JJ.size[1],
             emitRate: 0,
-            gravity: [0, tt.lift * dt * dt, 0],
-            dir1: [-tt.spread, 1, -tt.spread],
-            dir2: [tt.spread, 1, tt.spread],
+            gravity: [0, JJ.lift * eJ * eJ, 0],
+            dir1: [-JJ.spread, 1, -JJ.spread],
+            dir2: [JJ.spread, 1, JJ.spread],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [bt, Kt, Wt, tt.alpha],
-              maxColor: [Dt, Qt, Ct, tt.alpha]
+              minColor: [cJ, nJ, WJ, JJ.alpha],
+              maxColor: [PJ, xJ, FJ, JJ.alpha]
             }, {
               timeFraction: 1,
-              minColor: [bt, Kt, Wt, 0],
-              maxColor: [Dt, Qt, Ct, 0]
+              minColor: [cJ, nJ, WJ, 0],
+              maxColor: [PJ, xJ, FJ, 0]
             }],
-            blendMode: tt.blendMode
+            blendMode: JJ.blendMode
           }
-        }(this.style, this.EJ), {
-          pos: jt,
+        }(this.style, this.tS), {
+          pos: ZJ,
           half: this.half
-        })), this.particles.moveTo(jt, this.half), this.particles.emit(Kt), !0)
+        })), this.particles.moveTo(ZJ, this.half), this.particles.emit(nJ), !0)
       }
       dispose() {
-        var tt;
-        null === (tt = this.particles) || void 0 === tt || tt.stop(), this.particles = null
+        var JJ;
+        null === (JJ = this.particles) || void 0 === JJ || JJ.stop(), this.particles = null
       }
     }
   },
-  5634: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => qt,
-      g: () => dt,
-      j: () => Kt,
-      n: () => Qt,
-      r: () => Wt
+  5719: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => sJ,
+      e: () => eJ,
+      g: () => nJ,
+      k: () => xJ,
+      o: () => WJ
     });
-    const dt = ["sine", "triangle", "square", "sawtooth"],
-      qt = 55,
-      Kt = {
+    const eJ = ["sine", "triangle", "square", "sawtooth"],
+      sJ = 55,
+      nJ = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -1295,39 +1295,39 @@ export const modules = {
         }
       };
 
-    function Wt(tt) {
-      return "string" !== typeof tt ? tt : Object.hasOwn(Kt, tt) ? Kt[tt] : null
+    function WJ(JJ) {
+      return "string" !== typeof JJ ? JJ : Object.hasOwn(nJ, JJ) ? nJ[JJ] : null
     }
 
-    function Dt(tt, jt, bt) {
-      return Math.min(bt, Math.max(jt, tt))
+    function PJ(JJ, ZJ, cJ) {
+      return Math.min(cJ, Math.max(ZJ, JJ))
     }
 
-    function Qt(tt) {
-      const jt = Dt(tt.durationMs, 10, 500),
-        bt = Dt(tt.attackMs, 0, jt),
+    function xJ(JJ) {
+      const ZJ = PJ(JJ.durationMs, 10, 500),
+        cJ = PJ(JJ.attackMs, 0, ZJ),
         {
-          intonation: qt
-        } = tt;
+          intonation: sJ
+        } = JJ;
       return {
-        waveform: dt.includes(tt.waveform) ? tt.waveform : "sine",
-        pitchHz: Dt(tt.pitchHz, 20, 4e3),
-        glideSemitones: Dt(tt.glideSemitones, -24, 24),
-        durationMs: jt,
-        attackMs: bt,
-        releaseMs: Dt(tt.releaseMs, 0, jt - bt),
-        lowpassHz: null === tt.lowpassHz ? null : Dt(tt.lowpassHz, 20, 2e4),
-        volume: Dt(tt.volume, 0, 2),
+        waveform: eJ.includes(JJ.waveform) ? JJ.waveform : "sine",
+        pitchHz: PJ(JJ.pitchHz, 20, 4e3),
+        glideSemitones: PJ(JJ.glideSemitones, -24, 24),
+        durationMs: ZJ,
+        attackMs: cJ,
+        releaseMs: PJ(JJ.releaseMs, 0, ZJ - cJ),
+        lowpassHz: null === JJ.lowpassHz ? null : PJ(JJ.lowpassHz, 20, 2e4),
+        volume: PJ(JJ.volume, 0, 2),
         intonation: {
-          variationSemitones: Dt(qt.variationSemitones, 0, 6),
-          declineSemitones: Dt(qt.declineSemitones, 0, 12),
-          questionRiseSemitones: Dt(qt.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: Dt(qt.exclaimLiftSemitones, 0, 12)
+          variationSemitones: PJ(sJ.variationSemitones, 0, 6),
+          declineSemitones: PJ(sJ.declineSemitones, 0, 12),
+          questionRiseSemitones: PJ(sJ.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: PJ(sJ.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: Dt(tt.syllableMs, 25, 200)
+        syllableMs: PJ(JJ.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

@@ -1,351 +1,351 @@
 export const id = 31;
 export const ids = [31];
 export const modules = {
-  5624: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => ot,
-      g: () => rt
+  5709: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => gJ,
+      e: () => pJ
     });
-    var dt = bt(1116),
-      qt = bt.n(dt),
-      Kt = bt(44),
-      Wt = bt(1204),
-      Dt = bt(5626),
-      Qt = bt(2037),
-      Ct = bt(3364),
-      Jt = bt(5629),
-      Vt = bt(1317);
-    const pt = new WeakMap;
-    let It = 0;
+    var eJ = cJ(1116),
+      sJ = cJ.n(eJ),
+      nJ = cJ(45),
+      WJ = cJ(1201),
+      PJ = cJ(5711),
+      xJ = cJ(2046),
+      FJ = cJ(3482),
+      iJ = cJ(5717),
+      hJ = cJ(1317);
+    const SJ = new WeakMap;
+    let RJ = 0;
 
-    function Tt(tt) {
-      let jt = pt.get(tt);
-      return void 0 === jt && (jt = It++, pt.set(tt, jt)), jt
+    function CJ(JJ) {
+      let ZJ = SJ.get(JJ);
+      return void 0 === ZJ && (ZJ = RJ++, SJ.set(JJ, ZJ)), ZJ
     }
 
-    function nt(tt) {
+    function tJ(JJ) {
       let {
-        piece: jt
-      } = tt;
-      return "space" === jt.kind ? (0, Vt.jsx)(Vt.Fragment, {
-        children: jt.text
-      }) : (0, Vt.jsx)("span", {
+        piece: ZJ
+      } = JJ;
+      return "space" === ZJ.kind ? (0, hJ.jsx)(hJ.Fragment, {
+        children: ZJ.text
+      }) : (0, hJ.jsx)("span", {
         className: "DialogueWord",
         style: {
-          "--word-delay": `${jt.delayMs}ms`
+          "--word-delay": `${ZJ.delayMs}ms`
         },
-        children: (0, Vt.jsx)(Dt.e, {
-          text: "icon" === jt.kind ? `[[${jt.icon}]]` : jt.text
+        children: (0, hJ.jsx)(PJ.c, {
+          text: "icon" === ZJ.kind ? `[[${ZJ.icon}]]` : ZJ.text
         })
       })
     }
 
-    function ot(tt) {
+    function gJ(JJ) {
       let {
-        display: jt
-      } = tt;
+        display: ZJ
+      } = JJ;
       const {
-        selectedLanguage: bt
-      } = (0, Wt.J)(), dt = (0, Kt.useMemo)((() => (0, Jt.b)((0, Jt.f)(jt).plan.pieces)), [jt, bt.code]);
-      return (0, Vt.jsxs)("div", {
-        className: qt()("Dialogue", {
-          DialogueAnimateIn: !1 !== jt.animateIn
+        selectedLanguage: cJ
+      } = (0, WJ.y)(), eJ = (0, nJ.useMemo)((() => (0, iJ.c)((0, iJ.e)(ZJ).plan.pieces)), [ZJ, cJ.code]);
+      return (0, hJ.jsxs)("div", {
+        className: sJ()("Dialogue", {
+          DialogueAnimateIn: !1 !== ZJ.animateIn
         }),
-        children: [jt.speakerName && (0, Vt.jsx)(Qt.b, {
-          text: jt.speakerName,
+        children: [ZJ.speakerName && (0, hJ.jsx)(xJ.b, {
+          text: ZJ.speakerName,
           className: "DialogueSpeaker"
-        }), (0, Vt.jsx)("p", {
+        }), (0, hJ.jsx)("p", {
           className: "DialogueLine",
-          children: dt.map(((tt, jt) => 1 === tt.length && "space" === tt[0].kind ? tt[0].text : (0, Vt.jsx)("span", {
+          children: eJ.map(((JJ, ZJ) => 1 === JJ.length && "space" === JJ[0].kind ? JJ[0].text : (0, hJ.jsx)("span", {
             className: "DialogueGlue",
-            children: tt.map(((tt, jt) => (0, Vt.jsx)(nt, {
-              piece: tt
-            }, jt)))
-          }, jt)))
+            children: JJ.map(((JJ, ZJ) => (0, hJ.jsx)(tJ, {
+              piece: JJ
+            }, ZJ)))
+          }, ZJ)))
         })]
       })
     }
-    const rt = (0, Kt.memo)((function() {
-      const tt = (0, Ct.h)("dialogue");
-      return (0, Vt.jsx)("div", {
+    const pJ = (0, nJ.memo)((function() {
+      const JJ = (0, FJ.h)("dialogue");
+      return (0, hJ.jsx)("div", {
         className: "DialogueAnchor",
         "data-camera-keeper": "",
         role: "status",
         "aria-live": "polite",
         "aria-atomic": "true",
-        children: tt && (0, Vt.jsx)(ot, {
-          display: tt
-        }, Tt(tt))
+        children: JJ && (0, hJ.jsx)(gJ, {
+          display: JJ
+        }, CJ(JJ))
       })
     }))
   },
-  5626: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => Dt
+  5711: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => PJ
     });
-    var dt = bt(44),
-      qt = bt(331),
-      Kt = bt(2051),
-      Wt = bt(1317);
+    var eJ = cJ(45),
+      sJ = cJ(365),
+      nJ = cJ(2072),
+      WJ = cJ(1317);
 
-    function Dt(tt) {
+    function PJ(JJ) {
       let {
-        text: jt
-      } = tt;
-      const bt = [];
-      let Dt = "";
-      return (0, qt.kc)(jt).forEach(((tt, jt) => {
-        if ("string" === typeof tt || !(0, Kt.e)(tt.icon)) return void(Dt += "string" === typeof tt ? tt : tt.icon);
-        const qt = Math.max(0, Dt.trimEnd().search(/\S{1,12}$/));
-        bt.push((0, Wt.jsxs)(dt.Fragment, {
-          children: [Dt.slice(0, qt), (0, Wt.jsxs)("span", {
+        text: ZJ
+      } = JJ;
+      const cJ = [];
+      let PJ = "";
+      return (0, sJ.ic)(ZJ).forEach(((JJ, ZJ) => {
+        if ("string" === typeof JJ || !(0, nJ.f)(JJ.icon)) return void(PJ += "string" === typeof JJ ? JJ : JJ.icon);
+        const sJ = Math.max(0, PJ.trimEnd().search(/\S{1,12}$/));
+        cJ.push((0, WJ.jsxs)(eJ.Fragment, {
+          children: [PJ.slice(0, sJ), (0, WJ.jsxs)("span", {
             className: "InlineIconTextGlue",
-            children: [Dt.slice(qt), (0, Wt.jsx)("span", {
+            children: [PJ.slice(sJ), (0, WJ.jsx)("span", {
               className: "InlineIconTextIcon",
               role: "img",
-              "aria-label": tt.icon,
-              children: (0, Wt.jsx)(Kt.d, {
-                itemName: tt.icon,
+              "aria-label": JJ.icon,
+              children: (0, WJ.jsx)(nJ.b, {
+                itemName: JJ.icon,
                 amount: 0
               })
             })]
           })]
-        }, jt)), Dt = ""
-      })), bt.push(Dt), (0, Wt.jsx)(Wt.Fragment, {
-        children: bt
+        }, ZJ)), PJ = ""
+      })), cJ.push(PJ), (0, WJ.jsx)(WJ.Fragment, {
+        children: cJ
       })
     }
   },
-  5629: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => et,
-      f: () => mt
+  5717: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => kJ,
+      e: () => GJ
     });
-    var dt = bt(5634),
-      qt = bt(331);
-    const Kt = 120,
-      Wt = 260,
-      Dt = 1.15,
-      Qt = 1.2,
-      Ct = 2,
-      Jt = 1.08,
-      Vt = .8,
-      pt = .95,
-      It = 8,
-      Tt = "[\"')\\]\u300d\u300f\uff09]*",
-      nt = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Tt}$`),
-      ot = new RegExp(`[?\uff1f]${Tt}$`),
-      rt = new RegExp(`[!\uff01]${Tt}$`),
-      it = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      Rt = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      zt = new RegExp(`[${Rt}]`),
-      lt = new RegExp(`[${Rt}]|[^${Rt}]+`, "g"),
-      Bt = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var eJ = cJ(5719),
+      sJ = cJ(365);
+    const nJ = 120,
+      WJ = 260,
+      PJ = 1.15,
+      xJ = 1.2,
+      FJ = 2,
+      iJ = 1.08,
+      hJ = .8,
+      SJ = .95,
+      RJ = 8,
+      CJ = "[\"')\\]\u300d\u300f\uff09]*",
+      tJ = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${CJ}$`),
+      gJ = new RegExp(`[?\uff1f]${CJ}$`),
+      pJ = new RegExp(`[!\uff01]${CJ}$`),
+      qJ = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      jJ = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      IJ = new RegExp(`[${jJ}]`),
+      wJ = new RegExp(`[${jJ}]|[^${jJ}]+`, "g"),
+      LJ = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function Yt(tt) {
-      let jt = 2166136261;
-      for (let bt = 0; bt < tt.length; bt++) jt ^= tt.charCodeAt(bt), jt = Math.imul(jt, 16777619);
-      return (jt >>> 0) / 4294967295 * 2 - 1
+    function AJ(JJ) {
+      let ZJ = 2166136261;
+      for (let cJ = 0; cJ < JJ.length; cJ++) ZJ ^= JJ.charCodeAt(cJ), ZJ = Math.imul(ZJ, 16777619);
+      return (ZJ >>> 0) / 4294967295 * 2 - 1
     }
 
-    function Nt(tt) {
-      var jt;
-      if (zt.test(tt)) return 1;
-      const bt = tt.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        dt = bt.replace(/[^0-9]/g, "");
-      if (dt.length > 0 && !/\p{L}/u.test(bt)) return Math.min(dt.length, 4);
-      const qt = null !== (jt = bt.match(Bt)) && void 0 !== jt ? jt : [];
-      if (0 === qt.length) {
-        var Kt, Wt;
-        const tt = null !== (Kt = null === (Wt = bt.match(/\p{L}/gu)) || void 0 === Wt ? void 0 : Wt.length) && void 0 !== Kt ? Kt : 0;
-        return 0 === tt ? 0 : Math.min(Math.max(1, Math.round(tt / 2.5)), It)
+    function bJ(JJ) {
+      var ZJ;
+      if (IJ.test(JJ)) return 1;
+      const cJ = JJ.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        eJ = cJ.replace(/[^0-9]/g, "");
+      if (eJ.length > 0 && !/\p{L}/u.test(cJ)) return Math.min(eJ.length, 4);
+      const sJ = null !== (ZJ = cJ.match(LJ)) && void 0 !== ZJ ? ZJ : [];
+      if (0 === sJ.length) {
+        var nJ, WJ;
+        const JJ = null !== (nJ = null === (WJ = cJ.match(/\p{L}/gu)) || void 0 === WJ ? void 0 : WJ.length) && void 0 !== nJ ? nJ : 0;
+        return 0 === JJ ? 0 : Math.min(Math.max(1, Math.round(JJ / 2.5)), RJ)
       }
-      const Dt = bt.replace(/[^\p{L}]/gu, ""),
-        Qt = qt.length > 1 && "e" === qt.at(-1) && Dt.endsWith("e") && !Dt.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(tt.replace(/[^\p{L}]/gu, ""));
-      return Math.min(qt.length - (Qt ? 1 : 0), It)
+      const PJ = cJ.replace(/[^\p{L}]/gu, ""),
+        xJ = sJ.length > 1 && "e" === sJ.at(-1) && PJ.endsWith("e") && !PJ.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(JJ.replace(/[^\p{L}]/gu, ""));
+      return Math.min(sJ.length - (xJ ? 1 : 0), RJ)
     }
 
-    function vt(tt) {
-      return tt.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function EJ(JJ) {
+      return JJ.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function Ot(tt) {
-      const jt = tt.replace(/[^\p{L}]/gu, "");
-      return jt.length >= 2 && jt === jt.toUpperCase() && jt !== jt.toLowerCase()
+    function HJ(JJ) {
+      const ZJ = JJ.replace(/[^\p{L}]/gu, "");
+      return ZJ.length >= 2 && ZJ === ZJ.toUpperCase() && ZJ !== ZJ.toLowerCase()
     }
 
-    function St(tt, jt) {
-      var bt;
-      const It = jt && (0, dt.n)(jt),
-        Tt = null !== (bt = null === It || void 0 === It ? void 0 : It.syllableMs) && void 0 !== bt ? bt : dt.d,
-        Rt = function(tt) {
-          const jt = [];
-          for (const dt of (0, qt.kc)(tt))
-            if ("string" === typeof dt)
-              for (const tt of dt.split(/(\s+)/)) {
-                if ("" === tt) continue;
-                if (/^\s+$/.test(tt)) {
-                  jt.push({
+    function aJ(JJ, ZJ) {
+      var cJ;
+      const RJ = ZJ && (0, eJ.k)(ZJ),
+        CJ = null !== (cJ = null === RJ || void 0 === RJ ? void 0 : RJ.syllableMs) && void 0 !== cJ ? cJ : eJ.c,
+        jJ = function(JJ) {
+          const ZJ = [];
+          for (const eJ of (0, sJ.ic)(JJ))
+            if ("string" === typeof eJ)
+              for (const JJ of eJ.split(/(\s+)/)) {
+                if ("" === JJ) continue;
+                if (/^\s+$/.test(JJ)) {
+                  ZJ.push({
                     kind: "space",
-                    text: tt
+                    text: JJ
                   });
                   continue
                 }
-                if (!zt.test(tt)) {
-                  jt.push({
+                if (!IJ.test(JJ)) {
+                  ZJ.push({
                     kind: "word",
-                    text: tt,
+                    text: JJ,
                     delayMs: 0
                   });
                   continue
                 }
-                let dt = !0;
-                for (const qt of null !== (bt = tt.match(lt)) && void 0 !== bt ? bt : []) {
-                  var bt;
-                  const tt = jt.at(-1);
-                  dt || "word" !== (null === tt || void 0 === tt ? void 0 : tt.kind) || zt.test(qt) || /[\p{L}\p{N}]/u.test(qt) ? (dt || jt.push({
+                let eJ = !0;
+                for (const sJ of null !== (cJ = JJ.match(wJ)) && void 0 !== cJ ? cJ : []) {
+                  var cJ;
+                  const JJ = ZJ.at(-1);
+                  eJ || "word" !== (null === JJ || void 0 === JJ ? void 0 : JJ.kind) || IJ.test(sJ) || /[\p{L}\p{N}]/u.test(sJ) ? (eJ || ZJ.push({
                     kind: "space",
                     text: "\u200b"
-                  }), jt.push({
+                  }), ZJ.push({
                     kind: "word",
-                    text: qt,
+                    text: sJ,
                     delayMs: 0
-                  }), dt = !1) : tt.text += qt
+                  }), eJ = !1) : JJ.text += sJ
                 }
-              } else jt.push({
+              } else ZJ.push({
                 kind: "icon",
-                text: dt.icon,
+                text: eJ.icon,
                 delayMs: 0
               });
-          return jt
-        }(tt),
-        Bt = [];
-      let St = [];
-      for (const dt of Rt) "space" !== dt.kind && (St.push(dt), nt.test(dt.text) && (Bt.push(St), St = []));
-      Bt.push(St);
-      const Mt = [];
-      let Ht = 0;
-      for (const dt of Bt) {
-        var ct, st;
-        const tt = null !== (ct = null === (st = dt.at(-1)) || void 0 === st ? void 0 : st.text) && void 0 !== ct ? ct : "",
-          jt = ot.test(tt),
-          bt = rt.test(tt),
-          qt = dt.map((tt => "word" === tt.kind ? Nt(tt.text) : 1)),
-          Rt = qt.findLastIndex((tt => tt > 0));
-        for (const [ot, rt] of dt.entries()) {
-          const tt = "word" === rt.kind,
-            dt = qt[ot];
-          rt.delayMs = Ht;
-          for (let qt = 0; It && qt < dt; qt++) {
+          return ZJ
+        }(JJ),
+        LJ = [];
+      let aJ = [];
+      for (const eJ of jJ) "space" !== eJ.kind && (aJ.push(eJ), tJ.test(eJ.text) && (LJ.push(aJ), aJ = []));
+      LJ.push(aJ);
+      const vJ = [];
+      let zJ = 0;
+      for (const eJ of LJ) {
+        var QJ, VJ;
+        const JJ = null !== (QJ = null === (VJ = eJ.at(-1)) || void 0 === VJ ? void 0 : VJ.text) && void 0 !== QJ ? QJ : "",
+          ZJ = gJ.test(JJ),
+          cJ = pJ.test(JJ),
+          sJ = eJ.map((JJ => "word" === JJ.kind ? bJ(JJ.text) : 1)),
+          jJ = sJ.findLastIndex((JJ => JJ > 0));
+        for (const [gJ, pJ] of eJ.entries()) {
+          const JJ = "word" === pJ.kind,
+            eJ = sJ[gJ];
+          pJ.delayMs = zJ;
+          for (let sJ = 0; RJ && sJ < eJ; sJ++) {
             const {
-              intonation: Kt
-            } = It;
-            let Wt = Rt > 0 ? -Kt.declineSemitones * (ot / Rt) : 0;
-            Wt += Yt(`${vt(rt.text)}|${qt}`) * Kt.variationSemitones;
-            const nt = Math.min(1, Kt.variationSemitones);
-            let it = It.glideSemitones,
-              zt = 1;
-            bt && (Wt += Kt.exclaimLiftSemitones, zt *= Dt), jt && ot === Rt && (Wt += Kt.questionRiseSemitones * (dt > 1 ? .5 + .5 * qt / (dt - 1) : 1), qt === dt - 1 && (it = Math.abs(it) + Kt.questionRiseSemitones / 2)), tt && Ot(rt.text) && (Wt += Ct * nt, zt *= Qt), dt > 1 && 0 === qt && (Wt += Vt * nt, zt *= Jt), Mt.push({
-              atMs: Ht + qt * Tt,
-              semitones: Wt,
-              glideSemitones: it,
-              durationMs: qt < dt - 1 ? Math.min(It.durationMs, Tt * pt) : It.durationMs,
-              level: zt
+              intonation: nJ
+            } = RJ;
+            let WJ = jJ > 0 ? -nJ.declineSemitones * (gJ / jJ) : 0;
+            WJ += AJ(`${EJ(pJ.text)}|${sJ}`) * nJ.variationSemitones;
+            const tJ = Math.min(1, nJ.variationSemitones);
+            let qJ = RJ.glideSemitones,
+              IJ = 1;
+            cJ && (WJ += nJ.exclaimLiftSemitones, IJ *= PJ), ZJ && gJ === jJ && (WJ += nJ.questionRiseSemitones * (eJ > 1 ? .5 + .5 * sJ / (eJ - 1) : 1), sJ === eJ - 1 && (qJ = Math.abs(qJ) + nJ.questionRiseSemitones / 2)), JJ && HJ(pJ.text) && (WJ += FJ * tJ, IJ *= xJ), eJ > 1 && 0 === sJ && (WJ += hJ * tJ, IJ *= iJ), vJ.push({
+              atMs: zJ + sJ * CJ,
+              semitones: WJ,
+              glideSemitones: qJ,
+              durationMs: sJ < eJ - 1 ? Math.min(RJ.durationMs, CJ * SJ) : RJ.durationMs,
+              level: IJ
             })
           }
-          Ht += dt * Tt + (nt.test(rt.text) ? Wt : it.test(rt.text) ? Kt : 0)
+          zJ += eJ * CJ + (tJ.test(pJ.text) ? WJ : qJ.test(pJ.text) ? nJ : 0)
         }
       }
       return {
-        pieces: Rt.map((tt => "space" === tt.kind ? tt : "icon" === tt.kind ? {
+        pieces: jJ.map((JJ => "space" === JJ.kind ? JJ : "icon" === JJ.kind ? {
           kind: "icon",
-          icon: tt.text,
-          delayMs: tt.delayMs
+          icon: JJ.text,
+          delayMs: JJ.delayMs
         } : {
           kind: "word",
-          text: tt.text,
-          delayMs: tt.delayMs
+          text: JJ.text,
+          delayMs: JJ.delayMs
         })),
-        blips: Mt
+        blips: vJ
       }
     }
-    var Mt = bt(1204),
-      Ht = bt(1274),
-      ct = bt(2065);
+    var vJ = cJ(1201),
+      zJ = cJ(1278),
+      QJ = cJ(2092);
 
-    function st(tt) {
-      if ("string" === typeof tt) return tt;
-      const jt = Ht.g.get().getCurrentLanguageCode();
-      return (0, Mt.w)(jt, tt.translationKey, (0, Mt.u)(tt.params, ct.d.shown))
+    function VJ(JJ) {
+      if ("string" === typeof JJ) return JJ;
+      const ZJ = zJ.d.get().getCurrentLanguageCode();
+      return (0, vJ.q)(ZJ, JJ.translationKey, (0, vJ.p)(JJ.params, QJ.d.shown))
     }
 
-    function mt(tt) {
-      const jt = void 0 === tt.voice ? null : (0, dt.r)(tt.voice),
-        bt = jt && (0, dt.n)(jt);
+    function GJ(JJ) {
+      const ZJ = void 0 === JJ.voice ? null : (0, eJ.o)(JJ.voice),
+        cJ = ZJ && (0, eJ.k)(ZJ);
       return {
-        plan: St(st(tt.line), bt),
-        synth: bt
+        plan: aJ(VJ(JJ.line), cJ),
+        synth: cJ
       }
     }
 
-    function et(tt) {
-      const jt = [];
-      let bt = [];
-      for (const [qt, Kt] of tt.entries()) {
-        var dt;
-        "space" === Kt.kind && (" " !== Kt.text || "icon" !== (null === (dt = tt[qt + 1]) || void 0 === dt ? void 0 : dt.kind)) ? (bt.length > 0 && jt.push(bt), jt.push([Kt]), bt = []) : bt.push(Kt)
+    function kJ(JJ) {
+      const ZJ = [];
+      let cJ = [];
+      for (const [sJ, nJ] of JJ.entries()) {
+        var eJ;
+        "space" === nJ.kind && (" " !== nJ.text || "icon" !== (null === (eJ = JJ[sJ + 1]) || void 0 === eJ ? void 0 : eJ.kind)) ? (cJ.length > 0 && ZJ.push(cJ), ZJ.push([nJ]), cJ = []) : cJ.push(nJ)
       }
-      return bt.length > 0 && jt.push(bt), jt
+      return cJ.length > 0 && ZJ.push(cJ), ZJ
     }
   },
-  39983: (tt, jt, bt) => {
-    function dt(tt, jt, bt) {
-      const dt = new Set,
-        qt = new ResizeObserver(bt),
-        Kt = () => {
-          const jt = new Set(document.querySelectorAll(tt));
-          let Kt = !1;
-          for (const tt of dt) jt.has(tt) || (qt.unobserve(tt), dt.delete(tt), Kt = !0);
-          for (const tt of jt) dt.has(tt) || (qt.observe(tt), Wt.observe(tt, {
+  40017: (JJ, ZJ, cJ) => {
+    function eJ(JJ, ZJ, cJ) {
+      const eJ = new Set,
+        sJ = new ResizeObserver(cJ),
+        nJ = () => {
+          const ZJ = new Set(document.querySelectorAll(JJ));
+          let nJ = !1;
+          for (const JJ of eJ) ZJ.has(JJ) || (sJ.unobserve(JJ), eJ.delete(JJ), nJ = !0);
+          for (const JJ of ZJ) eJ.has(JJ) || (sJ.observe(JJ), WJ.observe(JJ, {
             attributes: !0,
             attributeFilter: ["class", "style"]
-          }), dt.add(tt));
-          Kt && bt()
+          }), eJ.add(JJ));
+          nJ && cJ()
         },
-        Wt = new MutationObserver((jt => {
-          jt.some((tt => "attributes" === tt.type)) && bt(), jt.some((jt => function(tt, jt, bt) {
-            if ("childList" !== tt.type) return !1;
-            for (const dt of tt.addedNodes)
-              if (dt instanceof Element && (dt.matches(jt) || dt.querySelector(jt))) return !0;
-            for (const dt of tt.removedNodes)
-              if (dt instanceof Element)
-                for (const tt of bt)
-                  if (dt.contains(tt)) return !0;
+        WJ = new MutationObserver((ZJ => {
+          ZJ.some((JJ => "attributes" === JJ.type)) && cJ(), ZJ.some((ZJ => function(JJ, ZJ, cJ) {
+            if ("childList" !== JJ.type) return !1;
+            for (const eJ of JJ.addedNodes)
+              if (eJ instanceof Element && (eJ.matches(ZJ) || eJ.querySelector(ZJ))) return !0;
+            for (const eJ of JJ.removedNodes)
+              if (eJ instanceof Element)
+                for (const JJ of cJ)
+                  if (eJ.contains(JJ)) return !0;
             return !1
-          }(jt, tt, dt))) && Kt()
+          }(ZJ, JJ, eJ))) && nJ()
         }));
-      Wt.observe(document.body, {
+      WJ.observe(document.body, {
         childList: !0,
         subtree: !0
       });
-      for (const Dt of jt) qt.observe(Dt);
-      return window.addEventListener("resize", bt), Kt(), bt(), () => {
-        qt.disconnect(), Wt.disconnect(), window.removeEventListener("resize", bt)
+      for (const PJ of ZJ) sJ.observe(PJ);
+      return window.addEventListener("resize", cJ), nJ(), cJ(), () => {
+        sJ.disconnect(), WJ.disconnect(), window.removeEventListener("resize", cJ)
       }
     }
-    bt.d(jt, {
-      d: () => dt
+    cJ.d(ZJ, {
+      e: () => eJ
     })
   },
-  10047: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Dt,
-      d: () => Qt
+  10185: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => PJ,
+      f: () => xJ
     });
-    var dt = bt(16),
-      qt = bt(1403),
-      Kt = bt(75);
-    const Wt = {
+    var eJ = cJ(16),
+      sJ = cJ(1385),
+      nJ = cJ(80);
+    const WJ = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -388,41 +388,41 @@ export const modules = {
       }
     };
 
-    function Dt() {
-      return (0, Kt.isMobile)() && "function" === typeof navigator.vibrate
+    function PJ() {
+      return (0, nJ.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const Qt = new class {
-      constructor(tt) {
-        this.deps = tt, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const xJ = new class {
+      constructor(JJ) {
+        this.deps = JJ, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(tt, jt) {
-        var bt;
+      play(JJ, ZJ) {
+        var cJ;
         if (!this.deps.enabled()) return;
-        const dt = Wt[tt],
-          qt = null !== jt && void 0 !== jt ? jt : dt.pattern;
-        if (null === qt) return void console.warn("No vibration pattern for", tt);
-        const Kt = this.deps.now();
-        Kt - this.lastAnyAt < 40 && dt.priority < this.playingPriority || Kt - (null !== (bt = this.lastAt.get(tt)) && void 0 !== bt ? bt : -1 / 0) < dt.minGapMs || Kt < this.playingUntil && dt.priority < this.playingPriority || (this.lastAt.set(tt, Kt), this.lastAnyAt = Kt, this.playingUntil = Kt + qt.reduce(((tt, jt) => tt + jt), 0), this.playingPriority = dt.priority, this.deps.vibrate(qt))
+        const eJ = WJ[JJ],
+          sJ = null !== ZJ && void 0 !== ZJ ? ZJ : eJ.pattern;
+        if (null === sJ) return void console.warn("No vibration pattern for", JJ);
+        const nJ = this.deps.now();
+        nJ - this.lastAnyAt < 40 && eJ.priority < this.playingPriority || nJ - (null !== (cJ = this.lastAt.get(JJ)) && void 0 !== cJ ? cJ : -1 / 0) < eJ.minGapMs || nJ < this.playingUntil && eJ.priority < this.playingPriority || (this.lastAt.set(JJ, nJ), this.lastAnyAt = nJ, this.playingUntil = nJ + sJ.reduce(((JJ, ZJ) => JJ + ZJ), 0), this.playingPriority = eJ.priority, this.deps.vibrate(sJ))
       }
     }({
-      vibrate: tt => {
-        navigator.vibrate([...tt])
+      vibrate: JJ => {
+        navigator.vibrate([...JJ])
       },
       now: () => performance.now(),
-      enabled: () => Dt() && dt.e.get("isTouchScreen") && dt.e.get("clientEscMenuOptions").vibration && !(0, qt.h)()
+      enabled: () => PJ() && eJ.d.get("isTouchScreen") && eJ.d.get("clientEscMenuOptions").vibration && !(0, sJ.d)()
     })
   },
-  5634: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => qt,
-      g: () => dt,
-      j: () => Kt,
-      n: () => Qt,
-      r: () => Wt
+  5719: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => sJ,
+      e: () => eJ,
+      g: () => nJ,
+      k: () => xJ,
+      o: () => WJ
     });
-    const dt = ["sine", "triangle", "square", "sawtooth"],
-      qt = 55,
-      Kt = {
+    const eJ = ["sine", "triangle", "square", "sawtooth"],
+      sJ = 55,
+      nJ = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -561,39 +561,39 @@ export const modules = {
         }
       };
 
-    function Wt(tt) {
-      return "string" !== typeof tt ? tt : Object.hasOwn(Kt, tt) ? Kt[tt] : null
+    function WJ(JJ) {
+      return "string" !== typeof JJ ? JJ : Object.hasOwn(nJ, JJ) ? nJ[JJ] : null
     }
 
-    function Dt(tt, jt, bt) {
-      return Math.min(bt, Math.max(jt, tt))
+    function PJ(JJ, ZJ, cJ) {
+      return Math.min(cJ, Math.max(ZJ, JJ))
     }
 
-    function Qt(tt) {
-      const jt = Dt(tt.durationMs, 10, 500),
-        bt = Dt(tt.attackMs, 0, jt),
+    function xJ(JJ) {
+      const ZJ = PJ(JJ.durationMs, 10, 500),
+        cJ = PJ(JJ.attackMs, 0, ZJ),
         {
-          intonation: qt
-        } = tt;
+          intonation: sJ
+        } = JJ;
       return {
-        waveform: dt.includes(tt.waveform) ? tt.waveform : "sine",
-        pitchHz: Dt(tt.pitchHz, 20, 4e3),
-        glideSemitones: Dt(tt.glideSemitones, -24, 24),
-        durationMs: jt,
-        attackMs: bt,
-        releaseMs: Dt(tt.releaseMs, 0, jt - bt),
-        lowpassHz: null === tt.lowpassHz ? null : Dt(tt.lowpassHz, 20, 2e4),
-        volume: Dt(tt.volume, 0, 2),
+        waveform: eJ.includes(JJ.waveform) ? JJ.waveform : "sine",
+        pitchHz: PJ(JJ.pitchHz, 20, 4e3),
+        glideSemitones: PJ(JJ.glideSemitones, -24, 24),
+        durationMs: ZJ,
+        attackMs: cJ,
+        releaseMs: PJ(JJ.releaseMs, 0, ZJ - cJ),
+        lowpassHz: null === JJ.lowpassHz ? null : PJ(JJ.lowpassHz, 20, 2e4),
+        volume: PJ(JJ.volume, 0, 2),
         intonation: {
-          variationSemitones: Dt(qt.variationSemitones, 0, 6),
-          declineSemitones: Dt(qt.declineSemitones, 0, 12),
-          questionRiseSemitones: Dt(qt.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: Dt(qt.exclaimLiftSemitones, 0, 12)
+          variationSemitones: PJ(sJ.variationSemitones, 0, 6),
+          declineSemitones: PJ(sJ.declineSemitones, 0, 12),
+          questionRiseSemitones: PJ(sJ.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: PJ(sJ.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: Dt(tt.syllableMs, 25, 200)
+        syllableMs: PJ(JJ.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

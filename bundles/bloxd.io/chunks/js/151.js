@@ -1,427 +1,427 @@
 export const id = 151;
 export const ids = [151];
 export const modules = {
-  7517: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      default: () => Gt
+  7622: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      default: () => MJ
     });
-    var dt = bt(44),
-      qt = bt(1616),
-      Kt = bt(1116),
-      Wt = bt.n(Kt),
-      Dt = bt(331),
-      Qt = bt(7528),
-      Ct = bt(1434),
-      Jt = bt(1600),
-      Vt = bt(5303),
-      pt = bt(1545),
-      It = bt(4357),
-      Tt = bt(5305),
-      nt = bt(1814),
-      ot = bt(5295),
-      rt = bt(1136),
-      it = bt(16),
-      Rt = bt(1590),
-      zt = bt(1215),
-      lt = bt(75),
-      Bt = bt(1204),
-      Yt = bt(1427),
-      Nt = bt(1246),
-      vt = bt(7522),
-      Ot = bt(7530),
-      St = bt(1317);
+    var eJ = cJ(45),
+      sJ = cJ(1623),
+      nJ = cJ(1116),
+      WJ = cJ.n(nJ),
+      PJ = cJ(365),
+      xJ = cJ(7638),
+      FJ = cJ(1409),
+      iJ = cJ(1610),
+      hJ = cJ(5375),
+      SJ = cJ(1536),
+      RJ = cJ(4426),
+      CJ = cJ(5381),
+      tJ = cJ(1803),
+      gJ = cJ(5369),
+      pJ = cJ(1138),
+      qJ = cJ(16),
+      jJ = cJ(1591),
+      IJ = cJ(1215),
+      wJ = cJ(80),
+      LJ = cJ(1201),
+      AJ = cJ(1400),
+      bJ = cJ(1247),
+      EJ = cJ(7630),
+      HJ = cJ(7646),
+      aJ = cJ(1317);
 
-    function Mt(tt) {
+    function vJ(JJ) {
       let {
-        pack: jt,
-        view: bt,
-        favourite: dt,
-        notice: qt
-      } = tt;
+        pack: ZJ,
+        view: cJ,
+        favourite: eJ,
+        notice: sJ
+      } = JJ;
       const {
-        width: Kt,
-        height: Dt
-      } = Qt.x.thumb, {
-        live: Vt
-      } = jt;
-      return (0, St.jsx)("div", {
+        width: nJ,
+        height: PJ
+      } = xJ.s.thumb, {
+        live: hJ
+      } = ZJ;
+      return (0, aJ.jsx)("div", {
         className: "ShaderPackCard",
-        children: (0, St.jsxs)("div", {
+        children: (0, aJ.jsxs)("div", {
           className: "ShaderPackCardTile",
-          children: [(0, St.jsxs)(Jt.LinkPreserveSearch, {
-            to: (0, vt.U)(jt.packId),
+          children: [(0, aJ.jsxs)(iJ.LinkPreserveSearch, {
+            to: (0, EJ.$)(ZJ.packId),
             className: "ShaderPackCardLink",
-            children: [Vt && (0, St.jsx)("img", {
+            children: [hJ && (0, aJ.jsx)("img", {
               className: "ShaderPackCardImage",
-              src: (0, Qt.y)(zt.clientSideServerUrls.s3Url, Vt, bt, "thumb"),
-              width: Kt,
-              height: Dt,
+              src: (0, xJ.w)(IJ.clientSideServerUrls.s3Url, hJ, cJ, "thumb"),
+              width: nJ,
+              height: PJ,
               loading: "lazy",
               alt: "",
               draggable: !1
-            }), Vt && (0, St.jsx)(Ot.b, {
-              item: Vt
-            }), !Vt && (0, St.jsx)("div", {
+            }), hJ && (0, aJ.jsx)(HJ.e, {
+              item: hJ
+            }), !hJ && (0, aJ.jsx)("div", {
               className: "ShaderPackCardImage ShaderPackCardImagePending",
-              children: (0, St.jsx)(Ct.d, {
+              children: (0, aJ.jsx)(FJ.e, {
                 name: "hourglass"
               })
-            }), (0, St.jsxs)("div", {
+            }), (0, aJ.jsxs)("div", {
               className: "ShaderPackCardText",
-              children: [qt && (0, St.jsx)("div", {
-                className: Wt()("ShaderPackCardNotice", {
-                  Warning: "warning" === qt.tone
+              children: [sJ && (0, aJ.jsx)("div", {
+                className: WJ()("ShaderPackCardNotice", {
+                  Warning: "warning" === sJ.tone
                 }),
-                children: qt.text
-              }), (0, St.jsx)("div", {
+                children: sJ.text
+              }), (0, aJ.jsx)("div", {
                 className: "ShaderPackCardName SmallTextBold",
-                children: jt.name
+                children: ZJ.name
               })]
             })]
-          }), Vt && (0, St.jsxs)("div", {
+          }), hJ && (0, aJ.jsxs)("div", {
             className: "ShaderPackCardStats",
-            children: [(0, St.jsxs)("div", {
+            children: [(0, aJ.jsxs)("div", {
               className: "ShaderPackCardUses SmallTextBold",
-              children: [(0, St.jsx)(Ct.d, {
+              children: [(0, aJ.jsx)(FJ.e, {
                 name: "download"
-              }), (0, Nt.N)(Vt.downloads)]
-            }), dt && (0, St.jsx)(pt.w, {
-              onClick: dt.onToggle,
-              isLiked: !0 === dt.isFavourite,
-              isLoading: null === dt.isFavourite
+              }), (0, bJ.N)(hJ.downloads)]
+            }), eJ && (0, aJ.jsx)(SJ.z, {
+              onClick: eJ.onToggle,
+              isLiked: !0 === eJ.isFavourite,
+              isLoading: null === eJ.isFavourite
             })]
           })]
         })
       })
     }
-    var Ht = bt(7532);
+    var zJ = cJ(7650);
 
-    function ct(tt) {
+    function QJ(JJ) {
       let {
-        results: jt,
-        loading: bt,
-        failed: dt,
-        onRetry: qt,
-        view: Kt,
-        previewView: Dt
-      } = tt;
+        results: ZJ,
+        loading: cJ,
+        failed: eJ,
+        onRetry: sJ,
+        view: nJ,
+        previewView: PJ
+      } = JJ;
       const {
-        t: Qt
-      } = (0, Bt.J)(), Ct = (0, Ht.h)(), Jt = Date.now(), Vt = null === jt ? 0 : "owned" === jt.kind ? jt.packs.length : jt.page.results.length;
-      return (0, St.jsxs)("div", {
-        className: Wt()("ShaderPackBrowseResults", {
-          Loading: bt && null !== jt
+        t: xJ
+      } = (0, LJ.y)(), FJ = (0, zJ.h)(), iJ = Date.now(), hJ = null === ZJ ? 0 : "owned" === ZJ.kind ? ZJ.packs.length : ZJ.page.results.length;
+      return (0, aJ.jsxs)("div", {
+        className: WJ()("ShaderPackBrowseResults", {
+          Loading: cJ && null !== ZJ
         }),
-        children: [bt && null === jt && (0, St.jsx)("div", {
+        children: [cJ && null === ZJ && (0, aJ.jsx)("div", {
           className: "ShaderPackBrowseMessage",
-          children: (0, St.jsx)(Yt.b, {})
-        }), dt && (0, St.jsxs)("div", {
+          children: (0, aJ.jsx)(AJ.d, {})
+        }), eJ && (0, aJ.jsxs)("div", {
           className: "ShaderPackBrowseMessage",
-          children: [Qt("shaderPackListing:loadFailed"), (0, St.jsx)(pt.f, {
-            onClick: qt,
-            children: Qt("general:tryAgain")
+          children: [xJ("shaderPackListing:loadFailed"), (0, aJ.jsx)(SJ.e, {
+            onClick: sJ,
+            children: xJ("general:tryAgain")
           })]
-        }), "listing" === (null === jt || void 0 === jt ? void 0 : jt.kind) && Vt > 0 && (0, St.jsx)("div", {
+        }), "listing" === (null === ZJ || void 0 === ZJ ? void 0 : ZJ.kind) && hJ > 0 && (0, aJ.jsx)("div", {
           className: "ShaderPackBrowseGrid",
-          children: jt.page.results.map((tt => (0, St.jsx)(Mt, {
+          children: ZJ.page.results.map((JJ => (0, aJ.jsx)(vJ, {
             pack: {
-              packId: tt.packId,
-              name: tt.name,
-              live: tt
+              packId: JJ.packId,
+              name: JJ.name,
+              live: JJ
             },
-            view: Dt,
+            view: PJ,
             favourite: {
-              isFavourite: Ct.isFavourite(tt.packId),
+              isFavourite: FJ.isFavourite(JJ.packId),
               onToggle: () => {
-                Ct.toggle(tt.packId)
+                FJ.toggle(JJ.packId)
               }
             }
-          }, tt.packId)))
-        }), "owned" === (null === jt || void 0 === jt ? void 0 : jt.kind) && Vt > 0 && (0, St.jsx)("div", {
+          }, JJ.packId)))
+        }), "owned" === (null === ZJ || void 0 === ZJ ? void 0 : ZJ.kind) && hJ > 0 && (0, aJ.jsx)("div", {
           className: "ShaderPackBrowseGrid",
-          children: jt.packs.map((tt => {
-            var jt;
-            return (0, St.jsx)(Mt, {
-              pack: tt,
-              view: Dt,
-              notice: tt.owner ? (0, vt.R)(tt.owner, !(null === (jt = tt.live) || void 0 === jt || !jt.renderId), Jt, Qt)[0] : void 0
-            }, tt.packId)
+          children: ZJ.packs.map((JJ => {
+            var ZJ;
+            return (0, aJ.jsx)(vJ, {
+              pack: JJ,
+              view: PJ,
+              notice: JJ.owner ? (0, EJ._)(JJ.owner, !(null === (ZJ = JJ.live) || void 0 === ZJ || !ZJ.renderId), iJ, xJ)[0] : void 0
+            }, JJ.packId)
           }))
-        }), null !== jt && 0 === Vt && (0, St.jsx)("div", {
+        }), null !== ZJ && 0 === hJ && (0, aJ.jsx)("div", {
           className: "ShaderPackBrowseMessage",
-          children: Qt(st(Kt))
+          children: xJ(VJ(nJ))
         })]
       })
     }
 
-    function st(tt) {
-      return "mine" === tt.section ? "shaderPackListing:noOwnPacks" : (0, vt.v)(tt) ? "general:noResults" : "favourites" === tt.section ? "shaderPackListing:noFavourites" : "general:noResults"
+    function VJ(JJ) {
+      return "mine" === JJ.section ? "shaderPackListing:noOwnPacks" : (0, EJ.w)(JJ) ? "general:noResults" : "favourites" === JJ.section ? "shaderPackListing:noFavourites" : "general:noResults"
     }
-    var mt = bt(7543);
-    const et = 24,
-      Ut = {
+    var GJ = cJ(7656);
+    const kJ = 24,
+      dJ = {
         favourites: "general:favourites",
         mine: "shaderPackListing:mine"
       };
 
-    function Gt() {
-      var tt, jt, bt, Kt;
+    function MJ() {
+      var JJ, ZJ, cJ, nJ;
       const {
-        t: Yt
-      } = (0, Bt.J)(), Nt = (0, Jt.useNavigatePreserveSearch)(), Ot = (0, qt.r)(), {
-        userContext: Mt,
-        isUserContextUpdating: st
-      } = (0, rt.d)(), [Gt, xt] = (0, Ht.f)(), [ht, Zt] = (0, Ht.d)(), Pt = (0, dt.useRef)(!1), [ut, gt] = (0, Vt.l)(), Xt = (0, vt.E)(ut), [Et, Ft] = (0, dt.useState)(null !== (tt = Xt.searchQuery) && void 0 !== tt ? tt : ""), yt = (0, dt.useRef)(null), {
-        searchQuery: Lt
-      } = Xt;
-      (0, dt.useEffect)((() => {
-        Ft(null !== Lt && void 0 !== Lt ? Lt : ""), yt.current && (yt.current.value = null !== Lt && void 0 !== Lt ? Lt : "")
-      }), [Lt]);
-      const [kt, ft] = (0, dt.useState)(null), [wt, At] = (0, dt.useState)(!1), [tj, jj] = (0, dt.useState)(!1), [bj, dj] = (0, dt.useState)(0), qj = (0, dt.useRef)(0), Kj = JSON.stringify(Xt), Wj = (0, vt.n)();
+        t: AJ
+      } = (0, LJ.y)(), bJ = (0, iJ.useNavigatePreserveSearch)(), HJ = (0, sJ.q)(), {
+        userContext: vJ,
+        isUserContextUpdating: VJ
+      } = (0, pJ.b)(), [MJ, YJ] = (0, zJ.e)(), [uJ, OJ] = (0, zJ.c)(), KJ = (0, eJ.useRef)(!1), [lJ, NJ] = (0, hJ.k)(), yJ = (0, EJ.K)(lJ), [DJ, BJ] = (0, eJ.useState)(null !== (JJ = yJ.searchQuery) && void 0 !== JJ ? JJ : ""), rJ = (0, eJ.useRef)(null), {
+        searchQuery: mJ
+      } = yJ;
+      (0, eJ.useEffect)((() => {
+        BJ(null !== mJ && void 0 !== mJ ? mJ : ""), rJ.current && (rJ.current.value = null !== mJ && void 0 !== mJ ? mJ : "")
+      }), [mJ]);
+      const [fJ, XJ] = (0, eJ.useState)(null), [UJ, TJ] = (0, eJ.useState)(!1), [oJ, JZ] = (0, eJ.useState)(!1), [ZZ, cZ] = (0, eJ.useState)(0), eZ = (0, eJ.useRef)(0), sZ = JSON.stringify(yJ), nZ = (0, EJ.n)();
 
-      function Dj() {
-        null !== Wj ? (Nt(Wj), it.e.set({
-          openEverythingMenuName: Dt.t.SETTINGS,
-          openSettingsCategory: "JI"
-        })) : Nt("/")
+      function WZ() {
+        null !== nZ ? (bJ(nZ), qJ.d.set({
+          openEverythingMenuName: PJ.o.SETTINGS,
+          openSettingsCategory: "QC"
+        })) : bJ("/")
       }
 
-      function aj(tt) {
-        gt((jt => {
-          (0, vt.fb)(jt, {
-            ...Xt,
+      function PZ(JJ) {
+        NJ((ZJ => {
+          (0, EJ.mb)(ZJ, {
+            ...yJ,
             pageNumber: 1,
-            ...tt
+            ...JJ
           })
         }))
       }
 
-      function Qj() {
-        const tt = Et.trim() || null;
-        aj({
-          searchQuery: tt,
-          ...null !== tt && !Pt.current && (0, vt.o)(Xt) && {
+      function xZ() {
+        const JJ = DJ.trim() || null;
+        PZ({
+          searchQuery: JJ,
+          ...null !== JJ && !KJ.current && (0, EJ.r)(yJ) && {
             withFeatures: [],
             withoutFeatures: []
           }
         })
-      }(0, ot.b)(Dj), (0, Ht.b)(), (0, dt.useEffect)((() => {
-        if (st) return;
-        const tt = ++qj.current,
-          jt = JSON.parse(Kj);
-        At(!0), jj(!1), async function(tt) {
-          if ("mine" === tt.section) return {
+      }(0, gJ.c)(WZ), (0, zJ.b)(), (0, eJ.useEffect)((() => {
+        if (VJ) return;
+        const JJ = ++eZ.current,
+          ZJ = JSON.parse(sZ);
+        TJ(!0), JZ(!1), async function(JJ) {
+          if ("mine" === JJ.section) return {
             kind: "owned",
-            packs: await Rt.c.getOwnedShaderPacks(Mt)
+            packs: await jJ.b.getOwnedShaderPacks(vJ)
           };
-          const jt = "favourites" === tt.section,
-            bt = jt && (0, vt.o)(tt),
-            dt = await Rt.c.getShaderPacks(Mt, {
-              sort: jt ? vt.f : tt.sort,
-              features: bt ? [] : tt.withFeatures,
-              withoutFeatures: bt ? [] : tt.withoutFeatures,
-              searchQuery: tt.searchQuery,
-              pageNumber: tt.pageNumber,
-              pageSize: et,
-              onlyFavourites: jt,
-              banned: (0, vt.r)(Mt) ? (0, vt.e)(tt.banned) : void 0
+          const ZJ = "favourites" === JJ.section,
+            cJ = ZJ && (0, EJ.r)(JJ),
+            eJ = await jJ.b.getShaderPacks(vJ, {
+              sort: ZJ ? EJ.f : JJ.sort,
+              features: cJ ? [] : JJ.withFeatures,
+              withoutFeatures: cJ ? [] : JJ.withoutFeatures,
+              searchQuery: JJ.searchQuery,
+              pageNumber: JJ.pageNumber,
+              pageSize: kJ,
+              onlyFavourites: ZJ,
+              banned: (0, EJ.v)(vJ) ? (0, EJ.e)(JJ.banned) : void 0
             });
           return {
             kind: "listing",
-            page: dt
+            page: eJ
           }
-        }(jt).then((jt => {
-          qj.current === tt && ft(jt)
-        })).catch((jt => {
-          qj.current === tt && (console.error("Failed to get shader packs", jt), ft(null), jj(!0))
+        }(ZJ).then((ZJ => {
+          eZ.current === JJ && XJ(ZJ)
+        })).catch((ZJ => {
+          eZ.current === JJ && (console.error("Failed to get shader packs", ZJ), XJ(null), JZ(!0))
         })).finally((() => {
-          qj.current === tt && At(!1)
+          eZ.current === JJ && TJ(!1)
         }))
-      }), [Kj, Mt, st, bj]);
-      const [Cj, Jj] = (0, dt.useState)(null), Vj = null !== (bt = null === (Kt = ("listing" === (null === kt || void 0 === kt ? void 0 : kt.kind) ? kt.page.results : (null !== (jt = null === kt || void 0 === kt ? void 0 : kt.packs) && void 0 !== jt ? jt : []).flatMap((tt => tt.live ? [tt.live] : [])))[0]) || void 0 === Kt ? void 0 : Kt.baselineVersion) && void 0 !== bt ? bt : null;
-      (0, dt.useEffect)((() => {
-        null !== Vj && Jj(Vj)
-      }), [Vj]);
-      const pj = "mine" === Xt.section,
-        Ij = (0, vt.r)(Mt),
-        Tj = tt => {
-          "explore" !== Xt.section && (tt.stopPropagation(), tt.preventDefault(), aj({
+      }), [sZ, vJ, VJ, ZZ]);
+      const [FZ, iZ] = (0, eJ.useState)(null), hZ = null !== (cJ = null === (nJ = ("listing" === (null === fJ || void 0 === fJ ? void 0 : fJ.kind) ? fJ.page.results : (null !== (ZJ = null === fJ || void 0 === fJ ? void 0 : fJ.packs) && void 0 !== ZJ ? ZJ : []).flatMap((JJ => JJ.live ? [JJ.live] : [])))[0]) || void 0 === nJ ? void 0 : nJ.baselineVersion) && void 0 !== cJ ? cJ : null;
+      (0, eJ.useEffect)((() => {
+        null !== hZ && iZ(hZ)
+      }), [hZ]);
+      const SZ = "mine" === yJ.section,
+        RZ = (0, EJ.v)(vJ),
+        CZ = JJ => {
+          "explore" !== yJ.section && (JJ.stopPropagation(), JJ.preventDefault(), PZ({
             section: "explore"
           }))
         };
-      return (0, St.jsxs)("div", {
+      return (0, aJ.jsxs)("div", {
         className: "ShaderPackBrowse AnimFadeIn",
-        children: [(0, St.jsx)(pt.d, {
-          onClick: Dj,
-          children: Yt(null === Wj ? "homePage:backToGames" : "shaderPackListing:backToSettings")
-        }), (0, St.jsxs)("div", {
+        children: [(0, aJ.jsx)(SJ.c, {
+          onClick: WZ,
+          children: AJ(null === nZ ? "homePage:backToGames" : "shaderPackListing:backToSettings")
+        }), (0, aJ.jsxs)("div", {
           className: "ShaderPackBrowseHeader",
-          children: [(0, St.jsxs)("div", {
+          children: [(0, aJ.jsxs)("div", {
             className: "ShaderPackBrowseHeaderRow",
-            children: [(0, St.jsx)("h1", {
+            children: [(0, aJ.jsx)("h1", {
               className: "VisuallyHidden",
-              children: Yt("shaderPackListing:title")
-            }), (0, St.jsxs)("div", {
+              children: AJ("shaderPackListing:title")
+            }), (0, aJ.jsxs)("div", {
               className: "ShaderPackBrowseTabs",
-              children: [(0, St.jsx)("div", {
-                className: Wt()("ShaderPackBrowseSort", {
-                  Active: "explore" === Xt.section
+              children: [(0, aJ.jsx)("div", {
+                className: WJ()("ShaderPackBrowseSort", {
+                  Active: "explore" === yJ.section
                 }),
-                onMouseDownCapture: Tj,
-                onTouchEndCapture: Tj,
-                children: (0, St.jsx)(It.e, {
-                  options: Qt.z.map((tt => ({
-                    value: tt,
-                    label: Yt(vt.Y[tt])
+                onMouseDownCapture: CZ,
+                onTouchEndCapture: CZ,
+                children: (0, aJ.jsx)(RJ.d, {
+                  options: xJ.y.map((JJ => ({
+                    value: JJ,
+                    label: AJ(EJ.db[JJ])
                   }))),
-                  value: Xt.sort,
-                  onChange: tt => {
-                    aj({
+                  value: yJ.sort,
+                  onChange: JJ => {
+                    PZ({
                       section: "explore",
-                      sort: tt.value
+                      sort: JJ.value
                     })
                   }
                 })
-              }), Object.keys(Ut).map((tt => (0, St.jsx)(pt.P, {
-                active: Xt.section === tt,
+              }), Object.keys(dJ).map((JJ => (0, aJ.jsx)(SJ.X, {
+                active: yJ.section === JJ,
                 onClick: () => {
-                  aj({
-                    section: tt
+                  PZ({
+                    section: JJ
                   })
                 },
-                children: Yt(Ut[tt])
-              }, tt)))]
-            }), !pj && (0, St.jsx)("div", {
+                children: AJ(dJ[JJ])
+              }, JJ)))]
+            }), !SZ && (0, aJ.jsx)("div", {
               className: "ShaderPackBrowseDivider"
-            }), !pj && (0, St.jsxs)("div", {
+            }), !SZ && (0, aJ.jsxs)("div", {
               className: "ShaderPackBrowseSearch",
-              children: [(0, St.jsx)("div", {
+              children: [(0, aJ.jsx)("div", {
                 className: "ShaderPackBrowseSearchIcon",
-                children: (0, St.jsx)(Ct.d, {
+                children: (0, aJ.jsx)(FJ.e, {
                   name: "magnifying-glass"
                 })
-              }), (0, St.jsx)(nt.c, {
+              }), (0, aJ.jsx)(tJ.d, {
                 className: "ShaderPackBrowseSearchInput",
-                placeholderText: Yt("shaderPackListing:searchPlaceholder"),
-                maxLength: Qt.M,
-                defaultValue: Et,
-                domRef: yt,
-                onValueChange: Ft,
-                onEnter: Qj
-              }), (0, St.jsx)(pt.f, {
-                onClick: Qj,
-                children: Yt("general:search")
+                placeholderText: AJ("shaderPackListing:searchPlaceholder"),
+                maxLength: xJ.I,
+                defaultValue: DJ,
+                domRef: rJ,
+                onValueChange: BJ,
+                onEnter: xZ
+              }), (0, aJ.jsx)(SJ.e, {
+                onClick: xZ,
+                children: AJ("general:search")
               })]
-            }), !pj && (0, St.jsxs)(pt.P, {
-              className: Wt()("ShaderPackBrowseFilterToggle", {
-                Open: ht
+            }), !SZ && (0, aJ.jsxs)(SJ.X, {
+              className: WJ()("ShaderPackBrowseFilterToggle", {
+                Open: uJ
               }),
-              pressed: ht,
+              pressed: uJ,
               onClick: () => {
-                Zt(!ht)
+                OJ(!uJ)
               },
-              children: [Yt("shaderPackListing:filter"), " ", (0, St.jsx)(Ct.d, {
-                name: ht ? "angle-up" : "angle-down"
+              children: [AJ("shaderPackListing:filter"), " ", (0, aJ.jsx)(FJ.e, {
+                name: uJ ? "angle-up" : "angle-down"
               })]
-            }), (0, St.jsx)("div", {
+            }), (0, aJ.jsx)("div", {
               className: "ShaderPackBrowseSpace"
-            }), lt.featureFlags.settings.canUseShaderPacks && (0, St.jsxs)(pt.q, {
+            }), wJ.featureFlags.settings.canUseShaderPacks && (0, aJ.jsxs)(SJ.o, {
               onClick: () => {
-                Nt(vt.X)
+                bJ(EJ.ab)
               },
-              children: [(0, St.jsx)(Ct.d, {
+              children: [(0, aJ.jsx)(FJ.e, {
                 name: "upload"
-              }), " ", Yt("shaderPackListing:publish")]
+              }), " ", AJ("shaderPackListing:publish")]
             })]
-          }), !pj && ht && (0, St.jsxs)("div", {
+          }), !SZ && uJ && (0, aJ.jsxs)("div", {
             className: "ShaderPackBrowseFeatures",
-            children: [vt.z.map((tt => {
-              const jt = (0, vt.g)(Xt, tt),
-                bt = Yt(vt.K[tt]);
-              return (0, St.jsx)(pt.P, {
-                className: Wt()("ShaderPackBrowseFeature", {
-                  Without: "without" === jt
+            children: [EJ.D.map((JJ => {
+              const ZJ = (0, EJ.i)(yJ, JJ),
+                cJ = AJ(EJ.P[JJ]);
+              return (0, aJ.jsx)(SJ.X, {
+                className: WJ()("ShaderPackBrowseFeature", {
+                  Without: "without" === ZJ
                 }),
-                active: "with" === jt,
-                pressed: null !== jt,
+                active: "with" === ZJ,
+                pressed: null !== ZJ,
                 onClick: () => {
-                  Pt.current = !0, aj((0, vt.db)(Xt, tt))
+                  KJ.current = !0, PZ((0, EJ.ib)(yJ, JJ))
                 },
-                children: (0, St.jsxs)("span", {
+                children: (0, aJ.jsxs)("span", {
                   className: "ShaderPackBrowseFeatureLabel",
-                  children: [(0, St.jsxs)("span", {
+                  children: [(0, aJ.jsxs)("span", {
                     className: "ShaderPackBrowseFeatureReserve",
-                    children: [(0, St.jsx)(Ct.d, {
+                    children: [(0, aJ.jsx)(FJ.e, {
                       name: "check"
-                    }), " ", bt]
-                  }), (0, St.jsxs)("span", {
-                    children: [null !== jt && (0, St.jsx)(Ct.d, {
-                      name: "with" === jt ? "check" : "xmark"
-                    }), " ", bt]
+                    }), " ", cJ]
+                  }), (0, aJ.jsxs)("span", {
+                    children: [null !== ZJ && (0, aJ.jsx)(FJ.e, {
+                      name: "with" === ZJ ? "check" : "xmark"
+                    }), " ", cJ]
                   })]
                 })
-              }, tt)
-            })), Ij && (0, St.jsx)(pt.P, {
-              className: Wt()("ShaderPackBrowseFeature", {
-                Without: "without" === Xt.banned
+              }, JJ)
+            })), RZ && (0, aJ.jsx)(SJ.X, {
+              className: WJ()("ShaderPackBrowseFeature", {
+                Without: "without" === yJ.banned
               }),
-              active: "with" === Xt.banned,
-              pressed: null !== Xt.banned,
+              active: "with" === yJ.banned,
+              pressed: null !== yJ.banned,
               onClick: () => {
-                const tt = "without" === Xt.banned && !Pt.current && (0, vt.o)(Xt);
-                aj({
-                  banned: (0, vt.B)(Xt.banned),
-                  ...tt && {
+                const JJ = "without" === yJ.banned && !KJ.current && (0, EJ.r)(yJ);
+                PZ({
+                  banned: (0, EJ.G)(yJ.banned),
+                  ...JJ && {
                     withFeatures: [],
                     withoutFeatures: []
                   }
                 })
               },
-              children: (0, St.jsxs)("span", {
+              children: (0, aJ.jsxs)("span", {
                 className: "ShaderPackBrowseFeatureLabel",
-                children: [(0, St.jsxs)("span", {
+                children: [(0, aJ.jsxs)("span", {
                   className: "ShaderPackBrowseFeatureReserve",
-                  children: [(0, St.jsx)(Ct.d, {
+                  children: [(0, aJ.jsx)(FJ.e, {
                     name: "check"
                   }), " BANNED"]
-                }), (0, St.jsxs)("span", {
-                  children: [null !== Xt.banned && (0, St.jsx)(Ct.d, {
-                    name: "with" === Xt.banned ? "check" : "xmark"
+                }), (0, aJ.jsxs)("span", {
+                  children: [null !== yJ.banned && (0, aJ.jsx)(FJ.e, {
+                    name: "with" === yJ.banned ? "check" : "xmark"
                   }), " BANNED"]
                 })]
               })
             })]
           })]
-        }), (!pj || null !== Cj) && (0, St.jsx)("div", {
+        }), (!SZ || null !== FZ) && (0, aJ.jsx)("div", {
           className: "ShaderPackBrowseScenes",
-          children: (0, St.jsx)(mt.e, {
-            selected: Gt,
-            onSelect: xt,
-            imageUrl: tt => null === Cj ? null : (0, Qt.s)(zt.clientSideServerUrls.s3Url, Cj, tt, "thumb")
+          children: (0, aJ.jsx)(GJ.c, {
+            selected: MJ,
+            onSelect: YJ,
+            imageUrl: JJ => null === FZ ? null : (0, xJ.l)(IJ.clientSideServerUrls.s3Url, FZ, JJ, "thumb")
           })
-        }), (0, St.jsx)(ct, {
-          results: kt,
-          loading: wt,
-          failed: tj,
+        }), (0, aJ.jsx)(QJ, {
+          results: fJ,
+          loading: UJ,
+          failed: oJ,
           onRetry: () => {
-            dj((tt => tt + 1))
+            cZ((JJ => JJ + 1))
           },
-          view: Xt,
-          previewView: Gt
-        }), "listing" === (null === kt || void 0 === kt ? void 0 : kt.kind) && (0, St.jsx)(Tt.e, {
+          view: yJ,
+          previewView: MJ
+        }), "listing" === (null === fJ || void 0 === fJ ? void 0 : fJ.kind) && (0, aJ.jsx)(CJ.d, {
           className: "ShaderPackBrowsePagination",
-          page: kt.page.pageNumber,
-          totalPages: kt.page.totalPages,
-          onSetPage: tt => {
-            gt((jt => {
-              (0, Vt.i)(jt, tt)
+          page: fJ.page.pageNumber,
+          totalPages: fJ.page.totalPages,
+          onSetPage: JJ => {
+            NJ((ZJ => {
+              (0, hJ.h)(ZJ, JJ)
             }))
           },
-          getPageHref: function(tt) {
-            const jt = new URLSearchParams(ut);
-            (0, Vt.i)(jt, tt);
-            const bt = jt.toString();
-            return bt ? `${Ot.pathname}?${bt}` : Ot.pathname
+          getPageHref: function(JJ) {
+            const ZJ = new URLSearchParams(lJ);
+            (0, hJ.h)(ZJ, JJ);
+            const cJ = ZJ.toString();
+            return cJ ? `${HJ.pathname}?${cJ}` : HJ.pathname
           }
         })]
       })
@@ -429,4 +429,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

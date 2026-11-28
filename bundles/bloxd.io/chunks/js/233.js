@@ -1,166 +1,166 @@
 export const id = 233;
 export const ids = [233];
 export const modules = {
-  35557: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      packDisplayName: () => nt,
-      packModelMessage: () => ot,
-      packModelSummary: () => it,
-      refusedPackModels: () => rt
+  35553: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      packDisplayName: () => tJ,
+      packModelMessage: () => gJ,
+      packModelSummary: () => qJ,
+      refusedPackModels: () => pJ
     });
-    var dt = bt(35564),
-      qt = bt(35573);
-    const Kt = "DRACO",
-      Wt = 0,
-      Dt = 1,
-      Qt = 0,
-      Ct = 1,
-      Jt = 32768;
+    var eJ = cJ(35555),
+      sJ = cJ(35561);
+    const nJ = "DRACO",
+      WJ = 0,
+      PJ = 1,
+      xJ = 0,
+      FJ = 1,
+      iJ = 32768;
 
-    function Vt(tt) {
-      const jt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
-      let bt = 0;
-      const dt = () => {
-          if (bt >= tt.byteLength) throw new RangeError("past the stream");
-          return tt[bt++]
+    function hJ(JJ) {
+      const ZJ = new DataView(JJ.buffer, JJ.byteOffset, JJ.byteLength);
+      let cJ = 0;
+      const eJ = () => {
+          if (cJ >= JJ.byteLength) throw new RangeError("past the stream");
+          return JJ[cJ++]
         },
-        qt = () => {
-          if (bt + 4 > tt.byteLength) throw new RangeError("past the stream");
-          const dt = jt.getUint32(bt, !0);
-          return bt += 4, dt
+        sJ = () => {
+          if (cJ + 4 > JJ.byteLength) throw new RangeError("past the stream");
+          const eJ = ZJ.getUint32(cJ, !0);
+          return cJ += 4, eJ
         },
-        Vt = () => {
-          let tt = 0;
-          for (let jt = 0; jt < 35; jt += 7) {
-            const bt = dt();
-            if (tt += (127 & bt) * 2 ** jt, 0 === (128 & bt)) return tt
+        hJ = () => {
+          let JJ = 0;
+          for (let ZJ = 0; ZJ < 35; ZJ += 7) {
+            const cJ = eJ();
+            if (JJ += (127 & cJ) * 2 ** ZJ, 0 === (128 & cJ)) return JJ
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let tt = 0; tt < Kt.length; tt++)
-          if (dt() !== Kt.charCodeAt(tt)) return null;
-        const jt = dt(),
-          pt = dt(),
-          It = dt(),
-          Tt = dt(),
-          nt = dt() | dt() << 8;
-        if (2 !== jt) return null;
-        0 !== (nt & Jt) && function(tt, jt, bt) {
-          const dt = () => {
-              jt(bt())
+        for (let JJ = 0; JJ < nJ.length; JJ++)
+          if (eJ() !== nJ.charCodeAt(JJ)) return null;
+        const ZJ = eJ(),
+          SJ = eJ(),
+          RJ = eJ(),
+          CJ = eJ(),
+          tJ = eJ() | eJ() << 8;
+        if (2 !== ZJ) return null;
+        0 !== (tJ & iJ) && function(JJ, ZJ, cJ) {
+          const eJ = () => {
+              ZJ(cJ())
             },
-            qt = () => {
-              let bt = 1,
-                qt = !0;
-              for (; bt > 0;) {
-                bt--, qt || dt(), qt = !1;
-                const Kt = tt();
-                for (let bt = 0; bt < Kt; bt++) dt(), jt(tt());
-                bt += tt()
+            sJ = () => {
+              let cJ = 1,
+                sJ = !0;
+              for (; cJ > 0;) {
+                cJ--, sJ || eJ(), sJ = !1;
+                const nJ = JJ();
+                for (let cJ = 0; cJ < nJ; cJ++) eJ(), ZJ(JJ());
+                cJ += JJ()
               }
             },
-            Kt = tt();
-          for (let Wt = 0; Wt < Kt; Wt++) tt(), qt();
-          qt()
-        }(Vt, (jt => {
-          if (bt + jt > tt.byteLength) throw new RangeError("past the stream");
-          bt += jt
-        }), dt);
-        const ot = pt < 2 ? qt : Vt;
-        if (It === Wt) return {
+            nJ = JJ();
+          for (let WJ = 0; WJ < nJ; WJ++) JJ(), sJ();
+          sJ()
+        }(hJ, (ZJ => {
+          if (cJ + ZJ > JJ.byteLength) throw new RangeError("past the stream");
+          cJ += ZJ
+        }), eJ);
+        const gJ = SJ < 2 ? sJ : hJ;
+        if (RJ === WJ) return {
           faces: 0,
-          vertices: qt(),
-          minor: pt
+          vertices: sJ(),
+          minor: SJ
         };
-        if (It !== Dt) return null;
-        if (Tt === Qt) {
+        if (RJ !== PJ) return null;
+        if (CJ === xJ) {
           return {
-            faces: ot(),
-            vertices: ot(),
-            minor: pt
+            faces: gJ(),
+            vertices: gJ(),
+            minor: SJ
           }
         }
-        if (Tt !== Ct) return null;
-        dt(), pt < 2 && Vt();
-        const rt = Vt();
+        if (CJ !== FJ) return null;
+        eJ(), SJ < 2 && hJ();
+        const pJ = hJ();
         return {
-          faces: Vt(),
-          vertices: rt,
-          minor: pt
+          faces: hJ(),
+          vertices: pJ,
+          minor: SJ
         }
       } catch {
         return null
       }
     }
 
-    function pt(tt, jt, bt) {
-      var dt, qt;
-      if (null === (dt = null === (qt = tt.extensionsUsed) || void 0 === qt ? void 0 : qt.includes("KHR_draco_mesh_compression")) || void 0 === dt || !dt) return null;
-      for (const nt of null !== (Kt = tt.meshes) && void 0 !== Kt ? Kt : []) {
-        var Kt;
-        for (const dt of nt.primitives) {
-          var Wt, Dt, Qt, Ct, Jt, pt;
-          const qt = null === (Wt = dt.extensions) || void 0 === Wt ? void 0 : Wt.KHR_draco_mesh_compression;
-          if ("object" !== typeof qt || null === qt) continue;
-          const Kt = null === (Dt = tt.bufferViews) || void 0 === Dt ? void 0 : Dt[qt.bufferView];
-          if (null === jt || void 0 === Kt) return It;
-          const nt = null !== (Qt = Kt.byteOffset) && void 0 !== Qt ? Qt : 0,
-            ot = Vt(jt.subarray(nt, nt + Kt.byteLength));
-          if (null === ot && !bt) continue;
-          const rt = null !== (Ct = tt.accessors) && void 0 !== Ct ? Ct : [],
-            it = null === (Jt = rt[dt.attributes.POSITION]) || void 0 === Jt ? void 0 : Jt.count,
-            Rt = void 0 === dt.indices ? 0 : null === (pt = rt[dt.indices]) || void 0 === pt ? void 0 : pt.count;
-          if (null === ot || void 0 === it || void 0 === Rt || 3 * ot.faces !== Rt || ot.vertices > it) return It;
-          if (bt && ot.minor < 2) return Tt
+    function SJ(JJ, ZJ, cJ) {
+      var eJ, sJ;
+      if (null === (eJ = null === (sJ = JJ.extensionsUsed) || void 0 === sJ ? void 0 : sJ.includes("KHR_draco_mesh_compression")) || void 0 === eJ || !eJ) return null;
+      for (const tJ of null !== (nJ = JJ.meshes) && void 0 !== nJ ? nJ : []) {
+        var nJ;
+        for (const eJ of tJ.primitives) {
+          var WJ, PJ, xJ, FJ, iJ, SJ;
+          const sJ = null === (WJ = eJ.extensions) || void 0 === WJ ? void 0 : WJ.KHR_draco_mesh_compression;
+          if ("object" !== typeof sJ || null === sJ) continue;
+          const nJ = null === (PJ = JJ.bufferViews) || void 0 === PJ ? void 0 : PJ[sJ.bufferView];
+          if (null === ZJ || void 0 === nJ) return RJ;
+          const tJ = null !== (xJ = nJ.byteOffset) && void 0 !== xJ ? xJ : 0,
+            gJ = hJ(ZJ.subarray(tJ, tJ + nJ.byteLength));
+          if (null === gJ && !cJ) continue;
+          const pJ = null !== (FJ = JJ.accessors) && void 0 !== FJ ? FJ : [],
+            qJ = null === (iJ = pJ[eJ.attributes.POSITION]) || void 0 === iJ ? void 0 : iJ.count,
+            jJ = void 0 === eJ.indices ? 0 : null === (SJ = pJ[eJ.indices]) || void 0 === SJ ? void 0 : SJ.count;
+          if (null === gJ || void 0 === qJ || void 0 === jJ || 3 * gJ.faces !== jJ || gJ.vertices > qJ) return RJ;
+          if (cJ && gJ.minor < 2) return CJ
         }
       }
       return null
     }
-    const It = "has a Draco stream whose counts don't match its accessors",
-      Tt = "has a Draco stream too old to decode: export it again";
+    const RJ = "has a Draco stream whose counts don't match its accessors",
+      CJ = "has a Draco stream too old to decode: export it again";
 
-    function nt(tt) {
-      var jt;
-      return null !== (jt = tt.name) && void 0 !== jt ? jt : tt.fromFolderName || tt.id
+    function tJ(JJ) {
+      var ZJ;
+      return null !== (ZJ = JJ.name) && void 0 !== ZJ ? ZJ : JJ.fromFolderName || JJ.id
     }
 
-    function ot(tt, jt, bt) {
-      return `Texture pack "${tt}": model "${jt}" was not loaded because it ${bt}. The default model is used instead.`
+    function gJ(JJ, ZJ, cJ) {
+      return `Texture pack "${JJ}": model "${ZJ}" was not loaded because it ${cJ}. The default model is used instead.`
     }
 
-    function rt(tt, jt, bt) {
+    function pJ(JJ, ZJ, cJ) {
       let {
-        strictDraco: Kt = !1
+        strictDraco: nJ = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Wt = {};
-      for (const [Dt, Qt] of Object.entries(jt)) {
-        let jt;
-        if (Qt.startsWith("data:")) try {
-          const tt = new Uint8Array((0, qt.t)(Qt));
-          if (jt = (0, dt.e)(tt), null === jt) {
+      const WJ = {};
+      for (const [PJ, xJ] of Object.entries(ZJ)) {
+        let ZJ;
+        if (xJ.startsWith("data:")) try {
+          const JJ = new Uint8Array((0, sJ.y)(xJ));
+          if (ZJ = (0, eJ.c)(JJ), null === ZJ) {
             const {
-              json: bt,
-              bin: dt
-            } = (0, qt.A)(tt);
-            jt = pt(bt, dt, Kt)
+              json: cJ,
+              bin: eJ
+            } = (0, sJ.G)(JJ);
+            ZJ = SJ(cJ, eJ, nJ)
           }
         } catch {
-          jt = "is not a binary glTF 2.0 file"
-        } else jt = "loads data from outside the file";
-        jt && (Wt[Dt] = jt, bt && console.warn(ot(tt, Dt, jt)))
+          ZJ = "is not a binary glTF 2.0 file"
+        } else ZJ = "loads data from outside the file";
+        ZJ && (WJ[PJ] = ZJ, cJ && console.warn(gJ(JJ, PJ, ZJ)))
       }
-      return Wt
+      return WJ
     }
 
-    function it(tt, jt) {
-      const bt = Object.keys(jt);
-      if (0 === bt.length) return null;
-      if (1 === bt.length) return ot(tt, bt[0], jt[bt[0]]);
-      const dt = bt.map((tt => `"${tt}" ${jt[tt]}`)).join("; ");
-      return `Texture pack "${tt}": ${bt.length} models were not loaded (${dt}). The default models are used instead.`
+    function qJ(JJ, ZJ) {
+      const cJ = Object.keys(ZJ);
+      if (0 === cJ.length) return null;
+      if (1 === cJ.length) return gJ(JJ, cJ[0], ZJ[cJ[0]]);
+      const eJ = cJ.map((JJ => `"${JJ}" ${ZJ[JJ]}`)).join("; ");
+      return `Texture pack "${JJ}": ${cJ.length} models were not loaded (${eJ}). The default models are used instead.`
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

@@ -1,30 +1,30 @@
 export const id = 57;
 export const ids = [57];
 export const modules = {
-  5475: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Jt
+  5551: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => iJ
     });
-    var dt = bt(16),
-      qt = bt(19),
-      Kt = bt(1328),
-      Wt = bt(3942);
-    const Dt = 3e4,
-      Qt = 1e3;
+    var eJ = cJ(16),
+      sJ = cJ(18),
+      nJ = cJ(1325),
+      WJ = cJ(4010);
+    const PJ = 3e4,
+      xJ = 1e3;
 
-    function Ct() {
-      return "visible" === document.visibilityState && "inGame" === dt.e.get("gameState") && (0, Kt.z)()
+    function FJ() {
+      return "visible" === document.visibilityState && "inGame" === eJ.d.get("gameState") && (0, nJ.w)()
     }
 
-    function Jt(tt, jt) {
-      (0, Wt.t)() || function(tt, jt, bt) {
-        let dt = 0;
-        const qt = setInterval((() => {
-          jt() && (dt += Qt, dt >= tt && (clearInterval(qt), bt()))
-        }), Qt)
-      }(Dt, Ct, (() => {
-        jt().then((() => {
-          tt(`saved for the player after ${Dt/1e3} s of play`), (0, Wt.B)(), qt.k.kC("chat", {
+    function iJ(JJ, ZJ) {
+      (0, WJ.t)() || function(JJ, ZJ, cJ) {
+        let eJ = 0;
+        const sJ = setInterval((() => {
+          ZJ() && (eJ += xJ, eJ >= JJ && (clearInterval(sJ), cJ()))
+        }), xJ)
+      }(PJ, FJ, (() => {
+        ZJ().then((() => {
+          JJ(`saved for the player after ${PJ/1e3} s of play`), (0, WJ.E)(), sJ.j.ph("chat", {
             content: [{
               str: "Saved a debug file to your downloads: please send it to us with a screenshot of the game.",
               style: {
@@ -36,61 +36,61 @@ export const modules = {
       }))
     }
   },
-  5472: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      installRenderDebug: () => Vb,
-      renderDebugPlayable: () => Ib,
-      startRenderDebug: () => pb,
-      waitForDraw: () => Tb
+  5548: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      installRenderDebug: () => hc,
+      renderDebugPlayable: () => Rc,
+      startRenderDebug: () => Sc,
+      waitForDraw: () => Cc
     });
-    var dt = bt(1955),
-      qt = bt(5475),
-      Kt = bt(3942);
-    const Wt = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
+    var eJ = cJ(1962),
+      sJ = cJ(5551),
+      nJ = cJ(4010);
+    const WJ = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
 
-    function Dt(tt) {
-      return 7 & tt
+    function PJ(JJ) {
+      return 7 & JJ
     }
 
-    function Qt(tt) {
-      return tt >>> 11 & 1
+    function xJ(JJ) {
+      return JJ >>> 11 & 1
     }
 
-    function Ct(tt) {
-      return [1 + (tt >>> 18 & 63), 1 + (tt >>> 24 & 63)]
+    function FJ(JJ) {
+      return [1 + (JJ >>> 18 & 63), 1 + (JJ >>> 24 & 63)]
     }
 
-    function Jt(tt, jt) {
-      const [bt, , dt] = tt, qt = Dt(dt), Kt = function(tt, jt, bt) {
-        return jt + (1 === (22 >>> tt & 1) ? 4 - bt : bt) & 3
-      }(qt, Qt(dt), jt), Wt = qt >>> 1, [Jt, Vt] = Ct(bt), pt = 1 === Kt || 2 === Kt ? Jt : 0, It = Kt >= 2 ? Vt : 0, Tt = [63 & bt, bt >>> 6 & 63, bt >>> 12 & 63];
-      return Tt[2 === Wt ? 0 : 2] += pt, Tt[1 === Wt ? 0 : 1] += It, Tt
+    function iJ(JJ, ZJ) {
+      const [cJ, , eJ] = JJ, sJ = PJ(eJ), nJ = function(JJ, ZJ, cJ) {
+        return ZJ + (1 === (22 >>> JJ & 1) ? 4 - cJ : cJ) & 3
+      }(sJ, xJ(eJ), ZJ), WJ = sJ >>> 1, [iJ, hJ] = FJ(cJ), SJ = 1 === nJ || 2 === nJ ? iJ : 0, RJ = nJ >= 2 ? hJ : 0, CJ = [63 & cJ, cJ >>> 6 & 63, cJ >>> 12 & 63];
+      return CJ[2 === WJ ? 0 : 2] += SJ, CJ[1 === WJ ? 0 : 1] += RJ, CJ
     }
 
-    function Vt(tt) {
-      const jt = Math.max(...Ct(tt[0]));
-      return 1 === jt ? "1" : jt <= 4 ? "2-4" : jt <= 16 ? "5-16" : "17-64"
+    function hJ(JJ) {
+      const ZJ = Math.max(...FJ(JJ[0]));
+      return 1 === ZJ ? "1" : ZJ <= 4 ? "2-4" : ZJ <= 16 ? "5-16" : "17-64"
     }
-    const pt = 16;
+    const SJ = 16;
 
-    function It(tt) {
-      let jt = 2166136261;
-      for (let bt = 0; bt < tt.length; bt++) jt = Math.imul(jt ^ tt[bt], 16777619);
-      return jt >>> 0
+    function RJ(JJ) {
+      let ZJ = 2166136261;
+      for (let cJ = 0; cJ < JJ.length; cJ++) ZJ = Math.imul(ZJ ^ JJ[cJ], 16777619);
+      return ZJ >>> 0
     }
 
-    function Tt(tt, jt) {
-      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
-      const dt = Math.max(0, jt - bt),
-        qt = Math.min(tt.length, jt + bt),
-        Kt = [];
-      for (let Wt = dt; Wt < qt; Wt++) {
-        const bt = tt[Wt].toString(16).padStart(2, "0");
-        Kt.push(Wt === jt ? `[${bt}]` : bt)
+    function CJ(JJ, ZJ) {
+      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
+      const eJ = Math.max(0, ZJ - cJ),
+        sJ = Math.min(JJ.length, ZJ + cJ),
+        nJ = [];
+      for (let WJ = eJ; WJ < sJ; WJ++) {
+        const cJ = JJ[WJ].toString(16).padStart(2, "0");
+        nJ.push(WJ === ZJ ? `[${cJ}]` : cJ)
       }
-      return Kt.join(" ")
+      return nJ.join(" ")
     }
-    const nt = {
+    const tJ = {
         NO_ERROR: 0,
         POINTS: 0,
         ARRAY_BUFFER: 34962,
@@ -168,438 +168,438 @@ export const modules = {
         FLOAT_MAT3: 35675,
         FLOAT_MAT4: 35676
       },
-      ot = "_vs2fs_location0";
-    const rt = 0,
-      it = 4,
-      Rt = 6,
-      zt = [0, 1, 2, 0, 2, 3],
-      lt = 2048,
-      Bt = 4,
-      Yt = 256,
-      Nt = 64,
-      vt = 268435456,
-      Ot = 65536,
-      St = /^#version [^\n]*\/\/ program (\S+)$/m;
+      gJ = "_vs2fs_location0";
+    const pJ = 0,
+      qJ = 4,
+      jJ = 6,
+      IJ = [0, 1, 2, 0, 2, 3],
+      wJ = 2048,
+      LJ = 4,
+      AJ = 256,
+      bJ = 64,
+      EJ = 268435456,
+      HJ = 65536,
+      aJ = /^#version [^\n]*\/\/ program (\S+)$/m;
 
-    function Mt(tt) {
-      return null === tt.name ? `#${tt.id}` : `#${tt.id} ${tt.name}`
+    function vJ(JJ) {
+      return null === JJ.name ? `#${JJ.id}` : `#${JJ.id} ${JJ.name}`
     }
-    const Ht = [],
-      ct = new WeakMap,
-      st = new WeakMap,
-      mt = {
+    const zJ = [],
+      QJ = new WeakMap,
+      VJ = new WeakMap,
+      GJ = {
         context: null,
         inProbe: !1,
         pendingCheck: null,
         shadowBytes: 0,
         uncopied: 0
       };
-    let et = 1;
-    const Ut = new WeakMap;
+    let kJ = 1;
+    const dJ = new WeakMap;
 
-    function Gt(tt) {
-      if (null === tt) return 0;
-      let jt = Ut.get(tt);
-      return void 0 === jt && (jt = et++, Ut.set(tt, jt)), jt
+    function MJ(JJ) {
+      if (null === JJ) return 0;
+      let ZJ = dJ.get(JJ);
+      return void 0 === ZJ && (ZJ = kJ++, dJ.set(JJ, ZJ)), ZJ
     }
-    class xt {
-      constructor(tt, jt) {
-        this.print = tt, this.now = jt, this.shown = 0, this.ED = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.tJ = [], this.dropped = 0
+    class YJ {
+      constructor(JJ, ZJ) {
+        this.print = JJ, this.now = ZJ, this.shown = 0, this.xx = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.Ih = [], this.dropped = 0
       }
-      line(tt) {
-        const jt = this.now();
-        if (jt - this.second >= 1e3 && (this.second = jt, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.ED++, void this.store(tt);
-        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${tt} (the last line here: the rest go to bloxdDebug.save())` : tt)
+      line(JJ) {
+        const ZJ = this.now();
+        if (ZJ - this.second >= 1e3 && (this.second = ZJ, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.xx++, void this.store(JJ);
+        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${JJ} (the last line here: the rest go to bloxdDebug.save())` : JJ)
       }
-      keep(tt) {
-        this.sections++, this.store(tt)
+      keep(JJ) {
+        this.sections++, this.store(JJ)
       }
-      store(tt) {
-        this.tJ.push(`${new Date(Date.now()).toISOString()} ${tt}`), this.tJ.length > 2e4 && (this.tJ.shift(), this.dropped++)
+      store(JJ) {
+        this.Ih.push(`${new Date(Date.now()).toISOString()} ${JJ}`), this.Ih.length > 2e4 && (this.Ih.shift(), this.dropped++)
       }
       dump() {
-        return [`${this.shown} lines logged (above); kept here: ${this.ED} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.tJ].join("\n")
+        return [`${this.shown} lines logged (above); kept here: ${this.xx} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.Ih].join("\n")
       }
     }
-    let ht = null;
+    let uJ = null;
 
-    function Zt() {
-      if (null === ht) {
-        const tt = new xt((tt => {
-          (0, Kt.k)("render", tt)
+    function OJ() {
+      if (null === uJ) {
+        const JJ = new YJ((JJ => {
+          (0, nJ.l)("render", JJ)
         }), (() => performance.now()));
-        (0, Kt.i)("render", (() => tt.dump())), ht = tt
+        (0, nJ.h)("render", (() => JJ.dump())), uJ = JJ
       }
-      return ht
+      return uJ
     }
 
-    function Pt(tt) {
-      Zt().line(tt)
+    function KJ(JJ) {
+      OJ().line(JJ)
     }
 
-    function ut(tt) {
-      Zt().keep(tt)
+    function lJ(JJ) {
+      OJ().keep(JJ)
     }
 
-    function gt(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
-      return tt.length <= jt ? tt : `${tt.slice(0,jt)}... (${tt.length-jt} more characters)`
+    function NJ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
+      return JJ.length <= ZJ ? JJ : `${JJ.slice(0,ZJ)}... (${JJ.length-ZJ} more characters)`
     }
 
-    function Xt(tt, jt, bt, dt, qt, Kt) {
-      const Wt = mt.pendingCheck;
-      if (null === Wt) return;
-      const Dt = "undefined" !== typeof WebGL2RenderingContext && tt instanceof WebGL2RenderingContext,
-        Qt = {
-          gl: tt,
-          program: bt,
-          call: dt,
-          Dn: qt,
-          instances: Kt,
+    function yJ(JJ, ZJ, cJ, eJ, sJ, nJ) {
+      const WJ = GJ.pendingCheck;
+      if (null === WJ) return;
+      const PJ = "undefined" !== typeof WebGL2RenderingContext && JJ instanceof WebGL2RenderingContext,
+        xJ = {
+          gl: JJ,
+          program: cJ,
+          call: eJ,
+          Mg: sJ,
+          instances: nJ,
           attributes: [],
           group: -1,
           chunk: "",
           pages: []
         };
-      if (Wt.draws.push(Qt), Dt) try {
-        const dt = function(tt) {
-          const jt = [],
-            bt = new Map,
-            dt = Math.min(16, tt.getParameter(nt.MAX_VERTEX_ATTRIBS));
-          for (let qt = 0; qt < dt; qt++) {
-            if (!tt.getVertexAttrib(qt, nt.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
-            const dt = tt.getVertexAttrib(qt, nt.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
-              Kt = tt.getVertexAttribOffset(qt, nt.VERTEX_ATTRIB_ARRAY_POINTER),
-              Wt = tt.getVertexAttrib(qt, nt.VERTEX_ATTRIB_ARRAY_STRIDE),
-              Dt = tt.getVertexAttrib(qt, nt.VERTEX_ATTRIB_ARRAY_SIZE),
-              Qt = tt.getVertexAttrib(qt, nt.VERTEX_ATTRIB_ARRAY_TYPE),
-              Ct = "VERTEX_ATTRIB_ARRAY_INTEGER" in tt && tt.getVertexAttrib(qt, nt.VERTEX_ATTRIB_ARRAY_INTEGER),
-              Jt = "VERTEX_ATTRIB_ARRAY_DIVISOR" in tt ? tt.getVertexAttrib(qt, nt.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
-            bt.set(qt, {
-              buffer: dt,
-              offset: Kt,
-              stride: Wt
-            }), jt.push(`@${qt} buf#${Gt(dt)} +${Kt} stride ${Wt} ${Dt}x0x${Qt.toString(16)}${Ct?" int":""} div ${Jt}`)
+      if (WJ.draws.push(xJ), PJ) try {
+        const eJ = function(JJ) {
+          const ZJ = [],
+            cJ = new Map,
+            eJ = Math.min(16, JJ.getParameter(tJ.MAX_VERTEX_ATTRIBS));
+          for (let sJ = 0; sJ < eJ; sJ++) {
+            if (!JJ.getVertexAttrib(sJ, tJ.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
+            const eJ = JJ.getVertexAttrib(sJ, tJ.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
+              nJ = JJ.getVertexAttribOffset(sJ, tJ.VERTEX_ATTRIB_ARRAY_POINTER),
+              WJ = JJ.getVertexAttrib(sJ, tJ.VERTEX_ATTRIB_ARRAY_STRIDE),
+              PJ = JJ.getVertexAttrib(sJ, tJ.VERTEX_ATTRIB_ARRAY_SIZE),
+              xJ = JJ.getVertexAttrib(sJ, tJ.VERTEX_ATTRIB_ARRAY_TYPE),
+              FJ = "VERTEX_ATTRIB_ARRAY_INTEGER" in JJ && JJ.getVertexAttrib(sJ, tJ.VERTEX_ATTRIB_ARRAY_INTEGER),
+              iJ = "VERTEX_ATTRIB_ARRAY_DIVISOR" in JJ ? JJ.getVertexAttrib(sJ, tJ.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
+            cJ.set(sJ, {
+              buffer: eJ,
+              offset: nJ,
+              stride: WJ
+            }), ZJ.push(`@${sJ} buf#${MJ(eJ)} +${nJ} stride ${WJ} ${PJ}x0x${xJ.toString(16)}${FJ?" int":""} div ${iJ}`)
           }
           return {
-            lines: jt,
-            byLocation: bt
+            lines: ZJ,
+            byLocation: cJ
           }
-        }(tt);
-        if (Qt.attributes = dt.lines, "inst" === bt.terrain) {
+        }(JJ);
+        if (xJ.attributes = eJ.lines, "inst" === cJ.terrain) {
           const {
-            group: qt,
-            chunk: Dt
-          } = function(tt, jt, bt) {
-            const dt = jt.get(Rt),
-              qt = tt.getVertexAttrib(Rt, nt.CURRENT_VERTEX_ATTRIB),
-              Kt = dt ? `+${dt.offset}` : qt ? Array.from(qt).slice(0, 3).join(",") : "?";
-            let Wt = bt.groups.get(Kt);
-            return void 0 === Wt && (Wt = bt.groups.size, bt.groups.set(Kt, Wt)), {
-              group: Wt,
-              chunk: Kt
+            group: sJ,
+            chunk: PJ
+          } = function(JJ, ZJ, cJ) {
+            const eJ = ZJ.get(jJ),
+              sJ = JJ.getVertexAttrib(jJ, tJ.CURRENT_VERTEX_ATTRIB),
+              nJ = eJ ? `+${eJ.offset}` : sJ ? Array.from(sJ).slice(0, 3).join(",") : "?";
+            let WJ = cJ.groups.get(nJ);
+            return void 0 === WJ && (WJ = cJ.groups.size, cJ.groups.set(nJ, WJ)), {
+              group: WJ,
+              chunk: nJ
             }
-          }(tt, dt.byLocation, Wt);
-          Qt.group = qt, Qt.chunk = Dt;
-          for (const tt of [rt, it]) {
-            var Ct;
-            const jt = null === (Ct = dt.byLocation.get(tt)) || void 0 === Ct ? void 0 : Ct.buffer;
-            jt && Qt.pages.push({
+          }(JJ, eJ.byLocation, WJ);
+          xJ.group = sJ, xJ.chunk = PJ;
+          for (const JJ of [pJ, qJ]) {
+            var FJ;
+            const ZJ = null === (FJ = eJ.byLocation.get(JJ)) || void 0 === FJ ? void 0 : FJ.buffer;
+            ZJ && xJ.pages.push({
               kind: "buf",
-              buffer: jt
+              buffer: ZJ
             })
-          }! function(tt, jt, bt, dt, qt, Kt, Wt) {
-            const Dt = dt.get(rt),
-              Qt = Wt.parts.get(Kt);
-            if (void 0 === Qt && Wt.parts.size >= Bt) return;
-            const Ct = Math.min(qt, Nt, Yt - (null !== Qt && void 0 !== Qt ? Qt : 0));
-            if (null === Dt || void 0 === Dt || !Dt.buffer || Ct <= 0) return;
-            const Jt = Et(tt, jt, bt);
-            if (!Jt) return;
-            const Vt = Dt.stride || 12,
-              pt = ft(tt, Dt.buffer, Dt.offset, (Ct - 1) * Vt + 12),
-              It = new DataView(pt.buffer),
-              Tt = function(tt, jt) {
-                const bt = function(tt) {
-                    const jt = tj.get(tt);
-                    if (void 0 !== jt && (null === jt || tt.isProgram(jt))) return jt;
-                    mt.inProbe = !0;
-                    let bt = null;
+          }! function(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
+            const PJ = eJ.get(pJ),
+              xJ = WJ.parts.get(nJ);
+            if (void 0 === xJ && WJ.parts.size >= LJ) return;
+            const FJ = Math.min(sJ, bJ, AJ - (null !== xJ && void 0 !== xJ ? xJ : 0));
+            if (null === PJ || void 0 === PJ || !PJ.buffer || FJ <= 0) return;
+            const iJ = DJ(JJ, ZJ, cJ);
+            if (!iJ) return;
+            const hJ = PJ.stride || 12,
+              SJ = XJ(JJ, PJ.buffer, PJ.offset, (FJ - 1) * hJ + 12),
+              RJ = new DataView(SJ.buffer),
+              CJ = function(JJ, ZJ) {
+                const cJ = function(JJ) {
+                    const ZJ = oJ.get(JJ);
+                    if (void 0 !== ZJ && (null === ZJ || JJ.isProgram(ZJ))) return ZJ;
+                    GJ.inProbe = !0;
+                    let cJ = null;
                     try {
-                      bt = Ft(tt, wt, At, "fed", "the record feed")
+                      cJ = BJ(JJ, UJ, TJ, "fed", "the record feed")
                     } finally {
-                      mt.inProbe = !1
+                      GJ.inProbe = !1
                     }
-                    return tj.set(tt, bt), bt
-                  }(tt),
-                  dt = bt ? kt(tt, bt, jt, (() => {
-                    tt.drawArraysInstanced(nt.POINTS, 0, 1, jt)
+                    return oJ.set(JJ, cJ), cJ
+                  }(JJ),
+                  eJ = cJ ? fJ(JJ, cJ, ZJ, (() => {
+                    JJ.drawArraysInstanced(tJ.POINTS, 0, 1, ZJ)
                   }), "decode probe input (the record feed)") : null;
-                return dt ? new Uint32Array(dt.buffer) : null
-              }(tt, Ct);
-            Tt || Wt.fed.failed++;
-            const ot = kt(tt, Jt, 4 * Ct, (() => {
-              tt.drawArraysInstanced(nt.POINTS, 0, 4, Ct)
+                return eJ ? new Uint32Array(eJ.buffer) : null
+              }(JJ, FJ);
+            CJ || WJ.fed.failed++;
+            const gJ = fJ(JJ, iJ, 4 * FJ, (() => {
+              JJ.drawArraysInstanced(tJ.POINTS, 0, 4, FJ)
             }));
-            if (!ot) return;
-            Wt.parts.set(Kt, (null !== Qt && void 0 !== Qt ? Qt : 0) + Ct);
-            for (let nt = 0; nt < Ct; nt++) {
-              const tt = nt * Vt,
-                jt = [It.getUint32(tt, !0), It.getUint32(tt + 4, !0), It.getUint32(tt + 8, !0)],
-                bt = Tt ? [Tt[3 * nt], Tt[3 * nt + 1], Tt[3 * nt + 2]] : jt;
-              Tt && (Wt.fed.records++, bt.some(((tt, bt) => tt !== jt[bt])) && (Wt.fed.differing++, Wt.fed.first.length < 8 && Wt.fed.first.push(`part ${Kt} instance ${nt}: fed ${bt.map(Kj).join(" ")} buffer ${jt.map(Kj).join(" ")}`)));
-              for (let dt = 0; dt < 4; dt++) {
-                const tt = 3 * (4 * nt + dt);
-                Wt.vertices.push({
-                  record: bt,
-                  slot: dt,
-                  group: Kt,
-                  gpu: [ot[tt], ot[tt + 1], ot[tt + 2]]
+            if (!gJ) return;
+            WJ.parts.set(nJ, (null !== xJ && void 0 !== xJ ? xJ : 0) + FJ);
+            for (let tJ = 0; tJ < FJ; tJ++) {
+              const JJ = tJ * hJ,
+                ZJ = [RJ.getUint32(JJ, !0), RJ.getUint32(JJ + 4, !0), RJ.getUint32(JJ + 8, !0)],
+                cJ = CJ ? [CJ[3 * tJ], CJ[3 * tJ + 1], CJ[3 * tJ + 2]] : ZJ;
+              CJ && (WJ.fed.records++, cJ.some(((JJ, cJ) => JJ !== ZJ[cJ])) && (WJ.fed.differing++, WJ.fed.first.length < 8 && WJ.fed.first.push(`part ${nJ} instance ${tJ}: fed ${cJ.map(sZ).join(" ")} buffer ${ZJ.map(sZ).join(" ")}`)));
+              for (let eJ = 0; eJ < 4; eJ++) {
+                const JJ = 3 * (4 * tJ + eJ);
+                WJ.vertices.push({
+                  record: cJ,
+                  slot: eJ,
+                  group: nJ,
+                  gpu: [gJ[JJ], gJ[JJ + 1], gJ[JJ + 2]]
                 })
               }
             }
-          }(tt, jt, bt, dt.byLocation, Kt, qt, Wt)
+          }(JJ, ZJ, cJ, eJ.byLocation, nJ, sJ, WJ)
         } else {
-          const dt = jj(tt, jt, 16),
-            Kt = jj(tt, jt, 8);
-          for (const tt of [dt, Kt]) tt && Qt.pages.push({
+          const eJ = JZ(JJ, ZJ, 16),
+            nJ = JZ(JJ, ZJ, 8);
+          for (const JJ of [eJ, nJ]) JJ && xJ.pages.push({
             kind: "tex",
-            texture: tt
+            texture: JJ
           });
-          dt && function(tt, jt, bt, dt, qt, Kt) {
-            if (Kt.parts.size >= Bt) return;
-            const Wt = Et(tt, jt, bt);
-            if (!Wt) return;
-            let Dt = 6 * Yt;
-            const Qt = [];
-            for (const [It, Tt] of qt) {
-              const tt = Math.min(Tt, Dt, Math.max(6, 6 * Math.floor(Yt / qt.length)));
-              tt > 0 && (Qt.push([It, tt]), Dt -= tt)
+          eJ && function(JJ, ZJ, cJ, eJ, sJ, nJ) {
+            if (nJ.parts.size >= LJ) return;
+            const WJ = DJ(JJ, ZJ, cJ);
+            if (!WJ) return;
+            let PJ = 6 * AJ;
+            const xJ = [];
+            for (const [RJ, CJ] of sJ) {
+              const JJ = Math.min(CJ, PJ, Math.max(6, 6 * Math.floor(AJ / sJ.length)));
+              JJ > 0 && (xJ.push([RJ, JJ]), PJ -= JJ)
             }
-            const Ct = Qt.reduce(((tt, jt) => {
-                let [, bt] = jt;
-                return tt + bt
+            const FJ = xJ.reduce(((JJ, ZJ) => {
+                let [, cJ] = ZJ;
+                return JJ + cJ
               }), 0),
-              Jt = kt(tt, Wt, Ct, (() => {
-                for (const [jt, bt] of Qt) tt.drawArrays(nt.POINTS, jt, bt)
+              iJ = fJ(JJ, WJ, FJ, (() => {
+                for (const [ZJ, cJ] of xJ) JJ.drawArrays(tJ.POINTS, ZJ, cJ)
               }));
-            if (!Jt) return;
-            let Vt = 0;
-            for (const [It, Tt] of Qt) {
-              const jt = Math.floor(It / 6),
-                bt = Math.floor((It + Tt - 1) / 6) - jt + 1,
-                qt = bj(tt, dt, lt, jt, bt);
-              for (let tt = It; tt < It + Tt; tt++, Vt++) {
-                var pt;
-                const bt = 4 * (Math.floor(tt / 6) - jt),
-                  dt = [qt[bt], qt[bt + 1], qt[bt + 2]];
-                Kt.parts.set(qt[bt + 3], (null !== (pt = Kt.parts.get(qt[bt + 3])) && void 0 !== pt ? pt : 0) + (tt % 6 === 0 ? 1 : 0)), Kt.vertices.push({
-                  record: dt,
-                  slot: zt[tt % 6],
-                  group: qt[bt + 3],
-                  gpu: [Jt[3 * Vt], Jt[3 * Vt + 1], Jt[3 * Vt + 2]]
+            if (!iJ) return;
+            let hJ = 0;
+            for (const [RJ, CJ] of xJ) {
+              const ZJ = Math.floor(RJ / 6),
+                cJ = Math.floor((RJ + CJ - 1) / 6) - ZJ + 1,
+                sJ = ZZ(JJ, eJ, wJ, ZJ, cJ);
+              for (let JJ = RJ; JJ < RJ + CJ; JJ++, hJ++) {
+                var SJ;
+                const cJ = 4 * (Math.floor(JJ / 6) - ZJ),
+                  eJ = [sJ[cJ], sJ[cJ + 1], sJ[cJ + 2]];
+                nJ.parts.set(sJ[cJ + 3], (null !== (SJ = nJ.parts.get(sJ[cJ + 3])) && void 0 !== SJ ? SJ : 0) + (JJ % 6 === 0 ? 1 : 0)), nJ.vertices.push({
+                  record: eJ,
+                  slot: IJ[JJ % 6],
+                  group: sJ[cJ + 3],
+                  gpu: [iJ[3 * hJ], iJ[3 * hJ + 1], iJ[3 * hJ + 2]]
                 })
               }
             }
-          }(tt, jt, bt, dt, qt, Wt)
+          }(JJ, ZJ, cJ, eJ, sJ, WJ)
         }
-      } catch (Jt) {
-        Pt(`decode probe failed on program ${Mt(bt)}: ${String(Jt)}`)
+      } catch (iJ) {
+        KJ(`decode probe failed on program ${vJ(cJ)}: ${String(iJ)}`)
       }
     }
 
-    function Et(tt, jt, bt) {
-      if (void 0 !== bt.probe) return bt.probe && yt(tt, jt, bt.probe), bt.probe;
-      bt.probe = null, mt.inProbe = !0;
+    function DJ(JJ, ZJ, cJ) {
+      if (void 0 !== cJ.probe) return cJ.probe && rJ(JJ, ZJ, cJ.probe), cJ.probe;
+      cJ.probe = null, GJ.inProbe = !0;
       try {
-        bt.probe = function(tt, jt) {
-          return Ft(tt, (bt = jt.vertex, bt.replace(`\nvec3 ${ot} = vec3(0);\n`, `\nout vec3 ${ot};\n`)), jt.fragment, ot, `program ${Mt(jt)}'s twin`);
-          var bt
-        }(tt, bt)
+        cJ.probe = function(JJ, ZJ) {
+          return BJ(JJ, (cJ = ZJ.vertex, cJ.replace(`\nvec3 ${gJ} = vec3(0);\n`, `\nout vec3 ${gJ};\n`)), ZJ.fragment, gJ, `program ${vJ(ZJ)}'s twin`);
+          var cJ
+        }(JJ, cJ)
       } finally {
-        mt.inProbe = !1
+        GJ.inProbe = !1
       }
-      return bt.probe && yt(tt, jt, bt.probe), bt.probe
+      return cJ.probe && rJ(JJ, ZJ, cJ.probe), cJ.probe
     }
 
-    function Ft(tt, jt, bt, dt, qt) {
-      const Kt = [tt.createShader(nt.VERTEX_SHADER), tt.createShader(nt.FRAGMENT_SHADER)],
-        Wt = tt.createProgram();
-      if (!Wt || !Kt[0] || !Kt[1]) return null;
-      tt.shaderSource(Kt[0], jt), tt.shaderSource(Kt[1], bt);
-      for (const Qt of Kt) tt.compileShader(Qt), tt.attachShader(Wt, Qt);
-      tt.transformFeedbackVaryings(Wt, [dt], nt.INTERLEAVED_ATTRIBS), tt.linkProgram(Wt);
-      for (const Qt of Kt) tt.deleteShader(Qt);
-      var Dt;
-      return tt.getProgramParameter(Wt, nt.LINK_STATUS) ? Wt : (Pt(`decode probe: ${qt} failed to link: ${gt(null!==(Dt=tt.getProgramInfoLog(Wt))&&void 0!==Dt?Dt:"",300)}`), tt.deleteProgram(Wt), null)
+    function BJ(JJ, ZJ, cJ, eJ, sJ) {
+      const nJ = [JJ.createShader(tJ.VERTEX_SHADER), JJ.createShader(tJ.FRAGMENT_SHADER)],
+        WJ = JJ.createProgram();
+      if (!WJ || !nJ[0] || !nJ[1]) return null;
+      JJ.shaderSource(nJ[0], ZJ), JJ.shaderSource(nJ[1], cJ);
+      for (const xJ of nJ) JJ.compileShader(xJ), JJ.attachShader(WJ, xJ);
+      JJ.transformFeedbackVaryings(WJ, [eJ], tJ.INTERLEAVED_ATTRIBS), JJ.linkProgram(WJ);
+      for (const xJ of nJ) JJ.deleteShader(xJ);
+      var PJ;
+      return JJ.getProgramParameter(WJ, tJ.LINK_STATUS) ? WJ : (KJ(`decode probe: ${sJ} failed to link: ${NJ(null!==(PJ=JJ.getProgramInfoLog(WJ))&&void 0!==PJ?PJ:"",300)}`), JJ.deleteProgram(WJ), null)
     }
 
-    function yt(tt, jt, bt) {
-      const dt = tt.getProgramParameter(jt, nt.ACTIVE_UNIFORM_BLOCKS);
-      for (let Dt = 0; Dt < dt; Dt++) {
-        const dt = tt.getActiveUniformBlockName(jt, Dt),
-          qt = null === dt ? nt.INVALID_INDEX : tt.getUniformBlockIndex(bt, dt);
-        qt !== nt.INVALID_INDEX && tt.uniformBlockBinding(bt, qt, tt.getActiveUniformBlockParameter(jt, Dt, nt.UNIFORM_BLOCK_BINDING))
+    function rJ(JJ, ZJ, cJ) {
+      const eJ = JJ.getProgramParameter(ZJ, tJ.ACTIVE_UNIFORM_BLOCKS);
+      for (let PJ = 0; PJ < eJ; PJ++) {
+        const eJ = JJ.getActiveUniformBlockName(ZJ, PJ),
+          sJ = null === eJ ? tJ.INVALID_INDEX : JJ.getUniformBlockIndex(cJ, eJ);
+        sJ !== tJ.INVALID_INDEX && JJ.uniformBlockBinding(cJ, sJ, JJ.getActiveUniformBlockParameter(ZJ, PJ, tJ.UNIFORM_BLOCK_BINDING))
       }
-      const qt = tt.getParameter(nt.CURRENT_PROGRAM);
-      tt.useProgram(bt);
-      const Kt = tt.getProgramParameter(jt, nt.ACTIVE_UNIFORMS),
-        Wt = tt.getActiveUniforms(jt, [...Array(Kt).keys()], nt.UNIFORM_BLOCK_INDEX);
-      for (let Dt = 0; Dt < Kt; Dt++) {
-        const dt = tt.getActiveUniform(jt, Dt);
-        if (!dt || -1 !== Wt[Dt]) continue;
-        const qt = dt.name.replace(/\[0\]$/, "");
-        for (let Kt = 0; Kt < dt.size; Kt++) {
-          const Wt = dt.size > 1 ? `${qt}[${Kt}]` : dt.name,
-            Dt = tt.getUniformLocation(jt, Wt),
-            Qt = tt.getUniformLocation(bt, Wt);
-          Dt && Qt && Lt(tt, Qt, dt.type, tt.getUniform(jt, Dt))
+      const sJ = JJ.getParameter(tJ.CURRENT_PROGRAM);
+      JJ.useProgram(cJ);
+      const nJ = JJ.getProgramParameter(ZJ, tJ.ACTIVE_UNIFORMS),
+        WJ = JJ.getActiveUniforms(ZJ, [...Array(nJ).keys()], tJ.UNIFORM_BLOCK_INDEX);
+      for (let PJ = 0; PJ < nJ; PJ++) {
+        const eJ = JJ.getActiveUniform(ZJ, PJ);
+        if (!eJ || -1 !== WJ[PJ]) continue;
+        const sJ = eJ.name.replace(/\[0\]$/, "");
+        for (let nJ = 0; nJ < eJ.size; nJ++) {
+          const WJ = eJ.size > 1 ? `${sJ}[${nJ}]` : eJ.name,
+            PJ = JJ.getUniformLocation(ZJ, WJ),
+            xJ = JJ.getUniformLocation(cJ, WJ);
+          PJ && xJ && mJ(JJ, xJ, eJ.type, JJ.getUniform(ZJ, PJ))
         }
       }
-      tt.useProgram(qt)
+      JJ.useProgram(sJ)
     }
 
-    function Lt(tt, jt, bt, dt) {
-      const qt = ArrayBuffer.isView(dt) ? Array.from(dt) : [Number(dt)];
-      switch (bt) {
-        case nt.FLOAT:
-          return void tt.uniform1f(jt, qt[0]);
-        case nt.FLOAT_VEC2:
-          return void tt.uniform2fv(jt, qt);
-        case nt.FLOAT_VEC3:
-          return void tt.uniform3fv(jt, qt);
-        case nt.FLOAT_VEC4:
-          return void tt.uniform4fv(jt, qt);
-        case nt.FLOAT_MAT3:
-          return void tt.uniformMatrix3fv(jt, !1, qt);
-        case nt.FLOAT_MAT4:
-          return void tt.uniformMatrix4fv(jt, !1, qt);
-        case nt.UNSIGNED_INT:
-          return void tt.uniform1ui(jt, qt[0]);
-        case nt.UNSIGNED_INT_VEC2:
-          return void tt.uniform2uiv(jt, qt);
-        case nt.UNSIGNED_INT_VEC3:
-          return void tt.uniform3uiv(jt, qt);
-        case nt.UNSIGNED_INT_VEC4:
-          return void tt.uniform4uiv(jt, qt);
-        case nt.INT_VEC2:
-          return void tt.uniform2iv(jt, qt);
-        case nt.INT_VEC3:
-          return void tt.uniform3iv(jt, qt);
-        case nt.INT_VEC4:
-          return void tt.uniform4iv(jt, qt);
+    function mJ(JJ, ZJ, cJ, eJ) {
+      const sJ = ArrayBuffer.isView(eJ) ? Array.from(eJ) : [Number(eJ)];
+      switch (cJ) {
+        case tJ.FLOAT:
+          return void JJ.uniform1f(ZJ, sJ[0]);
+        case tJ.FLOAT_VEC2:
+          return void JJ.uniform2fv(ZJ, sJ);
+        case tJ.FLOAT_VEC3:
+          return void JJ.uniform3fv(ZJ, sJ);
+        case tJ.FLOAT_VEC4:
+          return void JJ.uniform4fv(ZJ, sJ);
+        case tJ.FLOAT_MAT3:
+          return void JJ.uniformMatrix3fv(ZJ, !1, sJ);
+        case tJ.FLOAT_MAT4:
+          return void JJ.uniformMatrix4fv(ZJ, !1, sJ);
+        case tJ.UNSIGNED_INT:
+          return void JJ.uniform1ui(ZJ, sJ[0]);
+        case tJ.UNSIGNED_INT_VEC2:
+          return void JJ.uniform2uiv(ZJ, sJ);
+        case tJ.UNSIGNED_INT_VEC3:
+          return void JJ.uniform3uiv(ZJ, sJ);
+        case tJ.UNSIGNED_INT_VEC4:
+          return void JJ.uniform4uiv(ZJ, sJ);
+        case tJ.INT_VEC2:
+          return void JJ.uniform2iv(ZJ, sJ);
+        case tJ.INT_VEC3:
+          return void JJ.uniform3iv(ZJ, sJ);
+        case tJ.INT_VEC4:
+          return void JJ.uniform4iv(ZJ, sJ);
         default:
-          tt.uniform1i(jt, qt[0])
+          JJ.uniform1i(ZJ, sJ[0])
       }
     }
 
-    function kt(tt, jt, bt, dt) {
-      let qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
-      const Kt = tt.getParameter(nt.CURRENT_PROGRAM),
-        Wt = tt.getParameter(nt.TRANSFORM_FEEDBACK_BINDING),
-        Dt = tt.getParameter(nt.TRANSFORM_FEEDBACK_BUFFER_BINDING),
-        Qt = tt.getParameter(nt.COPY_READ_BUFFER_BINDING),
-        Ct = tt.isEnabled(nt.RASTERIZER_DISCARD),
-        Jt = tt.createTransformFeedback(),
-        Vt = tt.createBuffer();
-      mt.inProbe = !0;
+    function fJ(JJ, ZJ, cJ, eJ) {
+      let sJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
+      const nJ = JJ.getParameter(tJ.CURRENT_PROGRAM),
+        WJ = JJ.getParameter(tJ.TRANSFORM_FEEDBACK_BINDING),
+        PJ = JJ.getParameter(tJ.TRANSFORM_FEEDBACK_BUFFER_BINDING),
+        xJ = JJ.getParameter(tJ.COPY_READ_BUFFER_BINDING),
+        FJ = JJ.isEnabled(tJ.RASTERIZER_DISCARD),
+        iJ = JJ.createTransformFeedback(),
+        hJ = JJ.createBuffer();
+      GJ.inProbe = !0;
       try {
-        const Kt = tt.getError();
-        Kt !== nt.NO_ERROR && Pt(`GL error 0x${Kt.toString(16)} pending before the decode probe (the renderer's)`), tt.useProgram(jt), tt.bindTransformFeedback(nt.TRANSFORM_FEEDBACK, Jt), tt.bindBuffer(nt.TRANSFORM_FEEDBACK_BUFFER, Vt), tt.bufferData(nt.TRANSFORM_FEEDBACK_BUFFER, 12 * bt, nt.STREAM_READ), tt.bindBufferBase(nt.TRANSFORM_FEEDBACK_BUFFER, 0, Vt), tt.enable(nt.RASTERIZER_DISCARD), tt.beginTransformFeedback(nt.POINTS), dt(), tt.endTransformFeedback(), tt.bindBufferBase(nt.TRANSFORM_FEEDBACK_BUFFER, 0, null);
-        const Wt = tt.getError();
-        if (Wt !== nt.NO_ERROR) return Pt(`${qt}: GL error 0x${Wt.toString(16)} on the feedback draw`), null;
-        const Dt = new Float32Array(3 * bt);
-        return tt.bindBuffer(nt.COPY_READ_BUFFER, Vt), tt.getBufferSubData(nt.COPY_READ_BUFFER, 0, Dt), Dt
+        const nJ = JJ.getError();
+        nJ !== tJ.NO_ERROR && KJ(`GL error 0x${nJ.toString(16)} pending before the decode probe (the renderer's)`), JJ.useProgram(ZJ), JJ.bindTransformFeedback(tJ.TRANSFORM_FEEDBACK, iJ), JJ.bindBuffer(tJ.TRANSFORM_FEEDBACK_BUFFER, hJ), JJ.bufferData(tJ.TRANSFORM_FEEDBACK_BUFFER, 12 * cJ, tJ.STREAM_READ), JJ.bindBufferBase(tJ.TRANSFORM_FEEDBACK_BUFFER, 0, hJ), JJ.enable(tJ.RASTERIZER_DISCARD), JJ.beginTransformFeedback(tJ.POINTS), eJ(), JJ.endTransformFeedback(), JJ.bindBufferBase(tJ.TRANSFORM_FEEDBACK_BUFFER, 0, null);
+        const WJ = JJ.getError();
+        if (WJ !== tJ.NO_ERROR) return KJ(`${sJ}: GL error 0x${WJ.toString(16)} on the feedback draw`), null;
+        const PJ = new Float32Array(3 * cJ);
+        return JJ.bindBuffer(tJ.COPY_READ_BUFFER, hJ), JJ.getBufferSubData(tJ.COPY_READ_BUFFER, 0, PJ), PJ
       } finally {
-        Ct || tt.disable(nt.RASTERIZER_DISCARD), tt.bindTransformFeedback(nt.TRANSFORM_FEEDBACK, Wt), tt.bindBuffer(nt.TRANSFORM_FEEDBACK_BUFFER, Dt), tt.bindBuffer(nt.COPY_READ_BUFFER, Qt), tt.deleteTransformFeedback(Jt), tt.deleteBuffer(Vt), tt.useProgram(Kt), mt.inProbe = !1
+        FJ || JJ.disable(tJ.RASTERIZER_DISCARD), JJ.bindTransformFeedback(tJ.TRANSFORM_FEEDBACK, WJ), JJ.bindBuffer(tJ.TRANSFORM_FEEDBACK_BUFFER, PJ), JJ.bindBuffer(tJ.COPY_READ_BUFFER, xJ), JJ.deleteTransformFeedback(iJ), JJ.deleteBuffer(hJ), JJ.useProgram(nJ), GJ.inProbe = !1
       }
     }
 
-    function ft(tt, jt, bt, dt) {
-      const qt = tt.getParameter(nt.COPY_READ_BUFFER_BINDING),
-        Kt = new Uint8Array(dt);
-      return tt.bindBuffer(nt.COPY_READ_BUFFER, jt), tt.getBufferSubData(nt.COPY_READ_BUFFER, bt, Kt), tt.bindBuffer(nt.COPY_READ_BUFFER, qt), Kt
+    function XJ(JJ, ZJ, cJ, eJ) {
+      const sJ = JJ.getParameter(tJ.COPY_READ_BUFFER_BINDING),
+        nJ = new Uint8Array(eJ);
+      return JJ.bindBuffer(tJ.COPY_READ_BUFFER, ZJ), JJ.getBufferSubData(tJ.COPY_READ_BUFFER, cJ, nJ), JJ.bindBuffer(tJ.COPY_READ_BUFFER, sJ), nJ
     }
-    const wt = `#version 300 es\nlayout(location = ${rt}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
-      At = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
-      tj = new WeakMap;
+    const UJ = `#version 300 es\nlayout(location = ${pJ}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
+      TJ = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
+      oJ = new WeakMap;
 
-    function jj(tt, jt, bt) {
-      const dt = tt.getProgramParameter(jt, nt.ACTIVE_UNIFORMS),
-        qt = tt.getParameter(nt.ACTIVE_TEXTURE);
+    function JZ(JJ, ZJ, cJ) {
+      const eJ = JJ.getProgramParameter(ZJ, tJ.ACTIVE_UNIFORMS),
+        sJ = JJ.getParameter(tJ.ACTIVE_TEXTURE);
       try {
-        for (let qt = 0; qt < dt; qt++) {
-          const dt = tt.getActiveUniform(jt, qt);
-          if ((null === dt || void 0 === dt ? void 0 : dt.type) !== nt.UNSIGNED_INT_SAMPLER_2D) continue;
-          const Kt = tt.getUniformLocation(jt, dt.name),
-            Wt = Kt ? tt.getUniform(jt, Kt) : -1;
-          if (Wt < 0) continue;
-          tt.activeTexture(nt.TEXTURE0 + Wt);
-          const Dt = tt.getParameter(nt.TEXTURE_BINDING_2D);
-          if (Dt && st.get(Dt) === bt) return Dt
+        for (let sJ = 0; sJ < eJ; sJ++) {
+          const eJ = JJ.getActiveUniform(ZJ, sJ);
+          if ((null === eJ || void 0 === eJ ? void 0 : eJ.type) !== tJ.UNSIGNED_INT_SAMPLER_2D) continue;
+          const nJ = JJ.getUniformLocation(ZJ, eJ.name),
+            WJ = nJ ? JJ.getUniform(ZJ, nJ) : -1;
+          if (WJ < 0) continue;
+          JJ.activeTexture(tJ.TEXTURE0 + WJ);
+          const PJ = JJ.getParameter(tJ.TEXTURE_BINDING_2D);
+          if (PJ && VJ.get(PJ) === cJ) return PJ
         }
         return null
       } finally {
-        tt.activeTexture(qt)
+        JJ.activeTexture(sJ)
       }
     }
 
-    function bj(tt, jt, bt, dt, qt) {
-      const Kt = new Uint32Array(4 * qt),
-        Wt = tt.getParameter(nt.READ_FRAMEBUFFER_BINDING),
-        Dt = tt.createFramebuffer();
-      tt.bindFramebuffer(nt.READ_FRAMEBUFFER, Dt), tt.framebufferTexture2D(nt.READ_FRAMEBUFFER, nt.COLOR_ATTACHMENT0, nt.TEXTURE_2D, jt, 0);
+    function ZZ(JJ, ZJ, cJ, eJ, sJ) {
+      const nJ = new Uint32Array(4 * sJ),
+        WJ = JJ.getParameter(tJ.READ_FRAMEBUFFER_BINDING),
+        PJ = JJ.createFramebuffer();
+      JJ.bindFramebuffer(tJ.READ_FRAMEBUFFER, PJ), JJ.framebufferTexture2D(tJ.READ_FRAMEBUFFER, tJ.COLOR_ATTACHMENT0, tJ.TEXTURE_2D, ZJ, 0);
       try {
-        let jt = 0;
-        for (; jt < qt;) {
-          const Wt = dt + jt,
-            Dt = Wt % bt,
-            Qt = Math.min(qt - jt, bt - Dt);
-          tt.readPixels(Dt, Math.floor(Wt / bt), Qt, 1, nt.RGBA_INTEGER, nt.UNSIGNED_INT, Kt.subarray(4 * jt, 4 * (jt + Qt))), jt += Qt
+        let ZJ = 0;
+        for (; ZJ < sJ;) {
+          const WJ = eJ + ZJ,
+            PJ = WJ % cJ,
+            xJ = Math.min(sJ - ZJ, cJ - PJ);
+          JJ.readPixels(PJ, Math.floor(WJ / cJ), xJ, 1, tJ.RGBA_INTEGER, tJ.UNSIGNED_INT, nJ.subarray(4 * ZJ, 4 * (ZJ + xJ))), ZJ += xJ
         }
       } finally {
-        tt.bindFramebuffer(nt.READ_FRAMEBUFFER, Wt), tt.deleteFramebuffer(Dt)
+        JJ.bindFramebuffer(tJ.READ_FRAMEBUFFER, WJ), JJ.deleteFramebuffer(PJ)
       }
-      return Kt
+      return nJ
     }
 
-    function dj(tt, jt, bt) {
-      let dt = 0,
-        qt = 0;
-      for (let Qt = 0; Qt < jt.bytes.length; Qt += Ot) {
-        dt++;
-        const tt = Math.min(Qt + Ot, jt.bytes.length);
-        It(jt.bytes.subarray(Qt, tt)) !== It(bt.subarray(Qt, tt)) && qt++
+    function cZ(JJ, ZJ, cJ) {
+      let eJ = 0,
+        sJ = 0;
+      for (let xJ = 0; xJ < ZJ.bytes.length; xJ += HJ) {
+        eJ++;
+        const JJ = Math.min(xJ + HJ, ZJ.bytes.length);
+        RJ(ZJ.bytes.subarray(xJ, JJ)) !== RJ(cJ.subarray(xJ, JJ)) && sJ++
       }
-      const Kt = `${tt} ${jt.bytes.length} B cpu ${It(jt.bytes).toString(16)} gpu ${It(bt).toString(16)}, ${qt}/${dt} blocks differ${jt.missed?`, ${jt.missed} GPU-side writes uncopied`:""}`;
-      if (0 === qt) return Kt;
+      const nJ = `${JJ} ${ZJ.bytes.length} B cpu ${RJ(ZJ.bytes).toString(16)} gpu ${RJ(cJ).toString(16)}, ${sJ}/${eJ} blocks differ${ZJ.missed?`, ${ZJ.missed} GPU-side writes uncopied`:""}`;
+      if (0 === sJ) return nJ;
       const {
-        count: Wt,
-        offsets: Dt
-      } = function(tt, jt) {
-        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
-        const dt = Math.min(tt.length, jt.length);
-        let qt = Math.abs(tt.length - jt.length);
-        const Kt = [];
-        for (let Wt = 0; Wt < dt; Wt++) tt[Wt] !== jt[Wt] && (qt++, Kt.length < bt && Kt.push(Wt));
+        count: WJ,
+        offsets: PJ
+      } = function(JJ, ZJ) {
+        let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
+        const eJ = Math.min(JJ.length, ZJ.length);
+        let sJ = Math.abs(JJ.length - ZJ.length);
+        const nJ = [];
+        for (let WJ = 0; WJ < eJ; WJ++) JJ[WJ] !== ZJ[WJ] && (sJ++, nJ.length < cJ && nJ.push(WJ));
         return {
-          count: qt,
-          offsets: Kt
+          count: sJ,
+          offsets: nJ
         }
-      }(jt.bytes, bt);
-      return ut([`${Kt}: ${Wt} bytes differ`, ...Dt.map((tt => `  +${tt}: cpu ${Tt(jt.bytes,tt)} | gpu ${Tt(bt,tt)}`))].join("\n")), `${Kt}: ${Wt} bytes differ, first at ${Dt.join(", ")} (context in the saved file)`
+      }(ZJ.bytes, cJ);
+      return lJ([`${nJ}: ${WJ} bytes differ`, ...PJ.map((JJ => `  +${JJ}: cpu ${CJ(ZJ.bytes,JJ)} | gpu ${CJ(cJ,JJ)}`))].join("\n")), `${nJ}: ${WJ} bytes differ, first at ${PJ.join(", ")} (context in the saved file)`
     }
 
-    function qj(tt) {
-      if (0 === tt.vertices.length) return void Pt(`decode probe (${tt.reason}): no terrain draw probed (${tt.draws.length} seen)`);
-      const jt = function(tt) {
-          const jt = new Map;
-          for (const dt of tt) {
-            const tt = jt.get(dt.group);
-            tt ? tt.push(dt) : jt.set(dt.group, [dt])
+    function eZ(JJ) {
+      if (0 === JJ.vertices.length) return void KJ(`decode probe (${JJ.reason}): no terrain draw probed (${JJ.draws.length} seen)`);
+      const ZJ = function(JJ) {
+          const ZJ = new Map;
+          for (const eJ of JJ) {
+            const JJ = ZJ.get(eJ.group);
+            JJ ? JJ.push(eJ) : ZJ.set(eJ.group, [eJ])
           }
-          const bt = {
-            vertices: tt.length,
+          const cJ = {
+            vertices: JJ.length,
             mismatches: 0,
             byDirection: new Array(8).fill(0),
             byDiagonal: [0, 0],
@@ -607,67 +607,67 @@ export const modules = {
             translations: new Map,
             first: []
           };
-          for (const [dt, qt] of jt) {
-            const tt = new Map,
-              jt = qt.map((jt => {
-                const bt = Jt(jt.record, jt.slot),
-                  dt = [jt.gpu[0] - bt[0], jt.gpu[1] - bt[1], jt.gpu[2] - bt[2]],
-                  qt = dt.map((tt => Math.round(64 * tt))).join(","),
-                  Kt = tt.get(qt);
-                return Kt ? Kt.count++ : tt.set(qt, {
+          for (const [eJ, sJ] of ZJ) {
+            const JJ = new Map,
+              ZJ = sJ.map((ZJ => {
+                const cJ = iJ(ZJ.record, ZJ.slot),
+                  eJ = [ZJ.gpu[0] - cJ[0], ZJ.gpu[1] - cJ[1], ZJ.gpu[2] - cJ[2]],
+                  sJ = eJ.map((JJ => Math.round(64 * JJ))).join(","),
+                  nJ = JJ.get(sJ);
+                return nJ ? nJ.count++ : JJ.set(sJ, {
                   count: 1,
-                  offset: dt
-                }), bt
+                  offset: eJ
+                }), cJ
               }));
-            let Kt = [0, 0, 0],
-              Wt = 0;
-            for (const bt of tt.values()) bt.count > Wt && (Wt = bt.count, Kt = bt.offset);
-            bt.translations.set(dt, Kt), qt.forEach(((tt, dt) => {
-              var qt;
-              const Wt = [jt[dt][0] + Kt[0], jt[dt][1] + Kt[1], jt[dt][2] + Kt[2]];
-              if (Wt.every(((jt, bt) => {
-                  return dt = tt.gpu[bt], qt = jt, Math.abs(dt - qt) <= Math.max(.001, 1e-6 * Math.abs(qt));
-                  var dt, qt
+            let nJ = [0, 0, 0],
+              WJ = 0;
+            for (const cJ of JJ.values()) cJ.count > WJ && (WJ = cJ.count, nJ = cJ.offset);
+            cJ.translations.set(eJ, nJ), sJ.forEach(((JJ, eJ) => {
+              var sJ;
+              const WJ = [ZJ[eJ][0] + nJ[0], ZJ[eJ][1] + nJ[1], ZJ[eJ][2] + nJ[2]];
+              if (WJ.every(((ZJ, cJ) => {
+                  return eJ = JJ.gpu[cJ], sJ = ZJ, Math.abs(eJ - sJ) <= Math.max(.001, 1e-6 * Math.abs(sJ));
+                  var eJ, sJ
                 }))) return;
-              bt.mismatches++, bt.byDirection[Dt(tt.record[2])]++, bt.byDiagonal[Qt(tt.record[2])]++;
-              const Ct = Vt(tt.record);
-              bt.byBand[Ct] = (null !== (qt = bt.byBand[Ct]) && void 0 !== qt ? qt : 0) + 1, bt.first.length < pt && bt.first.push({
-                ...tt,
-                expected: Wt
+              cJ.mismatches++, cJ.byDirection[PJ(JJ.record[2])]++, cJ.byDiagonal[xJ(JJ.record[2])]++;
+              const FJ = hJ(JJ.record);
+              cJ.byBand[FJ] = (null !== (sJ = cJ.byBand[FJ]) && void 0 !== sJ ? sJ : 0) + 1, cJ.first.length < SJ && cJ.first.push({
+                ...JJ,
+                expected: WJ
               })
             }))
           }
-          return bt
-        }(tt.vertices),
-        bt = jt.byDirection.map(((tt, jt) => tt ? `${Wt[jt]} ${tt}` : "")).filter(Boolean).join(" "),
-        dt = Object.entries(jt.byBand).map((tt => {
-          let [jt, bt] = tt;
-          return `${jt}: ${bt}`
+          return cJ
+        }(JJ.vertices),
+        cJ = ZJ.byDirection.map(((JJ, ZJ) => JJ ? `${WJ[ZJ]} ${JJ}` : "")).filter(Boolean).join(" "),
+        eJ = Object.entries(ZJ.byBand).map((JJ => {
+          let [ZJ, cJ] = JJ;
+          return `${ZJ}: ${cJ}`
         })).join(" ");
-      if (Pt(`decode probe (${tt.reason}): ${jt.mismatches}/${jt.vertices} vertices differ from the CPU decode over ${tt.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (jt.mismatches ? ` by direction [${bt}] diagonal [0: ${jt.byDiagonal[0]} 1: ${jt.byDiagonal[1]}] extent [${dt}]` : "")), tt.fed.records > 0 || tt.fed.failed > 0) {
-        Pt(`decode probe input: ${tt.fed.differing}/${tt.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (tt.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (tt.fed.failed ? `; the feed failed on ${tt.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
-        for (const jt of tt.fed.first) Pt(`  ${jt}`)
+      if (KJ(`decode probe (${JJ.reason}): ${ZJ.mismatches}/${ZJ.vertices} vertices differ from the CPU decode over ${JJ.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (ZJ.mismatches ? ` by direction [${cJ}] diagonal [0: ${ZJ.byDiagonal[0]} 1: ${ZJ.byDiagonal[1]}] extent [${eJ}]` : "")), JJ.fed.records > 0 || JJ.fed.failed > 0) {
+        KJ(`decode probe input: ${JJ.fed.differing}/${JJ.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (JJ.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (JJ.fed.failed ? `; the feed failed on ${JJ.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
+        for (const ZJ of JJ.fed.first) KJ(`  ${ZJ}`)
       }
-      for (const qt of jt.first) {
-        const [tt, jt, bt] = qt.record;
-        Pt(`  mismatch part ${qt.group} r0 ${tt.toString(16)} r1 ${jt.toString(16)} r2 ${bt.toString(16)} slot ${qt.slot} (${Wt[Dt(bt)]}): expected ${qt.expected.map(Wj).join(",")} gpu ${qt.gpu.map(Wj).join(",")}`)
+      for (const sJ of ZJ.first) {
+        const [JJ, ZJ, cJ] = sJ.record;
+        KJ(`  mismatch part ${sJ.group} r0 ${JJ.toString(16)} r1 ${ZJ.toString(16)} r2 ${cJ.toString(16)} slot ${sJ.slot} (${WJ[PJ(cJ)]}): expected ${sJ.expected.map(nZ).join(",")} gpu ${sJ.gpu.map(nZ).join(",")}`)
       }
-      ut(`decode probe translations: ${[...jt.translations].map((tt=>{let[jt,bt]=tt;return`${jt}: ${bt.map(Wj).join(",")}`})).join("; ")}`)
+      lJ(`decode probe translations: ${[...ZJ.translations].map((JJ=>{let[ZJ,cJ]=JJ;return`${ZJ}: ${cJ.map(nZ).join(",")}`})).join("; ")}`)
     }
 
-    function Kj(tt) {
-      return tt.toString(16)
+    function sZ(JJ) {
+      return JJ.toString(16)
     }
 
-    function Wj(tt) {
-      return Number.isInteger(tt) ? String(tt) : tt.toFixed(3)
+    function nZ(JJ) {
+      return Number.isInteger(JJ) ? String(JJ) : JJ.toFixed(3)
     }
 
-    function Dj(tt) {
-      return null !== mt.pendingCheck ? Promise.resolve() : new Promise((jt => {
-        let bt = !1;
-        const dt = {
-          reason: tt,
+    function WZ(JJ) {
+      return null !== GJ.pendingCheck ? Promise.resolve() : new Promise((ZJ => {
+        let cJ = !1;
+        const eJ = {
+          reason: JJ,
           terrainDraws: 0,
           draws: [],
           vertices: [],
@@ -680,85 +680,85 @@ export const modules = {
             failed: 0
           }
         };
-        mt.pendingCheck = dt;
-        const qt = () => {
-            mt.pendingCheck = null;
+        GJ.pendingCheck = eJ;
+        const sJ = () => {
+            GJ.pendingCheck = null;
             try {
-              ! function(tt) {
-                Pt(`draw ranges (${tt.reason}): ${tt.terrainDraws} terrain draws in the frame, the first ${tt.draws.length} here`);
-                for (const jt of tt.draws) {
-                  const tt = jt.Dn.slice(0, 8).map((tt => {
-                      let [jt, bt] = tt;
-                      return `${jt}+${bt}`
+              ! function(JJ) {
+                KJ(`draw ranges (${JJ.reason}): ${JJ.terrainDraws} terrain draws in the frame, the first ${JJ.draws.length} here`);
+                for (const ZJ of JJ.draws) {
+                  const JJ = ZJ.Mg.slice(0, 8).map((JJ => {
+                      let [ZJ, cJ] = JJ;
+                      return `${ZJ}+${cJ}`
                     })).join(" "),
-                    bt = jt.Dn.length > 8 ? ` (+${jt.Dn.length-8} ranges)` : "";
-                  Pt(`  ${Mt(jt.program)} ${jt.program.terrain} ${jt.call} ${tt}${bt} x${jt.instances}${jt.group>=0?` part ${jt.group} chunk ${jt.chunk}`:""} | ${jt.attributes.join(" | ")}`)
+                    cJ = ZJ.Mg.length > 8 ? ` (+${ZJ.Mg.length-8} ranges)` : "";
+                  KJ(`  ${vJ(ZJ.program)} ${ZJ.program.terrain} ${ZJ.call} ${JJ}${cJ} x${ZJ.instances}${ZJ.group>=0?` part ${ZJ.group} chunk ${ZJ.chunk}`:""} | ${ZJ.attributes.join(" | ")}`)
                 }
-              }(dt), qj(dt);
-              dt.draws.some((tt => "undefined" !== typeof WebGL2RenderingContext && tt.gl instanceof WebGL2RenderingContext)) || 0 === dt.draws.length ? function(tt) {
-                const jt = [],
-                  bt = new Map;
-                for (const dt of tt)
-                  if ("undefined" !== typeof WebGL2RenderingContext && dt.gl instanceof WebGL2RenderingContext)
-                    for (const tt of dt.pages) bt.set("buf" === tt.kind ? tt.buffer : tt.texture, {
-                      page: tt,
-                      gl: dt.gl
+              }(eJ), eZ(eJ);
+              eJ.draws.some((JJ => "undefined" !== typeof WebGL2RenderingContext && JJ.gl instanceof WebGL2RenderingContext)) || 0 === eJ.draws.length ? function(JJ) {
+                const ZJ = [],
+                  cJ = new Map;
+                for (const eJ of JJ)
+                  if ("undefined" !== typeof WebGL2RenderingContext && eJ.gl instanceof WebGL2RenderingContext)
+                    for (const JJ of eJ.pages) cJ.set("buf" === JJ.kind ? JJ.buffer : JJ.texture, {
+                      page: JJ,
+                      gl: eJ.gl
                     });
-                for (const [dt, {
-                    page: qt,
-                    gl: Kt
-                  }] of bt) {
-                  const tt = ct.get(dt);
-                  if (!tt) {
-                    jt.push(`${qt.kind}#${Gt(dt)}: no CPU copy (${mt.uncopied} pages over the copy budget)`);
+                for (const [eJ, {
+                    page: sJ,
+                    gl: nJ
+                  }] of cJ) {
+                  const JJ = QJ.get(eJ);
+                  if (!JJ) {
+                    ZJ.push(`${sJ.kind}#${MJ(eJ)}: no CPU copy (${GJ.uncopied} pages over the copy budget)`);
                     continue
                   }
-                  if ("buf" === qt.kind) {
-                    jt.push(dj(`buf#${tt.id}`, tt, ft(Kt, qt.buffer, 0, tt.bytes.length)));
+                  if ("buf" === sJ.kind) {
+                    ZJ.push(cZ(`buf#${JJ.id}`, JJ, XJ(nJ, sJ.buffer, 0, JJ.bytes.length)));
                     continue
                   }
-                  const bt = bj(Kt, qt.texture, tt.width, 0, tt.width * tt.height),
-                    Wt = 16 === tt.texelBytes ? new Uint8Array(bt.buffer) : new Uint8Array(new Uint16Array(bt).buffer);
-                  jt.push(dj(`tex#${tt.id} (${16===tt.texelBytes?"records":"light"})`, tt, Wt))
+                  const cJ = ZZ(nJ, sJ.texture, JJ.width, 0, JJ.width * JJ.height),
+                    WJ = 16 === JJ.texelBytes ? new Uint8Array(cJ.buffer) : new Uint8Array(new Uint16Array(cJ).buffer);
+                  ZJ.push(cZ(`tex#${JJ.id} (${16===JJ.texelBytes?"records":"light"})`, JJ, WJ))
                 }
-                for (const dt of jt) Pt(`page readback ${dt}`)
-              }(dt.draws) : Pt("page readback: none on WebGL1 (no buffer readback)")
-            } catch (tt) {
-              Pt(`check failed: ${String(tt)}`)
+                for (const eJ of ZJ) KJ(`page readback ${eJ}`)
+              }(eJ.draws) : KJ("page readback: none on WebGL1 (no buffer readback)")
+            } catch (JJ) {
+              KJ(`check failed: ${String(JJ)}`)
             }
-            jt()
+            ZJ()
           },
-          Kt = () => {
-            if (dt.draws.length > 0 && !bt) return bt = !0, void setTimeout(qt, 0);
-            bt || requestAnimationFrame(Kt)
+          nJ = () => {
+            if (eJ.draws.length > 0 && !cJ) return cJ = !0, void setTimeout(sJ, 0);
+            cJ || requestAnimationFrame(nJ)
           };
-        requestAnimationFrame(Kt), setTimeout((() => {
-          bt || (bt = !0, qt())
+        requestAnimationFrame(nJ), setTimeout((() => {
+          cJ || (cJ = !0, sJ())
         }), 5e3)
       }))
     }
-    var aj = bt(5479);
-    const Qj = 20,
-      Cj = 24,
-      Jj = Reflect.apply;
+    var PZ = cJ(5560);
+    const xZ = 20,
+      FZ = 24,
+      iZ = Reflect.apply;
 
-    function Vj(tt, jt, bt) {
-      if (!tt) return;
-      const dt = tt[jt];
-      if ("function" === typeof dt) {
-        const qt = bt(dt);
-        tt[jt] = qt, (0, aj.y)(qt, dt)
+    function hZ(JJ, ZJ, cJ) {
+      if (!JJ) return;
+      const eJ = JJ[ZJ];
+      if ("function" === typeof eJ) {
+        const sJ = cJ(eJ);
+        JJ[ZJ] = sJ, (0, PZ.s)(sJ, eJ)
       }
     }
-    let pj = !1;
-    const Ij = new WeakMap,
-      Tj = new WeakMap,
-      nj = new WeakMap,
-      oj = {
+    let SZ = !1;
+    const RZ = new WeakMap,
+      CZ = new WeakMap,
+      tZ = new WeakMap,
+      gZ = {
         gl: 0,
         lost: 0
       };
-    let rj = {
+    let pZ = {
         inst: {
           draws: 0,
           faces: 0
@@ -772,307 +772,307 @@ export const modules = {
           faces: 0
         }
       },
-      ij = {
+      qZ = {
         buffer: 0,
         texture: 0
       },
-      Rj = 0;
+      jZ = 0;
 
-    function zj(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      if (tt instanceof ArrayBuffer) return new Uint8Array(tt, jt, bt || void 0);
-      if (!ArrayBuffer.isView(tt)) return null;
-      const dt = "BYTES_PER_ELEMENT" in tt ? tt.BYTES_PER_ELEMENT : 1,
-        qt = tt.byteOffset + jt * dt,
-        Kt = bt ? bt * dt : tt.byteLength - jt * dt;
-      return new Uint8Array(tt.buffer, qt, Math.max(0, Kt))
+    function IZ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      if (JJ instanceof ArrayBuffer) return new Uint8Array(JJ, ZJ, cJ || void 0);
+      if (!ArrayBuffer.isView(JJ)) return null;
+      const eJ = "BYTES_PER_ELEMENT" in JJ ? JJ.BYTES_PER_ELEMENT : 1,
+        sJ = JJ.byteOffset + ZJ * eJ,
+        nJ = cJ ? cJ * eJ : JJ.byteLength - ZJ * eJ;
+      return new Uint8Array(JJ.buffer, sJ, Math.max(0, nJ))
     }
 
-    function lj(tt, jt) {
-      const bt = function(tt) {
-        switch (tt) {
-          case nt.ARRAY_BUFFER:
-            return nt.ARRAY_BUFFER_BINDING;
-          case nt.ELEMENT_ARRAY_BUFFER:
-            return nt.ELEMENT_ARRAY_BUFFER_BINDING;
-          case nt.COPY_READ_BUFFER:
-            return nt.COPY_READ_BUFFER_BINDING;
-          case nt.COPY_WRITE_BUFFER:
-            return nt.COPY_WRITE_BUFFER_BINDING;
-          case nt.UNIFORM_BUFFER:
-            return nt.UNIFORM_BUFFER_BINDING;
-          case nt.PIXEL_UNPACK_BUFFER:
-            return nt.PIXEL_UNPACK_BUFFER_BINDING;
-          case nt.TRANSFORM_FEEDBACK_BUFFER:
-            return nt.TRANSFORM_FEEDBACK_BUFFER_BINDING;
+    function wZ(JJ, ZJ) {
+      const cJ = function(JJ) {
+        switch (JJ) {
+          case tJ.ARRAY_BUFFER:
+            return tJ.ARRAY_BUFFER_BINDING;
+          case tJ.ELEMENT_ARRAY_BUFFER:
+            return tJ.ELEMENT_ARRAY_BUFFER_BINDING;
+          case tJ.COPY_READ_BUFFER:
+            return tJ.COPY_READ_BUFFER_BINDING;
+          case tJ.COPY_WRITE_BUFFER:
+            return tJ.COPY_WRITE_BUFFER_BINDING;
+          case tJ.UNIFORM_BUFFER:
+            return tJ.UNIFORM_BUFFER_BINDING;
+          case tJ.PIXEL_UNPACK_BUFFER:
+            return tJ.PIXEL_UNPACK_BUFFER_BINDING;
+          case tJ.TRANSFORM_FEEDBACK_BUFFER:
+            return tJ.TRANSFORM_FEEDBACK_BUFFER_BINDING;
           default:
             return 0
         }
-      }(jt);
-      return bt ? tt.getParameter(bt) : null
+      }(ZJ);
+      return cJ ? JJ.getParameter(cJ) : null
     }
 
-    function Bj(tt) {
-      const jt = ct.get(tt);
-      jt && (mt.shadowBytes -= jt.bytes.length, ct.delete(tt))
+    function LZ(JJ) {
+      const ZJ = QJ.get(JJ);
+      ZJ && (GJ.shadowBytes -= ZJ.bytes.length, QJ.delete(JJ))
     }
 
-    function Yj(tt, jt) {
-      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-        qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
-      Bj(tt), mt.shadowBytes + jt > vt ? mt.uncopied++ : (mt.shadowBytes += jt, ct.set(tt, {
-        id: Gt(tt),
-        bytes: new Uint8Array(jt),
-        width: bt,
-        height: dt,
-        texelBytes: qt,
+    function AZ(JJ, ZJ) {
+      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+        sJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
+      LZ(JJ), GJ.shadowBytes + ZJ > EJ ? GJ.uncopied++ : (GJ.shadowBytes += ZJ, QJ.set(JJ, {
+        id: MJ(JJ),
+        bytes: new Uint8Array(ZJ),
+        width: cJ,
+        height: eJ,
+        texelBytes: sJ,
         missed: 0
       }))
     }
 
-    function Nj(tt, jt) {
-      for (const bt of ["deleteBuffer", "deleteTexture"]) Vj(tt, bt, (tt => function() {
-        for (var jt = arguments.length, bt = new Array(jt), dt = 0; dt < jt; dt++) bt[dt] = arguments[dt];
-        return bt[0] && Bj(bt[0]), Jj(tt, this, bt)
+    function bZ(JJ, ZJ) {
+      for (const cJ of ["deleteBuffer", "deleteTexture"]) hZ(JJ, cJ, (JJ => function() {
+        for (var ZJ = arguments.length, cJ = new Array(ZJ), eJ = 0; eJ < ZJ; eJ++) cJ[eJ] = arguments[eJ];
+        return cJ[0] && LZ(cJ[0]), iZ(JJ, this, cJ)
       }));
-      Vj(tt, "shaderSource", (tt => function() {
-        for (var jt = arguments.length, bt = new Array(jt), dt = 0; dt < jt; dt++) bt[dt] = arguments[dt];
-        return bt[0] && "string" === typeof bt[1] && Ij.set(bt[0], bt[1]), Jj(tt, this, bt)
-      })), Vj(tt, "attachShader", (tt => function() {
-        for (var jt, bt = arguments.length, dt = new Array(bt), qt = 0; qt < bt; qt++) dt[qt] = arguments[qt];
-        const Kt = dt[0],
-          Wt = null !== (jt = Tj.get(Kt)) && void 0 !== jt ? jt : [];
-        return Wt.push(dt[1]), Tj.set(Kt, Wt), Jj(tt, this, dt)
-      })), Vj(tt, "linkProgram", (tt => function() {
-        for (var jt = arguments.length, bt = new Array(jt), dt = 0; dt < jt; dt++) bt[dt] = arguments[dt];
-        const qt = Jj(tt, this, bt);
-        return mt.inProbe || function(tt, jt) {
-          var bt, dt, qt;
-          "undefined" !== typeof HTMLCanvasElement && tt.canvas instanceof HTMLCanvasElement && function(tt) {
-            if (cj.has(tt)) return;
-            cj.add(tt);
-            for (const jt of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) tt.addEventListener(jt, (tt => {
-              oj.lost < Qj && (oj.lost++, Pt(`${jt}${"statusMessage"in tt?`: ${String(tt.statusMessage)}`:""}`))
+      hZ(JJ, "shaderSource", (JJ => function() {
+        for (var ZJ = arguments.length, cJ = new Array(ZJ), eJ = 0; eJ < ZJ; eJ++) cJ[eJ] = arguments[eJ];
+        return cJ[0] && "string" === typeof cJ[1] && RZ.set(cJ[0], cJ[1]), iZ(JJ, this, cJ)
+      })), hZ(JJ, "attachShader", (JJ => function() {
+        for (var ZJ, cJ = arguments.length, eJ = new Array(cJ), sJ = 0; sJ < cJ; sJ++) eJ[sJ] = arguments[sJ];
+        const nJ = eJ[0],
+          WJ = null !== (ZJ = CZ.get(nJ)) && void 0 !== ZJ ? ZJ : [];
+        return WJ.push(eJ[1]), CZ.set(nJ, WJ), iZ(JJ, this, eJ)
+      })), hZ(JJ, "linkProgram", (JJ => function() {
+        for (var ZJ = arguments.length, cJ = new Array(ZJ), eJ = 0; eJ < ZJ; eJ++) cJ[eJ] = arguments[eJ];
+        const sJ = iZ(JJ, this, cJ);
+        return GJ.inProbe || function(JJ, ZJ) {
+          var cJ, eJ, sJ;
+          "undefined" !== typeof HTMLCanvasElement && JJ.canvas instanceof HTMLCanvasElement && function(JJ) {
+            if (QZ.has(JJ)) return;
+            QZ.add(JJ);
+            for (const ZJ of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) JJ.addEventListener(ZJ, (JJ => {
+              gZ.lost < xZ && (gZ.lost++, KJ(`${ZJ}${"statusMessage"in JJ?`: ${String(JJ.statusMessage)}`:""}`))
             }))
-          }(tt.canvas);
-          mt.context ??= tt;
-          const Kt = null !== (bt = Tj.get(jt)) && void 0 !== bt ? bt : [];
-          let Wt = "",
-            Dt = "";
-          for (const Jt of Kt) {
-            var Qt;
-            const tt = null !== (Qt = Ij.get(Jt)) && void 0 !== Qt ? Qt : "";
-            /\bgl_Position\b/.test(tt) ? Wt = tt : Dt = tt
+          }(JJ.canvas);
+          GJ.context ??= JJ;
+          const nJ = null !== (cJ = CZ.get(ZJ)) && void 0 !== cJ ? cJ : [];
+          let WJ = "",
+            PJ = "";
+          for (const iJ of nJ) {
+            var xJ;
+            const JJ = null !== (xJ = RZ.get(iJ)) && void 0 !== xJ ? xJ : "";
+            /\bgl_Position\b/.test(JJ) ? WJ = JJ : PJ = JJ
           }
-          const Ct = {
-            id: Gt(jt),
-            name: null !== (dt = null === (qt = St.exec(Wt)) || void 0 === qt ? void 0 : qt[1]) && void 0 !== dt ? dt : null,
-            gl: tt,
-            vertex: Wt,
-            fragment: Dt,
-            terrain: Oj(Wt),
+          const FJ = {
+            id: MJ(ZJ),
+            name: null !== (eJ = null === (sJ = aJ.exec(WJ)) || void 0 === sJ ? void 0 : sJ[1]) && void 0 !== eJ ? eJ : null,
+            gl: JJ,
+            vertex: WJ,
+            fragment: PJ,
+            terrain: HZ(WJ),
             checked: !1,
             firstDraw: !1
           };
-          if (nj.set(jt, Ct), Ht.push([jt, Ct]), null !== Ct.terrain) {
-            const jt = Kt.map((jt => {
-              var bt;
-              return null !== (bt = tt.getShaderInfoLog(jt)) && void 0 !== bt ? bt : ""
-            })).filter((tt => "" !== tt.trim()));
-            jt.length > 0 && ut(`program ${Mt(Ct)} (${Ct.terrain}) shader logs:\n${gt(jt.join("\n"))}`)
+          if (tZ.set(ZJ, FJ), zJ.push([ZJ, FJ]), null !== FJ.terrain) {
+            const ZJ = nJ.map((ZJ => {
+              var cJ;
+              return null !== (cJ = JJ.getShaderInfoLog(ZJ)) && void 0 !== cJ ? cJ : ""
+            })).filter((JJ => "" !== JJ.trim()));
+            ZJ.length > 0 && lJ(`program ${vJ(FJ)} (${FJ.terrain}) shader logs:\n${NJ(ZJ.join("\n"))}`)
           }
-        }(this, bt[0]), qt
-      })), Vj(tt, "bufferData", (tt => function() {
-        for (var jt = arguments.length, bt = new Array(jt), dt = 0; dt < jt; dt++) bt[dt] = arguments[dt];
-        const qt = Jj(tt, this, bt);
-        if (!mt.inProbe) {
-          const tt = lj(this, bt[0]);
-          if (tt) {
-            var Kt, Wt, Dt;
-            const jt = "number" === typeof bt[1] ? null : zj(bt[1], null !== (Kt = bt[3]) && void 0 !== Kt ? Kt : 0, null !== (Wt = bt[4]) && void 0 !== Wt ? Wt : 0);
-            var Qt;
-            if (Yj(tt, "number" === typeof bt[1] ? bt[1] : null !== (Dt = null === jt || void 0 === jt ? void 0 : jt.length) && void 0 !== Dt ? Dt : 0), jt) null === (Qt = ct.get(tt)) || void 0 === Qt || Qt.bytes.set(jt)
-          }
-        }
-        return qt
-      })), Vj(tt, "bufferSubData", (tt => function() {
-        for (var jt = arguments.length, bt = new Array(jt), dt = 0; dt < jt; dt++) bt[dt] = arguments[dt];
-        const qt = Jj(tt, this, bt);
-        if (!mt.inProbe) {
-          var Kt, Wt;
-          const tt = lj(this, bt[0]),
-            jt = tt ? ct.get(tt) : void 0,
-            dt = zj(bt[2], null !== (Kt = bt[3]) && void 0 !== Kt ? Kt : 0, null !== (Wt = bt[4]) && void 0 !== Wt ? Wt : 0);
-          if (jt && dt) {
-            const tt = bt[1];
-            jt.bytes.set(dt.subarray(0, Math.max(0, jt.bytes.length - tt)), tt), vj("buffer", jt, tt, dt.length)
+        }(this, cJ[0]), sJ
+      })), hZ(JJ, "bufferData", (JJ => function() {
+        for (var ZJ = arguments.length, cJ = new Array(ZJ), eJ = 0; eJ < ZJ; eJ++) cJ[eJ] = arguments[eJ];
+        const sJ = iZ(JJ, this, cJ);
+        if (!GJ.inProbe) {
+          const JJ = wZ(this, cJ[0]);
+          if (JJ) {
+            var nJ, WJ, PJ;
+            const ZJ = "number" === typeof cJ[1] ? null : IZ(cJ[1], null !== (nJ = cJ[3]) && void 0 !== nJ ? nJ : 0, null !== (WJ = cJ[4]) && void 0 !== WJ ? WJ : 0);
+            var xJ;
+            if (AZ(JJ, "number" === typeof cJ[1] ? cJ[1] : null !== (PJ = null === ZJ || void 0 === ZJ ? void 0 : ZJ.length) && void 0 !== PJ ? PJ : 0), ZJ) null === (xJ = QJ.get(JJ)) || void 0 === xJ || xJ.bytes.set(ZJ)
           }
         }
-        return qt
-      })), jt && (Vj(tt, "copyBufferSubData", (tt => function() {
-        for (var jt = arguments.length, bt = new Array(jt), dt = 0; dt < jt; dt++) bt[dt] = arguments[dt];
-        const qt = Jj(tt, this, bt);
-        if (!mt.inProbe) {
-          const [tt, jt, dt, qt, Kt] = bt, Wt = lj(this, tt), Dt = lj(this, jt), Qt = Wt ? ct.get(Wt) : void 0, Ct = Dt ? ct.get(Dt) : void 0;
-          Ct && (Qt ? Ct.bytes.set(Qt.bytes.slice(dt, dt + Kt), qt) : Ct.missed++)
-        }
-        return qt
-      })), Vj(tt, "texStorage2D", (tt => function() {
-        for (var jt = arguments.length, bt = new Array(jt), dt = 0; dt < jt; dt++) bt[dt] = arguments[dt];
-        const qt = Jj(tt, this, bt),
-          [, , Kt, Wt, Dt] = bt;
-        if (!mt.inProbe && (Kt === nt.RGBA32UI || Kt === nt.RGBA16UI)) {
-          const tt = this.getParameter(nt.TEXTURE_BINDING_2D),
-            jt = Kt === nt.RGBA32UI ? 16 : 8;
-          tt && (st.set(tt, jt), Yj(tt, Wt * Dt * jt, Wt, Dt, jt))
-        }
-        return qt
-      })), Vj(tt, "texSubImage2D", (tt => function() {
-        for (var jt = arguments.length, bt = new Array(jt), dt = 0; dt < jt; dt++) bt[dt] = arguments[dt];
-        const qt = Jj(tt, this, bt);
-        return !mt.inProbe && bt.length >= 9 && bt[0] === nt.TEXTURE_2D && 0 === bt[1] && function(tt, jt) {
-          var bt;
-          const dt = tt.getParameter(nt.TEXTURE_BINDING_2D),
-            qt = dt ? ct.get(dt) : void 0;
-          if (!qt) return;
-          const [, , Kt, Wt, Dt, Qt] = jt;
-          let Ct = zj(jt[8], null !== (bt = jt[9]) && void 0 !== bt ? bt : 0);
-          if (null === Ct && "number" === typeof jt[8]) {
-            const bt = lj(tt, nt.PIXEL_UNPACK_BUFFER),
-              dt = bt ? ct.get(bt) : void 0;
-            Ct = dt ? dt.bytes.subarray(jt[8]) : null
+        return sJ
+      })), hZ(JJ, "bufferSubData", (JJ => function() {
+        for (var ZJ = arguments.length, cJ = new Array(ZJ), eJ = 0; eJ < ZJ; eJ++) cJ[eJ] = arguments[eJ];
+        const sJ = iZ(JJ, this, cJ);
+        if (!GJ.inProbe) {
+          var nJ, WJ;
+          const JJ = wZ(this, cJ[0]),
+            ZJ = JJ ? QJ.get(JJ) : void 0,
+            eJ = IZ(cJ[2], null !== (nJ = cJ[3]) && void 0 !== nJ ? nJ : 0, null !== (WJ = cJ[4]) && void 0 !== WJ ? WJ : 0);
+          if (ZJ && eJ) {
+            const JJ = cJ[1];
+            ZJ.bytes.set(eJ.subarray(0, Math.max(0, ZJ.bytes.length - JJ)), JJ), EZ("buffer", ZJ, JJ, eJ.length)
           }
-          if (null === Ct) return void qt.missed++;
-          const Jt = tt.getParameter(nt.UNPACK_ROW_LENGTH) || Dt,
-            Vt = tt.getParameter(nt.UNPACK_SKIP_ROWS),
-            pt = tt.getParameter(nt.UNPACK_SKIP_PIXELS),
-            It = qt.texelBytes;
-          for (let Tt = 0; Tt < Qt; Tt++) {
-            const tt = ((Vt + Tt) * Jt + pt) * It,
-              jt = ((Wt + Tt) * qt.width + Kt) * It;
-            qt.bytes.set(Ct.subarray(tt, tt + Dt * It), jt)
+        }
+        return sJ
+      })), ZJ && (hZ(JJ, "copyBufferSubData", (JJ => function() {
+        for (var ZJ = arguments.length, cJ = new Array(ZJ), eJ = 0; eJ < ZJ; eJ++) cJ[eJ] = arguments[eJ];
+        const sJ = iZ(JJ, this, cJ);
+        if (!GJ.inProbe) {
+          const [JJ, ZJ, eJ, sJ, nJ] = cJ, WJ = wZ(this, JJ), PJ = wZ(this, ZJ), xJ = WJ ? QJ.get(WJ) : void 0, FJ = PJ ? QJ.get(PJ) : void 0;
+          FJ && (xJ ? FJ.bytes.set(xJ.bytes.slice(eJ, eJ + nJ), sJ) : FJ.missed++)
+        }
+        return sJ
+      })), hZ(JJ, "texStorage2D", (JJ => function() {
+        for (var ZJ = arguments.length, cJ = new Array(ZJ), eJ = 0; eJ < ZJ; eJ++) cJ[eJ] = arguments[eJ];
+        const sJ = iZ(JJ, this, cJ),
+          [, , nJ, WJ, PJ] = cJ;
+        if (!GJ.inProbe && (nJ === tJ.RGBA32UI || nJ === tJ.RGBA16UI)) {
+          const JJ = this.getParameter(tJ.TEXTURE_BINDING_2D),
+            ZJ = nJ === tJ.RGBA32UI ? 16 : 8;
+          JJ && (VJ.set(JJ, ZJ), AZ(JJ, WJ * PJ * ZJ, WJ, PJ, ZJ))
+        }
+        return sJ
+      })), hZ(JJ, "texSubImage2D", (JJ => function() {
+        for (var ZJ = arguments.length, cJ = new Array(ZJ), eJ = 0; eJ < ZJ; eJ++) cJ[eJ] = arguments[eJ];
+        const sJ = iZ(JJ, this, cJ);
+        return !GJ.inProbe && cJ.length >= 9 && cJ[0] === tJ.TEXTURE_2D && 0 === cJ[1] && function(JJ, ZJ) {
+          var cJ;
+          const eJ = JJ.getParameter(tJ.TEXTURE_BINDING_2D),
+            sJ = eJ ? QJ.get(eJ) : void 0;
+          if (!sJ) return;
+          const [, , nJ, WJ, PJ, xJ] = ZJ;
+          let FJ = IZ(ZJ[8], null !== (cJ = ZJ[9]) && void 0 !== cJ ? cJ : 0);
+          if (null === FJ && "number" === typeof ZJ[8]) {
+            const cJ = wZ(JJ, tJ.PIXEL_UNPACK_BUFFER),
+              eJ = cJ ? QJ.get(cJ) : void 0;
+            FJ = eJ ? eJ.bytes.subarray(ZJ[8]) : null
           }
-          vj("texture", qt, (Wt * qt.width + Kt) * It, Dt * Qt * It)
-        }(this, bt), qt
-      })), Vj(tt, "copyTexSubImage2D", (tt => function() {
-        for (var jt = arguments.length, bt = new Array(jt), dt = 0; dt < jt; dt++) bt[dt] = arguments[dt];
-        const qt = bt[0] === nt.TEXTURE_2D ? this.getParameter(nt.TEXTURE_BINDING_2D) : null,
-          Kt = qt ? ct.get(qt) : void 0;
-        return Kt && Kt.missed++, Jj(tt, this, bt)
+          if (null === FJ) return void sJ.missed++;
+          const iJ = JJ.getParameter(tJ.UNPACK_ROW_LENGTH) || PJ,
+            hJ = JJ.getParameter(tJ.UNPACK_SKIP_ROWS),
+            SJ = JJ.getParameter(tJ.UNPACK_SKIP_PIXELS),
+            RJ = sJ.texelBytes;
+          for (let CJ = 0; CJ < xJ; CJ++) {
+            const JJ = ((hJ + CJ) * iJ + SJ) * RJ,
+              ZJ = ((WJ + CJ) * sJ.width + nJ) * RJ;
+            sJ.bytes.set(FJ.subarray(JJ, JJ + PJ * RJ), ZJ)
+          }
+          EZ("texture", sJ, (WJ * sJ.width + nJ) * RJ, PJ * xJ * RJ)
+        }(this, cJ), sJ
+      })), hZ(JJ, "copyTexSubImage2D", (JJ => function() {
+        for (var ZJ = arguments.length, cJ = new Array(ZJ), eJ = 0; eJ < ZJ; eJ++) cJ[eJ] = arguments[eJ];
+        const sJ = cJ[0] === tJ.TEXTURE_2D ? this.getParameter(tJ.TEXTURE_BINDING_2D) : null,
+          nJ = sJ ? QJ.get(sJ) : void 0;
+        return nJ && nJ.missed++, iZ(JJ, this, cJ)
       })));
-      for (const bt of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"]) Vj(tt, bt, (tt => function() {
-        for (var jt = arguments.length, dt = new Array(jt), qt = 0; qt < jt; qt++) dt[qt] = arguments[qt];
-        const Kt = Jj(tt, this, dt);
-        return mt.inProbe || Mj(this, bt, dt), Kt
+      for (const cJ of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"]) hZ(JJ, cJ, (JJ => function() {
+        for (var ZJ = arguments.length, eJ = new Array(ZJ), sJ = 0; sJ < ZJ; sJ++) eJ[sJ] = arguments[sJ];
+        const nJ = iZ(JJ, this, eJ);
+        return GJ.inProbe || vZ(this, cJ, eJ), nJ
       }));
-      Vj(tt, "getExtension", (tt => function() {
-        for (var jt = arguments.length, bt = new Array(jt), dt = 0; dt < jt; dt++) bt[dt] = arguments[dt];
-        const qt = Jj(tt, this, bt);
-        return qt && "object" === typeof qt && function(tt, jt, bt) {
-          const dt = {
+      hZ(JJ, "getExtension", (JJ => function() {
+        for (var ZJ = arguments.length, cJ = new Array(ZJ), eJ = 0; eJ < ZJ; eJ++) cJ[eJ] = arguments[eJ];
+        const sJ = iZ(JJ, this, cJ);
+        return sJ && "object" === typeof sJ && function(JJ, ZJ, cJ) {
+          const eJ = {
             WEBGL_multi_draw: ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"],
             ANGLE_instanced_arrays: ["drawArraysInstancedANGLE", "drawElementsInstancedANGLE"]
           };
-          if (!(jt in dt) || bt.bloxdRenderDebug) return;
-          bt.bloxdRenderDebug = !0;
-          for (const qt of dt[jt]) {
-            const jt = bt[qt];
-            "function" === typeof jt && (bt[qt] = function() {
-              for (var dt = arguments.length, Kt = new Array(dt), Wt = 0; Wt < dt; Wt++) Kt[Wt] = arguments[Wt];
-              const Dt = Jj(jt, bt, Kt);
-              return mt.inProbe || Mj(tt, qt, Kt), Dt
+          if (!(ZJ in eJ) || cJ.bloxdRenderDebug) return;
+          cJ.bloxdRenderDebug = !0;
+          for (const sJ of eJ[ZJ]) {
+            const ZJ = cJ[sJ];
+            "function" === typeof ZJ && (cJ[sJ] = function() {
+              for (var eJ = arguments.length, nJ = new Array(eJ), WJ = 0; WJ < eJ; WJ++) nJ[WJ] = arguments[WJ];
+              const PJ = iZ(ZJ, cJ, nJ);
+              return GJ.inProbe || vZ(JJ, sJ, nJ), PJ
             })
           }
-        }(this, bt[0], qt), qt
+        }(this, cJ[0], sJ), sJ
       }))
     }
 
-    function vj(tt, jt, bt, dt) {
-      ij[tt] += dt, Rj < 32 && jt.bytes.length >= 1 << 20 && (Rj++, ut(`upload ${tt} #${jt.id} +${bt} ${dt} B`))
+    function EZ(JJ, ZJ, cJ, eJ) {
+      qZ[JJ] += eJ, jZ < 32 && ZJ.bytes.length >= 1 << 20 && (jZ++, lJ(`upload ${JJ} #${ZJ.id} +${cJ} ${eJ} B`))
     }
 
-    function Oj(tt) {
-      if (!tt.includes("decodeQuad")) return null;
-      return !/^\s*#version 300 es/.test(tt) || /in uvec3 _p2vs_location0\b/.test(tt) ? "inst" : "tex"
+    function HZ(JJ) {
+      if (!JJ.includes("decodeQuad")) return null;
+      return !/^\s*#version 300 es/.test(JJ) || /in uvec3 _p2vs_location0\b/.test(JJ) ? "inst" : "tex"
     }
 
-    function Sj(tt, jt, bt) {
-      var dt;
-      if (bt.checked) return;
-      bt.checked = !0;
-      const qt = tt.getProgramParameter(jt, nt.LINK_STATUS),
-        Kt = (null !== (dt = tt.getProgramInfoLog(jt)) && void 0 !== dt ? dt : "").trim();
-      var Wt;
-      null === bt.terrain && qt || (Pt(`program ${Mt(bt)} ${null!==(Wt=bt.terrain)&&void 0!==Wt?Wt:"other"} link ${qt?"ok":"FAILED"}${Kt?`: ${gt(Kt,300)}`:""}`), Kt && ut(`program ${Mt(bt)} link log:\n${gt(Kt)}`))
+    function aZ(JJ, ZJ, cJ) {
+      var eJ;
+      if (cJ.checked) return;
+      cJ.checked = !0;
+      const sJ = JJ.getProgramParameter(ZJ, tJ.LINK_STATUS),
+        nJ = (null !== (eJ = JJ.getProgramInfoLog(ZJ)) && void 0 !== eJ ? eJ : "").trim();
+      var WJ;
+      null === cJ.terrain && sJ || (KJ(`program ${vJ(cJ)} ${null!==(WJ=cJ.terrain)&&void 0!==WJ?WJ:"other"} link ${sJ?"ok":"FAILED"}${nJ?`: ${NJ(nJ,300)}`:""}`), nJ && lJ(`program ${vJ(cJ)} link log:\n${NJ(nJ)}`))
     }
 
-    function Mj(tt, jt, bt) {
-      var dt;
-      const qt = tt.getParameter(nt.CURRENT_PROGRAM),
-        Kt = qt ? nj.get(qt) : void 0;
-      if (!qt || !Kt) return;
-      const Wt = null !== (dt = Kt.terrain) && void 0 !== dt ? dt : "other",
+    function vZ(JJ, ZJ, cJ) {
+      var eJ;
+      const sJ = JJ.getParameter(tJ.CURRENT_PROGRAM),
+        nJ = sJ ? tZ.get(sJ) : void 0;
+      if (!sJ || !nJ) return;
+      const WJ = null !== (eJ = nJ.terrain) && void 0 !== eJ ? eJ : "other",
         {
-          Dn: Dt,
-          instances: Qt
-        } = function(tt, jt) {
-          switch (tt) {
+          Mg: PJ,
+          instances: xJ
+        } = function(JJ, ZJ) {
+          switch (JJ) {
             case "drawArrays":
               return {
-                Dn: [
-                  [jt[1], jt[2]]
+                Mg: [
+                  [ZJ[1], ZJ[2]]
                 ], instances: 1
               };
             case "drawArraysInstanced":
             case "drawArraysInstancedANGLE":
               return {
-                Dn: [
-                  [jt[1], jt[2]]
-                ], instances: jt[3]
+                Mg: [
+                  [ZJ[1], ZJ[2]]
+                ], instances: ZJ[3]
               };
             case "drawElements":
               return {
-                Dn: [
-                  [0, jt[1]]
+                Mg: [
+                  [0, ZJ[1]]
                 ], instances: 1
               };
             case "drawElementsInstanced":
             case "drawElementsInstancedANGLE":
               return {
-                Dn: [
-                  [0, jt[1]]
-                ], instances: jt[4]
+                Mg: [
+                  [0, ZJ[1]]
+                ], instances: ZJ[4]
               };
             case "multiDrawArraysWEBGL": {
-              const tt = jt[1],
-                bt = jt[3],
-                dt = jt[2],
-                qt = jt[4],
-                Kt = [];
-              for (let Wt = 0; Wt < jt[5]; Wt++) Kt.push([tt[dt + Wt], bt[qt + Wt]]);
+              const JJ = ZJ[1],
+                cJ = ZJ[3],
+                eJ = ZJ[2],
+                sJ = ZJ[4],
+                nJ = [];
+              for (let WJ = 0; WJ < ZJ[5]; WJ++) nJ.push([JJ[eJ + WJ], cJ[sJ + WJ]]);
               return {
-                Dn: Kt,
+                Mg: nJ,
                 instances: 1
               }
             }
             default:
               return {
-                Dn: [], instances: 0
+                Mg: [], instances: 0
               }
           }
-        }(jt, bt),
-        Ct = "inst" === Kt.terrain ? Qt : Dt.reduce(((tt, jt) => {
-          let [, bt] = jt;
-          return tt + bt
+        }(ZJ, cJ),
+        FJ = "inst" === nJ.terrain ? xJ : PJ.reduce(((JJ, ZJ) => {
+          let [, cJ] = ZJ;
+          return JJ + cJ
         }), 0) / 6;
-      if (rj[Wt].draws++, rj[Wt].faces += Ct, null === Kt.terrain) return;
-      if (mt.context = tt, !Kt.firstDraw) {
-        Kt.firstDraw = !0, Sj(tt, qt, Kt), Hj || (Hj = !0, Pt(function(tt) {
-          var jt;
-          const bt = tt.getParameter(nt.DEPTH_FUNC),
-            dt = {
+      if (pZ[WJ].draws++, pZ[WJ].faces += FJ, null === nJ.terrain) return;
+      if (GJ.context = JJ, !nJ.firstDraw) {
+        nJ.firstDraw = !0, aZ(JJ, sJ, nJ), zZ || (zZ = !0, KJ(function(JJ) {
+          var ZJ;
+          const cJ = JJ.getParameter(tJ.DEPTH_FUNC),
+            eJ = {
               513: "less",
               514: "equal",
               515: "lequal",
@@ -1080,319 +1080,319 @@ export const modules = {
               518: "gequal",
               519: "always"
             };
-          let qt = "default framebuffer";
-          if ("DRAW_FRAMEBUFFER" in tt && tt.getParameter(nt.DRAW_FRAMEBUFFER_BINDING)) {
-            const jt = tt;
-            qt = jt.getFramebufferAttachmentParameter(nt.DRAW_FRAMEBUFFER, nt.DEPTH_ATTACHMENT, nt.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(jt.getFramebufferAttachmentParameter(nt.DRAW_FRAMEBUFFER,nt.DEPTH_ATTACHMENT,nt.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(jt.getFramebufferAttachmentParameter(nt.DRAW_FRAMEBUFFER,nt.DEPTH_ATTACHMENT,nt.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
+          let sJ = "default framebuffer";
+          if ("DRAW_FRAMEBUFFER" in JJ && JJ.getParameter(tJ.DRAW_FRAMEBUFFER_BINDING)) {
+            const ZJ = JJ;
+            sJ = ZJ.getFramebufferAttachmentParameter(tJ.DRAW_FRAMEBUFFER, tJ.DEPTH_ATTACHMENT, tJ.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(ZJ.getFramebufferAttachmentParameter(tJ.DRAW_FRAMEBUFFER,tJ.DEPTH_ATTACHMENT,tJ.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(ZJ.getFramebufferAttachmentParameter(tJ.DRAW_FRAMEBUFFER,tJ.DEPTH_ATTACHMENT,tJ.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
           }
-          const Kt = tt.getParameter(nt.DEPTH_CLEAR_VALUE);
-          return `depth ${null!==(jt=dt[bt])&&void 0!==jt?jt:`0x${bt.toString(16)}`} clear ${Kt}${516===bt||518===bt?" (reverse-Z)":""}, samples ${String(tt.getParameter(nt.SAMPLES))}, ${qt}`
-        }(tt)));
-        const bt = tt.getError();
-        bt !== nt.NO_ERROR && oj.gl < Qj && (oj.gl++, Pt(`GL error 0x${bt.toString(16)} after program ${Mt(Kt)}'s first terrain draw (${jt})`))
+          const nJ = JJ.getParameter(tJ.DEPTH_CLEAR_VALUE);
+          return `depth ${null!==(ZJ=eJ[cJ])&&void 0!==ZJ?ZJ:`0x${cJ.toString(16)}`} clear ${nJ}${516===cJ||518===cJ?" (reverse-Z)":""}, samples ${String(JJ.getParameter(tJ.SAMPLES))}, ${sJ}`
+        }(JJ)));
+        const cJ = JJ.getError();
+        cJ !== tJ.NO_ERROR && gZ.gl < xZ && (gZ.gl++, KJ(`GL error 0x${cJ.toString(16)} after program ${vJ(nJ)}'s first terrain draw (${ZJ})`))
       }
-      const Jt = mt.pendingCheck;
-      null !== Jt && (Jt.terrainDraws++, Jt.draws.length < Cj && Xt(tt, qt, Kt, jt, Dt, Qt))
+      const iJ = GJ.pendingCheck;
+      null !== iJ && (iJ.terrainDraws++, iJ.draws.length < FZ && yJ(JJ, sJ, nJ, ZJ, PJ, xJ))
     }
-    let Hj = !1;
-    const cj = new WeakSet;
-    var sj = bt(5264),
-      mj = bt(5483);
-    const ej = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
-    let Uj = !1;
-    const Gj = new WeakSet,
-      xj = new WeakMap,
-      hj = new WeakMap,
-      Zj = {
+    let zZ = !1;
+    const QZ = new WeakSet;
+    var VZ = cJ(5310),
+      GZ = cJ(5564);
+    const kZ = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
+    let dZ = !1;
+    const MZ = new WeakSet,
+      YZ = new WeakMap,
+      uZ = new WeakMap,
+      OZ = {
         uncaptured: 0,
         compile: 0,
         rejected: 0
       };
-    let Pj = 0,
-      uj = !1,
-      gj = null,
-      Xj = {
+    let KZ = 0,
+      lZ = !1,
+      NZ = null,
+      yZ = {
         draws: 0,
         faces: 0
       };
 
-    function Ej(tt) {
-      const jt = globalThis[tt];
-      return null === jt || void 0 === jt ? void 0 : jt.prototype
+    function DZ(JJ) {
+      const ZJ = globalThis[JJ];
+      return null === ZJ || void 0 === ZJ ? void 0 : ZJ.prototype
     }
 
-    function Fj(tt) {
-      return tt && "function" === typeof tt[Symbol.iterator] ? [...tt].sort().join(" ") : ""
+    function BZ(JJ) {
+      return JJ && "function" === typeof JJ[Symbol.iterator] ? [...JJ].sort().join(" ") : ""
     }
 
-    function yj(tt, jt) {
-      const bt = null !== tt && void 0 !== tt ? tt : {},
-        dt = null !== jt && void 0 !== jt ? jt : Object.keys(Object.getPrototypeOf(bt)).concat(Object.keys(bt));
-      return [...new Set(dt)].filter((tt => "number" === typeof bt[tt])).map((tt => `${tt} ${String(bt[tt])}`)).join(", ")
+    function rZ(JJ, ZJ) {
+      const cJ = null !== JJ && void 0 !== JJ ? JJ : {},
+        eJ = null !== ZJ && void 0 !== ZJ ? ZJ : Object.keys(Object.getPrototypeOf(cJ)).concat(Object.keys(cJ));
+      return [...new Set(eJ)].filter((JJ => "number" === typeof cJ[JJ])).map((JJ => `${JJ} ${String(cJ[JJ])}`)).join(", ")
     }
 
-    function Lj(tt, jt) {
-      var bt;
-      const dt = null !== (bt = jt.vertex) && void 0 !== bt ? bt : {};
-      if (dt.module && Gj.has(dt.module)) {
-        var qt;
-        const bt = String(null !== (qt = dt.entryPoint) && void 0 !== qt ? qt : "");
-        if (bt.startsWith("vs_packed") && xj.set(tt, bt), !uj) {
-          var Kt, Wt, Dt, Qt, Ct;
-          uj = !0;
-          const tt = null !== (Kt = jt.depthStencil) && void 0 !== Kt ? Kt : {},
-            dt = null !== (Wt = jt.multisample) && void 0 !== Wt ? Wt : {},
-            qt = String(null !== (Dt = tt.depthCompare) && void 0 !== Dt ? Dt : "");
-          Pt(`WebGPU terrain pipeline ${bt}: depth ${String(null!==(Qt=tt.format)&&void 0!==Qt?Qt:"none")} ${qt}${qt.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(Ct=dt.count)&&void 0!==Ct?Ct:1)}`)
+    function mZ(JJ, ZJ) {
+      var cJ;
+      const eJ = null !== (cJ = ZJ.vertex) && void 0 !== cJ ? cJ : {};
+      if (eJ.module && MZ.has(eJ.module)) {
+        var sJ;
+        const cJ = String(null !== (sJ = eJ.entryPoint) && void 0 !== sJ ? sJ : "");
+        if (cJ.startsWith("vs_packed") && YZ.set(JJ, cJ), !lZ) {
+          var nJ, WJ, PJ, xJ, FJ;
+          lZ = !0;
+          const JJ = null !== (nJ = ZJ.depthStencil) && void 0 !== nJ ? nJ : {},
+            eJ = null !== (WJ = ZJ.multisample) && void 0 !== WJ ? WJ : {},
+            sJ = String(null !== (PJ = JJ.depthCompare) && void 0 !== PJ ? PJ : "");
+          KJ(`WebGPU terrain pipeline ${cJ}: depth ${String(null!==(xJ=JJ.format)&&void 0!==xJ?xJ:"none")} ${sJ}${sJ.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(FJ=eJ.count)&&void 0!==FJ?FJ:1)}`)
         }
       }
     }
 
-    function kj(tt) {
-      Vj(tt, "setPipeline", (tt => function() {
-        for (var jt = arguments.length, bt = new Array(jt), dt = 0; dt < jt; dt++) bt[dt] = arguments[dt];
-        return hj.set(this, bt[0]), Jj(tt, this, bt)
+    function fZ(JJ) {
+      hZ(JJ, "setPipeline", (JJ => function() {
+        for (var ZJ = arguments.length, cJ = new Array(ZJ), eJ = 0; eJ < ZJ; eJ++) cJ[eJ] = arguments[eJ];
+        return uZ.set(this, cJ[0]), iZ(JJ, this, cJ)
       }));
-      for (const jt of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"]) Vj(tt, jt, (tt => function() {
-        const bt = hj.get(this),
-          dt = bt ? xj.get(bt) : void 0;
-        for (var qt = arguments.length, Kt = new Array(qt), Wt = 0; Wt < qt; Wt++) Kt[Wt] = arguments[Wt];
-        return void 0 !== dt && fj(jt, dt, Kt), Jj(tt, this, Kt)
+      for (const ZJ of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"]) hZ(JJ, ZJ, (JJ => function() {
+        const cJ = uZ.get(this),
+          eJ = cJ ? YZ.get(cJ) : void 0;
+        for (var sJ = arguments.length, nJ = new Array(sJ), WJ = 0; WJ < sJ; WJ++) nJ[WJ] = arguments[WJ];
+        return void 0 !== eJ && XZ(ZJ, eJ, nJ), iZ(JJ, this, nJ)
       }))
     }
 
-    function fj(tt, jt, bt) {
-      var dt;
-      (Xj.draws++, "draw" === tt || "drawIndexed" === tt) && (Xj.faces += bt[0] * (null !== (dt = bt[1]) && void 0 !== dt ? dt : 1) / 6);
-      if (null !== gj && gj.length < Cj) {
-        const dt = ("draw" === tt ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === tt ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((jt, dt) => {
-          const qt = tt.endsWith("Indirect") ? bt[1] : bt[dt];
-          return `${jt} ${String(null!==qt&&void 0!==qt?qt:"instances"===jt?1:0)}`
+    function XZ(JJ, ZJ, cJ) {
+      var eJ;
+      (yZ.draws++, "draw" === JJ || "drawIndexed" === JJ) && (yZ.faces += cJ[0] * (null !== (eJ = cJ[1]) && void 0 !== eJ ? eJ : 1) / 6);
+      if (null !== NZ && NZ.length < FZ) {
+        const eJ = ("draw" === JJ ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === JJ ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((ZJ, eJ) => {
+          const sJ = JJ.endsWith("Indirect") ? cJ[1] : cJ[eJ];
+          return `${ZJ} ${String(null!==sJ&&void 0!==sJ?sJ:"instances"===ZJ?1:0)}`
         }));
-        gj.push(`  ${jt} ${tt} ${dt.join(" ")}`)
+        NZ.push(`  ${ZJ} ${JJ} ${eJ.join(" ")}`)
       }
     }
 
-    function wj() {
-      if (Uj || "undefined" === typeof navigator || !("gpu" in navigator)) return;
-      Uj = !0, Vj(Ej("GPU"), "requestAdapter", (tt => function() {
-        for (var jt = arguments.length, bt = new Array(jt), dt = 0; dt < jt; dt++) bt[dt] = arguments[dt];
-        return Jj(tt, this, bt).then((tt => {
-          var jt;
-          tt ? function(tt) {
-            var jt;
-            const bt = null !== (jt = tt.info) && void 0 !== jt ? jt : {};
-            Pt(`WebGPU adapter ${["vendor","architecture","device","description"].map((tt=>{var jt;return`${tt} "${String(null!==(jt=bt[tt])&&void 0!==jt?jt:"")}"`})).join(" ")}${tt.isFallbackAdapter?" (fallback)":""}`), Pt(`WebGPU adapter features ${Fj(tt.features)}`), Pt(`WebGPU adapter limits ${yj(tt.limits,ej)}`), ut(`WebGPU adapter all limits ${yj(tt.limits,null)}`)
-          }(tt) : Pt(`WebGPU requestAdapter(${JSON.stringify(null!==(jt=bt[0])&&void 0!==jt?jt:{})}) gave none`);
-          return tt
+    function UZ() {
+      if (dZ || "undefined" === typeof navigator || !("gpu" in navigator)) return;
+      dZ = !0, hZ(DZ("GPU"), "requestAdapter", (JJ => function() {
+        for (var ZJ = arguments.length, cJ = new Array(ZJ), eJ = 0; eJ < ZJ; eJ++) cJ[eJ] = arguments[eJ];
+        return iZ(JJ, this, cJ).then((JJ => {
+          var ZJ;
+          JJ ? function(JJ) {
+            var ZJ;
+            const cJ = null !== (ZJ = JJ.info) && void 0 !== ZJ ? ZJ : {};
+            KJ(`WebGPU adapter ${["vendor","architecture","device","description"].map((JJ=>{var ZJ;return`${JJ} "${String(null!==(ZJ=cJ[JJ])&&void 0!==ZJ?ZJ:"")}"`})).join(" ")}${JJ.isFallbackAdapter?" (fallback)":""}`), KJ(`WebGPU adapter features ${BZ(JJ.features)}`), KJ(`WebGPU adapter limits ${rZ(JJ.limits,kZ)}`), lJ(`WebGPU adapter all limits ${rZ(JJ.limits,null)}`)
+          }(JJ) : KJ(`WebGPU requestAdapter(${JSON.stringify(null!==(ZJ=cJ[0])&&void 0!==ZJ?ZJ:{})}) gave none`);
+          return JJ
         }))
-      })), Vj(Ej("GPUAdapter"), "requestDevice", (tt => function() {
-        for (var jt = arguments.length, bt = new Array(jt), dt = 0; dt < jt; dt++) bt[dt] = arguments[dt];
-        return Jj(tt, this, bt).then((tt => (function(tt) {
-          Pt(`WebGPU device features ${Fj(tt.features)}`), Pt(`WebGPU device limits ${yj(tt.limits,ej)}`), tt.addEventListener("uncapturederror", (tt => {
-            if (Zj.uncaptured < Qj) {
-              var jt, bt, dt;
-              Zj.uncaptured++;
-              const qt = tt.error;
-              Pt(`WebGPU uncaptured ${null!==(jt=null===qt||void 0===qt||null===(bt=qt.constructor)||void 0===bt?void 0:bt.name)&&void 0!==jt?jt:"error"}: ${gt(String(null!==(dt=null===qt||void 0===qt?void 0:qt.message)&&void 0!==dt?dt:""),600)}`)
+      })), hZ(DZ("GPUAdapter"), "requestDevice", (JJ => function() {
+        for (var ZJ = arguments.length, cJ = new Array(ZJ), eJ = 0; eJ < ZJ; eJ++) cJ[eJ] = arguments[eJ];
+        return iZ(JJ, this, cJ).then((JJ => (function(JJ) {
+          KJ(`WebGPU device features ${BZ(JJ.features)}`), KJ(`WebGPU device limits ${rZ(JJ.limits,kZ)}`), JJ.addEventListener("uncapturederror", (JJ => {
+            if (OZ.uncaptured < xZ) {
+              var ZJ, cJ, eJ;
+              OZ.uncaptured++;
+              const sJ = JJ.error;
+              KJ(`WebGPU uncaptured ${null!==(ZJ=null===sJ||void 0===sJ||null===(cJ=sJ.constructor)||void 0===cJ?void 0:cJ.name)&&void 0!==ZJ?ZJ:"error"}: ${NJ(String(null!==(eJ=null===sJ||void 0===sJ?void 0:sJ.message)&&void 0!==eJ?eJ:""),600)}`)
             }
           }));
-          const jt = tt.lost;
-          null === jt || void 0 === jt || jt.then((tt => {
-            var jt;
-            Pt(`WebGPU device lost (${String(tt.reason)}): ${gt(String(null!==(jt=tt.message)&&void 0!==jt?jt:""),600)}`)
+          const ZJ = JJ.lost;
+          null === ZJ || void 0 === ZJ || ZJ.then((JJ => {
+            var ZJ;
+            KJ(`WebGPU device lost (${String(JJ.reason)}): ${NJ(String(null!==(ZJ=JJ.message)&&void 0!==ZJ?ZJ:""),600)}`)
           }))
-        }(tt), tt)), (tt => {
-          throw Pt(`WebGPU requestDevice failed: ${String(tt)}`), tt
+        }(JJ), JJ)), (JJ => {
+          throw KJ(`WebGPU requestDevice failed: ${String(JJ)}`), JJ
         }))
       }));
-      const tt = Ej("GPUDevice");
-      Vj(tt, "createShaderModule", (tt => function() {
-        for (var jt, bt, dt = arguments.length, qt = new Array(dt), Kt = 0; Kt < dt; Kt++) qt[Kt] = arguments[Kt];
-        const Wt = Jj(tt, this, qt);
-        return function(tt, jt) {
-          const bt = jt.includes("decodeQuad");
-          bt && Gj.add(tt);
-          const dt = tt.getCompilationInfo;
-          null === dt || void 0 === dt || dt.call(tt).then((tt => {
-            if (0 === tt.messages.length && !bt) return;
-            const jt = {};
-            for (const bt of tt.messages) {
-              var dt;
-              jt[String(bt.type)] = (null !== (dt = jt[String(bt.type)]) && void 0 !== dt ? dt : 0) + 1
+      const JJ = DZ("GPUDevice");
+      hZ(JJ, "createShaderModule", (JJ => function() {
+        for (var ZJ, cJ, eJ = arguments.length, sJ = new Array(eJ), nJ = 0; nJ < eJ; nJ++) sJ[nJ] = arguments[nJ];
+        const WJ = iZ(JJ, this, sJ);
+        return function(JJ, ZJ) {
+          const cJ = ZJ.includes("decodeQuad");
+          cJ && MZ.add(JJ);
+          const eJ = JJ.getCompilationInfo;
+          null === eJ || void 0 === eJ || eJ.call(JJ).then((JJ => {
+            if (0 === JJ.messages.length && !cJ) return;
+            const ZJ = {};
+            for (const cJ of JJ.messages) {
+              var eJ;
+              ZJ[String(cJ.type)] = (null !== (eJ = ZJ[String(cJ.type)]) && void 0 !== eJ ? eJ : 0) + 1
             }
-            const qt = tt.messages.map((tt => `${String(tt.type)} ${String(tt.lineNum)}:${String(tt.linePos)} ${String(tt.message)}`)).join("\n");
-            Zj.compile < Qj && (Zj.compile++, Pt(`WebGPU ${bt?"terrain ":""}shader module compiled: ${JSON.stringify(jt)}${qt?` first: ${gt(qt.split("\n")[0],300)}`:""}`)), qt && ut(`WebGPU shader module messages:\n${gt(qt)}`)
+            const sJ = JJ.messages.map((JJ => `${String(JJ.type)} ${String(JJ.lineNum)}:${String(JJ.linePos)} ${String(JJ.message)}`)).join("\n");
+            OZ.compile < xZ && (OZ.compile++, KJ(`WebGPU ${cJ?"terrain ":""}shader module compiled: ${JSON.stringify(ZJ)}${sJ?` first: ${NJ(sJ.split("\n")[0],300)}`:""}`)), sJ && lJ(`WebGPU shader module messages:\n${NJ(sJ)}`)
           }))
-        }(Wt, String(null !== (jt = (null !== (bt = qt[0]) && void 0 !== bt ? bt : {}).code) && void 0 !== jt ? jt : "")), Wt
-      })), Vj(tt, "createRenderPipeline", (tt => function() {
-        for (var jt, bt = arguments.length, dt = new Array(bt), qt = 0; qt < bt; qt++) dt[qt] = arguments[qt];
-        const Kt = Jj(tt, this, dt);
-        return Lj(Kt, null !== (jt = dt[0]) && void 0 !== jt ? jt : {}), Kt
-      })), Vj(tt, "createRenderPipelineAsync", (tt => function() {
-        for (var jt = arguments.length, bt = new Array(jt), dt = 0; dt < jt; dt++) bt[dt] = arguments[dt];
-        return Jj(tt, this, bt).then((tt => {
-          var jt;
-          return Lj(tt, null !== (jt = bt[0]) && void 0 !== jt ? jt : {}), tt
-        }), (tt => {
-          var jt;
-          throw function(tt, jt) {
-            var bt, dt, qt;
-            if (Zj.rejected >= Qj) return;
-            Zj.rejected++;
+        }(WJ, String(null !== (ZJ = (null !== (cJ = sJ[0]) && void 0 !== cJ ? cJ : {}).code) && void 0 !== ZJ ? ZJ : "")), WJ
+      })), hZ(JJ, "createRenderPipeline", (JJ => function() {
+        for (var ZJ, cJ = arguments.length, eJ = new Array(cJ), sJ = 0; sJ < cJ; sJ++) eJ[sJ] = arguments[sJ];
+        const nJ = iZ(JJ, this, eJ);
+        return mZ(nJ, null !== (ZJ = eJ[0]) && void 0 !== ZJ ? ZJ : {}), nJ
+      })), hZ(JJ, "createRenderPipelineAsync", (JJ => function() {
+        for (var ZJ = arguments.length, cJ = new Array(ZJ), eJ = 0; eJ < ZJ; eJ++) cJ[eJ] = arguments[eJ];
+        return iZ(JJ, this, cJ).then((JJ => {
+          var ZJ;
+          return mZ(JJ, null !== (ZJ = cJ[0]) && void 0 !== ZJ ? ZJ : {}), JJ
+        }), (JJ => {
+          var ZJ;
+          throw function(JJ, ZJ) {
+            var cJ, eJ, sJ;
+            if (OZ.rejected >= xZ) return;
+            OZ.rejected++;
             const {
-              reason: Kt,
-              message: Wt
-            } = null !== jt && void 0 !== jt ? jt : {}, Dt = String(null !== (bt = (null !== (dt = tt.vertex) && void 0 !== dt ? dt : {}).entryPoint) && void 0 !== bt ? bt : "");
-            Pt(`WebGPU pipeline "${String(null!==(qt=tt.label)&&void 0!==qt?qt:"")}" ${Dt} rejected (${String(null!==Kt&&void 0!==Kt?Kt:"no reason")}): ${gt(String(null!==Wt&&void 0!==Wt?Wt:jt),600)}`)
-          }(null !== (jt = bt[0]) && void 0 !== jt ? jt : {}, tt), tt
+              reason: nJ,
+              message: WJ
+            } = null !== ZJ && void 0 !== ZJ ? ZJ : {}, PJ = String(null !== (cJ = (null !== (eJ = JJ.vertex) && void 0 !== eJ ? eJ : {}).entryPoint) && void 0 !== cJ ? cJ : "");
+            KJ(`WebGPU pipeline "${String(null!==(sJ=JJ.label)&&void 0!==sJ?sJ:"")}" ${PJ} rejected (${String(null!==nJ&&void 0!==nJ?nJ:"no reason")}): ${NJ(String(null!==WJ&&void 0!==WJ?WJ:ZJ),600)}`)
+          }(null !== (ZJ = cJ[0]) && void 0 !== ZJ ? ZJ : {}, JJ), JJ
         }))
-      })), Vj(Ej("GPUCanvasContext"), "configure", (tt => function() {
-        for (var jt, bt = arguments.length, dt = new Array(bt), qt = 0; qt < bt; qt++) dt[qt] = arguments[qt];
-        const Kt = null !== (jt = dt[0]) && void 0 !== jt ? jt : {};
-        var Wt, Dt;
-        Pj++ < 3 && Pt(`WebGPU canvas ${String(Kt.format)} ${String(null!==(Wt=Kt.colorSpace)&&void 0!==Wt?Wt:"srgb")} alpha ${String(null!==(Dt=Kt.alphaMode)&&void 0!==Dt?Dt:"opaque")}`);
-        return Jj(tt, this, dt)
-      })), kj(Ej("GPURenderPassEncoder")), kj(Ej("GPURenderBundleEncoder"))
+      })), hZ(DZ("GPUCanvasContext"), "configure", (JJ => function() {
+        for (var ZJ, cJ = arguments.length, eJ = new Array(cJ), sJ = 0; sJ < cJ; sJ++) eJ[sJ] = arguments[sJ];
+        const nJ = null !== (ZJ = eJ[0]) && void 0 !== ZJ ? ZJ : {};
+        var WJ, PJ;
+        KZ++ < 3 && KJ(`WebGPU canvas ${String(nJ.format)} ${String(null!==(WJ=nJ.colorSpace)&&void 0!==WJ?WJ:"srgb")} alpha ${String(null!==(PJ=nJ.alphaMode)&&void 0!==PJ?PJ:"opaque")}`);
+        return iZ(JJ, this, eJ)
+      })), fZ(DZ("GPURenderPassEncoder")), fZ(DZ("GPURenderBundleEncoder"))
     }
-    const Aj = 1e4,
-      tb = 6e4,
-      jb = 5e3,
-      bb = 3e3,
-      db = 100;
-    let qb = null,
-      Kb = !1,
-      Wb = {
-        ...sj.d
+    const TZ = 1e4,
+      oZ = 6e4,
+      Jc = 5e3,
+      Zc = 3e3,
+      cc = 100;
+    let ec = null,
+      sc = !1,
+      nc = {
+        ...VZ.e
       },
-      Db = !1,
-      ab = null,
-      Qb = 0,
-      Cb = () => {};
-    const Jb = new Promise((tt => {
-      Cb = tt
+      Wc = !1,
+      Pc = null,
+      xc = 0,
+      Fc = () => {};
+    const ic = new Promise((JJ => {
+      Fc = JJ
     }));
 
-    function Vb() {
-      var tt;
-      Kb || (Kb = !0, Wb = Object.assign(window.bloxdRenderDebug ??= {
-        ...sj.d
+    function hc() {
+      var JJ;
+      sc || (sc = !0, nc = Object.assign(window.bloxdRenderDebug ??= {
+        ...VZ.e
       }, {
-        faceCull: "0" === (0, Kt.m)("faceCull") ? "0" : "1",
-        adrenoProbe: null !== (tt = (0, Kt.m)("adrenoProbe")) && void 0 !== tt ? tt : ""
-      }), Pt("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), pj || "undefined" === typeof window || (pj = !0, "undefined" !== typeof WebGL2RenderingContext && Nj(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && Nj(WebGLRenderingContext.prototype, !1)), wj(), (0, Kt.d)("renderProbe", (() => {
-        rb("console")
-      })), nb(), setInterval(Rb, jb))
+        faceCull: "0" === (0, nJ.p)("faceCull") ? "0" : "1",
+        adrenoProbe: null !== (JJ = (0, nJ.p)("adrenoProbe")) && void 0 !== JJ ? JJ : ""
+      }), KJ("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), SZ || "undefined" === typeof window || (SZ = !0, "undefined" !== typeof WebGL2RenderingContext && bZ(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && bZ(WebGLRenderingContext.prototype, !1)), UZ(), (0, nJ.b)("renderProbe", (() => {
+        pc("console")
+      })), tc(), setInterval(jc, Jc))
     }
 
-    function pb(tt) {
-      var jt, bt;
-      Vb(), qb = null !== (jt = null === tt || void 0 === tt ? void 0 : tt.backend) && void 0 !== jt ? jt : null;
-      const dt = `, renderer param ${null!==(bt=(0,Kt.m)("renderer"))&&void 0!==bt?bt:"none"}, faceCull ${"0"===Wb.faceCull?"off (whole parts)":"on"}, adrenoProbe ${Wb.adrenoProbe||"none"}`;
-      Pt(`${(0,mj.b)(tt)}${null===tt?"":dt}`)
+    function Sc(JJ) {
+      var ZJ, cJ;
+      hc(), ec = null !== (ZJ = null === JJ || void 0 === JJ ? void 0 : JJ.backend) && void 0 !== ZJ ? ZJ : null;
+      const eJ = `, renderer param ${null!==(cJ=(0,nJ.p)("renderer"))&&void 0!==cJ?cJ:"none"}, faceCull ${"0"===nc.faceCull?"off (whole parts)":"on"}, adrenoProbe ${nc.adrenoProbe||"none"}`;
+      KJ(`${(0,GZ.e)(JJ)}${null===JJ?"":eJ}`)
     }
 
-    function Ib() {
-      const tt = performance.now(),
-        jt = Tb(Jb, Aj, tb).then((jt => rb(`${Math.round((performance.now()-tt)/1e3)} s after playable${jt?"":", no terrain drawn yet"}`)));
-      (0, qt.b)(Pt, (async () => {
-        await jt, await ab
+    function Rc() {
+      const JJ = performance.now(),
+        ZJ = Cc(ic, TZ, oZ).then((ZJ => pc(`${Math.round((performance.now()-JJ)/1e3)} s after playable${ZJ?"":", no terrain drawn yet"}`)));
+      (0, sJ.b)(KJ, (async () => {
+        await ZJ, await Pc
       }))
     }
-    async function Tb(tt, jt, bt) {
-      const qt = (0, dt.b)(bt).then((() => !1));
-      return await (0, dt.b)(jt), Promise.race([tt.then((() => !0)), qt])
+    async function Cc(JJ, ZJ, cJ) {
+      const sJ = (0, eJ.c)(cJ).then((() => !1));
+      return await (0, eJ.c)(ZJ), Promise.race([JJ.then((() => !0)), sJ])
     }
 
-    function nb() {
+    function tc() {
       requestAnimationFrame((() => {
-        Qb++, nb()
+        xc++, tc()
       }))
     }
 
-    function ob() {
-      var tt, jt, bt;
-      if (Db) return;
-      (Db = !0, Pt(`renderer caps ${null!==(tt=Wb.caps)&&void 0!==tt?tt:"(not noted)"}; terrain fetch ${null!==(jt=Wb.fetch)&&void 0!==jt?jt:"(not noted)"}`), Wb.adrenoProbe) && Pt(`adrenoProbe ${Wb.adrenoProbe} asked; in force (storage fetch only): ${null!==(bt=Wb.probe)&&void 0!==bt?bt:"(not noted)"}`);
-      const dt = mt.context;
-      if (dt) {
-        for (const tt of function(tt) {
-            var jt;
-            const bt = [],
-              dt = tt.getExtension("WEBGL_debug_renderer_info"),
-              qt = dt ? tt.getParameter(dt.UNMASKED_VENDOR_WEBGL) : "(masked)",
-              Kt = dt ? tt.getParameter(dt.UNMASKED_RENDERER_WEBGL) : "(masked)";
-            bt.push(`GL ${String(tt.getParameter(tt.VERSION))} | ${String(tt.getParameter(tt.SHADING_LANGUAGE_VERSION))} | ${String(tt.getParameter(tt.VENDOR))} / ${String(tt.getParameter(tt.RENDERER))}`), bt.push(`GL unmasked ${qt} / ${Kt}`);
-            const Wt = [
-              ["MAX_TEXTURE_SIZE", tt.MAX_TEXTURE_SIZE],
-              ["MAX_VERTEX_ATTRIBS", tt.MAX_VERTEX_ATTRIBS],
-              ["MAX_VERTEX_UNIFORM_VECTORS", tt.MAX_VERTEX_UNIFORM_VECTORS],
-              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", tt.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
-              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", tt.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
-              ["MAX_VARYING_VECTORS", tt.MAX_VARYING_VECTORS],
-              ["MAX_RENDERBUFFER_SIZE", tt.MAX_RENDERBUFFER_SIZE]
+    function gc() {
+      var JJ, ZJ, cJ;
+      if (Wc) return;
+      (Wc = !0, KJ(`renderer caps ${null!==(JJ=nc.caps)&&void 0!==JJ?JJ:"(not noted)"}; terrain fetch ${null!==(ZJ=nc.fetch)&&void 0!==ZJ?ZJ:"(not noted)"}`), nc.adrenoProbe) && KJ(`adrenoProbe ${nc.adrenoProbe} asked; in force (storage fetch only): ${null!==(cJ=nc.probe)&&void 0!==cJ?cJ:"(not noted)"}`);
+      const eJ = GJ.context;
+      if (eJ) {
+        for (const JJ of function(JJ) {
+            var ZJ;
+            const cJ = [],
+              eJ = JJ.getExtension("WEBGL_debug_renderer_info"),
+              sJ = eJ ? JJ.getParameter(eJ.UNMASKED_VENDOR_WEBGL) : "(masked)",
+              nJ = eJ ? JJ.getParameter(eJ.UNMASKED_RENDERER_WEBGL) : "(masked)";
+            cJ.push(`GL ${String(JJ.getParameter(JJ.VERSION))} | ${String(JJ.getParameter(JJ.SHADING_LANGUAGE_VERSION))} | ${String(JJ.getParameter(JJ.VENDOR))} / ${String(JJ.getParameter(JJ.RENDERER))}`), cJ.push(`GL unmasked ${sJ} / ${nJ}`);
+            const WJ = [
+              ["MAX_TEXTURE_SIZE", JJ.MAX_TEXTURE_SIZE],
+              ["MAX_VERTEX_ATTRIBS", JJ.MAX_VERTEX_ATTRIBS],
+              ["MAX_VERTEX_UNIFORM_VECTORS", JJ.MAX_VERTEX_UNIFORM_VECTORS],
+              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", JJ.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
+              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", JJ.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
+              ["MAX_VARYING_VECTORS", JJ.MAX_VARYING_VECTORS],
+              ["MAX_RENDERBUFFER_SIZE", JJ.MAX_RENDERBUFFER_SIZE]
             ];
-            "MAX_UNIFORM_BLOCK_SIZE" in tt && Wt.push(["MAX_UNIFORM_BLOCK_SIZE", tt.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", tt.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", tt.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", tt.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), bt.push(`GL limits ${Wt.map((jt=>{let[bt,dt]=jt;return`${bt} ${String(tt.getParameter(dt))}`})).join(", ")}`);
-            const Dt = (jt, bt) => {
-              const dt = tt.getShaderPrecisionFormat(jt, tt.HIGH_FLOAT),
-                qt = tt.getShaderPrecisionFormat(jt, tt.HIGH_INT);
-              return `${bt} highp float ${dt?`${dt.rangeMin}/${dt.rangeMax}/${dt.precision}`:"?"} int ${qt?`${qt.rangeMin}/${qt.rangeMax}/${qt.precision}`:"?"}`
+            "MAX_UNIFORM_BLOCK_SIZE" in JJ && WJ.push(["MAX_UNIFORM_BLOCK_SIZE", JJ.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", JJ.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", JJ.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", JJ.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), cJ.push(`GL limits ${WJ.map((ZJ=>{let[cJ,eJ]=ZJ;return`${cJ} ${String(JJ.getParameter(eJ))}`})).join(", ")}`);
+            const PJ = (ZJ, cJ) => {
+              const eJ = JJ.getShaderPrecisionFormat(ZJ, JJ.HIGH_FLOAT),
+                sJ = JJ.getShaderPrecisionFormat(ZJ, JJ.HIGH_INT);
+              return `${cJ} highp float ${eJ?`${eJ.rangeMin}/${eJ.rangeMax}/${eJ.precision}`:"?"} int ${sJ?`${sJ.rangeMin}/${sJ.rangeMax}/${sJ.precision}`:"?"}`
             };
-            bt.push(`GL precision ${Dt(tt.VERTEX_SHADER,"VS")}, ${Dt(tt.FRAGMENT_SHADER,"FS")}`);
-            const Qt = tt.getContextAttributes();
-            return bt.push(`GL context ${JSON.stringify(Qt)} drawingBuffer ${tt.drawingBufferWidth}x${tt.drawingBufferHeight}${"drawingBufferFormat"in tt?` format 0x${Number(tt.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in tt?` ${String(tt.drawingBufferColorSpace)}`:""}`), bt.push(`GL extensions ${(null!==(jt=tt.getSupportedExtensions())&&void 0!==jt?jt:[]).join(" ")}`), bt
-          }(dt)) Pt(tt);
+            cJ.push(`GL precision ${PJ(JJ.VERTEX_SHADER,"VS")}, ${PJ(JJ.FRAGMENT_SHADER,"FS")}`);
+            const xJ = JJ.getContextAttributes();
+            return cJ.push(`GL context ${JSON.stringify(xJ)} drawingBuffer ${JJ.drawingBufferWidth}x${JJ.drawingBufferHeight}${"drawingBufferFormat"in JJ?` format 0x${Number(JJ.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in JJ?` ${String(JJ.drawingBufferColorSpace)}`:""}`), cJ.push(`GL extensions ${(null!==(ZJ=JJ.getSupportedExtensions())&&void 0!==ZJ?ZJ:[]).join(" ")}`), cJ
+          }(eJ)) KJ(JJ);
         ! function() {
-          if (!mt.context) return;
-          let tt = 0,
-            jt = 0;
-          for (const [bt, dt] of Ht) !dt.gl.isContextLost() && dt.gl.isProgram(bt) && (jt++, Sj(dt.gl, bt, dt), null !== dt.terrain && tt++);
-          Pt(`programs: ${jt} live of ${Ht.length} linked, ${tt} packed terrain; CPU page copies ${Math.round(mt.shadowBytes/1048576)} MiB (${mt.uncopied} over budget)`)
+          if (!GJ.context) return;
+          let JJ = 0,
+            ZJ = 0;
+          for (const [cJ, eJ] of zJ) !eJ.gl.isContextLost() && eJ.gl.isProgram(cJ) && (ZJ++, aZ(eJ.gl, cJ, eJ), null !== eJ.terrain && JJ++);
+          KJ(`programs: ${ZJ} live of ${zJ.length} linked, ${JJ} packed terrain; CPU page copies ${Math.round(GJ.shadowBytes/1048576)} MiB (${GJ.uncopied} over budget)`)
         }()
       }
     }
 
-    function rb(tt) {
-      return ab ??= async function(tt) {
-        ob(), "webgpu" === qb ? (ib(), "1" === Wb.slotCheck && Pt("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), Wb.slotCheck = "1", await
-          function(tt) {
-            if (null !== gj) return Promise.resolve();
-            const jt = [];
-            return gj = jt, new Promise((bt => {
+    function pc(JJ) {
+      return Pc ??= async function(JJ) {
+        gc(), "webgpu" === ec ? (qc(), "1" === nc.slotCheck && KJ("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), nc.slotCheck = "1", await
+          function(JJ) {
+            if (null !== NZ) return Promise.resolve();
+            const ZJ = [];
+            return NZ = ZJ, new Promise((cJ => {
               setTimeout((() => {
-                gj = null, Pt(`WebGPU draw ranges (${tt}): ${jt.length} terrain draws recorded in a second (first ${Cj}; bundles replay without new ones)`);
-                for (const tt of jt) Pt(tt);
-                bt()
+                NZ = null, KJ(`WebGPU draw ranges (${JJ}): ${ZJ.length} terrain draws recorded in a second (first ${FZ}; bundles replay without new ones)`);
+                for (const JJ of ZJ) KJ(JJ);
+                cJ()
               }), 1e3)
             }))
-          }(tt), await async function() {
-            if (await (0, sj.j)(Wb, "slotCheck", ["1"], bb, db), "1" === Wb.slotCheck) return void Pt(`slot check: no answer in ${bb} ms (only the storage fetch has one; a later answer logs on its own)`);
-            ib()
-          }()) : await Dj(tt);
-        Pt(`check (${tt}) done: bloxdDebug.save() downloads it all`)
-      }(tt).catch((jt => {
-        Pt(`check (${tt}) failed: ${String(jt)}`)
+          }(JJ), await async function() {
+            if (await (0, VZ.k)(nc, "slotCheck", ["1"], Zc, cc), "1" === nc.slotCheck) return void KJ(`slot check: no answer in ${Zc} ms (only the storage fetch has one; a later answer logs on its own)`);
+            qc()
+          }()) : await WZ(JJ);
+        KJ(`check (${JJ}) done: bloxdDebug.save() downloads it all`)
+      }(JJ).catch((ZJ => {
+        KJ(`check (${JJ}) failed: ${String(ZJ)}`)
       })).finally((() => {
-        ab = null
-      })), ab
+        Pc = null
+      })), Pc
     }
 
-    function ib() {
-      void 0 !== Wb.slotCheck && "1" !== Wb.slotCheck && (Pt(Wb.slotCheck), delete Wb.slotCheck)
+    function qc() {
+      void 0 !== nc.slotCheck && "1" !== nc.slotCheck && (KJ(nc.slotCheck), delete nc.slotCheck)
     }
 
-    function Rb() {
-      const tt = tt => Qb ? (tt / Qb).toFixed(1) : "0",
-        jt = function() {
-          const tt = Xj;
-          return Xj = {
+    function jc() {
+      const JJ = JJ => xc ? (JJ / xc).toFixed(1) : "0",
+        ZJ = function() {
+          const JJ = yZ;
+          return yZ = {
             draws: 0,
             faces: 0
-          }, tt
+          }, JJ
         }(),
-        bt = function() {
-          const tt = rj;
-          return rj = {
+        cJ = function() {
+          const JJ = pZ;
+          return pZ = {
             inst: {
               draws: 0,
               faces: 0
@@ -1405,30 +1405,30 @@ export const modules = {
               draws: 0,
               faces: 0
             }
-          }, tt
+          }, JJ
         }(),
-        dt = function() {
-          const tt = ij;
-          return ij = {
+        eJ = function() {
+          const JJ = qZ;
+          return qZ = {
             buffer: 0,
             texture: 0
-          }, tt
+          }, JJ
         }();
-      ib(), ("webgpu" === qb ? jt.draws : bt.inst.draws + bt.tex.draws) > 0 && Cb();
-      const qt = "webgpu" === qb ? [`terrain ${tt(jt.draws)} draws ${tt(jt.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((tt => bt[tt].draws > 0)).map((jt => `${jt} ${tt(bt[jt].draws)} draws ${tt(bt[jt].faces)} faces a frame`));
-      Pt(`${Qb} frames: ${qt.join(", ")||"no draws"}; uploaded ${Math.round(dt.buffer/1024)} KiB to buffers, ${Math.round(dt.texture/1024)} KiB to data textures`), Qb = 0
+      qc(), ("webgpu" === ec ? ZJ.draws : cJ.inst.draws + cJ.tex.draws) > 0 && Fc();
+      const sJ = "webgpu" === ec ? [`terrain ${JJ(ZJ.draws)} draws ${JJ(ZJ.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((JJ => cJ[JJ].draws > 0)).map((ZJ => `${ZJ} ${JJ(cJ[ZJ].draws)} draws ${JJ(cJ[ZJ].faces)} faces a frame`));
+      KJ(`${xc} frames: ${sJ.join(", ")||"no draws"}; uploaded ${Math.round(eJ.buffer/1024)} KiB to buffers, ${Math.round(eJ.texture/1024)} KiB to data textures`), xc = 0
     }
   },
-  5483: (tt, jt, bt) => {
-    function dt(tt) {
-      if (null === tt) return "backend: none picked (no renderer build)";
-      const jt = tt.adapter ? `${tt.adapter.vendor}/${tt.adapter.architecture}` : "none";
-      return `backend ${tt.backend}: reason ${tt.reason}, source ${tt.source}, adapter ${jt}`
+  5564: (JJ, ZJ, cJ) => {
+    function eJ(JJ) {
+      if (null === JJ) return "backend: none picked (no renderer build)";
+      const ZJ = JJ.adapter ? `${JJ.adapter.vendor}/${JJ.adapter.architecture}` : "none";
+      return `backend ${JJ.backend}: reason ${JJ.reason}, source ${JJ.source}, adapter ${ZJ}`
     }
-    bt.d(jt, {
-      b: () => dt
+    cJ.d(ZJ, {
+      e: () => eJ
     })
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

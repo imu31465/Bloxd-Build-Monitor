@@ -1,291 +1,291 @@
 export const id = 227;
 export const ids = [227];
 export const modules = {
-  37595: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      capturePreviewPicture: () => rt,
-      holdPreviewsLow: () => Wt.c,
-      openLiveFigure: () => ot,
-      rasterNametag: () => lt
+  37636: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      capturePreviewPicture: () => pJ,
+      holdPreviewsLow: () => WJ.d,
+      openLiveFigure: () => gJ,
+      rasterNametag: () => wJ
     });
-    var dt = bt(1261),
-      qt = bt(3611),
-      Kt = bt(35503),
-      Wt = bt(37597),
-      Dt = bt(37602),
-      Qt = bt(37607),
-      Ct = bt(37697),
-      Jt = bt(4716);
-    const Vt = 480,
-      pt = 16,
-      It = {
+    var eJ = cJ(1266),
+      sJ = cJ(3696),
+      nJ = cJ(35509),
+      WJ = cJ(37642),
+      PJ = cJ(37647),
+      xJ = cJ(37656),
+      FJ = cJ(37758),
+      iJ = cJ(4787);
+    const hJ = 480,
+      SJ = 16,
+      RJ = {
         minGapMs: 250,
         now: () => performance.now(),
-        skip: Wt.r
+        skip: WJ.w
       },
-      Tt = 30,
-      nt = 1e4;
+      CJ = 30,
+      tJ = 1e4;
 
-    function ot(tt, jt, bt, Qt) {
-      const Ct = Kt.g.openCharacter(tt, "player");
-      let Jt = !1,
-        Vt = !1,
-        Tt = null;
-      const ot = async () => {
-        const tt = Ct.dev.canvas(),
-          jt = await (dt = () => tt.isConnected && function(tt) {
+    function gJ(JJ, ZJ, cJ, xJ) {
+      const FJ = nJ.f.openCharacter(JJ, "player");
+      let iJ = !1,
+        hJ = !1,
+        CJ = null;
+      const gJ = async () => {
+        const JJ = FJ.dev.canvas(),
+          ZJ = await (eJ = () => JJ.isConnected && function(JJ) {
             const {
-              x: jt,
-              width: bt
-            } = it(tt);
-            if (0 === bt || 0 === tt.height) return !1;
-            if (Rt ??= document.createElement("canvas").getContext("2d", {
+              x: ZJ,
+              width: cJ
+            } = qJ(JJ);
+            if (0 === cJ || 0 === JJ.height) return !1;
+            if (jJ ??= document.createElement("canvas").getContext("2d", {
                 willReadFrequently: !0
-              }), null === Rt) return !1;
-            const dt = Rt.canvas;
-            dt.height = Math.min(tt.height, pt), dt.width = Math.max(1, Math.round(bt * dt.height / tt.height));
-            const qt = Rt;
-            return qt.imageSmoothingQuality = "high", qt.drawImage(tt, jt, 0, bt, tt.height, 0, 0, dt.width, dt.height), zt(qt.getImageData(0, 0, dt.width, dt.height).data)
-          }(tt), qt = Wt.b, Kt = () => !Jt && Ct.isReady(), Dt = It, new Promise((tt => {
-            let jt = Number.NEGATIVE_INFINITY;
-            const bt = () => {
-              qt((() => {
+              }), null === jJ) return !1;
+            const eJ = jJ.canvas;
+            eJ.height = Math.min(JJ.height, SJ), eJ.width = Math.max(1, Math.round(cJ * eJ.height / JJ.height));
+            const sJ = jJ;
+            return sJ.imageSmoothingQuality = "high", sJ.drawImage(JJ, ZJ, 0, cJ, JJ.height, 0, 0, eJ.width, eJ.height), IJ(sJ.getImageData(0, 0, eJ.width, eJ.height).data)
+          }(JJ), sJ = WJ.c, nJ = () => !iJ && FJ.isReady(), PJ = RJ, new Promise((JJ => {
+            let ZJ = Number.NEGATIVE_INFINITY;
+            const cJ = () => {
+              sJ((() => {
                 try {
-                  if (!Kt()) return void tt(!1);
-                  if (Dt.skip()) return void tt(!0);
-                  const qt = Dt.now();
-                  if (qt - jt >= Dt.minGapMs && (jt = qt, dt())) return void tt(!0);
-                  bt()
-                } catch (qt) {
-                  console.warn("[loading-character] couldn't read a figure's frame", qt), tt(!1)
+                  if (!nJ()) return void JJ(!1);
+                  if (PJ.skip()) return void JJ(!0);
+                  const sJ = PJ.now();
+                  if (sJ - ZJ >= PJ.minGapMs && (ZJ = sJ, eJ())) return void JJ(!0);
+                  cJ()
+                } catch (sJ) {
+                  console.warn("[loading-character] couldn't read a figure's frame", sJ), JJ(!1)
                 }
               }))
             };
-            bt()
+            cJ()
           })));
-        var dt, qt, Kt, Dt;
-        return !jt || Jt || Vt || (Vt = !0, bt(!0)), jt
+        var eJ, sJ, nJ, PJ;
+        return !ZJ || iJ || hJ || (hJ = !0, cJ(!0)), ZJ
       };
-      return Ct.ready.then((() => {
-        if (Jt) return !1;
-        for (const Wt of dt.t) {
-          var tt;
-          Ct.setCosmetic(Wt, null !== (tt = jt.cosmetics[Wt]) && void 0 !== tt ? tt : (0, qt.e)(Wt))
+      return FJ.ready.then((() => {
+        if (iJ) return !1;
+        for (const WJ of eJ.p) {
+          var JJ;
+          FJ.setCosmetic(WJ, null !== (JJ = ZJ.cosmetics[WJ]) && void 0 !== JJ ? JJ : (0, sJ.b)(WJ))
         }
-        const bt = Promise.all(dt.t.map((tt => Ct.untilDrawn(tt)))).then((() => !0)),
-          Kt = new Promise((tt => {
+        const cJ = Promise.all(eJ.p.map((JJ => FJ.untilDrawn(JJ)))).then((() => !0)),
+          nJ = new Promise((JJ => {
             setTimeout((() => {
-              (0, Wt.b)((() => {
-                tt(!1)
+              (0, WJ.c)((() => {
+                JJ(!1)
               }))
-            }), nt)
+            }), tJ)
           }));
-        return Promise.race([bt, Kt])
-      })).then((async tt => {
-        if (!Jt && Ct.isReady() && await ot() && tt) return rt(Ct.dev.canvas(), (() => !Jt && Ct.isReady())).then((tt => {
-          null === tt || Jt || Qt(tt)
+        return Promise.race([cJ, nJ])
+      })).then((async JJ => {
+        if (!iJ && FJ.isReady() && await gJ() && JJ) return pJ(FJ.dev.canvas(), (() => !iJ && FJ.isReady())).then((JJ => {
+          null === JJ || iJ || xJ(JJ)
         }))
-      })).catch((tt => {
-        console.warn("[loading-character] a figure couldn't draw", tt)
+      })).catch((JJ => {
+        console.warn("[loading-character] a figure couldn't draw", JJ)
       })), {
-        resize: (tt, jt) => {
-          const dt = (0, Dt.c)(tt, jt, window.devicePixelRatio),
-            qt = null !== Tt && (Tt[0] !== dt[0] || Tt[1] !== dt[1]);
-          Tt = dt, Ct.resize(tt, jt), qt && Vt && (Vt = !1, bt(!1), ot())
+        resize: (JJ, ZJ) => {
+          const eJ = (0, PJ.d)(JJ, ZJ, window.devicePixelRatio),
+            sJ = null !== CJ && (CJ[0] !== eJ[0] || CJ[1] !== eJ[1]);
+          CJ = eJ, FJ.resize(JJ, ZJ), sJ && hJ && (hJ = !1, cJ(!1), gJ())
         },
         close: () => {
-          Jt = !0, Ct.close()
+          iJ = !0, FJ.close()
         }
       }
     }
 
-    function rt(tt, jt) {
-      return new Promise((bt => {
-        const dt = qt => {
-          (0, Wt.b)((() => {
-            if (!jt()) return void bt(null);
-            const Kt = tt.isConnected ? function(tt) {
+    function pJ(JJ, ZJ) {
+      return new Promise((cJ => {
+        const eJ = sJ => {
+          (0, WJ.c)((() => {
+            if (!ZJ()) return void cJ(null);
+            const nJ = JJ.isConnected ? function(JJ) {
               let {
-                canvas: jt,
-                x: bt,
-                width: dt
-              } = tt;
-              if (0 === dt || 0 === jt.height) return null;
-              const qt = Math.min(1, Vt / jt.height),
-                Kt = document.createElement("canvas");
-              Kt.width = Math.max(1, Math.round(dt * qt)), Kt.height = Math.max(1, Math.round(jt.height * qt));
-              const Wt = Kt.getContext("2d", {
+                canvas: ZJ,
+                x: cJ,
+                width: eJ
+              } = JJ;
+              if (0 === eJ || 0 === ZJ.height) return null;
+              const sJ = Math.min(1, hJ / ZJ.height),
+                nJ = document.createElement("canvas");
+              nJ.width = Math.max(1, Math.round(eJ * sJ)), nJ.height = Math.max(1, Math.round(ZJ.height * sJ));
+              const WJ = nJ.getContext("2d", {
                 willReadFrequently: !0
               });
-              if (!Wt) return null;
-              if (Wt.drawImage(jt, bt, 0, dt, jt.height, 0, 0, Kt.width, Kt.height), !zt(Wt.getImageData(0, 0, Kt.width, Kt.height).data)) return null;
-              return Kt.toDataURL("image/webp", .85)
-            }(it(tt)) : null;
-            null !== Kt || qt <= 1 || !tt.isConnected ? bt(Kt) : dt(qt - 1)
+              if (!WJ) return null;
+              if (WJ.drawImage(ZJ, cJ, 0, eJ, ZJ.height, 0, 0, nJ.width, nJ.height), !IJ(WJ.getImageData(0, 0, nJ.width, nJ.height).data)) return null;
+              return nJ.toDataURL("image/webp", .85)
+            }(qJ(JJ)) : null;
+            null !== nJ || sJ <= 1 || !JJ.isConnected ? cJ(nJ) : eJ(sJ - 1)
           }))
         };
-        dt(Tt)
+        eJ(CJ)
       }))
     }
 
-    function it(tt) {
-      const jt = Math.min(tt.width, Math.round(tt.height * Jt.b));
+    function qJ(JJ) {
+      const ZJ = Math.min(JJ.width, Math.round(JJ.height * iJ.e));
       return {
-        canvas: tt,
-        x: Math.round((tt.width - jt) / 2),
-        width: jt
+        canvas: JJ,
+        x: Math.round((JJ.width - ZJ) / 2),
+        width: ZJ
       }
     }
-    let Rt = null;
+    let jJ = null;
 
-    function zt(tt) {
-      for (let jt = 3; jt < tt.length; jt += 4)
-        if (0 !== tt[jt]) return !0;
+    function IJ(JJ) {
+      for (let ZJ = 3; ZJ < JJ.length; ZJ += 4)
+        if (0 !== JJ[ZJ]) return !0;
       return !1
     }
-    async function lt(tt) {
-      var jt;
-      await Ct.m.load();
-      const bt = {
-          name: tt.name,
+    async function wJ(JJ) {
+      var ZJ;
+      await FJ.i.load();
+      const cJ = {
+          name: JJ.name,
           info: null,
-          colour: null !== (jt = tt.nameColour) && void 0 !== jt ? jt : "default",
-          ranks: tt.ranks,
+          colour: null !== (ZJ = JJ.nameColour) && void 0 !== ZJ ? ZJ : "default",
+          ranks: JJ.ranks,
           effects: [],
           health: null,
-          OW: null,
+          NW: null,
           hideNameSeed: null,
-          player: !tt.isYou
+          player: !JJ.isYou
         },
-        dt = document.createElement("canvas"),
-        [qt, Kt] = (0, Qt.e)((0, Qt.f)(Qt.c.Nametag, bt), dt, !0);
-      return 0 === qt || 0 === Kt ? null : {
-        src: dt.toDataURL("image/png"),
-        width: qt,
-        height: Kt
+        eJ = document.createElement("canvas"),
+        [sJ, nJ] = (0, xJ.i)((0, xJ.l)(xJ.e.Nametag, cJ), eJ, !0);
+      return 0 === sJ || 0 === nJ ? null : {
+        src: eJ.toDataURL("image/png"),
+        width: sJ,
+        height: nJ
       }
     }
   },
-  35510: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Dt,
-      e: () => qt,
-      g: () => Vt
+  35516: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => PJ,
+      d: () => sJ,
+      h: () => hJ
     });
-    var dt = bt(1653);
+    var eJ = cJ(1660);
 
-    function qt(tt) {
-      var jt;
+    function sJ(JJ) {
+      var ZJ;
       return {
-        ...Dt.store,
-        yaw: Dt.store.yaw + (null !== (jt = dt.c[tt].previewYaw) && void 0 !== jt ? jt : 0)
+        ...PJ.store,
+        yaw: PJ.store.yaw + (null !== (ZJ = eJ.d[JJ].previewYaw) && void 0 !== ZJ ? ZJ : 0)
       }
     }
-    const Kt = {
+    const nJ = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      Wt = {
-        ...Kt,
+      WJ = {
+        ...nJ,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      Dt = {
-        player: Kt,
-        store: Wt,
+      PJ = {
+        player: nJ,
+        store: WJ,
         showcase: {
-          ...Wt,
+          ...WJ,
           target: [0, 1.9, 0]
         }
       };
 
-    function Qt(tt, jt) {
-      tt instanceof Promise ? tt.then(jt).catch((tt => {
-        console.error("Couldn't open the preview", tt)
-      })) : jt(tt)
+    function xJ(JJ, ZJ) {
+      JJ instanceof Promise ? JJ.then(ZJ).catch((JJ => {
+        console.error("Couldn't open the preview", JJ)
+      })) : ZJ(JJ)
     }
-    class Ct {
-      constructor(tt) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, Qt(tt, (tt => {
-          this.closed ? tt.close() : (this.opened = tt, null !== this.size && tt.resize(this.size.width, this.size.height), null !== this.view && tt.show(this.view))
+    class FJ {
+      constructor(JJ) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, xJ(JJ, (JJ => {
+          this.closed ? JJ.close() : (this.opened = JJ, null !== this.size && JJ.resize(this.size.width, this.size.height), null !== this.view && JJ.show(this.view))
         }))
       }
-      show(tt) {
-        var jt;
-        this.view = tt, null === (jt = this.opened) || void 0 === jt || jt.show(tt)
+      show(JJ) {
+        var ZJ;
+        this.view = JJ, null === (ZJ = this.opened) || void 0 === ZJ || ZJ.show(JJ)
       }
-      resize(tt, jt) {
-        var bt;
+      resize(JJ, ZJ) {
+        var cJ;
         this.size = {
-          width: tt,
-          height: jt
-        }, null === (bt = this.opened) || void 0 === bt || bt.resize(tt, jt)
+          width: JJ,
+          height: ZJ
+        }, null === (cJ = this.opened) || void 0 === cJ || cJ.resize(JJ, ZJ)
       }
       close() {
-        var tt;
-        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
+        var JJ;
+        this.closed = !0, null === (JJ = this.opened) || void 0 === JJ || JJ.close(), this.opened = null
       }
     }
-    class Jt {
-      constructor(tt) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(tt).then((tt => tt.ready)), Qt(tt, (tt => {
-          this.closed ? tt.close() : (this.opened = tt, null !== this.size && tt.resize(this.size.width, this.size.height))
+    class iJ {
+      constructor(JJ) {
+        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(JJ).then((JJ => JJ.ready)), xJ(JJ, (JJ => {
+          this.closed ? JJ.close() : (this.opened = JJ, null !== this.size && JJ.resize(this.size.width, this.size.height))
         }))
       }
       get dev() {
         return this.opened.dev
       }
       isReady() {
-        var tt, jt;
-        return null !== (tt = null === (jt = this.opened) || void 0 === jt ? void 0 : jt.isReady()) && void 0 !== tt && tt
+        var JJ, ZJ;
+        return null !== (JJ = null === (ZJ = this.opened) || void 0 === ZJ ? void 0 : ZJ.isReady()) && void 0 !== JJ && JJ
       }
-      setCosmetic(tt, jt) {
-        var bt;
-        null === (bt = this.opened) || void 0 === bt || bt.setCosmetic(tt, jt)
+      setCosmetic(JJ, ZJ) {
+        var cJ;
+        null === (cJ = this.opened) || void 0 === cJ || cJ.setCosmetic(JJ, ZJ)
       }
-      setNametag(tt) {
-        var jt;
-        null === (jt = this.opened) || void 0 === jt || jt.setNametag(tt)
+      setNametag(JJ) {
+        var ZJ;
+        null === (ZJ = this.opened) || void 0 === ZJ || ZJ.setNametag(JJ)
       }
-      playEmote(tt) {
-        var jt;
-        null === (jt = this.opened) || void 0 === jt || jt.playEmote(tt)
+      playEmote(JJ) {
+        var ZJ;
+        null === (ZJ = this.opened) || void 0 === ZJ || ZJ.playEmote(JJ)
       }
-      setOrbit(tt) {
-        var jt;
-        null === (jt = this.opened) || void 0 === jt || jt.setOrbit(tt)
+      setOrbit(JJ) {
+        var ZJ;
+        null === (ZJ = this.opened) || void 0 === ZJ || ZJ.setOrbit(JJ)
       }
       resetCamera() {
-        var tt;
-        null === (tt = this.opened) || void 0 === tt || tt.resetCamera()
+        var JJ;
+        null === (JJ = this.opened) || void 0 === JJ || JJ.resetCamera()
       }
-      async untilDrawn(tt) {
-        var jt;
-        await this.ready, await (null === (jt = this.opened) || void 0 === jt ? void 0 : jt.untilDrawn(tt))
+      async untilDrawn(JJ) {
+        var ZJ;
+        await this.ready, await (null === (ZJ = this.opened) || void 0 === ZJ ? void 0 : ZJ.untilDrawn(JJ))
       }
-      resize(tt, jt) {
-        var bt;
+      resize(JJ, ZJ) {
+        var cJ;
         this.size = {
-          width: tt,
-          height: jt
-        }, null === (bt = this.opened) || void 0 === bt || bt.resize(tt, jt)
+          width: JJ,
+          height: ZJ
+        }, null === (cJ = this.opened) || void 0 === cJ || cJ.resize(JJ, ZJ)
       }
       close() {
-        var tt;
-        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
+        var JJ;
+        this.closed = !0, null === (JJ = this.opened) || void 0 === JJ || JJ.close(), this.opened = null
       }
     }
-    const Vt = new class {
+    const hJ = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(tt) {
-        this.host = tt
+      setHost(JJ) {
+        this.host = JJ
       }
-      setDefaultHost(tt) {
-        this.makeDefault = tt
+      setDefaultHost(JJ) {
+        this.makeDefault = JJ
       }
       current() {
         if (null === this.host) {
@@ -294,175 +294,175 @@ export const modules = {
         }
         return this.host
       }
-      openMob(tt) {
-        return new Ct(this.current().openMob(tt))
+      openMob(JJ) {
+        return new FJ(this.current().openMob(JJ))
       }
-      openPet(tt) {
-        return new Ct(this.current().openPet(tt))
+      openPet(JJ) {
+        return new FJ(this.current().openPet(JJ))
       }
-      openMobLineup(tt) {
-        return new Ct(this.current().openMobLineup(tt))
+      openMobLineup(JJ) {
+        return new FJ(this.current().openMobLineup(JJ))
       }
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(tt, jt) {
-        return new Jt(this.current().openCharacter(tt, jt))
+      openCharacter(JJ, ZJ) {
+        return new iJ(this.current().openCharacter(JJ, ZJ))
       }
     }
   },
-  35503: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => dt.b,
-      c: () => dt.e,
-      g: () => dt.g
+  35509: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => eJ.b,
+      e: () => eJ.d,
+      f: () => eJ.h
     });
-    var dt = bt(35510);
-    class qt {
-      constructor(tt) {
-        this.load = tt, this.loaded = null, this.loading = null
+    var eJ = cJ(35516);
+    class sJ {
+      constructor(JJ) {
+        this.load = JJ, this.loaded = null, this.loading = null
       }
-      run(tt) {
-        return null !== this.loaded ? tt(this.loaded) : (this.loading ??= this.load().then((tt => (this.loaded = tt, tt)), (tt => {
-          throw this.loading = null, tt
-        })), this.loading.then(tt))
+      run(JJ) {
+        return null !== this.loaded ? JJ(this.loaded) : (this.loading ??= this.load().then((JJ => (this.loaded = JJ, JJ)), (JJ => {
+          throw this.loading = null, JJ
+        })), this.loading.then(JJ))
       }
     }
-    class Kt {
+    class nJ {
       constructor() {
-        this.sharesCharacter = !0, this.mobScene = new qt((() => Promise.all([bt.e(85), bt.e(265), bt.e(264), bt.e(290), bt.e(113), bt.e(291), bt.e(89), bt.e(86), bt.e(288), bt.e(87), bt.e(88), bt.e(298), bt.e(292), bt.e(297), bt.e(295), bt.e(287), bt.e(312), bt.e(261), bt.e(279), bt.e(293), bt.e(296), bt.e(91), bt.e(253), bt.e(267), bt.e(112), bt.e(124), bt.e(258), bt.e(142), bt.e(90), bt.e(122), bt.e(311)]).then((() => bt(42909))))), this.characterScene = new qt((() => Promise.all([bt.e(85), bt.e(265), bt.e(264), bt.e(290), bt.e(113), bt.e(291), bt.e(89), bt.e(86), bt.e(288), bt.e(87), bt.e(88), bt.e(298), bt.e(292), bt.e(297), bt.e(295), bt.e(287), bt.e(312), bt.e(177), bt.e(261), bt.e(279), bt.e(293), bt.e(296), bt.e(91), bt.e(225), bt.e(253), bt.e(267), bt.e(112), bt.e(124), bt.e(258), bt.e(142), bt.e(90), bt.e(122), bt.e(280), bt.e(184)]).then((() => bt(43012)))))
+        this.sharesCharacter = !0, this.mobScene = new sJ((() => Promise.all([cJ.e(85), cJ.e(265), cJ.e(264), cJ.e(290), cJ.e(113), cJ.e(291), cJ.e(89), cJ.e(86), cJ.e(288), cJ.e(87), cJ.e(88), cJ.e(298), cJ.e(292), cJ.e(297), cJ.e(295), cJ.e(287), cJ.e(312), cJ.e(261), cJ.e(279), cJ.e(293), cJ.e(296), cJ.e(91), cJ.e(253), cJ.e(267), cJ.e(112), cJ.e(124), cJ.e(258), cJ.e(142), cJ.e(90), cJ.e(122), cJ.e(311)]).then((() => cJ(43051))))), this.characterScene = new sJ((() => Promise.all([cJ.e(85), cJ.e(265), cJ.e(264), cJ.e(290), cJ.e(113), cJ.e(291), cJ.e(89), cJ.e(86), cJ.e(288), cJ.e(87), cJ.e(88), cJ.e(298), cJ.e(292), cJ.e(297), cJ.e(295), cJ.e(287), cJ.e(312), cJ.e(177), cJ.e(261), cJ.e(279), cJ.e(293), cJ.e(296), cJ.e(91), cJ.e(225), cJ.e(253), cJ.e(267), cJ.e(112), cJ.e(124), cJ.e(258), cJ.e(142), cJ.e(90), cJ.e(122), cJ.e(280), cJ.e(184)]).then((() => cJ(43166)))))
       }
-      openMob(tt) {
-        return this.mobScene.run((jt => jt.openMobPreview(tt)))
+      openMob(JJ) {
+        return this.mobScene.run((ZJ => ZJ.openMobPreview(JJ)))
       }
-      openPet(tt) {
-        return this.mobScene.run((jt => jt.openPetPreview(tt)))
+      openPet(JJ) {
+        return this.mobScene.run((ZJ => ZJ.openPetPreview(JJ)))
       }
-      openMobLineup(tt) {
-        return this.mobScene.run((jt => jt.openMobLineupPreview(tt)))
+      openMobLineup(JJ) {
+        return this.mobScene.run((ZJ => ZJ.openMobLineupPreview(JJ)))
       }
-      openCharacter(tt, jt) {
-        return this.characterScene.run((bt => bt.openCharacterPreview(tt, jt)))
+      openCharacter(JJ, ZJ) {
+        return this.characterScene.run((cJ => cJ.openCharacterPreview(JJ, ZJ)))
       }
     }
-    dt.g.setDefaultHost((() => new Kt))
+    eJ.h.setDefaultHost((() => new nJ))
   },
-  37613: (tt, jt, bt) => {
-    function dt(tt, jt, bt) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(tt, jt).getContext("2d", bt);
-      const dt = document.createElement("canvas");
-      return dt.width = tt, dt.height = jt, dt.getContext("2d", bt)
+  37665: (JJ, ZJ, cJ) => {
+    function eJ(JJ, ZJ, cJ) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(JJ, ZJ).getContext("2d", cJ);
+      const eJ = document.createElement("canvas");
+      return eJ.width = JJ, eJ.height = ZJ, eJ.getContext("2d", cJ)
     }
 
-    function qt(tt, jt) {
-      return tt.getContext("2d", jt)
+    function sJ(JJ, ZJ) {
+      return JJ.getContext("2d", ZJ)
     }
-    bt.d(jt, {
-      d: () => qt,
-      h: () => dt
+    cJ.d(ZJ, {
+      b: () => sJ,
+      c: () => eJ
     })
   },
-  37602: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Kt
+  37647: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => nJ
     });
-    const dt = 4e5,
-      qt = 2;
+    const eJ = 4e5,
+      sJ = 2;
 
-    function Kt(tt, jt, bt) {
-      let [Kt, Wt] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [tt, jt], Dt = Math.min(Number.isFinite(bt) && bt > 0 ? bt : 1, qt);
-      const Qt = Math.max(0, Kt, tt) * Math.max(0, Wt, jt) * Dt * Dt;
-      return Qt > dt && (Dt *= Math.sqrt(dt / Qt)), [Math.max(1, Math.floor(Math.max(0, tt) * Dt)), Math.max(1, Math.floor(Math.max(0, jt) * Dt))]
+    function nJ(JJ, ZJ, cJ) {
+      let [nJ, WJ] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [JJ, ZJ], PJ = Math.min(Number.isFinite(cJ) && cJ > 0 ? cJ : 1, sJ);
+      const xJ = Math.max(0, nJ, JJ) * Math.max(0, WJ, ZJ) * PJ * PJ;
+      return xJ > eJ && (PJ *= Math.sqrt(eJ / xJ)), [Math.max(1, Math.floor(Math.max(0, JJ) * PJ)), Math.max(1, Math.floor(Math.max(0, ZJ) * PJ))]
     }
   },
-  37597: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => ot,
-      c: () => Jt,
-      f: () => It,
-      h: () => Vt,
-      j: () => rt,
-      l: () => Tt,
-      n: () => nt,
-      r: () => pt
+  37642: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => gJ,
+      d: () => iJ,
+      h: () => RJ,
+      j: () => hJ,
+      m: () => pJ,
+      q: () => CJ,
+      u: () => tJ,
+      w: () => SJ
     });
-    const dt = 30,
-      qt = 4;
-    let Kt = 0,
-      Wt = !1,
-      Dt = !1,
-      Qt = Number.NEGATIVE_INFINITY,
-      Ct = [];
+    const eJ = 30,
+      sJ = 4;
+    let nJ = 0,
+      WJ = !1,
+      PJ = !1,
+      xJ = Number.NEGATIVE_INFINITY,
+      FJ = [];
 
-    function Jt() {
-      0 === Kt && (Wt = !1, Dt = !1), Kt++;
-      let tt = !1;
+    function iJ() {
+      0 === nJ && (WJ = !1, PJ = !1), nJ++;
+      let JJ = !1;
       return () => {
-        tt || (tt = !0, Kt--)
+        JJ || (JJ = !0, nJ--)
       }
     }
 
-    function Vt(tt) {
-      tt && (Dt = !0)
+    function hJ(JJ) {
+      JJ && (PJ = !0)
     }
 
-    function pt() {
-      return Dt
+    function SJ() {
+      return PJ
     }
 
-    function It(tt) {
-      Wt = tt
+    function RJ(JJ) {
+      WJ = JJ
     }
 
-    function Tt() {
-      return Kt > 0
+    function CJ() {
+      return nJ > 0
     }
 
-    function nt(tt) {
-      return !(Kt > 0 && (Wt || tt - Qt < 1e3 / dt - qt)) && (Qt = tt, !0)
+    function tJ(JJ) {
+      return !(nJ > 0 && (WJ || JJ - xJ < 1e3 / eJ - sJ)) && (xJ = JJ, !0)
     }
 
-    function ot(tt) {
-      return Ct.push(tt), () => {
-        Ct = Ct.filter((jt => jt !== tt))
+    function gJ(JJ) {
+      return FJ.push(JJ), () => {
+        FJ = FJ.filter((ZJ => ZJ !== JJ))
       }
     }
 
-    function rt() {
-      if (0 === Ct.length) return;
-      const tt = Ct;
-      Ct = [];
-      for (const bt of tt) try {
-        bt()
-      } catch (jt) {
-        console.warn("[bloxd-previews] an after-draw callback threw", jt)
+    function pJ() {
+      if (0 === FJ.length) return;
+      const JJ = FJ;
+      FJ = [];
+      for (const cJ of JJ) try {
+        cJ()
+      } catch (ZJ) {
+        console.warn("[bloxd-previews] an after-draw callback threw", ZJ)
       }
     }
   },
-  37713: (tt, jt, bt) => {
-    function dt() {
-      return bt(37717)
+  37780: (JJ, ZJ, cJ) => {
+    function eJ() {
+      return cJ(37786)
     }
 
-    function qt() {
-      return bt(37725)
+    function sJ() {
+      return cJ(37790)
     }
 
-    function Kt(tt) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(tt)
+    function nJ(JJ) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(JJ)
     }
-    bt.d(jt, {
-      e: () => Kt,
-      g: () => dt,
-      h: () => qt
+    cJ.d(ZJ, {
+      b: () => nJ,
+      c: () => eJ,
+      e: () => sJ
     })
   },
-  37717: (tt, jt, bt) => {
-    tt.exports = bt.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  37786: (JJ, ZJ, cJ) => {
+    JJ.exports = cJ.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  37725: (tt, jt, bt) => {
-    tt.exports = bt.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  37790: (JJ, ZJ, cJ) => {
+    JJ.exports = cJ.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

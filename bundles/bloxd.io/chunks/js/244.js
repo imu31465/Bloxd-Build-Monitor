@@ -1,108 +1,108 @@
 export const id = 244;
 export const ids = [244];
 export const modules = {
-  37710: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Dt,
-      f: () => Wt
+  37775: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => PJ,
+      i: () => WJ
     });
-    var dt = bt(4512);
-    let qt = null,
-      Kt = null;
+    var eJ = cJ(4593);
+    let sJ = null,
+      nJ = null;
 
-    function Wt() {
-      return Kt ??= bt.e(242).then((() => bt(37589))).then((tt => {
+    function WJ() {
+      return nJ ??= cJ.e(242).then((() => cJ(37633))).then((JJ => {
         let {
-          ITEM_SPRITES: jt,
-          ITEM_SPRITES_WITHOUT_FILE: bt,
-          ITEM_FILES_WITHOUT_SPRITE: Kt
-        } = tt;
-        qt = function(tt, jt, bt) {
-          const qt = new Set,
-            Kt = (0, dt.w)(jt);
-          let Wt = 0;
-          for (const [dt, Dt] of tt.entries()) dt === Kt[Wt] ? Wt++ : qt.add(Dt);
-          if ("" !== bt)
-            for (const Dt of bt.split(dt.t)) qt.add(Dt);
-          return qt
-        }(jt.split(dt.t), bt, Kt)
-      }), (tt => {
-        throw Kt = null, tt
-      })), Kt
+          ITEM_SPRITES: ZJ,
+          ITEM_SPRITES_WITHOUT_FILE: cJ,
+          ITEM_FILES_WITHOUT_SPRITE: nJ
+        } = JJ;
+        sJ = function(JJ, ZJ, cJ) {
+          const sJ = new Set,
+            nJ = (0, eJ.r)(ZJ);
+          let WJ = 0;
+          for (const [eJ, PJ] of JJ.entries()) eJ === nJ[WJ] ? WJ++ : sJ.add(PJ);
+          if ("" !== cJ)
+            for (const PJ of cJ.split(eJ.n)) sJ.add(PJ);
+          return sJ
+        }(ZJ.split(eJ.n), cJ, nJ)
+      }), (JJ => {
+        throw nJ = null, JJ
+      })), nJ
     }
 
-    function Dt(tt) {
-      var jt, bt;
-      return null !== (jt = null === (bt = qt) || void 0 === bt ? void 0 : bt.has(tt)) && void 0 !== jt && jt
+    function PJ(JJ) {
+      var ZJ, cJ;
+      return null !== (ZJ = null === (cJ = sJ) || void 0 === cJ ? void 0 : cJ.has(JJ)) && void 0 !== ZJ && ZJ
     }
   },
-  37701: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Jt,
-      d: () => Qt,
-      e: () => Dt,
-      h: () => Ct
+  37761: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => iJ,
+      e: () => xJ,
+      i: () => PJ,
+      l: () => FJ
     });
-    var dt = bt(2067);
-    let qt = null,
-      Kt = 0;
-    const Wt = new Set;
+    var eJ = cJ(2094);
+    let sJ = null,
+      nJ = 0;
+    const WJ = new Set;
 
-    function Dt() {
-      return qt
+    function PJ() {
+      return sJ
     }
 
-    function Qt() {
-      return Kt
+    function xJ() {
+      return nJ
     }
 
-    function Ct(tt) {
-      qt = tt, Kt++, (0, dt.b)();
-      for (const jt of Wt) jt()
+    function FJ(JJ) {
+      sJ = JJ, nJ++, (0, eJ.d)();
+      for (const ZJ of WJ) ZJ()
     }
 
-    function Jt(tt) {
-      Wt.add(tt)
+    function iJ(JJ) {
+      WJ.add(JJ)
     }
   },
-  37707: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Wt,
-      d: () => Dt
+  37768: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => WJ,
+      g: () => PJ
     });
-    var dt = bt(37710);
-    let qt = null,
-      Kt = null;
+    var eJ = cJ(37775);
+    let sJ = null,
+      nJ = null;
 
-    function Wt() {
-      return qt ??= bt.e(74).then((() => bt(43018))).catch((tt => {
-        throw qt = null, tt
-      })), qt
+    function WJ() {
+      return sJ ??= cJ.e(74).then((() => cJ(43176))).catch((JJ => {
+        throw sJ = null, JJ
+      })), sJ
     }
 
-    function Dt() {
-      return Kt ??= Promise.all([Wt(), (0, dt.f)()]).then((tt => {
-        let [jt] = tt;
-        return jt
-      }), (tt => {
-        throw Kt = null, tt
-      })), Kt
+    function PJ() {
+      return nJ ??= Promise.all([WJ(), (0, eJ.i)()]).then((JJ => {
+        let [ZJ] = JJ;
+        return ZJ
+      }), (JJ => {
+        throw nJ = null, JJ
+      })), nJ
     }
   },
-  37631: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => Bt
+  37679: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => LJ
     });
-    var dt = bt(5224),
-      qt = bt(1295),
-      Kt = bt(628),
-      Wt = bt(2167),
-      Dt = bt(37638),
-      Qt = bt(37628);
-    const Ct = 10,
-      Jt = 3,
-      Vt = 3,
-      pt = [{
+    var eJ = cJ(5274),
+      sJ = cJ(1297),
+      nJ = cJ(631),
+      WJ = cJ(2202),
+      PJ = cJ(37688),
+      xJ = cJ(37675);
+    const FJ = 10,
+      iJ = 3,
+      hJ = 3,
+      SJ = [{
         healthFraction: .25,
         colour: "#ff0000"
       }, {
@@ -112,10 +112,10 @@ export const modules = {
         healthFraction: 1,
         colour: "#00ff00"
       }],
-      It = 64,
-      Tt = 69,
-      nt = {
-        icon: Wt.e,
+      RJ = 64,
+      CJ = 69,
+      tJ = {
+        icon: WJ.c,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -125,187 +125,187 @@ export const modules = {
         visible: !0
       };
 
-    function ot(tt) {
-      return "object" !== typeof tt || null === tt || Array.isArray(tt) ? void 0 : tt
+    function gJ(JJ) {
+      return "object" !== typeof JJ || null === JJ || Array.isArray(JJ) ? void 0 : JJ
     }
-    const rt = new Set(dt.e);
+    const pJ = new Set(eJ.c);
 
-    function it(tt, jt) {
-      return "string" === typeof tt ? (0, Qt.t)(tt, jt) : jt
-    }
-
-    function Rt(tt) {
-      return it(tt.width, Jt)
+    function qJ(JJ, ZJ) {
+      return "string" === typeof JJ ? (0, xJ.s)(JJ, ZJ) : ZJ
     }
 
-    function zt(tt, jt) {
-      var bt;
-      const dt = null !== (bt = tt.applyTo) && void 0 !== bt ? bt : "both";
-      return "both" === dt || dt === jt
+    function jJ(JJ) {
+      return qJ(JJ.width, iJ)
     }
 
-    function lt(tt) {
-      const jt = Rt(tt);
-      return "glow" === tt.style ? jt * Vt : Math.ceil(jt / 2) + 1
+    function IJ(JJ, ZJ) {
+      var cJ;
+      const eJ = null !== (cJ = JJ.applyTo) && void 0 !== cJ ? cJ : "both";
+      return "both" === eJ || eJ === ZJ
     }
 
-    function Bt(tt, jt, bt) {
-      var dt, Wt;
-      const Jt = null !== (dt = ot(tt.info)) && void 0 !== dt ? dt : {},
-        Bt = "string" === typeof tt.name ? tt.name : "",
-        Yt = Jt.subtitle;
-      if (Array.isArray(Jt.content) && 0 === Jt.content.length && !(Array.isArray(Yt) && Yt.length > 0)) return null;
-      const Nt = "number" === typeof tt.hideNameSeed ? tt.hideNameSeed : null,
-        vt = "" === Bt || !0 === tt.mesh ? Bt : (0, qt.d)(Bt, !bt.canSeeRealPlayerNames, Nt);
-      if (!vt && !Jt.content) return null;
-      const Ot = "string" === typeof tt.colour ? tt.colour : "default",
-        St = Object.hasOwn(Kt.w, Ot) ? Kt.w[Ot] : void 0,
-        Mt = Jt.content ? (0, Qt.i)(Jt.content, Qt.e.DEFAULT_FONT_SIZE, bt, St) : [{
+    function wJ(JJ) {
+      const ZJ = jJ(JJ);
+      return "glow" === JJ.style ? ZJ * hJ : Math.ceil(ZJ / 2) + 1
+    }
+
+    function LJ(JJ, ZJ, cJ) {
+      var eJ, WJ;
+      const iJ = null !== (eJ = gJ(JJ.info)) && void 0 !== eJ ? eJ : {},
+        LJ = "string" === typeof JJ.name ? JJ.name : "",
+        AJ = iJ.subtitle;
+      if (Array.isArray(iJ.content) && 0 === iJ.content.length && !(Array.isArray(AJ) && AJ.length > 0)) return null;
+      const bJ = "number" === typeof JJ.hideNameSeed ? JJ.hideNameSeed : null,
+        EJ = "" === LJ || !0 === JJ.mesh ? LJ : (0, sJ.e)(LJ, !cJ.canSeeRealPlayerNames, bJ);
+      if (!EJ && !iJ.content) return null;
+      const HJ = "string" === typeof JJ.colour ? JJ.colour : "default",
+        aJ = Object.hasOwn(nJ.x, HJ) ? nJ.x[HJ] : void 0,
+        vJ = iJ.content ? (0, xJ.h)(iJ.content, xJ.e.DEFAULT_FONT_SIZE, cJ, aJ) : [{
           kind: "text",
-          text: vt,
-          size: Qt.e.DEFAULT_FONT_SIZE,
-          colour: St
+          text: EJ,
+          size: xJ.e.DEFAULT_FONT_SIZE,
+          colour: aJ
         }],
-        Ht = [],
-        ct = "boolean" === typeof tt.player ? tt.player : Array.isArray(tt.ranks),
-        st = ct ? (0, Dt.k)(Jt.backgroundColor) : null;
-      st && Ht.push({
+        zJ = [],
+        QJ = "boolean" === typeof JJ.player ? JJ.player : Array.isArray(JJ.ranks),
+        VJ = QJ ? (0, PJ.g)(iJ.backgroundColor) : null;
+      VJ && zJ.push({
         kind: "rank",
-        rank: st
+        rank: VJ
       });
-      for (const qt of Array.isArray(tt.ranks) ? tt.ranks : []) {
-        const tt = (0, Qt.w)(qt);
-        null !== tt && void 0 !== tt && tt.nameTag && tt.visible && Ht.push({
+      for (const sJ of Array.isArray(JJ.ranks) ? JJ.ranks : []) {
+        const JJ = (0, xJ.u)(sJ);
+        null !== JJ && void 0 !== JJ && JJ.nameTag && JJ.visible && zJ.push({
           kind: "rank",
-          rank: tt
+          rank: JJ
         })
       }
-      Ht.push(...Mt), ct && "" !== Bt && bt.isFriend(Bt) && Ht.push({
+      zJ.push(...vJ), QJ && "" !== LJ && cJ.isFriend(LJ) && zJ.push({
         kind: "rank",
-        rank: nt
-      }), "number" === typeof tt.OW && Ht.push({
+        rank: tJ
+      }), "number" === typeof JJ.NW && zJ.push({
         kind: "text",
-        text: ` ${tt.OW}m`,
-        size: Qt.e.DEFAULT_FONT_SIZE,
+        text: ` ${JJ.NW}m`,
+        size: xJ.e.DEFAULT_FONT_SIZE,
         colour: "#cef3ff"
       });
-      const mt = Yt ? (0, Qt.i)(Yt, Qt.e.DEFAULT_SUBTITLE_FONT_SIZE, bt) : null,
-        et = "string" === typeof Jt.backgroundColor ? Jt.backgroundColor : "#22283b",
-        Ut = "string" === typeof Jt.subtitleBackgroundColor ? Jt.subtitleBackgroundColor : "#1a1e2d",
-        Gt = ot(Jt.healthbar),
-        xt = ot(Jt.border),
-        ht = Array.isArray(tt.effects) ? tt.effects.filter((tt => "string" === typeof tt && rt.has(tt))) : [],
-        Zt = "number" === typeof tt.health ? Math.max(0, Math.min(1, tt.health)) : null,
-        Pt = (0, Qt.f)(Ht, jt, bt),
-        ut = (0, Qt.f)(null !== mt && void 0 !== mt ? mt : [], jt, bt),
-        gt = {
-          width: Qt.e.EFFECT_ICON_SIZE * ht.length,
-          height: ht.length > 0 ? Qt.e.EFFECT_ICON_SIZE : 0
+      const GJ = AJ ? (0, xJ.h)(AJ, xJ.e.DEFAULT_SUBTITLE_FONT_SIZE, cJ) : null,
+        kJ = "string" === typeof iJ.backgroundColor ? iJ.backgroundColor : "#22283b",
+        dJ = "string" === typeof iJ.subtitleBackgroundColor ? iJ.subtitleBackgroundColor : "#1a1e2d",
+        MJ = gJ(iJ.healthbar),
+        YJ = gJ(iJ.border),
+        uJ = Array.isArray(JJ.effects) ? JJ.effects.filter((JJ => "string" === typeof JJ && pJ.has(JJ))) : [],
+        OJ = "number" === typeof JJ.health ? Math.max(0, Math.min(1, JJ.health)) : null,
+        KJ = (0, xJ.f)(zJ, ZJ, cJ),
+        lJ = (0, xJ.f)(null !== GJ && void 0 !== GJ ? GJ : [], ZJ, cJ),
+        NJ = {
+          width: xJ.e.EFFECT_ICON_SIZE * uJ.length,
+          height: uJ.length > 0 ? xJ.e.EFFECT_ICON_SIZE : 0
         },
-        Xt = xt && zt(xt, "nametag") ? lt(xt) : 0,
-        Et = it(null === Gt || void 0 === Gt ? void 0 : Gt.height, Ct),
-        Ft = xt && zt(xt, "healthbar") ? lt(xt) : 0,
-        yt = "never" === (null !== (Wt = null === Gt || void 0 === Gt ? void 0 : Gt.display) && void 0 !== Wt ? Wt : "onDamage") ? 0 : Et + Ft,
-        Lt = Math.max(gt.height, Xt),
-        kt = Math.max(Qt.e.VERTICAL_PADDING, yt, Xt);
-      let ft = Math.max(Pt.width, ut.width, gt.width);
-      if (xt) {
-        const tt = lt(xt) + Qt.e.HORIZONTAL_PADDING / 2;
-        ft = Math.max(ft, Math.max(Pt.width, ut.width) + Qt.e.HORIZONTAL_PADDING + 2 * tt)
+        yJ = YJ && IJ(YJ, "nametag") ? wJ(YJ) : 0,
+        DJ = qJ(null === MJ || void 0 === MJ ? void 0 : MJ.height, FJ),
+        BJ = YJ && IJ(YJ, "healthbar") ? wJ(YJ) : 0,
+        rJ = "never" === (null !== (WJ = null === MJ || void 0 === MJ ? void 0 : MJ.display) && void 0 !== WJ ? WJ : "onDamage") ? 0 : DJ + BJ,
+        mJ = Math.max(NJ.height, yJ),
+        fJ = Math.max(xJ.e.VERTICAL_PADDING, rJ, yJ);
+      let XJ = Math.max(KJ.width, lJ.width, NJ.width);
+      if (YJ) {
+        const JJ = wJ(YJ) + xJ.e.HORIZONTAL_PADDING / 2;
+        XJ = Math.max(XJ, Math.max(KJ.width, lJ.width) + xJ.e.HORIZONTAL_PADDING + 2 * JJ)
       }
-      const wt = Pt.height + ut.height + Lt + kt,
-        At = Pt.width + Qt.e.HORIZONTAL_PADDING,
-        tj = ut.width + Qt.e.HORIZONTAL_PADDING,
-        jj = Math.max(At, tj),
-        bj = (ft - jj) / 2,
-        dj = Math.max(gt.height, Xt);
+      const UJ = KJ.height + lJ.height + mJ + fJ,
+        TJ = KJ.width + xJ.e.HORIZONTAL_PADDING,
+        oJ = lJ.width + xJ.e.HORIZONTAL_PADDING,
+        JZ = Math.max(TJ, oJ),
+        ZZ = (XJ - JZ) / 2,
+        cZ = Math.max(NJ.height, yJ);
       return {
-        width: ft,
-        height: wt,
-        draw: tt => {
-          const jt = [];
-          if (tt.fillStyle = et, tt.fillRect(bj, dj, jj, Pt.height), (0, Qt.q)(Ht, (ft - At) / 2 + Qt.e.HORIZONTAL_PADDING / 2, dj, Pt.height, tt, bt, jt), mt) {
-            const dt = dj + Pt.height;
-            tt.fillStyle = Ut, tt.fillRect(bj, dt, jj, ut.height), (0, Qt.q)(mt, (ft - tj) / 2 + Qt.e.HORIZONTAL_PADDING / 2, dt, ut.height, tt, bt, jt)
+        width: XJ,
+        height: UJ,
+        draw: JJ => {
+          const ZJ = [];
+          if (JJ.fillStyle = kJ, JJ.fillRect(ZZ, cZ, JZ, KJ.height), (0, xJ.o)(zJ, (XJ - TJ) / 2 + xJ.e.HORIZONTAL_PADDING / 2, cZ, KJ.height, JJ, cJ, ZJ), GJ) {
+            const eJ = cZ + KJ.height;
+            JJ.fillStyle = dJ, JJ.fillRect(ZZ, eJ, JZ, lJ.height), (0, xJ.o)(GJ, (XJ - oJ) / 2 + xJ.e.HORIZONTAL_PADDING / 2, eJ, lJ.height, JJ, cJ, ZJ)
           }
-          let dt = null;
-          if (null !== Zt) {
-            const jt = wt - Et - Ft;
-            null !== Gt && void 0 !== Gt && Gt.backgroundColour && (tt.fillStyle = Gt.backgroundColour, tt.fillRect(bj, jt, jj, Et)), tt.fillStyle = function(tt, jt) {
-              const bt = null === tt || void 0 === tt ? void 0 : tt.foregroundColour;
-              if ("string" === typeof bt) return bt;
-              const dt = [...Array.isArray(bt) && bt.length > 0 ? bt : pt].sort(((tt, jt) => tt.healthFraction - jt.healthFraction)),
-                qt = dt.find((tt => jt <= tt.healthFraction));
-              return (null !== qt && void 0 !== qt ? qt : dt[dt.length - 1]).colour
-            }(Gt, Zt), tt.fillRect(bj, jt, Math.round(jj * Zt), Et), dt = {
-              x: bj,
-              y: jt,
-              width: jj,
-              height: Et
+          let eJ = null;
+          if (null !== OJ) {
+            const ZJ = UJ - DJ - BJ;
+            null !== MJ && void 0 !== MJ && MJ.backgroundColour && (JJ.fillStyle = MJ.backgroundColour, JJ.fillRect(ZZ, ZJ, JZ, DJ)), JJ.fillStyle = function(JJ, ZJ) {
+              const cJ = null === JJ || void 0 === JJ ? void 0 : JJ.foregroundColour;
+              if ("string" === typeof cJ) return cJ;
+              const eJ = [...Array.isArray(cJ) && cJ.length > 0 ? cJ : SJ].sort(((JJ, ZJ) => JJ.healthFraction - ZJ.healthFraction)),
+                sJ = eJ.find((JJ => ZJ <= JJ.healthFraction));
+              return (null !== sJ && void 0 !== sJ ? sJ : eJ[eJ.length - 1]).colour
+            }(MJ, OJ), JJ.fillRect(ZZ, ZJ, Math.round(JZ * OJ), DJ), eJ = {
+              x: ZZ,
+              y: ZJ,
+              width: JZ,
+              height: DJ
             }
           }
-          if (xt) {
-            const jt = [];
-            zt(xt, "nametag") && jt.push({
-              x: bj,
-              y: dj,
-              width: jj,
-              height: Pt.height + (mt ? ut.height : 0)
-            }), dt && zt(xt, "healthbar") && jt.push(dt), jt.length > 0 && function(tt, jt, bt) {
-              const dt = Rt(jt),
-                qt = dt / 2,
-                Kt = tt => tt.width > 0 && tt.height > 0,
-                Wt = bt.map((tt => ({
-                  x: tt.x + qt,
-                  y: tt.y + qt,
-                  width: tt.width - dt,
-                  height: tt.height - dt
-                }))).filter(Kt);
-              if (0 === Wt.length) return;
-              const Dt = jt => {
-                const bt = jt.filter(Kt);
-                if (0 !== bt.length) {
-                  tt.beginPath();
-                  for (const jt of bt) tt.rect(jt.x, jt.y, jt.width, jt.height);
-                  tt.stroke()
+          if (YJ) {
+            const ZJ = [];
+            IJ(YJ, "nametag") && ZJ.push({
+              x: ZZ,
+              y: cZ,
+              width: JZ,
+              height: KJ.height + (GJ ? lJ.height : 0)
+            }), eJ && IJ(YJ, "healthbar") && ZJ.push(eJ), ZJ.length > 0 && function(JJ, ZJ, cJ) {
+              const eJ = jJ(ZJ),
+                sJ = eJ / 2,
+                nJ = JJ => JJ.width > 0 && JJ.height > 0,
+                WJ = cJ.map((JJ => ({
+                  x: JJ.x + sJ,
+                  y: JJ.y + sJ,
+                  width: JJ.width - eJ,
+                  height: JJ.height - eJ
+                }))).filter(nJ);
+              if (0 === WJ.length) return;
+              const PJ = ZJ => {
+                const cJ = ZJ.filter(nJ);
+                if (0 !== cJ.length) {
+                  JJ.beginPath();
+                  for (const ZJ of cJ) JJ.rect(ZJ.x, ZJ.y, ZJ.width, ZJ.height);
+                  JJ.stroke()
                 }
               };
-              if (tt.save(), tt.strokeStyle = jt.colour, tt.lineWidth = dt, tt.lineJoin = "round", "glow" === jt.style) tt.shadowColor = jt.colour, tt.shadowBlur = dt * Vt, Dt(Wt), Dt(Wt);
-              else if ("double" === jt.style) {
-                Dt(Wt);
-                const tt = dt + 2;
-                Dt(Wt.map((jt => ({
-                  x: jt.x + tt,
-                  y: jt.y + tt,
-                  width: jt.width - 2 * tt,
-                  height: jt.height - 2 * tt
+              if (JJ.save(), JJ.strokeStyle = ZJ.colour, JJ.lineWidth = eJ, JJ.lineJoin = "round", "glow" === ZJ.style) JJ.shadowColor = ZJ.colour, JJ.shadowBlur = eJ * hJ, PJ(WJ), PJ(WJ);
+              else if ("double" === ZJ.style) {
+                PJ(WJ);
+                const JJ = eJ + 2;
+                PJ(WJ.map((ZJ => ({
+                  x: ZJ.x + JJ,
+                  y: ZJ.y + JJ,
+                  width: ZJ.width - 2 * JJ,
+                  height: ZJ.height - 2 * JJ
                 }))))
-              } else Dt(Wt);
-              tt.restore()
-            }(tt, xt, jt)
-          }(0, Qt.m)(jt, tt);
-          for (let qt = 0; qt < ht.length; qt++) {
-            const jt = bt.effectImage(ht[qt]);
-            jt && (tt.imageSmoothingEnabled = !1, tt.drawImage(jt, 5 + Tt * qt, 5, It, It))
+              } else PJ(WJ);
+              JJ.restore()
+            }(JJ, YJ, ZJ)
+          }(0, xJ.i)(ZJ, JJ);
+          for (let sJ = 0; sJ < uJ.length; sJ++) {
+            const ZJ = cJ.effectImage(uJ[sJ]);
+            ZJ && (JJ.imageSmoothingEnabled = !1, JJ.drawImage(ZJ, 5 + CJ * sJ, 5, RJ, RJ))
           }
         }
       }
     }
   },
-  37628: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => Kt,
-      f: () => it,
-      i: () => It,
-      m: () => lt,
-      p: () => zt,
-      q: () => Rt,
-      t: () => Ct,
-      w: () => Vt
+  37675: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => nJ,
+      f: () => qJ,
+      h: () => RJ,
+      i: () => wJ,
+      m: () => IJ,
+      o: () => jJ,
+      s: () => FJ,
+      u: () => hJ
     });
-    var dt = bt(628),
-      qt = bt(331);
-    const Kt = {
+    var eJ = cJ(631),
+      sJ = cJ(365);
+    const nJ = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -314,498 +314,498 @@ export const modules = {
         LINE_SPACING: 8,
         EFFECT_ICON_SIZE: 70
       },
-      Wt = 41;
+      WJ = 41;
 
-    function Dt(tt) {
-      return `bolder ${tt}px 'Jetbrains Mono'`
+    function PJ(JJ) {
+      return `bolder ${JJ}px 'Jetbrains Mono'`
     }
 
-    function Qt(tt) {
-      return "object" === typeof tt && null !== tt
+    function xJ(JJ) {
+      return "object" === typeof JJ && null !== JJ
     }
 
-    function Ct(tt, jt) {
-      const bt = "number" === typeof tt ? tt : "string" === typeof tt ? Number(tt.replace("px", "")) : NaN;
-      return Number.isFinite(bt) && bt > 0 ? bt : jt
+    function FJ(JJ, ZJ) {
+      const cJ = "number" === typeof JJ ? JJ : "string" === typeof JJ ? Number(JJ.replace("px", "")) : NaN;
+      return Number.isFinite(cJ) && cJ > 0 ? cJ : ZJ
     }
 
-    function Jt(tt) {
-      return Qt(tt) ? tt : void 0
+    function iJ(JJ) {
+      return xJ(JJ) ? JJ : void 0
     }
 
-    function Vt(tt) {
-      const jt = "number" === typeof tt ? dt.A[tt] : tt;
-      return "string" === typeof jt && Object.hasOwn(dt.k, jt) ? dt.k[jt] : void 0
+    function hJ(JJ) {
+      const ZJ = "number" === typeof JJ ? eJ.z[JJ] : JJ;
+      return "string" === typeof ZJ && Object.hasOwn(eJ.l, ZJ) ? eJ.l[ZJ] : void 0
     }
 
-    function pt(tt, jt) {
-      return "string" === typeof tt ? tt : Qt(tt) ? "string" === typeof tt.translationKey ? jt.translate(tt.translationKey, tt.params).map((tt => "string" === typeof tt ? tt : tt.icon)).join("") : "string" === typeof tt.entityName ? jt.shownPlayerName(tt.entityName) : "" : void 0 === tt || null === tt ? "" : String(tt)
+    function SJ(JJ, ZJ) {
+      return "string" === typeof JJ ? JJ : xJ(JJ) ? "string" === typeof JJ.translationKey ? ZJ.translate(JJ.translationKey, JJ.params).map((JJ => "string" === typeof JJ ? JJ : JJ.icon)).join("") : "string" === typeof JJ.entityName ? ZJ.shownPlayerName(JJ.entityName) : "" : void 0 === JJ || null === JJ ? "" : String(JJ)
     }
 
-    function It(tt, jt, bt, dt) {
-      if (!Array.isArray(tt)) return [];
-      const Wt = [];
-      for (const Tt of tt) {
-        var Dt, Vt;
-        if (Qt(Tt) && "chatTag" in Tt) {
-          Wt.push({
+    function RJ(JJ, ZJ, cJ, eJ) {
+      if (!Array.isArray(JJ)) return [];
+      const WJ = [];
+      for (const CJ of JJ) {
+        var PJ, hJ;
+        if (xJ(CJ) && "chatTag" in CJ) {
+          WJ.push({
             kind: "rank",
-            rank: Tt
+            rank: CJ
           });
           continue
         }
-        if (Qt(Tt) && "icon" in Tt && !("mainRGB" in Tt)) {
-          var It;
-          Wt.push({
+        if (xJ(CJ) && "icon" in CJ && !("mainRGB" in CJ)) {
+          var RJ;
+          WJ.push({
             kind: "icon",
-            icon: String(Tt.icon),
-            size: Ct(null === (It = Jt(Tt.style)) || void 0 === It ? void 0 : It.fontSize, Kt.DEFAULT_FONT_SIZE)
+            icon: String(CJ.icon),
+            size: FJ(null === (RJ = iJ(CJ.style)) || void 0 === RJ ? void 0 : RJ.fontSize, nJ.DEFAULT_FONT_SIZE)
           });
           continue
         }
-        if (Qt(Tt) && (0, qt.Db)(Tt)) {
-          Wt.push({
+        if (xJ(CJ) && (0, sJ.xb)(CJ)) {
+          WJ.push({
             kind: "text",
             text: "",
-            size: jt,
-            colour: dt
+            size: ZJ,
+            colour: eJ
           });
           continue
         }
-        let tt, nt;
-        Qt(Tt) && (0, qt.zb)(Tt) ? (tt = bt.keyBindingText(String(Tt.action)), nt = Jt(Tt.style)) : Qt(Tt) && "str" in Tt ? (tt = Tt.str, nt = Jt(Tt.style)) : tt = Tt;
-        const ot = Ct(null === (Dt = nt) || void 0 === Dt ? void 0 : Dt.fontSize, jt),
-          rt = null !== (Vt = (0, qt.fc)(nt)) && void 0 !== Vt ? Vt : dt;
-        if (Qt(tt) && "string" === typeof tt.translationKey) {
-          const jt = bt.translate(tt.translationKey, tt.params);
-          if (jt.some((tt => "string" !== typeof tt))) {
-            for (const tt of jt) Wt.push("string" === typeof tt ? {
+        let JJ, tJ;
+        xJ(CJ) && (0, sJ.vb)(CJ) ? (JJ = cJ.keyBindingText(String(CJ.action)), tJ = iJ(CJ.style)) : xJ(CJ) && "str" in CJ ? (JJ = CJ.str, tJ = iJ(CJ.style)) : JJ = CJ;
+        const gJ = FJ(null === (PJ = tJ) || void 0 === PJ ? void 0 : PJ.fontSize, ZJ),
+          pJ = null !== (hJ = (0, sJ.$b)(tJ)) && void 0 !== hJ ? hJ : eJ;
+        if (xJ(JJ) && "string" === typeof JJ.translationKey) {
+          const ZJ = cJ.translate(JJ.translationKey, JJ.params);
+          if (ZJ.some((JJ => "string" !== typeof JJ))) {
+            for (const JJ of ZJ) WJ.push("string" === typeof JJ ? {
               kind: "text",
-              text: tt,
-              size: ot,
-              colour: rt
+              text: JJ,
+              size: gJ,
+              colour: pJ
             } : {
               kind: "icon",
-              icon: tt.icon,
-              size: ot
+              icon: JJ.icon,
+              size: gJ
             });
             continue
           }
         }
-        Wt.push({
+        WJ.push({
           kind: "text",
-          text: pt(tt, bt),
-          size: ot,
-          colour: rt
+          text: SJ(JJ, cJ),
+          size: gJ,
+          colour: pJ
         })
       }
-      return Wt
+      return WJ
     }
 
-    function Tt(tt) {
-      return void 0 !== tt && "rank" !== tt.kind
+    function CJ(JJ) {
+      return void 0 !== JJ && "rank" !== JJ.kind
     }
 
-    function nt(tt, jt) {
-      const bt = Tt(tt),
-        dt = Tt(jt);
-      return void 0 === tt && !dt || !bt && void 0 === jt ? 0 : bt !== dt ? .5 * Kt.HORIZONTAL_PADDING : 0
+    function tJ(JJ, ZJ) {
+      const cJ = CJ(JJ),
+        eJ = CJ(ZJ);
+      return void 0 === JJ && !eJ || !cJ && void 0 === ZJ ? 0 : cJ !== eJ ? .5 * nJ.HORIZONTAL_PADDING : 0
     }
 
-    function ot(tt) {
-      return "rank" === tt.kind ? Kt.DEFAULT_FONT_SIZE : tt.size
+    function gJ(JJ) {
+      return "rank" === JJ.kind ? nJ.DEFAULT_FONT_SIZE : JJ.size
     }
 
-    function rt(tt, jt, bt) {
-      return "icon" === tt.kind ? tt.size : "rank" === tt.kind ? function(tt, jt) {
-        const bt = jt.rankIcon(tt.rank.icon);
-        return bt ? Wt * (bt.width / bt.height) : Wt
-      }(tt, bt) + Kt.HORIZONTAL_PADDING : (bt.glyphsShown(tt.text), jt.font = Dt(tt.size), jt.measureText(tt.text).width)
+    function pJ(JJ, ZJ, cJ) {
+      return "icon" === JJ.kind ? JJ.size : "rank" === JJ.kind ? function(JJ, ZJ) {
+        const cJ = ZJ.rankIcon(JJ.rank.icon);
+        return cJ ? WJ * (cJ.width / cJ.height) : WJ
+      }(JJ, cJ) + nJ.HORIZONTAL_PADDING : (cJ.glyphsShown(JJ.text), ZJ.font = PJ(JJ.size), ZJ.measureText(JJ.text).width)
     }
 
-    function it(tt, jt, bt) {
-      if (0 === tt.length) return {
+    function qJ(JJ, ZJ, cJ) {
+      if (0 === JJ.length) return {
         width: 0,
         height: 0,
         sizes: []
       };
-      let dt = 0;
-      for (const Kt of tt) dt = Math.max(dt, ot(Kt));
-      const qt = [];
-      let Wt = nt(void 0, tt[0]);
-      for (let Kt = 0; Kt < tt.length; Kt++) {
-        const dt = Wt;
-        Wt += rt(tt[Kt], jt, bt), Wt += nt(tt[Kt], tt[Kt + 1]), qt.push({
-          x: dt,
-          width: Wt - dt
+      let eJ = 0;
+      for (const nJ of JJ) eJ = Math.max(eJ, gJ(nJ));
+      const sJ = [];
+      let WJ = tJ(void 0, JJ[0]);
+      for (let nJ = 0; nJ < JJ.length; nJ++) {
+        const eJ = WJ;
+        WJ += pJ(JJ[nJ], ZJ, cJ), WJ += tJ(JJ[nJ], JJ[nJ + 1]), sJ.push({
+          x: eJ,
+          width: WJ - eJ
         })
       }
       return {
-        width: Wt,
-        height: dt + Kt.VERTICAL_PADDING,
-        sizes: qt
+        width: WJ,
+        height: eJ + nJ.VERTICAL_PADDING,
+        sizes: sJ
       }
     }
 
-    function Rt(tt, jt, bt, dt, qt, Kt, Wt) {
-      jt += nt(void 0, tt[0]);
-      for (let Dt = 0; Dt < tt.length; Dt++) {
-        const Qt = zt(tt[Dt], jt, bt, dt, qt, Kt, Wt);
-        jt += 0 === Qt ? 0 : Qt + nt(tt[Dt], tt[Dt + 1])
+    function jJ(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
+      ZJ += tJ(void 0, JJ[0]);
+      for (let PJ = 0; PJ < JJ.length; PJ++) {
+        const xJ = IJ(JJ[PJ], ZJ, cJ, eJ, sJ, nJ, WJ);
+        ZJ += 0 === xJ ? 0 : xJ + tJ(JJ[PJ], JJ[PJ + 1])
       }
     }
 
-    function zt(tt, jt, bt, dt, qt, Qt, Ct, Jt) {
-      var Vt;
-      if ("icon" === tt.kind) {
-        const dt = Qt.iconImage(tt.icon);
-        return dt && Ct.push({
-          image: dt,
-          x: jt,
-          y: bt + Kt.VERTICAL_PADDING / 2,
-          size: tt.size
-        }), tt.size
+    function IJ(JJ, ZJ, cJ, eJ, sJ, xJ, FJ, iJ) {
+      var hJ;
+      if ("icon" === JJ.kind) {
+        const eJ = xJ.iconImage(JJ.icon);
+        return eJ && FJ.push({
+          image: eJ,
+          x: ZJ,
+          y: cJ + nJ.VERTICAL_PADDING / 2,
+          size: JJ.size
+        }), JJ.size
       }
-      if ("rank" === tt.kind) {
-        const Dt = null !== Jt && void 0 !== Jt ? Jt : rt(tt, qt, Qt);
-        return function(tt, jt, bt, dt, qt, Dt, Qt) {
-          var Ct, Jt;
+      if ("rank" === JJ.kind) {
+        const PJ = null !== iJ && void 0 !== iJ ? iJ : pJ(JJ, sJ, xJ);
+        return function(JJ, ZJ, cJ, eJ, sJ, PJ, xJ) {
+          var FJ, iJ;
           const {
-            rank: Vt
-          } = tt;
-          Dt.fillStyle = Vt.mainRGB, Dt.fillRect(jt, bt, dt, qt);
-          const pt = Qt.rankIcon(Vt.icon);
-          if (!pt) return;
-          const It = Wt / pt.height,
-            Tt = jt + (dt - pt.width * It) / 2,
-            nt = bt + (qt - Wt) / 2,
-            ot = new Path2D(pt.path),
-            rt = Kt.TEXT_SHADOW_WIDTH,
-            it = (null === (Ct = Vt.nameTag) || void 0 === Ct ? void 0 : Ct.iconShadowRGB) || "black";
-          for (const Kt of [-1, 1])
-            for (const tt of [-1, 1]) Bt(Dt, ot, Tt + rt * Kt, nt + rt * tt, It, it);
-          Bt(Dt, ot, Tt, nt, It, (null === (Jt = Vt.nameTag) || void 0 === Jt ? void 0 : Jt.iconRGB) || "white")
-        }(tt, jt, bt, Dt, dt, qt, Qt), Dt
+            rank: hJ
+          } = JJ;
+          PJ.fillStyle = hJ.mainRGB, PJ.fillRect(ZJ, cJ, eJ, sJ);
+          const SJ = xJ.rankIcon(hJ.icon);
+          if (!SJ) return;
+          const RJ = WJ / SJ.height,
+            CJ = ZJ + (eJ - SJ.width * RJ) / 2,
+            tJ = cJ + (sJ - WJ) / 2,
+            gJ = new Path2D(SJ.path),
+            pJ = nJ.TEXT_SHADOW_WIDTH,
+            qJ = (null === (FJ = hJ.nameTag) || void 0 === FJ ? void 0 : FJ.iconShadowRGB) || "black";
+          for (const nJ of [-1, 1])
+            for (const JJ of [-1, 1]) LJ(PJ, gJ, CJ + pJ * nJ, tJ + pJ * JJ, RJ, qJ);
+          LJ(PJ, gJ, CJ, tJ, RJ, (null === (iJ = hJ.nameTag) || void 0 === iJ ? void 0 : iJ.iconRGB) || "white")
+        }(JJ, ZJ, cJ, PJ, eJ, sJ, xJ), PJ
       }
-      if (0 === tt.text.length) return 0;
-      const pt = Dt(tt.size);
-      qt.font = pt;
-      const It = null !== Jt && void 0 !== Jt ? Jt : qt.measureText(tt.text).width;
-      return function(tt, jt, bt, dt, qt, Wt) {
-        const Dt = Kt.TEXT_SHADOW_WIDTH;
-        Wt.font = dt, Wt.fillStyle = "black";
-        for (const Kt of [-1, 1])
-          for (const dt of [-1, 1]) Wt.fillText(tt, jt + Dt * Kt, bt + Dt * dt);
-        Wt.fillStyle = qt, Wt.fillText(tt, jt, bt)
-      }(tt.text, jt, bt + dt - Kt.VERTICAL_PADDING + 5, pt, null !== (Vt = tt.colour) && void 0 !== Vt ? Vt : "white", qt), It
+      if (0 === JJ.text.length) return 0;
+      const SJ = PJ(JJ.size);
+      sJ.font = SJ;
+      const RJ = null !== iJ && void 0 !== iJ ? iJ : sJ.measureText(JJ.text).width;
+      return function(JJ, ZJ, cJ, eJ, sJ, WJ) {
+        const PJ = nJ.TEXT_SHADOW_WIDTH;
+        WJ.font = eJ, WJ.fillStyle = "black";
+        for (const nJ of [-1, 1])
+          for (const eJ of [-1, 1]) WJ.fillText(JJ, ZJ + PJ * nJ, cJ + PJ * eJ);
+        WJ.fillStyle = sJ, WJ.fillText(JJ, ZJ, cJ)
+      }(JJ.text, ZJ, cJ + eJ - nJ.VERTICAL_PADDING + 5, SJ, null !== (hJ = JJ.colour) && void 0 !== hJ ? hJ : "white", sJ), RJ
     }
 
-    function lt(tt, jt) {
+    function wJ(JJ, ZJ) {
       for (const {
-          image: bt,
-          x: dt,
-          y: qt,
-          size: Kt
+          image: cJ,
+          x: eJ,
+          y: sJ,
+          size: nJ
         }
-        of tt) jt.imageSmoothingEnabled = !1, jt.drawImage(bt, dt, qt, Kt, Kt)
+        of JJ) ZJ.imageSmoothingEnabled = !1, ZJ.drawImage(cJ, eJ, sJ, nJ, nJ)
     }
 
-    function Bt(tt, jt, bt, dt, qt, Kt) {
-      tt.save(), tt.translate(bt, dt), tt.scale(qt, qt), tt.fillStyle = Kt, tt.fill(jt), tt.restore()
+    function LJ(JJ, ZJ, cJ, eJ, sJ, nJ) {
+      JJ.save(), JJ.translate(cJ, eJ), JJ.scale(sJ, sJ), JJ.fillStyle = nJ, JJ.fill(ZJ), JJ.restore()
     }
   },
-  37697: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => kt,
-      h: () => bj,
-      k: () => Xt,
-      m: () => Ft,
-      o: () => yt,
-      s: () => Lt,
-      t: () => Kj,
-      x: () => Et,
-      A: () => ut
+  37758: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => fJ,
+      e: () => ZZ,
+      f: () => yJ,
+      i: () => BJ,
+      j: () => rJ,
+      m: () => mJ,
+      n: () => sZ,
+      q: () => DJ,
+      s: () => lJ
     });
-    var dt = bt(5224),
-      qt = bt(5251),
-      Kt = bt(35472),
-      Wt = bt(4507),
-      Dt = bt(4504),
-      Qt = bt(1452),
-      Ct = bt(37613),
-      Jt = bt(75),
-      Vt = bt(1290),
-      pt = bt(37638),
-      It = bt(37701),
-      Tt = bt(37707),
-      nt = bt(9289),
-      ot = bt(8702),
-      rt = bt(8882),
-      it = bt(9007),
-      Rt = bt(9159),
-      zt = bt(9176);
-    const lt = {
-      youtube: nt.h,
-      "person-military-pointing": ot.i,
-      sparkle: rt.h,
-      user: it.i,
-      wrench: Rt.f,
-      zap: zt.g,
-      ...pt.c
+    var eJ = cJ(5274),
+      sJ = cJ(5298),
+      nJ = cJ(35483),
+      WJ = cJ(4588),
+      PJ = cJ(4582),
+      xJ = cJ(1416),
+      FJ = cJ(37665),
+      iJ = cJ(80),
+      hJ = cJ(1294),
+      SJ = cJ(37688),
+      RJ = cJ(37761),
+      CJ = cJ(37768),
+      tJ = cJ(9455),
+      gJ = cJ(8886),
+      pJ = cJ(9061),
+      qJ = cJ(9191),
+      jJ = cJ(9330),
+      IJ = cJ(9342);
+    const wJ = {
+      youtube: tJ.h,
+      "person-military-pointing": gJ.e,
+      sparkle: pJ.f,
+      user: qJ.g,
+      wrench: jJ.f,
+      zap: IJ.f,
+      ...SJ.c
     };
 
-    function Bt(tt) {
-      const [jt, bt, , , dt] = tt.icon;
+    function LJ(JJ) {
+      const [ZJ, cJ, , , eJ] = JJ.icon;
       return {
-        width: jt,
-        height: bt,
-        path: "string" === typeof dt ? dt : dt.join(" ")
+        width: ZJ,
+        height: cJ,
+        path: "string" === typeof eJ ? eJ : eJ.join(" ")
       }
     }
-    const Yt = new Map(Object.entries(lt).map((tt => {
-      let [jt, bt] = tt;
-      return [jt, Bt(bt)]
+    const AJ = new Map(Object.entries(wJ).map((JJ => {
+      let [ZJ, cJ] = JJ;
+      return [ZJ, LJ(cJ)]
     })));
-    let Nt = !1;
-    const vt = new Set;
-    var Ot = bt(37713);
-    const St = "Jetbrains Mono",
-      Mt = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      Ht = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    let bJ = !1;
+    const EJ = new Set;
+    var HJ = cJ(37780);
+    const aJ = "Jetbrains Mono",
+      vJ = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
+      zJ = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
 
-    function ct(tt) {
-      return tt.split(",").map((tt => {
-        const [jt, bt = jt] = tt.slice(2).split("-");
-        return [parseInt(jt, 16), parseInt(bt, 16)]
+    function QJ(JJ) {
+      return JJ.split(",").map((JJ => {
+        const [ZJ, cJ = ZJ] = JJ.slice(2).split("-");
+        return [parseInt(ZJ, 16), parseInt(cJ, 16)]
       }))
     }
-    const st = {
-        latin: ct(Mt),
-        rest: ct(Ht)
+    const VJ = {
+        latin: QJ(vJ),
+        rest: QJ(zJ)
       },
-      mt = new RegExp(`[${st.rest.map((tt=>{let[jt,bt]=tt;return`\\u{${jt.toString(16)}}-\\u{${bt.toString(16)}}`})).join("")}]`, "u");
+      GJ = new RegExp(`[${VJ.rest.map((JJ=>{let[ZJ,cJ]=JJ;return`\\u{${ZJ.toString(16)}}-\\u{${cJ.toString(16)}}`})).join("")}]`, "u");
 
-    function et(tt) {
-      return jt => {
-        console.warn(`[bloxd-wasm-client] the text font's ${tt} file did not load`, jt)
+    function kJ(JJ) {
+      return ZJ => {
+        console.warn(`[bloxd-wasm-client] the text font's ${JJ} file did not load`, ZJ)
       }
     }
-    const Ut = 397,
-      Gt = 1,
-      xt = {
-        translate: tt => [tt],
-        keyBindingText: tt => tt,
+    const dJ = 397,
+      MJ = 1,
+      YJ = {
+        translate: JJ => [JJ],
+        keyBindingText: JJ => JJ,
         isFriend: () => !1,
         hiddenNames: {},
         loadsFontRest: !1
       };
-    let ht = null,
-      Zt = 0,
-      Pt = "none";
+    let uJ = null,
+      OJ = 0,
+      KJ = "none";
 
-    function ut() {
-      return Zt
+    function lJ() {
+      return OJ
     }
-    const gt = new Set;
+    const NJ = new Set;
 
-    function Xt(tt) {
-      return gt.add(tt), () => {
-        gt.delete(tt)
+    function yJ(JJ) {
+      return NJ.add(JJ), () => {
+        NJ.delete(JJ)
       }
     }
 
-    function Et() {
-      Zt++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? Pt = "all" : "none" === Pt && (Pt = "notBoards");
-      for (const tt of gt) tt()
-    }(0, pt.n)((() => {
-      Et(!1)
-    })), (0, Qt.y)((() => {
+    function DJ() {
+      OJ++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? KJ = "all" : "none" === KJ && (KJ = "notBoards");
+      for (const JJ of NJ) JJ()
+    }(0, SJ.j)((() => {
+      DJ(!1)
+    })), (0, xJ.u)((() => {
       (function() {
-        const tt = Nt;
-        return Nt = !1, tt
-      })() && Et(!1)
+        const JJ = bJ;
+        return bJ = !1, JJ
+      })() && DJ(!1)
     }));
-    const Ft = new class {
-      constructor(tt) {
-        this.loaded = tt, this.latin = null, this.rest = null, this.restWanted = !1
+    const BJ = new class {
+      constructor(JJ) {
+        this.loaded = JJ, this.latin = null, this.rest = null, this.restWanted = !1
       }
       load() {
         if (null === this.latin) {
-          this.latin = new FontFace(St, `url(${(0,Ot.g)()}) format("woff2")`, {
-            unicodeRange: Mt
-          }).load().then((tt => {
-            document.fonts.add(tt), this.loaded()
-          }), et("Latin"));
-          const tt = new FontFace(St, `url(${(0,Ot.h)()}) format("woff2")`, {
-            unicodeRange: Ht,
+          this.latin = new FontFace(aJ, `url(${(0,HJ.c)()}) format("woff2")`, {
+            unicodeRange: vJ
+          }).load().then((JJ => {
+            document.fonts.add(JJ), this.loaded()
+          }), kJ("Latin"));
+          const JJ = new FontFace(aJ, `url(${(0,HJ.e)()}) format("woff2")`, {
+            unicodeRange: zJ,
             display: "swap"
           });
-          document.fonts.add(tt), tt.loaded.then((() => {
+          document.fonts.add(JJ), JJ.loaded.then((() => {
             this.loaded()
-          }), et("rest")), this.rest = tt, this.restWanted && tt.load()
+          }), kJ("rest")), this.rest = JJ, this.restWanted && JJ.load()
         }
         return this.latin
       }
       loadRest() {
-        var tt;
-        this.restWanted || (this.restWanted = !0, null === (tt = this.rest) || void 0 === tt || tt.load())
+        var JJ;
+        this.restWanted || (this.restWanted = !0, null === (JJ = this.rest) || void 0 === JJ || JJ.load())
       }
-      async untilLoadedFor(tt) {
-        await this.load(), this.loadFor(tt), await document.fonts.load(`16px '${St}'`, tt).catch((jt => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", tt, jt)
+      async untilLoadedFor(JJ) {
+        await this.load(), this.loadFor(JJ), await document.fonts.load(`16px '${aJ}'`, JJ).catch((ZJ => {
+          console.warn("[bloxd-wasm-client] the text font did not load for", JJ, ZJ)
         }))
       }
-      loadFor(tt) {
-        !this.restWanted && mt.test(tt) && this.loadRest()
+      loadFor(JJ) {
+        !this.restWanted && GJ.test(JJ) && this.loadRest()
       }
-    }(Et);
+    }(DJ);
 
-    function yt(tt) {
-      Object.assign(xt, tt), xt.loadsFontRest && Ft.loadRest(), Et(!1)
+    function rJ(JJ) {
+      Object.assign(YJ, JJ), YJ.loadsFontRest && BJ.loadRest(), DJ(!1)
     }
 
-    function Lt(tt) {
-      tt !== ht && (ht = tt, Et())
+    function mJ(JJ) {
+      JJ !== uJ && (uJ = JJ, DJ())
     }
 
-    function kt(tt) {
-      if ("none" === Pt || null === tt) return;
-      tt(Ut, "all" === Pt ? 0 : Gt, new Uint8Array(0)) && (Pt = "none")
+    function fJ(JJ) {
+      if ("none" === KJ || null === JJ) return;
+      JJ(dJ, "all" === KJ ? 0 : MJ, new Uint8Array(0)) && (KJ = "none")
     }
-    const ft = new Map,
-      wt = new Map;
+    const XJ = new Map,
+      UJ = new Map;
 
-    function At(tt, jt, bt) {
-      var dt;
-      const qt = bt ? `${tt}#${bt.join(",")}` : tt,
-        Kt = ft.get(qt);
-      if (Kt) return Kt.image;
-      const Wt = {
-        image: null !== (dt = wt.get(qt)) && void 0 !== dt ? dt : null
+    function TJ(JJ, ZJ, cJ) {
+      var eJ;
+      const sJ = cJ ? `${JJ}#${cJ.join(",")}` : JJ,
+        nJ = XJ.get(sJ);
+      if (nJ) return nJ.image;
+      const WJ = {
+        image: null !== (eJ = UJ.get(sJ)) && void 0 !== eJ ? eJ : null
       };
-      return ft.set(qt, Wt), jt().then((async tt => {
-        if (null === tt) return null;
-        const jt = new Image;
-        jt.crossOrigin = "anonymous", jt.src = tt, await jt.decode();
-        const dt = await createImageBitmap(jt);
-        if (!bt) return dt;
+      return XJ.set(sJ, WJ), ZJ().then((async JJ => {
+        if (null === JJ) return null;
+        const ZJ = new Image;
+        ZJ.crossOrigin = "anonymous", ZJ.src = JJ, await ZJ.decode();
+        const eJ = await createImageBitmap(ZJ);
+        if (!cJ) return eJ;
         try {
-          return function(tt, jt) {
-            let [bt, dt, qt] = jt;
-            const Kt = (0, Ct.h)(tt.width, tt.height),
+          return function(JJ, ZJ) {
+            let [cJ, eJ, sJ] = ZJ;
+            const nJ = (0, FJ.c)(JJ.width, JJ.height),
               {
-                canvas: Wt
-              } = Kt;
-            return Kt.drawImage(tt, 0, 0), Kt.globalCompositeOperation = "multiply", Kt.fillStyle = `rgb(${bt}, ${dt}, ${qt})`, Kt.fillRect(0, 0, Wt.width, Wt.height), Kt.globalCompositeOperation = "destination-in", Kt.drawImage(tt, 0, 0), Wt
-          }(dt, bt)
+                canvas: WJ
+              } = nJ;
+            return nJ.drawImage(JJ, 0, 0), nJ.globalCompositeOperation = "multiply", nJ.fillStyle = `rgb(${cJ}, ${eJ}, ${sJ})`, nJ.fillRect(0, 0, WJ.width, WJ.height), nJ.globalCompositeOperation = "destination-in", nJ.drawImage(JJ, 0, 0), WJ
+          }(eJ, cJ)
         } finally {
-          dt.close()
+          eJ.close()
         }
-      })).then((tt => {
-        ft.get(qt) === Wt && wt.delete(qt), tt !== Wt.image && (Wt.image = tt, Et(!1))
-      }), (jt => {
-        console.warn(`[bloxd-wasm-client] text icon ${tt} did not load`, jt), ft.get(qt) === Wt && (ft.delete(qt), wt.delete(qt), null !== Wt.image && Et(!1))
-      })), Wt.image
-    }(0, It.b)((() => {
-      wt.clear();
-      for (const [tt, {
-          image: jt
-        }] of ft) null !== jt && wt.set(tt, jt);
-      ft.clear(), Et(!1)
+      })).then((JJ => {
+        XJ.get(sJ) === WJ && UJ.delete(sJ), JJ !== WJ.image && (WJ.image = JJ, DJ(!1))
+      }), (ZJ => {
+        console.warn(`[bloxd-wasm-client] text icon ${JJ} did not load`, ZJ), XJ.get(sJ) === WJ && (XJ.delete(sJ), UJ.delete(sJ), null !== WJ.image && DJ(!1))
+      })), WJ.image
+    }(0, RJ.c)((() => {
+      UJ.clear();
+      for (const [JJ, {
+          image: ZJ
+        }] of XJ) null !== ZJ && UJ.set(JJ, ZJ);
+      XJ.clear(), DJ(!1)
     }));
-    const tj = new Set(dt.e),
-      jj = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
+    const oJ = new Set(eJ.c),
+      JZ = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
 
-    function bj() {
-      (0, Tt.d)().catch((() => {}))
+    function ZZ() {
+      (0, CJ.g)().catch((() => {}))
     }
 
-    function dj(tt) {
-      return tj.has(tt) ? At(`icon:${tt}`, (async () => {
-        var jt, bt;
-        return null !== (jt = null === (bt = (0, It.e)()) || void 0 === bt ? void 0 : bt.textureUrl(tt)) && void 0 !== jt ? jt : (await (0, Tt.b)()).ingameIconUrl(tt)
+    function cZ(JJ) {
+      return oJ.has(JJ) ? TJ(`icon:${JJ}`, (async () => {
+        var ZJ, cJ;
+        return null !== (ZJ = null === (cJ = (0, RJ.i)()) || void 0 === cJ ? void 0 : cJ.textureUrl(JJ)) && void 0 !== ZJ ? ZJ : (await (0, CJ.e)()).ingameIconUrl(JJ)
       })) : null
     }
-    let qj = "unasked";
-    const Kj = {
+    let eZ = "unasked";
+    const sZ = {
       get canSeeRealPlayerNames() {
-        return Jt.featureFlags.canSeeRealPlayerNames
+        return iJ.featureFlags.canSeeRealPlayerNames
       },
       get canSeePlayerWrittenText() {
-        return Jt.featureFlags.canSeePlayerWrittenText
+        return iJ.featureFlags.canSeePlayerWrittenText
       },
       get localPlayerDbId() {
-        return ht
+        return uJ
       },
-      shownPlayerName: tt => (0, Vt.g)(tt, xt.hiddenNames),
-      translate: (tt, jt) => {
-        const bt = "object" === typeof jt && null !== jt ? jt : void 0;
-        return xt.translate(tt, (0, Vt.h)(bt, xt.hiddenNames))
+      shownPlayerName: JJ => (0, hJ.f)(JJ, YJ.hiddenNames),
+      translate: (JJ, ZJ) => {
+        const cJ = "object" === typeof ZJ && null !== ZJ ? ZJ : void 0;
+        return YJ.translate(JJ, (0, hJ.h)(cJ, YJ.hiddenNames))
       },
-      keyBindingText: tt => xt.keyBindingText(tt),
-      isFriend: tt => xt.isFriend(tt, xt.hiddenNames),
-      iconImage: function(tt) {
-        if (tj.has(tt)) return dj(tt);
-        if ("unasked" === qj && (qj = "loading", (0, Dt.e)().then((() => {
-            qj = "in", Et(!1)
-          }), (tt => {
-            qj = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", tt)
-          }))), "in" !== qj) return null;
-        const jt = (0, Wt.b)(tt),
-          bt = void 0 === jt ? void 0 : (0, Kt.itemTypeNameOf)(jt);
-        if ("Gun" === bt) return null;
-        const dt = (0, Dt.b)(tt),
-          Qt = void 0 !== bt && jj.has(bt);
-        if (Qt && void 0 === dt) return null;
-        const Ct = void 0 !== jt && "GrayscaleArmour" === (0, Kt.itemTypeOf)(jt) || Object.hasOwn(qt.e, tt),
-          Jt = null !== dt && void 0 !== dt ? dt : tt;
-        return At(Qt ? `block:${Jt}` : `item:${Jt}`, (async () => {
-          var tt, jt;
-          const bt = (0, It.e)(),
-            dt = await (0, Tt.d)();
-          return null !== (tt = null !== (jt = null === bt || void 0 === bt ? void 0 : bt.textureUrl(Jt)) && void 0 !== jt ? jt : dt.itemSpriteUrl(Jt)) && void 0 !== tt ? tt : Qt ? null : dt.notFoundUrl()
-        }), Ct ? (0, qt.f)(tt) : void 0)
+      keyBindingText: JJ => YJ.keyBindingText(JJ),
+      isFriend: JJ => YJ.isFriend(JJ, YJ.hiddenNames),
+      iconImage: function(JJ) {
+        if (oJ.has(JJ)) return cZ(JJ);
+        if ("unasked" === eZ && (eZ = "loading", (0, PJ.e)().then((() => {
+            eZ = "in", DJ(!1)
+          }), (JJ => {
+            eZ = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", JJ)
+          }))), "in" !== eZ) return null;
+        const ZJ = (0, WJ.d)(JJ),
+          cJ = void 0 === ZJ ? void 0 : (0, nJ.itemTypeNameOf)(ZJ);
+        if ("Gun" === cJ) return null;
+        const eJ = (0, PJ.d)(JJ),
+          xJ = void 0 !== cJ && JZ.has(cJ);
+        if (xJ && void 0 === eJ) return null;
+        const FJ = void 0 !== ZJ && "GrayscaleArmour" === (0, nJ.itemTypeOf)(ZJ) || Object.hasOwn(sJ.c, JJ),
+          iJ = null !== eJ && void 0 !== eJ ? eJ : JJ;
+        return TJ(xJ ? `block:${iJ}` : `item:${iJ}`, (async () => {
+          var JJ, ZJ;
+          const cJ = (0, RJ.i)(),
+            eJ = await (0, CJ.g)();
+          return null !== (JJ = null !== (ZJ = null === cJ || void 0 === cJ ? void 0 : cJ.textureUrl(iJ)) && void 0 !== ZJ ? ZJ : eJ.itemSpriteUrl(iJ)) && void 0 !== JJ ? JJ : xJ ? null : eJ.notFoundUrl()
+        }), FJ ? (0, sJ.d)(JJ) : void 0)
       },
-      effectImage: dj,
-      rankIcon: function(tt) {
-        const jt = Yt.get(tt);
-        if (jt) return jt;
-        const bt = (0, Qt.i)(tt, (0, Qt.n)(tt));
-        if (!bt) return (0, Qt.m)("brands") && (0, Qt.m)("solid") ? vt.has(tt) || (vt.add(tt), console.warn(`[bloxd-wasm-client] unknown rank icon "${tt}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : Nt = !0, null;
-        const dt = Bt(bt);
-        return Yt.set(tt, dt), dt
+      effectImage: cZ,
+      rankIcon: function(JJ) {
+        const ZJ = AJ.get(JJ);
+        if (ZJ) return ZJ;
+        const cJ = (0, xJ.e)(JJ, (0, xJ.k)(JJ));
+        if (!cJ) return (0, xJ.h)("brands") && (0, xJ.h)("solid") ? EJ.has(JJ) || (EJ.add(JJ), console.warn(`[bloxd-wasm-client] unknown rank icon "${JJ}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : bJ = !0, null;
+        const eJ = LJ(cJ);
+        return AJ.set(JJ, eJ), eJ
       },
-      glyphsShown: tt => {
-        Ft.loadFor(tt)
+      glyphsShown: JJ => {
+        BJ.loadFor(JJ)
       }
     }
   },
-  37607: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => ot,
-      e: () => Pt,
-      f: () => Ht,
-      g: () => mt
+  37656: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => gJ,
+      i: () => KJ,
+      l: () => zJ,
+      n: () => GJ
     });
-    var dt = bt(37689),
-      qt = bt(37613),
-      Kt = bt(37620),
-      Wt = bt(37628);
+    var eJ = cJ(37753),
+      sJ = cJ(37665),
+      nJ = cJ(37672),
+      WJ = cJ(37675);
 
-    function Dt(tt, jt, bt) {
-      const dt = "object" === typeof tt && null !== tt ? tt : {},
-        qt = function(tt, jt, bt) {
-          if (!Array.isArray(tt) || 0 === tt.length) return [];
-          const dt = [{
+    function PJ(JJ, ZJ, cJ) {
+      const eJ = "object" === typeof JJ && null !== JJ ? JJ : {},
+        sJ = function(JJ, ZJ, cJ) {
+          if (!Array.isArray(JJ) || 0 === JJ.length) return [];
+          const eJ = [{
             width: 0,
             height: 0,
             y: 0,
             items: []
           }];
-          for (const Dt of (0, Wt.i)(tt, Wt.e.DEFAULT_FONT_SIZE, bt)) {
-            if ("text" !== Dt.kind) {
-              dt[dt.length - 1].items.push({
-                content: Dt,
+          for (const PJ of (0, WJ.h)(JJ, WJ.e.DEFAULT_FONT_SIZE, cJ)) {
+            if ("text" !== PJ.kind) {
+              eJ[eJ.length - 1].items.push({
+                content: PJ,
                 chars: 1,
                 size: {
                   x: 0,
@@ -814,20 +814,20 @@ export const modules = {
               });
               continue
             }
-            if (0 === Dt.text.length) continue;
-            const tt = dt[dt.length - 1].items.reduce(((tt, jt) => tt + ("text" === jt.content.kind ? (0, Kt.e)(jt.content.text) : jt.chars)), 0);
-            (0, Kt.i)(Dt.text, tt).forEach(((tt, jt) => {
-              jt > 0 && dt.push({
+            if (0 === PJ.text.length) continue;
+            const JJ = eJ[eJ.length - 1].items.reduce(((JJ, ZJ) => JJ + ("text" === ZJ.content.kind ? (0, nJ.c)(ZJ.content.text) : ZJ.chars)), 0);
+            (0, nJ.e)(PJ.text, JJ).forEach(((JJ, ZJ) => {
+              ZJ > 0 && eJ.push({
                 width: 0,
                 height: 0,
                 y: 0,
                 items: []
-              }), tt.length > 0 && dt[dt.length - 1].items.push({
+              }), JJ.length > 0 && eJ[eJ.length - 1].items.push({
                 content: {
-                  ...Dt,
-                  text: tt
+                  ...PJ,
+                  text: JJ
                 },
-                chars: tt.length,
+                chars: JJ.length,
                 size: {
                   x: 0,
                   width: 0
@@ -835,270 +835,270 @@ export const modules = {
               })
             }))
           }
-          let qt = Wt.e.VERTICAL_PADDING / 2;
-          for (const Kt of dt) {
-            if (0 === Kt.items.length) continue;
+          let sJ = WJ.e.VERTICAL_PADDING / 2;
+          for (const nJ of eJ) {
+            if (0 === nJ.items.length) continue;
             const {
-              width: tt,
-              height: dt,
-              sizes: Dt
-            } = (0, Wt.f)(Kt.items.map((tt => tt.content)), jt, bt);
-            Kt.items.forEach(((tt, jt) => {
-              tt.size = Dt[jt]
-            })), Kt.width = tt, Kt.height = dt, Kt.y = qt, qt += dt + Wt.e.LINE_SPACING
+              width: JJ,
+              height: eJ,
+              sizes: PJ
+            } = (0, WJ.f)(nJ.items.map((JJ => JJ.content)), ZJ, cJ);
+            nJ.items.forEach(((JJ, ZJ) => {
+              JJ.size = PJ[ZJ]
+            })), nJ.width = JJ, nJ.height = eJ, nJ.y = sJ, sJ += eJ + WJ.e.LINE_SPACING
           }
-          return dt
-        }(dt.content, jt, bt);
-      let Dt = 0,
-        Qt = Wt.e.VERTICAL_PADDING,
-        Ct = 0;
-      for (const Kt of qt) {
-        Dt = Math.max(Dt, Kt.width + 2 * Wt.e.HORIZONTAL_PADDING), Qt += Kt.height + Wt.e.LINE_SPACING;
-        for (const tt of Kt.items) Ct += tt.chars
+          return eJ
+        }(eJ.content, ZJ, cJ);
+      let PJ = 0,
+        xJ = WJ.e.VERTICAL_PADDING,
+        FJ = 0;
+      for (const nJ of sJ) {
+        PJ = Math.max(PJ, nJ.width + 2 * WJ.e.HORIZONTAL_PADDING), xJ += nJ.height + WJ.e.LINE_SPACING;
+        for (const JJ of nJ.items) FJ += JJ.chars
       }
-      const Jt = "string" === typeof dt.backgroundColor ? dt.backgroundColor : "#22283b";
+      const iJ = "string" === typeof eJ.backgroundColor ? eJ.backgroundColor : "#22283b";
       return {
-        width: Dt,
-        height: Qt,
-        chars: Ct,
-        draw: (tt, jt) => {
-          const dt = [];
-          if (tt.fillStyle = Jt, tt.fillRect(0, 0, Dt, Qt), null === jt)
-            for (const Kt of qt) Kt.items.length > 0 && (0, Wt.q)(Kt.items.map((tt => tt.content)), 0, Kt.y, Kt.height, tt, bt, dt);
+        width: PJ,
+        height: xJ,
+        chars: FJ,
+        draw: (JJ, ZJ) => {
+          const eJ = [];
+          if (JJ.fillStyle = iJ, JJ.fillRect(0, 0, PJ, xJ), null === ZJ)
+            for (const nJ of sJ) nJ.items.length > 0 && (0, WJ.o)(nJ.items.map((JJ => JJ.content)), 0, nJ.y, nJ.height, JJ, cJ, eJ);
           else {
-            let Kt = 0;
-            for (const Dt of qt)
-              for (const qt of Dt.items) {
-                if (Kt >= jt) break;
-                const Qt = "text" === qt.content.kind ? {
-                  ...qt.content,
-                  text: qt.content.text.substring(0, jt - Kt)
-                } : qt.content;
-                (0, Wt.p)(Qt, qt.size.x, Dt.y, Dt.height, tt, bt, dt, qt.size.width), Kt += qt.chars
+            let nJ = 0;
+            for (const PJ of sJ)
+              for (const sJ of PJ.items) {
+                if (nJ >= ZJ) break;
+                const xJ = "text" === sJ.content.kind ? {
+                  ...sJ.content,
+                  text: sJ.content.text.substring(0, ZJ - nJ)
+                } : sJ.content;
+                (0, WJ.m)(xJ, sJ.size.x, PJ.y, PJ.height, JJ, cJ, eJ, sJ.size.width), nJ += sJ.chars
               }
-          }(0, Wt.m)(dt, tt)
+          }(0, WJ.i)(eJ, JJ)
         }
       }
     }
-    var Qt = bt(37631),
-      Ct = bt(37682);
-    const Jt = 256,
-      Vt = 1024,
-      pt = {
+    var xJ = cJ(37679),
+      FJ = cJ(37750);
+    const iJ = 256,
+      hJ = 1024,
+      SJ = {
         width: 1,
         height: 7 / 8
       };
-    var It = bt(37695);
-    const Tt = {
+    var RJ = cJ(37756);
+    const CJ = {
       leaderboard: ""
     };
-    var nt = bt(37697);
-    const ot = {
+    var tJ = cJ(37758);
+    const gJ = {
         Nametag: 1,
         MultilineText: 2,
         Board: 3,
         Leaderboard: 4
       },
-      rt = 2048,
-      it = 256,
-      Rt = 10,
-      zt = 4,
-      lt = 65536,
-      Bt = new TextDecoder;
-    let Yt = nt.t,
-      Nt = -1;
-    const vt = new Map,
-      Ot = new Map;
-    let St = 0;
-    const Mt = new TextEncoder;
+      pJ = 2048,
+      qJ = 256,
+      jJ = 10,
+      IJ = 4,
+      wJ = 65536,
+      LJ = new TextDecoder;
+    let AJ = tJ.n,
+      bJ = -1;
+    const EJ = new Map,
+      HJ = new Map;
+    let aJ = 0;
+    const vJ = new TextEncoder;
 
-    function Ht(tt, jt) {
-      const bt = Mt.encode(JSON.stringify(jt)),
-        dt = new Uint8Array(bt.length + 1);
-      return dt[0] = tt, dt.set(bt, 1), dt
+    function zJ(JJ, ZJ) {
+      const cJ = vJ.encode(JSON.stringify(ZJ)),
+        eJ = new Uint8Array(cJ.length + 1);
+      return eJ[0] = JJ, eJ.set(cJ, 1), eJ
     }
-    const ct = {
+    const QJ = {
         name: "Ag",
         info: null,
         colour: "default",
         ranks: [],
         effects: [],
         health: .5,
-        OW: null,
+        NW: null,
         hideNameSeed: null
       },
-      st = [Ht(ot.Nametag, ct), Ht(ot.Nametag, {
-        ...ct,
+      VJ = [zJ(gJ.Nametag, QJ), zJ(gJ.Nametag, {
+        ...QJ,
         info: {
           content: [{
             str: "Ag"
           }],
           subtitle: ["Ag"]
         }
-      }), Ht(ot.MultilineText, {
+      }), zJ(gJ.MultilineText, {
         box: {
           content: ["Ag"]
         },
         shown: null
-      }), ...dt.c.map(((tt, jt) => Ht(ot.Board, {
+      }), ...eJ.b.map(((JJ, ZJ) => zJ(gJ.Board, {
         shared: {
           text: "Ag",
-          textSize: jt
+          textSize: ZJ
         },
         w: 0,
         h: 0
       })))];
 
-    function mt(tt) {
-      nt.m.load().then((() => {
-        if (tt()) return;
-        const jt = (0, qt.h)(1, 1, {
+    function GJ(JJ) {
+      tJ.i.load().then((() => {
+        if (JJ()) return;
+        const ZJ = (0, sJ.c)(1, 1, {
           willReadFrequently: !0
         });
-        var bt;
-        jt && (bt = jt.canvas, st.map((tt => Pt(tt, bt))))
+        var cJ;
+        ZJ && (cJ = ZJ.canvas, VJ.map((JJ => KJ(JJ, cJ))))
       }))
     }
-    let et = nt.A;
+    let kJ = tJ.s;
 
-    function Ut() {
-      vt.clear(), Ot.clear()
+    function dJ() {
+      EJ.clear(), HJ.clear()
     }
 
-    function Gt(tt, jt) {
-      const bt = tt.get(jt);
-      return void 0 !== bt && (tt.delete(jt), tt.set(jt, bt)), bt
+    function MJ(JJ, ZJ) {
+      const cJ = JJ.get(ZJ);
+      return void 0 !== cJ && (JJ.delete(ZJ), JJ.set(ZJ, cJ)), cJ
     }
 
-    function xt(tt, jt, bt) {
-      tt.set(jt, bt), tt.size > it && tt.delete(tt.keys().next().value)
+    function YJ(JJ, ZJ, cJ) {
+      JJ.set(ZJ, cJ), JJ.size > qJ && JJ.delete(JJ.keys().next().value)
     }
 
-    function ht(tt, jt, bt) {
-      if (tt === ot.Nametag) {
-        let tt = Gt(vt, jt);
-        return void 0 === tt && (tt = (0, Qt.e)(JSON.parse(jt), bt, Yt), xt(vt, jt, tt)), tt
+    function uJ(JJ, ZJ, cJ) {
+      if (JJ === gJ.Nametag) {
+        let JJ = MJ(EJ, ZJ);
+        return void 0 === JJ && (JJ = (0, xJ.c)(JSON.parse(ZJ), cJ, AJ), YJ(EJ, ZJ, JJ)), JJ
       }
-      if (tt === ot.MultilineText) {
-        var qt;
-        const tt = JSON.parse(jt),
-          dt = JSON.stringify(null !== (qt = tt.box) && void 0 !== qt ? qt : null),
-          Kt = "number" === typeof tt.shown ? tt.shown : null;
-        let Wt = Gt(Ot, dt);
-        void 0 === Wt && (Wt = Dt(tt.box, bt, Yt), xt(Ot, dt, Wt));
-        const Qt = null === Kt ? null : Math.min(Math.max(0, Math.floor(Kt)), Wt.chars),
-          Ct = Wt;
+      if (JJ === gJ.MultilineText) {
+        var sJ;
+        const JJ = JSON.parse(ZJ),
+          eJ = JSON.stringify(null !== (sJ = JJ.box) && void 0 !== sJ ? sJ : null),
+          nJ = "number" === typeof JJ.shown ? JJ.shown : null;
+        let WJ = MJ(HJ, eJ);
+        void 0 === WJ && (WJ = PJ(JJ.box, cJ, AJ), YJ(HJ, eJ, WJ));
+        const xJ = null === nJ ? null : Math.min(Math.max(0, Math.floor(nJ)), WJ.chars),
+          FJ = WJ;
         return {
-          width: Ct.width,
-          height: Ct.height,
-          draw: tt => {
-            Ct.draw(tt, Qt)
+          width: FJ.width,
+          height: FJ.height,
+          draw: JJ => {
+            FJ.draw(JJ, xJ)
           }
         }
       }
-      if (tt === ot.Board) return function(tt, jt) {
-        var bt;
-        if (!jt.canSeePlayerWrittenText) return null;
+      if (JJ === gJ.Board) return function(JJ, ZJ) {
+        var cJ;
+        if (!ZJ.canSeePlayerWrittenText) return null;
         const {
-          shared: qt,
-          w: Kt = 0,
-          h: Wt = 0
-        } = tt, Dt = !Kt;
-        let Qt;
-        if (Dt) {
-          var It, Tt;
-          Qt = null !== (It = null === qt || void 0 === qt || null === (Tt = qt.text) || void 0 === Tt ? void 0 : Tt.toString()) && void 0 !== It ? It : ""
+          shared: sJ,
+          w: nJ = 0,
+          h: WJ = 0
+        } = JJ, PJ = !nJ;
+        let xJ;
+        if (PJ) {
+          var RJ, CJ;
+          xJ = null !== (RJ = null === sJ || void 0 === sJ || null === (CJ = sJ.text) || void 0 === CJ ? void 0 : CJ.toString()) && void 0 !== RJ ? RJ : ""
         } else {
-          if ("string" !== typeof(null === qt || void 0 === qt ? void 0 : qt.text)) return null;
-          Qt = qt.text
+          if ("string" !== typeof(null === sJ || void 0 === sJ ? void 0 : sJ.text)) return null;
+          xJ = sJ.text
         }
-        if ("" === Qt.trim()) return null;
-        const nt = null !== (bt = null === qt || void 0 === qt ? void 0 : qt.textSize) && void 0 !== bt ? bt : 0,
-          ot = dt.c[nt].ingameFontSize;
-        let rt = pt,
-          it = Jt;
-        Dt || (Qt = (0, dt.t)(Qt, nt, Kt, Wt), rt = (0, dt.B)(Kt, Wt), it = Math.min(Jt, Vt / Math.max(rt.width, rt.height)));
-        const Rt = Math.round(it * rt.width),
-          zt = Math.round(it * rt.height),
-          lt = it / Jt;
+        if ("" === xJ.trim()) return null;
+        const tJ = null !== (cJ = null === sJ || void 0 === sJ ? void 0 : sJ.textSize) && void 0 !== cJ ? cJ : 0,
+          gJ = eJ.b[tJ].ingameFontSize;
+        let pJ = SJ,
+          qJ = iJ;
+        PJ || (xJ = (0, eJ.m)(xJ, tJ, nJ, WJ), pJ = (0, eJ.v)(nJ, WJ), qJ = Math.min(iJ, hJ / Math.max(pJ.width, pJ.height)));
+        const jJ = Math.round(qJ * pJ.width),
+          IJ = Math.round(qJ * pJ.height),
+          wJ = qJ / iJ;
         return {
-          width: Rt,
-          height: zt,
-          draw: tt => {
-            Ct.e.fontSize = ot * lt, Ct.e.fontWeight = "bold", Ct.e.font = "'Jetbrains Mono', monospace", Ct.e.drawText(tt, Qt, 0, (-10 - 7 * nt) * lt, Rt, zt)
+          width: jJ,
+          height: IJ,
+          draw: JJ => {
+            FJ.b.fontSize = gJ * wJ, FJ.b.fontWeight = "bold", FJ.b.font = "'Jetbrains Mono', monospace", FJ.b.drawText(JJ, xJ, 0, (-10 - 7 * tJ) * wJ, jJ, IJ)
           }
         }
-      }(JSON.parse(jt), Yt);
-      if (tt === ot.Leaderboard) return function(tt, jt, bt) {
-        var dt;
-        const qt = (0, It.m)(tt.opts, Tt),
-          Kt = (0, It.g)(qt, bt),
-          Wt = {
-            top: (0, It.k)(qt, (0, It.o)(tt.top)),
-            around: null !== (dt = tt.around) && void 0 !== dt ? dt : null,
-            showPlayerText: jt.canSeePlayerWrittenText,
-            localPlayerDbId: jt.localPlayerDbId
+      }(JSON.parse(ZJ), AJ);
+      if (JJ === gJ.Leaderboard) return function(JJ, ZJ, cJ) {
+        var eJ;
+        const sJ = (0, RJ.i)(JJ.opts, CJ),
+          nJ = (0, RJ.d)(sJ, cJ),
+          WJ = {
+            top: (0, RJ.g)(sJ, (0, RJ.k)(JJ.top)),
+            around: null !== (eJ = JJ.around) && void 0 !== eJ ? eJ : null,
+            showPlayerText: ZJ.canSeePlayerWrittenText,
+            localPlayerDbId: ZJ.localPlayerDbId
           };
         return {
-          width: Kt.pixelWidth,
-          height: Kt.pixelHeight,
-          draw: tt => {
+          width: nJ.pixelWidth,
+          height: nJ.pixelHeight,
+          draw: JJ => {
             const {
-              a: jt,
-              d: bt
-            } = tt.getTransform();
-            (0, It.c)(tt, Math.round(Kt.pixelWidth * jt), Math.round(Kt.pixelHeight * bt), Kt, qt, Wt)
+              a: ZJ,
+              d: cJ
+            } = JJ.getTransform();
+            (0, RJ.c)(JJ, Math.round(nJ.pixelWidth * ZJ), Math.round(nJ.pixelHeight * cJ), nJ, sJ, WJ)
           }
         }
-      }(JSON.parse(jt), Yt, rt);
-      throw new Error(`unknown text plane kind ${tt}`)
+      }(JSON.parse(ZJ), AJ, pJ);
+      throw new Error(`unknown text plane kind ${JJ}`)
     }
-    const Zt = 2 ** Math.floor(Math.log2(rt));
+    const OJ = 2 ** Math.floor(Math.log2(pJ));
 
-    function Pt(tt, jt) {
-      let bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        dt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function KJ(JJ, ZJ) {
+      let cJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        eJ = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
       try {
-        if (tt.length < 2) return [0, 0];
-        const Kt = (0, qt.d)(jt);
-        if (!Kt) return [0, 0];
-        const Wt = et();
-        Wt !== Nt && (Nt = Wt, Ut());
-        const [Dt] = tt, Qt = Bt.decode(tt.subarray(1));
-        let Ct;
-        Dt !== ot.Board && Dt !== ot.Leaderboard || !Yt.canSeePlayerWrittenText || Yt.glyphsShown(Qt), Kt.save();
+        if (JJ.length < 2) return [0, 0];
+        const nJ = (0, sJ.b)(ZJ);
+        if (!nJ) return [0, 0];
+        const WJ = kJ();
+        WJ !== bJ && (bJ = WJ, dJ());
+        const [PJ] = JJ, xJ = LJ.decode(JJ.subarray(1));
+        let FJ;
+        PJ !== gJ.Board && PJ !== gJ.Leaderboard || !AJ.canSeePlayerWrittenText || AJ.glyphsShown(xJ), nJ.save();
         try {
-          Ct = ht(Dt, Qt, Kt)
+          FJ = uJ(PJ, xJ, nJ)
         } finally {
-          Kt.restore()
+          nJ.restore()
         }
-        if (null === Ct || !(Ct.width > 0 && Ct.height > 0)) return [0, 0];
-        const Jt = Math.min(1, rt / Ct.width, rt / Ct.height),
-          Vt = tt => dt ? function(tt) {
-            const jt = 2 ** Math.ceil(Math.log2(tt));
-            return Math.min(Zt, jt - tt > tt - jt / 2 ? jt / 2 : jt)
-          }(tt) : Math.min(rt, Math.ceil(tt * Jt)),
-          [pt, It] = [Vt(Ct.width), Vt(Ct.height)];
-        ! function(tt, jt, bt, dt, qt) {
-          const Kt = Math.max(tt.width, bt),
-            Wt = Math.max(tt.height, dt),
-            Dt = qt || Kt * Wt > Math.max(zt * bt * dt, lt),
-            [Qt, Ct] = Dt ? [bt, dt] : [Kt, Wt];
-          Qt === tt.width && Ct === tt.height ? jt.clearRect(0, 0, Qt, Ct) : (tt.width = Qt, tt.height = Ct)
-        }(jt, Kt, pt, It, bt), Kt.save();
+        if (null === FJ || !(FJ.width > 0 && FJ.height > 0)) return [0, 0];
+        const iJ = Math.min(1, pJ / FJ.width, pJ / FJ.height),
+          hJ = JJ => eJ ? function(JJ) {
+            const ZJ = 2 ** Math.ceil(Math.log2(JJ));
+            return Math.min(OJ, ZJ - JJ > JJ - ZJ / 2 ? ZJ / 2 : ZJ)
+          }(JJ) : Math.min(pJ, Math.ceil(JJ * iJ)),
+          [SJ, RJ] = [hJ(FJ.width), hJ(FJ.height)];
+        ! function(JJ, ZJ, cJ, eJ, sJ) {
+          const nJ = Math.max(JJ.width, cJ),
+            WJ = Math.max(JJ.height, eJ),
+            PJ = sJ || nJ * WJ > Math.max(IJ * cJ * eJ, wJ),
+            [xJ, FJ] = PJ ? [cJ, eJ] : [nJ, WJ];
+          xJ === JJ.width && FJ === JJ.height ? ZJ.clearRect(0, 0, xJ, FJ) : (JJ.width = xJ, JJ.height = FJ)
+        }(ZJ, nJ, SJ, RJ, cJ), nJ.save();
         try {
-          const [tt, jt] = dt ? [pt / Ct.width, It / Ct.height] : [Jt, Jt];
-          1 === tt && 1 === jt || Kt.scale(tt, jt), Ct.draw(Kt)
+          const [JJ, ZJ] = eJ ? [SJ / FJ.width, RJ / FJ.height] : [iJ, iJ];
+          1 === JJ && 1 === ZJ || nJ.scale(JJ, ZJ), FJ.draw(nJ)
         } finally {
-          Kt.restore()
+          nJ.restore()
         }
-        return [pt, It]
-      } catch (Kt) {
-        ! function(tt, jt) {
-          St < Rt && (St++, console.warn(`[bloxd-wasm-client] ${tt}`, jt))
-        }("could not raster a text plane", Kt);
+        return [SJ, RJ]
+      } catch (nJ) {
+        ! function(JJ, ZJ) {
+          aJ < jJ && (aJ++, console.warn(`[bloxd-wasm-client] ${JJ}`, ZJ))
+        }("could not raster a text plane", nJ);
         try {
-          jt.width = 1
+          ZJ.width = 1
         } catch {}
         return [0, 0]
       }
@@ -1106,4 +1106,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

@@ -1,19 +1,19 @@
 export const id = 690;
 export const ids = [690];
 export const modules = {
-  64841: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      passPixelShader: () => Wt
+  65068: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      passPixelShader: () => WJ
     });
-    var dt = bt(41674);
-    const qt = "passPixelShader",
-      Kt = "varying vec2 vUV;uniform sampler2D textureSampler;\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) \n{gl_FragColor=texture2D(textureSampler,vUV);}";
-    dt.b.ShadersStore[qt] || (dt.b.ShadersStore[qt] = Kt);
-    const Wt = {
-      name: qt,
-      shader: Kt
+    var eJ = cJ(41811);
+    const sJ = "passPixelShader",
+      nJ = "varying vec2 vUV;uniform sampler2D textureSampler;\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) \n{gl_FragColor=texture2D(textureSampler,vUV);}";
+    eJ.c.ShadersStore[sJ] || (eJ.c.ShadersStore[sJ] = nJ);
+    const WJ = {
+      name: sJ,
+      shader: nJ
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

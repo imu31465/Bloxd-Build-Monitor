@@ -1,89 +1,89 @@
 export const id = 130;
 export const ids = [130, 716];
 export const modules = {
-  5902: (tt, jt, bt) => {
-    var dt = bt(5906);
+  5976: (JJ, ZJ, cJ) => {
+    var eJ = cJ(5980);
 
-    function qt() {}
+    function sJ() {}
 
-    function Kt() {}
-    Kt.resetWarningCache = qt, tt.exports = function() {
-      function tt(tt, jt, bt, qt, Kt, Wt) {
-        if (Wt !== dt) {
-          var Dt = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw Dt.name = "Invariant Violation", Dt
+    function nJ() {}
+    nJ.resetWarningCache = sJ, JJ.exports = function() {
+      function JJ(JJ, ZJ, cJ, sJ, nJ, WJ) {
+        if (WJ !== eJ) {
+          var PJ = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw PJ.name = "Invariant Violation", PJ
         }
       }
 
-      function jt() {
-        return tt
+      function ZJ() {
+        return JJ
       }
-      tt.isRequired = tt;
-      var bt = {
-        array: tt,
-        bigint: tt,
-        bool: tt,
-        func: tt,
-        number: tt,
-        object: tt,
-        string: tt,
-        symbol: tt,
-        any: tt,
-        arrayOf: jt,
-        element: tt,
-        elementType: tt,
-        instanceOf: jt,
-        node: tt,
-        objectOf: jt,
-        oneOf: jt,
-        oneOfType: jt,
-        shape: jt,
-        exact: jt,
-        checkPropTypes: Kt,
-        resetWarningCache: qt
+      JJ.isRequired = JJ;
+      var cJ = {
+        array: JJ,
+        bigint: JJ,
+        bool: JJ,
+        func: JJ,
+        number: JJ,
+        object: JJ,
+        string: JJ,
+        symbol: JJ,
+        any: JJ,
+        arrayOf: ZJ,
+        element: JJ,
+        elementType: JJ,
+        instanceOf: ZJ,
+        node: JJ,
+        objectOf: ZJ,
+        oneOf: ZJ,
+        oneOfType: ZJ,
+        shape: ZJ,
+        exact: ZJ,
+        checkPropTypes: nJ,
+        resetWarningCache: sJ
       };
-      return bt.PropTypes = bt, bt
+      return cJ.PropTypes = cJ, cJ
     }
   },
-  5896: (tt, jt, bt) => {
-    tt.exports = bt(5902)()
+  5974: (JJ, ZJ, cJ) => {
+    JJ.exports = cJ(5976)()
   },
-  5906: tt => {
-    tt.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  5980: JJ => {
+    JJ.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  7547: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      default: () => Jt
+  7663: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      default: () => iJ
     });
-    var dt = bt(1600),
-      qt = bt(1545),
-      Kt = bt(1204),
-      Wt = bt(7556),
-      Dt = bt(7532),
-      Qt = bt(7522),
-      Ct = bt(1317);
+    var eJ = cJ(1610),
+      sJ = cJ(1536),
+      nJ = cJ(1201),
+      WJ = cJ(7668),
+      PJ = cJ(7650),
+      xJ = cJ(7630),
+      FJ = cJ(1317);
 
-    function Jt() {
+    function iJ() {
       const {
-        t: tt
-      } = (0, Kt.J)(), jt = (0, dt.useNavigatePreserveSearch)();
-      return (0, Dt.b)(), (0, Ct.jsxs)("div", {
+        t: JJ
+      } = (0, nJ.y)(), ZJ = (0, eJ.useNavigatePreserveSearch)();
+      return (0, PJ.b)(), (0, FJ.jsxs)("div", {
         className: "ShaderPackPublishPage AnimFadeIn",
-        children: [(0, Ct.jsx)("div", {
+        children: [(0, FJ.jsx)("div", {
           className: "ShaderPackPublishBack",
-          children: (0, Ct.jsx)(qt.d, {
+          children: (0, FJ.jsx)(sJ.c, {
             onClick: () => {
-              jt(Qt.Q)
+              ZJ(xJ.W)
             },
-            children: tt("shaderPackListing:backToPacks")
+            children: JJ("shaderPackListing:backToPacks")
           })
-        }), (0, Ct.jsx)("h1", {
+        }), (0, FJ.jsx)("h1", {
           className: "ShaderPackPublishTitle",
-          children: tt("shaderPackListing:publishTitle")
-        }), (0, Ct.jsx)(Wt.ShaderPackPublishForm, {
+          children: JJ("shaderPackListing:publishTitle")
+        }), (0, FJ.jsx)(WJ.ShaderPackPublishForm, {
           existing: null,
-          onPublished: tt => {
-            jt((0, Qt.U)(tt.packId), {
+          onPublished: JJ => {
+            ZJ((0, xJ.$)(JJ.packId), {
               replace: !0
             })
           }
@@ -91,131 +91,131 @@ export const modules = {
       })
     }
   },
-  7532: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => pt,
-      d: () => It,
-      f: () => Vt,
-      h: () => Tt
+  7650: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => SJ,
+      c: () => RJ,
+      e: () => hJ,
+      h: () => CJ
     });
-    var dt = bt(44),
-      qt = bt(7528),
-      Kt = bt(1590),
-      Wt = bt(7522),
-      Dt = bt(7541),
-      Qt = bt(1136);
-    const Ct = "shaderPackListingView",
-      Jt = "shaderPackListingFilterOpen";
+    var eJ = cJ(45),
+      sJ = cJ(7638),
+      nJ = cJ(1591),
+      WJ = cJ(7630),
+      PJ = cJ(7652),
+      xJ = cJ(1138);
+    const FJ = "shaderPackListingView",
+      iJ = "shaderPackListingFilterOpen";
 
-    function Vt() {
-      var tt;
-      const [jt, bt] = (0, Dt.e)(Ct, qt.G[0]);
-      return [null !== (tt = qt.G.find((tt => tt === jt))) && void 0 !== tt ? tt : qt.G[0], bt]
+    function hJ() {
+      var JJ;
+      const [ZJ, cJ] = (0, PJ.d)(FJ, sJ.D[0]);
+      return [null !== (JJ = sJ.D.find((JJ => JJ === ZJ))) && void 0 !== JJ ? JJ : sJ.D[0], cJ]
     }
 
-    function pt() {
-      (0, dt.useEffect)((() => () => {
-        window.location.pathname.startsWith(Wt.Q) || (0, Wt.j)()
+    function SJ() {
+      (0, eJ.useEffect)((() => () => {
+        window.location.pathname.startsWith(WJ.W) || (0, WJ.m)()
       }), [])
     }
 
-    function It() {
-      return (0, Dt.e)(Jt, !1)
+    function RJ() {
+      return (0, PJ.d)(iJ, !1)
     }
 
-    function Tt() {
+    function CJ() {
       const {
-        userContext: tt,
-        isUserContextUpdating: jt
-      } = (0, Qt.d)(), [bt, qt] = (0, dt.useState)(null), Wt = (0, dt.useRef)(new Set);
+        userContext: JJ,
+        isUserContextUpdating: ZJ
+      } = (0, xJ.b)(), [cJ, sJ] = (0, eJ.useState)(null), WJ = (0, eJ.useRef)(new Set);
 
-      function Dt(tt, jt) {
-        qt((bt => {
-          const dt = new Set(bt);
-          return jt ? dt.add(tt) : dt.delete(tt), dt
+      function PJ(JJ, ZJ) {
+        sJ((cJ => {
+          const eJ = new Set(cJ);
+          return ZJ ? eJ.add(JJ) : eJ.delete(JJ), eJ
         }))
       }
-      return (0, dt.useEffect)((() => {
-        if (jt) return;
-        let bt = !1;
-        return Kt.c.getFavouriteShaderPacks(tt).then((tt => {
-          bt || qt(new Set(tt))
-        })).catch((tt => {
-          console.error("Failed to get favourite shader packs", tt), bt || qt(new Set)
+      return (0, eJ.useEffect)((() => {
+        if (ZJ) return;
+        let cJ = !1;
+        return nJ.b.getFavouriteShaderPacks(JJ).then((JJ => {
+          cJ || sJ(new Set(JJ))
+        })).catch((JJ => {
+          console.error("Failed to get favourite shader packs", JJ), cJ || sJ(new Set)
         })), () => {
-          bt = !0
+          cJ = !0
         }
-      }), [tt, jt]), {
-        isFavourite: tt => null === bt ? null : bt.has(tt),
-        toggle: function(jt) {
-          if (null === bt || Wt.current.has(jt)) return;
-          Wt.current.add(jt);
-          const dt = !bt.has(jt);
-          Dt(jt, dt), (dt ? Kt.c.favouriteShaderPack(tt, jt) : Kt.c.unfavouriteShaderPack(tt, jt)).catch((tt => {
-            console.error("Failed to change a favourite shader pack", tt), Dt(jt, !dt)
+      }), [JJ, ZJ]), {
+        isFavourite: JJ => null === cJ ? null : cJ.has(JJ),
+        toggle: function(ZJ) {
+          if (null === cJ || WJ.current.has(ZJ)) return;
+          WJ.current.add(ZJ);
+          const eJ = !cJ.has(ZJ);
+          PJ(ZJ, eJ), (eJ ? nJ.b.favouriteShaderPack(JJ, ZJ) : nJ.b.unfavouriteShaderPack(JJ, ZJ)).catch((JJ => {
+            console.error("Failed to change a favourite shader pack", JJ), PJ(ZJ, !eJ)
           })).finally((() => {
-            Wt.current.delete(jt)
+            WJ.current.delete(ZJ)
           }))
         }
       }
     }
   },
-  7522: (tt, jt, bt) => {
-    bt.d(jt, {
-      B: () => rt,
-      E: () => St,
-      H: () => Jt,
-      J: () => Ht,
-      K: () => nt,
-      L: () => ht,
-      N: () => Gt,
-      Q: () => Wt,
-      R: () => xt,
-      U: () => Qt,
-      X: () => Dt,
-      Y: () => et,
-      ab: () => Ut,
-      db: () => Rt,
-      e: () => it,
-      f: () => vt,
-      fb: () => Mt,
-      g: () => ot,
-      j: () => pt,
-      n: () => Vt,
-      o: () => ct,
-      r: () => It,
-      v: () => st,
-      w: () => Zt,
-      z: () => Tt
+  7630: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      $: () => xJ,
+      A: () => OJ,
+      D: () => CJ,
+      G: () => pJ,
+      K: () => aJ,
+      L: () => iJ,
+      O: () => zJ,
+      P: () => tJ,
+      S: () => uJ,
+      U: () => MJ,
+      W: () => WJ,
+      _: () => YJ,
+      ab: () => PJ,
+      db: () => kJ,
+      e: () => qJ,
+      f: () => EJ,
+      gb: () => dJ,
+      i: () => gJ,
+      ib: () => jJ,
+      m: () => SJ,
+      mb: () => vJ,
+      n: () => hJ,
+      r: () => QJ,
+      v: () => RJ,
+      w: () => VJ
     });
-    var dt = bt(7528),
-      qt = bt(142),
-      Kt = bt(5303);
-    const Wt = "/shader-packs",
-      Dt = `${Wt}/publish`;
+    var eJ = cJ(7638),
+      sJ = cJ(150),
+      nJ = cJ(5375);
+    const WJ = "/shader-packs",
+      PJ = `${WJ}/publish`;
 
-    function Qt(tt) {
-      return `${Wt}/${encodeURIComponent(tt)}`
+    function xJ(JJ) {
+      return `${WJ}/${encodeURIComponent(JJ)}`
     }
-    let Ct = null;
+    let FJ = null;
 
-    function Jt(tt) {
-      Ct = tt
-    }
-
-    function Vt() {
-      return Ct
+    function iJ(JJ) {
+      FJ = JJ
     }
 
-    function pt() {
-      Ct = null
+    function hJ() {
+      return FJ
     }
 
-    function It(tt) {
-      return tt.playerHasRank("developer") || tt.playerHasRank("admin")
+    function SJ() {
+      FJ = null
     }
-    const Tt = ["terrain", "water", "models", "sunShadows", "strict"],
-      nt = {
+
+    function RJ(JJ) {
+      return JJ.playerHasRank("developer") || JJ.playerHasRank("admin")
+    }
+    const CJ = ["terrain", "water", "models", "sunShadows", "strict"],
+      tJ = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -223,89 +223,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function ot(tt, jt) {
-      return tt.withFeatures.includes(jt) ? "with" : tt.withoutFeatures.includes(jt) ? "without" : null
+    function gJ(JJ, ZJ) {
+      return JJ.withFeatures.includes(ZJ) ? "with" : JJ.withoutFeatures.includes(ZJ) ? "without" : null
     }
 
-    function rt(tt) {
-      return null === tt ? "with" : "with" === tt ? "without" : null
+    function pJ(JJ) {
+      return null === JJ ? "with" : "with" === JJ ? "without" : null
     }
 
-    function it(tt) {
-      return "with" === tt ? "only" : null === tt ? "include" : void 0
+    function qJ(JJ) {
+      return "with" === JJ ? "only" : null === JJ ? "include" : void 0
     }
 
-    function Rt(tt, jt) {
-      const bt = ot(tt, jt),
-        dt = tt => tt.filter((tt => tt !== jt));
+    function jJ(JJ, ZJ) {
+      const cJ = gJ(JJ, ZJ),
+        eJ = JJ => JJ.filter((JJ => JJ !== ZJ));
       return {
-        withFeatures: null === bt ? [...tt.withFeatures, jt] : dt(tt.withFeatures),
-        withoutFeatures: "with" === bt ? [...tt.withoutFeatures, jt] : dt(tt.withoutFeatures)
+        withFeatures: null === cJ ? [...JJ.withFeatures, ZJ] : eJ(JJ.withFeatures),
+        withoutFeatures: "with" === cJ ? [...JJ.withoutFeatures, ZJ] : eJ(JJ.withoutFeatures)
       }
     }
-    const zt = "section",
-      lt = "sort",
-      Bt = "filters",
-      Yt = "q",
-      Nt = "banned",
-      vt = "popular",
-      Ot = "strict";
+    const IJ = "section",
+      wJ = "sort",
+      LJ = "filters",
+      AJ = "q",
+      bJ = "banned",
+      EJ = "popular",
+      HJ = "strict";
 
-    function St(tt) {
-      var jt, bt, qt;
-      const Wt = tt.get(zt),
-        Dt = (null !== (jt = tt.get(Bt)) && void 0 !== jt ? jt : Ot).split(","),
-        Qt = tt.get(Nt);
+    function aJ(JJ) {
+      var ZJ, cJ, sJ;
+      const WJ = JJ.get(IJ),
+        PJ = (null !== (ZJ = JJ.get(LJ)) && void 0 !== ZJ ? ZJ : HJ).split(","),
+        xJ = JJ.get(bJ);
       return {
-        section: "favourites" === Wt || "mine" === Wt ? Wt : "explore",
-        sort: null !== (bt = dt.z.find((jt => jt === tt.get(lt)))) && void 0 !== bt ? bt : vt,
-        withFeatures: Tt.filter((tt => Dt.includes(tt) && !Dt.includes(`-${tt}`))),
-        withoutFeatures: Tt.filter((tt => Dt.includes(`-${tt}`))),
-        searchQuery: (null === (qt = tt.get(Yt)) || void 0 === qt ? void 0 : qt.slice(0, dt.M)) || null,
-        pageNumber: (0, Kt.c)(tt.get(Kt.b)),
-        banned: "only" === Qt ? "with" : "include" === Qt ? null : "without"
+        section: "favourites" === WJ || "mine" === WJ ? WJ : "explore",
+        sort: null !== (cJ = eJ.y.find((ZJ => ZJ === JJ.get(wJ)))) && void 0 !== cJ ? cJ : EJ,
+        withFeatures: CJ.filter((JJ => PJ.includes(JJ) && !PJ.includes(`-${JJ}`))),
+        withoutFeatures: CJ.filter((JJ => PJ.includes(`-${JJ}`))),
+        searchQuery: (null === (sJ = JJ.get(AJ)) || void 0 === sJ ? void 0 : sJ.slice(0, eJ.I)) || null,
+        pageNumber: (0, nJ.f)(JJ.get(nJ.d)),
+        banned: "only" === xJ ? "with" : "include" === xJ ? null : "without"
       }
     }
 
-    function Mt(tt, jt) {
-      var bt;
-      const dt = mt(jt);
-      (0, Kt.g)(tt, zt, "explore" === jt.section ? null : jt.section), (0, Kt.g)(tt, lt, jt.sort === vt ? null : jt.sort), (0, Kt.g)(tt, Bt, dt === Ot ? null : dt), (0, Kt.g)(tt, Yt, jt.searchQuery), (0, Kt.g)(tt, Nt, null !== (bt = it(jt.banned)) && void 0 !== bt ? bt : null), (0, Kt.i)(tt, jt.pageNumber)
+    function vJ(JJ, ZJ) {
+      var cJ;
+      const eJ = GJ(ZJ);
+      (0, nJ.g)(JJ, IJ, "explore" === ZJ.section ? null : ZJ.section), (0, nJ.g)(JJ, wJ, ZJ.sort === EJ ? null : ZJ.sort), (0, nJ.g)(JJ, LJ, eJ === HJ ? null : eJ), (0, nJ.g)(JJ, AJ, ZJ.searchQuery), (0, nJ.g)(JJ, bJ, null !== (cJ = qJ(ZJ.banned)) && void 0 !== cJ ? cJ : null), (0, nJ.h)(JJ, ZJ.pageNumber)
     }
 
-    function Ht(tt) {
-      const jt = new URLSearchParams;
-      return Mt(jt, {
+    function zJ(JJ) {
+      const ZJ = new URLSearchParams;
+      return vJ(ZJ, {
         section: "explore",
-        sort: vt,
-        withFeatures: "strict" === tt ? [tt] : [tt, "strict"],
+        sort: EJ,
+        withFeatures: "strict" === JJ ? [JJ] : [JJ, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${Wt}?${jt.toString()}`
+      }), `${WJ}?${ZJ.toString()}`
     }
 
-    function ct(tt) {
-      return mt(tt) === Ot
+    function QJ(JJ) {
+      return GJ(JJ) === HJ
     }
 
-    function st(tt) {
-      return null !== tt.searchQuery || "with" === tt.banned || mt(tt) !== Ot
+    function VJ(JJ) {
+      return null !== JJ.searchQuery || "with" === JJ.banned || GJ(JJ) !== HJ
     }
 
-    function mt(tt) {
-      return Tt.flatMap((jt => {
-        const bt = ot(tt, jt);
-        return "with" === bt ? [jt] : "without" === bt ? [`-${jt}`] : []
+    function GJ(JJ) {
+      return CJ.flatMap((ZJ => {
+        const cJ = gJ(JJ, ZJ);
+        return "with" === cJ ? [ZJ] : "without" === cJ ? [`-${ZJ}`] : []
       })).join(",")
     }
-    const et = {
+    const kJ = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      Ut = {
+      dJ = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -313,107 +313,107 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function Gt(tt) {
-      return Math.round(100 * Math.max(0, 1 - 1 / tt))
+    function MJ(JJ) {
+      return Math.round(100 * Math.max(0, 1 - 1 / JJ))
     }
 
-    function xt(tt, jt, bt, qt) {
-      const Kt = [];
-      tt.isBanned && Kt.push({
+    function YJ(JJ, ZJ, cJ, sJ) {
+      const nJ = [];
+      JJ.isBanned && nJ.push({
         tone: "warning",
-        text: qt("shaderPackListing:ownerBanned"),
+        text: sJ("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: Wt
-      } = tt;
-      if (null === tt.brokenError || Wt && !Wt.error || Kt.push({
+        pending: WJ
+      } = JJ;
+      if (null === JJ.brokenError || WJ && !WJ.error || nJ.push({
           tone: "warning",
-          text: qt("shaderPackListing:ownerBroken"),
-          detail: tt.brokenError
-        }), null !== Wt && void 0 !== Wt && Wt.error) Kt.push({
+          text: sJ("shaderPackListing:ownerBroken"),
+          detail: JJ.brokenError
+        }), null !== WJ && void 0 !== WJ && WJ.error) nJ.push({
         tone: "warning",
-        text: qt(jt ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, dt.p)(Wt.error) ? null : Wt.error
+        text: sJ(ZJ ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, eJ.j)(WJ.error) ? null : WJ.error
       });
-      else if (Wt) {
-        const tt = null === Wt.renderNotBefore ? 0 : Wt.renderNotBefore - bt,
-          dt = String(Math.ceil(tt / 6e4)),
-          Dt = qt(jt ? tt > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : tt > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: dt
+      else if (WJ) {
+        const JJ = null === WJ.renderNotBefore ? 0 : WJ.renderNotBefore - cJ,
+          eJ = String(Math.ceil(JJ / 6e4)),
+          PJ = sJ(ZJ ? JJ > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : JJ > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: eJ
           });
-        Kt.push({
+        nJ.push({
           tone: "info",
-          text: Dt,
+          text: PJ,
           detail: null
         })
       }
-      return tt.listed || Kt.push({
+      return JJ.listed || nJ.push({
         tone: "info",
-        text: qt("shaderPackListing:ownerUnlisted"),
+        text: sJ("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), Kt
+      }), nJ
     }
 
-    function ht(tt) {
-      return Math.max(1, Math.round(tt / 1024))
+    function uJ(JJ) {
+      return Math.max(1, Math.round(JJ / 1024))
     }
 
-    function Zt(tt, jt, bt) {
-      return tt instanceof qt.e && tt.errorMessageForUser ? tt.errorMessageForUser : jt(bt)
+    function OJ(JJ, ZJ, cJ) {
+      return JJ instanceof sJ.b && JJ.errorMessageForUser ? JJ.errorMessageForUser : ZJ(cJ)
     }
   },
-  7541: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => Kt
+  7652: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => nJ
     });
-    var dt = bt(44),
-      qt = bt(27);
+    var eJ = cJ(45),
+      sJ = cJ(31);
 
-    function Kt(tt, jt) {
-      var bt;
-      const [Kt, Wt] = (0, dt.useState)(null !== (bt = qt.f.getItem(tt)) && void 0 !== bt ? bt : jt);
-      return [Kt, jt => {
-        qt.f.setItem(tt, jt), Wt(jt)
+    function nJ(JJ, ZJ) {
+      var cJ;
+      const [nJ, WJ] = (0, eJ.useState)(null !== (cJ = sJ.k.getItem(JJ)) && void 0 !== cJ ? cJ : ZJ);
+      return [nJ, ZJ => {
+        sJ.k.setItem(JJ, ZJ), WJ(ZJ)
       }]
     }
   },
-  7629: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => qt,
-      h: () => Kt
+  7729: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => sJ,
+      f: () => nJ
     });
-    var dt = bt(27);
-    const qt = "shaderPack";
-    async function Kt() {
-      var tt;
-      let jt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (tt = await dt.e.getItem(qt, jt)) && void 0 !== tt ? tt : null
+    var eJ = cJ(31);
+    const sJ = "shaderPack";
+    async function nJ() {
+      var JJ;
+      let ZJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (JJ = await eJ.h.getItem(sJ, ZJ)) && void 0 !== JJ ? JJ : null
     }
   },
-  7528: (tt, jt, bt) => {
-    bt.d(jt, {
-      A: () => Dt,
-      E: () => Wt,
-      G: () => dt,
-      I: () => pt,
-      M: () => Jt,
-      P: () => zt,
-      T: () => Vt,
-      U: () => Ct,
-      c: () => Tt,
-      f: () => ot,
-      h: () => nt,
-      l: () => It,
-      p: () => Rt,
-      s: () => Bt,
-      w: () => Qt,
-      x: () => qt,
-      y: () => lt,
-      z: () => Kt
+  7638: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      C: () => WJ,
+      D: () => eJ,
+      G: () => SJ,
+      I: () => iJ,
+      J: () => IJ,
+      K: () => hJ,
+      N: () => FJ,
+      c: () => CJ,
+      g: () => gJ,
+      h: () => tJ,
+      i: () => RJ,
+      j: () => jJ,
+      l: () => LJ,
+      p: () => xJ,
+      s: () => sJ,
+      w: () => wJ,
+      y: () => nJ,
+      z: () => PJ
     });
-    const dt = ["forest", "desert", "water", "night", "cave"];
-    const qt = {
+    const eJ = ["forest", "desert", "water", "night", "cave"];
+    const sJ = {
         full: {
           width: 3840,
           height: 2160
@@ -427,49 +427,49 @@ export const modules = {
           height: 360
         }
       },
-      Kt = ["popular", "updated", "newest"],
-      Wt = 3,
-      Dt = 32,
-      Qt = 300;
+      nJ = ["popular", "updated", "newest"],
+      WJ = 3,
+      PJ = 32,
+      xJ = 300;
 
-    function Ct(tt, jt) {
-      return tt.slice(0, jt).replace(/[\uD800-\uDBFF]$/, "")
+    function FJ(JJ, ZJ) {
+      return JJ.slice(0, ZJ).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const Jt = 64,
-      Vt = 512,
-      pt = 18e5;
+    const iJ = 64,
+      hJ = 512,
+      SJ = 18e5;
 
-    function It(tt) {
-      const jt = tt,
-        bt = null === jt || void 0 === jt ? void 0 : jt.files;
-      return "number" === typeof(null === jt || void 0 === jt ? void 0 : jt.apiVersion) && "string" === typeof jt.name && (null === jt.author || "string" === typeof jt.author) && (void 0 === jt.keepCircleShadows || "boolean" === typeof jt.keepCircleShadows) && "object" === typeof bt && null !== bt && Object.values(bt).every((tt => "string" === typeof tt))
+    function RJ(JJ) {
+      const ZJ = JJ,
+        cJ = null === ZJ || void 0 === ZJ ? void 0 : ZJ.files;
+      return "number" === typeof(null === ZJ || void 0 === ZJ ? void 0 : ZJ.apiVersion) && "string" === typeof ZJ.name && (null === ZJ.author || "string" === typeof ZJ.author) && (void 0 === ZJ.keepCircleShadows || "boolean" === typeof ZJ.keepCircleShadows) && "object" === typeof cJ && null !== cJ && Object.values(cJ).every((JJ => "string" === typeof JJ))
     }
-    const Tt = "Bloxdhub",
-      nt = "https://bloxdhub.com/shaders";
+    const CJ = "Bloxdhub",
+      tJ = "https://bloxdhub.com/shaders";
 
-    function ot(tt) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(tt)}`
+    function gJ(JJ) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(JJ)}`
     }
-    const rt = "Screenshot generation failed.",
-      it = "Its screenshots couldn't be generated:";
+    const pJ = "Screenshot generation failed.",
+      qJ = "Its screenshots couldn't be generated:";
 
-    function Rt(tt) {
-      var jt;
-      return tt === rt || null !== (jt = null === tt || void 0 === tt ? void 0 : tt.startsWith(it)) && void 0 !== jt && jt
-    }
-
-    function zt(tt, jt) {
-      return `shaderPacks/${tt}/${jt}.json`
+    function jJ(JJ) {
+      var ZJ;
+      return JJ === pJ || null !== (ZJ = null === JJ || void 0 === JJ ? void 0 : JJ.startsWith(qJ)) && void 0 !== ZJ && ZJ
     }
 
-    function lt(tt, jt, bt, dt) {
-      return null === jt.renderId ? Bt(tt, jt.baselineVersion, bt, dt) : `${tt}/${function(tt,jt,bt,dt){return`shaderPacks/${tt}/${jt}/${bt}-${dt}.webp`}(jt.packId,jt.renderId,bt,dt)}`
+    function IJ(JJ, ZJ) {
+      return `shaderPacks/${JJ}/${ZJ}.json`
     }
 
-    function Bt(tt, jt, bt, dt) {
-      return `${tt}/${function(tt,jt,bt){return`shaderPacks/baseline/${tt}/${jt}-${bt}.webp`}(jt,bt,dt)}`
+    function wJ(JJ, ZJ, cJ, eJ) {
+      return null === ZJ.renderId ? LJ(JJ, ZJ.baselineVersion, cJ, eJ) : `${JJ}/${function(JJ,ZJ,cJ,eJ){return`shaderPacks/${JJ}/${ZJ}/${cJ}-${eJ}.webp`}(ZJ.packId,ZJ.renderId,cJ,eJ)}`
+    }
+
+    function LJ(JJ, ZJ, cJ, eJ) {
+      return `${JJ}/${function(JJ,ZJ,cJ){return`shaderPacks/baseline/${JJ}/${ZJ}-${cJ}.webp`}(ZJ,cJ,eJ)}`
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

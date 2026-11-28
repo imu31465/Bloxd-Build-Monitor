@@ -1,117 +1,117 @@
 export const id = 158;
 export const ids = [158];
 export const modules = {
-  37546: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Dt,
-      g: () => Ct,
-      h: () => Wt,
-      j: () => Vt
+  37587: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => PJ,
+      f: () => FJ,
+      j: () => WJ,
+      k: () => hJ
     });
-    var dt = bt(37536),
-      qt = bt(11);
-    const Kt = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+    var eJ = cJ(37577),
+      sJ = cJ(7);
+    const nJ = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
 
-    function Wt(tt) {
-      if (tt instanceof WebAssembly.RuntimeError) return !0;
-      const jt = tt instanceof Error ? tt.stack : void 0;
-      return "string" === typeof jt && Kt.test(jt)
+    function WJ(JJ) {
+      if (JJ instanceof WebAssembly.RuntimeError) return !0;
+      const ZJ = JJ instanceof Error ? JJ.stack : void 0;
+      return "string" === typeof ZJ && nJ.test(ZJ)
     }
 
-    function Dt(tt, jt, bt) {
-      var qt;
-      const Wt = tt instanceof Error ? tt.name : "thrown",
-        Dt = (tt instanceof Error && null !== (qt = tt.stack) && void 0 !== qt ? qt : "").split("\n").filter((tt => Kt.test(tt))).slice(0, 8).map((tt => tt.trim())),
-        Qt = null === jt ? "wasm memory unknown" : `wasm memory ${Math.round(jt/2**20)} MB`,
-        Ct = null === bt.panic ? "" : `, panic: ${(0,dt.h)(bt.panic)}`,
-        Jt = `${Wt}: ${tt instanceof Error?tt.message:String(tt)}`;
-      return `${(0,dt.m)(bt.kind,bt.refusedBytes)} ${Jt} (${Qt})${Ct}${Dt.length>0?` | ${Dt.join(" < ")}`:""}`
+    function PJ(JJ, ZJ, cJ) {
+      var sJ;
+      const WJ = JJ instanceof Error ? JJ.name : "thrown",
+        PJ = (JJ instanceof Error && null !== (sJ = JJ.stack) && void 0 !== sJ ? sJ : "").split("\n").filter((JJ => nJ.test(JJ))).slice(0, 8).map((JJ => JJ.trim())),
+        xJ = null === ZJ ? "wasm memory unknown" : `wasm memory ${Math.round(ZJ/2**20)} MB`,
+        FJ = null === cJ.panic ? "" : `, panic: ${(0,eJ.k)(cJ.panic)}`,
+        iJ = `${WJ}: ${JJ instanceof Error?JJ.message:String(JJ)}`;
+      return `${(0,eJ.p)(cJ.kind,cJ.refusedBytes)} ${iJ} (${xJ})${FJ}${PJ.length>0?` | ${PJ.join(" < ")}`:""}`
     }
-    const Qt = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+    const xJ = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
 
-    function Ct(tt) {
-      var jt;
-      let bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
-      if (!(tt instanceof Error) || !Qt.test(tt.message)) return {};
-      if (!("detached" in bt)) return {
+    function FJ(JJ) {
+      var ZJ;
+      let cJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(JJ instanceof Error) || !xJ.test(JJ.message)) return {};
+      if (!("detached" in cJ)) return {
         arrayBufferDetached: "absent"
       };
       return {
-        arrayBufferDetached: (0, qt.T)(null === (jt = (0, qt.K)(bt, "detached")) || void 0 === jt ? void 0 : jt.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+        arrayBufferDetached: (0, sJ.$)(null === (ZJ = (0, sJ.T)(cJ, "detached")) || void 0 === ZJ ? void 0 : ZJ.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
       }
     }
-    const Jt = 500;
+    const iJ = 500;
 
-    function Vt(tt) {
-      let jt = "[object Object]";
+    function hJ(JJ) {
+      let ZJ = "[object Object]";
       try {
-        jt = String(tt)
+        ZJ = String(JJ)
       } catch {}
-      if ("[object Object]" !== jt) return jt;
+      if ("[object Object]" !== ZJ) return ZJ;
       try {
-        var bt, dt;
-        return null !== (bt = null === (dt = JSON.stringify(tt)) || void 0 === dt ? void 0 : dt.slice(0, Jt)) && void 0 !== bt ? bt : jt
+        var cJ, eJ;
+        return null !== (cJ = null === (eJ = JSON.stringify(JJ)) || void 0 === eJ ? void 0 : eJ.slice(0, iJ)) && void 0 !== cJ ? cJ : ZJ
       } catch {
-        return jt
+        return ZJ
       }
     }
   },
-  37577: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => tj,
-      f: () => qj,
-      j: () => ft,
-      k: () => bj,
-      m: () => wt,
-      p: () => At
+  37619: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => oJ,
+      d: () => eZ,
+      g: () => XJ,
+      h: () => ZZ,
+      l: () => UJ,
+      m: () => TJ
     });
-    var dt = bt(2395),
-      qt = bt(2421),
-      Kt = bt(7578),
-      Wt = bt(5479),
-      Dt = bt(2413),
-      Qt = bt(2404);
-    const Ct = "bloxd-wasmDownloaded",
-      Jt = 12;
+    var eJ = cJ(2407),
+      sJ = cJ(2426),
+      nJ = cJ(7686),
+      WJ = cJ(5560),
+      PJ = cJ(2418),
+      xJ = cJ(2414);
+    const FJ = "bloxd-wasmDownloaded",
+      iJ = 12;
 
-    function Vt(tt) {
-      return tt.pathname.slice(tt.pathname.lastIndexOf("/") + 1)
+    function hJ(JJ) {
+      return JJ.pathname.slice(JJ.pathname.lastIndexOf("/") + 1)
     }
 
-    function pt() {
+    function SJ() {
       try {
         if ("undefined" === typeof localStorage) return null;
-        const tt = JSON.parse(localStorage.getItem(Ct) ?? "[]");
-        return Array.isArray(tt) ? tt.filter((tt => "string" === typeof tt)) : []
-      } catch (tt) {
-        return console.warn("Bloxd wasm: the record of downloaded modules could not be read: asking the HTTP cache for none", tt), null
+        const JJ = JSON.parse(localStorage.getItem(FJ) ?? "[]");
+        return Array.isArray(JJ) ? JJ.filter((JJ => "string" === typeof JJ)) : []
+      } catch (JJ) {
+        return console.warn("Bloxd wasm: the record of downloaded modules could not be read: asking the HTTP cache for none", JJ), null
       }
     }
-    const It = Reflect.apply,
-      Tt = "undefined" === typeof Worker ? void 0 : Worker,
-      nt = Tt?.prototype.postMessage,
-      ot = Tt?.prototype.terminate,
-      rt = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
-      it = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
-      Rt = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
-      zt = function() {
+    const RJ = Reflect.apply,
+      CJ = "undefined" === typeof Worker ? void 0 : Worker,
+      tJ = CJ?.prototype.postMessage,
+      gJ = CJ?.prototype.terminate,
+      pJ = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
+      qJ = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
+      jJ = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
+      IJ = function() {
         try {
-          return (0, Wt.m)(Tt, "Worker", !0) && (0, Wt.m)(nt, "postMessage") && (0, Wt.m)(ot, "terminate") && (0, Wt.m)(Rt, "buffer") && void 0 !== rt && void 0 !== it
+          return (0, WJ.h)(CJ, "Worker", !0) && (0, WJ.h)(tJ, "postMessage") && (0, WJ.h)(gJ, "terminate") && (0, WJ.h)(jJ, "buffer") && void 0 !== pJ && void 0 !== qJ
         } catch {
           return !1
         }
       }();
-    let lt = !1;
+    let wJ = !1;
 
-    function Bt() {
-      return zt && !lt
+    function LJ() {
+      return IJ && !wJ
     }
-    class Yt {
+    class AJ {
       worker = null;
       failed = !1;
       constructor() {
-        if (Bt()) try {
-          this.worker = vt(), It(rt, this.worker, ["error", () => {
+        if (LJ()) try {
+          this.worker = EJ(), RJ(pJ, this.worker, ["error", () => {
             this.failed = !0
           }])
         } catch {
@@ -119,125 +119,125 @@ export const modules = {
         }
       }
       take() {
-        const tt = this.worker;
-        if (this.worker = null, null !== tt && this.failed) throw It(ot, tt, []), new Error("it did not run");
-        return tt
+        const JJ = this.worker;
+        if (this.worker = null, null !== JJ && this.failed) throw RJ(gJ, JJ, []), new Error("it did not run");
+        return JJ
       }
       stop() {
-        const tt = this.worker;
-        this.worker = null, null !== tt && It(ot, tt, [])
+        const JJ = this.worker;
+        this.worker = null, null !== JJ && RJ(gJ, JJ, [])
       }
     }
-    class Nt {
+    class bJ {
       decoded;
       worker;
       reject;
-      constructor(tt, jt, bt, dt, Kt) {
+      constructor(JJ, ZJ, cJ, eJ, nJ) {
         try {
-          this.worker = Kt?.take() ?? vt()
-        } catch (Ct) {
-          throw lt = !0, new Error(`The zstd decoder's worker did not start: ${(0,Dt.c)(Ct)}`)
+          this.worker = nJ?.take() ?? EJ()
+        } catch (FJ) {
+          throw wJ = !0, new Error(`The zstd decoder's worker did not start: ${(0,PJ.c)(FJ)}`)
         }
-        const Wt = this.worker;
-        this.decoded = (0, qt.f)(((jt, qt) => {
-          this.reject = qt;
-          const Kt = (tt, jt) => {
-            It(rt, Wt, [tt, jt])
+        const WJ = this.worker;
+        this.decoded = (0, sJ.i)(((ZJ, sJ) => {
+          this.reject = sJ;
+          const nJ = (JJ, ZJ) => {
+            RJ(pJ, WJ, [JJ, ZJ])
           };
-          Kt("message", (tt => {
-            dt();
+          nJ("message", (JJ => {
+            eJ();
             try {
-              const dt = It(it, tt, []);
-              if (!0 === dt) jt();
+              const eJ = RJ(qJ, JJ, []);
+              if (!0 === eJ) ZJ();
               else {
-                if ("string" === typeof dt) throw dt.startsWith(Dt.b) && (lt = !0), new Error(dt);
-                bt(dt, It(Qt.w, dt, []))
+                if ("string" === typeof eJ) throw eJ.startsWith(PJ.b) && (wJ = !0), new Error(eJ);
+                cJ(eJ, RJ(xJ.x, eJ, []))
               }
-            } catch (Ct) {
-              qt(Ct)
+            } catch (FJ) {
+              sJ(FJ)
             }
-          })), Kt("error", (() => {
-            lt = !0, qt(new Error("The zstd decoder's worker did not run"))
-          })), Kt("messageerror", (() => {
-            qt(new Error(`${tt}'s decoder sent a piece that could not be read`))
+          })), nJ("error", (() => {
+            wJ = !0, sJ(new Error("The zstd decoder's worker did not run"))
+          })), nJ("messageerror", (() => {
+            sJ(new Error(`${JJ}'s decoder sent a piece that could not be read`))
           }))
-        })), (0, Qt.W)(this.decoded), It(nt, Wt, [
-          [tt, jt]
+        })), (0, xJ.V)(this.decoded), RJ(tJ, WJ, [
+          [JJ, ZJ]
         ])
       }
-      push(tt) {
-        It(nt, this.worker, [tt, [It(Rt, tt, [])]])
+      push(JJ) {
+        RJ(tJ, this.worker, [JJ, [RJ(jJ, JJ, [])]])
       }
       end() {
-        It(nt, this.worker, [null])
+        RJ(tJ, this.worker, [null])
       }
       markWorkerFailed() {
-        lt = !0
+        wJ = !0
       }
-      fail(tt) {
-        this.reject(tt), this.terminate()
+      fail(JJ) {
+        this.reject(JJ), this.terminate()
       }
       terminate() {
-        It(ot, this.worker, [])
+        RJ(gJ, this.worker, [])
       }
     }
 
-    function vt() {
-      if (globalThis.Worker !== Tt) throw new Error("Worker is not the one the page loaded with");
-      return new Worker(new URL(bt.p + bt.u(80), bt.b), {
+    function EJ() {
+      if (globalThis.Worker !== CJ) throw new Error("Worker is not the one the page loaded with");
+      return new Worker(new URL(cJ.p + cJ.u(80), cJ.b), {
         name: "wasmZstdDecoder",
         type: "module"
       })
     }
-    const Ot = Reflect.apply,
-      St = ArrayBuffer,
-      Mt = "undefined" === typeof Response ? void 0 : Response,
-      Ht = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
-      ct = function() {
-        let tt;
-        void 0 !== Ht && new Ht({
+    const HJ = Reflect.apply,
+      aJ = ArrayBuffer,
+      vJ = "undefined" === typeof Response ? void 0 : Response,
+      zJ = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
+      QJ = function() {
+        let JJ;
+        void 0 !== zJ && new zJ({
           __proto__: null,
-          start(jt) {
+          start(ZJ) {
             const {
-              enqueue: bt,
-              close: dt,
-              error: qt
-            } = Object.getPrototypeOf(jt);
-            tt = {
-              enqueue: bt,
-              close: dt,
-              error: qt
+              enqueue: cJ,
+              close: eJ,
+              error: sJ
+            } = Object.getPrototypeOf(ZJ);
+            JJ = {
+              enqueue: cJ,
+              close: eJ,
+              error: sJ
             }
           }
         }, {
           __proto__: null
         });
-        return tt
+        return JJ
       }(),
-      st = function() {
+      VJ = function() {
         try {
-          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== ct && (0, Wt.m)(Mt, "Response", !0) && (0, Wt.m)(Ht, "ReadableStream", !0) && (0, Wt.m)(ct.enqueue, "enqueue") && (0, Wt.m)(ct.close, "close") && (0, Wt.m)(ct.error, "error") && (0, Wt.m)(Qt.Y, "body") && (0, Wt.m)(Qt.O, "getReader") && (0, Wt.m)(Qt.X, "read")
+          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== QJ && (0, WJ.h)(vJ, "Response", !0) && (0, WJ.h)(zJ, "ReadableStream", !0) && (0, WJ.h)(QJ.enqueue, "enqueue") && (0, WJ.h)(QJ.close, "close") && (0, WJ.h)(QJ.error, "error") && (0, WJ.h)(xJ.$, "body") && (0, WJ.h)(xJ.L, "getReader") && (0, WJ.h)(xJ.Y, "read")
         } catch {
           return !1
         }
       }();
-    async function mt(tt, jt, bt, dt, Kt, Wt, Ct) {
-      const Jt = new St(jt),
+    async function GJ(JJ, ZJ, cJ, eJ, nJ, WJ, FJ) {
+      const iJ = new aJ(ZJ),
         {
-          controller: Vt,
-          compiled: pt
-        } = function(tt) {
+          controller: hJ,
+          compiled: SJ
+        } = function(JJ) {
           try {
-            let tt;
-            const jt = new Ht({
+            let JJ;
+            const ZJ = new zJ({
                 __proto__: null,
-                start(jt) {
-                  tt = jt
+                start(ZJ) {
+                  JJ = ZJ
                 }
               }, {
                 __proto__: null
               }),
-              bt = new Mt(jt, {
+              cJ = new vJ(ZJ, {
                 __proto__: null,
                 headers: {
                   __proto__: null,
@@ -245,415 +245,415 @@ export const modules = {
                 }
               });
             return {
-              controller: tt,
-              compiled: (0, Qt.W)((0, Qt.A)((0, Qt.cb)(bt)))
+              controller: JJ,
+              compiled: (0, xJ.V)((0, xJ.A)((0, xJ.ib)(cJ)))
             }
-          } catch (jt) {
-            throw new Error(`${tt} could not be streamed into a compile: ${(0,Dt.c)(jt)}`)
+          } catch (ZJ) {
+            throw new Error(`${JJ} could not be streamed into a compile: ${(0,PJ.c)(ZJ)}`)
           }
-        }(tt),
+        }(JJ),
         {
-          enqueue: It,
-          close: Tt,
-          error: nt
-        } = ct,
-        ot = tt => {
+          enqueue: RJ,
+          close: CJ,
+          error: tJ
+        } = QJ,
+        gJ = JJ => {
           try {
-            Ot(nt, Vt, [tt])
+            HJ(tJ, hJ, [JJ])
           } catch {}
         };
-      let rt = 0;
-      const it = (bt, dt) => {
-        if (rt + dt > jt) throw new Error(`${tt} decoded past its module's ${jt} bytes`);
-        Ot(Qt.Z, new Qt.n(Jt), [new Qt.n(bt), rt]);
+      let pJ = 0;
+      const qJ = (cJ, eJ) => {
+        if (pJ + eJ > ZJ) throw new Error(`${JJ} decoded past its module's ${ZJ} bytes`);
+        HJ(xJ.cb, new xJ.l(iJ), [new xJ.l(cJ), pJ]);
         try {
-          Ot(It, Vt, [new Qt.n(Jt, rt, dt)])
+          HJ(RJ, hJ, [new xJ.l(iJ, pJ, eJ)])
         } catch {}
-        rt += dt
+        pJ += eJ
       };
-      let Rt, zt;
+      let jJ, IJ;
       try {
-        Rt = new Nt(tt, jt, it, dt, Ct)
-      } catch (vt) {
-        throw ot(vt), vt
+        jJ = new bJ(JJ, ZJ, qJ, eJ, FJ)
+      } catch (EJ) {
+        throw gJ(EJ), EJ
       }
-      const lt = tt => {
-        Rt.fail(tt), void 0 !== zt && et(zt)
+      const wJ = JJ => {
+        jJ.fail(JJ), void 0 !== IJ && kJ(IJ)
       };
-      let Bt = !1;
-      bt.addEventListener("abort", (() => {
-        Bt && Rt.markWorkerFailed(), lt(new Error(`${tt} stalled`))
+      let LJ = !1;
+      cJ.addEventListener("abort", (() => {
+        LJ && jJ.markWorkerFailed(), wJ(new Error(`${JJ} stalled`))
       }), {
         once: !0
-      }), (0, qt.r)(pt, (() => {}), lt);
+      }), (0, sJ.t)(SJ, (() => {}), wJ);
       try {
-        let Wt;
+        let WJ;
         try {
-          Wt = await fetch(tt, {
-            signal: bt
+          WJ = await fetch(JJ, {
+            signal: cJ
           })
-        } catch (vt) {
-          throw new Error(`Fetching ${tt} failed: ${(0,Dt.c)(vt)}`)
+        } catch (EJ) {
+          throw new Error(`Fetching ${JJ} failed: ${(0,PJ.c)(EJ)}`)
         }
         const {
-          ok: Ct,
-          status: Jt,
-          body: Vt
-        } = function(tt, jt) {
+          ok: FJ,
+          status: iJ,
+          body: hJ
+        } = function(JJ, ZJ) {
           try {
             const {
-              ok: tt,
-              status: bt
-            } = jt;
+              ok: JJ,
+              status: cJ
+            } = ZJ;
             return {
-              ok: tt,
-              status: bt,
-              body: Ot(Qt.Y, jt, [])
+              ok: JJ,
+              status: cJ,
+              body: HJ(xJ.$, ZJ, [])
             }
           } catch {
-            throw new Error(`${tt} came in a response a page script made`)
+            throw new Error(`${JJ} came in a response a page script made`)
           }
-        }(tt, Wt);
-        if (!Ct) throw new Error(`Fetching ${tt} failed: HTTP ${Jt}`);
-        dt();
-        const pt = Ot(Qt.O, Vt, []);
-        zt = pt;
-        const It = () => {
-          et(pt)
+        }(JJ, WJ);
+        if (!FJ) throw new Error(`Fetching ${JJ} failed: HTTP ${iJ}`);
+        eJ();
+        const SJ = HJ(xJ.L, hJ, []);
+        IJ = SJ;
+        const RJ = () => {
+          kJ(SJ)
         };
-        for ((0, qt.r)(Rt.decoded, It, It);;) {
-          let jt;
+        for ((0, sJ.t)(jJ.decoded, RJ, RJ);;) {
+          let ZJ;
           try {
-            jt = await Ot(Qt.X, pt, [])
-          } catch (vt) {
-            throw new Error(`Downloading ${tt} failed: ${(0,Dt.c)(vt)}`)
+            ZJ = await HJ(xJ.Y, SJ, [])
+          } catch (EJ) {
+            throw new Error(`Downloading ${JJ} failed: ${(0,PJ.c)(EJ)}`)
           }
-          if (jt.done) break;
-          dt(), Rt.push(jt.value)
+          if (ZJ.done) break;
+          eJ(), jJ.push(ZJ.value)
         }
-        if (Bt = !0, Rt.end(), await Rt.decoded, Kt(), rt !== jt) throw new Error(`${tt} ended before its module did`)
-      } catch (vt) {
-        throw ot(vt), lt(vt), vt
+        if (LJ = !0, jJ.end(), await jJ.decoded, nJ(), pJ !== ZJ) throw new Error(`${JJ} ended before its module did`)
+      } catch (EJ) {
+        throw gJ(EJ), wJ(EJ), EJ
       }
-      Rt.terminate();
+      jJ.terminate();
       try {
-        Ot(Tt, Vt, [])
+        HJ(CJ, hJ, [])
       } catch {}
-      const Yt = await pt;
-      return void 0 !== Wt && await (0, Qt.x)(tt, new Qt.n(Jt), {
-        sha256: Wt.sha256,
+      const AJ = await SJ;
+      return void 0 !== WJ && await (0, xJ.z)(JJ, new xJ.l(iJ), {
+        sha256: WJ.sha256,
         onMismatch: () => {}
-      }), Yt
+      }), AJ
     }
 
-    function et(tt) {
+    function kJ(JJ) {
       try {
-        (0, Qt.W)(tt.cancel())
+        (0, xJ.V)(JJ.cancel())
       } catch {}
     }
-    const Ut = ".zst.bin",
-      Gt = 1e3;
-    let xt = null;
+    const dJ = ".zst.bin",
+      MJ = 1e3;
+    let YJ = null;
 
-    function ht(tt) {
-      return xt ??= function() {
-        const tt = new Map,
-          jt = "bloxd_wasm_webgpu:5238928,bloxd_wasm_webgl:5662882,bloxd_wasm_webgl1:4934167,bloxd_wasm_workers:203635,bloxd_wasm_models:478484,bloxd_wasm_client:3741670";
-        for (const bt of jt?.split(",") ?? []) {
-          const [jt = "", dt] = bt.split(":"), qt = Number(dt);
-          Number.isInteger(qt) && qt > 0 && tt.set(jt, qt)
+    function uJ(JJ) {
+      return YJ ??= function() {
+        const JJ = new Map,
+          ZJ = "bloxd_wasm_webgpu:5238928,bloxd_wasm_webgl:5662882,bloxd_wasm_webgl1:4934167,bloxd_wasm_workers:203635,bloxd_wasm_models:478484,bloxd_wasm_client:3741670";
+        for (const cJ of ZJ?.split(",") ?? []) {
+          const [ZJ = "", eJ] = cJ.split(":"), sJ = Number(eJ);
+          Number.isInteger(sJ) && sJ > 0 && JJ.set(ZJ, sJ)
         }
-        return tt
-      }(), xt.get(tt)
+        return JJ
+      }(), YJ.get(JJ)
     }
-    async function Zt(tt, jt) {
-      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const dt = ht(tt.name);
-      if (void 0 === dt) return Pt(await ut(tt, jt, bt), "cold-wasm");
-      const Kt = st ? new Yt : null;
-      let Wt;
+    async function OJ(JJ, ZJ) {
+      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const eJ = uJ(JJ.name);
+      if (void 0 === eJ) return KJ(await lJ(JJ, ZJ, cJ), "cold-wasm");
+      const nJ = VJ ? new AJ : null;
+      let WJ;
       try {
-        if (Ct = tt.url(), pt()?.includes(Vt(Ct)) && await async function(tt) {
-            const jt = new AbortController;
-            let bt;
-            const dt = (0, qt.f)((tt => {
-              bt = setTimeout((() => {
-                jt.abort(), tt(null)
-              }), Gt)
+        if (FJ = JJ.url(), SJ()?.includes(hJ(FJ)) && await async function(JJ) {
+            const ZJ = new AbortController;
+            let cJ;
+            const eJ = (0, sJ.i)((JJ => {
+              cJ = setTimeout((() => {
+                ZJ.abort(), JJ(null)
+              }), MJ)
             }));
             try {
-              const bt = fetch(tt.href, {
+              const cJ = fetch(JJ.href, {
                   cache: "only-if-cached",
                   mode: "same-origin",
-                  signal: jt.signal
+                  signal: ZJ.signal
                 }),
-                Kt = await (0, qt.n)([bt, dt]);
-              return !!Kt?.ok && ((0, Qt.W)(Kt.body.cancel()), !0)
+                nJ = await (0, sJ.q)([cJ, eJ]);
+              return !!nJ?.ok && ((0, xJ.V)(nJ.body.cancel()), !0)
             } catch {
               return !1
             } finally {
-              clearTimeout(bt)
+              clearTimeout(cJ)
             }
-          }(tt.url())) return Kt?.stop(), await async function(tt, jt, bt, dt) {
-          let qt = !1;
-          const Kt = bt && {
-            sha256: bt.sha256,
+          }(JJ.url())) return nJ?.stop(), await async function(JJ, ZJ, cJ, eJ) {
+          let sJ = !1;
+          const nJ = cJ && {
+            sha256: cJ.sha256,
             onMismatch: () => {
-              qt = !0
+              sJ = !0
             }
           };
           try {
-            return Pt(await ut(tt, Kt, dt), "warm")
-          } catch (Wt) {
-            const dt = await gt(tt, jt, bt, null);
-            if (null === dt) throw qt && bt.onMismatch(), Wt;
-            return console.warn(`${tt.url().href} from the HTTP cache failed: ${(0,Dt.c)(Wt)}: loaded its copy instead`), Pt(dt, qt ? "warm-refused" : "warm-broken")
+            return KJ(await lJ(JJ, nJ, eJ), "warm")
+          } catch (WJ) {
+            const eJ = await NJ(JJ, ZJ, cJ, null);
+            if (null === eJ) throw sJ && cJ.onMismatch(), WJ;
+            return console.warn(`${JJ.url().href} from the HTTP cache failed: ${(0,PJ.c)(WJ)}: loaded its copy instead`), KJ(eJ, sJ ? "warm-refused" : "warm-broken")
           }
-        }(tt, dt, jt, bt);
-        Wt = await gt(tt, dt, jt, Kt)
+        }(JJ, eJ, ZJ, cJ);
+        WJ = await NJ(JJ, eJ, ZJ, nJ)
       } finally {
-        Kt?.stop()
+        nJ?.stop()
       }
-      var Ct;
-      return null !== Wt ? Pt(Wt, "cold-worker") : Pt(await ut(tt, jt, bt), "cold-wasm")
+      var FJ;
+      return null !== WJ ? KJ(WJ, "cold-worker") : KJ(await lJ(JJ, ZJ, cJ), "cold-wasm")
     }
 
-    function Pt(tt, jt) {
+    function KJ(JJ, ZJ) {
       return {
         __proto__: null,
-        module: tt,
-        path: jt
+        module: JJ,
+        path: ZJ
       }
     }
 
-    function ut(tt, jt, bt) {
-      return void 0 === ht(tt.name) ? (0, Qt.F)(tt.url(), jt, bt) : (0, Qt.F)(tt.url(), jt, {
-        ...bt,
+    function lJ(JJ, ZJ, cJ) {
+      return void 0 === uJ(JJ.name) ? (0, xJ.E)(JJ.url(), ZJ, cJ) : (0, xJ.E)(JJ.url(), ZJ, {
+        ...cJ,
         hideThen: !0,
         onDownloaded: () => {
-          ! function(tt) {
-            const jt = pt();
-            if (null === jt) return;
-            const bt = Vt(tt),
-              dt = jt.filter((tt => tt !== bt));
-            dt.push(bt);
+          ! function(JJ) {
+            const ZJ = SJ();
+            if (null === ZJ) return;
+            const cJ = hJ(JJ),
+              eJ = ZJ.filter((JJ => JJ !== cJ));
+            eJ.push(cJ);
             try {
-              localStorage.setItem(Ct, JSON.stringify(dt.slice(-Jt)))
-            } catch (qt) {
-              console.warn(`Bloxd wasm: ${bt} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`, qt)
+              localStorage.setItem(FJ, JSON.stringify(eJ.slice(-iJ)))
+            } catch (sJ) {
+              console.warn(`Bloxd wasm: ${cJ} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`, sJ)
             }
-          }(tt.url()), bt.onDownloaded?.()
+          }(JJ.url()), cJ.onDownloaded?.()
         }
       })
     }
-    async function gt(tt, jt, bt, dt) {
-      if (!st || !Bt()) return null;
-      const qt = tt.url(),
-        Kt = `${qt.href}${Ut}`;
+    async function NJ(JJ, ZJ, cJ, eJ) {
+      if (!VJ || !LJ()) return null;
+      const sJ = JJ.url(),
+        nJ = `${sJ.href}${dJ}`;
       try {
-        return await (0, Qt._)(Kt, ((tt, qt, Wt) => mt(Kt, jt, tt, qt, Wt, bt, dt)))
-      } catch (Wt) {
-        return console.warn(`${(0,Dt.c)(Wt)}: loading ${qt.href} instead`), null
+        return await (0, xJ.fb)(nJ, ((JJ, sJ, WJ) => GJ(nJ, ZJ, JJ, sJ, WJ, cJ, eJ)))
+      } catch (WJ) {
+        return console.warn(`${(0,PJ.c)(WJ)}: loading ${sJ.href} instead`), null
       }
     }
-    let Xt = null,
-      Et = !1;
-    const Ft = new Map,
-      yt = new Map;
-    let Lt = null;
+    let yJ = null,
+      DJ = !1;
+    const BJ = new Map,
+      rJ = new Map;
+    let mJ = null;
 
-    function kt(tt) {
-      const jt = jt => tt.filter((tt => Ft.get(tt)?.state === jt)).length,
-        bt = jt("compiled");
-      return bt > 0 && bt === tt.length ? "compiled" : bt + jt("compiling") > 0 ? "compiling" : "none"
+    function fJ(JJ) {
+      const ZJ = ZJ => JJ.filter((JJ => BJ.get(JJ)?.state === ZJ)).length,
+        cJ = ZJ("compiled");
+      return cJ > 0 && cJ === JJ.length ? "compiled" : cJ + ZJ("compiling") > 0 ? "compiling" : "none"
     }
 
-    function ft() {
-      return Lt ?? kt([...Ft.keys()])
+    function XJ() {
+      return mJ ?? fJ([...BJ.keys()])
     }
 
-    function wt(tt, jt, bt) {
-      return null === Xt ? Xt = jj(tt, jt, bt?.memoryMaximumBytes) : tt !== Xt.build ? console.warn(`Bloxd wasm: ${tt.name} was asked for after ${Xt.build.name} started loading, which this thread keeps`) : jt.name !== Xt.workers.name && console.warn(`Bloxd wasm: ${jt.name} was asked for workers after ${Xt.workers.name}, which this thread keeps`), bt?.reloadFailedDownload && !Et && (0, dt.fb)() && (Et = !0, Xt = jj(Xt.build, Xt.workers, Xt.memoryMaximumBytes)), Xt.loaded
+    function UJ(JJ, ZJ, cJ) {
+      return null === yJ ? yJ = JZ(JJ, ZJ, cJ?.memoryMaximumBytes) : JJ !== yJ.build ? console.warn(`Bloxd wasm: ${JJ.name} was asked for after ${yJ.build.name} started loading, which this thread keeps`) : ZJ.name !== yJ.workers.name && console.warn(`Bloxd wasm: ${ZJ.name} was asked for workers after ${yJ.workers.name}, which this thread keeps`), cJ?.reloadFailedDownload && !DJ && (0, eJ.bb)() && (DJ = !0, yJ = JZ(yJ.build, yJ.workers, yJ.memoryMaximumBytes)), yJ.loaded
     }
 
-    function At(tt) {
-      return null === Xt ? (0, qt.f)((tt => {
-        tt(!1)
-      })) : ((0, dt.bb)() && (Xt = jj(Xt.build, Xt.workers, tt ?? Xt.memoryMaximumBytes)), Xt.loaded)
+    function TJ(JJ) {
+      return null === yJ ? (0, sJ.i)((JJ => {
+        JJ(!1)
+      })) : ((0, eJ.Z)() && (yJ = JZ(yJ.build, yJ.workers, JJ ?? yJ.memoryMaximumBytes)), yJ.loaded)
     }
 
-    function tj(tt, jt) {
-      if (null !== Xt) return (0, qt.d)([]);
-      const bt = tt.filter((tt => !Ft.has(tt.name))).map((tt => {
-        const bt = new AbortController,
-          dt = {
-            compiled: ut(tt, (0, Kt.b)(tt.name), {
-              priority: jt,
-              Gt: bt.signal,
+    function oJ(JJ, ZJ) {
+      if (null !== yJ) return (0, sJ.g)([]);
+      const cJ = JJ.filter((JJ => !BJ.has(JJ.name))).map((JJ => {
+        const cJ = new AbortController,
+          eJ = {
+            compiled: lJ(JJ, (0, nJ.c)(JJ.name), {
+              priority: ZJ,
+              QJ: cJ.signal,
               onDownloaded: () => {
-                dt.downloaded = !0
+                eJ.downloaded = !0
               },
               retries: {
                 onRetry: () => {
-                  dt.downloaded = !1, null !== Xt && bt.abort()
+                  eJ.downloaded = !1, null !== yJ && cJ.abort()
                 }
               }
             }),
-            cancel: bt,
+            cancel: cJ,
             downloaded: !1,
             state: "compiling"
           };
-        return Ft.set(tt.name, dt), (0, qt.f)((jt => {
-          (0, qt.r)(dt.compiled, (() => {
-            dt.downloaded = !0, dt.state = "compiled", jt()
-          }), (qt => {
-            dt.state = "failed", bt.signal.aborted || console.warn(`Bloxd wasm: ${tt.name}'s compile ahead of the load failed: the load compiles it afresh`, qt), jt()
+        return BJ.set(JJ.name, eJ), (0, sJ.i)((ZJ => {
+          (0, sJ.t)(eJ.compiled, (() => {
+            eJ.downloaded = !0, eJ.state = "compiled", ZJ()
+          }), (sJ => {
+            eJ.state = "failed", cJ.signal.aborted || console.warn(`Bloxd wasm: ${JJ.name}'s compile ahead of the load failed: the load compiles it afresh`, sJ), ZJ()
           }))
         }))
       }));
-      return (0, qt.d)(bt)
+      return (0, sJ.g)(cJ)
     }
 
-    function jj(tt, jt, bt) {
-      Lt ??= kt(jt.name === tt.name ? [tt.name] : [tt.name, jt.name]);
-      const Kt = (0, dt.J)((async () => {
-        (0, Wt.F)(), yt.clear();
-        const bt = dj(tt),
-          dt = jt.name === tt.name ? bt : dj(jt);
+    function JZ(JJ, ZJ, cJ) {
+      mJ ??= fJ(ZJ.name === JJ.name ? [JJ.name] : [JJ.name, ZJ.name]);
+      const nJ = (0, eJ.H)((async () => {
+        (0, WJ.y)(), rJ.clear();
+        const cJ = cZ(JJ),
+          eJ = ZJ.name === JJ.name ? cJ : cZ(ZJ);
         for (const {
-            cancel: tt
+            cancel: JJ
           }
-          of Ft.values()) tt.abort();
-        Ft.clear(), await (0, qt.d)([bt, dt]);
-        const Kt = await bt,
-          Dt = await dt;
-        return (0, Wt.F)(), {
-          module: Kt,
-          workerModule: Dt
+          of BJ.values()) JJ.abort();
+        BJ.clear(), await (0, sJ.g)([cJ, eJ]);
+        const nJ = await cJ,
+          PJ = await eJ;
+        return (0, WJ.y)(), {
+          module: nJ,
+          workerModule: PJ
         }
-      }), tt, bt);
+      }), JJ, cJ);
       return {
-        build: tt,
-        workers: jt,
-        memoryMaximumBytes: bt,
-        loaded: Kt
+        build: JJ,
+        workers: ZJ,
+        memoryMaximumBytes: cJ,
+        loaded: nJ
       }
     }
 
-    function bj(tt) {
-      return yt.get(tt)
+    function ZZ(JJ) {
+      return rJ.get(JJ)
     }
 
-    function dj(tt) {
-      const jt = performance.now(),
-        bt = Ft.get(tt.name);
-      Ft.delete(tt.name);
-      const dt = !0 === bt?.downloaded ? bt : void 0;
-      return void 0 !== bt && void 0 === dt && bt.cancel.abort(), (0, qt.f)(((bt, Kt) => {
-        const Wt = (dt, qt) => {
-            yt.set(tt.name, {
-              path: qt,
-              ms: performance.now() - jt
-            }), bt(dt)
+    function cZ(JJ) {
+      const ZJ = performance.now(),
+        cJ = BJ.get(JJ.name);
+      BJ.delete(JJ.name);
+      const eJ = !0 === cJ?.downloaded ? cJ : void 0;
+      return void 0 !== cJ && void 0 === eJ && cJ.cancel.abort(), (0, sJ.i)(((cJ, nJ) => {
+        const WJ = (eJ, sJ) => {
+            rJ.set(JJ.name, {
+              path: sJ,
+              ms: performance.now() - ZJ
+            }), cJ(eJ)
           },
-          Dt = () => {
-            (0, qt.r)(Kj(tt), (tt => {
+          PJ = () => {
+            (0, sJ.t)(sZ(JJ), (JJ => {
               let {
-                module: jt,
-                path: bt
-              } = tt;
-              Wt(jt, bt)
-            }), Kt)
+                module: ZJ,
+                path: cJ
+              } = JJ;
+              WJ(ZJ, cJ)
+            }), nJ)
           };
-        void 0 === dt ? Dt() : (0, qt.r)(dt.compiled, (tt => {
-          Wt(tt, "ahead")
-        }), Dt)
+        void 0 === eJ ? PJ() : (0, sJ.t)(eJ.compiled, (JJ => {
+          WJ(JJ, "ahead")
+        }), PJ)
       }))
     }
-    async function qj(tt, jt) {
+    async function eZ(JJ, ZJ) {
       const {
-        module: bt
-      } = await Kj(tt, {
-        retries: jt
+        module: cJ
+      } = await sZ(JJ, {
+        retries: ZJ
       });
-      return bt
+      return cJ
     }
-    async function Kj(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      return await Zt(tt, (0, Kt.b)(tt.name), jt)
+    async function sZ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      return await OJ(JJ, (0, nJ.c)(JJ.name), ZJ)
     }
   },
-  7578: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Wt
+  7686: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => WJ
     });
-    var dt = bt(2404);
-    const qt = {
-      bloxd_wasm: () => "50c7085a2399dca97e37e05c069f99aea0d205a5cceca6908ba771d57b684cd0",
-      bloxd_wasm_client: () => "7f9fa7f7318503b0f90e18aba9bc237b2148c6e02a8767a3f372026555d16915",
-      bloxd_wasm_workers: () => "5b8ce2faefe4d1651937185e995819aa8fd159a28fc27c6b5156db62a351275b",
-      bloxd_wasm_models: () => "8abf2c6aeb2d0a9aaacd1c7a5230ca6e5d1053d2490209aa140f84f841eb6e6d",
-      bloxd_wasm_webgpu: () => "995d22dd3af3a8508fe9766eafb529048d340b73d22416112fb8ad68aff198d0",
-      bloxd_wasm_webgl: () => "29f96392c66b8acd61d7701a96daa6e26403d380a4f4d666f55ee9e25e8ee301",
-      bloxd_wasm_webgl1: () => "91d48e1a6299074394bcb41a399932e56ab19b62a83d2142ddee4aaef6534208",
-      bloxd_wasm_replay: () => "cab7a914a58948ac85cf84508104813afa67486331775c97d2e65379d9a4669b",
-      bloxd_wasm_recorder: () => "217e4540fa3c9ec64a17b147583aafdb444cd2ebb5b8142ac0011448d2e2960a",
-      bloxd_wasm_anim: () => "94666bb0633e6d863f815a7e664f8cbe73980916aa10f88eeef725e4ec6e39c4",
-      bloxd_wasm_textures: () => "8f214bd6926344a2a048132f501b86de56a0136bc3cff1fe098114c6d31f5b1e",
-      bloxd_wasm_shader_pack: () => "cfea49348eb36e65c5c344edbd940df3dbe50189242f85b89df8fb789fb588e3"
+    var eJ = cJ(2414);
+    const sJ = {
+      bloxd_wasm: () => "a499e41c9676e9d6b0e4422d296bc0358d2b111321431982cf1934c8099886e4",
+      bloxd_wasm_client: () => "9f341263d117b87c69c1ca107aabd92ecf783158ca3adf5e74452552d41e1e96",
+      bloxd_wasm_workers: () => "d82cd23baf4e9cdf4290bb45c3fe98b92363d942bfb190043bf7602511bd3f0a",
+      bloxd_wasm_models: () => "d87490f85a2b862abfa33e25beb678b104a4e4b8e8bd0ff792b1fa4e195e86ea",
+      bloxd_wasm_webgpu: () => "6f2ba89d3255e52645ff096dae8039ebd40e2fafa2ba7799cb475e68e71556fc",
+      bloxd_wasm_webgl: () => "707049ef4ab26f93d07a955e8e6bbfbc494cab725a732e5ecc12b419680a6f0f",
+      bloxd_wasm_webgl1: () => "85ce287f7746e5ff85b5be8c45dd4de99e3b625365562018c384ed357a2bbef3",
+      bloxd_wasm_replay: () => "9ba5a83a1072e5351cfd3f63a13e60dab8c7fca7256e25d73d7b72bd3f644937",
+      bloxd_wasm_recorder: () => "c7d49e11d8ba9f031b9e3c5b89257dbea1f7af37d3c1486ff90a5e78c8112ed3",
+      bloxd_wasm_anim: () => "da8814428fd3d23df076d3695c0316f379e39ccd76cbc27e57118021c8739884",
+      bloxd_wasm_textures: () => "d679437066e0e5026b13b017ea28accb7b62e3ad8e87266464ef1eccd0dd461e",
+      bloxd_wasm_shader_pack: () => "0931fb821684e5dea694b7a7cacd8aeefec5f06507b49316b9243a2d8d6714a9"
     };
-    var Kt = bt(5479);
+    var nJ = cJ(5560);
 
-    function Wt(tt) {
-      const jt = Object.prototype.hasOwnProperty.call(qt, tt) ? qt[tt]() : void 0;
-      if (void 0 !== jt) return {
-        sha256: jt,
-        onMismatch: Kt.C
+    function WJ(JJ) {
+      const ZJ = Object.prototype.hasOwnProperty.call(sJ, JJ) ? sJ[JJ]() : void 0;
+      if (void 0 !== ZJ) return {
+        sha256: ZJ,
+        onMismatch: nJ.v
       };
-      throw new dt.i(`${tt} has no release digest, so this build refuses it`)
+      throw new eJ.g(`${JJ} has no release digest, so this build refuses it`)
     }
   },
-  37536: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => dt,
-      f: () => Kt,
-      h: () => Qt,
-      j: () => Wt,
-      m: () => qt
+  37577: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => eJ,
+      g: () => nJ,
+      k: () => xJ,
+      n: () => WJ,
+      p: () => sJ
     });
-    const dt = /^alloc_failed (\d+) bytes$/;
+    const eJ = /^alloc_failed (\d+) bytes$/;
 
-    function qt(tt, jt) {
-      return Kt(tt, jt) ? `trap=alloc_failed ${jt} bytes` : `trap=${tt}`
+    function sJ(JJ, ZJ) {
+      return nJ(JJ, ZJ) ? `trap=alloc_failed ${ZJ} bytes` : `trap=${JJ}`
     }
 
-    function Kt(tt, jt) {
-      return "unreachable" === tt && jt > 0
+    function nJ(JJ, ZJ) {
+      return "unreachable" === JJ && ZJ > 0
     }
 
-    function Wt(tt, jt, bt) {
-      const dt = function(tt) {
-        return tt instanceof WebAssembly.RuntimeError ? /unreachable/i.test(tt.message) ? "unreachable" : /out of bounds/i.test(tt.message) ? "out_of_bounds" : "runtime_error" : (tt instanceof RangeError || tt instanceof Error && "InternalError" === tt.name) && /call stack|recursion/i.test(tt.message) ? "stack_overflow" : "js_error"
-      }(tt);
-      if ("unreachable" !== dt) return {
-        kind: dt,
+    function WJ(JJ, ZJ, cJ) {
+      const eJ = function(JJ) {
+        return JJ instanceof WebAssembly.RuntimeError ? /unreachable/i.test(JJ.message) ? "unreachable" : /out of bounds/i.test(JJ.message) ? "out_of_bounds" : "runtime_error" : (JJ instanceof RangeError || JJ instanceof Error && "InternalError" === JJ.name) && /call stack|recursion/i.test(JJ.message) ? "stack_overflow" : "js_error"
+      }(JJ);
+      if ("unreachable" !== eJ) return {
+        kind: eJ,
         panic: null,
         refusedBytes: 0
       };
-      const qt = jt(),
-        Kt = bt();
+      const sJ = ZJ(),
+        nJ = cJ();
       return {
-        kind: dt,
-        panic: Kt > 0 ? null : qt,
-        refusedBytes: Kt
+        kind: eJ,
+        panic: nJ > 0 ? null : sJ,
+        refusedBytes: nJ
       }
     }
-    const Dt = 300;
+    const PJ = 300;
 
-    function Qt(tt) {
-      return tt.replace(/\s*\n\s*/g, " / ").slice(0, Dt)
+    function xJ(JJ) {
+      return JJ.replace(/\s*\n\s*/g, " / ").slice(0, PJ)
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

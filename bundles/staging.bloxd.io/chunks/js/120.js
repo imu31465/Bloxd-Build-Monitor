@@ -1,186 +1,186 @@
 export const id = 120;
 export const ids = [120];
 export const modules = {
-  5723: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Vt,
-      d: () => Jt,
-      h: () => pt
+  5810: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => hJ,
+      c: () => iJ,
+      g: () => SJ
     });
-    bt(5728);
-    var dt = bt(1204),
-      qt = bt(1116),
-      Kt = bt.n(qt),
-      Wt = bt(1473),
-      Dt = (bt(44), bt(5088)),
-      Qt = bt(1434),
-      Ct = bt(1317);
+    cJ(5816);
+    var eJ = cJ(1201),
+      sJ = cJ(1116),
+      nJ = cJ.n(sJ),
+      WJ = cJ(1440),
+      PJ = (cJ(45), cJ(5128)),
+      xJ = cJ(1409),
+      FJ = cJ(1317);
 
-    function Jt(tt) {
+    function iJ(JJ) {
       let {
-        children: jt,
-        label: bt,
-        className: qt,
-        circleInfoText: Dt,
-        disabled: Jt,
-        onLabelClick: Vt
-      } = tt;
+        children: ZJ,
+        label: cJ,
+        className: sJ,
+        circleInfoText: PJ,
+        disabled: iJ,
+        onLabelClick: hJ
+      } = JJ;
       const {
-        t: pt
-      } = (0, dt.J)(), It = (0, Ct.jsxs)("div", {
-        className: Kt()("Label", {
-          ClickableLabel: void 0 !== Vt
+        t: SJ
+      } = (0, eJ.y)(), RJ = (0, FJ.jsxs)("div", {
+        className: nJ()("Label", {
+          ClickableLabel: void 0 !== hJ
         }),
-        onClick: Vt,
-        children: [pt(bt), Dt && (0, Ct.jsx)(Qt.d, {
+        onClick: hJ,
+        children: [SJ(cJ), PJ && (0, FJ.jsx)(xJ.e, {
           name: "circle-info"
         })]
       });
-      return (0, Ct.jsxs)("div", {
-        className: Kt()("LabeledInput", {
-          [qt]: qt,
-          DisabledLabelInput: Jt
+      return (0, FJ.jsxs)("div", {
+        className: nJ()("LabeledInput", {
+          [sJ]: sJ,
+          DisabledLabelInput: iJ
         }),
-        children: [Dt && (0, Ct.jsx)(Wt.f, {
-          tooltipInner: (0, Ct.jsx)("div", {
+        children: [PJ && (0, FJ.jsx)(WJ.e, {
+          tooltipInner: (0, FJ.jsx)("div", {
             className: "LabeledInputTooltip",
-            children: pt(Dt)
+            children: SJ(PJ)
           }),
-          children: It
-        }), !Dt && It, jt]
+          children: RJ
+        }), !PJ && RJ, ZJ]
       })
     }
 
-    function Vt(tt) {
+    function hJ(JJ) {
       let {
-        checked: jt,
-        setChecked: bt,
-        disabled: dt = !1
-      } = tt;
-      return (0, Ct.jsx)("div", {
+        checked: ZJ,
+        setChecked: cJ,
+        disabled: eJ = !1
+      } = JJ;
+      return (0, FJ.jsx)("div", {
         className: "OtherInput ClickableOtherInput",
         "data-pad-focusable": !0,
-        "aria-disabled": dt || void 0,
-        onClick: tt => {
-          dt || bt(!jt)
+        "aria-disabled": eJ || void 0,
+        onClick: JJ => {
+          eJ || cJ(!ZJ)
         },
-        children: (0, Ct.jsx)(Dt.e, {
-          checked: jt,
-          onChange: tt => {
-            bt(tt.target.checked)
+        children: (0, FJ.jsx)(PJ.b, {
+          checked: ZJ,
+          onChange: JJ => {
+            cJ(JJ.target.checked)
           },
-          disabled: dt
+          disabled: eJ
         })
       })
     }
 
-    function pt(tt) {
+    function SJ(JJ) {
       let {
-        checked: jt,
-        setChecked: bt,
-        disabled: dt
-      } = tt;
-      return (0, Ct.jsx)("div", {
-        className: Kt()("SwitchContainer", {
-          SwitchContainerDisabled: dt
+        checked: ZJ,
+        setChecked: cJ,
+        disabled: eJ
+      } = JJ;
+      return (0, FJ.jsx)("div", {
+        className: nJ()("SwitchContainer", {
+          SwitchContainerDisabled: eJ
         }),
         onClick: () => {
-          dt || bt(!jt)
+          eJ || cJ(!ZJ)
         },
-        children: (0, Ct.jsx)(Dt.e, {
+        children: (0, FJ.jsx)(PJ.b, {
           className: "SwitchCheckbox",
-          checked: jt,
-          onChange: tt => {
-            bt(tt.target.checked)
+          checked: ZJ,
+          onChange: JJ => {
+            cJ(JJ.target.checked)
           },
-          disabled: !!dt
+          disabled: !!eJ
         })
       })
     }
   },
-  5735: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Ct
+  5823: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => FJ
     });
-    var dt = bt(1116),
-      qt = bt.n(dt),
-      Kt = bt(5363),
-      Wt = bt(1204),
-      Dt = bt(1317);
-    const Qt = [...Kt.i, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var eJ = cJ(1116),
+      sJ = cJ.n(eJ),
+      nJ = cJ(5438),
+      WJ = cJ(1201),
+      PJ = cJ(1317);
+    const xJ = [...nJ.i, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function Ct(tt) {
+    function FJ(JJ) {
       const {
-        disabled: jt,
-        hideWrapper: bt
-      } = tt, {
-        t: dt
-      } = (0, Wt.J)(), Ct = tt.advancedMode ? Qt.map((jt => [jt, tt.callbacks[jt]])) : Kt.i.map((jt => [jt, tt.callbacks[jt]])), Vt = (0, Dt.jsx)("div", {
-        className: qt()("PluginsGrid", {
-          SectionBody: !bt
+        disabled: ZJ,
+        hideWrapper: cJ
+      } = JJ, {
+        t: eJ
+      } = (0, WJ.y)(), FJ = JJ.advancedMode ? xJ.map((ZJ => [ZJ, JJ.callbacks[ZJ]])) : nJ.i.map((ZJ => [ZJ, JJ.callbacks[ZJ]])), hJ = (0, PJ.jsx)("div", {
+        className: sJ()("PluginsGrid", {
+          SectionBody: !cJ
         }),
-        children: Ct.map((tt => {
-          let [bt, dt] = tt;
-          return (0, Dt.jsx)(Jt, {
-            plugin: bt,
-            callbacks: dt,
-            disabled: jt
-          }, bt)
+        children: FJ.map((JJ => {
+          let [cJ, eJ] = JJ;
+          return (0, PJ.jsx)(iJ, {
+            plugin: cJ,
+            callbacks: eJ,
+            disabled: ZJ
+          }, cJ)
         }))
       });
-      return bt ? Vt : (0, Dt.jsxs)("div", {
+      return cJ ? hJ : (0, PJ.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, Dt.jsx)("div", {
+        children: [(0, PJ.jsx)("div", {
           className: "SectionTitle",
-          children: dt("worldBuilder:pluginsSection")
-        }), Vt]
+          children: eJ("worldBuilder:pluginsSection")
+        }), hJ]
       })
     }
 
-    function Jt(tt) {
+    function iJ(JJ) {
       let {
-        plugin: jt,
+        plugin: ZJ,
         callbacks: {
-          isEnabled: bt,
-          TY: dt
+          isEnabled: cJ,
+          Xw: eJ
         },
-        disabled: Kt
-      } = tt;
+        disabled: nJ
+      } = JJ;
       const {
-        t: Qt
-      } = (0, Wt.J)(), Ct = bt();
-      return (0, Dt.jsxs)("div", {
-        className: qt()("PluginCard", {
-          PluginCardEnabled: Ct,
-          PluginCardDisabledForm: Kt
+        t: xJ
+      } = (0, WJ.y)(), FJ = cJ();
+      return (0, PJ.jsxs)("div", {
+        className: sJ()("PluginCard", {
+          PluginCardEnabled: FJ,
+          PluginCardDisabledForm: nJ
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": Kt || void 0,
+        "aria-disabled": nJ || void 0,
         onClick: () => {
-          Kt || dt(!Ct)
+          nJ || eJ(!FJ)
         },
-        children: [(0, Dt.jsx)("div", {
+        children: [(0, PJ.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, Dt.jsx)("img", {
-            src: `/textures/games/classic/customGames/${jt}.png`,
-            alt: jt
+          children: (0, PJ.jsx)("img", {
+            src: `/textures/games/classic/customGames/${ZJ}.png`,
+            alt: ZJ
           })
-        }), (0, Dt.jsxs)("div", {
+        }), (0, PJ.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, Dt.jsx)("div", {
+          children: [(0, PJ.jsx)("div", {
             className: "PluginCardTitle",
-            children: Qt(Vt[jt])
-          }), (0, Dt.jsx)("div", {
+            children: xJ(hJ[ZJ])
+          }), (0, PJ.jsx)("div", {
             className: "PluginCardDescription",
-            children: Qt(pt[jt])
+            children: xJ(SJ[ZJ])
           })]
-        }), (0, Dt.jsx)("span", {
+        }), (0, PJ.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: Qt(Ct ? "general:on" : "general:off")
+          children: xJ(FJ ? "general:on" : "general:off")
         })]
       })
     }
-    const Vt = {
+    const hJ = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -189,7 +189,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      pt = {
+      SJ = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -199,823 +199,823 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  5874: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => Ct
+  5954: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => FJ
     });
-    var dt = bt(1116),
-      qt = bt.n(dt),
-      Kt = bt(1204),
-      Wt = bt(1434),
-      Dt = bt(1317);
+    var eJ = cJ(1116),
+      sJ = cJ.n(eJ),
+      nJ = cJ(1201),
+      WJ = cJ(1409),
+      PJ = cJ(1317);
 
-    function Qt(tt) {
+    function xJ(JJ) {
       let {
-        textKey: jt,
-        allowed: bt
-      } = tt;
+        textKey: ZJ,
+        allowed: cJ
+      } = JJ;
       const {
-        t: dt
-      } = (0, Kt.J)();
-      return (0, Dt.jsxs)("li", {
-        className: qt()("PolicyListItem", bt ? "Allowed" : "NotAllowed"),
-        children: [(0, Dt.jsx)(Wt.d, {
-          name: bt ? "check" : "x"
-        }), (0, Dt.jsx)("span", {
-          children: dt(jt)
+        t: eJ
+      } = (0, nJ.y)();
+      return (0, PJ.jsxs)("li", {
+        className: sJ()("PolicyListItem", cJ ? "Allowed" : "NotAllowed"),
+        children: [(0, PJ.jsx)(WJ.e, {
+          name: cJ ? "check" : "x"
+        }), (0, PJ.jsx)("span", {
+          children: eJ(ZJ)
         })]
       })
     }
 
-    function Ct(tt) {
+    function FJ(JJ) {
       let {
-        allowed: jt,
-        notAllowed: bt
-      } = tt;
-      return (0, Dt.jsxs)("ul", {
+        allowed: ZJ,
+        notAllowed: cJ
+      } = JJ;
+      return (0, PJ.jsxs)("ul", {
         className: "PolicyList",
-        children: [jt.map((tt => (0, Dt.jsx)(Qt, {
-          textKey: tt,
+        children: [ZJ.map((JJ => (0, PJ.jsx)(xJ, {
+          textKey: JJ,
           allowed: !0
-        }, tt))), bt.map((tt => (0, Dt.jsx)(Qt, {
-          textKey: tt,
+        }, JJ))), cJ.map((JJ => (0, PJ.jsx)(xJ, {
+          textKey: JJ,
           allowed: !1
-        }, tt)))]
+        }, JJ)))]
       })
     }
   },
-  5869: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => zt,
-      d: () => lt
+  5949: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => IJ,
+      e: () => wJ
     });
-    var dt = bt(44),
-      qt = bt(1116),
-      Kt = bt.n(qt),
-      Wt = bt(64),
-      Dt = bt(2961),
-      Qt = bt(1204),
-      Ct = bt(5723),
-      Jt = bt(1434),
-      Vt = bt(1466),
-      pt = bt(1545),
-      It = bt(5316),
-      Tt = bt(5874),
-      nt = bt(1317);
+    var eJ = cJ(45),
+      sJ = cJ(1116),
+      nJ = cJ.n(sJ),
+      WJ = cJ(56),
+      PJ = cJ(3048),
+      xJ = cJ(1201),
+      FJ = cJ(5810),
+      iJ = cJ(1409),
+      hJ = cJ(1433),
+      SJ = cJ(1536),
+      RJ = cJ(5387),
+      CJ = cJ(5954),
+      tJ = cJ(1317);
 
-    function ot(tt) {
-      return (0, Wt.createPortal)((0, nt.jsx)(Vt.e, {
-        ...tt
+    function gJ(JJ) {
+      return (0, WJ.createPortal)((0, tJ.jsx)(hJ.d, {
+        ...JJ
       }), document.body)
     }
-    const rt = Dt.w.map((tt => `worldBuilder:publishingPolicy_${tt}`)),
-      it = Object.keys(Dt.z).map((tt => `worldBuilder:publishingPolicy_${tt}`));
+    const pJ = PJ.F.map((JJ => `worldBuilder:publishingPolicy_${JJ}`)),
+      qJ = Object.keys(PJ.H).map((JJ => `worldBuilder:publishingPolicy_${JJ}`));
 
-    function Rt(tt) {
+    function jJ(JJ) {
       let {
-        onScrolledToEnd: jt
-      } = tt;
-      const bt = (0, dt.useRef)(null),
+        onScrolledToEnd: ZJ
+      } = JJ;
+      const cJ = (0, eJ.useRef)(null),
         {
-          after: qt
-        } = (0, It.b)(bt, "y");
-      return (0, dt.useEffect)((() => {
-        qt || null === jt || void 0 === jt || jt()
-      }), [qt, jt]), (0, nt.jsx)("div", {
-        ref: bt,
-        className: Kt()("PublishingPolicyRows", {
-          PublishingPolicyRowsMoreBelow: qt
+          after: sJ
+        } = (0, RJ.b)(cJ, "y");
+      return (0, eJ.useEffect)((() => {
+        sJ || null === ZJ || void 0 === ZJ || ZJ()
+      }), [sJ, ZJ]), (0, tJ.jsx)("div", {
+        ref: cJ,
+        className: nJ()("PublishingPolicyRows", {
+          PublishingPolicyRowsMoreBelow: sJ
         }),
         tabIndex: 0,
         "data-pad-focusable": !0,
-        children: (0, nt.jsx)(Tt.e, {
-          allowed: rt,
-          notAllowed: it
+        children: (0, tJ.jsx)(CJ.d, {
+          allowed: pJ,
+          notAllowed: qJ
         })
       })
     }
 
-    function zt(tt) {
+    function IJ(JJ) {
       let {
-        onAnswer: jt
-      } = tt;
-      const [bt, qt] = (0, dt.useState)(!1), [Kt, Wt] = (0, dt.useState)(!1), Dt = (0, dt.useCallback)((() => {
-        Wt(!0)
+        onAnswer: ZJ
+      } = JJ;
+      const [cJ, sJ] = (0, eJ.useState)(!1), [nJ, WJ] = (0, eJ.useState)(!1), PJ = (0, eJ.useCallback)((() => {
+        WJ(!0)
       }), []);
-      return (0, nt.jsx)(ot, {
+      return (0, tJ.jsx)(gJ, {
         close: () => {
-          jt(!1)
+          ZJ(!1)
         },
         disableExitButton: !0,
-        body: (0, nt.jsxs)(Vt.j, {
+        body: (0, tJ.jsxs)(hJ.i, {
           className: "PublishingPolicyPopup",
           title: "worldBuilder:publishingPolicy",
           padStartsOn: "content",
           confirm: {
             text: "worldBuilder:publishAsGame",
-            disabled: !bt,
+            disabled: !cJ,
             onClick: () => {
-              jt(!0)
+              ZJ(!0)
             }
           },
           cancel: {
             text: "general:cancel",
             onClick: () => {
-              jt(!1)
+              ZJ(!1)
             }
           },
-          children: [(0, nt.jsx)(Rt, {
-            onScrolledToEnd: Dt
-          }), (0, nt.jsx)(Ct.d, {
+          children: [(0, tJ.jsx)(jJ, {
+            onScrolledToEnd: PJ
+          }), (0, tJ.jsx)(FJ.c, {
             className: "PublishingPolicyAgree",
-            label: Kt ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
-            disabled: !Kt,
+            label: nJ ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
+            disabled: !nJ,
             onLabelClick: () => {
-              qt(!bt)
+              sJ(!cJ)
             },
-            children: (0, nt.jsx)(Ct.c, {
-              checked: bt,
-              setChecked: qt,
-              disabled: !Kt
+            children: (0, tJ.jsx)(FJ.b, {
+              checked: cJ,
+              setChecked: sJ,
+              disabled: !nJ
             })
           })]
         })
       })
     }
 
-    function lt() {
+    function wJ() {
       const {
-        t: tt
-      } = (0, Qt.J)(), [jt, bt] = (0, dt.useState)(!1);
-      return (0, nt.jsxs)(nt.Fragment, {
-        children: [(0, nt.jsxs)(pt.P, {
+        t: JJ
+      } = (0, xJ.y)(), [ZJ, cJ] = (0, eJ.useState)(!1);
+      return (0, tJ.jsxs)(tJ.Fragment, {
+        children: [(0, tJ.jsxs)(SJ.X, {
           className: "PublishingPolicyLink",
           onClick: () => {
-            bt(!0)
+            cJ(!0)
           },
-          children: [(0, nt.jsx)(Jt.d, {
+          children: [(0, tJ.jsx)(iJ.e, {
             name: "shield-halved"
-          }), " ", tt("worldBuilder:publishingPolicy")]
-        }), jt && (0, nt.jsx)(ot, {
+          }), " ", JJ("worldBuilder:publishingPolicy")]
+        }), ZJ && (0, tJ.jsx)(gJ, {
           close: () => {
-            bt(!1)
+            cJ(!1)
           },
-          body: (0, nt.jsx)(Vt.j, {
+          body: (0, tJ.jsx)(hJ.i, {
             className: "PublishingPolicyPopup",
             title: "worldBuilder:publishingPolicy",
-            children: (0, nt.jsx)(Rt, {})
+            children: (0, tJ.jsx)(jJ, {})
           })
         })]
       })
     }
   },
-  5714: (tt, jt, bt) => {
-    bt.d(jt, {
-      j: () => pj,
-      d: () => Vj,
-      f: () => Jj,
-      m: () => Ij
+  5807: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      i: () => SZ,
+      d: () => hZ,
+      h: () => iZ,
+      k: () => RZ
     });
-    var dt = bt(44),
-      qt = bt(1461),
-      Kt = bt(1545),
-      Wt = bt(1814),
-      Dt = bt(1204),
-      Qt = bt(1427),
-      Ct = bt(1473),
-      Jt = bt(1434),
-      Vt = bt(1246),
-      pt = bt(1116),
-      It = bt.n(pt),
-      Tt = bt(331),
-      nt = bt(5363),
-      ot = bt(5739),
-      rt = bt(1261),
-      it = bt(5723),
-      Rt = bt(4357),
-      zt = bt(5735),
-      lt = bt(1317);
+    var eJ = cJ(45),
+      sJ = cJ(1427),
+      nJ = cJ(1536),
+      WJ = cJ(1803),
+      PJ = cJ(1201),
+      xJ = cJ(1400),
+      FJ = cJ(1440),
+      iJ = cJ(1409),
+      hJ = cJ(1247),
+      SJ = cJ(1116),
+      RJ = cJ.n(SJ),
+      CJ = cJ(365),
+      tJ = cJ(5438),
+      gJ = cJ(5831),
+      pJ = cJ(1266),
+      qJ = cJ(5810),
+      jJ = cJ(4426),
+      IJ = cJ(5823),
+      wJ = cJ(1317);
 
-    function Bt(tt) {
+    function LJ(JJ) {
       let {
-        icon: jt,
-        title: bt,
-        disabled: dt,
-        children: qt
-      } = tt;
-      return (0, lt.jsxs)("div", {
-        className: It()("ManageCard", {
-          ManageCardDisabled: dt
+        icon: ZJ,
+        title: cJ,
+        disabled: eJ,
+        children: sJ
+      } = JJ;
+      return (0, wJ.jsxs)("div", {
+        className: RJ()("ManageCard", {
+          ManageCardDisabled: eJ
         }),
-        children: [(0, lt.jsxs)("div", {
+        children: [(0, wJ.jsxs)("div", {
           className: "ManageCardHead",
-          children: [(0, lt.jsx)("div", {
+          children: [(0, wJ.jsx)("div", {
             className: "ManageCardIcon",
-            children: (0, lt.jsx)(Jt.d, {
-              name: jt
+            children: (0, wJ.jsx)(iJ.e, {
+              name: ZJ
             })
-          }), (0, lt.jsx)("div", {
-            children: (0, lt.jsx)("h2", {
+          }), (0, wJ.jsx)("div", {
+            children: (0, wJ.jsx)("h2", {
               className: "ManageCardTitle",
-              children: bt
+              children: cJ
             })
           })]
-        }), (0, lt.jsxs)("div", {
+        }), (0, wJ.jsxs)("div", {
           className: "ManageCardBody",
-          children: [qt, dt && (0, lt.jsx)("div", {
+          children: [sJ, eJ && (0, wJ.jsx)("div", {
             className: "ManageCardDisabledOverlay"
           })]
         })]
       })
     }
 
-    function Yt(tt) {
+    function AJ(JJ) {
       let {
-        label: jt,
-        caption: bt,
-        children: dt
-      } = tt;
-      return (0, lt.jsxs)("div", {
+        label: ZJ,
+        caption: cJ,
+        children: eJ
+      } = JJ;
+      return (0, wJ.jsxs)("div", {
         className: "ManageStackedField",
-        children: [(0, lt.jsx)("div", {
+        children: [(0, wJ.jsx)("div", {
           className: "ManageStackedFieldLabel",
-          children: jt
-        }), dt, bt && (0, lt.jsx)("div", {
+          children: ZJ
+        }), eJ, cJ && (0, wJ.jsx)("div", {
           className: "ManageStackedFieldCaption",
-          children: bt
+          children: cJ
         })]
       })
     }
 
-    function Nt(tt) {
+    function bJ(JJ) {
       let {
-        label: jt,
-        caption: bt,
-        disabled: dt,
-        children: qt
-      } = tt;
-      return (0, lt.jsxs)("div", {
-        className: It()("ManageField", {
-          ManageFieldDisabled: dt
+        label: ZJ,
+        caption: cJ,
+        disabled: eJ,
+        children: sJ
+      } = JJ;
+      return (0, wJ.jsxs)("div", {
+        className: RJ()("ManageField", {
+          ManageFieldDisabled: eJ
         }),
-        children: [(0, lt.jsxs)("div", {
+        children: [(0, wJ.jsxs)("div", {
           className: "ManageFieldText",
-          children: [(0, lt.jsx)("div", {
+          children: [(0, wJ.jsx)("div", {
             className: "ManageFieldLabel",
-            children: jt
-          }), (0, lt.jsx)("div", {
+            children: ZJ
+          }), (0, wJ.jsx)("div", {
             className: "ManageFieldCaption",
-            children: bt
+            children: cJ
           })]
-        }), (0, lt.jsx)("div", {
+        }), (0, wJ.jsx)("div", {
           className: "ManageFieldControl",
-          children: qt
+          children: sJ
         })]
       })
     }
 
-    function vt(tt) {
-      var jt, bt;
+    function EJ(JJ) {
+      var ZJ, cJ;
       let {
-        schematicData: dt,
-        updateSchematicData: qt,
-        publishFormEnabled: Kt,
-        formEnabled: Wt
-      } = tt;
+        schematicData: eJ,
+        updateSchematicData: sJ,
+        publishFormEnabled: nJ,
+        formEnabled: WJ
+      } = JJ;
       const {
-        t: Qt
-      } = (0, Dt.J)(), Ct = !Kt, Jt = {
+        t: xJ
+      } = (0, PJ.y)(), FJ = !nJ, iJ = {
         tpRequests: {
-          isEnabled: () => !dt.disableTpRequests,
-          TY: tt => qt("disableTpRequests", !tt)
+          isEnabled: () => !eJ.disableTpRequests,
+          Xw: JJ => sJ("disableTpRequests", !JJ)
         },
         spawnProtection: {
-          isEnabled: () => !dt.disableSpawnProtection,
-          TY: tt => qt("disableSpawnProtection", !tt)
+          isEnabled: () => !eJ.disableSpawnProtection,
+          Xw: JJ => sJ("disableSpawnProtection", !JJ)
         },
         spawnReset: {
-          isEnabled: () => !!dt.enableSpawnReset,
-          TY: tt => qt("enableSpawnReset", tt)
+          isEnabled: () => !!eJ.enableSpawnReset,
+          Xw: JJ => sJ("enableSpawnReset", JJ)
         },
         smpMarketplace: {
-          isEnabled: () => !!dt.enableSmpMarketplace,
-          TY: tt => qt("enableSmpMarketplace", tt)
+          isEnabled: () => !!eJ.enableSmpMarketplace,
+          Xw: JJ => sJ("enableSmpMarketplace", JJ)
         },
         survivalGuns: {
-          isEnabled: () => !!dt.enableSurvivalGuns,
-          TY: tt => qt("enableSurvivalGuns", tt)
+          isEnabled: () => !!eJ.enableSurvivalGuns,
+          Xw: JJ => sJ("enableSurvivalGuns", JJ)
         },
         fallDamage: {
-          isEnabled: () => !dt.disableFallDamage,
-          TY: tt => qt("disableFallDamage", !tt)
+          isEnabled: () => !eJ.disableFallDamage,
+          Xw: JJ => sJ("disableFallDamage", !JJ)
         },
         dayNight: {
-          isEnabled: () => !!dt.enableDayNight,
-          TY: tt => qt("enableDayNight", tt)
+          isEnabled: () => !!eJ.enableDayNight,
+          Xw: JJ => sJ("enableDayNight", JJ)
         }
       };
-      return (0, lt.jsxs)(lt.Fragment, {
-        children: [!1 === dt.schematicContainsSpawnBlock && (0, lt.jsx)("div", {
+      return (0, wJ.jsxs)(wJ.Fragment, {
+        children: [!1 === eJ.schematicContainsSpawnBlock && (0, wJ.jsx)("div", {
           className: "ManageWarningBanner",
-          children: Qt("worldBuilder:mustContainSpawnBlock")
-        }), (0, lt.jsxs)("div", {
+          children: xJ("worldBuilder:mustContainSpawnBlock")
+        }), (0, wJ.jsxs)("div", {
           className: "ManageSettingsGrid",
-          children: [(0, lt.jsxs)(Bt, {
+          children: [(0, wJ.jsxs)(LJ, {
             icon: "globe",
-            title: Qt("worldBuilder:worldRulesSection"),
-            disabled: !Wt,
-            children: [(0, lt.jsx)(Nt, {
-              label: Qt("classic:defaultGamemode"),
-              caption: Qt("classic:defaultGamemodeDescription"),
-              disabled: Ct,
-              children: (0, lt.jsx)(Rt.e, {
+            title: xJ("worldBuilder:worldRulesSection"),
+            disabled: !WJ,
+            children: [(0, wJ.jsx)(bJ, {
+              label: xJ("classic:defaultGamemode"),
+              caption: xJ("classic:defaultGamemodeDescription"),
+              disabled: FJ,
+              children: (0, wJ.jsx)(jJ.d, {
                 controlClassName: "ManageDropdown",
-                options: nt.w.map((tt => ({
-                  value: tt,
-                  label: Tt.v[tt]
+                options: tJ.E.map((JJ => ({
+                  value: JJ,
+                  label: CJ.r[JJ]
                 }))),
-                value: dt.defaultGamemode,
-                onChange: tt => qt("defaultGamemode", tt.value)
+                value: eJ.defaultGamemode,
+                onChange: JJ => sJ("defaultGamemode", JJ.value)
               })
-            }), (0, lt.jsx)(Nt, {
-              label: Qt("classic:voidDeathHeight"),
-              caption: Qt("classic:voidDeathHeightDescription"),
-              disabled: Ct,
-              children: (0, lt.jsxs)("div", {
+            }), (0, wJ.jsx)(bJ, {
+              label: xJ("classic:voidDeathHeight"),
+              caption: xJ("classic:voidDeathHeightDescription"),
+              disabled: FJ,
+              children: (0, wJ.jsxs)("div", {
                 className: "ManageNumberField",
-                children: [(0, lt.jsx)("input", {
+                children: [(0, wJ.jsx)("input", {
                   type: "number",
-                  max: rt.D,
-                  value: null !== (jt = dt.voidDeathHeight) && void 0 !== jt ? jt : "",
-                  onChange: tt => {
-                    const jt = parseInt(tt.target.value);
-                    qt("voidDeathHeight", jt)
+                  max: pJ.A,
+                  value: null !== (ZJ = eJ.voidDeathHeight) && void 0 !== ZJ ? ZJ : "",
+                  onChange: JJ => {
+                    const ZJ = parseInt(JJ.target.value);
+                    sJ("voidDeathHeight", ZJ)
                   }
-                }), (0, lt.jsx)("span", {
+                }), (0, wJ.jsx)("span", {
                   className: "ManageFieldUnit",
-                  children: Qt("worldBuilder:blocksUnit")
+                  children: xJ("worldBuilder:blocksUnit")
                 })]
               })
-            }), (0, lt.jsx)(Nt, {
-              label: Qt("classic:worldBorder"),
-              caption: Qt("classic:worldBorderDescription"),
-              disabled: Ct,
-              children: (0, lt.jsxs)("div", {
+            }), (0, wJ.jsx)(bJ, {
+              label: xJ("classic:worldBorder"),
+              caption: xJ("classic:worldBorderDescription"),
+              disabled: FJ,
+              children: (0, wJ.jsxs)("div", {
                 className: "ManageNumberField",
-                children: [(0, lt.jsx)("input", {
+                children: [(0, wJ.jsx)("input", {
                   type: "number",
-                  min: rt.J,
-                  max: rt.E,
-                  placeholder: Qt("worldBuilder:noWorldBorderLimit"),
-                  value: null !== (bt = dt.worldBorder) && void 0 !== bt ? bt : "",
-                  onChange: tt => {
-                    const jt = parseInt(tt.target.value);
-                    qt("worldBorder", isNaN(jt) ? null : jt)
+                  min: pJ.H,
+                  max: pJ.C,
+                  placeholder: xJ("worldBuilder:noWorldBorderLimit"),
+                  value: null !== (cJ = eJ.worldBorder) && void 0 !== cJ ? cJ : "",
+                  onChange: JJ => {
+                    const ZJ = parseInt(JJ.target.value);
+                    sJ("worldBorder", isNaN(ZJ) ? null : ZJ)
                   }
-                }), (0, lt.jsx)("span", {
+                }), (0, wJ.jsx)("span", {
                   className: "ManageFieldUnit",
-                  children: Qt("worldBuilder:blocksUnit")
+                  children: xJ("worldBuilder:blocksUnit")
                 })]
               })
-            }), (0, lt.jsx)(Nt, {
-              label: Qt("classic:disableMobs"),
-              caption: Qt("classic:disableMobsDescription"),
-              disabled: Ct,
-              children: (0, lt.jsx)(it.h, {
-                checked: dt.disableMobs,
-                setChecked: tt => qt("disableMobs", tt),
-                disabled: Ct
+            }), (0, wJ.jsx)(bJ, {
+              label: xJ("classic:disableMobs"),
+              caption: xJ("classic:disableMobsDescription"),
+              disabled: FJ,
+              children: (0, wJ.jsx)(qJ.g, {
+                checked: eJ.disableMobs,
+                setChecked: JJ => sJ("disableMobs", JJ),
+                disabled: FJ
               })
             })]
-          }), (0, lt.jsxs)(Bt, {
+          }), (0, wJ.jsxs)(LJ, {
             icon: "user-group",
-            title: Qt("worldBuilder:playerAndLobbySection"),
-            disabled: !Wt,
-            children: [(0, lt.jsx)(Nt, {
-              label: Qt("classic:disableKeepInventory"),
-              caption: Qt("classic:disableKeepInventoryDescription"),
-              disabled: Ct,
-              children: (0, lt.jsx)(it.h, {
-                checked: dt.disableKeepInventory,
-                setChecked: tt => qt("disableKeepInventory", tt),
-                disabled: Ct
+            title: xJ("worldBuilder:playerAndLobbySection"),
+            disabled: !WJ,
+            children: [(0, wJ.jsx)(bJ, {
+              label: xJ("classic:disableKeepInventory"),
+              caption: xJ("classic:disableKeepInventoryDescription"),
+              disabled: FJ,
+              children: (0, wJ.jsx)(qJ.g, {
+                checked: eJ.disableKeepInventory,
+                setChecked: JJ => sJ("disableKeepInventory", JJ),
+                disabled: FJ
               })
-            }), (0, lt.jsx)(Nt, {
-              label: Qt("classic:persistInventory"),
-              caption: Qt("classic:persistInventoryDescription"),
-              disabled: Ct,
-              children: (0, lt.jsx)(Rt.e, {
+            }), (0, wJ.jsx)(bJ, {
+              label: xJ("classic:persistInventory"),
+              caption: xJ("classic:persistInventoryDescription"),
+              disabled: FJ,
+              children: (0, wJ.jsx)(jJ.d, {
                 controlClassName: "ManageDropdown",
-                options: nt.j.map((tt => ({
-                  value: tt,
-                  label: Tt.k[tt]
+                options: tJ.l.map((JJ => ({
+                  value: JJ,
+                  label: CJ.h[JJ]
                 }))),
-                value: dt.persistInventory,
-                onChange: tt => qt("persistInventory", tt.value)
+                value: eJ.persistInventory,
+                onChange: JJ => sJ("persistInventory", JJ.value)
               })
-            }), (0, lt.jsx)(Nt, {
-              label: Qt("classic:persistWorld"),
-              caption: Qt("classic:persistWorldDescription"),
-              disabled: Ct,
-              children: (0, lt.jsx)(it.h, {
-                checked: dt.persistWorld,
-                setChecked: tt => qt("persistWorld", tt),
-                disabled: Ct
+            }), (0, wJ.jsx)(bJ, {
+              label: xJ("classic:persistWorld"),
+              caption: xJ("classic:persistWorldDescription"),
+              disabled: FJ,
+              children: (0, wJ.jsx)(qJ.g, {
+                checked: eJ.persistWorld,
+                setChecked: JJ => sJ("persistWorld", JJ),
+                disabled: FJ
               })
-            }), ot.c && dt.persistWorld && (0, lt.jsx)(Nt, {
-              label: Qt("classic:fluidFlow"),
-              caption: Qt("classic:fluidFlowDescription"),
-              disabled: Ct,
-              children: (0, lt.jsx)(it.h, {
-                checked: dt.enableFluidFlow,
-                setChecked: tt => qt("enableFluidFlow", tt),
-                disabled: Ct
+            }), gJ.d && eJ.persistWorld && (0, wJ.jsx)(bJ, {
+              label: xJ("classic:fluidFlow"),
+              caption: xJ("classic:fluidFlowDescription"),
+              disabled: FJ,
+              children: (0, wJ.jsx)(qJ.g, {
+                checked: eJ.enableFluidFlow,
+                setChecked: JJ => sJ("enableFluidFlow", JJ),
+                disabled: FJ
               })
-            }), (0, lt.jsx)(Nt, {
-              label: Qt("classic:disableLobbySpawn"),
-              caption: Qt("classic:disableLobbySpawnDescription"),
-              disabled: Ct,
-              children: (0, lt.jsx)(it.h, {
-                checked: dt.disableLobbySpawn,
-                setChecked: tt => qt("disableLobbySpawn", tt),
-                disabled: Ct
+            }), (0, wJ.jsx)(bJ, {
+              label: xJ("classic:disableLobbySpawn"),
+              caption: xJ("classic:disableLobbySpawnDescription"),
+              disabled: FJ,
+              children: (0, wJ.jsx)(qJ.g, {
+                checked: eJ.disableLobbySpawn,
+                setChecked: JJ => sJ("disableLobbySpawn", JJ),
+                disabled: FJ
               })
-            }), (0, lt.jsx)(Nt, {
-              label: Qt("classic:hideLobbyCode"),
-              caption: Qt("classic:hideLobbyCodeDescription"),
-              disabled: Ct,
-              children: (0, lt.jsx)(it.h, {
-                checked: dt.hideLobbyCode,
-                setChecked: tt => qt("hideLobbyCode", tt),
-                disabled: Ct
+            }), (0, wJ.jsx)(bJ, {
+              label: xJ("classic:hideLobbyCode"),
+              caption: xJ("classic:hideLobbyCodeDescription"),
+              disabled: FJ,
+              children: (0, wJ.jsx)(qJ.g, {
+                checked: eJ.hideLobbyCode,
+                setChecked: JJ => sJ("hideLobbyCode", JJ),
+                disabled: FJ
               })
             })]
           })]
-        }), (0, lt.jsx)(Bt, {
+        }), (0, wJ.jsx)(LJ, {
           icon: "layer-group",
-          title: Qt("worldBuilder:pluginsSection"),
-          disabled: !Wt,
-          children: (0, lt.jsx)(zt.b, {
-            callbacks: Jt,
-            disabled: Ct,
+          title: xJ("worldBuilder:pluginsSection"),
+          disabled: !WJ,
+          children: (0, wJ.jsx)(IJ.d, {
+            callbacks: iJ,
+            disabled: FJ,
             advancedMode: !0,
             hideWrapper: !0
           })
         })]
       })
     }
-    var Ot = bt(5866),
-      St = bt(1670),
-      Mt = bt(1590),
-      Ht = bt(4748),
-      ct = bt(1136),
-      st = bt(5697),
-      mt = bt(5888),
-      et = bt(1548),
-      Ut = bt(5880),
-      Gt = bt(5874);
-    const xt = 50,
-      ht = .3;
-    async function Zt(tt) {
-      const jt = await
-      function(tt) {
-        return new Promise(((jt, bt) => {
-          const dt = new FileReader;
-          dt.onload = () => jt(dt.result), dt.onerror = bt, dt.readAsDataURL(tt)
+    var HJ = cJ(5947),
+      aJ = cJ(1679),
+      vJ = cJ(1591),
+      zJ = cJ(4824),
+      QJ = cJ(1138),
+      VJ = cJ(5787),
+      GJ = cJ(5965),
+      kJ = cJ(1545),
+      dJ = cJ(5957),
+      MJ = cJ(5954);
+    const YJ = 50,
+      uJ = .3;
+    async function OJ(JJ) {
+      const ZJ = await
+      function(JJ) {
+        return new Promise(((ZJ, cJ) => {
+          const eJ = new FileReader;
+          eJ.onload = () => ZJ(eJ.result), eJ.onerror = cJ, eJ.readAsDataURL(JJ)
         }))
-      }(tt), bt = await
-      function(tt) {
-        return new Promise(((jt, bt) => {
-          const dt = new Image;
-          dt.onload = () => jt(dt), dt.onerror = () => bt(new Error("Failed to load image")), dt.src = tt
+      }(JJ), cJ = await
+      function(JJ) {
+        return new Promise(((ZJ, cJ) => {
+          const eJ = new Image;
+          eJ.onload = () => ZJ(eJ), eJ.onerror = () => cJ(new Error("Failed to load image")), eJ.src = JJ
         }))
-      }(jt);
-      if (bt.naturalHeight > bt.naturalWidth) throw new Pt;
-      const dt = 1024 * xt,
+      }(ZJ);
+      if (cJ.naturalHeight > cJ.naturalWidth) throw new KJ;
+      const eJ = 1024 * YJ,
         {
-          dataUrl: qt,
-          finalQuality: Kt
-        } = function(tt, jt) {
-          const bt = document.createElement("canvas");
-          bt.width = tt.naturalWidth, bt.height = tt.naturalHeight, bt.getContext("2d").drawImage(tt, 0, 0);
-          let dt = .92,
-            qt = bt.toDataURL("image/jpeg", dt);
-          for (; .75 * qt.length > jt && dt > .05;) dt -= .05, qt = bt.toDataURL("image/jpeg", dt);
+          dataUrl: sJ,
+          finalQuality: nJ
+        } = function(JJ, ZJ) {
+          const cJ = document.createElement("canvas");
+          cJ.width = JJ.naturalWidth, cJ.height = JJ.naturalHeight, cJ.getContext("2d").drawImage(JJ, 0, 0);
+          let eJ = .92,
+            sJ = cJ.toDataURL("image/jpeg", eJ);
+          for (; .75 * sJ.length > ZJ && eJ > .05;) eJ -= .05, sJ = cJ.toDataURL("image/jpeg", eJ);
           return {
-            dataUrl: qt,
-            finalQuality: dt
+            dataUrl: sJ,
+            finalQuality: eJ
           }
-        }(bt, dt);
-      if (Math.ceil(.75 * qt.length) > dt) throw new ut;
+        }(cJ, eJ);
+      if (Math.ceil(.75 * sJ.length) > eJ) throw new lJ;
       return {
-        base64Jpg: qt,
-        heavilyCompressed: Kt < ht
+        base64Jpg: sJ,
+        heavilyCompressed: nJ < uJ
       }
     }
-    class Pt extends Error {}
-    class ut extends Error {}
+    class KJ extends Error {}
+    class lJ extends Error {}
 
-    function gt(tt) {
-      var jt;
+    function NJ(JJ) {
+      var ZJ;
       let {
-        schematicId: bt,
-        hasReadUploadPolicy: qt,
-        onPolicyValidationError: Qt,
-        onThumbnailReady: Ct
-      } = tt;
+        schematicId: cJ,
+        hasReadUploadPolicy: sJ,
+        onPolicyValidationError: xJ,
+        onThumbnailReady: FJ
+      } = JJ;
       const {
-        t: pt
-      } = (0, Dt.J)(), [Tt, nt] = (0, dt.useState)(null), [ot, rt] = (0, dt.useState)(""), [it, Rt] = (0, dt.useState)(""), [zt, Bt] = (0, dt.useState)(!0), [Yt, Nt] = (0, dt.useState)(!1), vt = (0, dt.useRef)(!1), [Ot, St] = (0, dt.useState)(null), [Mt, Ht] = (0, dt.useState)(!1), [ct, st] = (0, dt.useState)(!1), et = (0, dt.useRef)(0), {
-        getRootProps: Ut,
-        getInputProps: Gt,
-        isDragActive: xt
-      } = (0, mt.b)({
+        t: SJ
+      } = (0, PJ.y)(), [CJ, tJ] = (0, eJ.useState)(null), [gJ, pJ] = (0, eJ.useState)(""), [qJ, jJ] = (0, eJ.useState)(""), [IJ, LJ] = (0, eJ.useState)(!0), [AJ, bJ] = (0, eJ.useState)(!1), EJ = (0, eJ.useRef)(!1), [HJ, aJ] = (0, eJ.useState)(null), [vJ, zJ] = (0, eJ.useState)(!1), [QJ, VJ] = (0, eJ.useState)(!1), kJ = (0, eJ.useRef)(0), {
+        getRootProps: dJ,
+        getInputProps: MJ,
+        isDragActive: YJ
+      } = (0, GJ.e)({
         accept: {
           "image/*": [".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"]
         },
         multiple: !1,
-        onDrop: async tt => {
-          if (0 === tt.length) return;
-          const jt = tt[0],
-            bt = ++et.current;
-          St(null), Ht(!1), nt(null), rt(jt.name);
+        onDrop: async JJ => {
+          if (0 === JJ.length) return;
+          const ZJ = JJ[0],
+            cJ = ++kJ.current;
+          aJ(null), zJ(!1), tJ(null), pJ(ZJ.name);
           try {
-            const tt = await Zt(jt);
-            if (bt !== et.current) return;
-            nt(tt), Ht(tt.heavilyCompressed)
-          } catch (dt) {
-            if (bt !== et.current) return;
-            St(pt(dt instanceof Pt ? "thumbnail:portraitImagesNotAllowed" : dt instanceof ut ? "thumbnail:couldNotCompressImage" : "thumbnail:failedToUploadImage"))
+            const JJ = await OJ(ZJ);
+            if (cJ !== kJ.current) return;
+            tJ(JJ), zJ(JJ.heavilyCompressed)
+          } catch (eJ) {
+            if (cJ !== kJ.current) return;
+            aJ(SJ(eJ instanceof KJ ? "thumbnail:portraitImagesNotAllowed" : eJ instanceof lJ ? "thumbnail:couldNotCompressImage" : "thumbnail:failedToUploadImage"))
           }
         },
         useFsAccessApi: !1
-      }), ht = ot.length <= 30 ? ot : `${ot.slice(0,27)}...`, gt = null !== (jt = null === Tt || void 0 === Tt ? void 0 : Tt.base64Jpg) && void 0 !== jt ? jt : null, Xt = it.trim(), Et = Xt.length >= Vt.k && Xt.length <= Vt.i, Ft = ct && !Tt && !Ot, yt = ct && !Et;
-      return (0, lt.jsxs)("div", {
+      }), uJ = gJ.length <= 30 ? gJ : `${gJ.slice(0,27)}...`, NJ = null !== (ZJ = null === CJ || void 0 === CJ ? void 0 : CJ.base64Jpg) && void 0 !== ZJ ? ZJ : null, yJ = qJ.trim(), DJ = yJ.length >= hJ.j && yJ.length <= hJ.h, BJ = QJ && !CJ && !HJ, rJ = QJ && !DJ;
+      return (0, wJ.jsxs)("div", {
         className: "ThumbnailUploadContainer",
-        children: [(0, lt.jsxs)("div", {
-          ...Ut({
-            className: It()("ThumbnailUploadDropzone", {
-              ActiveDrag: xt,
-              ValidationError: Ft
+        children: [(0, wJ.jsxs)("div", {
+          ...dJ({
+            className: RJ()("ThumbnailUploadDropzone", {
+              ActiveDrag: YJ,
+              ValidationError: BJ
             })
           }),
-          children: [(0, lt.jsx)("input", {
-            ...Gt()
-          }), !xt && gt ? (0, lt.jsxs)(lt.Fragment, {
-            children: [(0, lt.jsxs)("div", {
+          children: [(0, wJ.jsx)("input", {
+            ...MJ()
+          }), !YJ && NJ ? (0, wJ.jsxs)(wJ.Fragment, {
+            children: [(0, wJ.jsxs)("div", {
               className: "ThumbnailAspectPreviews",
-              children: [(0, lt.jsxs)("div", {
+              children: [(0, wJ.jsxs)("div", {
                 className: "ThumbnailAspectPreview",
-                children: [(0, lt.jsx)("div", {
+                children: [(0, wJ.jsx)("div", {
                   className: "ThumbnailAspectLabel",
                   children: "1:1"
-                }), (0, lt.jsx)("div", {
+                }), (0, wJ.jsx)("div", {
                   className: "ThumbnailAspectFrame Square",
-                  children: (0, lt.jsx)("img", {
-                    src: gt,
+                  children: (0, wJ.jsx)("img", {
+                    src: NJ,
                     alt: "1:1 preview"
                   })
                 })]
-              }), (0, lt.jsxs)("div", {
+              }), (0, wJ.jsxs)("div", {
                 className: "ThumbnailAspectPreview",
-                children: [(0, lt.jsx)("div", {
+                children: [(0, wJ.jsx)("div", {
                   className: "ThumbnailAspectLabel",
                   children: "16:9"
-                }), (0, lt.jsx)("div", {
+                }), (0, wJ.jsx)("div", {
                   className: "ThumbnailAspectFrame Wide",
-                  children: (0, lt.jsx)("img", {
-                    src: gt,
+                  children: (0, wJ.jsx)("img", {
+                    src: NJ,
                     alt: "16:9 preview"
                   })
                 })]
               })]
-            }), (0, lt.jsxs)("div", {
-              children: [(0, lt.jsx)("div", {
+            }), (0, wJ.jsxs)("div", {
+              children: [(0, wJ.jsx)("div", {
                 className: "ThumbnailUploadInstructions Active",
-                children: ht
-              }), (0, lt.jsx)("div", {
+                children: uJ
+              }), (0, wJ.jsx)("div", {
                 className: "ThumbnailUploadInstructions Preview",
-                children: pt("thumbnail:preview")
+                children: SJ("thumbnail:preview")
               })]
             })]
-          }) : (0, lt.jsxs)(lt.Fragment, {
-            children: [(0, lt.jsx)("div", {
+          }) : (0, wJ.jsxs)(wJ.Fragment, {
+            children: [(0, wJ.jsx)("div", {
               className: "ThumbnailUploadIcon",
-              children: (0, lt.jsx)(Jt.d, {
+              children: (0, wJ.jsx)(iJ.e, {
                 name: "image"
               })
-            }), (0, lt.jsx)("div", {
+            }), (0, wJ.jsx)("div", {
               className: "ThumbnailUploadInstructions",
-              children: pt("thumbnail:dragImageHere")
+              children: SJ("thumbnail:dragImageHere")
             })]
           })]
-        }), Ft && (0, lt.jsx)("div", {
+        }), BJ && (0, wJ.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: pt("thumbnail:imageRequired")
-        }), (0, lt.jsx)(Wt.c, {
-          className: It()("ThumbnailUploadNameInput", {
-            ValidationError: yt
+          children: SJ("thumbnail:imageRequired")
+        }), (0, wJ.jsx)(WJ.d, {
+          className: RJ()("ThumbnailUploadNameInput", {
+            ValidationError: rJ
           }),
-          placeholderText: pt("thumbnail:thumbnailName"),
-          defaultValue: it,
-          onValueChange: tt => {
-            Rt(tt)
+          placeholderText: SJ("thumbnail:thumbnailName"),
+          defaultValue: qJ,
+          onValueChange: JJ => {
+            jJ(JJ)
           },
-          maxLength: Vt.i
-        }), yt && (0, lt.jsx)("div", {
+          maxLength: hJ.h
+        }), rJ && (0, wJ.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: pt("thumbnail:nameRequired", {
-            min: Vt.k,
-            max: Vt.i
+          children: SJ("thumbnail:nameRequired", {
+            min: hJ.j,
+            max: hJ.h
           })
-        }), (0, lt.jsxs)("label", {
+        }), (0, wJ.jsxs)("label", {
           className: "ThumbnailUploadCheckbox",
-          children: [(0, lt.jsx)("input", {
+          children: [(0, wJ.jsx)("input", {
             type: "checkbox",
-            checked: zt,
-            onChange: tt => {
-              Bt(tt.target.checked)
+            checked: IJ,
+            onChange: JJ => {
+              LJ(JJ.target.checked)
             }
-          }), pt("thumbnail:setAsThumbnailOnceApproved")]
-        }), Mt && (0, lt.jsx)("div", {
+          }), SJ("thumbnail:setAsThumbnailOnceApproved")]
+        }), vJ && (0, wJ.jsx)("div", {
           className: "ThumbnailUploadWarning",
-          children: pt("thumbnail:heavyCompressionWarning")
-        }), Ot && (0, lt.jsx)("div", {
+          children: SJ("thumbnail:heavyCompressionWarning")
+        }), HJ && (0, wJ.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: Ot
-        }), (0, lt.jsx)(Kt.q, {
-          disabled: Yt,
+          children: HJ
+        }), (0, wJ.jsx)(nJ.o, {
+          disabled: AJ,
           className: "ThumbnailUploadButton",
           onClick: async () => {
-            if (st(!0), !vt.current && Tt && Et && qt) {
-              vt.current = !0, Nt(!0), St(null);
+            if (VJ(!0), !EJ.current && CJ && DJ && sJ) {
+              EJ.current = !0, bJ(!0), aJ(null);
               try {
-                await Ct(Tt.base64Jpg, Xt, zt ? bt : null)
-              } catch (tt) {
-                St(tt.errorMessageForUser ? pt(tt.errorMessageForUser, tt.errorMessageTranslationParams) : pt("thumbnail:failedToUploadImage"))
+                await FJ(CJ.base64Jpg, yJ, IJ ? cJ : null)
+              } catch (JJ) {
+                aJ(JJ.errorMessageForUser ? SJ(JJ.errorMessageForUser, JJ.errorMessageTranslationParams) : SJ("thumbnail:failedToUploadImage"))
               } finally {
-                vt.current = !1, Nt(!1)
+                EJ.current = !1, bJ(!1)
               }
-            } else qt || Qt()
+            } else sJ || xJ()
           },
-          children: pt(Yt ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
+          children: SJ(AJ ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
         })]
       })
     }
-    const Xt = 2e3;
+    const yJ = 2e3;
 
-    function Et(tt) {
+    function DJ(JJ) {
       let {
-        schematicId: jt,
-        ownedThumbnailCount: bt,
-        onClose: qt,
-        onThumbnailReady: Kt
-      } = tt;
+        schematicId: ZJ,
+        ownedThumbnailCount: cJ,
+        onClose: sJ,
+        onThumbnailReady: nJ
+      } = JJ;
       const {
-        t: Wt
-      } = (0, Dt.J)(), {
-        userContext: Ct
-      } = (0, ct.d)(), [pt, Tt] = (0, dt.useState)(!1), [nt, ot] = (0, dt.useState)(!1), [rt, it] = (0, dt.useState)(!1), Rt = (0, dt.useRef)(), {
-        loading: zt,
-        eligibility: Bt
-      } = (0, Ut.d)(), Yt = (0, Ut.f)();
-      (0, dt.useEffect)((() => () => {
-        clearTimeout(Rt.current)
+        t: WJ
+      } = (0, PJ.y)(), {
+        userContext: FJ
+      } = (0, QJ.b)(), [SJ, CJ] = (0, eJ.useState)(!1), [tJ, gJ] = (0, eJ.useState)(!1), [pJ, qJ] = (0, eJ.useState)(!1), jJ = (0, eJ.useRef)(), {
+        loading: IJ,
+        eligibility: LJ
+      } = (0, dJ.e)(), AJ = (0, dJ.i)();
+      (0, eJ.useEffect)((() => () => {
+        clearTimeout(jJ.current)
       }), []);
-      const Nt = [];
-      Ct.isLoggedIn() || Nt.push(Wt("thumbnail:mustBeLoggedInToUpload")), bt >= Vt.Q && Nt.push(Wt("thumbnail:thumbnailLimitReachedPleaseDelete", {
-        max: Vt.Q
+      const bJ = [];
+      FJ.isLoggedIn() || bJ.push(WJ("thumbnail:mustBeLoggedInToUpload")), cJ >= hJ.P && bJ.push(WJ("thumbnail:thumbnailLimitReachedPleaseDelete", {
+        max: hJ.P
       }));
-      const vt = null === Bt || void 0 === Bt ? void 0 : Bt.thumbnailUploadWait;
-      if (vt && Nt.push(Yt("accountAge" === vt.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", vt.until)), !pt && Nt.length > 0) return (0, lt.jsxs)("div", {
+      const EJ = null === LJ || void 0 === LJ ? void 0 : LJ.thumbnailUploadWait;
+      if (EJ && bJ.push(AJ("accountAge" === EJ.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", EJ.until)), !SJ && bJ.length > 0) return (0, wJ.jsxs)("div", {
         className: "ThumbnailUploaderInner",
-        children: [(0, lt.jsx)("h1", {
+        children: [(0, wJ.jsx)("h1", {
           className: "SchematicPopupTitle",
-          children: Wt("thumbnail:cannotUploadThumbnail")
-        }), Nt.map((tt => (0, lt.jsxs)("div", {
+          children: WJ("thumbnail:cannotUploadThumbnail")
+        }), bJ.map((JJ => (0, wJ.jsxs)("div", {
           className: "CannotUploadThumbnailItem",
-          children: [(0, lt.jsx)(Jt.d, {
+          children: [(0, wJ.jsx)(iJ.e, {
             name: "triangle-exclamation"
-          }), (0, lt.jsx)("span", {
-            children: tt
+          }), (0, wJ.jsx)("span", {
+            children: JJ
           })]
-        }, tt)))]
+        }, JJ)))]
       });
-      if (zt) return (0, lt.jsx)("div", {
+      if (IJ) return (0, wJ.jsx)("div", {
         className: "ThumbnailUploaderInner",
-        children: (0, lt.jsx)(Qt.b, {})
+        children: (0, wJ.jsx)(xJ.d, {})
       });
-      return (0, lt.jsxs)("div", {
-        className: It()("ThumbnailUploaderInner", {
-          ThumbnailUploaderSuccess: pt
+      return (0, wJ.jsxs)("div", {
+        className: RJ()("ThumbnailUploaderInner", {
+          ThumbnailUploaderSuccess: SJ
         }),
-        children: [pt && (0, lt.jsxs)("div", {
+        children: [SJ && (0, wJ.jsxs)("div", {
           className: "ThumbnailUploadSuccessOverlay",
-          children: [(0, lt.jsxs)("div", {
+          children: [(0, wJ.jsxs)("div", {
             className: "ThumbnailUploadSuccessIcon FullyFancyText AnimFadeInScaleUp",
-            children: [(0, lt.jsx)(Jt.d, {
+            children: [(0, wJ.jsx)(iJ.e, {
               name: "check"
-            }), (0, lt.jsx)(et.c, {})]
-          }), (0, lt.jsx)("div", {
+            }), (0, wJ.jsx)(kJ.e, {})]
+          }), (0, wJ.jsx)("div", {
             className: "ThumbnailUploadSuccessText AnimFadeInScaleUp",
-            children: Wt("thumbnail:thumbnailUploaded")
+            children: WJ("thumbnail:thumbnailUploaded")
           })]
-        }), (0, lt.jsx)("h1", {
+        }), (0, wJ.jsx)("h1", {
           className: "SchematicPopupTitle",
-          children: Wt("thumbnail:uploadThumbnail")
-        }), (0, lt.jsxs)("div", {
+          children: WJ("thumbnail:uploadThumbnail")
+        }), (0, wJ.jsxs)("div", {
           className: "ThumbnailUploaderBody",
-          children: [(0, lt.jsxs)("div", {
+          children: [(0, wJ.jsxs)("div", {
             className: "ThumbnailUploaderLeft",
-            children: [(0, lt.jsx)("h3", {
+            children: [(0, wJ.jsx)("h3", {
               className: "SchematicPopupSubtitle",
-              children: Wt("thumbnail:chooseImage", {
-                maxSizeKb: xt
+              children: WJ("thumbnail:chooseImage", {
+                maxSizeKb: YJ
               })
-            }), (0, lt.jsx)(gt, {
-              schematicId: jt,
-              hasReadUploadPolicy: nt,
+            }), (0, wJ.jsx)(NJ, {
+              schematicId: ZJ,
+              hasReadUploadPolicy: tJ,
               onPolicyValidationError: () => {
-                it(!0)
+                qJ(!0)
               },
-              onThumbnailReady: async (tt, jt, bt) => {
-                await Kt(tt, jt, bt), Tt(!0), Rt.current = setTimeout(qt, Xt)
+              onThumbnailReady: async (JJ, ZJ, cJ) => {
+                await nJ(JJ, ZJ, cJ), CJ(!0), jJ.current = setTimeout(sJ, yJ)
               }
             })]
-          }), (0, lt.jsxs)("div", {
+          }), (0, wJ.jsxs)("div", {
             className: "ThumbnailUploadPolicy",
-            children: [(0, lt.jsx)("h3", {
+            children: [(0, wJ.jsx)("h3", {
               className: "ThumbnailUploadPolicyTitle",
-              children: Wt("thumbnail:uploadPolicy")
-            }), (0, lt.jsx)(Gt.e, {
+              children: WJ("thumbnail:uploadPolicy")
+            }), (0, wJ.jsx)(MJ.d, {
               allowed: ["thumbnail:policyFollowGuidelines", "thumbnail:policyInGameAssets", "thumbnail:policyLimitText"],
               notAllowed: ["thumbnail:policyCopyrightContent", "thumbnail:policyOutOfGameAssets", "thumbnail:policyBloxdTags", "thumbnail:policyMustReflectGame"]
-            }), (0, lt.jsxs)("label", {
-              className: It()("ThumbnailUploadCheckbox Policy", {
-                ValidationError: rt && !nt
+            }), (0, wJ.jsxs)("label", {
+              className: RJ()("ThumbnailUploadCheckbox Policy", {
+                ValidationError: pJ && !tJ
               }),
-              children: [(0, lt.jsx)("input", {
+              children: [(0, wJ.jsx)("input", {
                 type: "checkbox",
-                checked: nt,
-                onChange: tt => {
-                  ot(tt.target.checked)
+                checked: tJ,
+                onChange: JJ => {
+                  gJ(JJ.target.checked)
                 }
-              }), Wt("thumbnail:agreeToUploadPolicy")]
-            }), rt && !nt && (0, lt.jsx)("div", {
+              }), WJ("thumbnail:agreeToUploadPolicy")]
+            }), pJ && !tJ && (0, wJ.jsx)("div", {
               className: "ThumbnailPolicyError",
-              children: Wt("thumbnail:policyRequired")
+              children: WJ("thumbnail:policyRequired")
             })]
           })]
         })]
       })
     }
 
-    function Ft(tt) {
+    function BJ(JJ) {
       let {
-        imageUrl: jt,
-        thumbnailName: bt,
-        onClose: dt
-      } = tt;
+        imageUrl: ZJ,
+        thumbnailName: cJ,
+        onClose: eJ
+      } = JJ;
       const {
-        t: qt
-      } = (0, Dt.J)();
-      return (0, lt.jsxs)("div", {
+        t: sJ
+      } = (0, PJ.y)();
+      return (0, wJ.jsxs)("div", {
         className: "ThumbnailDeleteConfirm",
-        children: [(0, lt.jsx)("div", {
+        children: [(0, wJ.jsx)("div", {
           className: "ThumbnailDeleteConfirmTitle",
-          children: qt("thumbnail:deleteThumbnail")
-        }), (0, lt.jsxs)("div", {
+          children: sJ("thumbnail:deleteThumbnail")
+        }), (0, wJ.jsxs)("div", {
           className: "ThumbnailDeleteConfirmImageContainer",
-          children: [null !== jt && (0, lt.jsx)("img", {
+          children: [null !== ZJ && (0, wJ.jsx)("img", {
             className: "ThumbnailDeleteConfirmImage",
-            src: jt,
-            alt: bt
-          }), (0, lt.jsx)("div", {
+            src: ZJ,
+            alt: cJ
+          }), (0, wJ.jsx)("div", {
             className: "ThumbnailGridItemLabel",
-            children: bt
+            children: cJ
           })]
-        }), (0, lt.jsx)("div", {
+        }), (0, wJ.jsx)("div", {
           className: "ThumbnailDeleteConfirmSubtitle",
-          children: qt("thumbnail:deleteThumbnailConfirmation")
-        }), (0, lt.jsxs)("div", {
+          children: sJ("thumbnail:deleteThumbnailConfirmation")
+        }), (0, wJ.jsxs)("div", {
           className: "ThumbnailDeleteConfirmButtons",
-          children: [(0, lt.jsxs)(Kt.H, {
+          children: [(0, wJ.jsxs)(nJ.Q, {
             className: "ThumbnailDeleteConfirmButton",
-            onClick: () => dt(!0),
-            children: [(0, lt.jsx)(Jt.d, {
+            onClick: () => eJ(!0),
+            children: [(0, wJ.jsx)(iJ.e, {
               name: "trash-can"
-            }), " ", qt("general:delete")]
-          }), (0, lt.jsx)(Kt.j, {
+            }), " ", sJ("general:delete")]
+          }), (0, wJ.jsx)(nJ.i, {
             className: "ThumbnailDeleteConfirmButton",
-            onClick: () => dt(!1),
-            children: qt("general:cancel")
+            onClick: () => eJ(!1),
+            children: sJ("general:cancel")
           })]
         })]
       })
     }
-    var yt = bt(193);
-    const Lt = ["thumbnail:policyFollowGuidelines"],
-      kt = {
+    var rJ = cJ(202);
+    const mJ = ["thumbnail:policyFollowGuidelines"],
+      fJ = {
         "custom-game-bad-thumbnail": {
           policyRows: ["thumbnail:rejectionBreaksUploadPolicy"],
           example: null,
@@ -1037,797 +1037,797 @@ export const modules = {
           fix: "thumbnail:rejectionUnauthorisedBrandingFix"
         },
         "thumbnail-sexual-content": {
-          policyRows: Lt,
+          policyRows: mJ,
           example: "thumbnail:rejectionSexualExample",
           fix: "thumbnail:rejectionSexualFix"
         },
         "thumbnail-substances-content": {
-          policyRows: Lt,
+          policyRows: mJ,
           example: "thumbnail:rejectionSubstancesExample",
           fix: "thumbnail:rejectionSubstancesFix"
         },
         "thumbnail-violent-gore-content": {
-          policyRows: Lt,
+          policyRows: mJ,
           example: "thumbnail:rejectionViolenceExample",
           fix: "thumbnail:rejectionViolenceFix"
         }
       };
 
-    function ft(tt) {
+    function XJ(JJ) {
       let {
-        rejectedThumbnails: jt,
-        isAcknowledging: bt,
-        onAcknowledge: dt
-      } = tt;
+        rejectedThumbnails: ZJ,
+        isAcknowledging: cJ,
+        onAcknowledge: eJ
+      } = JJ;
       const {
-        t: qt
-      } = (0, Dt.J)();
-      return (0, lt.jsxs)("div", {
+        t: sJ
+      } = (0, PJ.y)();
+      return (0, wJ.jsxs)("div", {
         className: "ManageWarningBanner ThumbnailRejectionNotice",
-        children: [(0, lt.jsx)("div", {
+        children: [(0, wJ.jsx)("div", {
           className: "ThumbnailRejectionNoticeTitle",
-          children: qt("thumbnail:rejectedByModerators")
-        }), jt.map((tt => (0, lt.jsx)(wt, {
-          rejected: tt
-        }, tt.thumbnail.id))), (0, lt.jsx)(Kt.q, {
+          children: sJ("thumbnail:rejectedByModerators")
+        }), ZJ.map((JJ => (0, wJ.jsx)(UJ, {
+          rejected: JJ
+        }, JJ.thumbnail.id))), (0, wJ.jsx)(nJ.o, {
           className: "ThumbnailRejectionNoticeButton",
-          onClick: dt,
-          disabled: bt,
-          children: bt ? (0, lt.jsx)(Qt.b, {}) : qt("thumbnail:gotIt")
+          onClick: eJ,
+          disabled: cJ,
+          children: cJ ? (0, wJ.jsx)(xJ.d, {}) : sJ("thumbnail:gotIt")
         })]
       })
     }
 
-    function wt(tt) {
-      var jt;
+    function UJ(JJ) {
+      var ZJ;
       let {
         rejected: {
-          thumbnail: bt,
-          rejection: dt
+          thumbnail: cJ,
+          rejection: eJ
         }
-      } = tt;
+      } = JJ;
       const {
-        t: qt
-      } = (0, Dt.J)(), Kt = null !== (jt = (0, yt.d)(kt, dt.policyId)) && void 0 !== jt ? jt : kt["custom-game-bad-thumbnail"], Wt = new Date(dt.at).toLocaleDateString();
-      return (0, lt.jsxs)("div", {
+        t: sJ
+      } = (0, PJ.y)(), nJ = null !== (ZJ = (0, rJ.b)(fJ, eJ.policyId)) && void 0 !== ZJ ? ZJ : fJ["custom-game-bad-thumbnail"], WJ = new Date(eJ.at).toLocaleDateString();
+      return (0, wJ.jsxs)("div", {
         className: "RejectedThumbnail",
-        children: [(0, lt.jsxs)("div", {
+        children: [(0, wJ.jsxs)("div", {
           className: "RejectedThumbnailImage",
-          children: [null !== bt.preview && (0, lt.jsx)("img", {
-            src: bt.preview,
-            alt: bt.name
-          }), null === bt.preview && (0, lt.jsx)(Jt.d, {
+          children: [null !== cJ.preview && (0, wJ.jsx)("img", {
+            src: cJ.preview,
+            alt: cJ.name
+          }), null === cJ.preview && (0, wJ.jsx)(iJ.e, {
             name: "image-slash"
           })]
-        }), (0, lt.jsxs)("div", {
+        }), (0, wJ.jsxs)("div", {
           className: "RejectedThumbnailDetails",
-          children: [(0, lt.jsx)("div", {
+          children: [(0, wJ.jsx)("div", {
             className: "RejectedThumbnailName",
-            children: bt.name
-          }), (0, lt.jsx)("div", {
-            children: null !== dt.gameName ? qt("thumbnail:rejectedGameAndDate", {
-              game: dt.gameName,
-              date: Wt
-            }) : Wt
-          }), null !== dt.reason && (0, lt.jsx)("div", {
-            children: qt("creatorModeration:moderatorNote", {
-              reason: dt.reason
+            children: cJ.name
+          }), (0, wJ.jsx)("div", {
+            children: null !== eJ.gameName ? sJ("thumbnail:rejectedGameAndDate", {
+              game: eJ.gameName,
+              date: WJ
+            }) : WJ
+          }), null !== eJ.reason && (0, wJ.jsx)("div", {
+            children: sJ("creatorModeration:moderatorNote", {
+              reason: eJ.reason
             })
-          }), Kt.policyRows.length > 0 && (0, lt.jsx)("ul", {
+          }), nJ.policyRows.length > 0 && (0, wJ.jsx)("ul", {
             className: "RejectedThumbnailPolicyRows",
-            children: Kt.policyRows.map((tt => (0, lt.jsxs)("li", {
-              children: [(0, lt.jsx)(Jt.d, {
+            children: nJ.policyRows.map((JJ => (0, wJ.jsxs)("li", {
+              children: [(0, wJ.jsx)(iJ.e, {
                 name: "x"
-              }), (0, lt.jsx)("span", {
-                children: qt(tt)
+              }), (0, wJ.jsx)("span", {
+                children: sJ(JJ)
               })]
-            }, tt)))
-          }), (0, lt.jsxs)("div", {
-            children: [null !== Kt.example && null === dt.reason && `${qt(Kt.example)} `, qt(Kt.fix)]
+            }, JJ)))
+          }), (0, wJ.jsxs)("div", {
+            children: [null !== nJ.example && null === eJ.reason && `${sJ(nJ.example)} `, sJ(nJ.fix)]
           })]
         })]
       })
     }
-    var At = bt(1215);
+    var TJ = cJ(1215);
 
-    function tj(tt) {
-      return null !== tt.preview ? tt.preview : tt.approved ? `${At.clientSideServerUrls.s3Url}/${(0,St.f)(tt.id)}` : null
+    function oJ(JJ) {
+      return null !== JJ.preview ? JJ.preview : JJ.approved ? `${TJ.clientSideServerUrls.s3Url}/${(0,aJ.h)(JJ.id)}` : null
     }
 
-    function jj(tt) {
-      return null !== tt.pendingKey ? {
-        pendingKey: tt.pendingKey
+    function JZ(JJ) {
+      return null !== JJ.pendingKey ? {
+        pendingKey: JJ.pendingKey
       } : {
-        thumbnailId: tt.id
+        thumbnailId: JJ.id
       }
     }
 
-    function bj(tt) {
-      var jt, bt;
+    function ZZ(JJ) {
+      var ZJ, cJ;
       let {
-        schematicData: Wt,
-        updateSchematicData: Ct,
-        publishFormEnabled: Vt,
-        onClose: pt
-      } = tt;
+        schematicData: WJ,
+        updateSchematicData: FJ,
+        publishFormEnabled: hJ,
+        onClose: SJ
+      } = JJ;
       const {
-        t: Tt
-      } = (0, Dt.J)(), {
-        userContext: nt,
-        isUserContextUpdating: ot
-      } = (0, ct.d)(), rt = (0, Ht.e)(), [it, Rt] = (0, dt.useState)([]), [zt, Bt] = (0, dt.useState)([]), [Yt, Nt] = (0, dt.useState)(!0), [vt, Ot] = (0, dt.useState)(!1), [St, mt] = (0, dt.useState)(null !== (jt = Wt.customThumbnailId) && void 0 !== jt ? jt : null), [et, Ut] = (0, dt.useState)(null), Gt = (0, dt.useRef)(null !== (bt = Wt.customThumbnailId) && void 0 !== bt ? bt : null), xt = (0, dt.useRef)(0), ht = (0, dt.useRef)(null), Zt = (0, dt.useRef)(null), Pt = (0, dt.useRef)(null), ut = (0, dt.useRef)(!1);
+        t: CJ
+      } = (0, PJ.y)(), {
+        userContext: tJ,
+        isUserContextUpdating: gJ
+      } = (0, QJ.b)(), pJ = (0, zJ.b)(), [qJ, jJ] = (0, eJ.useState)([]), [IJ, LJ] = (0, eJ.useState)([]), [AJ, bJ] = (0, eJ.useState)(!0), [EJ, HJ] = (0, eJ.useState)(!1), [aJ, GJ] = (0, eJ.useState)(null !== (ZJ = WJ.customThumbnailId) && void 0 !== ZJ ? ZJ : null), [kJ, dJ] = (0, eJ.useState)(null), MJ = (0, eJ.useRef)(null !== (cJ = WJ.customThumbnailId) && void 0 !== cJ ? cJ : null), YJ = (0, eJ.useRef)(0), uJ = (0, eJ.useRef)(null), OJ = (0, eJ.useRef)(null), KJ = (0, eJ.useRef)(null), lJ = (0, eJ.useRef)(!1);
 
-      function gt(tt, jt) {
-        Pt.current && (clearTimeout(Pt.current), Pt.current = null), Ut(tt), null !== tt && jt && (Pt.current = setTimeout((() => {
-          Ut(null), Pt.current = null
+      function NJ(JJ, ZJ) {
+        KJ.current && (clearTimeout(KJ.current), KJ.current = null), dJ(JJ), null !== JJ && ZJ && (KJ.current = setTimeout((() => {
+          dJ(null), KJ.current = null
         }), 5e3))
-      }(0, dt.useEffect)((() => () => {
-        clearTimeout(Zt.current), clearTimeout(Pt.current)
+      }(0, eJ.useEffect)((() => () => {
+        clearTimeout(OJ.current), clearTimeout(KJ.current)
       }), []);
-      const Xt = (0, dt.useCallback)((() => {
-        Nt(!0), Mt.c.getOwnedThumbnails(nt).then((tt => {
-          const jt = [],
-            bt = [];
-          for (const dt of tt.thumbnails) dt.rejection ? jt.push({
-            thumbnail: dt,
-            rejection: dt.rejection
-          }) : bt.push(dt);
-          jt.sort(((tt, jt) => jt.rejection.at - tt.rejection.at)), bt.sort(((tt, jt) => {
-            const bt = tt.approved ? 1 : 0,
-              dt = (jt.approved ? 1 : 0) - bt;
-            return 0 !== dt ? dt : jt.lastUpdatedAt - tt.lastUpdatedAt
-          })), Bt(jt), Rt(bt)
-        })).catch((tt => {
-          console.error("Failed to fetch thumbnails:", tt)
+      const yJ = (0, eJ.useCallback)((() => {
+        bJ(!0), vJ.b.getOwnedThumbnails(tJ).then((JJ => {
+          const ZJ = [],
+            cJ = [];
+          for (const eJ of JJ.thumbnails) eJ.rejection ? ZJ.push({
+            thumbnail: eJ,
+            rejection: eJ.rejection
+          }) : cJ.push(eJ);
+          ZJ.sort(((JJ, ZJ) => ZJ.rejection.at - JJ.rejection.at)), cJ.sort(((JJ, ZJ) => {
+            const cJ = JJ.approved ? 1 : 0,
+              eJ = (ZJ.approved ? 1 : 0) - cJ;
+            return 0 !== eJ ? eJ : ZJ.lastUpdatedAt - JJ.lastUpdatedAt
+          })), LJ(ZJ), jJ(cJ)
+        })).catch((JJ => {
+          console.error("Failed to fetch thumbnails:", JJ)
         })).finally((() => {
-          Nt(!1)
+          bJ(!1)
         }))
-      }), [nt]);
-      async function yt(tt, jt, bt) {
-        return Mt.c.uploadSchematicThumbnail(nt, tt, jt, bt).then((() => {
-          gt({
-            text: Tt("thumbnail:uploadedAwaitingModeration"),
+      }), [tJ]);
+      async function rJ(JJ, ZJ, cJ) {
+        return vJ.b.uploadSchematicThumbnail(tJ, JJ, ZJ, cJ).then((() => {
+          NJ({
+            text: CJ("thumbnail:uploadedAwaitingModeration"),
             type: "success"
-          }, !0), Xt()
+          }, !0), yJ()
         }))
       }
 
-      function Lt() {
-        xt.current = Date.now(), Zt.current = null;
-        const tt = ht.current;
-        ht.current = null, gt({
-          text: Tt("thumbnail:settingThumbnail"),
+      function mJ() {
+        YJ.current = Date.now(), OJ.current = null;
+        const JJ = uJ.current;
+        uJ.current = null, NJ({
+          text: CJ("thumbnail:settingThumbnail"),
           type: "info"
-        }, !1), Mt.c.setSchematicThumbnail(nt, Wt.schematicId, tt).then((() => {
-          rt.current && (gt({
-            text: Tt("thumbnail:thumbnailUpdated"),
+        }, !1), vJ.b.setSchematicThumbnail(tJ, WJ.schematicId, JJ).then((() => {
+          pJ.current && (NJ({
+            text: CJ("thumbnail:thumbnailUpdated"),
             type: "success"
-          }, !0), Gt.current = tt, Ct("customThumbnailId", tt), Ct("customThumbnailBlurhash", void 0), Ct("customThumbnailVariants", void 0))
-        })).catch((tt => {
-          rt.current && (gt({
-            text: tt.errorMessageForUser ? Tt(tt.errorMessageForUser, tt.errorMessageTranslationParams) : Tt("thumbnail:failedToSetThumbnail"),
+          }, !0), MJ.current = JJ, FJ("customThumbnailId", JJ), FJ("customThumbnailBlurhash", void 0), FJ("customThumbnailVariants", void 0))
+        })).catch((JJ => {
+          pJ.current && (NJ({
+            text: JJ.errorMessageForUser ? CJ(JJ.errorMessageForUser, JJ.errorMessageTranslationParams) : CJ("thumbnail:failedToSetThumbnail"),
             type: "error"
-          }, !0), mt(Gt.current))
+          }, !0), GJ(MJ.current))
         }))
       }
 
-      function kt(tt) {
-        mt(tt), ht.current = tt;
-        const jt = Date.now() - xt.current;
-        jt >= 1e3 ? Lt() : (gt({
-          text: Tt("thumbnail:settingThumbnail"),
+      function fJ(JJ) {
+        GJ(JJ), uJ.current = JJ;
+        const ZJ = Date.now() - YJ.current;
+        ZJ >= 1e3 ? mJ() : (NJ({
+          text: CJ("thumbnail:settingThumbnail"),
           type: "info"
-        }, !1), Zt.current || (Zt.current = setTimeout((() => {
-          Lt()
-        }), 1e3 - jt)))
+        }, !1), OJ.current || (OJ.current = setTimeout((() => {
+          mJ()
+        }), 1e3 - ZJ)))
       }
-      return (0, dt.useEffect)((() => {
-        !1 === ot && Xt()
-      }), [ot, Xt]), (0, lt.jsxs)("div", {
+      return (0, eJ.useEffect)((() => {
+        !1 === gJ && yJ()
+      }), [gJ, yJ]), (0, wJ.jsxs)("div", {
         className: "BloxdForm ThumbnailSection",
-        children: [(0, lt.jsxs)("div", {
+        children: [(0, wJ.jsxs)("div", {
           className: "SectionTitle",
-          children: [Tt("thumbnail:gameThumbnail"), et && (0, lt.jsx)("span", {
-            className: It()("ThumbnailActionMsg", `ThumbnailActionMsg--${et.type}`),
-            children: et.text
+          children: [CJ("thumbnail:gameThumbnail"), kJ && (0, wJ.jsx)("span", {
+            className: RJ()("ThumbnailActionMsg", `ThumbnailActionMsg--${kJ.type}`),
+            children: kJ.text
           })]
-        }), (0, lt.jsxs)("div", {
+        }), (0, wJ.jsxs)("div", {
           className: "SectionBody",
-          children: [zt.length > 0 && (0, lt.jsx)(ft, {
-            rejectedThumbnails: zt,
-            isAcknowledging: vt,
+          children: [IJ.length > 0 && (0, wJ.jsx)(XJ, {
+            rejectedThumbnails: IJ,
+            isAcknowledging: EJ,
             onAcknowledge: async function() {
-              Ot(!0);
-              const tt = await Promise.allSettled(zt.map((tt => {
+              HJ(!0);
+              const JJ = await Promise.allSettled(IJ.map((JJ => {
                 let {
-                  thumbnail: jt
-                } = tt;
-                return Mt.c.deleteSchematicThumbnail(nt, jj(jt))
+                  thumbnail: ZJ
+                } = JJ;
+                return vJ.b.deleteSchematicThumbnail(tJ, JZ(ZJ))
               })));
-              if (!rt.current) return;
-              Ot(!1);
-              const jt = tt.filter((tt => "rejected" === tt.status));
-              jt.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", jt), gt({
-                text: Tt("thumbnail:failedToHideRejections"),
+              if (!pJ.current) return;
+              HJ(!1);
+              const ZJ = JJ.filter((JJ => "rejected" === JJ.status));
+              ZJ.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", ZJ), NJ({
+                text: CJ("thumbnail:failedToHideRejections"),
                 type: "error"
-              }, !0)), Xt()
+              }, !0)), yJ()
             }
-          }), (0, lt.jsxs)("div", {
+          }), (0, wJ.jsxs)("div", {
             className: "ThumbnailGrid",
-            children: [(0, lt.jsxs)("div", {
-              className: It()("ThumbnailGridItem ThumbnailGridItemDefault", {
-                ThumbnailGridItemSelected: null === St
+            children: [(0, wJ.jsxs)("div", {
+              className: RJ()("ThumbnailGridItem ThumbnailGridItemDefault", {
+                ThumbnailGridItemSelected: null === aJ
               }),
-              onClick: () => kt(null),
-              children: [(0, lt.jsx)(st.d, {
+              onClick: () => fJ(null),
+              children: [(0, wJ.jsx)(VJ.d, {
                 game: {
-                  schematicId: Wt.schematicId,
-                  imageBlurhash: Wt.imageBlurhash
+                  schematicId: WJ.schematicId,
+                  imageBlurhash: WJ.imageBlurhash
                 }
-              }), (0, lt.jsx)("div", {
+              }), (0, wJ.jsx)("div", {
                 className: "ThumbnailGridItemLabel ThumbnailDefaultLabel",
-                children: Tt("general:default")
+                children: CJ("general:default")
               })]
-            }), Yt && (0, lt.jsx)(Qt.b, {}), it.map((tt => {
-              var jt;
-              const bt = tj(tt);
-              return (0, lt.jsxs)("div", {
-                className: It()("ThumbnailGridItem", {
-                  ThumbnailGridItemSelected: tt.approved && St === tt.id,
-                  ThumbnailGridItemPending: !tt.approved
+            }), AJ && (0, wJ.jsx)(xJ.d, {}), qJ.map((JJ => {
+              var ZJ;
+              const cJ = oJ(JJ);
+              return (0, wJ.jsxs)("div", {
+                className: RJ()("ThumbnailGridItem", {
+                  ThumbnailGridItemSelected: JJ.approved && aJ === JJ.id,
+                  ThumbnailGridItemPending: !JJ.approved
                 }),
                 onClick: () => {
-                  tt.approved && kt(tt.id)
+                  JJ.approved && fJ(JJ.id)
                 },
-                children: [null !== bt && (0, lt.jsx)("img", {
-                  src: bt,
-                  alt: tt.name
-                }), (0, lt.jsx)(Kt.H, {
+                children: [null !== cJ && (0, wJ.jsx)("img", {
+                  src: cJ,
+                  alt: JJ.name
+                }), (0, wJ.jsx)(nJ.Q, {
                   className: "ThumbnailDeleteButton",
-                  onClick: jt => async function(tt, jt) {
-                    tt.stopPropagation();
-                    const bt = await qt.NotificationProvider.showCustomPopup({
-                        body: tt => (0, lt.jsx)(Ft, {
-                          imageUrl: tj(jt),
-                          thumbnailName: jt.name,
-                          onClose: jt => {
-                            jt && (ut.current = !0), tt()
+                  onClick: ZJ => async function(JJ, ZJ) {
+                    JJ.stopPropagation();
+                    const cJ = await sJ.NotificationProvider.showCustomPopup({
+                        body: JJ => (0, wJ.jsx)(BJ, {
+                          imageUrl: oJ(ZJ),
+                          thumbnailName: ZJ.name,
+                          onClose: ZJ => {
+                            ZJ && (lJ.current = !0), JJ()
                           }
                         }),
                         middleScreenPopupClassName: "ThumbnailDeleteConfirmPopup",
-                        onClose: pt
+                        onClose: SJ
                       }).getResult(),
-                      dt = ut.current;
-                    ut.current = !1, dt && !0 === bt && (rt.current && gt({
-                      text: Tt("thumbnail:deletingThumbnail"),
+                      eJ = lJ.current;
+                    lJ.current = !1, eJ && !0 === cJ && (pJ.current && NJ({
+                      text: CJ("thumbnail:deletingThumbnail"),
                       type: "info"
-                    }, !1), Mt.c.deleteSchematicThumbnail(nt, jj(jt)).then((() => {
-                      rt.current && (gt({
-                        text: Tt("thumbnail:thumbnailDeleted"),
+                    }, !1), vJ.b.deleteSchematicThumbnail(tJ, JZ(ZJ)).then((() => {
+                      pJ.current && (NJ({
+                        text: CJ("thumbnail:thumbnailDeleted"),
                         type: "success"
-                      }, !0), null !== jt.id && Gt.current === jt.id && kt(null), Xt())
-                    })).catch((tt => {
-                      rt.current && gt({
-                        text: tt.errorMessageForUser ? Tt(tt.errorMessageForUser, tt.errorMessageTranslationParams) : Tt("thumbnail:failedToDeleteThumbnail"),
+                      }, !0), null !== ZJ.id && MJ.current === ZJ.id && fJ(null), yJ())
+                    })).catch((JJ => {
+                      pJ.current && NJ({
+                        text: JJ.errorMessageForUser ? CJ(JJ.errorMessageForUser, JJ.errorMessageTranslationParams) : CJ("thumbnail:failedToDeleteThumbnail"),
                         type: "error"
                       }, !0)
                     })))
-                  }(jt, tt),
-                  children: (0, lt.jsx)(Jt.d, {
+                  }(ZJ, JJ),
+                  children: (0, wJ.jsx)(iJ.e, {
                     name: "trash-can"
                   })
-                }), tt.approved && (0, lt.jsx)("div", {
+                }), JJ.approved && (0, wJ.jsx)("div", {
                   className: "ThumbnailGridItemLabel",
-                  children: tt.name
-                }), !tt.approved && (0, lt.jsx)("div", {
+                  children: JJ.name
+                }), !JJ.approved && (0, wJ.jsx)("div", {
                   className: "ThumbnailUnapprovedIcon",
-                  children: (0, lt.jsx)(Jt.d, {
+                  children: (0, wJ.jsx)(iJ.e, {
                     name: "hourglass-clock"
                   })
-                }), !tt.approved && (0, lt.jsxs)("div", {
+                }), !JJ.approved && (0, wJ.jsxs)("div", {
                   className: "ThumbnailGridItemLabel ThumbnailPendingLabel",
-                  children: [tt.name, (0, lt.jsx)("br", {}), Tt("thumbnail:pendingApproval")]
+                  children: [JJ.name, (0, wJ.jsx)("br", {}), CJ("thumbnail:pendingApproval")]
                 })]
-              }, null !== (jt = tt.id) && void 0 !== jt ? jt : tt.pendingKey)
-            })), (0, lt.jsxs)("div", {
-              className: It()("ThumbnailGridItem ThumbnailUploadTile", {
-                ThumbnailUploadTileDisabled: !Vt
+              }, null !== (ZJ = JJ.id) && void 0 !== ZJ ? ZJ : JJ.pendingKey)
+            })), (0, wJ.jsxs)("div", {
+              className: RJ()("ThumbnailGridItem ThumbnailUploadTile", {
+                ThumbnailUploadTileDisabled: !hJ
               }),
               onClick: () => {
-                Vt && function(tt) {
+                hJ && function(JJ) {
                   let {
-                    schematicId: jt,
-                    ownedThumbnailCount: bt,
-                    onThumbnailReady: dt,
-                    onClose: Kt
-                  } = tt;
-                  qt.NotificationProvider.showCustomPopup({
-                    body: tt => (0, lt.jsx)(Et, {
-                      schematicId: jt,
-                      ownedThumbnailCount: bt,
-                      onClose: tt,
-                      onThumbnailReady: dt
+                    schematicId: ZJ,
+                    ownedThumbnailCount: cJ,
+                    onThumbnailReady: eJ,
+                    onClose: nJ
+                  } = JJ;
+                  sJ.NotificationProvider.showCustomPopup({
+                    body: JJ => (0, wJ.jsx)(DJ, {
+                      schematicId: ZJ,
+                      ownedThumbnailCount: cJ,
+                      onClose: JJ,
+                      onThumbnailReady: eJ
                     }),
                     middleScreenPopupClassName: "SchematicThumbnailPopup",
-                    onClose: Kt,
+                    onClose: nJ,
                     unlockPointerKey: "schematicThumbnailUploaderPopup"
                   })
                 }({
-                  schematicId: Wt.schematicId,
-                  ownedThumbnailCount: it.length,
-                  onThumbnailReady: yt,
-                  onClose: pt
+                  schematicId: WJ.schematicId,
+                  ownedThumbnailCount: qJ.length,
+                  onThumbnailReady: rJ,
+                  onClose: SJ
                 })
               },
-              children: [(0, lt.jsx)(Jt.d, {
+              children: [(0, wJ.jsx)(iJ.e, {
                 name: "plus"
-              }), (0, lt.jsx)("div", {
+              }), (0, wJ.jsx)("div", {
                 className: "ThumbnailGridItemLabel",
-                children: Tt("thumbnail:uploadThumbnail")
+                children: CJ("thumbnail:uploadThumbnail")
               })]
             })]
           })]
         })]
       })
     }
-    var dj = bt(2316),
-      qj = bt(5917),
-      Kj = bt(5919),
-      Wj = bt(5956);
+    var cZ = cJ(2333),
+      eZ = cJ(5992),
+      sZ = cJ(6001),
+      nZ = cJ(6032);
 
-    function Dj(tt) {
+    function WZ(JJ) {
       let {
-        schematicData: jt,
-        setTexturePack: bt,
-        initializeTexturePack: qt,
-        publishFormEnabled: Kt
-      } = tt;
+        schematicData: ZJ,
+        setTexturePack: cJ,
+        initializeTexturePack: sJ,
+        publishFormEnabled: nJ
+      } = JJ;
       const {
-        t: Wt
-      } = (0, Dt.J)(), [Qt, Ct] = (0, dt.useState)(null), [Jt, Vt] = (0, dt.useState)(null), [pt, Tt] = (0, dt.useState)(!1), nt = (0, Ht.e)(), ot = Kt && !pt, rt = jt.customTexturePackKey;
+        t: WJ
+      } = (0, PJ.y)(), [xJ, FJ] = (0, eJ.useState)(null), [iJ, hJ] = (0, eJ.useState)(null), [SJ, CJ] = (0, eJ.useState)(!1), tJ = (0, zJ.b)(), gJ = nJ && !SJ, pJ = ZJ.customTexturePackKey;
 
-      function it(tt) {
-        var jt;
-        Ct(tt.metaData.id), Vt(null !== (jt = tt.metaData.fromFolderName) && void 0 !== jt ? jt : null), (tt.metaData.id !== dj.v.CUSTOM || tt.metaData.fromFolderName) && bt(tt)
+      function qJ(JJ) {
+        var ZJ;
+        FJ(JJ.metaData.id), hJ(null !== (ZJ = JJ.metaData.fromFolderName) && void 0 !== ZJ ? ZJ : null), (JJ.metaData.id !== cZ.r.CUSTOM || JJ.metaData.fromFolderName) && cJ(JJ)
       }
-      return (0, dt.useEffect)((() => {
-        rt && (Tt(!0), (0, qj.e)(rt).then((tt => {
-          var jt;
-          nt.current && (tt ? (Ct(tt.metaData.id), Vt(null !== (jt = tt.metaData.fromFolderName) && void 0 !== jt ? jt : null), qt(tt)) : console.error(`No texture pack at ${rt}`))
-        })).catch((tt => {
-          console.error("Error fetching texture pack: ", tt)
+      return (0, eJ.useEffect)((() => {
+        pJ && (CJ(!0), (0, eZ.e)(pJ).then((JJ => {
+          var ZJ;
+          tJ.current && (JJ ? (FJ(JJ.metaData.id), hJ(null !== (ZJ = JJ.metaData.fromFolderName) && void 0 !== ZJ ? ZJ : null), sJ(JJ)) : console.error(`No texture pack at ${pJ}`))
+        })).catch((JJ => {
+          console.error("Error fetching texture pack: ", JJ)
         })).finally((() => {
-          Tt(!1)
+          CJ(!1)
         })))
-      }), [rt, qt, nt]), (0, lt.jsxs)("div", {
+      }), [pJ, sJ, tJ]), (0, wJ.jsxs)("div", {
         className: "BloxdForm TexturePackSection",
-        children: [(0, lt.jsx)("div", {
+        children: [(0, wJ.jsx)("div", {
           className: "SectionTitle",
-          children: Wt("customTexturePack:customTexturePack")
-        }), (0, lt.jsxs)("div", {
+          children: WJ("customTexturePack:customTexturePack")
+        }), (0, wJ.jsxs)("div", {
           className: "TexturePackList",
-          children: [(0, lt.jsx)("div", {
-            className: It()("TexturePack", {
-              Selected: null === Qt && !pt,
-              Disabled: !ot
+          children: [(0, wJ.jsx)("div", {
+            className: RJ()("TexturePack", {
+              Selected: null === xJ && !SJ,
+              Disabled: !gJ
             }),
             onClick: () => {
-              ot && (Ct(null), bt(null), Vt(null))
+              gJ && (FJ(null), cJ(null), hJ(null))
             },
-            children: (0, lt.jsx)("div", {
+            children: (0, wJ.jsx)("div", {
               className: "TexturePackName",
               children: "No Override"
             })
-          }), Object.values(dj.v).map((tt => (0, lt.jsx)(Kj.d, {
-            id: tt,
-            isSelected: tt === Qt,
-            setSelected: it,
-            disabled: !ot
-          }, tt)))]
-        }), Qt === dj.v.CUSTOM && (0, lt.jsx)(Wj.e, {
-          folderName: Jt,
-          onTexturePackUpdated: it,
-          disabled: !ot,
+          }), Object.values(cZ.r).map((JJ => (0, wJ.jsx)(sZ.f, {
+            id: JJ,
+            isSelected: JJ === xJ,
+            setSelected: qJ,
+            disabled: !gJ
+          }, JJ)))]
+        }), xJ === cZ.r.CUSTOM && (0, wJ.jsx)(nZ.e, {
+          folderName: iJ,
+          onTexturePackUpdated: qJ,
+          disabled: !gJ,
           maxFileSizeMb: 25,
           packOwner: "customGame"
         })]
       })
     }
-    var aj = bt(5992);
+    var PZ = cJ(6064);
 
-    function Qj(tt) {
-      var jt;
+    function xZ(JJ) {
+      var ZJ;
       let {
-        gameCategory: bt,
-        setGameCategory: dt,
-        disabled: qt
-      } = tt;
-      const Wt = null !== (jt = (0, Tt.lb)(bt)) && void 0 !== jt ? jt : "other";
-      return (0, lt.jsxs)("div", {
+        gameCategory: cJ,
+        setGameCategory: eJ,
+        disabled: sJ
+      } = JJ;
+      const WJ = null !== (ZJ = (0, CJ.jb)(cJ)) && void 0 !== ZJ ? ZJ : "other";
+      return (0, wJ.jsxs)("div", {
         className: "GameCategoryPicker",
-        children: [(0, lt.jsx)(it.d, {
+        children: [(0, wJ.jsx)(qJ.c, {
           label: "worldBuilder:gameCategoryGroup",
           className: "GameCategoryGroup",
-          disabled: qt,
-          children: (0, lt.jsx)(Rt.e, {
-            options: Tt._.map((tt => ({
-              value: tt,
-              label: Tt.Y[tt]
+          disabled: sJ,
+          children: (0, wJ.jsx)(jJ.d, {
+            options: CJ.$.map((JJ => ({
+              value: JJ,
+              label: CJ.Y[JJ]
             }))),
-            value: Wt,
-            onChange: tt => {
-              tt.value !== Wt && dt(Tt.T[tt.value][0])
+            value: WJ,
+            onChange: JJ => {
+              JJ.value !== WJ && eJ(CJ.R[JJ.value][0])
             }
           })
-        }), (0, lt.jsx)(it.d, {
+        }), (0, wJ.jsx)(qJ.c, {
           label: "worldBuilder:gameCategory",
           className: "GameCategory",
-          disabled: qt,
-          children: (0, lt.jsx)("div", {
+          disabled: sJ,
+          children: (0, wJ.jsx)("div", {
             className: "GameCategoryOptions",
-            children: Tt.T[Wt].map((tt => (0, lt.jsx)(Kt.P, {
-              active: tt === bt,
+            children: CJ.R[WJ].map((JJ => (0, wJ.jsx)(nJ.X, {
+              active: JJ === cJ,
               onClick: () => {
-                dt(tt)
+                eJ(JJ)
               },
-              children: (0, Tt.hb)(tt)
-            }, tt)))
+              children: (0, CJ.gb)(JJ)
+            }, JJ)))
           })
         })]
       })
     }
-    var Cj = bt(5869);
+    var FZ = cJ(5949);
 
-    function Jj(tt) {
+    function iZ(JJ) {
       let {
-        editor: jt,
-        onClose: bt
-      } = tt;
+        editor: ZJ,
+        onClose: cJ
+      } = JJ;
       const {
-        t: dt
-      } = (0, Dt.J)(), {
-        schematicData: qt,
-        updateSchematicData: Kt,
-        publishFormEnabled: Qt,
-        formEnabled: Ct
-      } = jt;
-      return (0, lt.jsxs)(lt.Fragment, {
-        children: [(0, lt.jsxs)(Bt, {
+        t: eJ
+      } = (0, PJ.y)(), {
+        schematicData: sJ,
+        updateSchematicData: nJ,
+        publishFormEnabled: xJ,
+        formEnabled: FJ
+      } = ZJ;
+      return (0, wJ.jsxs)(wJ.Fragment, {
+        children: [(0, wJ.jsxs)(LJ, {
           icon: "pen-to-square",
-          title: dt("worldBuilder:basicsSection"),
-          disabled: !Ct,
-          children: [(0, lt.jsx)(Yt, {
-            label: dt("general:name"),
-            caption: dt("worldBuilder:schematicNameTagsHint"),
-            children: (0, lt.jsx)(Wt.c, {
+          title: eJ("worldBuilder:basicsSection"),
+          disabled: !FJ,
+          children: [(0, wJ.jsx)(AJ, {
+            label: eJ("general:name"),
+            caption: eJ("worldBuilder:schematicNameTagsHint"),
+            children: (0, wJ.jsx)(WJ.d, {
               className: "SchematicPageName",
-              defaultValue: qt.name,
-              onValueChange: tt => Kt("name", tt),
-              placeholderText: dt("worldBuilder:schematicNamePlaceholder"),
-              maxLength: Vt.kb
+              defaultValue: sJ.name,
+              onValueChange: JJ => nJ("name", JJ),
+              placeholderText: eJ("worldBuilder:schematicNamePlaceholder"),
+              maxLength: hJ.kb
             })
-          }), (0, lt.jsx)(Yt, {
-            label: dt("general:description"),
-            children: (0, lt.jsx)(Wt.c, {
+          }), (0, wJ.jsx)(AJ, {
+            label: eJ("general:description"),
+            children: (0, wJ.jsx)(WJ.d, {
               className: "SchematicPageDescription",
               useTextarea: !0,
-              defaultValue: qt.description,
-              onValueChange: tt => Kt("description", tt),
-              placeholderText: dt("worldBuilder:schematicDescriptionPlaceholder"),
-              maxLength: Vt.ib
+              defaultValue: sJ.description,
+              onValueChange: JJ => nJ("description", JJ),
+              placeholderText: eJ("worldBuilder:schematicDescriptionPlaceholder"),
+              maxLength: hJ.hb
             })
-          }), (0, lt.jsx)(Qj, {
-            gameCategory: qt.gameCategory,
-            setGameCategory: tt => Kt("gameCategory", tt),
-            disabled: !Qt
-          }), !0 === qt.gamePublished && (0, lt.jsx)(bj, {
-            schematicData: qt,
-            updateSchematicData: Kt,
-            publishFormEnabled: Qt,
+          }), (0, wJ.jsx)(xZ, {
+            gameCategory: sJ.gameCategory,
+            setGameCategory: JJ => nJ("gameCategory", JJ),
+            disabled: !xJ
+          }), !0 === sJ.gamePublished && (0, wJ.jsx)(ZZ, {
+            schematicData: sJ,
+            updateSchematicData: nJ,
+            publishFormEnabled: xJ,
             onClose: function() {
-              null === bt || void 0 === bt || bt()
+              null === cJ || void 0 === cJ || cJ()
             }
-          }), (0, lt.jsx)(Cj.d, {})]
-        }), (0, lt.jsx)(vt, {
-          schematicData: qt,
-          updateSchematicData: Kt,
-          publishFormEnabled: Qt,
-          formEnabled: Ct
-        }), !0 === qt.gamePublished && (0, lt.jsx)(Bt, {
+          }), (0, wJ.jsx)(FZ.e, {})]
+        }), (0, wJ.jsx)(EJ, {
+          schematicData: sJ,
+          updateSchematicData: nJ,
+          publishFormEnabled: xJ,
+          formEnabled: FJ
+        }), !0 === sJ.gamePublished && (0, wJ.jsx)(LJ, {
           icon: "palette",
-          title: dt("worldBuilder:texturePackSection"),
-          disabled: !Ct,
-          children: (0, lt.jsx)(Dj, {
-            schematicData: qt,
-            setTexturePack: jt.setTexturePack,
-            initializeTexturePack: jt.initializeTexturePack,
-            publishFormEnabled: Qt
+          title: eJ("worldBuilder:texturePackSection"),
+          disabled: !FJ,
+          children: (0, wJ.jsx)(WZ, {
+            schematicData: sJ,
+            setTexturePack: ZJ.setTexturePack,
+            initializeTexturePack: ZJ.initializeTexturePack,
+            publishFormEnabled: xJ
           })
         })]
       })
     }
 
-    function Vj(tt) {
+    function hZ(JJ) {
       let {
-        editor: jt
-      } = tt;
+        editor: ZJ
+      } = JJ;
       const {
-        t: bt
-      } = (0, Dt.J)(), {
-        schematicData: dt,
-        formEnabled: qt,
-        hasUnsavedChanges: Wt,
-        publishSuspendedUntil: Vt
-      } = jt, pt = (0, Ut.g)(), It = !0 === dt.gamePublished ? Vt : null, Tt = qt && Wt && null === It;
-      return (0, lt.jsxs)("footer", {
+        t: cJ
+      } = (0, PJ.y)(), {
+        schematicData: eJ,
+        formEnabled: sJ,
+        hasUnsavedChanges: WJ,
+        publishSuspendedUntil: hJ
+      } = ZJ, SJ = (0, dJ.j)(), RJ = !0 === eJ.gamePublished ? hJ : null, CJ = sJ && WJ && null === RJ;
+      return (0, wJ.jsxs)("footer", {
         className: "SchematicPageFooter",
-        children: [null !== It && (0, lt.jsx)("div", {
+        children: [null !== RJ && (0, wJ.jsx)("div", {
           className: "SchematicPageFooterNotice",
-          children: pt(It)
-        }), qt && Wt && null === It && (0, lt.jsxs)("div", {
+          children: SJ(RJ)
+        }), sJ && WJ && null === RJ && (0, wJ.jsxs)("div", {
           className: "SchematicPageFooterStatus",
-          children: [(0, lt.jsx)("span", {
+          children: [(0, wJ.jsx)("span", {
             className: "SchematicPageFooterStatusDot"
-          }), bt("worldBuilder:unsavedChanges")]
-        }), (0, lt.jsx)(Ct.f, {
-          tooltipInner: (0, lt.jsx)("div", {
+          }), cJ("worldBuilder:unsavedChanges")]
+        }), (0, wJ.jsx)(FJ.e, {
+          tooltipInner: (0, wJ.jsx)("div", {
             className: "SaveButtonTooltip",
-            children: bt(qt && !Wt ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
+            children: cJ(sJ && !WJ ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
           }),
-          children: (0, lt.jsxs)(Kt.f, {
+          children: (0, wJ.jsxs)(nJ.e, {
             className: "SaveChangesButton",
-            onClick: () => jt.saveSchematic(dt.gamePublished),
-            disabled: !Tt,
-            children: [(0, lt.jsxs)("span", {
-              className: qt ? "" : "SaveChangesButtonBodyHidden",
-              children: [(0, lt.jsx)(Jt.d, {
+            onClick: () => ZJ.saveSchematic(eJ.gamePublished),
+            disabled: !CJ,
+            children: [(0, wJ.jsxs)("span", {
+              className: sJ ? "" : "SaveChangesButtonBodyHidden",
+              children: [(0, wJ.jsx)(iJ.e, {
                 name: "wrench"
-              }), " ", bt("worldBuilder:saveChanges")]
-            }), !qt && (0, lt.jsx)(Qt.b, {})]
+              }), " ", cJ("worldBuilder:saveChanges")]
+            }), !sJ && (0, wJ.jsx)(xJ.d, {})]
           })
         })]
       })
     }
 
-    function pj(tt) {
+    function SZ(JJ) {
       let {
-        schematic: jt,
-        onSchematicUpdate: bt,
-        onClose: qt,
-        inSourceWorld: Wt
-      } = tt;
+        schematic: ZJ,
+        onSchematicUpdate: cJ,
+        onClose: sJ,
+        inSourceWorld: WJ
+      } = JJ;
       const {
-        t: Qt
-      } = (0, Dt.J)();
+        t: xJ
+      } = (0, PJ.y)();
 
-      function Ct() {
-        null === qt || void 0 === qt || qt()
+      function FJ() {
+        null === sJ || void 0 === sJ || sJ()
       }
-      const Jt = (0, aj.d)(jt, {
-        onNavigateAway: Ct,
-        inSourceWorld: Wt
+      const iJ = (0, PZ.d)(ZJ, {
+        onNavigateAway: FJ,
+        inSourceWorld: WJ
       });
-      return (0, dt.useEffect)((() => {
-        null === bt || void 0 === bt || bt(Jt.schematicData)
-      }), [Jt.schematicData, bt]), (0, lt.jsxs)("div", {
+      return (0, eJ.useEffect)((() => {
+        null === cJ || void 0 === cJ || cJ(iJ.schematicData)
+      }), [iJ.schematicData, cJ]), (0, wJ.jsxs)("div", {
         className: "SchematicPage SchematicPagePopupVariant",
-        children: [(0, lt.jsxs)("div", {
+        children: [(0, wJ.jsxs)("div", {
           className: "SchematicPageBody",
-          children: [(0, lt.jsx)(Kt.d, {
-            onClick: Ct,
-            children: Qt("worldBuilder:back")
-          }), (0, lt.jsx)(Bt, {
+          children: [(0, wJ.jsx)(nJ.c, {
+            onClick: FJ,
+            children: xJ("worldBuilder:back")
+          }), (0, wJ.jsx)(LJ, {
             icon: "rocket-launch",
-            title: Qt("worldBuilder:actionsSection"),
-            disabled: !Jt.formEnabled,
-            children: (0, lt.jsx)(Ot.e, {
-              editor: Jt
+            title: xJ("worldBuilder:actionsSection"),
+            disabled: !iJ.formEnabled,
+            children: (0, wJ.jsx)(HJ.e, {
+              editor: iJ
             })
-          }), (0, lt.jsx)(Jj, {
-            editor: Jt,
-            onClose: Ct
+          }), (0, wJ.jsx)(iZ, {
+            editor: iJ,
+            onClose: FJ
           })]
-        }), (0, lt.jsx)(Vj, {
-          editor: Jt
+        }), (0, wJ.jsx)(hZ, {
+          editor: iJ
         })]
       })
     }
 
-    function Ij(tt) {
+    function RZ(JJ) {
       let {
-        schematic: jt,
-        onSchematicUpdate: bt,
-        onClose: dt,
-        inSourceWorld: Kt
-      } = tt;
-      qt.NotificationProvider.showCustomPopup({
-        body: tt => (0, lt.jsx)(pj, {
-          schematic: jt,
-          onSchematicUpdate: bt,
-          onClose: tt,
-          inSourceWorld: Kt
+        schematic: ZJ,
+        onSchematicUpdate: cJ,
+        onClose: eJ,
+        inSourceWorld: nJ
+      } = JJ;
+      sJ.NotificationProvider.showCustomPopup({
+        body: JJ => (0, wJ.jsx)(SZ, {
+          schematic: ZJ,
+          onSchematicUpdate: cJ,
+          onClose: JJ,
+          inSourceWorld: nJ
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: dt,
+        onClose: eJ,
         unlockPointerKey: "schematicPagePopup"
       })
     }
   },
-  5866: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => It
+  5947: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => RJ
     });
-    var dt = bt(1116),
-      qt = bt.n(dt),
-      Kt = bt(1204),
-      Wt = bt(1434),
-      Dt = bt(1545),
-      Qt = bt(1473),
-      Ct = bt(1427),
-      Jt = bt(5869),
-      Vt = bt(5880),
-      pt = bt(1317);
+    var eJ = cJ(1116),
+      sJ = cJ.n(eJ),
+      nJ = cJ(1201),
+      WJ = cJ(1409),
+      PJ = cJ(1536),
+      xJ = cJ(1440),
+      FJ = cJ(1400),
+      iJ = cJ(5949),
+      hJ = cJ(5957),
+      SJ = cJ(1317);
 
-    function It(tt) {
+    function RJ(JJ) {
       let {
-        editor: jt,
-        className: bt,
-        publishRefusal: dt = null
-      } = tt;
+        editor: ZJ,
+        className: cJ,
+        publishRefusal: eJ = null
+      } = JJ;
       const {
-        t: It
-      } = (0, Kt.J)(), {
-        schematicData: Tt,
-        formEnabled: nt,
-        publishFormEnabled: ot,
-        publishSuspendedUntil: rt
-      } = jt, it = !nt || !ot, Rt = (0, Vt.g)();
-      return (0, pt.jsxs)("div", {
-        className: qt()("PublishButtonContainer", bt),
-        children: [jt.canEditSourceWorld && (0, pt.jsxs)(Dt.f, {
-          onClick: jt.editSourceWorld,
-          disabled: it,
-          children: [(0, pt.jsx)(Wt.d, {
+        t: RJ
+      } = (0, nJ.y)(), {
+        schematicData: CJ,
+        formEnabled: tJ,
+        publishFormEnabled: gJ,
+        publishSuspendedUntil: pJ
+      } = ZJ, qJ = !tJ || !gJ, jJ = (0, hJ.j)();
+      return (0, SJ.jsxs)("div", {
+        className: sJ()("PublishButtonContainer", cJ),
+        children: [ZJ.canEditSourceWorld && (0, SJ.jsxs)(PJ.e, {
+          onClick: ZJ.editSourceWorld,
+          disabled: qJ,
+          children: [(0, SJ.jsx)(WJ.e, {
             name: "edit"
-          }), " ", It("worldBuilder:editSourceWorld")]
-        }), !Tt.gamePublished && (0, pt.jsx)(Qt.f, {
-          tooltipInner: (0, pt.jsx)("div", {
+          }), " ", RJ("worldBuilder:editSourceWorld")]
+        }), !CJ.gamePublished && (0, SJ.jsx)(xJ.e, {
+          tooltipInner: (0, SJ.jsx)("div", {
             className: "PublishButtonTooltip",
-            children: null !== dt && void 0 !== dt ? dt : It("worldBuilder:publishAsGameDescription")
+            children: null !== eJ && void 0 !== eJ ? eJ : RJ("worldBuilder:publishAsGameDescription")
           }),
-          children: (0, pt.jsxs)(Dt.q, {
-            onClick: () => jt.saveSchematic(!0),
-            disabled: it || null !== dt || null !== rt,
-            children: [(0, pt.jsx)(Wt.d, {
+          children: (0, SJ.jsxs)(PJ.o, {
+            onClick: () => ZJ.saveSchematic(!0),
+            disabled: qJ || null !== eJ || null !== pJ,
+            children: [(0, SJ.jsx)(WJ.e, {
               name: "rocket-launch"
-            }), " ", It("worldBuilder:publishAsGame"), " ", (0, pt.jsx)(Wt.d, {
+            }), " ", RJ("worldBuilder:publishAsGame"), " ", (0, SJ.jsx)(WJ.e, {
               name: "info-circle"
             })]
           })
-        }), !0 === Tt.gamePublished && (0, pt.jsxs)(pt.Fragment, {
-          children: [(0, pt.jsx)(Qt.f, {
-            tooltipInner: (0, pt.jsx)("div", {
+        }), !0 === CJ.gamePublished && (0, SJ.jsxs)(SJ.Fragment, {
+          children: [(0, SJ.jsx)(xJ.e, {
+            tooltipInner: (0, SJ.jsx)("div", {
               className: "PublishButtonTooltip",
-              children: It("worldBuilder:unpublishAsGameDescription")
+              children: RJ("worldBuilder:unpublishAsGameDescription")
             }),
-            children: (0, pt.jsxs)(Dt.H, {
-              onClick: jt.unpublishSchematic,
-              disabled: it,
-              children: [(0, pt.jsx)(Wt.d, {
+            children: (0, SJ.jsxs)(PJ.Q, {
+              onClick: ZJ.unpublishSchematic,
+              disabled: qJ,
+              children: [(0, SJ.jsx)(WJ.e, {
                 name: "rocket-launch"
-              }), " ", It("worldBuilder:unpublishAsGame"), " ", (0, pt.jsx)(Wt.d, {
+              }), " ", RJ("worldBuilder:unpublishAsGame"), " ", (0, SJ.jsx)(WJ.e, {
                 name: "info-circle"
               })]
             })
-          }), (0, pt.jsxs)(Dt.f, {
-            onClick: jt.playGame,
-            disabled: it,
-            children: [(0, pt.jsx)(Wt.d, {
+          }), (0, SJ.jsxs)(PJ.e, {
+            onClick: ZJ.playGame,
+            disabled: qJ,
+            children: [(0, SJ.jsx)(WJ.e, {
               name: "joystick"
-            }), " ", It("general:playGame")]
+            }), " ", RJ("general:playGame")]
           })]
-        }), !nt && (0, pt.jsx)(Ct.b, {
+        }), !tJ && (0, SJ.jsx)(FJ.d, {
           loaderType: "Secondary"
-        }), !Tt.gamePublished && null !== rt && (0, pt.jsx)("div", {
+        }), !CJ.gamePublished && null !== pJ && (0, SJ.jsx)("div", {
           className: "PublishSuspendedNotice",
-          children: Rt(rt)
-        }), jt.askingPublishingPolicy && (0, pt.jsx)(Jt.c, {
-          onAnswer: jt.answerPublishingPolicy
+          children: jJ(pJ)
+        }), ZJ.askingPublishingPolicy && (0, SJ.jsx)(iJ.b, {
+          onAnswer: ZJ.answerPublishingPolicy
         })]
       })
     }
   },
-  5917: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => qt
+  5992: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => sJ
     });
-    var dt = bt(1215);
-    async function qt(tt) {
-      const jt = await fetch(`${dt.clientSideServerUrls.s3Url}/${tt}`, {
+    var eJ = cJ(1215);
+    async function sJ(JJ) {
+      const ZJ = await fetch(`${eJ.clientSideServerUrls.s3Url}/${JJ}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === jt.status || 403 === jt.status) return null;
-      if (!jt.ok) throw new Error(`Failed to download the texture pack (${jt.status})`);
-      return await jt.json()
+      if (404 === ZJ.status || 403 === ZJ.status) return null;
+      if (!ZJ.ok) throw new Error(`Failed to download the texture pack (${ZJ.status})`);
+      return await ZJ.json()
     }
   },
-  5880: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Dt,
-      f: () => Qt,
-      g: () => Ct
+  5957: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => PJ,
+      i: () => xJ,
+      j: () => FJ
     });
-    var dt = bt(44),
-      qt = bt(1590),
-      Kt = bt(1204),
-      Wt = bt(1136);
+    var eJ = cJ(45),
+      sJ = cJ(1591),
+      nJ = cJ(1201),
+      WJ = cJ(1138);
 
-    function Dt() {
-      let tt = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+    function PJ() {
+      let JJ = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
       const {
-        userContext: jt
-      } = (0, Wt.d)(), [bt, Kt] = (0, dt.useState)((() => ({
-        loading: tt && jt.isLoggedIn(),
+        userContext: ZJ
+      } = (0, WJ.b)(), [cJ, nJ] = (0, eJ.useState)((() => ({
+        loading: JJ && ZJ.isLoggedIn(),
         eligibility: null
       })));
-      if ((0, dt.useEffect)((() => {
-          if (!tt || !jt.isLoggedIn()) return void Kt({
+      if ((0, eJ.useEffect)((() => {
+          if (!JJ || !ZJ.isLoggedIn()) return void nJ({
             loading: !1,
             eligibility: null
           });
-          let bt = !1;
-          return qt.c.getCreatorEligibility(jt).then((tt => {
-            bt || Kt({
+          let cJ = !1;
+          return sJ.b.getCreatorEligibility(ZJ).then((JJ => {
+            cJ || nJ({
               loading: !1,
-              eligibility: tt
+              eligibility: JJ
             })
-          })).catch((tt => {
-            console.warn("Failed to load creator eligibility", tt), bt || Kt({
+          })).catch((JJ => {
+            console.warn("Failed to load creator eligibility", JJ), cJ || nJ({
               loading: !1,
               eligibility: null
             })
           })), () => {
-            bt = !0
+            cJ = !0
           }
-        }), [jt, tt]), null === bt.eligibility) return bt;
-      const Dt = Date.now(),
+        }), [ZJ, JJ]), null === cJ.eligibility) return cJ;
+      const PJ = Date.now(),
         {
-          thumbnailUploadWait: Qt,
-          publishSuspendedUntil: Ct
-        } = bt.eligibility;
+          thumbnailUploadWait: xJ,
+          publishSuspendedUntil: FJ
+        } = cJ.eligibility;
       return {
-        loading: bt.loading,
+        loading: cJ.loading,
         eligibility: {
-          thumbnailUploadWait: null !== Qt && Qt.until > Dt ? Qt : null,
-          publishSuspendedUntil: null !== Ct && Ct > Dt ? Ct : null
+          thumbnailUploadWait: null !== xJ && xJ.until > PJ ? xJ : null,
+          publishSuspendedUntil: null !== FJ && FJ > PJ ? FJ : null
         }
       }
     }
 
-    function Qt() {
+    function xJ() {
       const {
-        t: tt,
-        selectedLanguage: jt
-      } = (0, Kt.J)();
-      return (bt, dt) => tt(bt, {
-        date: (0, Kt.h)(jt.code, bt, dt, {
+        t: JJ,
+        selectedLanguage: ZJ
+      } = (0, nJ.y)();
+      return (cJ, eJ) => JJ(cJ, {
+        date: (0, nJ.c)(ZJ.code, cJ, eJ, {
           dateStyle: "medium",
           timeStyle: "short"
         })
       })
     }
 
-    function Ct() {
+    function FJ() {
       const {
-        t: tt,
-        selectedLanguage: jt
-      } = (0, Kt.J)();
-      return bt => {
-        const dt = "worldBuilder:publishSuspended";
-        return tt(dt, {
-          date: (0, Kt.h)(jt.code, dt, bt, {
+        t: JJ,
+        selectedLanguage: ZJ
+      } = (0, nJ.y)();
+      return cJ => {
+        const eJ = "worldBuilder:publishSuspended";
+        return JJ(eJ, {
+          date: (0, nJ.c)(ZJ.code, eJ, cJ, {
             dateStyle: "medium",
             timeStyle: "short",
             timeZone: "UTC"
@@ -1836,121 +1836,121 @@ export const modules = {
       }
     }
   },
-  5992: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Rt
+  6064: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => jJ
     });
-    var dt = bt(44),
-      qt = bt(1412),
-      Kt = bt(1076),
-      Wt = bt(142),
-      Dt = bt(2961),
-      Qt = bt(1639),
-      Ct = bt(16),
-      Jt = bt(2063),
-      Vt = bt(1590),
-      pt = bt(5329),
-      It = bt(1461),
-      Tt = bt(2001),
-      nt = bt(1136),
-      ot = bt(1600),
-      rt = bt(5880);
+    var eJ = cJ(45),
+      sJ = cJ(1389),
+      nJ = cJ(1084),
+      WJ = cJ(150),
+      PJ = cJ(3048),
+      xJ = cJ(1646),
+      FJ = cJ(16),
+      iJ = cJ(2085),
+      hJ = cJ(1591),
+      SJ = cJ(5399),
+      RJ = cJ(1427),
+      CJ = cJ(2013),
+      tJ = cJ(1138),
+      gJ = cJ(1610),
+      pJ = cJ(5957);
 
-    function it(tt, jt) {
+    function qJ(JJ, ZJ) {
       return {
-        schematicId: tt.schematicId,
-        name: tt.name,
-        description: tt.description,
-        gamePublished: jt,
-        gameCategory: tt.gameCategory,
-        defaultGamemode: tt.defaultGamemode,
-        voidDeathHeight: tt.voidDeathHeight,
-        disableKeepInventory: tt.disableKeepInventory,
-        disableTpRequests: tt.disableTpRequests,
-        disableLobbySpawn: tt.disableLobbySpawn,
-        disableMobs: tt.disableMobs,
-        disableSpawnProtection: tt.disableSpawnProtection,
-        disableFallDamage: tt.disableFallDamage,
-        worldBorder: tt.worldBorder,
-        hideLobbyCode: tt.hideLobbyCode,
-        enableSmpMarketplace: tt.enableSmpMarketplace,
-        enableSurvivalGuns: tt.enableSurvivalGuns,
-        enableSpawnReset: tt.enableSpawnReset,
-        enableDayNight: tt.enableDayNight,
-        persistWorld: tt.persistWorld,
-        persistInventory: tt.persistInventory,
-        enableFluidFlow: tt.enableFluidFlow
+        schematicId: JJ.schematicId,
+        name: JJ.name,
+        description: JJ.description,
+        gamePublished: ZJ,
+        gameCategory: JJ.gameCategory,
+        defaultGamemode: JJ.defaultGamemode,
+        voidDeathHeight: JJ.voidDeathHeight,
+        disableKeepInventory: JJ.disableKeepInventory,
+        disableTpRequests: JJ.disableTpRequests,
+        disableLobbySpawn: JJ.disableLobbySpawn,
+        disableMobs: JJ.disableMobs,
+        disableSpawnProtection: JJ.disableSpawnProtection,
+        disableFallDamage: JJ.disableFallDamage,
+        worldBorder: JJ.worldBorder,
+        hideLobbyCode: JJ.hideLobbyCode,
+        enableSmpMarketplace: JJ.enableSmpMarketplace,
+        enableSurvivalGuns: JJ.enableSurvivalGuns,
+        enableSpawnReset: JJ.enableSpawnReset,
+        enableDayNight: JJ.enableDayNight,
+        persistWorld: JJ.persistWorld,
+        persistInventory: JJ.persistInventory,
+        enableFluidFlow: JJ.enableFluidFlow
       }
     }
 
-    function Rt(tt) {
-      var jt, bt;
+    function jJ(JJ) {
+      var ZJ, cJ;
       let {
-        onNavigateAway: Rt,
-        inSourceWorld: zt = !1,
-        canManage: lt = !0
+        onNavigateAway: jJ,
+        inSourceWorld: IJ = !1,
+        canManage: wJ = !0
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
       const {
-        userContext: Bt
-      } = (0, nt.d)(), Yt = (0, ot.useNavigatePreserveSearch)(), [Nt, vt] = (0, dt.useState)({
-        ...tt
-      }), [Ot, St] = (0, dt.useState)("Enter"), [Mt, Ht] = (0, dt.useState)(void 0), [ct, st] = (0, dt.useState)(!1), mt = (0, dt.useRef)(it(tt, tt.gamePublished)), et = (0, dt.useRef)(void 0), Ut = "Enter" === Ot, Gt = null !== (jt = null === (bt = (0, rt.d)(lt).eligibility) || void 0 === bt ? void 0 : bt.publishSuspendedUntil) && void 0 !== jt ? jt : null, xt = Bt.playerHasRank("developer") || Bt.playerHasRank("admin") || "Enter" === Ot && !1 !== Nt.schematicContainsSpawnBlock, ht = void 0 !== Mt && Mt !== et.current || JSON.stringify(it(Nt, Nt.gamePublished)) !== JSON.stringify(mt.current);
+        userContext: LJ
+      } = (0, tJ.b)(), AJ = (0, gJ.useNavigatePreserveSearch)(), [bJ, EJ] = (0, eJ.useState)({
+        ...JJ
+      }), [HJ, aJ] = (0, eJ.useState)("Enter"), [vJ, zJ] = (0, eJ.useState)(void 0), [QJ, VJ] = (0, eJ.useState)(!1), GJ = (0, eJ.useRef)(qJ(JJ, JJ.gamePublished)), kJ = (0, eJ.useRef)(void 0), dJ = "Enter" === HJ, MJ = null !== (ZJ = null === (cJ = (0, pJ.e)(wJ).eligibility) || void 0 === cJ ? void 0 : cJ.publishSuspendedUntil) && void 0 !== ZJ ? ZJ : null, YJ = LJ.playerHasRank("developer") || LJ.playerHasRank("admin") || "Enter" === HJ && !1 !== bJ.schematicContainsSpawnBlock, uJ = void 0 !== vJ && vJ !== kJ.current || JSON.stringify(qJ(bJ, bJ.gamePublished)) !== JSON.stringify(GJ.current);
 
-      function Zt(tt, jt) {
-        vt((bt => ({
-          ...bt,
-          [tt]: jt
+      function OJ(JJ, ZJ) {
+        EJ((cJ => ({
+          ...cJ,
+          [JJ]: ZJ
         })))
       }
-      const Pt = (0, dt.useCallback)((tt => {
-        et.current = tt, Ht(tt)
+      const KJ = (0, eJ.useCallback)((JJ => {
+        kJ.current = JJ, zJ(JJ)
       }), []);
 
-      function ut() {
-        return (0, Qt.r)((0, Kt.v)(Nt.schematicId), Nt)
+      function lJ() {
+        return (0, xJ.v)((0, nJ.u)(bJ.schematicId), bJ)
       }
 
-      function gt(tt, jt) {
-        St("Loading");
-        const bt = it(Nt, tt),
-          dt = Mt !== et.current ? Mt : void 0;
-        Vt.c.updateSchematic(Bt, bt, dt, jt).then((jt => {
+      function NJ(JJ, ZJ) {
+        aJ("Loading");
+        const cJ = qJ(bJ, JJ),
+          eJ = vJ !== kJ.current ? vJ : void 0;
+        hJ.b.updateSchematic(LJ, cJ, eJ, ZJ).then((ZJ => {
           let {
-            customTexturePackKey: dt
-          } = jt;
-          St("Success"), Zt("customTexturePackKey", dt), mt.current = bt, et.current = void 0, Ht(void 0), !tt || Nt.gamePublished || Rt || Tt.l.showGamePublished(Nt.name, ut()), setTimeout((() => {
-            Zt("gamePublished", tt), St("Enter")
+            customTexturePackKey: eJ
+          } = ZJ;
+          aJ("Success"), OJ("customTexturePackKey", eJ), GJ.current = cJ, kJ.current = void 0, zJ(void 0), !JJ || bJ.gamePublished || jJ || CJ.e.showGamePublished(bJ.name, lJ()), setTimeout((() => {
+            OJ("gamePublished", JJ), aJ("Enter")
           }), 1e3)
-        })).catch((tt => {
-          if (tt instanceof Wt.e && tt.errorMessageForUser === Dt.B && void 0 === jt) return St("Enter"), void st(!0);
-          var bt;
-          (console.error("Failed to save schematic:", tt), St("Error"), tt instanceof Wt.e && tt.errorMessageForUser) && It.NotificationProvider.showAlertPopup({
+        })).catch((JJ => {
+          if (JJ instanceof WJ.b && JJ.errorMessageForUser === PJ.I && void 0 === ZJ) return aJ("Enter"), void VJ(!0);
+          var cJ;
+          (console.error("Failed to save schematic:", JJ), aJ("Error"), JJ instanceof WJ.b && JJ.errorMessageForUser) && RJ.NotificationProvider.showAlertPopup({
             title: "worldBuilder:changesNotSaved",
-            subtitle: tt.errorMessageForUser,
+            subtitle: JJ.errorMessageForUser,
             textOpts: {
-              subtitle: null !== (bt = tt.errorMessageTranslationParams) && void 0 !== bt ? bt : void 0
+              subtitle: null !== (cJ = JJ.errorMessageTranslationParams) && void 0 !== cJ ? cJ : void 0
             },
             confirmText: "general:ok"
           });
           setTimeout((() => {
-            St("Enter")
+            aJ("Enter")
           }), 1e3)
         }))
       }
       return {
-        schematicData: Nt,
-        updateSchematicData: Zt,
-        setTexturePack: Ht,
-        initializeTexturePack: Pt,
-        updateState: Ot,
-        formEnabled: Ut,
-        publishFormEnabled: xt,
-        hasUnsavedChanges: ht,
-        publishSuspendedUntil: Gt,
-        canEditSourceWorld: !zt,
-        saveSchematic: gt,
+        schematicData: bJ,
+        updateSchematicData: OJ,
+        setTexturePack: zJ,
+        initializeTexturePack: KJ,
+        updateState: HJ,
+        formEnabled: dJ,
+        publishFormEnabled: YJ,
+        hasUnsavedChanges: uJ,
+        publishSuspendedUntil: MJ,
+        canEditSourceWorld: !IJ,
+        saveSchematic: NJ,
         unpublishSchematic: function() {
-          It.NotificationProvider.showPromptPopup({
+          RJ.NotificationProvider.showPromptPopup({
             icon: "rocket-launch",
             title: "worldBuilder:unpublishAsGameConfirmTitle",
             subtitle: "worldBuilder:unpublishAsGameConfirmSubtitle",
@@ -1958,117 +1958,117 @@ export const modules = {
             cancelText: "general:cancel",
             destructive: !0,
             unlockPointerKey: "unpublishGamePrompt"
-          }).getResult().then((tt => {
-            !0 === tt && gt(!1)
+          }).getResult().then((JJ => {
+            !0 === JJ && NJ(!1)
           }))
         },
-        askingPublishingPolicy: ct,
-        answerPublishingPolicy: function(tt) {
-          st(!1), tt && gt(!0, Dt.C)
+        askingPublishingPolicy: QJ,
+        answerPublishingPolicy: function(JJ) {
+          VJ(!1), JJ && NJ(!0, PJ.K)
         },
         editSourceWorld: function() {
-          St("Loading"), pt.c.getSourceWorld(Nt.schematicId).then((tt => {
-            Jt.gameBridge.send("leaveGame", {
+          aJ("Loading"), SJ.c.getSourceWorld(bJ.schematicId).then((JJ => {
+            iJ.gameBridge.send("leaveGame", {
               reloadPath: "/"
-            }), (0, Ct.j)("other"), Yt((0, qt.e)("classic", tt)), null === Rt || void 0 === Rt || Rt()
-          })).catch((tt => {
-            console.error("Failed to get source world:", tt), St("Error"), setTimeout((() => {
-              St("Enter")
+            }), (0, FJ.m)("other"), AJ((0, sJ.c)("classic", JJ)), null === jJ || void 0 === jJ || jJ()
+          })).catch((JJ => {
+            console.error("Failed to get source world:", JJ), aJ("Error"), setTimeout((() => {
+              aJ("Enter")
             }), 1e3)
           }))
         },
         playGame: function() {
-          Jt.gameBridge.send("leaveGame", {
+          iJ.gameBridge.send("leaveGame", {
             reloadPath: "/"
-          }), Yt(ut()), null === Rt || void 0 === Rt || Rt()
+          }), AJ(lJ()), null === jJ || void 0 === jJ || jJ()
         }
       }
     }
   },
-  5739: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Kt,
-      f: () => pt,
-      i: () => Qt,
-      j: () => Tt,
-      m: () => Ct,
-      o: () => It
+  5831: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => nJ,
+      h: () => SJ,
+      l: () => xJ,
+      n: () => CJ,
+      o: () => FJ,
+      p: () => RJ
     });
-    var dt = bt(5747),
-      qt = bt(5751);
-    const Kt = !1,
-      Wt = dt.g.map((tt => {
-        const jt = [];
-        for (let Kt = 1; Kt <= tt.reach; Kt++) jt.push(qt.h[(0, dt.f)(tt.source, Kt)].id);
-        const bt = "water" === tt.family;
+    var eJ = cJ(5833),
+      sJ = cJ(5835);
+    const nJ = !1,
+      WJ = eJ.i.map((JJ => {
+        const ZJ = [];
+        for (let nJ = 1; nJ <= JJ.reach; nJ++) ZJ.push(sJ.k[(0, eJ.h)(JJ.source, nJ)].id);
+        const cJ = "water" === JJ.family;
         return Object.freeze({
-          name: tt.kind,
-          family: tt.family,
-          reach: tt.reach,
-          stepTicks: bt ? 5 : 10,
-          slopeDistance: bt ? 4 : 2,
-          sourceId: qt.h[tt.source].id,
-          fallingId: qt.h[(0, dt.d)(tt.source)].id,
-          flowingIds: Object.freeze(jt),
-          makesSources: bt,
-          stillId: qt.h[tt.still].id
+          name: JJ.kind,
+          family: JJ.family,
+          reach: JJ.reach,
+          stepTicks: cJ ? 5 : 10,
+          slopeDistance: cJ ? 4 : 2,
+          sourceId: sJ.k[JJ.source].id,
+          fallingId: sJ.k[(0, eJ.d)(JJ.source)].id,
+          flowingIds: Object.freeze(ZJ),
+          makesSources: cJ,
+          stillId: sJ.k[JJ.still].id
         })
       })),
-      Dt = new Map;
-    for (const nt of Wt) Dt.set(nt.sourceId, Object.freeze({
-      kind: nt,
+      PJ = new Map;
+    for (const tJ of WJ) PJ.set(tJ.sourceId, Object.freeze({
+      kind: tJ,
       state: "source",
       distance: 0
-    })), Dt.set(nt.fallingId, Object.freeze({
-      kind: nt,
+    })), PJ.set(tJ.fallingId, Object.freeze({
+      kind: tJ,
       state: "falling",
       distance: 0
-    })), nt.flowingIds.forEach(((tt, jt) => {
-      Dt.set(tt, Object.freeze({
-        kind: nt,
+    })), tJ.flowingIds.forEach(((JJ, ZJ) => {
+      PJ.set(JJ, Object.freeze({
+        kind: tJ,
         state: "flowing",
-        distance: jt + 1
+        distance: ZJ + 1
       }))
     }));
 
-    function Qt(tt) {
-      return Wt.find((jt => jt.name === tt))
+    function xJ(JJ) {
+      return WJ.find((ZJ => ZJ.name === JJ))
     }
 
-    function Ct(tt) {
-      return null === tt ? void 0 : Dt.get(tt)
+    function FJ(JJ) {
+      return null === JJ ? void 0 : PJ.get(JJ)
     }
-    const Jt = new Uint8Array(65536);
-    for (const [nt, ot] of Dt) Jt[nt] = "source" === ot.state ? 1 : 2;
-    const Vt = new Map;
-    for (const nt of Wt) Vt.set(nt.stillId, nt.family);
+    const iJ = new Uint8Array(65536);
+    for (const [tJ, gJ] of PJ) iJ[tJ] = "source" === gJ.state ? 1 : 2;
+    const hJ = new Map;
+    for (const tJ of WJ) hJ.set(tJ.stillId, tJ.family);
 
-    function pt(tt) {
-      var jt, bt;
-      return null !== (jt = null === (bt = Ct(tt)) || void 0 === bt ? void 0 : bt.kind.family) && void 0 !== jt ? jt : It(tt)
+    function SJ(JJ) {
+      var ZJ, cJ;
+      return null !== (ZJ = null === (cJ = FJ(JJ)) || void 0 === cJ ? void 0 : cJ.kind.family) && void 0 !== ZJ ? ZJ : RJ(JJ)
     }
 
-    function It(tt) {
-      var jt;
-      return null === tt ? null : null !== (jt = Vt.get(tt)) && void 0 !== jt ? jt : null
+    function RJ(JJ) {
+      var ZJ;
+      return null === JJ ? null : null !== (ZJ = hJ.get(JJ)) && void 0 !== ZJ ? ZJ : null
     }
-    qt.h.Obsidian.id, qt.h["Messy Stone"].id;
+    sJ.k.Obsidian.id, sJ.k["Messy Stone"].id;
 
-    function Tt() {
-      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : function() {
-        let tt = 0;
-        for (const jt of Wt) tt = Math.max(tt, jt.stillId, jt.sourceId, jt.fallingId, ...jt.flowingIds);
-        return tt
+    function CJ() {
+      let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : function() {
+        let JJ = 0;
+        for (const ZJ of WJ) JJ = Math.max(JJ, ZJ.stillId, ZJ.sourceId, ZJ.fallingId, ...ZJ.flowingIds);
+        return JJ
       }() + 1;
-      const jt = new Uint8Array(tt);
-      for (const bt of Wt) {
-        const dt = ("water" === bt.family ? 1 : 2) << 4;
-        for (const qt of [bt.stillId, bt.sourceId, bt.fallingId, ...bt.flowingIds]) qt < tt && (jt[qt] = dt)
+      const ZJ = new Uint8Array(JJ);
+      for (const cJ of WJ) {
+        const eJ = ("water" === cJ.family ? 1 : 2) << 4;
+        for (const sJ of [cJ.stillId, cJ.sourceId, cJ.fallingId, ...cJ.flowingIds]) sJ < JJ && (ZJ[sJ] = eJ)
       }
-      return jt
+      return ZJ
     }
   },
-  5728: () => {}
+  5816: () => {}
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

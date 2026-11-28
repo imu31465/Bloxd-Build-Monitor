@@ -1,114 +1,114 @@
-/*! For license information please see 2ftl9.306.3df6f5be.chunk.js.LICENSE.txt */
+/*! For license information please see 75ii39.306.23375c84.chunk.js.LICENSE.txt */
 export const id = 306;
 export const ids = [306];
 export const modules = {
-    42378: (tt, jt, bt) => {
-        bt.r(jt), bt.d(jt, {
-          ActionCodeOperation: () => pt,
-          ActionCodeURL: () => wj,
-          AuthCredential: () => hj,
-          AuthErrorCodes: () => rt,
-          EmailAuthCredential: () => Fj,
-          EmailAuthProvider: () => tb,
-          FacebookAuthProvider: () => qb,
-          FactorId: () => Qt,
-          GithubAuthProvider: () => Wb,
-          GoogleAuthProvider: () => Kb,
-          OAuthCredential: () => Lj,
-          OAuthProvider: () => db,
-          OperationType: () => Vt,
-          PhoneAuthCredential: () => fj,
-          PhoneAuthProvider: () => qq,
-          PhoneMultiFactorGenerator: () => dK,
-          ProviderId: () => Ct,
-          RecaptchaVerifier: () => fd,
-          SAMLAuthProvider: () => ab,
-          SignInMethod: () => Jt,
-          TotpMultiFactorGenerator: () => qK,
-          TotpSecret: () => WK,
-          TwitterAuthProvider: () => Qb,
-          applyActionCode: () => sb,
-          beforeAuthStateChanged: () => Kd,
-          browserLocalPersistence: () => ld,
-          browserPopupRedirectResolver: () => tK,
-          browserSessionPersistence: () => Yd,
-          checkActionCode: () => mb,
-          confirmPasswordReset: () => cb,
-          connectAuthEmulator: () => Uj,
-          createUserWithEmailAndPassword: () => Ub,
-          debugErrorMap: () => Tt,
-          deleteUser: () => Jd,
-          fetchSignInMethodsForEmail: () => Pb,
-          getAdditionalUserInfo: () => jd,
-          getAuth: () => IK,
-          getIdToken: () => Ft,
-          getIdTokenResult: () => yt,
-          getMultiFactorResolver: () => Id,
-          getRedirectResult: () => vq,
-          inMemoryPersistence: () => aj,
-          indexedDBLocalPersistence: () => Zd,
-          initializeAuth: () => ej,
-          initializeRecaptchaConfig: () => dd,
-          isSignInWithEmailLink: () => hb,
-          linkWithCredential: () => Bb,
-          linkWithPhoneNumber: () => tq,
-          linkWithPopup: () => Iq,
-          linkWithRedirect: () => Nq,
-          multiFactor: () => od,
-          onAuthStateChanged: () => Wd,
-          onIdTokenChanged: () => qd,
-          parseActionCodeURL: () => Aj,
-          prodErrorMap: () => nt,
-          reauthenticateWithCredential: () => Yb,
-          reauthenticateWithPhoneNumber: () => jq,
-          reauthenticateWithPopup: () => pq,
-          reauthenticateWithRedirect: () => Yq,
-          reload: () => jj,
-          sendEmailVerification: () => ub,
-          sendPasswordResetEmail: () => Hb,
-          sendSignInLinkToEmail: () => xb,
-          setPersistence: () => bd,
-          signInAnonymously: () => pb,
-          signInWithCredential: () => lb,
-          signInWithCustomToken: () => Nb,
-          signInWithEmailAndPassword: () => Gb,
-          signInWithEmailLink: () => Zb,
-          signInWithPhoneNumber: () => Ad,
-          signInWithPopup: () => Vq,
-          signInWithRedirect: () => Bq,
-          signOut: () => Cd,
-          unlink: () => ob,
-          updateCurrentUser: () => Qd,
-          updateEmail: () => Eb,
-          updatePassword: () => Fb,
-          updatePhoneNumber: () => dq,
-          updateProfile: () => Xb,
-          useDeviceLanguage: () => Dd,
-          verifyBeforeUpdateEmail: () => gb,
-          verifyPasswordResetCode: () => eb
+    42511: (JJ, ZJ, cJ) => {
+        cJ.r(ZJ), cJ.d(ZJ, {
+          ActionCodeOperation: () => SJ,
+          ActionCodeURL: () => UZ,
+          AuthCredential: () => uZ,
+          AuthErrorCodes: () => pJ,
+          EmailAuthCredential: () => BZ,
+          EmailAuthProvider: () => oZ,
+          FacebookAuthProvider: () => ec,
+          FactorId: () => xJ,
+          GithubAuthProvider: () => nc,
+          GoogleAuthProvider: () => sc,
+          OAuthCredential: () => mZ,
+          OAuthProvider: () => cc,
+          OperationType: () => hJ,
+          PhoneAuthCredential: () => XZ,
+          PhoneAuthProvider: () => cs,
+          PhoneMultiFactorGenerator: () => cn,
+          ProviderId: () => FJ,
+          RecaptchaVerifier: () => me,
+          SAMLAuthProvider: () => Pc,
+          SignInMethod: () => iJ,
+          TotpMultiFactorGenerator: () => en,
+          TotpSecret: () => nn,
+          TwitterAuthProvider: () => xc,
+          applyActionCode: () => Vc,
+          beforeAuthStateChanged: () => se,
+          browserLocalPersistence: () => je,
+          browserPopupRedirectResolver: () => os,
+          browserSessionPersistence: () => we,
+          checkActionCode: () => Gc,
+          confirmPasswordReset: () => Qc,
+          connectAuthEmulator: () => dZ,
+          createUserWithEmailAndPassword: () => dc,
+          debugErrorMap: () => CJ,
+          deleteUser: () => Fe,
+          fetchSignInMethodsForEmail: () => Kc,
+          getAdditionalUserInfo: () => Je,
+          getAuth: () => Cn,
+          getIdToken: () => BJ,
+          getIdTokenResult: () => rJ,
+          getMultiFactorResolver: () => Se,
+          getRedirectResult: () => Es,
+          inMemoryPersistence: () => PZ,
+          indexedDBLocalPersistence: () => Ye,
+          initializeAuth: () => kZ,
+          initializeRecaptchaConfig: () => ce,
+          isSignInWithEmailLink: () => uc,
+          linkWithCredential: () => Lc,
+          linkWithPhoneNumber: () => Ue,
+          linkWithPopup: () => Ss,
+          linkWithRedirect: () => bs,
+          multiFactor: () => te,
+          onAuthStateChanged: () => ne,
+          onIdTokenChanged: () => ee,
+          parseActionCodeURL: () => TZ,
+          prodErrorMap: () => tJ,
+          reauthenticateWithCredential: () => Ac,
+          reauthenticateWithPhoneNumber: () => Te,
+          reauthenticateWithPopup: () => hs,
+          reauthenticateWithRedirect: () => As,
+          reload: () => JZ,
+          sendEmailVerification: () => lc,
+          sendPasswordResetEmail: () => zc,
+          sendSignInLinkToEmail: () => Yc,
+          setPersistence: () => Ze,
+          signInAnonymously: () => Sc,
+          signInWithCredential: () => wc,
+          signInWithCustomToken: () => bc,
+          signInWithEmailAndPassword: () => Mc,
+          signInWithEmailLink: () => Oc,
+          signInWithPhoneNumber: () => Xe,
+          signInWithPopup: () => is,
+          signInWithRedirect: () => Ls,
+          signOut: () => xe,
+          unlink: () => gc,
+          updateCurrentUser: () => Pe,
+          updateEmail: () => Dc,
+          updatePassword: () => Bc,
+          updatePhoneNumber: () => Zs,
+          updateProfile: () => yc,
+          useDeviceLanguage: () => We,
+          verifyBeforeUpdateEmail: () => Nc,
+          verifyPasswordResetCode: () => kc
         });
-        var dt = bt(42360),
-          qt = bt(42344);
+        var eJ = cJ(42493),
+          sJ = cJ(42483);
 
-        function Kt(tt, jt) {
-          var bt = {};
-          for (var dt in tt) Object.prototype.hasOwnProperty.call(tt, dt) && jt.indexOf(dt) < 0 && (bt[dt] = tt[dt]);
-          if (null != tt && "function" === typeof Object.getOwnPropertySymbols) {
-            var qt = 0;
-            for (dt = Object.getOwnPropertySymbols(tt); qt < dt.length; qt++) jt.indexOf(dt[qt]) < 0 && Object.prototype.propertyIsEnumerable.call(tt, dt[qt]) && (bt[dt[qt]] = tt[dt[qt]])
+        function nJ(JJ, ZJ) {
+          var cJ = {};
+          for (var eJ in JJ) Object.prototype.hasOwnProperty.call(JJ, eJ) && ZJ.indexOf(eJ) < 0 && (cJ[eJ] = JJ[eJ]);
+          if (null != JJ && "function" === typeof Object.getOwnPropertySymbols) {
+            var sJ = 0;
+            for (eJ = Object.getOwnPropertySymbols(JJ); sJ < eJ.length; sJ++) ZJ.indexOf(eJ[sJ]) < 0 && Object.prototype.propertyIsEnumerable.call(JJ, eJ[sJ]) && (cJ[eJ[sJ]] = JJ[eJ[sJ]])
           }
-          return bt
+          return cJ
         }
         Object.create;
         Object.create;
         "function" === typeof SuppressedError && SuppressedError;
-        var Wt = bt(42368),
-          Dt = bt(42353);
-        const Qt = {
+        var WJ = cJ(42502),
+          PJ = cJ(42486);
+        const xJ = {
             PHONE: "phone",
             TOTP: "totp"
           },
-          Ct = {
+          FJ = {
             FACEBOOK: "facebook.com",
             GITHUB: "github.com",
             GOOGLE: "google.com",
@@ -116,7 +116,7 @@ export const modules = {
             PHONE: "phone",
             TWITTER: "twitter.com"
           },
-          Jt = {
+          iJ = {
             EMAIL_LINK: "emailLink",
             EMAIL_PASSWORD: "password",
             FACEBOOK: "facebook.com",
@@ -125,12 +125,12 @@ export const modules = {
             PHONE: "phone",
             TWITTER: "twitter.com"
           },
-          Vt = {
+          hJ = {
             LINK: "link",
             REAUTHENTICATE: "reauthenticate",
             SIGN_IN: "signIn"
           },
-          pt = {
+          SJ = {
             EMAIL_SIGNIN: "EMAIL_SIGNIN",
             PASSWORD_RESET: "PASSWORD_RESET",
             RECOVER_EMAIL: "RECOVER_EMAIL",
@@ -139,12 +139,12 @@ export const modules = {
             VERIFY_EMAIL: "VERIFY_EMAIL"
           };
 
-        function It() {
+        function RJ() {
           return {
             "dependent-sdk-initialized-before-auth": "Another Firebase SDK was initialized and is trying to use Auth before Auth is initialized. Please be sure to call `initializeAuth` or `getAuth` before starting any other Firebase SDK."
           }
         }
-        const Tt = function() {
+        const CJ = function() {
             return {
               "admin-restricted-operation": "This operation is restricted to administrators only.",
               "argument-error": "",
@@ -253,11 +253,11 @@ export const modules = {
               "invalid-recaptcha-version": "The reCAPTCHA version is invalid when sending request to the backend."
             }
           },
-          nt = It,
-          ot = new dt.e("auth", "Firebase", {
+          tJ = RJ,
+          gJ = new eJ.h("auth", "Firebase", {
             "dependent-sdk-initialized-before-auth": "Another Firebase SDK was initialized and is trying to use Auth before Auth is initialized. Please be sure to call `initializeAuth` or `getAuth` before starting any other Firebase SDK."
           }),
-          rt = {
+          pJ = {
             ADMIN_ONLY_OPERATION: "auth/admin-restricted-operation",
             ARGUMENT_ERROR: "auth/argument-error",
             APP_NOT_AUTHORIZED: "auth/app-not-authorized",
@@ -362,108 +362,108 @@ export const modules = {
             INVALID_RECAPTCHA_VERSION: "auth/invalid-recaptcha-version",
             INVALID_REQ_TYPE: "auth/invalid-req-type"
           },
-          it = new Wt.e("@firebase/auth");
+          qJ = new WJ.d("@firebase/auth");
 
-        function Rt(tt) {
-          if (it.logLevel <= Wt.d.ERROR) {
-            for (var jt = arguments.length, bt = new Array(jt > 1 ? jt - 1 : 0), dt = 1; dt < jt; dt++) bt[dt - 1] = arguments[dt];
-            it.error(`Auth (${qt.h}): ${tt}`, ...bt)
+        function jJ(JJ) {
+          if (qJ.logLevel <= WJ.b.ERROR) {
+            for (var ZJ = arguments.length, cJ = new Array(ZJ > 1 ? ZJ - 1 : 0), eJ = 1; eJ < ZJ; eJ++) cJ[eJ - 1] = arguments[eJ];
+            qJ.error(`Auth (${sJ.h}): ${JJ}`, ...cJ)
           }
         }
 
-        function zt(tt) {
-          for (var jt = arguments.length, bt = new Array(jt > 1 ? jt - 1 : 0), dt = 1; dt < jt; dt++) bt[dt - 1] = arguments[dt];
-          throw Nt(tt, ...bt)
+        function IJ(JJ) {
+          for (var ZJ = arguments.length, cJ = new Array(ZJ > 1 ? ZJ - 1 : 0), eJ = 1; eJ < ZJ; eJ++) cJ[eJ - 1] = arguments[eJ];
+          throw bJ(JJ, ...cJ)
         }
 
-        function lt(tt) {
-          for (var jt = arguments.length, bt = new Array(jt > 1 ? jt - 1 : 0), dt = 1; dt < jt; dt++) bt[dt - 1] = arguments[dt];
-          return Nt(tt, ...bt)
+        function wJ(JJ) {
+          for (var ZJ = arguments.length, cJ = new Array(ZJ > 1 ? ZJ - 1 : 0), eJ = 1; eJ < ZJ; eJ++) cJ[eJ - 1] = arguments[eJ];
+          return bJ(JJ, ...cJ)
         }
 
-        function Bt(tt, jt, bt) {
-          const qt = Object.assign(Object.assign({}, nt()), {
-            [jt]: bt
+        function LJ(JJ, ZJ, cJ) {
+          const sJ = Object.assign(Object.assign({}, tJ()), {
+            [ZJ]: cJ
           });
-          return new dt.e("auth", "Firebase", qt).create(jt, {
-            appName: tt.name
+          return new eJ.h("auth", "Firebase", sJ).create(ZJ, {
+            appName: JJ.name
           })
         }
 
-        function Yt(tt, jt, bt) {
-          if (!(jt instanceof bt)) throw bt.name !== jt.constructor.name && zt(tt, "argument-error"), Bt(tt, "argument-error", `Type of ${jt.constructor.name} does not match expected instance.Did you pass a reference from a different Auth SDK?`)
+        function AJ(JJ, ZJ, cJ) {
+          if (!(ZJ instanceof cJ)) throw cJ.name !== ZJ.constructor.name && IJ(JJ, "argument-error"), LJ(JJ, "argument-error", `Type of ${ZJ.constructor.name} does not match expected instance.Did you pass a reference from a different Auth SDK?`)
         }
 
-        function Nt(tt) {
-          for (var jt = arguments.length, bt = new Array(jt > 1 ? jt - 1 : 0), dt = 1; dt < jt; dt++) bt[dt - 1] = arguments[dt];
-          if ("string" !== typeof tt) {
-            const jt = bt[0],
-              dt = [...bt.slice(1)];
-            return dt[0] && (dt[0].appName = tt.name), tt._errorFactory.create(jt, ...dt)
+        function bJ(JJ) {
+          for (var ZJ = arguments.length, cJ = new Array(ZJ > 1 ? ZJ - 1 : 0), eJ = 1; eJ < ZJ; eJ++) cJ[eJ - 1] = arguments[eJ];
+          if ("string" !== typeof JJ) {
+            const ZJ = cJ[0],
+              eJ = [...cJ.slice(1)];
+            return eJ[0] && (eJ[0].appName = JJ.name), JJ._errorFactory.create(ZJ, ...eJ)
           }
-          return ot.create(tt, ...bt)
+          return gJ.create(JJ, ...cJ)
         }
 
-        function vt(tt, jt) {
-          if (!tt) {
-            for (var bt = arguments.length, dt = new Array(bt > 2 ? bt - 2 : 0), qt = 2; qt < bt; qt++) dt[qt - 2] = arguments[qt];
-            throw Nt(jt, ...dt)
+        function EJ(JJ, ZJ) {
+          if (!JJ) {
+            for (var cJ = arguments.length, eJ = new Array(cJ > 2 ? cJ - 2 : 0), sJ = 2; sJ < cJ; sJ++) eJ[sJ - 2] = arguments[sJ];
+            throw bJ(ZJ, ...eJ)
           }
         }
 
-        function Ot(tt) {
-          const jt = "INTERNAL ASSERTION FAILED: " + tt;
-          throw Rt(jt), new Error(jt)
+        function HJ(JJ) {
+          const ZJ = "INTERNAL ASSERTION FAILED: " + JJ;
+          throw jJ(ZJ), new Error(ZJ)
         }
 
-        function St(tt, jt) {
-          tt || Ot(jt)
+        function aJ(JJ, ZJ) {
+          JJ || HJ(ZJ)
         }
 
-        function Mt() {
-          var tt;
-          return "undefined" !== typeof self && (null === (tt = self.location) || void 0 === tt ? void 0 : tt.href) || ""
+        function vJ() {
+          var JJ;
+          return "undefined" !== typeof self && (null === (JJ = self.location) || void 0 === JJ ? void 0 : JJ.href) || ""
         }
 
-        function Ht() {
-          return "http:" === ct() || "https:" === ct()
+        function zJ() {
+          return "http:" === QJ() || "https:" === QJ()
         }
 
-        function ct() {
-          var tt;
-          return "undefined" !== typeof self && (null === (tt = self.location) || void 0 === tt ? void 0 : tt.protocol) || null
+        function QJ() {
+          var JJ;
+          return "undefined" !== typeof self && (null === (JJ = self.location) || void 0 === JJ ? void 0 : JJ.protocol) || null
         }
-        class st {
-          constructor(tt, jt) {
-            this.shortDelay = tt, this.longDelay = jt, St(jt > tt, "Short delay should be less than long delay!"), this.isMobile = (0, dt.bb)() || (0, dt.cb)()
+        class VJ {
+          constructor(JJ, ZJ) {
+            this.shortDelay = JJ, this.longDelay = ZJ, aJ(ZJ > JJ, "Short delay should be less than long delay!"), this.isMobile = (0, eJ.bb)() || (0, eJ.cb)()
           }
           get() {
-            return "undefined" !== typeof navigator && navigator && "onLine" in navigator && "boolean" === typeof navigator.onLine && (Ht() || (0, dt.Q)() || "connection" in navigator) && !navigator.onLine ? Math.min(5e3, this.shortDelay) : this.isMobile ? this.longDelay : this.shortDelay
+            return "undefined" !== typeof navigator && navigator && "onLine" in navigator && "boolean" === typeof navigator.onLine && (zJ() || (0, eJ.Q)() || "connection" in navigator) && !navigator.onLine ? Math.min(5e3, this.shortDelay) : this.isMobile ? this.longDelay : this.shortDelay
           }
         }
 
-        function mt(tt, jt) {
-          St(tt.emulator, "Emulator should always be set here");
+        function GJ(JJ, ZJ) {
+          aJ(JJ.emulator, "Emulator should always be set here");
           const {
-            url: bt
-          } = tt.emulator;
-          return jt ? `${bt}${jt.startsWith("/")?jt.slice(1):jt}` : bt
+            url: cJ
+          } = JJ.emulator;
+          return ZJ ? `${cJ}${ZJ.startsWith("/")?ZJ.slice(1):ZJ}` : cJ
         }
-        class et {
-          static initialize(tt, jt, bt) {
-            this.fetchImpl = tt, jt && (this.headersImpl = jt), bt && (this.responseImpl = bt)
+        class kJ {
+          static initialize(JJ, ZJ, cJ) {
+            this.fetchImpl = JJ, ZJ && (this.headersImpl = ZJ), cJ && (this.responseImpl = cJ)
           }
           static fetch() {
-            return this.fetchImpl ? this.fetchImpl : "undefined" !== typeof self && "fetch" in self ? self.fetch : void Ot("Could not find fetch implementation, make sure you call FetchProvider.initialize() with an appropriate polyfill")
+            return this.fetchImpl ? this.fetchImpl : "undefined" !== typeof self && "fetch" in self ? self.fetch : void HJ("Could not find fetch implementation, make sure you call FetchProvider.initialize() with an appropriate polyfill")
           }
           static headers() {
-            return this.headersImpl ? this.headersImpl : "undefined" !== typeof self && "Headers" in self ? self.Headers : void Ot("Could not find Headers implementation, make sure you call FetchProvider.initialize() with an appropriate polyfill")
+            return this.headersImpl ? this.headersImpl : "undefined" !== typeof self && "Headers" in self ? self.Headers : void HJ("Could not find Headers implementation, make sure you call FetchProvider.initialize() with an appropriate polyfill")
           }
           static response() {
-            return this.responseImpl ? this.responseImpl : "undefined" !== typeof self && "Response" in self ? self.Response : void Ot("Could not find Response implementation, make sure you call FetchProvider.initialize() with an appropriate polyfill")
+            return this.responseImpl ? this.responseImpl : "undefined" !== typeof self && "Response" in self ? self.Response : void HJ("Could not find Response implementation, make sure you call FetchProvider.initialize() with an appropriate polyfill")
           }
         }
-        const Ut = {
+        const dJ = {
             CREDENTIAL_MISMATCH: "custom-token-mismatch",
             MISSING_CUSTOM_TOKEN: "internal-error",
             INVALID_IDENTIFIER: "invalid-email",
@@ -511,74 +511,74 @@ export const modules = {
             INVALID_RECAPTCHA_VERSION: "invalid-recaptcha-version",
             INVALID_REQ_TYPE: "invalid-req-type"
           },
-          Gt = new st(3e4, 6e4);
+          MJ = new VJ(3e4, 6e4);
 
-        function xt(tt, jt) {
-          return tt.tenantId && !jt.tenantId ? Object.assign(Object.assign({}, jt), {
-            tenantId: tt.tenantId
-          }) : jt
+        function YJ(JJ, ZJ) {
+          return JJ.tenantId && !ZJ.tenantId ? Object.assign(Object.assign({}, ZJ), {
+            tenantId: JJ.tenantId
+          }) : ZJ
         }
-        async function ht(tt, jt, bt, qt) {
-          return Zt(tt, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, (async () => {
-            let Kt = {},
-              Wt = {};
-            qt && ("GET" === jt ? Wt = qt : Kt = {
-              body: JSON.stringify(qt)
+        async function uJ(JJ, ZJ, cJ, sJ) {
+          return OJ(JJ, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, (async () => {
+            let nJ = {},
+              WJ = {};
+            sJ && ("GET" === ZJ ? WJ = sJ : nJ = {
+              body: JSON.stringify(sJ)
             });
-            const Dt = (0, dt.gb)(Object.assign({
-                key: tt.config.apiKey
-              }, Wt)).slice(1),
-              Qt = await tt._getAdditionalHeaders();
-            return Qt["Content-Type"] = "application/json", tt.languageCode && (Qt["X-Firebase-Locale"] = tt.languageCode), et.fetch()(ut(tt, tt.config.apiHost, bt, Dt), Object.assign({
-              method: jt,
-              headers: Qt,
+            const PJ = (0, eJ.jb)(Object.assign({
+                key: JJ.config.apiKey
+              }, WJ)).slice(1),
+              xJ = await JJ._getAdditionalHeaders();
+            return xJ["Content-Type"] = "application/json", JJ.languageCode && (xJ["X-Firebase-Locale"] = JJ.languageCode), kJ.fetch()(lJ(JJ, JJ.config.apiHost, cJ, PJ), Object.assign({
+              method: ZJ,
+              headers: xJ,
               referrerPolicy: "no-referrer"
-            }, Kt))
+            }, nJ))
           }))
         }
-        async function Zt(tt, jt, bt) {
-          tt._canInitEmulator = !1;
-          const qt = Object.assign(Object.assign({}, Ut), jt);
+        async function OJ(JJ, ZJ, cJ) {
+          JJ._canInitEmulator = !1;
+          const sJ = Object.assign(Object.assign({}, dJ), ZJ);
           try {
-            const jt = new gt(tt),
-              dt = await Promise.race([bt(), jt.promise]);
-            jt.clearNetworkTimeout();
-            const Kt = await dt.json();
-            if ("needConfirmation" in Kt) throw Xt(tt, "account-exists-with-different-credential", Kt);
-            if (dt.ok && !("errorMessage" in Kt)) return Kt;
+            const ZJ = new NJ(JJ),
+              eJ = await Promise.race([cJ(), ZJ.promise]);
+            ZJ.clearNetworkTimeout();
+            const nJ = await eJ.json();
+            if ("needConfirmation" in nJ) throw yJ(JJ, "account-exists-with-different-credential", nJ);
+            if (eJ.ok && !("errorMessage" in nJ)) return nJ;
             {
-              const jt = dt.ok ? Kt.errorMessage : Kt.error.message,
-                [bt, Wt] = jt.split(" : ");
-              if ("FEDERATED_USER_ID_ALREADY_LINKED" === bt) throw Xt(tt, "credential-already-in-use", Kt);
-              if ("EMAIL_EXISTS" === bt) throw Xt(tt, "email-already-in-use", Kt);
-              if ("USER_DISABLED" === bt) throw Xt(tt, "user-disabled", Kt);
-              const Dt = qt[bt] || bt.toLowerCase().replace(/[_\s]+/g, "-");
-              if (Wt) throw Bt(tt, Dt, Wt);
-              zt(tt, Dt)
+              const ZJ = eJ.ok ? nJ.errorMessage : nJ.error.message,
+                [cJ, WJ] = ZJ.split(" : ");
+              if ("FEDERATED_USER_ID_ALREADY_LINKED" === cJ) throw yJ(JJ, "credential-already-in-use", nJ);
+              if ("EMAIL_EXISTS" === cJ) throw yJ(JJ, "email-already-in-use", nJ);
+              if ("USER_DISABLED" === cJ) throw yJ(JJ, "user-disabled", nJ);
+              const PJ = sJ[cJ] || cJ.toLowerCase().replace(/[_\s]+/g, "-");
+              if (WJ) throw LJ(JJ, PJ, WJ);
+              IJ(JJ, PJ)
             }
-          } catch (Kt) {
-            if (Kt instanceof dt.i) throw Kt;
-            zt(tt, "network-request-failed", {
-              message: String(Kt)
+          } catch (nJ) {
+            if (nJ instanceof eJ.i) throw nJ;
+            IJ(JJ, "network-request-failed", {
+              message: String(nJ)
             })
           }
         }
-        async function Pt(tt, jt, bt, dt) {
-          let qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-          const Kt = await ht(tt, jt, bt, dt, qt);
-          return "mfaPendingCredential" in Kt && zt(tt, "multi-factor-auth-required", {
-            _serverResponse: Kt
-          }), Kt
+        async function KJ(JJ, ZJ, cJ, eJ) {
+          let sJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+          const nJ = await uJ(JJ, ZJ, cJ, eJ, sJ);
+          return "mfaPendingCredential" in nJ && IJ(JJ, "multi-factor-auth-required", {
+            _serverResponse: nJ
+          }), nJ
         }
 
-        function ut(tt, jt, bt, dt) {
-          const qt = `${jt}${bt}?${dt}`;
-          return tt.config.emulator ? mt(tt.config, qt) : `${tt.config.apiScheme}://${qt}`
+        function lJ(JJ, ZJ, cJ, eJ) {
+          const sJ = `${ZJ}${cJ}?${eJ}`;
+          return JJ.config.emulator ? GJ(JJ.config, sJ) : `${JJ.config.apiScheme}://${sJ}`
         }
-        class gt {
-          constructor(tt) {
-            this.auth = tt, this.timer = null, this.promise = new Promise(((tt, jt) => {
-              this.timer = setTimeout((() => jt(lt(this.auth, "network-request-failed"))), Gt.get())
+        class NJ {
+          constructor(JJ) {
+            this.auth = JJ, this.timer = null, this.promise = new Promise(((JJ, ZJ) => {
+              this.timer = setTimeout((() => ZJ(wJ(this.auth, "network-request-failed"))), MJ.get())
             }))
           }
           clearNetworkTimeout() {
@@ -586,75 +586,75 @@ export const modules = {
           }
         }
 
-        function Xt(tt, jt, bt) {
-          const dt = {
-            appName: tt.name
+        function yJ(JJ, ZJ, cJ) {
+          const eJ = {
+            appName: JJ.name
           };
-          bt.email && (dt.email = bt.email), bt.phoneNumber && (dt.phoneNumber = bt.phoneNumber);
-          const qt = lt(tt, jt, dt);
-          return qt.customData._tokenResponse = bt, qt
+          cJ.email && (eJ.email = cJ.email), cJ.phoneNumber && (eJ.phoneNumber = cJ.phoneNumber);
+          const sJ = wJ(JJ, ZJ, eJ);
+          return sJ.customData._tokenResponse = cJ, sJ
         }
 
-        function Et(tt) {
-          if (tt) try {
-            const jt = new Date(Number(tt));
-            if (!isNaN(jt.getTime())) return jt.toUTCString()
-          } catch (jt) {}
+        function DJ(JJ) {
+          if (JJ) try {
+            const ZJ = new Date(Number(JJ));
+            if (!isNaN(ZJ.getTime())) return ZJ.toUTCString()
+          } catch (ZJ) {}
         }
 
-        function Ft(tt) {
-          let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          return (0, dt.M)(tt).getIdToken(jt)
+        function BJ(JJ) {
+          let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          return (0, eJ.K)(JJ).getIdToken(ZJ)
         }
-        async function yt(tt) {
-          let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          const bt = (0, dt.M)(tt),
-            qt = await bt.getIdToken(jt),
-            Kt = kt(qt);
-          vt(Kt && Kt.exp && Kt.auth_time && Kt.iat, bt.auth, "internal-error");
-          const Wt = "object" === typeof Kt.firebase ? Kt.firebase : void 0,
-            Dt = null === Wt || void 0 === Wt ? void 0 : Wt.sign_in_provider;
+        async function rJ(JJ) {
+          let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          const cJ = (0, eJ.K)(JJ),
+            sJ = await cJ.getIdToken(ZJ),
+            nJ = fJ(sJ);
+          EJ(nJ && nJ.exp && nJ.auth_time && nJ.iat, cJ.auth, "internal-error");
+          const WJ = "object" === typeof nJ.firebase ? nJ.firebase : void 0,
+            PJ = null === WJ || void 0 === WJ ? void 0 : WJ.sign_in_provider;
           return {
-            claims: Kt,
-            token: qt,
-            authTime: Et(Lt(Kt.auth_time)),
-            issuedAtTime: Et(Lt(Kt.iat)),
-            expirationTime: Et(Lt(Kt.exp)),
-            signInProvider: Dt || null,
-            signInSecondFactor: (null === Wt || void 0 === Wt ? void 0 : Wt.sign_in_second_factor) || null
+            claims: nJ,
+            token: sJ,
+            authTime: DJ(mJ(nJ.auth_time)),
+            issuedAtTime: DJ(mJ(nJ.iat)),
+            expirationTime: DJ(mJ(nJ.exp)),
+            signInProvider: PJ || null,
+            signInSecondFactor: (null === WJ || void 0 === WJ ? void 0 : WJ.sign_in_second_factor) || null
           }
         }
 
-        function Lt(tt) {
-          return 1e3 * Number(tt)
+        function mJ(JJ) {
+          return 1e3 * Number(JJ)
         }
 
-        function kt(tt) {
-          const [jt, bt, qt] = tt.split(".");
-          if (void 0 === jt || void 0 === bt || void 0 === qt) return Rt("JWT malformed, contained fewer than 3 sections"), null;
+        function fJ(JJ) {
+          const [ZJ, cJ, sJ] = JJ.split(".");
+          if (void 0 === ZJ || void 0 === cJ || void 0 === sJ) return jJ("JWT malformed, contained fewer than 3 sections"), null;
           try {
-            const tt = (0, dt.m)(bt);
-            return tt ? JSON.parse(tt) : (Rt("Failed to decode base64 JWT payload"), null)
-          } catch (Kt) {
-            return Rt("Caught error parsing JWT payload as JSON", null === Kt || void 0 === Kt ? void 0 : Kt.toString()), null
+            const JJ = (0, eJ.p)(cJ);
+            return JJ ? JSON.parse(JJ) : (jJ("Failed to decode base64 JWT payload"), null)
+          } catch (nJ) {
+            return jJ("Caught error parsing JWT payload as JSON", null === nJ || void 0 === nJ ? void 0 : nJ.toString()), null
           }
         }
-        async function ft(tt, jt) {
-          if (arguments.length > 2 && void 0 !== arguments[2] && arguments[2]) return jt;
+        async function XJ(JJ, ZJ) {
+          if (arguments.length > 2 && void 0 !== arguments[2] && arguments[2]) return ZJ;
           try {
-            return await jt
-          } catch (bt) {
-            throw bt instanceof dt.i && function(tt) {
+            return await ZJ
+          } catch (cJ) {
+            throw cJ instanceof eJ.i && function(JJ) {
               let {
-                code: jt
-              } = tt;
-              return "auth/user-disabled" === jt || "auth/user-token-expired" === jt
-            }(bt) && tt.auth.currentUser === tt && await tt.auth.signOut(), bt
+                code: ZJ
+              } = JJ;
+              return "auth/user-disabled" === ZJ || "auth/user-token-expired" === ZJ
+            }(cJ) && JJ.auth.currentUser === JJ && await JJ.auth.signOut(), cJ
           }
         }
-        class wt {
-          constructor(tt) {
-            this.user = tt, this.isRunning = !1, this.timerId = null, this.errorBackoff = 3e4
+        class UJ {
+          constructor(JJ) {
+            this.user = JJ, this.isRunning = !1, this.timerId = null, this.errorBackoff = 3e4
           }
           _start() {
             this.isRunning || (this.isRunning = !0, this.schedule())
@@ -662,43 +662,43 @@ export const modules = {
           _stop() {
             this.isRunning && (this.isRunning = !1, null !== this.timerId && clearTimeout(this.timerId))
           }
-          getInterval(tt) {
-            var jt;
-            if (tt) {
-              const tt = this.errorBackoff;
-              return this.errorBackoff = Math.min(2 * this.errorBackoff, 96e4), tt
+          getInterval(JJ) {
+            var ZJ;
+            if (JJ) {
+              const JJ = this.errorBackoff;
+              return this.errorBackoff = Math.min(2 * this.errorBackoff, 96e4), JJ
             } {
               this.errorBackoff = 3e4;
-              const tt = (null !== (jt = this.user.stsTokenManager.expirationTime) && void 0 !== jt ? jt : 0) - Date.now() - 3e5;
-              return Math.max(0, tt)
+              const JJ = (null !== (ZJ = this.user.stsTokenManager.expirationTime) && void 0 !== ZJ ? ZJ : 0) - Date.now() - 3e5;
+              return Math.max(0, JJ)
             }
           }
           schedule() {
-            let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
             if (!this.isRunning) return;
-            const jt = this.getInterval(tt);
+            const ZJ = this.getInterval(JJ);
             this.timerId = setTimeout((async () => {
               await this.iteration()
-            }), jt)
+            }), ZJ)
           }
           async iteration() {
             try {
               await this.user.getIdToken(!0)
-            } catch (tt) {
-              return void("auth/network-request-failed" === (null === tt || void 0 === tt ? void 0 : tt.code) && this.schedule(!0))
+            } catch (JJ) {
+              return void("auth/network-request-failed" === (null === JJ || void 0 === JJ ? void 0 : JJ.code) && this.schedule(!0))
             }
             this.schedule()
           }
         }
-        class At {
-          constructor(tt, jt) {
-            this.createdAt = tt, this.lastLoginAt = jt, this._initializeTime()
+        class TJ {
+          constructor(JJ, ZJ) {
+            this.createdAt = JJ, this.lastLoginAt = ZJ, this._initializeTime()
           }
           _initializeTime() {
-            this.lastSignInTime = Et(this.lastLoginAt), this.creationTime = Et(this.createdAt)
+            this.lastSignInTime = DJ(this.lastLoginAt), this.creationTime = DJ(this.createdAt)
           }
-          _copy(tt) {
-            this.createdAt = tt.createdAt, this.lastLoginAt = tt.lastLoginAt, this._initializeTime()
+          _copy(JJ) {
+            this.createdAt = JJ.createdAt, this.lastLoginAt = JJ.lastLoginAt, this._initializeTime()
           }
           toJSON() {
             return {
@@ -707,123 +707,123 @@ export const modules = {
             }
           }
         }
-        async function tj(tt) {
-          var jt;
-          const bt = tt.auth,
-            dt = await tt.getIdToken(),
-            qt = await ft(tt, async function(tt, jt) {
-              return ht(tt, "POST", "/v1/accounts:lookup", jt)
-            }(bt, {
-              idToken: dt
+        async function oJ(JJ) {
+          var ZJ;
+          const cJ = JJ.auth,
+            eJ = await JJ.getIdToken(),
+            sJ = await XJ(JJ, async function(JJ, ZJ) {
+              return uJ(JJ, "POST", "/v1/accounts:lookup", ZJ)
+            }(cJ, {
+              idToken: eJ
             }));
-          vt(null === qt || void 0 === qt ? void 0 : qt.users.length, bt, "internal-error");
-          const Wt = qt.users[0];
-          tt._notifyReloadListener(Wt);
-          const Dt = (null === (jt = Wt.providerUserInfo) || void 0 === jt ? void 0 : jt.length) ? Wt.providerUserInfo.map((tt => {
+          EJ(null === sJ || void 0 === sJ ? void 0 : sJ.users.length, cJ, "internal-error");
+          const WJ = sJ.users[0];
+          JJ._notifyReloadListener(WJ);
+          const PJ = (null === (ZJ = WJ.providerUserInfo) || void 0 === ZJ ? void 0 : ZJ.length) ? WJ.providerUserInfo.map((JJ => {
             var {
-              providerId: jt
-            } = tt, bt = Kt(tt, ["providerId"]);
+              providerId: ZJ
+            } = JJ, cJ = nJ(JJ, ["providerId"]);
             return {
-              providerId: jt,
-              uid: bt.rawId || "",
-              displayName: bt.displayName || null,
-              email: bt.email || null,
-              phoneNumber: bt.phoneNumber || null,
-              photoURL: bt.photoUrl || null
+              providerId: ZJ,
+              uid: cJ.rawId || "",
+              displayName: cJ.displayName || null,
+              email: cJ.email || null,
+              phoneNumber: cJ.phoneNumber || null,
+              photoURL: cJ.photoUrl || null
             }
           })) : [];
-          const Qt = (Ct = tt.providerData, Jt = Dt, [...Ct.filter((tt => !Jt.some((jt => jt.providerId === tt.providerId)))), ...Jt]);
-          var Ct, Jt;
-          const Vt = tt.isAnonymous,
-            pt = !(tt.email && Wt.passwordHash) && !(null === Qt || void 0 === Qt ? void 0 : Qt.length),
-            It = !!Vt && pt,
-            Tt = {
-              uid: Wt.localId,
-              displayName: Wt.displayName || null,
-              photoURL: Wt.photoUrl || null,
-              email: Wt.email || null,
-              emailVerified: Wt.emailVerified || !1,
-              phoneNumber: Wt.phoneNumber || null,
-              tenantId: Wt.tenantId || null,
-              providerData: Qt,
-              metadata: new At(Wt.createdAt, Wt.lastLoginAt),
-              isAnonymous: It
+          const xJ = (FJ = JJ.providerData, iJ = PJ, [...FJ.filter((JJ => !iJ.some((ZJ => ZJ.providerId === JJ.providerId)))), ...iJ]);
+          var FJ, iJ;
+          const hJ = JJ.isAnonymous,
+            SJ = !(JJ.email && WJ.passwordHash) && !(null === xJ || void 0 === xJ ? void 0 : xJ.length),
+            RJ = !!hJ && SJ,
+            CJ = {
+              uid: WJ.localId,
+              displayName: WJ.displayName || null,
+              photoURL: WJ.photoUrl || null,
+              email: WJ.email || null,
+              emailVerified: WJ.emailVerified || !1,
+              phoneNumber: WJ.phoneNumber || null,
+              tenantId: WJ.tenantId || null,
+              providerData: xJ,
+              metadata: new TJ(WJ.createdAt, WJ.lastLoginAt),
+              isAnonymous: RJ
             };
-          Object.assign(tt, Tt)
+          Object.assign(JJ, CJ)
         }
-        async function jj(tt) {
-          const jt = (0, dt.M)(tt);
-          await tj(jt), await jt.auth._persistUserIfCurrent(jt), jt.auth._notifyListenersIfCurrent(jt)
+        async function JZ(JJ) {
+          const ZJ = (0, eJ.K)(JJ);
+          await oJ(ZJ), await ZJ.auth._persistUserIfCurrent(ZJ), ZJ.auth._notifyListenersIfCurrent(ZJ)
         }
-        class bj {
+        class ZZ {
           constructor() {
             this.refreshToken = null, this.accessToken = null, this.expirationTime = null
           }
           get isExpired() {
             return !this.expirationTime || Date.now() > this.expirationTime - 3e4
           }
-          updateFromServerResponse(tt) {
-            vt(tt.idToken, "internal-error"), vt("undefined" !== typeof tt.idToken, "internal-error"), vt("undefined" !== typeof tt.refreshToken, "internal-error");
-            const jt = "expiresIn" in tt && "undefined" !== typeof tt.expiresIn ? Number(tt.expiresIn) : function(tt) {
-              const jt = kt(tt);
-              return vt(jt, "internal-error"), vt("undefined" !== typeof jt.exp, "internal-error"), vt("undefined" !== typeof jt.iat, "internal-error"), Number(jt.exp) - Number(jt.iat)
-            }(tt.idToken);
-            this.updateTokensAndExpiration(tt.idToken, tt.refreshToken, jt)
+          updateFromServerResponse(JJ) {
+            EJ(JJ.idToken, "internal-error"), EJ("undefined" !== typeof JJ.idToken, "internal-error"), EJ("undefined" !== typeof JJ.refreshToken, "internal-error");
+            const ZJ = "expiresIn" in JJ && "undefined" !== typeof JJ.expiresIn ? Number(JJ.expiresIn) : function(JJ) {
+              const ZJ = fJ(JJ);
+              return EJ(ZJ, "internal-error"), EJ("undefined" !== typeof ZJ.exp, "internal-error"), EJ("undefined" !== typeof ZJ.iat, "internal-error"), Number(ZJ.exp) - Number(ZJ.iat)
+            }(JJ.idToken);
+            this.updateTokensAndExpiration(JJ.idToken, JJ.refreshToken, ZJ)
           }
-          async getToken(tt) {
-            let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            return vt(!this.accessToken || this.refreshToken, tt, "user-token-expired"), jt || !this.accessToken || this.isExpired ? this.refreshToken ? (await this.refresh(tt, this.refreshToken), this.accessToken) : null : this.accessToken
+          async getToken(JJ) {
+            let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            return EJ(!this.accessToken || this.refreshToken, JJ, "user-token-expired"), ZJ || !this.accessToken || this.isExpired ? this.refreshToken ? (await this.refresh(JJ, this.refreshToken), this.accessToken) : null : this.accessToken
           }
           clearRefreshToken() {
             this.refreshToken = null
           }
-          async refresh(tt, jt) {
+          async refresh(JJ, ZJ) {
             const {
-              accessToken: bt,
-              refreshToken: qt,
-              expiresIn: Kt
-            } = await async function(tt, jt) {
-              const bt = await Zt(tt, {}, (async () => {
-                const bt = (0, dt.gb)({
+              accessToken: cJ,
+              refreshToken: sJ,
+              expiresIn: nJ
+            } = await async function(JJ, ZJ) {
+              const cJ = await OJ(JJ, {}, (async () => {
+                const cJ = (0, eJ.jb)({
                     grant_type: "refresh_token",
-                    refresh_token: jt
+                    refresh_token: ZJ
                   }).slice(1),
                   {
-                    tokenApiHost: qt,
-                    apiKey: Kt
-                  } = tt.config,
-                  Wt = ut(tt, qt, "/v1/token", `key=${Kt}`),
-                  Dt = await tt._getAdditionalHeaders();
-                return Dt["Content-Type"] = "application/x-www-form-urlencoded", et.fetch()(Wt, {
+                    tokenApiHost: sJ,
+                    apiKey: nJ
+                  } = JJ.config,
+                  WJ = lJ(JJ, sJ, "/v1/token", `key=${nJ}`),
+                  PJ = await JJ._getAdditionalHeaders();
+                return PJ["Content-Type"] = "application/x-www-form-urlencoded", kJ.fetch()(WJ, {
                   method: "POST",
-                  headers: Dt,
-                  body: bt
+                  headers: PJ,
+                  body: cJ
                 })
               }));
               return {
-                accessToken: bt.access_token,
-                expiresIn: bt.expires_in,
-                refreshToken: bt.refresh_token
+                accessToken: cJ.access_token,
+                expiresIn: cJ.expires_in,
+                refreshToken: cJ.refresh_token
               }
-            }(tt, jt);
-            this.updateTokensAndExpiration(bt, qt, Number(Kt))
+            }(JJ, ZJ);
+            this.updateTokensAndExpiration(cJ, sJ, Number(nJ))
           }
-          updateTokensAndExpiration(tt, jt, bt) {
-            this.refreshToken = jt || null, this.accessToken = tt || null, this.expirationTime = Date.now() + 1e3 * bt
+          updateTokensAndExpiration(JJ, ZJ, cJ) {
+            this.refreshToken = ZJ || null, this.accessToken = JJ || null, this.expirationTime = Date.now() + 1e3 * cJ
           }
-          static fromJSON(tt, jt) {
+          static fromJSON(JJ, ZJ) {
             const {
-              refreshToken: bt,
-              accessToken: dt,
-              expirationTime: qt
-            } = jt, Kt = new bj;
-            return bt && (vt("string" === typeof bt, "internal-error", {
-              appName: tt
-            }), Kt.refreshToken = bt), dt && (vt("string" === typeof dt, "internal-error", {
-              appName: tt
-            }), Kt.accessToken = dt), qt && (vt("number" === typeof qt, "internal-error", {
-              appName: tt
-            }), Kt.expirationTime = qt), Kt
+              refreshToken: cJ,
+              accessToken: eJ,
+              expirationTime: sJ
+            } = ZJ, nJ = new ZZ;
+            return cJ && (EJ("string" === typeof cJ, "internal-error", {
+              appName: JJ
+            }), nJ.refreshToken = cJ), eJ && (EJ("string" === typeof eJ, "internal-error", {
+              appName: JJ
+            }), nJ.accessToken = eJ), sJ && (EJ("number" === typeof sJ, "internal-error", {
+              appName: JJ
+            }), nJ.expirationTime = sJ), nJ
           }
           toJSON() {
             return {
@@ -832,56 +832,56 @@ export const modules = {
               expirationTime: this.expirationTime
             }
           }
-          _assign(tt) {
-            this.accessToken = tt.accessToken, this.refreshToken = tt.refreshToken, this.expirationTime = tt.expirationTime
+          _assign(JJ) {
+            this.accessToken = JJ.accessToken, this.refreshToken = JJ.refreshToken, this.expirationTime = JJ.expirationTime
           }
           _clone() {
-            return Object.assign(new bj, this.toJSON())
+            return Object.assign(new ZZ, this.toJSON())
           }
           _performRefresh() {
-            return Ot("not implemented")
+            return HJ("not implemented")
           }
         }
 
-        function dj(tt, jt) {
-          vt("string" === typeof tt || "undefined" === typeof tt, "internal-error", {
-            appName: jt
+        function cZ(JJ, ZJ) {
+          EJ("string" === typeof JJ || "undefined" === typeof JJ, "internal-error", {
+            appName: ZJ
           })
         }
-        class qj {
-          constructor(tt) {
+        class eZ {
+          constructor(JJ) {
             var {
-              uid: jt,
-              auth: bt,
-              stsTokenManager: dt
-            } = tt, qt = Kt(tt, ["uid", "auth", "stsTokenManager"]);
-            this.providerId = "firebase", this.proactiveRefresh = new wt(this), this.reloadUserInfo = null, this.reloadListener = null, this.uid = jt, this.auth = bt, this.stsTokenManager = dt, this.accessToken = dt.accessToken, this.displayName = qt.displayName || null, this.email = qt.email || null, this.emailVerified = qt.emailVerified || !1, this.phoneNumber = qt.phoneNumber || null, this.photoURL = qt.photoURL || null, this.isAnonymous = qt.isAnonymous || !1, this.tenantId = qt.tenantId || null, this.providerData = qt.providerData ? [...qt.providerData] : [], this.metadata = new At(qt.createdAt || void 0, qt.lastLoginAt || void 0)
+              uid: ZJ,
+              auth: cJ,
+              stsTokenManager: eJ
+            } = JJ, sJ = nJ(JJ, ["uid", "auth", "stsTokenManager"]);
+            this.providerId = "firebase", this.proactiveRefresh = new UJ(this), this.reloadUserInfo = null, this.reloadListener = null, this.uid = ZJ, this.auth = cJ, this.stsTokenManager = eJ, this.accessToken = eJ.accessToken, this.displayName = sJ.displayName || null, this.email = sJ.email || null, this.emailVerified = sJ.emailVerified || !1, this.phoneNumber = sJ.phoneNumber || null, this.photoURL = sJ.photoURL || null, this.isAnonymous = sJ.isAnonymous || !1, this.tenantId = sJ.tenantId || null, this.providerData = sJ.providerData ? [...sJ.providerData] : [], this.metadata = new TJ(sJ.createdAt || void 0, sJ.lastLoginAt || void 0)
           }
-          async getIdToken(tt) {
-            const jt = await ft(this, this.stsTokenManager.getToken(this.auth, tt));
-            return vt(jt, this.auth, "internal-error"), this.accessToken !== jt && (this.accessToken = jt, await this.auth._persistUserIfCurrent(this), this.auth._notifyListenersIfCurrent(this)), jt
+          async getIdToken(JJ) {
+            const ZJ = await XJ(this, this.stsTokenManager.getToken(this.auth, JJ));
+            return EJ(ZJ, this.auth, "internal-error"), this.accessToken !== ZJ && (this.accessToken = ZJ, await this.auth._persistUserIfCurrent(this), this.auth._notifyListenersIfCurrent(this)), ZJ
           }
-          getIdTokenResult(tt) {
-            return yt(this, tt)
+          getIdTokenResult(JJ) {
+            return rJ(this, JJ)
           }
           reload() {
-            return jj(this)
+            return JZ(this)
           }
-          _assign(tt) {
-            this !== tt && (vt(this.uid === tt.uid, this.auth, "internal-error"), this.displayName = tt.displayName, this.photoURL = tt.photoURL, this.email = tt.email, this.emailVerified = tt.emailVerified, this.phoneNumber = tt.phoneNumber, this.isAnonymous = tt.isAnonymous, this.tenantId = tt.tenantId, this.providerData = tt.providerData.map((tt => Object.assign({}, tt))), this.metadata._copy(tt.metadata), this.stsTokenManager._assign(tt.stsTokenManager))
+          _assign(JJ) {
+            this !== JJ && (EJ(this.uid === JJ.uid, this.auth, "internal-error"), this.displayName = JJ.displayName, this.photoURL = JJ.photoURL, this.email = JJ.email, this.emailVerified = JJ.emailVerified, this.phoneNumber = JJ.phoneNumber, this.isAnonymous = JJ.isAnonymous, this.tenantId = JJ.tenantId, this.providerData = JJ.providerData.map((JJ => Object.assign({}, JJ))), this.metadata._copy(JJ.metadata), this.stsTokenManager._assign(JJ.stsTokenManager))
           }
-          _clone(tt) {
-            const jt = new qj(Object.assign(Object.assign({}, this), {
-              auth: tt,
+          _clone(JJ) {
+            const ZJ = new eZ(Object.assign(Object.assign({}, this), {
+              auth: JJ,
               stsTokenManager: this.stsTokenManager._clone()
             }));
-            return jt.metadata._copy(this.metadata), jt
+            return ZJ.metadata._copy(this.metadata), ZJ
           }
-          _onReload(tt) {
-            vt(!this.reloadListener, this.auth, "internal-error"), this.reloadListener = tt, this.reloadUserInfo && (this._notifyReloadListener(this.reloadUserInfo), this.reloadUserInfo = null)
+          _onReload(JJ) {
+            EJ(!this.reloadListener, this.auth, "internal-error"), this.reloadListener = JJ, this.reloadUserInfo && (this._notifyReloadListener(this.reloadUserInfo), this.reloadUserInfo = null)
           }
-          _notifyReloadListener(tt) {
-            this.reloadListener ? this.reloadListener(tt) : this.reloadUserInfo = tt
+          _notifyReloadListener(JJ) {
+            this.reloadListener ? this.reloadListener(JJ) : this.reloadUserInfo = JJ
           }
           _startProactiveRefresh() {
             this.proactiveRefresh._start()
@@ -889,17 +889,17 @@ export const modules = {
           _stopProactiveRefresh() {
             this.proactiveRefresh._stop()
           }
-          async _updateTokensIfNecessary(tt) {
-            let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-              bt = !1;
-            tt.idToken && tt.idToken !== this.stsTokenManager.accessToken && (this.stsTokenManager.updateFromServerResponse(tt), bt = !0), jt && await tj(this), await this.auth._persistUserIfCurrent(this), bt && this.auth._notifyListenersIfCurrent(this)
+          async _updateTokensIfNecessary(JJ) {
+            let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+              cJ = !1;
+            JJ.idToken && JJ.idToken !== this.stsTokenManager.accessToken && (this.stsTokenManager.updateFromServerResponse(JJ), cJ = !0), ZJ && await oJ(this), await this.auth._persistUserIfCurrent(this), cJ && this.auth._notifyListenersIfCurrent(this)
           }
           async delete() {
-            const tt = await this.getIdToken();
-            return await ft(this, async function(tt, jt) {
-              return ht(tt, "POST", "/v1/accounts:delete", jt)
+            const JJ = await this.getIdToken();
+            return await XJ(this, async function(JJ, ZJ) {
+              return uJ(JJ, "POST", "/v1/accounts:delete", ZJ)
             }(this.auth, {
-              idToken: tt
+              idToken: JJ
             })), this.stsTokenManager.clearRefreshToken(), this.auth.signOut()
           }
           toJSON() {
@@ -912,7 +912,7 @@ export const modules = {
               photoURL: this.photoURL || void 0,
               phoneNumber: this.phoneNumber || void 0,
               tenantId: this.tenantId || void 0,
-              providerData: this.providerData.map((tt => Object.assign({}, tt))),
+              providerData: this.providerData.map((JJ => Object.assign({}, JJ))),
               stsTokenManager: this.stsTokenManager.toJSON(),
               _redirectEventId: this._redirectEventId
             }, this.metadata.toJSON()), {
@@ -923,103 +923,103 @@ export const modules = {
           get refreshToken() {
             return this.stsTokenManager.refreshToken || ""
           }
-          static _fromJSON(tt, jt) {
-            var bt, dt, qt, Kt, Wt, Dt, Qt, Ct;
-            const Jt = null !== (bt = jt.displayName) && void 0 !== bt ? bt : void 0,
-              Vt = null !== (dt = jt.email) && void 0 !== dt ? dt : void 0,
-              pt = null !== (qt = jt.phoneNumber) && void 0 !== qt ? qt : void 0,
-              It = null !== (Kt = jt.photoURL) && void 0 !== Kt ? Kt : void 0,
-              Tt = null !== (Wt = jt.tenantId) && void 0 !== Wt ? Wt : void 0,
-              nt = null !== (Dt = jt._redirectEventId) && void 0 !== Dt ? Dt : void 0,
-              ot = null !== (Qt = jt.createdAt) && void 0 !== Qt ? Qt : void 0,
-              rt = null !== (Ct = jt.lastLoginAt) && void 0 !== Ct ? Ct : void 0,
+          static _fromJSON(JJ, ZJ) {
+            var cJ, eJ, sJ, nJ, WJ, PJ, xJ, FJ;
+            const iJ = null !== (cJ = ZJ.displayName) && void 0 !== cJ ? cJ : void 0,
+              hJ = null !== (eJ = ZJ.email) && void 0 !== eJ ? eJ : void 0,
+              SJ = null !== (sJ = ZJ.phoneNumber) && void 0 !== sJ ? sJ : void 0,
+              RJ = null !== (nJ = ZJ.photoURL) && void 0 !== nJ ? nJ : void 0,
+              CJ = null !== (WJ = ZJ.tenantId) && void 0 !== WJ ? WJ : void 0,
+              tJ = null !== (PJ = ZJ._redirectEventId) && void 0 !== PJ ? PJ : void 0,
+              gJ = null !== (xJ = ZJ.createdAt) && void 0 !== xJ ? xJ : void 0,
+              pJ = null !== (FJ = ZJ.lastLoginAt) && void 0 !== FJ ? FJ : void 0,
               {
-                uid: it,
-                emailVerified: Rt,
-                isAnonymous: zt,
-                providerData: lt,
-                stsTokenManager: Bt
-              } = jt;
-            vt(it && Bt, tt, "internal-error");
-            const Yt = bj.fromJSON(this.name, Bt);
-            vt("string" === typeof it, tt, "internal-error"), dj(Jt, tt.name), dj(Vt, tt.name), vt("boolean" === typeof Rt, tt, "internal-error"), vt("boolean" === typeof zt, tt, "internal-error"), dj(pt, tt.name), dj(It, tt.name), dj(Tt, tt.name), dj(nt, tt.name), dj(ot, tt.name), dj(rt, tt.name);
-            const Nt = new qj({
-              uid: it,
-              auth: tt,
-              email: Vt,
-              emailVerified: Rt,
-              displayName: Jt,
-              isAnonymous: zt,
-              photoURL: It,
-              phoneNumber: pt,
-              tenantId: Tt,
-              stsTokenManager: Yt,
-              createdAt: ot,
-              lastLoginAt: rt
+                uid: qJ,
+                emailVerified: jJ,
+                isAnonymous: IJ,
+                providerData: wJ,
+                stsTokenManager: LJ
+              } = ZJ;
+            EJ(qJ && LJ, JJ, "internal-error");
+            const AJ = ZZ.fromJSON(this.name, LJ);
+            EJ("string" === typeof qJ, JJ, "internal-error"), cZ(iJ, JJ.name), cZ(hJ, JJ.name), EJ("boolean" === typeof jJ, JJ, "internal-error"), EJ("boolean" === typeof IJ, JJ, "internal-error"), cZ(SJ, JJ.name), cZ(RJ, JJ.name), cZ(CJ, JJ.name), cZ(tJ, JJ.name), cZ(gJ, JJ.name), cZ(pJ, JJ.name);
+            const bJ = new eZ({
+              uid: qJ,
+              auth: JJ,
+              email: hJ,
+              emailVerified: jJ,
+              displayName: iJ,
+              isAnonymous: IJ,
+              photoURL: RJ,
+              phoneNumber: SJ,
+              tenantId: CJ,
+              stsTokenManager: AJ,
+              createdAt: gJ,
+              lastLoginAt: pJ
             });
-            return lt && Array.isArray(lt) && (Nt.providerData = lt.map((tt => Object.assign({}, tt)))), nt && (Nt._redirectEventId = nt), Nt
+            return wJ && Array.isArray(wJ) && (bJ.providerData = wJ.map((JJ => Object.assign({}, JJ)))), tJ && (bJ._redirectEventId = tJ), bJ
           }
-          static async _fromIdTokenResponse(tt, jt) {
-            let bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-            const dt = new bj;
-            dt.updateFromServerResponse(jt);
-            const qt = new qj({
-              uid: jt.localId,
-              auth: tt,
-              stsTokenManager: dt,
-              isAnonymous: bt
+          static async _fromIdTokenResponse(JJ, ZJ) {
+            let cJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+            const eJ = new ZZ;
+            eJ.updateFromServerResponse(ZJ);
+            const sJ = new eZ({
+              uid: ZJ.localId,
+              auth: JJ,
+              stsTokenManager: eJ,
+              isAnonymous: cJ
             });
-            return await tj(qt), qt
+            return await oJ(sJ), sJ
           }
         }
-        const Kj = new Map;
+        const sZ = new Map;
 
-        function Wj(tt) {
-          St(tt instanceof Function, "Expected a class definition");
-          let jt = Kj.get(tt);
-          return jt ? (St(jt instanceof tt, "Instance stored in cache mismatched with class"), jt) : (jt = new tt, Kj.set(tt, jt), jt)
+        function nZ(JJ) {
+          aJ(JJ instanceof Function, "Expected a class definition");
+          let ZJ = sZ.get(JJ);
+          return ZJ ? (aJ(ZJ instanceof JJ, "Instance stored in cache mismatched with class"), ZJ) : (ZJ = new JJ, sZ.set(JJ, ZJ), ZJ)
         }
-        class Dj {
+        class WZ {
           constructor() {
             this.type = "NONE", this.storage = {}
           }
           async _isAvailable() {
             return !0
           }
-          async _set(tt, jt) {
-            this.storage[tt] = jt
+          async _set(JJ, ZJ) {
+            this.storage[JJ] = ZJ
           }
-          async _get(tt) {
-            const jt = this.storage[tt];
-            return void 0 === jt ? null : jt
+          async _get(JJ) {
+            const ZJ = this.storage[JJ];
+            return void 0 === ZJ ? null : ZJ
           }
-          async _remove(tt) {
-            delete this.storage[tt]
+          async _remove(JJ) {
+            delete this.storage[JJ]
           }
-          _addListener(tt, jt) {}
-          _removeListener(tt, jt) {}
+          _addListener(JJ, ZJ) {}
+          _removeListener(JJ, ZJ) {}
         }
-        Dj.type = "NONE";
-        const aj = Dj;
+        WZ.type = "NONE";
+        const PZ = WZ;
 
-        function Qj(tt, jt, bt) {
-          return `firebase:${tt}:${jt}:${bt}`
+        function xZ(JJ, ZJ, cJ) {
+          return `firebase:${JJ}:${ZJ}:${cJ}`
         }
-        class Cj {
-          constructor(tt, jt, bt) {
-            this.persistence = tt, this.auth = jt, this.userKey = bt;
+        class FZ {
+          constructor(JJ, ZJ, cJ) {
+            this.persistence = JJ, this.auth = ZJ, this.userKey = cJ;
             const {
-              config: dt,
-              name: qt
+              config: eJ,
+              name: sJ
             } = this.auth;
-            this.fullUserKey = Qj(this.userKey, dt.apiKey, qt), this.fullPersistenceKey = Qj("persistence", dt.apiKey, qt), this.boundEventHandler = jt._onStorageEvent.bind(jt), this.persistence._addListener(this.fullUserKey, this.boundEventHandler)
+            this.fullUserKey = xZ(this.userKey, eJ.apiKey, sJ), this.fullPersistenceKey = xZ("persistence", eJ.apiKey, sJ), this.boundEventHandler = ZJ._onStorageEvent.bind(ZJ), this.persistence._addListener(this.fullUserKey, this.boundEventHandler)
           }
-          setCurrentUser(tt) {
-            return this.persistence._set(this.fullUserKey, tt.toJSON())
+          setCurrentUser(JJ) {
+            return this.persistence._set(this.fullUserKey, JJ.toJSON())
           }
           async getCurrentUser() {
-            const tt = await this.persistence._get(this.fullUserKey);
-            return tt ? qj._fromJSON(this.auth, tt) : null
+            const JJ = await this.persistence._get(this.fullUserKey);
+            return JJ ? eZ._fromJSON(this.auth, JJ) : null
           }
           removeCurrentUser() {
             return this.persistence._remove(this.fullUserKey)
@@ -1027,364 +1027,364 @@ export const modules = {
           savePersistenceForRedirect() {
             return this.persistence._set(this.fullPersistenceKey, this.persistence.type)
           }
-          async setPersistence(tt) {
-            if (this.persistence === tt) return;
-            const jt = await this.getCurrentUser();
-            return await this.removeCurrentUser(), this.persistence = tt, jt ? this.setCurrentUser(jt) : void 0
+          async setPersistence(JJ) {
+            if (this.persistence === JJ) return;
+            const ZJ = await this.getCurrentUser();
+            return await this.removeCurrentUser(), this.persistence = JJ, ZJ ? this.setCurrentUser(ZJ) : void 0
           }
           delete() {
             this.persistence._removeListener(this.fullUserKey, this.boundEventHandler)
           }
-          static async create(tt, jt) {
-            let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "authUser";
-            if (!jt.length) return new Cj(Wj(aj), tt, bt);
-            const dt = (await Promise.all(jt.map((async tt => {
-              if (await tt._isAvailable()) return tt
-            })))).filter((tt => tt));
-            let qt = dt[0] || Wj(aj);
-            const Kt = Qj(bt, tt.config.apiKey, tt.name);
-            let Wt = null;
-            for (const Ct of jt) try {
-              const jt = await Ct._get(Kt);
-              if (jt) {
-                const bt = qj._fromJSON(tt, jt);
-                Ct !== qt && (Wt = bt), qt = Ct;
+          static async create(JJ, ZJ) {
+            let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "authUser";
+            if (!ZJ.length) return new FZ(nZ(PZ), JJ, cJ);
+            const eJ = (await Promise.all(ZJ.map((async JJ => {
+              if (await JJ._isAvailable()) return JJ
+            })))).filter((JJ => JJ));
+            let sJ = eJ[0] || nZ(PZ);
+            const nJ = xZ(cJ, JJ.config.apiKey, JJ.name);
+            let WJ = null;
+            for (const FJ of ZJ) try {
+              const ZJ = await FJ._get(nJ);
+              if (ZJ) {
+                const cJ = eZ._fromJSON(JJ, ZJ);
+                FJ !== sJ && (WJ = cJ), sJ = FJ;
                 break
               }
-            } catch (Qt) {}
-            const Dt = dt.filter((tt => tt._shouldAllowMigration));
-            return qt._shouldAllowMigration && Dt.length ? (qt = Dt[0], Wt && await qt._set(Kt, Wt.toJSON()), await Promise.all(jt.map((async tt => {
-              if (tt !== qt) try {
-                await tt._remove(Kt)
-              } catch (Qt) {}
-            }))), new Cj(qt, tt, bt)) : new Cj(qt, tt, bt)
+            } catch (xJ) {}
+            const PJ = eJ.filter((JJ => JJ._shouldAllowMigration));
+            return sJ._shouldAllowMigration && PJ.length ? (sJ = PJ[0], WJ && await sJ._set(nJ, WJ.toJSON()), await Promise.all(ZJ.map((async JJ => {
+              if (JJ !== sJ) try {
+                await JJ._remove(nJ)
+              } catch (xJ) {}
+            }))), new FZ(sJ, JJ, cJ)) : new FZ(sJ, JJ, cJ)
           }
         }
 
-        function Jj(tt) {
-          const jt = tt.toLowerCase();
-          if (jt.includes("opera/") || jt.includes("opr/") || jt.includes("opios/")) return "Opera";
-          if (Tj(jt)) return "IEMobile";
-          if (jt.includes("msie") || jt.includes("trident/")) return "IE";
-          if (jt.includes("edge/")) return "Edge";
-          if (Vj(jt)) return "Firefox";
-          if (jt.includes("silk/")) return "Silk";
-          if (oj(jt)) return "Blackberry";
-          if (rj(jt)) return "Webos";
-          if (pj(jt)) return "Safari";
-          if ((jt.includes("chrome/") || Ij(jt)) && !jt.includes("edge/")) return "Chrome";
-          if (nj(jt)) return "Android";
+        function iZ(JJ) {
+          const ZJ = JJ.toLowerCase();
+          if (ZJ.includes("opera/") || ZJ.includes("opr/") || ZJ.includes("opios/")) return "Opera";
+          if (CZ(ZJ)) return "IEMobile";
+          if (ZJ.includes("msie") || ZJ.includes("trident/")) return "IE";
+          if (ZJ.includes("edge/")) return "Edge";
+          if (hZ(ZJ)) return "Firefox";
+          if (ZJ.includes("silk/")) return "Silk";
+          if (gZ(ZJ)) return "Blackberry";
+          if (pZ(ZJ)) return "Webos";
+          if (SZ(ZJ)) return "Safari";
+          if ((ZJ.includes("chrome/") || RZ(ZJ)) && !ZJ.includes("edge/")) return "Chrome";
+          if (tZ(ZJ)) return "Android";
           {
-            const jt = /([a-zA-Z\d\.]+)\/[a-zA-Z\d\.]*$/,
-              bt = tt.match(jt);
-            if (2 === (null === bt || void 0 === bt ? void 0 : bt.length)) return bt[1]
+            const ZJ = /([a-zA-Z\d\.]+)\/[a-zA-Z\d\.]*$/,
+              cJ = JJ.match(ZJ);
+            if (2 === (null === cJ || void 0 === cJ ? void 0 : cJ.length)) return cJ[1]
           }
           return "Other"
         }
 
-        function Vj() {
-          let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, dt.O)();
-          return /firefox\//i.test(tt)
+        function hZ() {
+          let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, eJ.M)();
+          return /firefox\//i.test(JJ)
         }
 
-        function pj() {
-          const tt = (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, dt.O)()).toLowerCase();
-          return tt.includes("safari/") && !tt.includes("chrome/") && !tt.includes("crios/") && !tt.includes("android")
+        function SZ() {
+          const JJ = (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, eJ.M)()).toLowerCase();
+          return JJ.includes("safari/") && !JJ.includes("chrome/") && !JJ.includes("crios/") && !JJ.includes("android")
         }
 
-        function Ij() {
-          let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, dt.O)();
-          return /crios\//i.test(tt)
+        function RZ() {
+          let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, eJ.M)();
+          return /crios\//i.test(JJ)
         }
 
-        function Tj() {
-          let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, dt.O)();
-          return /iemobile/i.test(tt)
+        function CZ() {
+          let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, eJ.M)();
+          return /iemobile/i.test(JJ)
         }
 
-        function nj() {
-          let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, dt.O)();
-          return /android/i.test(tt)
+        function tZ() {
+          let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, eJ.M)();
+          return /android/i.test(JJ)
         }
 
-        function oj() {
-          let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, dt.O)();
-          return /blackberry/i.test(tt)
+        function gZ() {
+          let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, eJ.M)();
+          return /blackberry/i.test(JJ)
         }
 
-        function rj() {
-          let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, dt.O)();
-          return /webos/i.test(tt)
+        function pZ() {
+          let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, eJ.M)();
+          return /webos/i.test(JJ)
         }
 
-        function ij() {
-          let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, dt.O)();
-          return /iphone|ipad|ipod/i.test(tt) || /macintosh/i.test(tt) && /mobile/i.test(tt)
+        function qZ() {
+          let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, eJ.M)();
+          return /iphone|ipad|ipod/i.test(JJ) || /macintosh/i.test(JJ) && /mobile/i.test(JJ)
         }
 
-        function Rj() {
-          let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, dt.O)();
-          return ij(tt) || nj(tt) || rj(tt) || oj(tt) || /windows phone/i.test(tt) || Tj(tt)
+        function jZ() {
+          let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, eJ.M)();
+          return qZ(JJ) || tZ(JJ) || pZ(JJ) || gZ(JJ) || /windows phone/i.test(JJ) || CZ(JJ)
         }
 
-        function zj(tt) {
-          let jt, bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-          switch (tt) {
+        function IZ(JJ) {
+          let ZJ, cJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+          switch (JJ) {
             case "Browser":
-              jt = Jj((0, dt.O)());
+              ZJ = iZ((0, eJ.M)());
               break;
             case "Worker":
-              jt = `${Jj((0,dt.O)())}-${tt}`;
+              ZJ = `${iZ((0,eJ.M)())}-${JJ}`;
               break;
             default:
-              jt = tt
+              ZJ = JJ
           }
-          const Kt = bt.length ? bt.join(",") : "FirebaseCore-web";
-          return `${jt}/JsCore/${qt.h}/${Kt}`
+          const nJ = cJ.length ? cJ.join(",") : "FirebaseCore-web";
+          return `${ZJ}/JsCore/${sJ.h}/${nJ}`
         }
-        async function lj(tt, jt) {
-          return ht(tt, "GET", "/v2/recaptchaConfig", xt(tt, jt))
-        }
-
-        function Bj(tt) {
-          return void 0 !== tt && void 0 !== tt.getResponse
+        async function wZ(JJ, ZJ) {
+          return uJ(JJ, "GET", "/v2/recaptchaConfig", YJ(JJ, ZJ))
         }
 
-        function Yj(tt) {
-          return void 0 !== tt && void 0 !== tt.enterprise
+        function LZ(JJ) {
+          return void 0 !== JJ && void 0 !== JJ.getResponse
         }
-        class Nj {
-          constructor(tt) {
-            if (this.siteKey = "", this.emailPasswordEnabled = !1, void 0 === tt.recaptchaKey) throw new Error("recaptchaKey undefined");
-            this.siteKey = tt.recaptchaKey.split("/")[3], this.emailPasswordEnabled = tt.recaptchaEnforcementState.some((tt => "EMAIL_PASSWORD_PROVIDER" === tt.provider && "OFF" !== tt.enforcementState))
+
+        function AZ(JJ) {
+          return void 0 !== JJ && void 0 !== JJ.enterprise
+        }
+        class bZ {
+          constructor(JJ) {
+            if (this.siteKey = "", this.emailPasswordEnabled = !1, void 0 === JJ.recaptchaKey) throw new Error("recaptchaKey undefined");
+            this.siteKey = JJ.recaptchaKey.split("/")[3], this.emailPasswordEnabled = JJ.recaptchaEnforcementState.some((JJ => "EMAIL_PASSWORD_PROVIDER" === JJ.provider && "OFF" !== JJ.enforcementState))
           }
         }
 
-        function vj(tt) {
-          return new Promise(((jt, bt) => {
-            const dt = document.createElement("script");
-            dt.setAttribute("src", tt), dt.onload = jt, dt.onerror = tt => {
-                const jt = lt("internal-error");
-                jt.customData = tt, bt(jt)
-              }, dt.type = "text/javascript", dt.charset = "UTF-8",
+        function EZ(JJ) {
+          return new Promise(((ZJ, cJ) => {
+            const eJ = document.createElement("script");
+            eJ.setAttribute("src", JJ), eJ.onload = ZJ, eJ.onerror = JJ => {
+                const ZJ = wJ("internal-error");
+                ZJ.customData = JJ, cJ(ZJ)
+              }, eJ.type = "text/javascript", eJ.charset = "UTF-8",
               function() {
-                var tt, jt;
-                return null !== (jt = null === (tt = document.getElementsByTagName("head")) || void 0 === tt ? void 0 : tt[0]) && void 0 !== jt ? jt : document
-              }().appendChild(dt)
+                var JJ, ZJ;
+                return null !== (ZJ = null === (JJ = document.getElementsByTagName("head")) || void 0 === JJ ? void 0 : JJ[0]) && void 0 !== ZJ ? ZJ : document
+              }().appendChild(eJ)
           }))
         }
 
-        function Oj(tt) {
-          return `__${tt}${Math.floor(1e6*Math.random())}`
+        function HZ(JJ) {
+          return `__${JJ}${Math.floor(1e6*Math.random())}`
         }
-        class Sj {
-          constructor(tt) {
-            this.type = "recaptcha-enterprise", this.auth = sj(tt)
+        class aZ {
+          constructor(JJ) {
+            this.type = "recaptcha-enterprise", this.auth = VZ(JJ)
           }
           async verify() {
-            let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "verify",
-              jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "verify",
+              ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
 
-            function bt(jt, bt, dt) {
-              const qt = window.grecaptcha;
-              Yj(qt) ? qt.enterprise.ready((() => {
-                qt.enterprise.execute(jt, {
-                  action: tt
-                }).then((tt => {
-                  bt(tt)
+            function cJ(ZJ, cJ, eJ) {
+              const sJ = window.grecaptcha;
+              AZ(sJ) ? sJ.enterprise.ready((() => {
+                sJ.enterprise.execute(ZJ, {
+                  action: JJ
+                }).then((JJ => {
+                  cJ(JJ)
                 })).catch((() => {
-                  bt("NO_RECAPTCHA")
+                  cJ("NO_RECAPTCHA")
                 }))
-              })) : dt(Error("No reCAPTCHA enterprise script loaded."))
+              })) : eJ(Error("No reCAPTCHA enterprise script loaded."))
             }
-            return new Promise(((tt, dt) => {
-              (async function(tt) {
-                if (!jt) {
-                  if (null == tt.tenantId && null != tt._agentRecaptchaConfig) return tt._agentRecaptchaConfig.siteKey;
-                  if (null != tt.tenantId && void 0 !== tt._tenantRecaptchaConfigs[tt.tenantId]) return tt._tenantRecaptchaConfigs[tt.tenantId].siteKey
+            return new Promise(((JJ, eJ) => {
+              (async function(JJ) {
+                if (!ZJ) {
+                  if (null == JJ.tenantId && null != JJ._agentRecaptchaConfig) return JJ._agentRecaptchaConfig.siteKey;
+                  if (null != JJ.tenantId && void 0 !== JJ._tenantRecaptchaConfigs[JJ.tenantId]) return JJ._tenantRecaptchaConfigs[JJ.tenantId].siteKey
                 }
-                return new Promise((async (jt, bt) => {
-                  lj(tt, {
+                return new Promise((async (ZJ, cJ) => {
+                  wZ(JJ, {
                     clientType: "CLIENT_TYPE_WEB",
                     version: "RECAPTCHA_ENTERPRISE"
-                  }).then((dt => {
-                    if (void 0 !== dt.recaptchaKey) {
-                      const bt = new Nj(dt);
-                      return null == tt.tenantId ? tt._agentRecaptchaConfig = bt : tt._tenantRecaptchaConfigs[tt.tenantId] = bt, jt(bt.siteKey)
+                  }).then((eJ => {
+                    if (void 0 !== eJ.recaptchaKey) {
+                      const cJ = new bZ(eJ);
+                      return null == JJ.tenantId ? JJ._agentRecaptchaConfig = cJ : JJ._tenantRecaptchaConfigs[JJ.tenantId] = cJ, ZJ(cJ.siteKey)
                     }
-                    bt(new Error("recaptcha Enterprise site key undefined"))
-                  })).catch((tt => {
-                    bt(tt)
+                    cJ(new Error("recaptcha Enterprise site key undefined"))
+                  })).catch((JJ => {
+                    cJ(JJ)
                   }))
                 }))
-              })(this.auth).then((qt => {
-                if (!jt && Yj(window.grecaptcha)) bt(qt, tt, dt);
+              })(this.auth).then((sJ => {
+                if (!ZJ && AZ(window.grecaptcha)) cJ(sJ, JJ, eJ);
                 else {
-                  if ("undefined" === typeof window) return void dt(new Error("RecaptchaVerifier is only supported in browser"));
-                  vj("https://www.google.com/recaptcha/enterprise.js?render=" + qt).then((() => {
-                    bt(qt, tt, dt)
-                  })).catch((tt => {
-                    dt(tt)
+                  if ("undefined" === typeof window) return void eJ(new Error("RecaptchaVerifier is only supported in browser"));
+                  EZ("https://www.google.com/recaptcha/enterprise.js?render=" + sJ).then((() => {
+                    cJ(sJ, JJ, eJ)
+                  })).catch((JJ => {
+                    eJ(JJ)
                   }))
                 }
-              })).catch((tt => {
-                dt(tt)
+              })).catch((JJ => {
+                eJ(JJ)
               }))
             }))
           }
         }
-        async function Mj(tt, jt, bt) {
-          let dt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-          const qt = new Sj(tt);
-          let Kt;
+        async function vZ(JJ, ZJ, cJ) {
+          let eJ = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+          const sJ = new aZ(JJ);
+          let nJ;
           try {
-            Kt = await qt.verify(bt)
-          } catch (Dt) {
-            Kt = await qt.verify(bt, !0)
+            nJ = await sJ.verify(cJ)
+          } catch (PJ) {
+            nJ = await sJ.verify(cJ, !0)
           }
-          const Wt = Object.assign({}, jt);
-          return dt ? Object.assign(Wt, {
-            captchaResp: Kt
-          }) : Object.assign(Wt, {
-            captchaResponse: Kt
-          }), Object.assign(Wt, {
+          const WJ = Object.assign({}, ZJ);
+          return eJ ? Object.assign(WJ, {
+            captchaResp: nJ
+          }) : Object.assign(WJ, {
+            captchaResponse: nJ
+          }), Object.assign(WJ, {
             clientType: "CLIENT_TYPE_WEB"
-          }), Object.assign(Wt, {
+          }), Object.assign(WJ, {
             recaptchaVersion: "RECAPTCHA_ENTERPRISE"
-          }), Wt
+          }), WJ
         }
-        class Hj {
-          constructor(tt) {
-            this.auth = tt, this.queue = []
+        class zZ {
+          constructor(JJ) {
+            this.auth = JJ, this.queue = []
           }
-          pushCallback(tt, jt) {
-            const bt = jt => new Promise(((bt, dt) => {
+          pushCallback(JJ, ZJ) {
+            const cJ = ZJ => new Promise(((cJ, eJ) => {
               try {
-                bt(tt(jt))
-              } catch (qt) {
-                dt(qt)
+                cJ(JJ(ZJ))
+              } catch (sJ) {
+                eJ(sJ)
               }
             }));
-            bt.onAbort = jt, this.queue.push(bt);
-            const dt = this.queue.length - 1;
+            cJ.onAbort = ZJ, this.queue.push(cJ);
+            const eJ = this.queue.length - 1;
             return () => {
-              this.queue[dt] = () => Promise.resolve()
+              this.queue[eJ] = () => Promise.resolve()
             }
           }
-          async runMiddleware(tt) {
-            if (this.auth.currentUser === tt) return;
-            const jt = [];
+          async runMiddleware(JJ) {
+            if (this.auth.currentUser === JJ) return;
+            const ZJ = [];
             try {
-              for (const bt of this.queue) await bt(tt), bt.onAbort && jt.push(bt.onAbort)
-            } catch (bt) {
-              jt.reverse();
-              for (const tt of jt) try {
-                tt()
-              } catch (dt) {}
+              for (const cJ of this.queue) await cJ(JJ), cJ.onAbort && ZJ.push(cJ.onAbort)
+            } catch (cJ) {
+              ZJ.reverse();
+              for (const JJ of ZJ) try {
+                JJ()
+              } catch (eJ) {}
               throw this.auth._errorFactory.create("login-blocked", {
-                originalMessage: null === bt || void 0 === bt ? void 0 : bt.message
+                originalMessage: null === cJ || void 0 === cJ ? void 0 : cJ.message
               })
             }
           }
         }
-        class cj {
-          constructor(tt, jt, bt, dt) {
-            this.app = tt, this.heartbeatServiceProvider = jt, this.appCheckServiceProvider = bt, this.config = dt, this.currentUser = null, this.emulatorConfig = null, this.operations = Promise.resolve(), this.authStateSubscription = new mj(this), this.idTokenSubscription = new mj(this), this.beforeStateQueue = new Hj(this), this.redirectUser = null, this.isProactiveRefreshEnabled = !1, this._canInitEmulator = !0, this._isInitialized = !1, this._deleted = !1, this._initializationPromise = null, this._popupRedirectResolver = null, this._errorFactory = ot, this._agentRecaptchaConfig = null, this._tenantRecaptchaConfigs = {}, this.lastNotifiedUid = void 0, this.languageCode = null, this.tenantId = null, this.settings = {
+        class QZ {
+          constructor(JJ, ZJ, cJ, eJ) {
+            this.app = JJ, this.heartbeatServiceProvider = ZJ, this.appCheckServiceProvider = cJ, this.config = eJ, this.currentUser = null, this.emulatorConfig = null, this.operations = Promise.resolve(), this.authStateSubscription = new GZ(this), this.idTokenSubscription = new GZ(this), this.beforeStateQueue = new zZ(this), this.redirectUser = null, this.isProactiveRefreshEnabled = !1, this._canInitEmulator = !0, this._isInitialized = !1, this._deleted = !1, this._initializationPromise = null, this._popupRedirectResolver = null, this._errorFactory = gJ, this._agentRecaptchaConfig = null, this._tenantRecaptchaConfigs = {}, this.lastNotifiedUid = void 0, this.languageCode = null, this.tenantId = null, this.settings = {
               appVerificationDisabledForTesting: !1
-            }, this.frameworks = [], this.name = tt.name, this.clientVersion = dt.sdkClientVersion
+            }, this.frameworks = [], this.name = JJ.name, this.clientVersion = eJ.sdkClientVersion
           }
-          _initializeWithPersistence(tt, jt) {
-            return jt && (this._popupRedirectResolver = Wj(jt)), this._initializationPromise = this.queue((async () => {
-              var bt, dt;
-              if (!this._deleted && (this.persistenceManager = await Cj.create(this, tt), !this._deleted)) {
-                if (null === (bt = this._popupRedirectResolver) || void 0 === bt ? void 0 : bt._shouldInitProactively) try {
+          _initializeWithPersistence(JJ, ZJ) {
+            return ZJ && (this._popupRedirectResolver = nZ(ZJ)), this._initializationPromise = this.queue((async () => {
+              var cJ, eJ;
+              if (!this._deleted && (this.persistenceManager = await FZ.create(this, JJ), !this._deleted)) {
+                if (null === (cJ = this._popupRedirectResolver) || void 0 === cJ ? void 0 : cJ._shouldInitProactively) try {
                   await this._popupRedirectResolver._initialize(this)
-                } catch (qt) {}
-                await this.initializeCurrentUser(jt), this.lastNotifiedUid = (null === (dt = this.currentUser) || void 0 === dt ? void 0 : dt.uid) || null, this._deleted || (this._isInitialized = !0)
+                } catch (sJ) {}
+                await this.initializeCurrentUser(ZJ), this.lastNotifiedUid = (null === (eJ = this.currentUser) || void 0 === eJ ? void 0 : eJ.uid) || null, this._deleted || (this._isInitialized = !0)
               }
             })), this._initializationPromise
           }
           async _onStorageEvent() {
             if (this._deleted) return;
-            const tt = await this.assertedPersistence.getCurrentUser();
-            return this.currentUser || tt ? this.currentUser && tt && this.currentUser.uid === tt.uid ? (this._currentUser._assign(tt), void await this.currentUser.getIdToken()) : void await this._updateCurrentUser(tt, !0) : void 0
+            const JJ = await this.assertedPersistence.getCurrentUser();
+            return this.currentUser || JJ ? this.currentUser && JJ && this.currentUser.uid === JJ.uid ? (this._currentUser._assign(JJ), void await this.currentUser.getIdToken()) : void await this._updateCurrentUser(JJ, !0) : void 0
           }
-          async initializeCurrentUser(tt) {
-            var jt;
-            const bt = await this.assertedPersistence.getCurrentUser();
-            let dt = bt,
-              qt = !1;
-            if (tt && this.config.authDomain) {
+          async initializeCurrentUser(JJ) {
+            var ZJ;
+            const cJ = await this.assertedPersistence.getCurrentUser();
+            let eJ = cJ,
+              sJ = !1;
+            if (JJ && this.config.authDomain) {
               await this.getOrInitRedirectPersistenceManager();
-              const bt = null === (jt = this.redirectUser) || void 0 === jt ? void 0 : jt._redirectEventId,
-                Kt = null === dt || void 0 === dt ? void 0 : dt._redirectEventId,
-                Wt = await this.tryRedirectSignIn(tt);
-              bt && bt !== Kt || !(null === Wt || void 0 === Wt ? void 0 : Wt.user) || (dt = Wt.user, qt = !0)
+              const cJ = null === (ZJ = this.redirectUser) || void 0 === ZJ ? void 0 : ZJ._redirectEventId,
+                nJ = null === eJ || void 0 === eJ ? void 0 : eJ._redirectEventId,
+                WJ = await this.tryRedirectSignIn(JJ);
+              cJ && cJ !== nJ || !(null === WJ || void 0 === WJ ? void 0 : WJ.user) || (eJ = WJ.user, sJ = !0)
             }
-            if (!dt) return this.directlySetCurrentUser(null);
-            if (!dt._redirectEventId) {
-              if (qt) try {
-                await this.beforeStateQueue.runMiddleware(dt)
-              } catch (Kt) {
-                dt = bt, this._popupRedirectResolver._overrideRedirectResult(this, (() => Promise.reject(Kt)))
+            if (!eJ) return this.directlySetCurrentUser(null);
+            if (!eJ._redirectEventId) {
+              if (sJ) try {
+                await this.beforeStateQueue.runMiddleware(eJ)
+              } catch (nJ) {
+                eJ = cJ, this._popupRedirectResolver._overrideRedirectResult(this, (() => Promise.reject(nJ)))
               }
-              return dt ? this.reloadAndSetCurrentUserOrClear(dt) : this.directlySetCurrentUser(null)
+              return eJ ? this.reloadAndSetCurrentUserOrClear(eJ) : this.directlySetCurrentUser(null)
             }
-            return vt(this._popupRedirectResolver, this, "argument-error"), await this.getOrInitRedirectPersistenceManager(), this.redirectUser && this.redirectUser._redirectEventId === dt._redirectEventId ? this.directlySetCurrentUser(dt) : this.reloadAndSetCurrentUserOrClear(dt)
+            return EJ(this._popupRedirectResolver, this, "argument-error"), await this.getOrInitRedirectPersistenceManager(), this.redirectUser && this.redirectUser._redirectEventId === eJ._redirectEventId ? this.directlySetCurrentUser(eJ) : this.reloadAndSetCurrentUserOrClear(eJ)
           }
-          async tryRedirectSignIn(tt) {
-            let jt = null;
+          async tryRedirectSignIn(JJ) {
+            let ZJ = null;
             try {
-              jt = await this._popupRedirectResolver._completeRedirectFn(this, tt, !0)
-            } catch (bt) {
+              ZJ = await this._popupRedirectResolver._completeRedirectFn(this, JJ, !0)
+            } catch (cJ) {
               await this._setRedirectUser(null)
             }
-            return jt
+            return ZJ
           }
-          async reloadAndSetCurrentUserOrClear(tt) {
+          async reloadAndSetCurrentUserOrClear(JJ) {
             try {
-              await tj(tt)
-            } catch (jt) {
-              if ("auth/network-request-failed" !== (null === jt || void 0 === jt ? void 0 : jt.code)) return this.directlySetCurrentUser(null)
+              await oJ(JJ)
+            } catch (ZJ) {
+              if ("auth/network-request-failed" !== (null === ZJ || void 0 === ZJ ? void 0 : ZJ.code)) return this.directlySetCurrentUser(null)
             }
-            return this.directlySetCurrentUser(tt)
+            return this.directlySetCurrentUser(JJ)
           }
           useDeviceLanguage() {
             this.languageCode = function() {
               if ("undefined" === typeof navigator) return null;
-              const tt = navigator;
-              return tt.languages && tt.languages[0] || tt.language || null
+              const JJ = navigator;
+              return JJ.languages && JJ.languages[0] || JJ.language || null
             }()
           }
           async _delete() {
             this._deleted = !0
           }
-          async updateCurrentUser(tt) {
-            const jt = tt ? (0, dt.M)(tt) : null;
-            return jt && vt(jt.auth.config.apiKey === this.config.apiKey, this, "invalid-user-token"), this._updateCurrentUser(jt && jt._clone(this))
+          async updateCurrentUser(JJ) {
+            const ZJ = JJ ? (0, eJ.K)(JJ) : null;
+            return ZJ && EJ(ZJ.auth.config.apiKey === this.config.apiKey, this, "invalid-user-token"), this._updateCurrentUser(ZJ && ZJ._clone(this))
           }
-          async _updateCurrentUser(tt) {
-            let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            if (!this._deleted) return tt && vt(this.tenantId === tt.tenantId, this, "tenant-id-mismatch"), jt || await this.beforeStateQueue.runMiddleware(tt), this.queue((async () => {
-              await this.directlySetCurrentUser(tt), this.notifyAuthListeners()
+          async _updateCurrentUser(JJ) {
+            let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            if (!this._deleted) return JJ && EJ(this.tenantId === JJ.tenantId, this, "tenant-id-mismatch"), ZJ || await this.beforeStateQueue.runMiddleware(JJ), this.queue((async () => {
+              await this.directlySetCurrentUser(JJ), this.notifyAuthListeners()
             }))
           }
           async signOut() {
             return await this.beforeStateQueue.runMiddleware(null), (this.redirectPersistenceManager || this._popupRedirectResolver) && await this._setRedirectUser(null), this._updateCurrentUser(null, !0)
           }
-          setPersistence(tt) {
+          setPersistence(JJ) {
             return this.queue((async () => {
-              await this.assertedPersistence.setPersistence(Wj(tt))
+              await this.assertedPersistence.setPersistence(nZ(JJ))
             }))
           }
           async initializeRecaptchaConfig() {
-            const tt = await lj(this, {
+            const JJ = await wZ(this, {
                 clientType: "CLIENT_TYPE_WEB",
                 version: "RECAPTCHA_ENTERPRISE"
               }),
-              jt = new Nj(tt);
-            if (null == this.tenantId ? this._agentRecaptchaConfig = jt : this._tenantRecaptchaConfigs[this.tenantId] = jt, jt.emailPasswordEnabled) {
-              new Sj(this).verify()
+              ZJ = new bZ(JJ);
+            if (null == this.tenantId ? this._agentRecaptchaConfig = ZJ : this._tenantRecaptchaConfigs[this.tenantId] = ZJ, ZJ.emailPasswordEnabled) {
+              new aZ(this).verify()
             }
           }
           _getRecaptchaConfig() {
@@ -1393,47 +1393,47 @@ export const modules = {
           _getPersistence() {
             return this.assertedPersistence.persistence.type
           }
-          _updateErrorMap(tt) {
-            this._errorFactory = new dt.e("auth", "Firebase", tt())
+          _updateErrorMap(JJ) {
+            this._errorFactory = new eJ.h("auth", "Firebase", JJ())
           }
-          onAuthStateChanged(tt, jt, bt) {
-            return this.registerStateListener(this.authStateSubscription, tt, jt, bt)
+          onAuthStateChanged(JJ, ZJ, cJ) {
+            return this.registerStateListener(this.authStateSubscription, JJ, ZJ, cJ)
           }
-          beforeAuthStateChanged(tt, jt) {
-            return this.beforeStateQueue.pushCallback(tt, jt)
+          beforeAuthStateChanged(JJ, ZJ) {
+            return this.beforeStateQueue.pushCallback(JJ, ZJ)
           }
-          onIdTokenChanged(tt, jt, bt) {
-            return this.registerStateListener(this.idTokenSubscription, tt, jt, bt)
+          onIdTokenChanged(JJ, ZJ, cJ) {
+            return this.registerStateListener(this.idTokenSubscription, JJ, ZJ, cJ)
           }
           toJSON() {
-            var tt;
+            var JJ;
             return {
               apiKey: this.config.apiKey,
               authDomain: this.config.authDomain,
               appName: this.name,
-              currentUser: null === (tt = this._currentUser) || void 0 === tt ? void 0 : tt.toJSON()
+              currentUser: null === (JJ = this._currentUser) || void 0 === JJ ? void 0 : JJ.toJSON()
             }
           }
-          async _setRedirectUser(tt, jt) {
-            const bt = await this.getOrInitRedirectPersistenceManager(jt);
-            return null === tt ? bt.removeCurrentUser() : bt.setCurrentUser(tt)
+          async _setRedirectUser(JJ, ZJ) {
+            const cJ = await this.getOrInitRedirectPersistenceManager(ZJ);
+            return null === JJ ? cJ.removeCurrentUser() : cJ.setCurrentUser(JJ)
           }
-          async getOrInitRedirectPersistenceManager(tt) {
+          async getOrInitRedirectPersistenceManager(JJ) {
             if (!this.redirectPersistenceManager) {
-              const jt = tt && Wj(tt) || this._popupRedirectResolver;
-              vt(jt, this, "argument-error"), this.redirectPersistenceManager = await Cj.create(this, [Wj(jt._redirectPersistence)], "redirectUser"), this.redirectUser = await this.redirectPersistenceManager.getCurrentUser()
+              const ZJ = JJ && nZ(JJ) || this._popupRedirectResolver;
+              EJ(ZJ, this, "argument-error"), this.redirectPersistenceManager = await FZ.create(this, [nZ(ZJ._redirectPersistence)], "redirectUser"), this.redirectUser = await this.redirectPersistenceManager.getCurrentUser()
             }
             return this.redirectPersistenceManager
           }
-          async _redirectUserForId(tt) {
-            var jt, bt;
-            return this._isInitialized && await this.queue((async () => {})), (null === (jt = this._currentUser) || void 0 === jt ? void 0 : jt._redirectEventId) === tt ? this._currentUser : (null === (bt = this.redirectUser) || void 0 === bt ? void 0 : bt._redirectEventId) === tt ? this.redirectUser : null
+          async _redirectUserForId(JJ) {
+            var ZJ, cJ;
+            return this._isInitialized && await this.queue((async () => {})), (null === (ZJ = this._currentUser) || void 0 === ZJ ? void 0 : ZJ._redirectEventId) === JJ ? this._currentUser : (null === (cJ = this.redirectUser) || void 0 === cJ ? void 0 : cJ._redirectEventId) === JJ ? this.redirectUser : null
           }
-          async _persistUserIfCurrent(tt) {
-            if (tt === this.currentUser) return this.queue((async () => this.directlySetCurrentUser(tt)))
+          async _persistUserIfCurrent(JJ) {
+            if (JJ === this.currentUser) return this.queue((async () => this.directlySetCurrentUser(JJ)))
           }
-          _notifyListenersIfCurrent(tt) {
-            tt === this.currentUser && this.notifyAuthListeners()
+          _notifyListenersIfCurrent(JJ) {
+            JJ === this.currentUser && this.notifyAuthListeners()
           }
           _key() {
             return `${this.config.authDomain}:${this.config.apiKey}:${this.name}`
@@ -1448,192 +1448,192 @@ export const modules = {
             return this.currentUser
           }
           notifyAuthListeners() {
-            var tt, jt;
+            var JJ, ZJ;
             if (!this._isInitialized) return;
             this.idTokenSubscription.next(this.currentUser);
-            const bt = null !== (jt = null === (tt = this.currentUser) || void 0 === tt ? void 0 : tt.uid) && void 0 !== jt ? jt : null;
-            this.lastNotifiedUid !== bt && (this.lastNotifiedUid = bt, this.authStateSubscription.next(this.currentUser))
+            const cJ = null !== (ZJ = null === (JJ = this.currentUser) || void 0 === JJ ? void 0 : JJ.uid) && void 0 !== ZJ ? ZJ : null;
+            this.lastNotifiedUid !== cJ && (this.lastNotifiedUid = cJ, this.authStateSubscription.next(this.currentUser))
           }
-          registerStateListener(tt, jt, bt, dt) {
+          registerStateListener(JJ, ZJ, cJ, eJ) {
             if (this._deleted) return () => {};
-            const qt = "function" === typeof jt ? jt : jt.next.bind(jt),
-              Kt = this._isInitialized ? Promise.resolve() : this._initializationPromise;
-            return vt(Kt, this, "internal-error"), Kt.then((() => qt(this.currentUser))), "function" === typeof jt ? tt.addObserver(jt, bt, dt) : tt.addObserver(jt)
+            const sJ = "function" === typeof ZJ ? ZJ : ZJ.next.bind(ZJ),
+              nJ = this._isInitialized ? Promise.resolve() : this._initializationPromise;
+            return EJ(nJ, this, "internal-error"), nJ.then((() => sJ(this.currentUser))), "function" === typeof ZJ ? JJ.addObserver(ZJ, cJ, eJ) : JJ.addObserver(ZJ)
           }
-          async directlySetCurrentUser(tt) {
-            this.currentUser && this.currentUser !== tt && this._currentUser._stopProactiveRefresh(), tt && this.isProactiveRefreshEnabled && tt._startProactiveRefresh(), this.currentUser = tt, tt ? await this.assertedPersistence.setCurrentUser(tt) : await this.assertedPersistence.removeCurrentUser()
+          async directlySetCurrentUser(JJ) {
+            this.currentUser && this.currentUser !== JJ && this._currentUser._stopProactiveRefresh(), JJ && this.isProactiveRefreshEnabled && JJ._startProactiveRefresh(), this.currentUser = JJ, JJ ? await this.assertedPersistence.setCurrentUser(JJ) : await this.assertedPersistence.removeCurrentUser()
           }
-          queue(tt) {
-            return this.operations = this.operations.then(tt, tt), this.operations
+          queue(JJ) {
+            return this.operations = this.operations.then(JJ, JJ), this.operations
           }
           get assertedPersistence() {
-            return vt(this.persistenceManager, this, "internal-error"), this.persistenceManager
+            return EJ(this.persistenceManager, this, "internal-error"), this.persistenceManager
           }
-          _logFramework(tt) {
-            tt && !this.frameworks.includes(tt) && (this.frameworks.push(tt), this.frameworks.sort(), this.clientVersion = zj(this.config.clientPlatform, this._getFrameworks()))
+          _logFramework(JJ) {
+            JJ && !this.frameworks.includes(JJ) && (this.frameworks.push(JJ), this.frameworks.sort(), this.clientVersion = IZ(this.config.clientPlatform, this._getFrameworks()))
           }
           _getFrameworks() {
             return this.frameworks
           }
           async _getAdditionalHeaders() {
-            var tt;
-            const jt = {
+            var JJ;
+            const ZJ = {
               "X-Client-Version": this.clientVersion
             };
-            this.app.options.appId && (jt["X-Firebase-gmpid"] = this.app.options.appId);
-            const bt = await (null === (tt = this.heartbeatServiceProvider.getImmediate({
+            this.app.options.appId && (ZJ["X-Firebase-gmpid"] = this.app.options.appId);
+            const cJ = await (null === (JJ = this.heartbeatServiceProvider.getImmediate({
               optional: !0
-            })) || void 0 === tt ? void 0 : tt.getHeartbeatsHeader());
-            bt && (jt["X-Firebase-Client"] = bt);
-            const dt = await this._getAppCheckToken();
-            return dt && (jt["X-Firebase-AppCheck"] = dt), jt
+            })) || void 0 === JJ ? void 0 : JJ.getHeartbeatsHeader());
+            cJ && (ZJ["X-Firebase-Client"] = cJ);
+            const eJ = await this._getAppCheckToken();
+            return eJ && (ZJ["X-Firebase-AppCheck"] = eJ), ZJ
           }
           async _getAppCheckToken() {
-            var tt;
-            const jt = await (null === (tt = this.appCheckServiceProvider.getImmediate({
+            var JJ;
+            const ZJ = await (null === (JJ = this.appCheckServiceProvider.getImmediate({
               optional: !0
-            })) || void 0 === tt ? void 0 : tt.getToken());
-            return (null === jt || void 0 === jt ? void 0 : jt.error) && function(tt) {
-              if (it.logLevel <= Wt.d.WARN) {
-                for (var jt = arguments.length, bt = new Array(jt > 1 ? jt - 1 : 0), dt = 1; dt < jt; dt++) bt[dt - 1] = arguments[dt];
-                it.warn(`Auth (${qt.h}): ${tt}`, ...bt)
+            })) || void 0 === JJ ? void 0 : JJ.getToken());
+            return (null === ZJ || void 0 === ZJ ? void 0 : ZJ.error) && function(JJ) {
+              if (qJ.logLevel <= WJ.b.WARN) {
+                for (var ZJ = arguments.length, cJ = new Array(ZJ > 1 ? ZJ - 1 : 0), eJ = 1; eJ < ZJ; eJ++) cJ[eJ - 1] = arguments[eJ];
+                qJ.warn(`Auth (${sJ.h}): ${JJ}`, ...cJ)
               }
-            }(`Error while retrieving App Check token: ${jt.error}`), null === jt || void 0 === jt ? void 0 : jt.token
+            }(`Error while retrieving App Check token: ${ZJ.error}`), null === ZJ || void 0 === ZJ ? void 0 : ZJ.token
           }
         }
 
-        function sj(tt) {
-          return (0, dt.M)(tt)
+        function VZ(JJ) {
+          return (0, eJ.K)(JJ)
         }
-        class mj {
-          constructor(tt) {
-            this.auth = tt, this.observer = null, this.addObserver = (0, dt.s)((tt => this.observer = tt))
+        class GZ {
+          constructor(JJ) {
+            this.auth = JJ, this.observer = null, this.addObserver = (0, eJ.w)((JJ => this.observer = JJ))
           }
           get next() {
-            return vt(this.observer, this.auth, "internal-error"), this.observer.next.bind(this.observer)
+            return EJ(this.observer, this.auth, "internal-error"), this.observer.next.bind(this.observer)
           }
         }
 
-        function ej(tt, jt) {
-          const bt = (0, qt.w)(tt, "auth");
-          if (bt.isInitialized()) {
-            const tt = bt.getImmediate(),
-              qt = bt.getOptions();
-            if ((0, dt.w)(qt, null !== jt && void 0 !== jt ? jt : {})) return tt;
-            zt(tt, "already-initialized")
+        function kZ(JJ, ZJ) {
+          const cJ = (0, sJ.z)(JJ, "auth");
+          if (cJ.isInitialized()) {
+            const JJ = cJ.getImmediate(),
+              sJ = cJ.getOptions();
+            if ((0, eJ.z)(sJ, null !== ZJ && void 0 !== ZJ ? ZJ : {})) return JJ;
+            IJ(JJ, "already-initialized")
           }
-          return bt.initialize({
-            options: jt
+          return cJ.initialize({
+            options: ZJ
           })
         }
 
-        function Uj(tt, jt, bt) {
-          const dt = sj(tt);
-          vt(dt._canInitEmulator, dt, "emulator-config-failed"), vt(/^https?:\/\//.test(jt), dt, "invalid-emulator-scheme");
-          const qt = !!(null === bt || void 0 === bt ? void 0 : bt.disableWarnings),
-            Kt = Gj(jt),
+        function dZ(JJ, ZJ, cJ) {
+          const eJ = VZ(JJ);
+          EJ(eJ._canInitEmulator, eJ, "emulator-config-failed"), EJ(/^https?:\/\//.test(ZJ), eJ, "invalid-emulator-scheme");
+          const sJ = !!(null === cJ || void 0 === cJ ? void 0 : cJ.disableWarnings),
+            nJ = MZ(ZJ),
             {
-              host: Wt,
-              port: Dt
-            } = function(tt) {
-              const jt = Gj(tt),
-                bt = /(\/\/)?([^?#/]+)/.exec(tt.substr(jt.length));
-              if (!bt) return {
+              host: WJ,
+              port: PJ
+            } = function(JJ) {
+              const ZJ = MZ(JJ),
+                cJ = /(\/\/)?([^?#/]+)/.exec(JJ.substr(ZJ.length));
+              if (!cJ) return {
                 host: "",
                 port: null
               };
-              const dt = bt[2].split("@").pop() || "",
-                qt = /^(\[[^\]]+\])(:|$)/.exec(dt);
-              if (qt) {
-                const tt = qt[1];
+              const eJ = cJ[2].split("@").pop() || "",
+                sJ = /^(\[[^\]]+\])(:|$)/.exec(eJ);
+              if (sJ) {
+                const JJ = sJ[1];
                 return {
-                  host: tt,
-                  port: xj(dt.substr(tt.length + 1))
+                  host: JJ,
+                  port: YZ(eJ.substr(JJ.length + 1))
                 }
               } {
-                const [tt, jt] = dt.split(":");
+                const [JJ, ZJ] = eJ.split(":");
                 return {
-                  host: tt,
-                  port: xj(jt)
+                  host: JJ,
+                  port: YZ(ZJ)
                 }
               }
-            }(jt),
-            Qt = null === Dt ? "" : `:${Dt}`;
-          dt.config.emulator = {
-            url: `${Kt}//${Wt}${Qt}/`
-          }, dt.settings.appVerificationDisabledForTesting = !0, dt.emulatorConfig = Object.freeze({
-            host: Wt,
-            port: Dt,
-            protocol: Kt.replace(":", ""),
+            }(ZJ),
+            xJ = null === PJ ? "" : `:${PJ}`;
+          eJ.config.emulator = {
+            url: `${nJ}//${WJ}${xJ}/`
+          }, eJ.settings.appVerificationDisabledForTesting = !0, eJ.emulatorConfig = Object.freeze({
+            host: WJ,
+            port: PJ,
+            protocol: nJ.replace(":", ""),
             options: Object.freeze({
-              disableWarnings: qt
+              disableWarnings: sJ
             })
-          }), qt || function() {
-            function tt() {
-              const tt = document.createElement("p"),
-                jt = tt.style;
-              tt.innerText = "Running in emulator mode. Do not use with production credentials.", jt.position = "fixed", jt.width = "100%", jt.backgroundColor = "#ffffff", jt.border = ".1em solid #000000", jt.color = "#b50000", jt.bottom = "0px", jt.left = "0px", jt.margin = "0px", jt.zIndex = "10000", jt.textAlign = "center", tt.classList.add("firebase-emulator-warning"), document.body.appendChild(tt)
+          }), sJ || function() {
+            function JJ() {
+              const JJ = document.createElement("p"),
+                ZJ = JJ.style;
+              JJ.innerText = "Running in emulator mode. Do not use with production credentials.", ZJ.position = "fixed", ZJ.width = "100%", ZJ.backgroundColor = "#ffffff", ZJ.border = ".1em solid #000000", ZJ.color = "#b50000", ZJ.bottom = "0px", ZJ.left = "0px", ZJ.margin = "0px", ZJ.zIndex = "10000", ZJ.textAlign = "center", JJ.classList.add("firebase-emulator-warning"), document.body.appendChild(JJ)
             }
             "undefined" !== typeof console && "function" === typeof console.info && console.info("WARNING: You are using the Auth Emulator, which is intended for local testing only.  Do not use with production credentials.");
-            "undefined" !== typeof window && "undefined" !== typeof document && ("loading" === document.readyState ? window.addEventListener("DOMContentLoaded", tt) : tt())
+            "undefined" !== typeof window && "undefined" !== typeof document && ("loading" === document.readyState ? window.addEventListener("DOMContentLoaded", JJ) : JJ())
           }()
         }
 
-        function Gj(tt) {
-          const jt = tt.indexOf(":");
-          return jt < 0 ? "" : tt.substr(0, jt + 1)
+        function MZ(JJ) {
+          const ZJ = JJ.indexOf(":");
+          return ZJ < 0 ? "" : JJ.substr(0, ZJ + 1)
         }
 
-        function xj(tt) {
-          if (!tt) return null;
-          const jt = Number(tt);
-          return isNaN(jt) ? null : jt
+        function YZ(JJ) {
+          if (!JJ) return null;
+          const ZJ = Number(JJ);
+          return isNaN(ZJ) ? null : ZJ
         }
-        class hj {
-          constructor(tt, jt) {
-            this.providerId = tt, this.signInMethod = jt
+        class uZ {
+          constructor(JJ, ZJ) {
+            this.providerId = JJ, this.signInMethod = ZJ
           }
           toJSON() {
-            return Ot("not implemented")
+            return HJ("not implemented")
           }
-          _getIdTokenResponse(tt) {
-            return Ot("not implemented")
+          _getIdTokenResponse(JJ) {
+            return HJ("not implemented")
           }
-          _linkToIdToken(tt, jt) {
-            return Ot("not implemented")
+          _linkToIdToken(JJ, ZJ) {
+            return HJ("not implemented")
           }
-          _getReauthenticationResolver(tt) {
-            return Ot("not implemented")
+          _getReauthenticationResolver(JJ) {
+            return HJ("not implemented")
           }
         }
-        async function Zj(tt, jt) {
-          return ht(tt, "POST", "/v1/accounts:resetPassword", xt(tt, jt))
+        async function OZ(JJ, ZJ) {
+          return uJ(JJ, "POST", "/v1/accounts:resetPassword", YJ(JJ, ZJ))
         }
-        async function Pj(tt, jt) {
-          return ht(tt, "POST", "/v1/accounts:update", jt)
+        async function KZ(JJ, ZJ) {
+          return uJ(JJ, "POST", "/v1/accounts:update", ZJ)
         }
-        async function uj(tt, jt) {
-          return Pt(tt, "POST", "/v1/accounts:signInWithPassword", xt(tt, jt))
+        async function lZ(JJ, ZJ) {
+          return KJ(JJ, "POST", "/v1/accounts:signInWithPassword", YJ(JJ, ZJ))
         }
-        async function gj(tt, jt) {
-          return ht(tt, "POST", "/v1/accounts:sendOobCode", xt(tt, jt))
+        async function NZ(JJ, ZJ) {
+          return uJ(JJ, "POST", "/v1/accounts:sendOobCode", YJ(JJ, ZJ))
         }
-        async function Xj(tt, jt) {
-          return gj(tt, jt)
+        async function yZ(JJ, ZJ) {
+          return NZ(JJ, ZJ)
         }
-        async function Ej(tt, jt) {
-          return gj(tt, jt)
+        async function DZ(JJ, ZJ) {
+          return NZ(JJ, ZJ)
         }
-        class Fj extends hj {
-          constructor(tt, jt, bt) {
-            let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-            super("password", bt), this._email = tt, this._password = jt, this._tenantId = dt
+        class BZ extends uZ {
+          constructor(JJ, ZJ, cJ) {
+            let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+            super("password", cJ), this._email = JJ, this._password = ZJ, this._tenantId = eJ
           }
-          static _fromEmailAndPassword(tt, jt) {
-            return new Fj(tt, jt, "password")
+          static _fromEmailAndPassword(JJ, ZJ) {
+            return new BZ(JJ, ZJ, "password")
           }
-          static _fromEmailAndCode(tt, jt) {
-            return new Fj(tt, jt, "emailLink", arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+          static _fromEmailAndCode(JJ, ZJ) {
+            return new BZ(JJ, ZJ, "emailLink", arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
           }
           toJSON() {
             return {
@@ -1643,82 +1643,82 @@ export const modules = {
               tenantId: this._tenantId
             }
           }
-          static fromJSON(tt) {
-            const jt = "string" === typeof tt ? JSON.parse(tt) : tt;
-            if ((null === jt || void 0 === jt ? void 0 : jt.email) && (null === jt || void 0 === jt ? void 0 : jt.password)) {
-              if ("password" === jt.signInMethod) return this._fromEmailAndPassword(jt.email, jt.password);
-              if ("emailLink" === jt.signInMethod) return this._fromEmailAndCode(jt.email, jt.password, jt.tenantId)
+          static fromJSON(JJ) {
+            const ZJ = "string" === typeof JJ ? JSON.parse(JJ) : JJ;
+            if ((null === ZJ || void 0 === ZJ ? void 0 : ZJ.email) && (null === ZJ || void 0 === ZJ ? void 0 : ZJ.password)) {
+              if ("password" === ZJ.signInMethod) return this._fromEmailAndPassword(ZJ.email, ZJ.password);
+              if ("emailLink" === ZJ.signInMethod) return this._fromEmailAndCode(ZJ.email, ZJ.password, ZJ.tenantId)
             }
             return null
           }
-          async _getIdTokenResponse(tt) {
-            var jt;
+          async _getIdTokenResponse(JJ) {
+            var ZJ;
             switch (this.signInMethod) {
               case "password":
-                const bt = {
+                const cJ = {
                   returnSecureToken: !0,
                   email: this._email,
                   password: this._password,
                   clientType: "CLIENT_TYPE_WEB"
                 };
-                if (null === (jt = tt._getRecaptchaConfig()) || void 0 === jt ? void 0 : jt.emailPasswordEnabled) {
-                  const jt = await Mj(tt, bt, "signInWithPassword");
-                  return uj(tt, jt)
+                if (null === (ZJ = JJ._getRecaptchaConfig()) || void 0 === ZJ ? void 0 : ZJ.emailPasswordEnabled) {
+                  const ZJ = await vZ(JJ, cJ, "signInWithPassword");
+                  return lZ(JJ, ZJ)
                 }
-                return uj(tt, bt).catch((async jt => {
-                  if ("auth/missing-recaptcha-token" === jt.code) {
+                return lZ(JJ, cJ).catch((async ZJ => {
+                  if ("auth/missing-recaptcha-token" === ZJ.code) {
                     console.log("Sign-in with email address and password is protected by reCAPTCHA for this project. Automatically triggering the reCAPTCHA flow and restarting the sign-in flow.");
-                    const jt = await Mj(tt, bt, "signInWithPassword");
-                    return uj(tt, jt)
+                    const ZJ = await vZ(JJ, cJ, "signInWithPassword");
+                    return lZ(JJ, ZJ)
                   }
-                  return Promise.reject(jt)
+                  return Promise.reject(ZJ)
                 }));
               case "emailLink":
-                return async function(tt, jt) {
-                  return Pt(tt, "POST", "/v1/accounts:signInWithEmailLink", xt(tt, jt))
-                }(tt, {
+                return async function(JJ, ZJ) {
+                  return KJ(JJ, "POST", "/v1/accounts:signInWithEmailLink", YJ(JJ, ZJ))
+                }(JJ, {
                   email: this._email,
                   oobCode: this._password
                 });
               default:
-                zt(tt, "internal-error")
+                IJ(JJ, "internal-error")
             }
           }
-          async _linkToIdToken(tt, jt) {
+          async _linkToIdToken(JJ, ZJ) {
             switch (this.signInMethod) {
               case "password":
-                return Pj(tt, {
-                  idToken: jt,
+                return KZ(JJ, {
+                  idToken: ZJ,
                   returnSecureToken: !0,
                   email: this._email,
                   password: this._password
                 });
               case "emailLink":
-                return async function(tt, jt) {
-                  return Pt(tt, "POST", "/v1/accounts:signInWithEmailLink", xt(tt, jt))
-                }(tt, {
-                  idToken: jt,
+                return async function(JJ, ZJ) {
+                  return KJ(JJ, "POST", "/v1/accounts:signInWithEmailLink", YJ(JJ, ZJ))
+                }(JJ, {
+                  idToken: ZJ,
                   email: this._email,
                   oobCode: this._password
                 });
               default:
-                zt(tt, "internal-error")
+                IJ(JJ, "internal-error")
             }
           }
-          _getReauthenticationResolver(tt) {
-            return this._getIdTokenResponse(tt)
+          _getReauthenticationResolver(JJ) {
+            return this._getIdTokenResponse(JJ)
           }
         }
-        async function yj(tt, jt) {
-          return Pt(tt, "POST", "/v1/accounts:signInWithIdp", xt(tt, jt))
+        async function rZ(JJ, ZJ) {
+          return KJ(JJ, "POST", "/v1/accounts:signInWithIdp", YJ(JJ, ZJ))
         }
-        class Lj extends hj {
+        class mZ extends uZ {
           constructor() {
             super(...arguments), this.pendingToken = null
           }
-          static _fromParams(tt) {
-            const jt = new Lj(tt.providerId, tt.signInMethod);
-            return tt.idToken || tt.accessToken ? (tt.idToken && (jt.idToken = tt.idToken), tt.accessToken && (jt.accessToken = tt.accessToken), tt.nonce && !tt.pendingToken && (jt.nonce = tt.nonce), tt.pendingToken && (jt.pendingToken = tt.pendingToken)) : tt.oauthToken && tt.oauthTokenSecret ? (jt.accessToken = tt.oauthToken, jt.secret = tt.oauthTokenSecret) : zt("argument-error"), jt
+          static _fromParams(JJ) {
+            const ZJ = new mZ(JJ.providerId, JJ.signInMethod);
+            return JJ.idToken || JJ.accessToken ? (JJ.idToken && (ZJ.idToken = JJ.idToken), JJ.accessToken && (ZJ.accessToken = JJ.accessToken), JJ.nonce && !JJ.pendingToken && (ZJ.nonce = JJ.nonce), JJ.pendingToken && (ZJ.pendingToken = JJ.pendingToken)) : JJ.oauthToken && JJ.oauthTokenSecret ? (ZJ.accessToken = JJ.oauthToken, ZJ.secret = JJ.oauthTokenSecret) : IJ("argument-error"), ZJ
           }
           toJSON() {
             return {
@@ -1731,126 +1731,126 @@ export const modules = {
               signInMethod: this.signInMethod
             }
           }
-          static fromJSON(tt) {
-            const jt = "string" === typeof tt ? JSON.parse(tt) : tt,
+          static fromJSON(JJ) {
+            const ZJ = "string" === typeof JJ ? JSON.parse(JJ) : JJ,
               {
-                providerId: bt,
-                signInMethod: dt
-              } = jt,
-              qt = Kt(jt, ["providerId", "signInMethod"]);
-            if (!bt || !dt) return null;
-            const Wt = new Lj(bt, dt);
-            return Wt.idToken = qt.idToken || void 0, Wt.accessToken = qt.accessToken || void 0, Wt.secret = qt.secret, Wt.nonce = qt.nonce, Wt.pendingToken = qt.pendingToken || null, Wt
+                providerId: cJ,
+                signInMethod: eJ
+              } = ZJ,
+              sJ = nJ(ZJ, ["providerId", "signInMethod"]);
+            if (!cJ || !eJ) return null;
+            const WJ = new mZ(cJ, eJ);
+            return WJ.idToken = sJ.idToken || void 0, WJ.accessToken = sJ.accessToken || void 0, WJ.secret = sJ.secret, WJ.nonce = sJ.nonce, WJ.pendingToken = sJ.pendingToken || null, WJ
           }
-          _getIdTokenResponse(tt) {
-            return yj(tt, this.buildRequest())
+          _getIdTokenResponse(JJ) {
+            return rZ(JJ, this.buildRequest())
           }
-          _linkToIdToken(tt, jt) {
-            const bt = this.buildRequest();
-            return bt.idToken = jt, yj(tt, bt)
+          _linkToIdToken(JJ, ZJ) {
+            const cJ = this.buildRequest();
+            return cJ.idToken = ZJ, rZ(JJ, cJ)
           }
-          _getReauthenticationResolver(tt) {
-            const jt = this.buildRequest();
-            return jt.autoCreate = !1, yj(tt, jt)
+          _getReauthenticationResolver(JJ) {
+            const ZJ = this.buildRequest();
+            return ZJ.autoCreate = !1, rZ(JJ, ZJ)
           }
           buildRequest() {
-            const tt = {
+            const JJ = {
               requestUri: "http://localhost",
               returnSecureToken: !0
             };
-            if (this.pendingToken) tt.pendingToken = this.pendingToken;
+            if (this.pendingToken) JJ.pendingToken = this.pendingToken;
             else {
-              const jt = {};
-              this.idToken && (jt.id_token = this.idToken), this.accessToken && (jt.access_token = this.accessToken), this.secret && (jt.oauth_token_secret = this.secret), jt.providerId = this.providerId, this.nonce && !this.pendingToken && (jt.nonce = this.nonce), tt.postBody = (0, dt.gb)(jt)
+              const ZJ = {};
+              this.idToken && (ZJ.id_token = this.idToken), this.accessToken && (ZJ.access_token = this.accessToken), this.secret && (ZJ.oauth_token_secret = this.secret), ZJ.providerId = this.providerId, this.nonce && !this.pendingToken && (ZJ.nonce = this.nonce), JJ.postBody = (0, eJ.jb)(ZJ)
             }
-            return tt
+            return JJ
           }
         }
-        const kj = {
+        const fZ = {
           USER_NOT_FOUND: "user-not-found"
         };
-        class fj extends hj {
-          constructor(tt) {
-            super("phone", "phone"), this.params = tt
+        class XZ extends uZ {
+          constructor(JJ) {
+            super("phone", "phone"), this.params = JJ
           }
-          static _fromVerification(tt, jt) {
-            return new fj({
-              verificationId: tt,
-              verificationCode: jt
+          static _fromVerification(JJ, ZJ) {
+            return new XZ({
+              verificationId: JJ,
+              verificationCode: ZJ
             })
           }
-          static _fromTokenResponse(tt, jt) {
-            return new fj({
-              phoneNumber: tt,
-              temporaryProof: jt
+          static _fromTokenResponse(JJ, ZJ) {
+            return new XZ({
+              phoneNumber: JJ,
+              temporaryProof: ZJ
             })
           }
-          _getIdTokenResponse(tt) {
-            return async function(tt, jt) {
-              return Pt(tt, "POST", "/v1/accounts:signInWithPhoneNumber", xt(tt, jt))
-            }(tt, this._makeVerificationRequest())
+          _getIdTokenResponse(JJ) {
+            return async function(JJ, ZJ) {
+              return KJ(JJ, "POST", "/v1/accounts:signInWithPhoneNumber", YJ(JJ, ZJ))
+            }(JJ, this._makeVerificationRequest())
           }
-          _linkToIdToken(tt, jt) {
-            return async function(tt, jt) {
-              const bt = await Pt(tt, "POST", "/v1/accounts:signInWithPhoneNumber", xt(tt, jt));
-              if (bt.temporaryProof) throw Xt(tt, "account-exists-with-different-credential", bt);
-              return bt
-            }(tt, Object.assign({
-              idToken: jt
+          _linkToIdToken(JJ, ZJ) {
+            return async function(JJ, ZJ) {
+              const cJ = await KJ(JJ, "POST", "/v1/accounts:signInWithPhoneNumber", YJ(JJ, ZJ));
+              if (cJ.temporaryProof) throw yJ(JJ, "account-exists-with-different-credential", cJ);
+              return cJ
+            }(JJ, Object.assign({
+              idToken: ZJ
             }, this._makeVerificationRequest()))
           }
-          _getReauthenticationResolver(tt) {
-            return async function(tt, jt) {
-              return Pt(tt, "POST", "/v1/accounts:signInWithPhoneNumber", xt(tt, Object.assign(Object.assign({}, jt), {
+          _getReauthenticationResolver(JJ) {
+            return async function(JJ, ZJ) {
+              return KJ(JJ, "POST", "/v1/accounts:signInWithPhoneNumber", YJ(JJ, Object.assign(Object.assign({}, ZJ), {
                 operation: "REAUTH"
-              })), kj)
-            }(tt, this._makeVerificationRequest())
+              })), fZ)
+            }(JJ, this._makeVerificationRequest())
           }
           _makeVerificationRequest() {
             const {
-              temporaryProof: tt,
-              phoneNumber: jt,
-              verificationId: bt,
-              verificationCode: dt
+              temporaryProof: JJ,
+              phoneNumber: ZJ,
+              verificationId: cJ,
+              verificationCode: eJ
             } = this.params;
-            return tt && jt ? {
-              temporaryProof: tt,
-              phoneNumber: jt
+            return JJ && ZJ ? {
+              temporaryProof: JJ,
+              phoneNumber: ZJ
             } : {
-              sessionInfo: bt,
-              code: dt
+              sessionInfo: cJ,
+              code: eJ
             }
           }
           toJSON() {
-            const tt = {
+            const JJ = {
               providerId: this.providerId
             };
-            return this.params.phoneNumber && (tt.phoneNumber = this.params.phoneNumber), this.params.temporaryProof && (tt.temporaryProof = this.params.temporaryProof), this.params.verificationCode && (tt.verificationCode = this.params.verificationCode), this.params.verificationId && (tt.verificationId = this.params.verificationId), tt
+            return this.params.phoneNumber && (JJ.phoneNumber = this.params.phoneNumber), this.params.temporaryProof && (JJ.temporaryProof = this.params.temporaryProof), this.params.verificationCode && (JJ.verificationCode = this.params.verificationCode), this.params.verificationId && (JJ.verificationId = this.params.verificationId), JJ
           }
-          static fromJSON(tt) {
-            "string" === typeof tt && (tt = JSON.parse(tt));
+          static fromJSON(JJ) {
+            "string" === typeof JJ && (JJ = JSON.parse(JJ));
             const {
-              verificationId: jt,
-              verificationCode: bt,
-              phoneNumber: dt,
-              temporaryProof: qt
-            } = tt;
-            return bt || jt || dt || qt ? new fj({
-              verificationId: jt,
-              verificationCode: bt,
-              phoneNumber: dt,
-              temporaryProof: qt
+              verificationId: ZJ,
+              verificationCode: cJ,
+              phoneNumber: eJ,
+              temporaryProof: sJ
+            } = JJ;
+            return cJ || ZJ || eJ || sJ ? new XZ({
+              verificationId: ZJ,
+              verificationCode: cJ,
+              phoneNumber: eJ,
+              temporaryProof: sJ
             }) : null
           }
         }
-        class wj {
-          constructor(tt) {
-            var jt, bt, qt, Kt, Wt, Dt;
-            const Qt = (0, dt.eb)((0, dt.A)(tt)),
-              Ct = null !== (jt = Qt.apiKey) && void 0 !== jt ? jt : null,
-              Jt = null !== (bt = Qt.oobCode) && void 0 !== bt ? bt : null,
-              Vt = function(tt) {
-                switch (tt) {
+        class UZ {
+          constructor(JJ) {
+            var ZJ, cJ, sJ, nJ, WJ, PJ;
+            const xJ = (0, eJ.fb)((0, eJ.C)(JJ)),
+              FJ = null !== (ZJ = xJ.apiKey) && void 0 !== ZJ ? ZJ : null,
+              iJ = null !== (cJ = xJ.oobCode) && void 0 !== cJ ? cJ : null,
+              hJ = function(JJ) {
+                switch (JJ) {
                   case "recoverEmail":
                     return "RECOVER_EMAIL";
                   case "resetPassword":
@@ -1866,226 +1866,226 @@ export const modules = {
                   default:
                     return null
                 }
-              }(null !== (qt = Qt.mode) && void 0 !== qt ? qt : null);
-            vt(Ct && Jt && Vt, "argument-error"), this.apiKey = Ct, this.operation = Vt, this.code = Jt, this.continueUrl = null !== (Kt = Qt.continueUrl) && void 0 !== Kt ? Kt : null, this.languageCode = null !== (Wt = Qt.languageCode) && void 0 !== Wt ? Wt : null, this.tenantId = null !== (Dt = Qt.tenantId) && void 0 !== Dt ? Dt : null
+              }(null !== (sJ = xJ.mode) && void 0 !== sJ ? sJ : null);
+            EJ(FJ && iJ && hJ, "argument-error"), this.apiKey = FJ, this.operation = hJ, this.code = iJ, this.continueUrl = null !== (nJ = xJ.continueUrl) && void 0 !== nJ ? nJ : null, this.languageCode = null !== (WJ = xJ.languageCode) && void 0 !== WJ ? WJ : null, this.tenantId = null !== (PJ = xJ.tenantId) && void 0 !== PJ ? PJ : null
           }
-          static parseLink(tt) {
-            const jt = function(tt) {
-              const jt = (0, dt.eb)((0, dt.A)(tt)).link,
-                bt = jt ? (0, dt.eb)((0, dt.A)(jt)).deep_link_id : null,
-                qt = (0, dt.eb)((0, dt.A)(tt)).deep_link_id;
-              return (qt ? (0, dt.eb)((0, dt.A)(qt)).link : null) || qt || bt || jt || tt
-            }(tt);
+          static parseLink(JJ) {
+            const ZJ = function(JJ) {
+              const ZJ = (0, eJ.fb)((0, eJ.C)(JJ)).link,
+                cJ = ZJ ? (0, eJ.fb)((0, eJ.C)(ZJ)).deep_link_id : null,
+                sJ = (0, eJ.fb)((0, eJ.C)(JJ)).deep_link_id;
+              return (sJ ? (0, eJ.fb)((0, eJ.C)(sJ)).link : null) || sJ || cJ || ZJ || JJ
+            }(JJ);
             try {
-              return new wj(jt)
-            } catch (bt) {
+              return new UZ(ZJ)
+            } catch (cJ) {
               return null
             }
           }
         }
 
-        function Aj(tt) {
-          return wj.parseLink(tt)
+        function TZ(JJ) {
+          return UZ.parseLink(JJ)
         }
-        class tb {
+        class oZ {
           constructor() {
-            this.providerId = tb.PROVIDER_ID
+            this.providerId = oZ.PROVIDER_ID
           }
-          static credential(tt, jt) {
-            return Fj._fromEmailAndPassword(tt, jt)
+          static credential(JJ, ZJ) {
+            return BZ._fromEmailAndPassword(JJ, ZJ)
           }
-          static credentialWithLink(tt, jt) {
-            const bt = wj.parseLink(jt);
-            return vt(bt, "argument-error"), Fj._fromEmailAndCode(tt, bt.code, bt.tenantId)
+          static credentialWithLink(JJ, ZJ) {
+            const cJ = UZ.parseLink(ZJ);
+            return EJ(cJ, "argument-error"), BZ._fromEmailAndCode(JJ, cJ.code, cJ.tenantId)
           }
         }
-        tb.PROVIDER_ID = "password", tb.EMAIL_PASSWORD_SIGN_IN_METHOD = "password", tb.EMAIL_LINK_SIGN_IN_METHOD = "emailLink";
-        class jb {
-          constructor(tt) {
-            this.providerId = tt, this.defaultLanguageCode = null, this.customParameters = {}
+        oZ.PROVIDER_ID = "password", oZ.EMAIL_PASSWORD_SIGN_IN_METHOD = "password", oZ.EMAIL_LINK_SIGN_IN_METHOD = "emailLink";
+        class Jc {
+          constructor(JJ) {
+            this.providerId = JJ, this.defaultLanguageCode = null, this.customParameters = {}
           }
-          setDefaultLanguage(tt) {
-            this.defaultLanguageCode = tt
+          setDefaultLanguage(JJ) {
+            this.defaultLanguageCode = JJ
           }
-          setCustomParameters(tt) {
-            return this.customParameters = tt, this
+          setCustomParameters(JJ) {
+            return this.customParameters = JJ, this
           }
           getCustomParameters() {
             return this.customParameters
           }
         }
-        class bb extends jb {
+        class Zc extends Jc {
           constructor() {
             super(...arguments), this.scopes = []
           }
-          addScope(tt) {
-            return this.scopes.includes(tt) || this.scopes.push(tt), this
+          addScope(JJ) {
+            return this.scopes.includes(JJ) || this.scopes.push(JJ), this
           }
           getScopes() {
             return [...this.scopes]
           }
         }
-        class db extends bb {
-          static credentialFromJSON(tt) {
-            const jt = "string" === typeof tt ? JSON.parse(tt) : tt;
-            return vt("providerId" in jt && "signInMethod" in jt, "argument-error"), Lj._fromParams(jt)
+        class cc extends Zc {
+          static credentialFromJSON(JJ) {
+            const ZJ = "string" === typeof JJ ? JSON.parse(JJ) : JJ;
+            return EJ("providerId" in ZJ && "signInMethod" in ZJ, "argument-error"), mZ._fromParams(ZJ)
           }
-          credential(tt) {
-            return this._credential(Object.assign(Object.assign({}, tt), {
-              nonce: tt.rawNonce
+          credential(JJ) {
+            return this._credential(Object.assign(Object.assign({}, JJ), {
+              nonce: JJ.rawNonce
             }))
           }
-          _credential(tt) {
-            return vt(tt.idToken || tt.accessToken, "argument-error"), Lj._fromParams(Object.assign(Object.assign({}, tt), {
+          _credential(JJ) {
+            return EJ(JJ.idToken || JJ.accessToken, "argument-error"), mZ._fromParams(Object.assign(Object.assign({}, JJ), {
               providerId: this.providerId,
               signInMethod: this.providerId
             }))
           }
-          static credentialFromResult(tt) {
-            return db.oauthCredentialFromTaggedObject(tt)
+          static credentialFromResult(JJ) {
+            return cc.oauthCredentialFromTaggedObject(JJ)
           }
-          static credentialFromError(tt) {
-            return db.oauthCredentialFromTaggedObject(tt.customData || {})
+          static credentialFromError(JJ) {
+            return cc.oauthCredentialFromTaggedObject(JJ.customData || {})
           }
-          static oauthCredentialFromTaggedObject(tt) {
+          static oauthCredentialFromTaggedObject(JJ) {
             let {
-              _tokenResponse: jt
-            } = tt;
-            if (!jt) return null;
+              _tokenResponse: ZJ
+            } = JJ;
+            if (!ZJ) return null;
             const {
-              oauthIdToken: bt,
-              oauthAccessToken: dt,
-              oauthTokenSecret: qt,
-              pendingToken: Kt,
-              nonce: Wt,
-              providerId: Dt
-            } = jt;
-            if (!dt && !qt && !bt && !Kt) return null;
-            if (!Dt) return null;
+              oauthIdToken: cJ,
+              oauthAccessToken: eJ,
+              oauthTokenSecret: sJ,
+              pendingToken: nJ,
+              nonce: WJ,
+              providerId: PJ
+            } = ZJ;
+            if (!eJ && !sJ && !cJ && !nJ) return null;
+            if (!PJ) return null;
             try {
-              return new db(Dt)._credential({
-                idToken: bt,
-                accessToken: dt,
-                nonce: Wt,
-                pendingToken: Kt
+              return new cc(PJ)._credential({
+                idToken: cJ,
+                accessToken: eJ,
+                nonce: WJ,
+                pendingToken: nJ
               })
-            } catch (Qt) {
+            } catch (xJ) {
               return null
             }
           }
         }
-        class qb extends bb {
+        class ec extends Zc {
           constructor() {
             super("facebook.com")
           }
-          static credential(tt) {
-            return Lj._fromParams({
-              providerId: qb.PROVIDER_ID,
-              signInMethod: qb.FACEBOOK_SIGN_IN_METHOD,
-              accessToken: tt
+          static credential(JJ) {
+            return mZ._fromParams({
+              providerId: ec.PROVIDER_ID,
+              signInMethod: ec.FACEBOOK_SIGN_IN_METHOD,
+              accessToken: JJ
             })
           }
-          static credentialFromResult(tt) {
-            return qb.credentialFromTaggedObject(tt)
+          static credentialFromResult(JJ) {
+            return ec.credentialFromTaggedObject(JJ)
           }
-          static credentialFromError(tt) {
-            return qb.credentialFromTaggedObject(tt.customData || {})
+          static credentialFromError(JJ) {
+            return ec.credentialFromTaggedObject(JJ.customData || {})
           }
-          static credentialFromTaggedObject(tt) {
+          static credentialFromTaggedObject(JJ) {
             let {
-              _tokenResponse: jt
-            } = tt;
-            if (!jt || !("oauthAccessToken" in jt)) return null;
-            if (!jt.oauthAccessToken) return null;
+              _tokenResponse: ZJ
+            } = JJ;
+            if (!ZJ || !("oauthAccessToken" in ZJ)) return null;
+            if (!ZJ.oauthAccessToken) return null;
             try {
-              return qb.credential(jt.oauthAccessToken)
-            } catch (bt) {
+              return ec.credential(ZJ.oauthAccessToken)
+            } catch (cJ) {
               return null
             }
           }
         }
-        qb.FACEBOOK_SIGN_IN_METHOD = "facebook.com", qb.PROVIDER_ID = "facebook.com";
-        class Kb extends bb {
+        ec.FACEBOOK_SIGN_IN_METHOD = "facebook.com", ec.PROVIDER_ID = "facebook.com";
+        class sc extends Zc {
           constructor() {
             super("google.com"), this.addScope("profile")
           }
-          static credential(tt, jt) {
-            return Lj._fromParams({
-              providerId: Kb.PROVIDER_ID,
-              signInMethod: Kb.GOOGLE_SIGN_IN_METHOD,
-              idToken: tt,
-              accessToken: jt
+          static credential(JJ, ZJ) {
+            return mZ._fromParams({
+              providerId: sc.PROVIDER_ID,
+              signInMethod: sc.GOOGLE_SIGN_IN_METHOD,
+              idToken: JJ,
+              accessToken: ZJ
             })
           }
-          static credentialFromResult(tt) {
-            return Kb.credentialFromTaggedObject(tt)
+          static credentialFromResult(JJ) {
+            return sc.credentialFromTaggedObject(JJ)
           }
-          static credentialFromError(tt) {
-            return Kb.credentialFromTaggedObject(tt.customData || {})
+          static credentialFromError(JJ) {
+            return sc.credentialFromTaggedObject(JJ.customData || {})
           }
-          static credentialFromTaggedObject(tt) {
+          static credentialFromTaggedObject(JJ) {
             let {
-              _tokenResponse: jt
-            } = tt;
-            if (!jt) return null;
+              _tokenResponse: ZJ
+            } = JJ;
+            if (!ZJ) return null;
             const {
-              oauthIdToken: bt,
-              oauthAccessToken: dt
-            } = jt;
-            if (!bt && !dt) return null;
+              oauthIdToken: cJ,
+              oauthAccessToken: eJ
+            } = ZJ;
+            if (!cJ && !eJ) return null;
             try {
-              return Kb.credential(bt, dt)
-            } catch (qt) {
+              return sc.credential(cJ, eJ)
+            } catch (sJ) {
               return null
             }
           }
         }
-        Kb.GOOGLE_SIGN_IN_METHOD = "google.com", Kb.PROVIDER_ID = "google.com";
-        class Wb extends bb {
+        sc.GOOGLE_SIGN_IN_METHOD = "google.com", sc.PROVIDER_ID = "google.com";
+        class nc extends Zc {
           constructor() {
             super("github.com")
           }
-          static credential(tt) {
-            return Lj._fromParams({
-              providerId: Wb.PROVIDER_ID,
-              signInMethod: Wb.GITHUB_SIGN_IN_METHOD,
-              accessToken: tt
+          static credential(JJ) {
+            return mZ._fromParams({
+              providerId: nc.PROVIDER_ID,
+              signInMethod: nc.GITHUB_SIGN_IN_METHOD,
+              accessToken: JJ
             })
           }
-          static credentialFromResult(tt) {
-            return Wb.credentialFromTaggedObject(tt)
+          static credentialFromResult(JJ) {
+            return nc.credentialFromTaggedObject(JJ)
           }
-          static credentialFromError(tt) {
-            return Wb.credentialFromTaggedObject(tt.customData || {})
+          static credentialFromError(JJ) {
+            return nc.credentialFromTaggedObject(JJ.customData || {})
           }
-          static credentialFromTaggedObject(tt) {
+          static credentialFromTaggedObject(JJ) {
             let {
-              _tokenResponse: jt
-            } = tt;
-            if (!jt || !("oauthAccessToken" in jt)) return null;
-            if (!jt.oauthAccessToken) return null;
+              _tokenResponse: ZJ
+            } = JJ;
+            if (!ZJ || !("oauthAccessToken" in ZJ)) return null;
+            if (!ZJ.oauthAccessToken) return null;
             try {
-              return Wb.credential(jt.oauthAccessToken)
-            } catch (bt) {
+              return nc.credential(ZJ.oauthAccessToken)
+            } catch (cJ) {
               return null
             }
           }
         }
-        Wb.GITHUB_SIGN_IN_METHOD = "github.com", Wb.PROVIDER_ID = "github.com";
-        class Db extends hj {
-          constructor(tt, jt) {
-            super(tt, tt), this.pendingToken = jt
+        nc.GITHUB_SIGN_IN_METHOD = "github.com", nc.PROVIDER_ID = "github.com";
+        class Wc extends uZ {
+          constructor(JJ, ZJ) {
+            super(JJ, JJ), this.pendingToken = ZJ
           }
-          _getIdTokenResponse(tt) {
-            return yj(tt, this.buildRequest())
+          _getIdTokenResponse(JJ) {
+            return rZ(JJ, this.buildRequest())
           }
-          _linkToIdToken(tt, jt) {
-            const bt = this.buildRequest();
-            return bt.idToken = jt, yj(tt, bt)
+          _linkToIdToken(JJ, ZJ) {
+            const cJ = this.buildRequest();
+            return cJ.idToken = ZJ, rZ(JJ, cJ)
           }
-          _getReauthenticationResolver(tt) {
-            const jt = this.buildRequest();
-            return jt.autoCreate = !1, yj(tt, jt)
+          _getReauthenticationResolver(JJ) {
+            const ZJ = this.buildRequest();
+            return ZJ.autoCreate = !1, rZ(JJ, ZJ)
           }
           toJSON() {
             return {
@@ -2094,17 +2094,17 @@ export const modules = {
               pendingToken: this.pendingToken
             }
           }
-          static fromJSON(tt) {
-            const jt = "string" === typeof tt ? JSON.parse(tt) : tt,
+          static fromJSON(JJ) {
+            const ZJ = "string" === typeof JJ ? JSON.parse(JJ) : JJ,
               {
-                providerId: bt,
-                signInMethod: dt,
-                pendingToken: qt
-              } = jt;
-            return bt && dt && qt && bt === dt ? new Db(bt, qt) : null
+                providerId: cJ,
+                signInMethod: eJ,
+                pendingToken: sJ
+              } = ZJ;
+            return cJ && eJ && sJ && cJ === eJ ? new Wc(cJ, sJ) : null
           }
-          static _create(tt, jt) {
-            return new Db(tt, jt)
+          static _create(JJ, ZJ) {
+            return new Wc(JJ, ZJ)
           }
           buildRequest() {
             return {
@@ -2114,753 +2114,753 @@ export const modules = {
             }
           }
         }
-        class ab extends jb {
-          constructor(tt) {
-            vt(tt.startsWith("saml."), "argument-error"), super(tt)
+        class Pc extends Jc {
+          constructor(JJ) {
+            EJ(JJ.startsWith("saml."), "argument-error"), super(JJ)
           }
-          static credentialFromResult(tt) {
-            return ab.samlCredentialFromTaggedObject(tt)
+          static credentialFromResult(JJ) {
+            return Pc.samlCredentialFromTaggedObject(JJ)
           }
-          static credentialFromError(tt) {
-            return ab.samlCredentialFromTaggedObject(tt.customData || {})
+          static credentialFromError(JJ) {
+            return Pc.samlCredentialFromTaggedObject(JJ.customData || {})
           }
-          static credentialFromJSON(tt) {
-            const jt = Db.fromJSON(tt);
-            return vt(jt, "argument-error"), jt
+          static credentialFromJSON(JJ) {
+            const ZJ = Wc.fromJSON(JJ);
+            return EJ(ZJ, "argument-error"), ZJ
           }
-          static samlCredentialFromTaggedObject(tt) {
+          static samlCredentialFromTaggedObject(JJ) {
             let {
-              _tokenResponse: jt
-            } = tt;
-            if (!jt) return null;
+              _tokenResponse: ZJ
+            } = JJ;
+            if (!ZJ) return null;
             const {
-              pendingToken: bt,
-              providerId: dt
-            } = jt;
-            if (!bt || !dt) return null;
+              pendingToken: cJ,
+              providerId: eJ
+            } = ZJ;
+            if (!cJ || !eJ) return null;
             try {
-              return Db._create(dt, bt)
-            } catch (qt) {
+              return Wc._create(eJ, cJ)
+            } catch (sJ) {
               return null
             }
           }
         }
-        class Qb extends bb {
+        class xc extends Zc {
           constructor() {
             super("twitter.com")
           }
-          static credential(tt, jt) {
-            return Lj._fromParams({
-              providerId: Qb.PROVIDER_ID,
-              signInMethod: Qb.TWITTER_SIGN_IN_METHOD,
-              oauthToken: tt,
-              oauthTokenSecret: jt
+          static credential(JJ, ZJ) {
+            return mZ._fromParams({
+              providerId: xc.PROVIDER_ID,
+              signInMethod: xc.TWITTER_SIGN_IN_METHOD,
+              oauthToken: JJ,
+              oauthTokenSecret: ZJ
             })
           }
-          static credentialFromResult(tt) {
-            return Qb.credentialFromTaggedObject(tt)
+          static credentialFromResult(JJ) {
+            return xc.credentialFromTaggedObject(JJ)
           }
-          static credentialFromError(tt) {
-            return Qb.credentialFromTaggedObject(tt.customData || {})
+          static credentialFromError(JJ) {
+            return xc.credentialFromTaggedObject(JJ.customData || {})
           }
-          static credentialFromTaggedObject(tt) {
+          static credentialFromTaggedObject(JJ) {
             let {
-              _tokenResponse: jt
-            } = tt;
-            if (!jt) return null;
+              _tokenResponse: ZJ
+            } = JJ;
+            if (!ZJ) return null;
             const {
-              oauthAccessToken: bt,
-              oauthTokenSecret: dt
-            } = jt;
-            if (!bt || !dt) return null;
+              oauthAccessToken: cJ,
+              oauthTokenSecret: eJ
+            } = ZJ;
+            if (!cJ || !eJ) return null;
             try {
-              return Qb.credential(bt, dt)
-            } catch (qt) {
+              return xc.credential(cJ, eJ)
+            } catch (sJ) {
               return null
             }
           }
         }
-        async function Cb(tt, jt) {
-          return Pt(tt, "POST", "/v1/accounts:signUp", xt(tt, jt))
+        async function Fc(JJ, ZJ) {
+          return KJ(JJ, "POST", "/v1/accounts:signUp", YJ(JJ, ZJ))
         }
-        Qb.TWITTER_SIGN_IN_METHOD = "twitter.com", Qb.PROVIDER_ID = "twitter.com";
-        class Jb {
-          constructor(tt) {
-            this.user = tt.user, this.providerId = tt.providerId, this._tokenResponse = tt._tokenResponse, this.operationType = tt.operationType
+        xc.TWITTER_SIGN_IN_METHOD = "twitter.com", xc.PROVIDER_ID = "twitter.com";
+        class ic {
+          constructor(JJ) {
+            this.user = JJ.user, this.providerId = JJ.providerId, this._tokenResponse = JJ._tokenResponse, this.operationType = JJ.operationType
           }
-          static async _fromIdTokenResponse(tt, jt, bt) {
-            let dt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-            const qt = await qj._fromIdTokenResponse(tt, bt, dt),
-              Kt = Vb(bt);
-            return new Jb({
-              user: qt,
-              providerId: Kt,
-              _tokenResponse: bt,
-              operationType: jt
+          static async _fromIdTokenResponse(JJ, ZJ, cJ) {
+            let eJ = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+            const sJ = await eZ._fromIdTokenResponse(JJ, cJ, eJ),
+              nJ = hc(cJ);
+            return new ic({
+              user: sJ,
+              providerId: nJ,
+              _tokenResponse: cJ,
+              operationType: ZJ
             })
           }
-          static async _forOperation(tt, jt, bt) {
-            await tt._updateTokensIfNecessary(bt, !0);
-            const dt = Vb(bt);
-            return new Jb({
-              user: tt,
-              providerId: dt,
-              _tokenResponse: bt,
-              operationType: jt
+          static async _forOperation(JJ, ZJ, cJ) {
+            await JJ._updateTokensIfNecessary(cJ, !0);
+            const eJ = hc(cJ);
+            return new ic({
+              user: JJ,
+              providerId: eJ,
+              _tokenResponse: cJ,
+              operationType: ZJ
             })
           }
         }
 
-        function Vb(tt) {
-          return tt.providerId ? tt.providerId : "phoneNumber" in tt ? "phone" : null
+        function hc(JJ) {
+          return JJ.providerId ? JJ.providerId : "phoneNumber" in JJ ? "phone" : null
         }
-        async function pb(tt) {
-          var jt;
-          const bt = sj(tt);
-          if (await bt._initializationPromise, null === (jt = bt.currentUser) || void 0 === jt ? void 0 : jt.isAnonymous) return new Jb({
-            user: bt.currentUser,
+        async function Sc(JJ) {
+          var ZJ;
+          const cJ = VZ(JJ);
+          if (await cJ._initializationPromise, null === (ZJ = cJ.currentUser) || void 0 === ZJ ? void 0 : ZJ.isAnonymous) return new ic({
+            user: cJ.currentUser,
             providerId: null,
             operationType: "signIn"
           });
-          const dt = await Cb(bt, {
+          const eJ = await Fc(cJ, {
               returnSecureToken: !0
             }),
-            qt = await Jb._fromIdTokenResponse(bt, "signIn", dt, !0);
-          return await bt._updateCurrentUser(qt.user), qt
+            sJ = await ic._fromIdTokenResponse(cJ, "signIn", eJ, !0);
+          return await cJ._updateCurrentUser(sJ.user), sJ
         }
-        class Ib extends dt.i {
-          constructor(tt, jt, bt, dt) {
-            var qt;
-            super(jt.code, jt.message), this.operationType = bt, this.user = dt, Object.setPrototypeOf(this, Ib.prototype), this.customData = {
-              appName: tt.name,
-              tenantId: null !== (qt = tt.tenantId) && void 0 !== qt ? qt : void 0,
-              _serverResponse: jt.customData._serverResponse,
-              operationType: bt
+        class Rc extends eJ.i {
+          constructor(JJ, ZJ, cJ, eJ) {
+            var sJ;
+            super(ZJ.code, ZJ.message), this.operationType = cJ, this.user = eJ, Object.setPrototypeOf(this, Rc.prototype), this.customData = {
+              appName: JJ.name,
+              tenantId: null !== (sJ = JJ.tenantId) && void 0 !== sJ ? sJ : void 0,
+              _serverResponse: ZJ.customData._serverResponse,
+              operationType: cJ
             }
           }
-          static _fromErrorAndOperation(tt, jt, bt, dt) {
-            return new Ib(tt, jt, bt, dt)
+          static _fromErrorAndOperation(JJ, ZJ, cJ, eJ) {
+            return new Rc(JJ, ZJ, cJ, eJ)
           }
         }
 
-        function Tb(tt, jt, bt, dt) {
-          return ("reauthenticate" === jt ? bt._getReauthenticationResolver(tt) : bt._getIdTokenResponse(tt)).catch((bt => {
-            if ("auth/multi-factor-auth-required" === bt.code) throw Ib._fromErrorAndOperation(tt, bt, jt, dt);
-            throw bt
+        function Cc(JJ, ZJ, cJ, eJ) {
+          return ("reauthenticate" === ZJ ? cJ._getReauthenticationResolver(JJ) : cJ._getIdTokenResponse(JJ)).catch((cJ => {
+            if ("auth/multi-factor-auth-required" === cJ.code) throw Rc._fromErrorAndOperation(JJ, cJ, ZJ, eJ);
+            throw cJ
           }))
         }
 
-        function nb(tt) {
-          return new Set(tt.map((tt => {
+        function tc(JJ) {
+          return new Set(JJ.map((JJ => {
             let {
-              providerId: jt
-            } = tt;
-            return jt
-          })).filter((tt => !!tt)))
+              providerId: ZJ
+            } = JJ;
+            return ZJ
+          })).filter((JJ => !!JJ)))
         }
-        async function ob(tt, jt) {
-          const bt = (0, dt.M)(tt);
-          await ib(!0, bt, jt);
+        async function gc(JJ, ZJ) {
+          const cJ = (0, eJ.K)(JJ);
+          await qc(!0, cJ, ZJ);
           const {
-            providerUserInfo: qt
-          } = await async function(tt, jt) {
-            return ht(tt, "POST", "/v1/accounts:update", jt)
-          }(bt.auth, {
-            idToken: await bt.getIdToken(),
-            deleteProvider: [jt]
-          }), Kt = nb(qt || []);
-          return bt.providerData = bt.providerData.filter((tt => Kt.has(tt.providerId))), Kt.has("phone") || (bt.phoneNumber = null), await bt.auth._persistUserIfCurrent(bt), bt
+            providerUserInfo: sJ
+          } = await async function(JJ, ZJ) {
+            return uJ(JJ, "POST", "/v1/accounts:update", ZJ)
+          }(cJ.auth, {
+            idToken: await cJ.getIdToken(),
+            deleteProvider: [ZJ]
+          }), nJ = tc(sJ || []);
+          return cJ.providerData = cJ.providerData.filter((JJ => nJ.has(JJ.providerId))), nJ.has("phone") || (cJ.phoneNumber = null), await cJ.auth._persistUserIfCurrent(cJ), cJ
         }
-        async function rb(tt, jt) {
-          let bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-          const dt = await ft(tt, jt._linkToIdToken(tt.auth, await tt.getIdToken()), bt);
-          return Jb._forOperation(tt, "link", dt)
+        async function pc(JJ, ZJ) {
+          let cJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+          const eJ = await XJ(JJ, ZJ._linkToIdToken(JJ.auth, await JJ.getIdToken()), cJ);
+          return ic._forOperation(JJ, "link", eJ)
         }
-        async function ib(tt, jt, bt) {
-          await tj(jt);
-          const dt = !1 === tt ? "provider-already-linked" : "no-such-provider";
-          vt(nb(jt.providerData).has(bt) === tt, jt.auth, dt)
+        async function qc(JJ, ZJ, cJ) {
+          await oJ(ZJ);
+          const eJ = !1 === JJ ? "provider-already-linked" : "no-such-provider";
+          EJ(tc(ZJ.providerData).has(cJ) === JJ, ZJ.auth, eJ)
         }
-        async function Rb(tt, jt) {
-          let bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        async function jc(JJ, ZJ) {
+          let cJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
           const {
-            auth: dt
-          } = tt, qt = "reauthenticate";
+            auth: eJ
+          } = JJ, sJ = "reauthenticate";
           try {
-            const Kt = await ft(tt, Tb(dt, qt, jt, tt), bt);
-            vt(Kt.idToken, dt, "internal-error");
-            const Wt = kt(Kt.idToken);
-            vt(Wt, dt, "internal-error");
+            const nJ = await XJ(JJ, Cc(eJ, sJ, ZJ, JJ), cJ);
+            EJ(nJ.idToken, eJ, "internal-error");
+            const WJ = fJ(nJ.idToken);
+            EJ(WJ, eJ, "internal-error");
             const {
-              sub: Dt
-            } = Wt;
-            return vt(tt.uid === Dt, dt, "user-mismatch"), Jb._forOperation(tt, qt, Kt)
-          } catch (Kt) {
-            throw "auth/user-not-found" === (null === Kt || void 0 === Kt ? void 0 : Kt.code) && zt(dt, "user-mismatch"), Kt
+              sub: PJ
+            } = WJ;
+            return EJ(JJ.uid === PJ, eJ, "user-mismatch"), ic._forOperation(JJ, sJ, nJ)
+          } catch (nJ) {
+            throw "auth/user-not-found" === (null === nJ || void 0 === nJ ? void 0 : nJ.code) && IJ(eJ, "user-mismatch"), nJ
           }
         }
-        async function zb(tt, jt) {
-          let bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-          const dt = "signIn",
-            qt = await Tb(tt, dt, jt),
-            Kt = await Jb._fromIdTokenResponse(tt, dt, qt);
-          return bt || await tt._updateCurrentUser(Kt.user), Kt
+        async function Ic(JJ, ZJ) {
+          let cJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+          const eJ = "signIn",
+            sJ = await Cc(JJ, eJ, ZJ),
+            nJ = await ic._fromIdTokenResponse(JJ, eJ, sJ);
+          return cJ || await JJ._updateCurrentUser(nJ.user), nJ
         }
-        async function lb(tt, jt) {
-          return zb(sj(tt), jt)
+        async function wc(JJ, ZJ) {
+          return Ic(VZ(JJ), ZJ)
         }
-        async function Bb(tt, jt) {
-          const bt = (0, dt.M)(tt);
-          return await ib(!1, bt, jt.providerId), rb(bt, jt)
+        async function Lc(JJ, ZJ) {
+          const cJ = (0, eJ.K)(JJ);
+          return await qc(!1, cJ, ZJ.providerId), pc(cJ, ZJ)
         }
-        async function Yb(tt, jt) {
-          return Rb((0, dt.M)(tt), jt)
+        async function Ac(JJ, ZJ) {
+          return jc((0, eJ.K)(JJ), ZJ)
         }
-        async function Nb(tt, jt) {
-          const bt = sj(tt),
-            dt = await async function(tt, jt) {
-              return Pt(tt, "POST", "/v1/accounts:signInWithCustomToken", xt(tt, jt))
-            }(bt, {
-              token: jt,
+        async function bc(JJ, ZJ) {
+          const cJ = VZ(JJ),
+            eJ = await async function(JJ, ZJ) {
+              return KJ(JJ, "POST", "/v1/accounts:signInWithCustomToken", YJ(JJ, ZJ))
+            }(cJ, {
+              token: ZJ,
               returnSecureToken: !0
-            }), qt = await Jb._fromIdTokenResponse(bt, "signIn", dt);
-          return await bt._updateCurrentUser(qt.user), qt
+            }), sJ = await ic._fromIdTokenResponse(cJ, "signIn", eJ);
+          return await cJ._updateCurrentUser(sJ.user), sJ
         }
-        class vb {
-          constructor(tt, jt) {
-            this.factorId = tt, this.uid = jt.mfaEnrollmentId, this.enrollmentTime = new Date(jt.enrolledAt).toUTCString(), this.displayName = jt.displayName
+        class Ec {
+          constructor(JJ, ZJ) {
+            this.factorId = JJ, this.uid = ZJ.mfaEnrollmentId, this.enrollmentTime = new Date(ZJ.enrolledAt).toUTCString(), this.displayName = ZJ.displayName
           }
-          static _fromServerResponse(tt, jt) {
-            return "phoneInfo" in jt ? Ob._fromServerResponse(tt, jt) : "totpInfo" in jt ? Sb._fromServerResponse(tt, jt) : zt(tt, "internal-error")
-          }
-        }
-        class Ob extends vb {
-          constructor(tt) {
-            super("phone", tt), this.phoneNumber = tt.phoneInfo
-          }
-          static _fromServerResponse(tt, jt) {
-            return new Ob(jt)
+          static _fromServerResponse(JJ, ZJ) {
+            return "phoneInfo" in ZJ ? Hc._fromServerResponse(JJ, ZJ) : "totpInfo" in ZJ ? ac._fromServerResponse(JJ, ZJ) : IJ(JJ, "internal-error")
           }
         }
-        class Sb extends vb {
-          constructor(tt) {
-            super("totp", tt)
+        class Hc extends Ec {
+          constructor(JJ) {
+            super("phone", JJ), this.phoneNumber = JJ.phoneInfo
           }
-          static _fromServerResponse(tt, jt) {
-            return new Sb(jt)
+          static _fromServerResponse(JJ, ZJ) {
+            return new Hc(ZJ)
+          }
+        }
+        class ac extends Ec {
+          constructor(JJ) {
+            super("totp", JJ)
+          }
+          static _fromServerResponse(JJ, ZJ) {
+            return new ac(ZJ)
           }
         }
 
-        function Mb(tt, jt, bt) {
-          var dt;
-          vt((null === (dt = bt.url) || void 0 === dt ? void 0 : dt.length) > 0, tt, "invalid-continue-uri"), vt("undefined" === typeof bt.dynamicLinkDomain || bt.dynamicLinkDomain.length > 0, tt, "invalid-dynamic-link-domain"), jt.continueUrl = bt.url, jt.dynamicLinkDomain = bt.dynamicLinkDomain, jt.canHandleCodeInApp = bt.handleCodeInApp, bt.iOS && (vt(bt.iOS.bundleId.length > 0, tt, "missing-ios-bundle-id"), jt.iOSBundleId = bt.iOS.bundleId), bt.android && (vt(bt.android.packageName.length > 0, tt, "missing-android-pkg-name"), jt.androidInstallApp = bt.android.installApp, jt.androidMinimumVersionCode = bt.android.minimumVersion, jt.androidPackageName = bt.android.packageName)
+        function vc(JJ, ZJ, cJ) {
+          var eJ;
+          EJ((null === (eJ = cJ.url) || void 0 === eJ ? void 0 : eJ.length) > 0, JJ, "invalid-continue-uri"), EJ("undefined" === typeof cJ.dynamicLinkDomain || cJ.dynamicLinkDomain.length > 0, JJ, "invalid-dynamic-link-domain"), ZJ.continueUrl = cJ.url, ZJ.dynamicLinkDomain = cJ.dynamicLinkDomain, ZJ.canHandleCodeInApp = cJ.handleCodeInApp, cJ.iOS && (EJ(cJ.iOS.bundleId.length > 0, JJ, "missing-ios-bundle-id"), ZJ.iOSBundleId = cJ.iOS.bundleId), cJ.android && (EJ(cJ.android.packageName.length > 0, JJ, "missing-android-pkg-name"), ZJ.androidInstallApp = cJ.android.installApp, ZJ.androidMinimumVersionCode = cJ.android.minimumVersion, ZJ.androidPackageName = cJ.android.packageName)
         }
-        async function Hb(tt, jt, bt) {
-          var dt;
-          const qt = sj(tt),
-            Kt = {
+        async function zc(JJ, ZJ, cJ) {
+          var eJ;
+          const sJ = VZ(JJ),
+            nJ = {
               requestType: "PASSWORD_RESET",
-              email: jt,
+              email: ZJ,
               clientType: "CLIENT_TYPE_WEB"
             };
-          if (null === (dt = qt._getRecaptchaConfig()) || void 0 === dt ? void 0 : dt.emailPasswordEnabled) {
-            const tt = await Mj(qt, Kt, "getOobCode", !0);
-            bt && Mb(qt, tt, bt), await Xj(qt, tt)
-          } else bt && Mb(qt, Kt, bt), await Xj(qt, Kt).catch((async tt => {
-            if ("auth/missing-recaptcha-token" !== tt.code) return Promise.reject(tt);
+          if (null === (eJ = sJ._getRecaptchaConfig()) || void 0 === eJ ? void 0 : eJ.emailPasswordEnabled) {
+            const JJ = await vZ(sJ, nJ, "getOobCode", !0);
+            cJ && vc(sJ, JJ, cJ), await yZ(sJ, JJ)
+          } else cJ && vc(sJ, nJ, cJ), await yZ(sJ, nJ).catch((async JJ => {
+            if ("auth/missing-recaptcha-token" !== JJ.code) return Promise.reject(JJ);
             {
               console.log("Password resets are protected by reCAPTCHA for this project. Automatically triggering the reCAPTCHA flow and restarting the password reset flow.");
-              const tt = await Mj(qt, Kt, "getOobCode", !0);
-              bt && Mb(qt, tt, bt), await Xj(qt, tt)
+              const JJ = await vZ(sJ, nJ, "getOobCode", !0);
+              cJ && vc(sJ, JJ, cJ), await yZ(sJ, JJ)
             }
           }))
         }
-        async function cb(tt, jt, bt) {
-          await Zj((0, dt.M)(tt), {
-            oobCode: jt,
-            newPassword: bt
+        async function Qc(JJ, ZJ, cJ) {
+          await OZ((0, eJ.K)(JJ), {
+            oobCode: ZJ,
+            newPassword: cJ
           })
         }
-        async function sb(tt, jt) {
-          await async function(tt, jt) {
-            return ht(tt, "POST", "/v1/accounts:update", xt(tt, jt))
-          }((0, dt.M)(tt), {
-            oobCode: jt
+        async function Vc(JJ, ZJ) {
+          await async function(JJ, ZJ) {
+            return uJ(JJ, "POST", "/v1/accounts:update", YJ(JJ, ZJ))
+          }((0, eJ.K)(JJ), {
+            oobCode: ZJ
           })
         }
-        async function mb(tt, jt) {
-          const bt = (0, dt.M)(tt),
-            qt = await Zj(bt, {
-              oobCode: jt
+        async function Gc(JJ, ZJ) {
+          const cJ = (0, eJ.K)(JJ),
+            sJ = await OZ(cJ, {
+              oobCode: ZJ
             }),
-            Kt = qt.requestType;
-          switch (vt(Kt, bt, "internal-error"), Kt) {
+            nJ = sJ.requestType;
+          switch (EJ(nJ, cJ, "internal-error"), nJ) {
             case "EMAIL_SIGNIN":
               break;
             case "VERIFY_AND_CHANGE_EMAIL":
-              vt(qt.newEmail, bt, "internal-error");
+              EJ(sJ.newEmail, cJ, "internal-error");
               break;
             case "REVERT_SECOND_FACTOR_ADDITION":
-              vt(qt.mfaInfo, bt, "internal-error");
+              EJ(sJ.mfaInfo, cJ, "internal-error");
             default:
-              vt(qt.email, bt, "internal-error")
+              EJ(sJ.email, cJ, "internal-error")
           }
-          let Wt = null;
-          return qt.mfaInfo && (Wt = vb._fromServerResponse(sj(bt), qt.mfaInfo)), {
+          let WJ = null;
+          return sJ.mfaInfo && (WJ = Ec._fromServerResponse(VZ(cJ), sJ.mfaInfo)), {
             data: {
-              email: ("VERIFY_AND_CHANGE_EMAIL" === qt.requestType ? qt.newEmail : qt.email) || null,
-              previousEmail: ("VERIFY_AND_CHANGE_EMAIL" === qt.requestType ? qt.email : qt.newEmail) || null,
-              multiFactorInfo: Wt
+              email: ("VERIFY_AND_CHANGE_EMAIL" === sJ.requestType ? sJ.newEmail : sJ.email) || null,
+              previousEmail: ("VERIFY_AND_CHANGE_EMAIL" === sJ.requestType ? sJ.email : sJ.newEmail) || null,
+              multiFactorInfo: WJ
             },
-            operation: Kt
+            operation: nJ
           }
         }
-        async function eb(tt, jt) {
+        async function kc(JJ, ZJ) {
           const {
-            data: bt
-          } = await mb((0, dt.M)(tt), jt);
-          return bt.email
+            data: cJ
+          } = await Gc((0, eJ.K)(JJ), ZJ);
+          return cJ.email
         }
-        async function Ub(tt, jt, bt) {
-          var dt;
-          const qt = sj(tt),
-            Kt = {
+        async function dc(JJ, ZJ, cJ) {
+          var eJ;
+          const sJ = VZ(JJ),
+            nJ = {
               returnSecureToken: !0,
-              email: jt,
-              password: bt,
+              email: ZJ,
+              password: cJ,
               clientType: "CLIENT_TYPE_WEB"
             };
-          let Wt;
-          if (null === (dt = qt._getRecaptchaConfig()) || void 0 === dt ? void 0 : dt.emailPasswordEnabled) {
-            const tt = await Mj(qt, Kt, "signUpPassword");
-            Wt = Cb(qt, tt)
-          } else Wt = Cb(qt, Kt).catch((async tt => {
-            if ("auth/missing-recaptcha-token" === tt.code) {
+          let WJ;
+          if (null === (eJ = sJ._getRecaptchaConfig()) || void 0 === eJ ? void 0 : eJ.emailPasswordEnabled) {
+            const JJ = await vZ(sJ, nJ, "signUpPassword");
+            WJ = Fc(sJ, JJ)
+          } else WJ = Fc(sJ, nJ).catch((async JJ => {
+            if ("auth/missing-recaptcha-token" === JJ.code) {
               console.log("Sign-up is protected by reCAPTCHA for this project. Automatically triggering the reCAPTCHA flow and restarting the sign-up flow.");
-              const tt = await Mj(qt, Kt, "signUpPassword");
-              return Cb(qt, tt)
+              const JJ = await vZ(sJ, nJ, "signUpPassword");
+              return Fc(sJ, JJ)
             }
-            return Promise.reject(tt)
+            return Promise.reject(JJ)
           }));
-          const Dt = await Wt.catch((tt => Promise.reject(tt))),
-            Qt = await Jb._fromIdTokenResponse(qt, "signIn", Dt);
-          return await qt._updateCurrentUser(Qt.user), Qt
+          const PJ = await WJ.catch((JJ => Promise.reject(JJ))),
+            xJ = await ic._fromIdTokenResponse(sJ, "signIn", PJ);
+          return await sJ._updateCurrentUser(xJ.user), xJ
         }
 
-        function Gb(tt, jt, bt) {
-          return lb((0, dt.M)(tt), tb.credential(jt, bt))
+        function Mc(JJ, ZJ, cJ) {
+          return wc((0, eJ.K)(JJ), oZ.credential(ZJ, cJ))
         }
-        async function xb(tt, jt, bt) {
-          var dt;
-          const qt = sj(tt),
-            Kt = {
+        async function Yc(JJ, ZJ, cJ) {
+          var eJ;
+          const sJ = VZ(JJ),
+            nJ = {
               requestType: "EMAIL_SIGNIN",
-              email: jt,
+              email: ZJ,
               clientType: "CLIENT_TYPE_WEB"
             };
 
-          function Wt(tt, jt) {
-            vt(jt.handleCodeInApp, qt, "argument-error"), jt && Mb(qt, tt, jt)
+          function WJ(JJ, ZJ) {
+            EJ(ZJ.handleCodeInApp, sJ, "argument-error"), ZJ && vc(sJ, JJ, ZJ)
           }
-          if (null === (dt = qt._getRecaptchaConfig()) || void 0 === dt ? void 0 : dt.emailPasswordEnabled) {
-            const tt = await Mj(qt, Kt, "getOobCode", !0);
-            Wt(tt, bt), await Ej(qt, tt)
-          } else Wt(Kt, bt), await Ej(qt, Kt).catch((async tt => {
-            if ("auth/missing-recaptcha-token" !== tt.code) return Promise.reject(tt);
+          if (null === (eJ = sJ._getRecaptchaConfig()) || void 0 === eJ ? void 0 : eJ.emailPasswordEnabled) {
+            const JJ = await vZ(sJ, nJ, "getOobCode", !0);
+            WJ(JJ, cJ), await DZ(sJ, JJ)
+          } else WJ(nJ, cJ), await DZ(sJ, nJ).catch((async JJ => {
+            if ("auth/missing-recaptcha-token" !== JJ.code) return Promise.reject(JJ);
             {
               console.log("Email link sign-in is protected by reCAPTCHA for this project. Automatically triggering the reCAPTCHA flow and restarting the sign-in flow.");
-              const tt = await Mj(qt, Kt, "getOobCode", !0);
-              Wt(tt, bt), await Ej(qt, tt)
+              const JJ = await vZ(sJ, nJ, "getOobCode", !0);
+              WJ(JJ, cJ), await DZ(sJ, JJ)
             }
           }))
         }
 
-        function hb(tt, jt) {
-          const bt = wj.parseLink(jt);
-          return "EMAIL_SIGNIN" === (null === bt || void 0 === bt ? void 0 : bt.operation)
+        function uc(JJ, ZJ) {
+          const cJ = UZ.parseLink(ZJ);
+          return "EMAIL_SIGNIN" === (null === cJ || void 0 === cJ ? void 0 : cJ.operation)
         }
-        async function Zb(tt, jt, bt) {
-          const qt = (0, dt.M)(tt),
-            Kt = tb.credentialWithLink(jt, bt || Mt());
-          return vt(Kt._tenantId === (qt.tenantId || null), qt, "tenant-id-mismatch"), lb(qt, Kt)
+        async function Oc(JJ, ZJ, cJ) {
+          const sJ = (0, eJ.K)(JJ),
+            nJ = oZ.credentialWithLink(ZJ, cJ || vJ());
+          return EJ(nJ._tenantId === (sJ.tenantId || null), sJ, "tenant-id-mismatch"), wc(sJ, nJ)
         }
-        async function Pb(tt, jt) {
-          const bt = {
-              identifier: jt,
-              continueUri: Ht() ? Mt() : "http://localhost"
+        async function Kc(JJ, ZJ) {
+          const cJ = {
+              identifier: ZJ,
+              continueUri: zJ() ? vJ() : "http://localhost"
             },
             {
-              signinMethods: qt
-            } = await async function(tt, jt) {
-              return ht(tt, "POST", "/v1/accounts:createAuthUri", xt(tt, jt))
-            }((0, dt.M)(tt), bt);
-          return qt || []
+              signinMethods: sJ
+            } = await async function(JJ, ZJ) {
+              return uJ(JJ, "POST", "/v1/accounts:createAuthUri", YJ(JJ, ZJ))
+            }((0, eJ.K)(JJ), cJ);
+          return sJ || []
         }
-        async function ub(tt, jt) {
-          const bt = (0, dt.M)(tt),
-            qt = {
+        async function lc(JJ, ZJ) {
+          const cJ = (0, eJ.K)(JJ),
+            sJ = {
               requestType: "VERIFY_EMAIL",
-              idToken: await tt.getIdToken()
+              idToken: await JJ.getIdToken()
             };
-          jt && Mb(bt.auth, qt, jt);
+          ZJ && vc(cJ.auth, sJ, ZJ);
           const {
-            email: Kt
-          } = await async function(tt, jt) {
-            return gj(tt, jt)
-          }(bt.auth, qt);
-          Kt !== tt.email && await tt.reload()
+            email: nJ
+          } = await async function(JJ, ZJ) {
+            return NZ(JJ, ZJ)
+          }(cJ.auth, sJ);
+          nJ !== JJ.email && await JJ.reload()
         }
-        async function gb(tt, jt, bt) {
-          const qt = (0, dt.M)(tt),
-            Kt = {
+        async function Nc(JJ, ZJ, cJ) {
+          const sJ = (0, eJ.K)(JJ),
+            nJ = {
               requestType: "VERIFY_AND_CHANGE_EMAIL",
-              idToken: await tt.getIdToken(),
-              newEmail: jt
+              idToken: await JJ.getIdToken(),
+              newEmail: ZJ
             };
-          bt && Mb(qt.auth, Kt, bt);
+          cJ && vc(sJ.auth, nJ, cJ);
           const {
-            email: Wt
-          } = await async function(tt, jt) {
-            return gj(tt, jt)
-          }(qt.auth, Kt);
-          Wt !== tt.email && await tt.reload()
+            email: WJ
+          } = await async function(JJ, ZJ) {
+            return NZ(JJ, ZJ)
+          }(sJ.auth, nJ);
+          WJ !== JJ.email && await JJ.reload()
         }
-        async function Xb(tt, jt) {
+        async function yc(JJ, ZJ) {
           let {
-            displayName: bt,
-            photoURL: qt
-          } = jt;
-          if (void 0 === bt && void 0 === qt) return;
-          const Kt = (0, dt.M)(tt),
-            Wt = {
-              idToken: await Kt.getIdToken(),
-              displayName: bt,
-              photoUrl: qt,
+            displayName: cJ,
+            photoURL: sJ
+          } = ZJ;
+          if (void 0 === cJ && void 0 === sJ) return;
+          const nJ = (0, eJ.K)(JJ),
+            WJ = {
+              idToken: await nJ.getIdToken(),
+              displayName: cJ,
+              photoUrl: sJ,
               returnSecureToken: !0
             },
-            Dt = await ft(Kt, async function(tt, jt) {
-              return ht(tt, "POST", "/v1/accounts:update", jt)
-            }(Kt.auth, Wt));
-          Kt.displayName = Dt.displayName || null, Kt.photoURL = Dt.photoUrl || null;
-          const Qt = Kt.providerData.find((tt => {
+            PJ = await XJ(nJ, async function(JJ, ZJ) {
+              return uJ(JJ, "POST", "/v1/accounts:update", ZJ)
+            }(nJ.auth, WJ));
+          nJ.displayName = PJ.displayName || null, nJ.photoURL = PJ.photoUrl || null;
+          const xJ = nJ.providerData.find((JJ => {
             let {
-              providerId: jt
-            } = tt;
-            return "password" === jt
+              providerId: ZJ
+            } = JJ;
+            return "password" === ZJ
           }));
-          Qt && (Qt.displayName = Kt.displayName, Qt.photoURL = Kt.photoURL), await Kt._updateTokensIfNecessary(Dt)
+          xJ && (xJ.displayName = nJ.displayName, xJ.photoURL = nJ.photoURL), await nJ._updateTokensIfNecessary(PJ)
         }
 
-        function Eb(tt, jt) {
-          return yb((0, dt.M)(tt), jt, null)
+        function Dc(JJ, ZJ) {
+          return rc((0, eJ.K)(JJ), ZJ, null)
         }
 
-        function Fb(tt, jt) {
-          return yb((0, dt.M)(tt), null, jt)
+        function Bc(JJ, ZJ) {
+          return rc((0, eJ.K)(JJ), null, ZJ)
         }
-        async function yb(tt, jt, bt) {
+        async function rc(JJ, ZJ, cJ) {
           const {
-            auth: dt
-          } = tt, qt = {
-            idToken: await tt.getIdToken(),
+            auth: eJ
+          } = JJ, sJ = {
+            idToken: await JJ.getIdToken(),
             returnSecureToken: !0
           };
-          jt && (qt.email = jt), bt && (qt.password = bt);
-          const Kt = await ft(tt, Pj(dt, qt));
-          await tt._updateTokensIfNecessary(Kt, !0)
+          ZJ && (sJ.email = ZJ), cJ && (sJ.password = cJ);
+          const nJ = await XJ(JJ, KZ(eJ, sJ));
+          await JJ._updateTokensIfNecessary(nJ, !0)
         }
-        class Lb {
-          constructor(tt, jt) {
-            let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-            this.isNewUser = tt, this.providerId = jt, this.profile = bt
+        class mc {
+          constructor(JJ, ZJ) {
+            let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+            this.isNewUser = JJ, this.providerId = ZJ, this.profile = cJ
           }
         }
-        class kb extends Lb {
-          constructor(tt, jt, bt, dt) {
-            super(tt, jt, bt), this.username = dt
+        class fc extends mc {
+          constructor(JJ, ZJ, cJ, eJ) {
+            super(JJ, ZJ, cJ), this.username = eJ
           }
         }
-        class fb extends Lb {
-          constructor(tt, jt) {
-            super(tt, "facebook.com", jt)
+        class Xc extends mc {
+          constructor(JJ, ZJ) {
+            super(JJ, "facebook.com", ZJ)
           }
         }
-        class wb extends kb {
-          constructor(tt, jt) {
-            super(tt, "github.com", jt, "string" === typeof(null === jt || void 0 === jt ? void 0 : jt.login) ? null === jt || void 0 === jt ? void 0 : jt.login : null)
+        class Uc extends fc {
+          constructor(JJ, ZJ) {
+            super(JJ, "github.com", ZJ, "string" === typeof(null === ZJ || void 0 === ZJ ? void 0 : ZJ.login) ? null === ZJ || void 0 === ZJ ? void 0 : ZJ.login : null)
           }
         }
-        class Ab extends Lb {
-          constructor(tt, jt) {
-            super(tt, "google.com", jt)
+        class Tc extends mc {
+          constructor(JJ, ZJ) {
+            super(JJ, "google.com", ZJ)
           }
         }
-        class td extends kb {
-          constructor(tt, jt, bt) {
-            super(tt, "twitter.com", jt, bt)
+        class oc extends fc {
+          constructor(JJ, ZJ, cJ) {
+            super(JJ, "twitter.com", ZJ, cJ)
           }
         }
 
-        function jd(tt) {
+        function Je(JJ) {
           const {
-            user: jt,
-            _tokenResponse: bt
-          } = tt;
-          return jt.isAnonymous && !bt ? {
+            user: ZJ,
+            _tokenResponse: cJ
+          } = JJ;
+          return ZJ.isAnonymous && !cJ ? {
             providerId: null,
             isNewUser: !1,
             profile: null
-          } : function(tt) {
-            var jt, bt;
-            if (!tt) return null;
+          } : function(JJ) {
+            var ZJ, cJ;
+            if (!JJ) return null;
             const {
-              providerId: dt
-            } = tt, qt = tt.rawUserInfo ? JSON.parse(tt.rawUserInfo) : {}, Kt = tt.isNewUser || "identitytoolkit#SignupNewUserResponse" === tt.kind;
-            if (!dt && (null === tt || void 0 === tt ? void 0 : tt.idToken)) {
-              const dt = null === (bt = null === (jt = kt(tt.idToken)) || void 0 === jt ? void 0 : jt.firebase) || void 0 === bt ? void 0 : bt.sign_in_provider;
-              if (dt) return new Lb(Kt, "anonymous" !== dt && "custom" !== dt ? dt : null)
+              providerId: eJ
+            } = JJ, sJ = JJ.rawUserInfo ? JSON.parse(JJ.rawUserInfo) : {}, nJ = JJ.isNewUser || "identitytoolkit#SignupNewUserResponse" === JJ.kind;
+            if (!eJ && (null === JJ || void 0 === JJ ? void 0 : JJ.idToken)) {
+              const eJ = null === (cJ = null === (ZJ = fJ(JJ.idToken)) || void 0 === ZJ ? void 0 : ZJ.firebase) || void 0 === cJ ? void 0 : cJ.sign_in_provider;
+              if (eJ) return new mc(nJ, "anonymous" !== eJ && "custom" !== eJ ? eJ : null)
             }
-            if (!dt) return null;
-            switch (dt) {
+            if (!eJ) return null;
+            switch (eJ) {
               case "facebook.com":
-                return new fb(Kt, qt);
+                return new Xc(nJ, sJ);
               case "github.com":
-                return new wb(Kt, qt);
+                return new Uc(nJ, sJ);
               case "google.com":
-                return new Ab(Kt, qt);
+                return new Tc(nJ, sJ);
               case "twitter.com":
-                return new td(Kt, qt, tt.screenName || null);
+                return new oc(nJ, sJ, JJ.screenName || null);
               case "custom":
               case "anonymous":
-                return new Lb(Kt, null);
+                return new mc(nJ, null);
               default:
-                return new Lb(Kt, dt, qt)
+                return new mc(nJ, eJ, sJ)
             }
-          }(bt)
+          }(cJ)
         }
 
-        function bd(tt, jt) {
-          return (0, dt.M)(tt).setPersistence(jt)
+        function Ze(JJ, ZJ) {
+          return (0, eJ.K)(JJ).setPersistence(ZJ)
         }
 
-        function dd(tt) {
-          return sj(tt).initializeRecaptchaConfig()
+        function ce(JJ) {
+          return VZ(JJ).initializeRecaptchaConfig()
         }
 
-        function qd(tt, jt, bt, qt) {
-          return (0, dt.M)(tt).onIdTokenChanged(jt, bt, qt)
+        function ee(JJ, ZJ, cJ, sJ) {
+          return (0, eJ.K)(JJ).onIdTokenChanged(ZJ, cJ, sJ)
         }
 
-        function Kd(tt, jt, bt) {
-          return (0, dt.M)(tt).beforeAuthStateChanged(jt, bt)
+        function se(JJ, ZJ, cJ) {
+          return (0, eJ.K)(JJ).beforeAuthStateChanged(ZJ, cJ)
         }
 
-        function Wd(tt, jt, bt, qt) {
-          return (0, dt.M)(tt).onAuthStateChanged(jt, bt, qt)
+        function ne(JJ, ZJ, cJ, sJ) {
+          return (0, eJ.K)(JJ).onAuthStateChanged(ZJ, cJ, sJ)
         }
 
-        function Dd(tt) {
-          (0, dt.M)(tt).useDeviceLanguage()
+        function We(JJ) {
+          (0, eJ.K)(JJ).useDeviceLanguage()
         }
 
-        function Qd(tt, jt) {
-          return (0, dt.M)(tt).updateCurrentUser(jt)
+        function Pe(JJ, ZJ) {
+          return (0, eJ.K)(JJ).updateCurrentUser(ZJ)
         }
 
-        function Cd(tt) {
-          return (0, dt.M)(tt).signOut()
+        function xe(JJ) {
+          return (0, eJ.K)(JJ).signOut()
         }
-        async function Jd(tt) {
-          return (0, dt.M)(tt).delete()
+        async function Fe(JJ) {
+          return (0, eJ.K)(JJ).delete()
         }
-        class Vd {
-          constructor(tt, jt, bt) {
-            this.type = tt, this.credential = jt, this.auth = bt
+        class ie {
+          constructor(JJ, ZJ, cJ) {
+            this.type = JJ, this.credential = ZJ, this.auth = cJ
           }
-          static _fromIdtoken(tt, jt) {
-            return new Vd("enroll", tt, jt)
+          static _fromIdtoken(JJ, ZJ) {
+            return new ie("enroll", JJ, ZJ)
           }
-          static _fromMfaPendingCredential(tt) {
-            return new Vd("signin", tt)
+          static _fromMfaPendingCredential(JJ) {
+            return new ie("signin", JJ)
           }
           toJSON() {
-            const tt = "enroll" === this.type ? "idToken" : "pendingCredential";
+            const JJ = "enroll" === this.type ? "idToken" : "pendingCredential";
             return {
               multiFactorSession: {
-                [tt]: this.credential
+                [JJ]: this.credential
               }
             }
           }
-          static fromJSON(tt) {
-            var jt, bt;
-            if (null === tt || void 0 === tt ? void 0 : tt.multiFactorSession) {
-              if (null === (jt = tt.multiFactorSession) || void 0 === jt ? void 0 : jt.pendingCredential) return Vd._fromMfaPendingCredential(tt.multiFactorSession.pendingCredential);
-              if (null === (bt = tt.multiFactorSession) || void 0 === bt ? void 0 : bt.idToken) return Vd._fromIdtoken(tt.multiFactorSession.idToken)
+          static fromJSON(JJ) {
+            var ZJ, cJ;
+            if (null === JJ || void 0 === JJ ? void 0 : JJ.multiFactorSession) {
+              if (null === (ZJ = JJ.multiFactorSession) || void 0 === ZJ ? void 0 : ZJ.pendingCredential) return ie._fromMfaPendingCredential(JJ.multiFactorSession.pendingCredential);
+              if (null === (cJ = JJ.multiFactorSession) || void 0 === cJ ? void 0 : cJ.idToken) return ie._fromIdtoken(JJ.multiFactorSession.idToken)
             }
             return null
           }
         }
-        class pd {
-          constructor(tt, jt, bt) {
-            this.session = tt, this.hints = jt, this.signInResolver = bt
+        class he {
+          constructor(JJ, ZJ, cJ) {
+            this.session = JJ, this.hints = ZJ, this.signInResolver = cJ
           }
-          static _fromError(tt, jt) {
-            const bt = sj(tt),
-              dt = jt.customData._serverResponse,
-              qt = (dt.mfaInfo || []).map((tt => vb._fromServerResponse(bt, tt)));
-            vt(dt.mfaPendingCredential, bt, "internal-error");
-            const Kt = Vd._fromMfaPendingCredential(dt.mfaPendingCredential);
-            return new pd(Kt, qt, (async tt => {
-              const qt = await tt._process(bt, Kt);
-              delete dt.mfaInfo, delete dt.mfaPendingCredential;
-              const Wt = Object.assign(Object.assign({}, dt), {
-                idToken: qt.idToken,
-                refreshToken: qt.refreshToken
+          static _fromError(JJ, ZJ) {
+            const cJ = VZ(JJ),
+              eJ = ZJ.customData._serverResponse,
+              sJ = (eJ.mfaInfo || []).map((JJ => Ec._fromServerResponse(cJ, JJ)));
+            EJ(eJ.mfaPendingCredential, cJ, "internal-error");
+            const nJ = ie._fromMfaPendingCredential(eJ.mfaPendingCredential);
+            return new he(nJ, sJ, (async JJ => {
+              const sJ = await JJ._process(cJ, nJ);
+              delete eJ.mfaInfo, delete eJ.mfaPendingCredential;
+              const WJ = Object.assign(Object.assign({}, eJ), {
+                idToken: sJ.idToken,
+                refreshToken: sJ.refreshToken
               });
-              switch (jt.operationType) {
+              switch (ZJ.operationType) {
                 case "signIn":
-                  const tt = await Jb._fromIdTokenResponse(bt, jt.operationType, Wt);
-                  return await bt._updateCurrentUser(tt.user), tt;
+                  const JJ = await ic._fromIdTokenResponse(cJ, ZJ.operationType, WJ);
+                  return await cJ._updateCurrentUser(JJ.user), JJ;
                 case "reauthenticate":
-                  return vt(jt.user, bt, "internal-error"), Jb._forOperation(jt.user, jt.operationType, Wt);
+                  return EJ(ZJ.user, cJ, "internal-error"), ic._forOperation(ZJ.user, ZJ.operationType, WJ);
                 default:
-                  zt(bt, "internal-error")
+                  IJ(cJ, "internal-error")
               }
             }))
           }
-          async resolveSignIn(tt) {
-            const jt = tt;
-            return this.signInResolver(jt)
+          async resolveSignIn(JJ) {
+            const ZJ = JJ;
+            return this.signInResolver(ZJ)
           }
         }
 
-        function Id(tt, jt) {
-          var bt;
-          const qt = (0, dt.M)(tt),
-            Kt = jt;
-          return vt(jt.customData.operationType, qt, "argument-error"), vt(null === (bt = Kt.customData._serverResponse) || void 0 === bt ? void 0 : bt.mfaPendingCredential, qt, "argument-error"), pd._fromError(qt, Kt)
+        function Se(JJ, ZJ) {
+          var cJ;
+          const sJ = (0, eJ.K)(JJ),
+            nJ = ZJ;
+          return EJ(ZJ.customData.operationType, sJ, "argument-error"), EJ(null === (cJ = nJ.customData._serverResponse) || void 0 === cJ ? void 0 : cJ.mfaPendingCredential, sJ, "argument-error"), he._fromError(sJ, nJ)
         }
-        class Td {
-          constructor(tt) {
-            this.user = tt, this.enrolledFactors = [], tt._onReload((jt => {
-              jt.mfaInfo && (this.enrolledFactors = jt.mfaInfo.map((jt => vb._fromServerResponse(tt.auth, jt))))
+        class Re {
+          constructor(JJ) {
+            this.user = JJ, this.enrolledFactors = [], JJ._onReload((ZJ => {
+              ZJ.mfaInfo && (this.enrolledFactors = ZJ.mfaInfo.map((ZJ => Ec._fromServerResponse(JJ.auth, ZJ))))
             }))
           }
-          static _fromUser(tt) {
-            return new Td(tt)
+          static _fromUser(JJ) {
+            return new Re(JJ)
           }
           async getSession() {
-            return Vd._fromIdtoken(await this.user.getIdToken(), this.user.auth)
+            return ie._fromIdtoken(await this.user.getIdToken(), this.user.auth)
           }
-          async enroll(tt, jt) {
-            const bt = tt,
-              dt = await this.getSession(),
-              qt = await ft(this.user, bt._process(this.user.auth, dt, jt));
-            return await this.user._updateTokensIfNecessary(qt), this.user.reload()
+          async enroll(JJ, ZJ) {
+            const cJ = JJ,
+              eJ = await this.getSession(),
+              sJ = await XJ(this.user, cJ._process(this.user.auth, eJ, ZJ));
+            return await this.user._updateTokensIfNecessary(sJ), this.user.reload()
           }
-          async unenroll(tt) {
-            const jt = "string" === typeof tt ? tt : tt.uid,
-              bt = await this.user.getIdToken();
+          async unenroll(JJ) {
+            const ZJ = "string" === typeof JJ ? JJ : JJ.uid,
+              cJ = await this.user.getIdToken();
             try {
-              const tt = await ft(this.user, (dt = this.user.auth, qt = {
-                idToken: bt,
-                mfaEnrollmentId: jt
-              }, ht(dt, "POST", "/v2/accounts/mfaEnrollment:withdraw", xt(dt, qt))));
-              this.enrolledFactors = this.enrolledFactors.filter((tt => {
+              const JJ = await XJ(this.user, (eJ = this.user.auth, sJ = {
+                idToken: cJ,
+                mfaEnrollmentId: ZJ
+              }, uJ(eJ, "POST", "/v2/accounts/mfaEnrollment:withdraw", YJ(eJ, sJ))));
+              this.enrolledFactors = this.enrolledFactors.filter((JJ => {
                 let {
-                  uid: bt
-                } = tt;
-                return bt !== jt
-              })), await this.user._updateTokensIfNecessary(tt), await this.user.reload()
-            } catch (Kt) {
-              throw Kt
+                  uid: cJ
+                } = JJ;
+                return cJ !== ZJ
+              })), await this.user._updateTokensIfNecessary(JJ), await this.user.reload()
+            } catch (nJ) {
+              throw nJ
             }
-            var dt, qt
+            var eJ, sJ
           }
         }
-        const nd = new WeakMap;
+        const Ce = new WeakMap;
 
-        function od(tt) {
-          const jt = (0, dt.M)(tt);
-          return nd.has(jt) || nd.set(jt, Td._fromUser(jt)), nd.get(jt)
+        function te(JJ) {
+          const ZJ = (0, eJ.K)(JJ);
+          return Ce.has(ZJ) || Ce.set(ZJ, Re._fromUser(ZJ)), Ce.get(ZJ)
         }
-        const rd = "__sak";
-        class Rd {
-          constructor(tt, jt) {
-            this.storageRetriever = tt, this.type = jt
+        const ge = "__sak";
+        class pe {
+          constructor(JJ, ZJ) {
+            this.storageRetriever = JJ, this.type = ZJ
           }
           _isAvailable() {
             try {
-              return this.storage ? (this.storage.setItem(rd, "1"), this.storage.removeItem(rd), Promise.resolve(!0)) : Promise.resolve(!1)
-            } catch (tt) {
+              return this.storage ? (this.storage.setItem(ge, "1"), this.storage.removeItem(ge), Promise.resolve(!0)) : Promise.resolve(!1)
+            } catch (JJ) {
               return Promise.resolve(!1)
             }
           }
-          _set(tt, jt) {
-            return this.storage.setItem(tt, JSON.stringify(jt)), Promise.resolve()
+          _set(JJ, ZJ) {
+            return this.storage.setItem(JJ, JSON.stringify(ZJ)), Promise.resolve()
           }
-          _get(tt) {
-            const jt = this.storage.getItem(tt);
-            return Promise.resolve(jt ? JSON.parse(jt) : null)
+          _get(JJ) {
+            const ZJ = this.storage.getItem(JJ);
+            return Promise.resolve(ZJ ? JSON.parse(ZJ) : null)
           }
-          _remove(tt) {
-            return this.storage.removeItem(tt), Promise.resolve()
+          _remove(JJ) {
+            return this.storage.removeItem(JJ), Promise.resolve()
           }
           get storage() {
             return this.storageRetriever()
           }
         }
-        class zd extends Rd {
+        class qe extends pe {
           constructor() {
-            super((() => window.localStorage), "LOCAL"), this.boundEventHandler = (tt, jt) => this.onStorageEvent(tt, jt), this.listeners = {}, this.localCache = {}, this.pollTimer = null, this.safariLocalStorageNotSynced = function() {
-              const tt = (0, dt.O)();
-              return pj(tt) || ij(tt)
+            super((() => window.localStorage), "LOCAL"), this.boundEventHandler = (JJ, ZJ) => this.onStorageEvent(JJ, ZJ), this.listeners = {}, this.localCache = {}, this.pollTimer = null, this.safariLocalStorageNotSynced = function() {
+              const JJ = (0, eJ.M)();
+              return SZ(JJ) || qZ(JJ)
             }() && function() {
               try {
                 return !(!window || window === window.top)
-              } catch (tt) {
+              } catch (JJ) {
                 return !1
               }
-            }(), this.fallbackToPolling = Rj(), this._shouldAllowMigration = !0
+            }(), this.fallbackToPolling = jZ(), this._shouldAllowMigration = !0
           }
-          forAllChangedKeys(tt) {
-            for (const jt of Object.keys(this.listeners)) {
-              const bt = this.storage.getItem(jt),
-                dt = this.localCache[jt];
-              bt !== dt && tt(jt, dt, bt)
+          forAllChangedKeys(JJ) {
+            for (const ZJ of Object.keys(this.listeners)) {
+              const cJ = this.storage.getItem(ZJ),
+                eJ = this.localCache[ZJ];
+              cJ !== eJ && JJ(ZJ, eJ, cJ)
             }
           }
-          onStorageEvent(tt) {
-            let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            if (!tt.key) return void this.forAllChangedKeys(((tt, jt, bt) => {
-              this.notifyListeners(tt, bt)
+          onStorageEvent(JJ) {
+            let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            if (!JJ.key) return void this.forAllChangedKeys(((JJ, ZJ, cJ) => {
+              this.notifyListeners(JJ, cJ)
             }));
-            const bt = tt.key;
-            if (jt ? this.detachListener() : this.stopPolling(), this.safariLocalStorageNotSynced) {
-              const dt = this.storage.getItem(bt);
-              if (tt.newValue !== dt) null !== tt.newValue ? this.storage.setItem(bt, tt.newValue) : this.storage.removeItem(bt);
-              else if (this.localCache[bt] === tt.newValue && !jt) return
+            const cJ = JJ.key;
+            if (ZJ ? this.detachListener() : this.stopPolling(), this.safariLocalStorageNotSynced) {
+              const eJ = this.storage.getItem(cJ);
+              if (JJ.newValue !== eJ) null !== JJ.newValue ? this.storage.setItem(cJ, JJ.newValue) : this.storage.removeItem(cJ);
+              else if (this.localCache[cJ] === JJ.newValue && !ZJ) return
             }
-            const qt = () => {
-                const tt = this.storage.getItem(bt);
-                (jt || this.localCache[bt] !== tt) && this.notifyListeners(bt, tt)
+            const sJ = () => {
+                const JJ = this.storage.getItem(cJ);
+                (ZJ || this.localCache[cJ] !== JJ) && this.notifyListeners(cJ, JJ)
               },
-              Kt = this.storage.getItem(bt);
-            (0, dt.W)() && 10 === document.documentMode && Kt !== tt.newValue && tt.newValue !== tt.oldValue ? setTimeout(qt, 10) : qt()
+              nJ = this.storage.getItem(cJ);
+            (0, eJ.Y)() && 10 === document.documentMode && nJ !== JJ.newValue && JJ.newValue !== JJ.oldValue ? setTimeout(sJ, 10) : sJ()
           }
-          notifyListeners(tt, jt) {
-            this.localCache[tt] = jt;
-            const bt = this.listeners[tt];
-            if (bt)
-              for (const dt of Array.from(bt)) dt(jt ? JSON.parse(jt) : jt)
+          notifyListeners(JJ, ZJ) {
+            this.localCache[JJ] = ZJ;
+            const cJ = this.listeners[JJ];
+            if (cJ)
+              for (const eJ of Array.from(cJ)) eJ(ZJ ? JSON.parse(ZJ) : ZJ)
           }
           startPolling() {
             this.stopPolling(), this.pollTimer = setInterval((() => {
-              this.forAllChangedKeys(((tt, jt, bt) => {
+              this.forAllChangedKeys(((JJ, ZJ, cJ) => {
                 this.onStorageEvent(new StorageEvent("storage", {
-                  key: tt,
-                  oldValue: jt,
-                  newValue: bt
+                  key: JJ,
+                  oldValue: ZJ,
+                  newValue: cJ
                 }), !0)
               }))
             }), 1e3)
@@ -2874,313 +2874,313 @@ export const modules = {
           detachListener() {
             window.removeEventListener("storage", this.boundEventHandler)
           }
-          _addListener(tt, jt) {
-            0 === Object.keys(this.listeners).length && (this.fallbackToPolling ? this.startPolling() : this.attachListener()), this.listeners[tt] || (this.listeners[tt] = new Set, this.localCache[tt] = this.storage.getItem(tt)), this.listeners[tt].add(jt)
+          _addListener(JJ, ZJ) {
+            0 === Object.keys(this.listeners).length && (this.fallbackToPolling ? this.startPolling() : this.attachListener()), this.listeners[JJ] || (this.listeners[JJ] = new Set, this.localCache[JJ] = this.storage.getItem(JJ)), this.listeners[JJ].add(ZJ)
           }
-          _removeListener(tt, jt) {
-            this.listeners[tt] && (this.listeners[tt].delete(jt), 0 === this.listeners[tt].size && delete this.listeners[tt]), 0 === Object.keys(this.listeners).length && (this.detachListener(), this.stopPolling())
+          _removeListener(JJ, ZJ) {
+            this.listeners[JJ] && (this.listeners[JJ].delete(ZJ), 0 === this.listeners[JJ].size && delete this.listeners[JJ]), 0 === Object.keys(this.listeners).length && (this.detachListener(), this.stopPolling())
           }
-          async _set(tt, jt) {
-            await super._set(tt, jt), this.localCache[tt] = JSON.stringify(jt)
+          async _set(JJ, ZJ) {
+            await super._set(JJ, ZJ), this.localCache[JJ] = JSON.stringify(ZJ)
           }
-          async _get(tt) {
-            const jt = await super._get(tt);
-            return this.localCache[tt] = JSON.stringify(jt), jt
+          async _get(JJ) {
+            const ZJ = await super._get(JJ);
+            return this.localCache[JJ] = JSON.stringify(ZJ), ZJ
           }
-          async _remove(tt) {
-            await super._remove(tt), delete this.localCache[tt]
+          async _remove(JJ) {
+            await super._remove(JJ), delete this.localCache[JJ]
           }
         }
-        zd.type = "LOCAL";
-        const ld = zd;
-        class Bd extends Rd {
+        qe.type = "LOCAL";
+        const je = qe;
+        class Ie extends pe {
           constructor() {
             super((() => window.sessionStorage), "SESSION")
           }
-          _addListener(tt, jt) {}
-          _removeListener(tt, jt) {}
+          _addListener(JJ, ZJ) {}
+          _removeListener(JJ, ZJ) {}
         }
-        Bd.type = "SESSION";
-        const Yd = Bd;
-        class Nd {
-          constructor(tt) {
-            this.eventTarget = tt, this.handlersMap = {}, this.boundEventHandler = this.handleEvent.bind(this)
+        Ie.type = "SESSION";
+        const we = Ie;
+        class Le {
+          constructor(JJ) {
+            this.eventTarget = JJ, this.handlersMap = {}, this.boundEventHandler = this.handleEvent.bind(this)
           }
-          static _getInstance(tt) {
-            const jt = this.receivers.find((jt => jt.isListeningto(tt)));
-            if (jt) return jt;
-            const bt = new Nd(tt);
-            return this.receivers.push(bt), bt
+          static _getInstance(JJ) {
+            const ZJ = this.receivers.find((ZJ => ZJ.isListeningto(JJ)));
+            if (ZJ) return ZJ;
+            const cJ = new Le(JJ);
+            return this.receivers.push(cJ), cJ
           }
-          isListeningto(tt) {
-            return this.eventTarget === tt
+          isListeningto(JJ) {
+            return this.eventTarget === JJ
           }
-          async handleEvent(tt) {
-            const jt = tt,
+          async handleEvent(JJ) {
+            const ZJ = JJ,
               {
-                eventId: bt,
-                eventType: dt,
-                data: qt
-              } = jt.data,
-              Kt = this.handlersMap[dt];
-            if (!(null === Kt || void 0 === Kt ? void 0 : Kt.size)) return;
-            jt.ports[0].postMessage({
+                eventId: cJ,
+                eventType: eJ,
+                data: sJ
+              } = ZJ.data,
+              nJ = this.handlersMap[eJ];
+            if (!(null === nJ || void 0 === nJ ? void 0 : nJ.size)) return;
+            ZJ.ports[0].postMessage({
               status: "ack",
-              eventId: bt,
-              eventType: dt
+              eventId: cJ,
+              eventType: eJ
             });
-            const Wt = Array.from(Kt).map((async tt => tt(jt.origin, qt))),
-              Dt = await
-            function(tt) {
-              return Promise.all(tt.map((async tt => {
+            const WJ = Array.from(nJ).map((async JJ => JJ(ZJ.origin, sJ))),
+              PJ = await
+            function(JJ) {
+              return Promise.all(JJ.map((async JJ => {
                 try {
                   return {
                     fulfilled: !0,
-                    value: await tt
+                    value: await JJ
                   }
-                } catch (jt) {
+                } catch (ZJ) {
                   return {
                     fulfilled: !1,
-                    reason: jt
+                    reason: ZJ
                   }
                 }
               })))
-            }(Wt);
-            jt.ports[0].postMessage({
+            }(WJ);
+            ZJ.ports[0].postMessage({
               status: "done",
-              eventId: bt,
-              eventType: dt,
-              response: Dt
+              eventId: cJ,
+              eventType: eJ,
+              response: PJ
             })
           }
-          _subscribe(tt, jt) {
-            0 === Object.keys(this.handlersMap).length && this.eventTarget.addEventListener("message", this.boundEventHandler), this.handlersMap[tt] || (this.handlersMap[tt] = new Set), this.handlersMap[tt].add(jt)
+          _subscribe(JJ, ZJ) {
+            0 === Object.keys(this.handlersMap).length && this.eventTarget.addEventListener("message", this.boundEventHandler), this.handlersMap[JJ] || (this.handlersMap[JJ] = new Set), this.handlersMap[JJ].add(ZJ)
           }
-          _unsubscribe(tt, jt) {
-            this.handlersMap[tt] && jt && this.handlersMap[tt].delete(jt), jt && 0 !== this.handlersMap[tt].size || delete this.handlersMap[tt], 0 === Object.keys(this.handlersMap).length && this.eventTarget.removeEventListener("message", this.boundEventHandler)
+          _unsubscribe(JJ, ZJ) {
+            this.handlersMap[JJ] && ZJ && this.handlersMap[JJ].delete(ZJ), ZJ && 0 !== this.handlersMap[JJ].size || delete this.handlersMap[JJ], 0 === Object.keys(this.handlersMap).length && this.eventTarget.removeEventListener("message", this.boundEventHandler)
           }
         }
 
-        function vd() {
-          let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "",
-            jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10,
-            bt = "";
-          for (let dt = 0; dt < jt; dt++) bt += Math.floor(10 * Math.random());
-          return tt + bt
+        function Ae() {
+          let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "",
+            ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10,
+            cJ = "";
+          for (let eJ = 0; eJ < ZJ; eJ++) cJ += Math.floor(10 * Math.random());
+          return JJ + cJ
         }
-        Nd.receivers = [];
-        class Od {
-          constructor(tt) {
-            this.target = tt, this.handlers = new Set
+        Le.receivers = [];
+        class be {
+          constructor(JJ) {
+            this.target = JJ, this.handlers = new Set
           }
-          removeMessageHandler(tt) {
-            tt.messageChannel && (tt.messageChannel.port1.removeEventListener("message", tt.YB), tt.messageChannel.port1.close()), this.handlers.delete(tt)
+          removeMessageHandler(JJ) {
+            JJ.messageChannel && (JJ.messageChannel.port1.removeEventListener("message", JJ.mI), JJ.messageChannel.port1.close()), this.handlers.delete(JJ)
           }
-          async _send(tt, jt) {
-            let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 50;
-            const dt = "undefined" !== typeof MessageChannel ? new MessageChannel : null;
-            if (!dt) throw new Error("connection_unavailable");
-            let qt, Kt;
-            return new Promise(((Wt, Dt) => {
-              const Qt = vd("", 20);
-              dt.port1.start();
-              const Ct = setTimeout((() => {
-                Dt(new Error("unsupported_event"))
-              }), bt);
-              Kt = {
-                messageChannel: dt,
-                YB(tt) {
-                  const jt = tt;
-                  if (jt.data.eventId === Qt) switch (jt.data.status) {
+          async _send(JJ, ZJ) {
+            let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 50;
+            const eJ = "undefined" !== typeof MessageChannel ? new MessageChannel : null;
+            if (!eJ) throw new Error("connection_unavailable");
+            let sJ, nJ;
+            return new Promise(((WJ, PJ) => {
+              const xJ = Ae("", 20);
+              eJ.port1.start();
+              const FJ = setTimeout((() => {
+                PJ(new Error("unsupported_event"))
+              }), cJ);
+              nJ = {
+                messageChannel: eJ,
+                mI(JJ) {
+                  const ZJ = JJ;
+                  if (ZJ.data.eventId === xJ) switch (ZJ.data.status) {
                     case "ack":
-                      clearTimeout(Ct), qt = setTimeout((() => {
-                        Dt(new Error("timeout"))
+                      clearTimeout(FJ), sJ = setTimeout((() => {
+                        PJ(new Error("timeout"))
                       }), 3e3);
                       break;
                     case "done":
-                      clearTimeout(qt), Wt(jt.data.response);
+                      clearTimeout(sJ), WJ(ZJ.data.response);
                       break;
                     default:
-                      clearTimeout(Ct), clearTimeout(qt), Dt(new Error("invalid_response"))
+                      clearTimeout(FJ), clearTimeout(sJ), PJ(new Error("invalid_response"))
                   }
                 }
-              }, this.handlers.add(Kt), dt.port1.addEventListener("message", Kt.YB), this.target.postMessage({
-                eventType: tt,
-                eventId: Qt,
-                data: jt
-              }, [dt.port2])
+              }, this.handlers.add(nJ), eJ.port1.addEventListener("message", nJ.mI), this.target.postMessage({
+                eventType: JJ,
+                eventId: xJ,
+                data: ZJ
+              }, [eJ.port2])
             })).finally((() => {
-              Kt && this.removeMessageHandler(Kt)
+              nJ && this.removeMessageHandler(nJ)
             }))
           }
         }
 
-        function Sd() {
+        function Ee() {
           return window
         }
 
-        function Md() {
-          return "undefined" !== typeof Sd().WorkerGlobalScope && "function" === typeof Sd().importScripts
+        function He() {
+          return "undefined" !== typeof Ee().WorkerGlobalScope && "function" === typeof Ee().importScripts
         }
-        const Hd = "firebaseLocalStorageDb",
-          cd = "firebaseLocalStorage",
-          sd = "fbase_key";
-        class md {
-          constructor(tt) {
-            this.request = tt
+        const ae = "firebaseLocalStorageDb",
+          ve = "firebaseLocalStorage",
+          ze = "fbase_key";
+        class Qe {
+          constructor(JJ) {
+            this.request = JJ
           }
           toPromise() {
-            return new Promise(((tt, jt) => {
+            return new Promise(((JJ, ZJ) => {
               this.request.addEventListener("success", (() => {
-                tt(this.request.result)
+                JJ(this.request.result)
               })), this.request.addEventListener("error", (() => {
-                jt(this.request.error)
+                ZJ(this.request.error)
               }))
             }))
           }
         }
 
-        function ed(tt, jt) {
-          return tt.transaction([cd], jt ? "readwrite" : "readonly").objectStore(cd)
+        function Ve(JJ, ZJ) {
+          return JJ.transaction([ve], ZJ ? "readwrite" : "readonly").objectStore(ve)
         }
 
-        function Ud() {
-          const tt = indexedDB.open(Hd, 1);
-          return new Promise(((jt, bt) => {
-            tt.addEventListener("error", (() => {
-              bt(tt.error)
-            })), tt.addEventListener("upgradeneeded", (() => {
-              const jt = tt.result;
+        function Ge() {
+          const JJ = indexedDB.open(ae, 1);
+          return new Promise(((ZJ, cJ) => {
+            JJ.addEventListener("error", (() => {
+              cJ(JJ.error)
+            })), JJ.addEventListener("upgradeneeded", (() => {
+              const ZJ = JJ.result;
               try {
-                jt.createObjectStore(cd, {
-                  keyPath: sd
+                ZJ.createObjectStore(ve, {
+                  keyPath: ze
                 })
-              } catch (dt) {
-                bt(dt)
+              } catch (eJ) {
+                cJ(eJ)
               }
-            })), tt.addEventListener("success", (async () => {
-              const bt = tt.result;
-              bt.objectStoreNames.contains(cd) ? jt(bt) : (bt.close(), await
+            })), JJ.addEventListener("success", (async () => {
+              const cJ = JJ.result;
+              cJ.objectStoreNames.contains(ve) ? ZJ(cJ) : (cJ.close(), await
                 function() {
-                  const tt = indexedDB.deleteDatabase(Hd);
-                  return new md(tt).toPromise()
-                }(), jt(await Ud()))
+                  const JJ = indexedDB.deleteDatabase(ae);
+                  return new Qe(JJ).toPromise()
+                }(), ZJ(await Ge()))
             }))
           }))
         }
-        async function Gd(tt, jt, bt) {
-          const dt = ed(tt, !0).put({
-            [sd]: jt,
-            value: bt
+        async function ke(JJ, ZJ, cJ) {
+          const eJ = Ve(JJ, !0).put({
+            [ze]: ZJ,
+            value: cJ
           });
-          return new md(dt).toPromise()
+          return new Qe(eJ).toPromise()
         }
 
-        function xd(tt, jt) {
-          const bt = ed(tt, !0).delete(jt);
-          return new md(bt).toPromise()
+        function de(JJ, ZJ) {
+          const cJ = Ve(JJ, !0).delete(ZJ);
+          return new Qe(cJ).toPromise()
         }
-        class hd {
+        class Me {
           constructor() {
             this.type = "LOCAL", this._shouldAllowMigration = !0, this.listeners = {}, this.localCache = {}, this.pollTimer = null, this.pendingWrites = 0, this.receiver = null, this.sender = null, this.serviceWorkerReceiverAvailable = !1, this.activeServiceWorker = null, this._workerInitializationPromise = this.initializeServiceWorkerMessaging().then((() => {}), (() => {}))
           }
           async _openDb() {
-            return this.db || (this.db = await Ud()), this.db
+            return this.db || (this.db = await Ge()), this.db
           }
-          async _withRetries(tt) {
-            let jt = 0;
+          async _withRetries(JJ) {
+            let ZJ = 0;
             for (;;) try {
-              const jt = await this._openDb();
-              return await tt(jt)
-            } catch (bt) {
-              if (jt++ > 3) throw bt;
+              const ZJ = await this._openDb();
+              return await JJ(ZJ)
+            } catch (cJ) {
+              if (ZJ++ > 3) throw cJ;
               this.db && (this.db.close(), this.db = void 0)
             }
           }
           async initializeServiceWorkerMessaging() {
-            return Md() ? this.initializeReceiver() : this.initializeSender()
+            return He() ? this.initializeReceiver() : this.initializeSender()
           }
           async initializeReceiver() {
-            this.receiver = Nd._getInstance(Md() ? self : null), this.receiver._subscribe("keyChanged", (async (tt, jt) => ({
-              keyProcessed: (await this._poll()).includes(jt.key)
-            }))), this.receiver._subscribe("ping", (async (tt, jt) => ["keyChanged"]))
+            this.receiver = Le._getInstance(He() ? self : null), this.receiver._subscribe("keyChanged", (async (JJ, ZJ) => ({
+              keyProcessed: (await this._poll()).includes(ZJ.key)
+            }))), this.receiver._subscribe("ping", (async (JJ, ZJ) => ["keyChanged"]))
           }
           async initializeSender() {
-            var tt, jt;
+            var JJ, ZJ;
             if (this.activeServiceWorker = await async function() {
                 if (!(null === navigator || void 0 === navigator ? void 0 : navigator.serviceWorker)) return null;
                 try {
                   return (await navigator.serviceWorker.ready).active
-                } catch (tt) {
+                } catch (JJ) {
                   return null
                 }
               }(), !this.activeServiceWorker) return;
-            this.sender = new Od(this.activeServiceWorker);
-            const bt = await this.sender._send("ping", {}, 800);
-            bt && (null === (tt = bt[0]) || void 0 === tt ? void 0 : tt.fulfilled) && (null === (jt = bt[0]) || void 0 === jt ? void 0 : jt.value.includes("keyChanged")) && (this.serviceWorkerReceiverAvailable = !0)
+            this.sender = new be(this.activeServiceWorker);
+            const cJ = await this.sender._send("ping", {}, 800);
+            cJ && (null === (JJ = cJ[0]) || void 0 === JJ ? void 0 : JJ.fulfilled) && (null === (ZJ = cJ[0]) || void 0 === ZJ ? void 0 : ZJ.value.includes("keyChanged")) && (this.serviceWorkerReceiverAvailable = !0)
           }
-          async notifyServiceWorker(tt) {
+          async notifyServiceWorker(JJ) {
             if (this.sender && this.activeServiceWorker && function() {
-                var tt;
-                return (null === (tt = null === navigator || void 0 === navigator ? void 0 : navigator.serviceWorker) || void 0 === tt ? void 0 : tt.controller) || null
+                var JJ;
+                return (null === (JJ = null === navigator || void 0 === navigator ? void 0 : navigator.serviceWorker) || void 0 === JJ ? void 0 : JJ.controller) || null
               }() === this.activeServiceWorker) try {
               await this.sender._send("keyChanged", {
-                key: tt
+                key: JJ
               }, this.serviceWorkerReceiverAvailable ? 800 : 50)
-            } catch (jt) {}
+            } catch (ZJ) {}
           }
           async _isAvailable() {
             try {
               if (!indexedDB) return !1;
-              const tt = await Ud();
-              return await Gd(tt, rd, "1"), await xd(tt, rd), !0
-            } catch (tt) {}
+              const JJ = await Ge();
+              return await ke(JJ, ge, "1"), await de(JJ, ge), !0
+            } catch (JJ) {}
             return !1
           }
-          async _withPendingWrite(tt) {
+          async _withPendingWrite(JJ) {
             this.pendingWrites++;
             try {
-              await tt()
+              await JJ()
             } finally {
               this.pendingWrites--
             }
           }
-          async _set(tt, jt) {
-            return this._withPendingWrite((async () => (await this._withRetries((bt => Gd(bt, tt, jt))), this.localCache[tt] = jt, this.notifyServiceWorker(tt))))
+          async _set(JJ, ZJ) {
+            return this._withPendingWrite((async () => (await this._withRetries((cJ => ke(cJ, JJ, ZJ))), this.localCache[JJ] = ZJ, this.notifyServiceWorker(JJ))))
           }
-          async _get(tt) {
-            const jt = await this._withRetries((jt => async function(tt, jt) {
-              const bt = ed(tt, !1).get(jt),
-                dt = await new md(bt).toPromise();
-              return void 0 === dt ? null : dt.value
-            }(jt, tt)));
-            return this.localCache[tt] = jt, jt
+          async _get(JJ) {
+            const ZJ = await this._withRetries((ZJ => async function(JJ, ZJ) {
+              const cJ = Ve(JJ, !1).get(ZJ),
+                eJ = await new Qe(cJ).toPromise();
+              return void 0 === eJ ? null : eJ.value
+            }(ZJ, JJ)));
+            return this.localCache[JJ] = ZJ, ZJ
           }
-          async _remove(tt) {
-            return this._withPendingWrite((async () => (await this._withRetries((jt => xd(jt, tt))), delete this.localCache[tt], this.notifyServiceWorker(tt))))
+          async _remove(JJ) {
+            return this._withPendingWrite((async () => (await this._withRetries((ZJ => de(ZJ, JJ))), delete this.localCache[JJ], this.notifyServiceWorker(JJ))))
           }
           async _poll() {
-            const tt = await this._withRetries((tt => {
-              const jt = ed(tt, !1).getAll();
-              return new md(jt).toPromise()
+            const JJ = await this._withRetries((JJ => {
+              const ZJ = Ve(JJ, !1).getAll();
+              return new Qe(ZJ).toPromise()
             }));
-            if (!tt) return [];
+            if (!JJ) return [];
             if (0 !== this.pendingWrites) return [];
-            const jt = [],
-              bt = new Set;
+            const ZJ = [],
+              cJ = new Set;
             for (const {
-                fbase_key: dt,
-                value: qt
+                fbase_key: eJ,
+                value: sJ
               }
-              of tt) bt.add(dt), JSON.stringify(this.localCache[dt]) !== JSON.stringify(qt) && (this.notifyListeners(dt, qt), jt.push(dt));
-            for (const dt of Object.keys(this.localCache)) this.localCache[dt] && !bt.has(dt) && (this.notifyListeners(dt, null), jt.push(dt));
-            return jt
+              of JJ) cJ.add(eJ), JSON.stringify(this.localCache[eJ]) !== JSON.stringify(sJ) && (this.notifyListeners(eJ, sJ), ZJ.push(eJ));
+            for (const eJ of Object.keys(this.localCache)) this.localCache[eJ] && !cJ.has(eJ) && (this.notifyListeners(eJ, null), ZJ.push(eJ));
+            return ZJ
           }
-          notifyListeners(tt, jt) {
-            this.localCache[tt] = jt;
-            const bt = this.listeners[tt];
-            if (bt)
-              for (const dt of Array.from(bt)) dt(jt)
+          notifyListeners(JJ, ZJ) {
+            this.localCache[JJ] = ZJ;
+            const cJ = this.listeners[JJ];
+            if (cJ)
+              for (const eJ of Array.from(cJ)) eJ(ZJ)
           }
           startPolling() {
             this.stopPolling(), this.pollTimer = setInterval((async () => this._poll()), 800)
@@ -3188,49 +3188,49 @@ export const modules = {
           stopPolling() {
             this.pollTimer && (clearInterval(this.pollTimer), this.pollTimer = null)
           }
-          _addListener(tt, jt) {
-            0 === Object.keys(this.listeners).length && this.startPolling(), this.listeners[tt] || (this.listeners[tt] = new Set, this._get(tt)), this.listeners[tt].add(jt)
+          _addListener(JJ, ZJ) {
+            0 === Object.keys(this.listeners).length && this.startPolling(), this.listeners[JJ] || (this.listeners[JJ] = new Set, this._get(JJ)), this.listeners[JJ].add(ZJ)
           }
-          _removeListener(tt, jt) {
-            this.listeners[tt] && (this.listeners[tt].delete(jt), 0 === this.listeners[tt].size && delete this.listeners[tt]), 0 === Object.keys(this.listeners).length && this.stopPolling()
-          }
-        }
-        hd.type = "LOCAL";
-        const Zd = hd;
-        const Pd = 1e12;
-        class ud {
-          constructor(tt) {
-            this.auth = tt, this.counter = Pd, this._widgets = new Map
-          }
-          render(tt, jt) {
-            const bt = this.counter;
-            return this._widgets.set(bt, new gd(tt, this.auth.name, jt || {})), this.counter++, bt
-          }
-          reset(tt) {
-            var jt;
-            const bt = tt || Pd;
-            null === (jt = this._widgets.get(bt)) || void 0 === jt || jt.delete(), this._widgets.delete(bt)
-          }
-          getResponse(tt) {
-            var jt;
-            const bt = tt || Pd;
-            return (null === (jt = this._widgets.get(bt)) || void 0 === jt ? void 0 : jt.getResponse()) || ""
-          }
-          async execute(tt) {
-            var jt;
-            const bt = tt || Pd;
-            return null === (jt = this._widgets.get(bt)) || void 0 === jt || jt.execute(), ""
+          _removeListener(JJ, ZJ) {
+            this.listeners[JJ] && (this.listeners[JJ].delete(ZJ), 0 === this.listeners[JJ].size && delete this.listeners[JJ]), 0 === Object.keys(this.listeners).length && this.stopPolling()
           }
         }
-        class gd {
-          constructor(tt, jt, bt) {
-            this.params = bt, this.timerId = null, this.deleted = !1, this.responseToken = null, this.clickHandler = () => {
+        Me.type = "LOCAL";
+        const Ye = Me;
+        const ue = 1e12;
+        class Oe {
+          constructor(JJ) {
+            this.auth = JJ, this.counter = ue, this._widgets = new Map
+          }
+          render(JJ, ZJ) {
+            const cJ = this.counter;
+            return this._widgets.set(cJ, new Ke(JJ, this.auth.name, ZJ || {})), this.counter++, cJ
+          }
+          reset(JJ) {
+            var ZJ;
+            const cJ = JJ || ue;
+            null === (ZJ = this._widgets.get(cJ)) || void 0 === ZJ || ZJ.delete(), this._widgets.delete(cJ)
+          }
+          getResponse(JJ) {
+            var ZJ;
+            const cJ = JJ || ue;
+            return (null === (ZJ = this._widgets.get(cJ)) || void 0 === ZJ ? void 0 : ZJ.getResponse()) || ""
+          }
+          async execute(JJ) {
+            var ZJ;
+            const cJ = JJ || ue;
+            return null === (ZJ = this._widgets.get(cJ)) || void 0 === ZJ || ZJ.execute(), ""
+          }
+        }
+        class Ke {
+          constructor(JJ, ZJ, cJ) {
+            this.params = cJ, this.timerId = null, this.deleted = !1, this.responseToken = null, this.clickHandler = () => {
               this.execute()
             };
-            const dt = "string" === typeof tt ? document.getElementById(tt) : tt;
-            vt(dt, "argument-error", {
-              appName: jt
-            }), this.container = dt, this.isVisible = "invisible" !== this.params.size, this.isVisible ? this.execute() : this.container.addEventListener("click", this.clickHandler)
+            const eJ = "string" === typeof JJ ? document.getElementById(JJ) : JJ;
+            EJ(eJ, "argument-error", {
+              appName: ZJ
+            }), this.container = eJ, this.isVisible = "invisible" !== this.params.size, this.isVisible ? this.execute() : this.container.addEventListener("click", this.clickHandler)
           }
           getResponse() {
             return this.checkIfDeleted(), this.responseToken
@@ -3240,23 +3240,23 @@ export const modules = {
           }
           execute() {
             this.checkIfDeleted(), this.timerId || (this.timerId = window.setTimeout((() => {
-              this.responseToken = function(tt) {
-                const jt = [],
-                  bt = "1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
-                for (let dt = 0; dt < tt; dt++) jt.push(bt.charAt(Math.floor(Math.random() * bt.length)));
-                return jt.join("")
+              this.responseToken = function(JJ) {
+                const ZJ = [],
+                  cJ = "1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
+                for (let eJ = 0; eJ < JJ; eJ++) ZJ.push(cJ.charAt(Math.floor(Math.random() * cJ.length)));
+                return ZJ.join("")
               }(50);
               const {
-                callback: tt,
-                "expired-callback": jt
+                callback: JJ,
+                "expired-callback": ZJ
               } = this.params;
-              if (tt) try {
-                tt(this.responseToken)
-              } catch (bt) {}
+              if (JJ) try {
+                JJ(this.responseToken)
+              } catch (cJ) {}
               this.timerId = window.setTimeout((() => {
-                if (this.timerId = null, this.responseToken = null, jt) try {
-                  jt()
-                } catch (bt) {}
+                if (this.timerId = null, this.responseToken = null, ZJ) try {
+                  ZJ()
+                } catch (cJ) {}
                 this.isVisible && this.execute()
               }), 6e4)
             }), 500))
@@ -3265,268 +3265,268 @@ export const modules = {
             if (this.deleted) throw new Error("reCAPTCHA mock was already deleted!")
           }
         }
-        const Xd = Oj("rcb"),
-          Ed = new st(3e4, 6e4);
-        class Fd {
+        const le = HZ("rcb"),
+          Ne = new VJ(3e4, 6e4);
+        class ye {
           constructor() {
-            var tt;
-            this.hostLanguage = "", this.counter = 0, this.librarySeparatelyLoaded = !!(null === (tt = Sd().grecaptcha) || void 0 === tt ? void 0 : tt.render)
+            var JJ;
+            this.hostLanguage = "", this.counter = 0, this.librarySeparatelyLoaded = !!(null === (JJ = Ee().grecaptcha) || void 0 === JJ ? void 0 : JJ.render)
           }
-          load(tt) {
-            let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-            return vt(function(tt) {
-              return tt.length <= 6 && /^\s*[a-zA-Z0-9\-]*\s*$/.test(tt)
-            }(jt), tt, "argument-error"), this.shouldResolveImmediately(jt) && Bj(Sd().grecaptcha) ? Promise.resolve(Sd().grecaptcha) : new Promise(((bt, qt) => {
-              const Kt = Sd().setTimeout((() => {
-                qt(lt(tt, "network-request-failed"))
-              }), Ed.get());
-              Sd()[Xd] = () => {
-                Sd().clearTimeout(Kt), delete Sd()[Xd];
-                const dt = Sd().grecaptcha;
-                if (!dt || !Bj(dt)) return void qt(lt(tt, "internal-error"));
-                const Wt = dt.render;
-                dt.render = (tt, jt) => {
-                  const bt = Wt(tt, jt);
-                  return this.counter++, bt
-                }, this.hostLanguage = jt, bt(dt)
+          load(JJ) {
+            let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
+            return EJ(function(JJ) {
+              return JJ.length <= 6 && /^\s*[a-zA-Z0-9\-]*\s*$/.test(JJ)
+            }(ZJ), JJ, "argument-error"), this.shouldResolveImmediately(ZJ) && LZ(Ee().grecaptcha) ? Promise.resolve(Ee().grecaptcha) : new Promise(((cJ, sJ) => {
+              const nJ = Ee().setTimeout((() => {
+                sJ(wJ(JJ, "network-request-failed"))
+              }), Ne.get());
+              Ee()[le] = () => {
+                Ee().clearTimeout(nJ), delete Ee()[le];
+                const eJ = Ee().grecaptcha;
+                if (!eJ || !LZ(eJ)) return void sJ(wJ(JJ, "internal-error"));
+                const WJ = eJ.render;
+                eJ.render = (JJ, ZJ) => {
+                  const cJ = WJ(JJ, ZJ);
+                  return this.counter++, cJ
+                }, this.hostLanguage = ZJ, cJ(eJ)
               };
-              vj(`https://www.google.com/recaptcha/api.js??${(0,dt.gb)({onload:Xd,render:"explicit",hl:jt})}`).catch((() => {
-                clearTimeout(Kt), qt(lt(tt, "internal-error"))
+              EZ(`https://www.google.com/recaptcha/api.js??${(0,eJ.jb)({onload:le,render:"explicit",hl:ZJ})}`).catch((() => {
+                clearTimeout(nJ), sJ(wJ(JJ, "internal-error"))
               }))
             }))
           }
           clearedOneInstance() {
             this.counter--
           }
-          shouldResolveImmediately(tt) {
-            var jt;
-            return !!(null === (jt = Sd().grecaptcha) || void 0 === jt ? void 0 : jt.render) && (tt === this.hostLanguage || this.counter > 0 || this.librarySeparatelyLoaded)
+          shouldResolveImmediately(JJ) {
+            var ZJ;
+            return !!(null === (ZJ = Ee().grecaptcha) || void 0 === ZJ ? void 0 : ZJ.render) && (JJ === this.hostLanguage || this.counter > 0 || this.librarySeparatelyLoaded)
           }
         }
-        class yd {
-          async load(tt) {
-            return new ud(tt)
+        class De {
+          async load(JJ) {
+            return new Oe(JJ)
           }
           clearedOneInstance() {}
         }
-        const Ld = "recaptcha",
-          kd = {
+        const Be = "recaptcha",
+          re = {
             theme: "light",
             type: "image"
           };
-        class fd {
-          constructor(tt) {
-            let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Object.assign({}, kd),
-              bt = arguments.length > 2 ? arguments[2] : void 0;
-            this.parameters = jt, this.type = Ld, this.destroyed = !1, this.widgetId = null, this.tokenChangeListeners = new Set, this.renderPromise = null, this.recaptcha = null, this.auth = sj(bt), this.isInvisible = "invisible" === this.parameters.size, vt("undefined" !== typeof document, this.auth, "operation-not-supported-in-this-environment");
-            const dt = "string" === typeof tt ? document.getElementById(tt) : tt;
-            vt(dt, this.auth, "argument-error"), this.container = dt, this.parameters.callback = this.makeTokenCallback(this.parameters.callback), this._recaptchaLoader = this.auth.settings.appVerificationDisabledForTesting ? new yd : new Fd, this.validateStartingState()
+        class me {
+          constructor(JJ) {
+            let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Object.assign({}, re),
+              cJ = arguments.length > 2 ? arguments[2] : void 0;
+            this.parameters = ZJ, this.type = Be, this.destroyed = !1, this.widgetId = null, this.tokenChangeListeners = new Set, this.renderPromise = null, this.recaptcha = null, this.auth = VZ(cJ), this.isInvisible = "invisible" === this.parameters.size, EJ("undefined" !== typeof document, this.auth, "operation-not-supported-in-this-environment");
+            const eJ = "string" === typeof JJ ? document.getElementById(JJ) : JJ;
+            EJ(eJ, this.auth, "argument-error"), this.container = eJ, this.parameters.callback = this.makeTokenCallback(this.parameters.callback), this._recaptchaLoader = this.auth.settings.appVerificationDisabledForTesting ? new De : new ye, this.validateStartingState()
           }
           async verify() {
             this.assertNotDestroyed();
-            const tt = await this.render(),
-              jt = this.getAssertedRecaptcha(),
-              bt = jt.getResponse(tt);
-            return bt || new Promise((bt => {
-              const dt = tt => {
-                tt && (this.tokenChangeListeners.delete(dt), bt(tt))
+            const JJ = await this.render(),
+              ZJ = this.getAssertedRecaptcha(),
+              cJ = ZJ.getResponse(JJ);
+            return cJ || new Promise((cJ => {
+              const eJ = JJ => {
+                JJ && (this.tokenChangeListeners.delete(eJ), cJ(JJ))
               };
-              this.tokenChangeListeners.add(dt), this.isInvisible && jt.execute(tt)
+              this.tokenChangeListeners.add(eJ), this.isInvisible && ZJ.execute(JJ)
             }))
           }
           render() {
             try {
               this.assertNotDestroyed()
-            } catch (tt) {
-              return Promise.reject(tt)
+            } catch (JJ) {
+              return Promise.reject(JJ)
             }
-            return this.renderPromise || (this.renderPromise = this.makeRenderPromise().catch((tt => {
-              throw this.renderPromise = null, tt
+            return this.renderPromise || (this.renderPromise = this.makeRenderPromise().catch((JJ => {
+              throw this.renderPromise = null, JJ
             }))), this.renderPromise
           }
           _reset() {
             this.assertNotDestroyed(), null !== this.widgetId && this.getAssertedRecaptcha().reset(this.widgetId)
           }
           clear() {
-            this.assertNotDestroyed(), this.destroyed = !0, this._recaptchaLoader.clearedOneInstance(), this.isInvisible || this.container.childNodes.forEach((tt => {
-              this.container.removeChild(tt)
+            this.assertNotDestroyed(), this.destroyed = !0, this._recaptchaLoader.clearedOneInstance(), this.isInvisible || this.container.childNodes.forEach((JJ => {
+              this.container.removeChild(JJ)
             }))
           }
           validateStartingState() {
-            vt(!this.parameters.sitekey, this.auth, "argument-error"), vt(this.isInvisible || !this.container.hasChildNodes(), this.auth, "argument-error"), vt("undefined" !== typeof document, this.auth, "operation-not-supported-in-this-environment")
+            EJ(!this.parameters.sitekey, this.auth, "argument-error"), EJ(this.isInvisible || !this.container.hasChildNodes(), this.auth, "argument-error"), EJ("undefined" !== typeof document, this.auth, "operation-not-supported-in-this-environment")
           }
-          makeTokenCallback(tt) {
-            return jt => {
-              if (this.tokenChangeListeners.forEach((tt => tt(jt))), "function" === typeof tt) tt(jt);
-              else if ("string" === typeof tt) {
-                const bt = Sd()[tt];
-                "function" === typeof bt && bt(jt)
+          makeTokenCallback(JJ) {
+            return ZJ => {
+              if (this.tokenChangeListeners.forEach((JJ => JJ(ZJ))), "function" === typeof JJ) JJ(ZJ);
+              else if ("string" === typeof JJ) {
+                const cJ = Ee()[JJ];
+                "function" === typeof cJ && cJ(ZJ)
               }
             }
           }
           assertNotDestroyed() {
-            vt(!this.destroyed, this.auth, "internal-error")
+            EJ(!this.destroyed, this.auth, "internal-error")
           }
           async makeRenderPromise() {
             if (await this.init(), !this.widgetId) {
-              let tt = this.container;
+              let JJ = this.container;
               if (!this.isInvisible) {
-                const jt = document.createElement("div");
-                tt.appendChild(jt), tt = jt
+                const ZJ = document.createElement("div");
+                JJ.appendChild(ZJ), JJ = ZJ
               }
-              this.widgetId = this.getAssertedRecaptcha().render(tt, this.parameters)
+              this.widgetId = this.getAssertedRecaptcha().render(JJ, this.parameters)
             }
             return this.widgetId
           }
           async init() {
-            vt(Ht() && !Md(), this.auth, "internal-error"), await
+            EJ(zJ() && !He(), this.auth, "internal-error"), await
             function() {
-              let tt = null;
-              return new Promise((jt => {
-                "complete" !== document.readyState ? (tt = () => jt(), window.addEventListener("load", tt)) : jt()
-              })).catch((jt => {
-                throw tt && window.removeEventListener("load", tt), jt
+              let JJ = null;
+              return new Promise((ZJ => {
+                "complete" !== document.readyState ? (JJ = () => ZJ(), window.addEventListener("load", JJ)) : ZJ()
+              })).catch((ZJ => {
+                throw JJ && window.removeEventListener("load", JJ), ZJ
               }))
             }(), this.recaptcha = await this._recaptchaLoader.load(this.auth, this.auth.languageCode || void 0);
-            const tt = await async function(tt) {
-              return (await ht(tt, "GET", "/v1/recaptchaParams")).recaptchaSiteKey || ""
+            const JJ = await async function(JJ) {
+              return (await uJ(JJ, "GET", "/v1/recaptchaParams")).recaptchaSiteKey || ""
             }(this.auth);
-            vt(tt, this.auth, "internal-error"), this.parameters.sitekey = tt
+            EJ(JJ, this.auth, "internal-error"), this.parameters.sitekey = JJ
           }
           getAssertedRecaptcha() {
-            return vt(this.recaptcha, this.auth, "internal-error"), this.recaptcha
+            return EJ(this.recaptcha, this.auth, "internal-error"), this.recaptcha
           }
         }
-        class wd {
-          constructor(tt, jt) {
-            this.verificationId = tt, this.onConfirmation = jt
+        class fe {
+          constructor(JJ, ZJ) {
+            this.verificationId = JJ, this.onConfirmation = ZJ
           }
-          confirm(tt) {
-            const jt = fj._fromVerification(this.verificationId, tt);
-            return this.onConfirmation(jt)
+          confirm(JJ) {
+            const ZJ = XZ._fromVerification(this.verificationId, JJ);
+            return this.onConfirmation(ZJ)
           }
         }
-        async function Ad(tt, jt, bt) {
-          const qt = sj(tt),
-            Kt = await bq(qt, jt, (0, dt.M)(bt));
-          return new wd(Kt, (tt => lb(qt, tt)))
+        async function Xe(JJ, ZJ, cJ) {
+          const sJ = VZ(JJ),
+            nJ = await oe(sJ, ZJ, (0, eJ.K)(cJ));
+          return new fe(nJ, (JJ => wc(sJ, JJ)))
         }
-        async function tq(tt, jt, bt) {
-          const qt = (0, dt.M)(tt);
-          await ib(!1, qt, "phone");
-          const Kt = await bq(qt.auth, jt, (0, dt.M)(bt));
-          return new wd(Kt, (tt => Bb(qt, tt)))
+        async function Ue(JJ, ZJ, cJ) {
+          const sJ = (0, eJ.K)(JJ);
+          await qc(!1, sJ, "phone");
+          const nJ = await oe(sJ.auth, ZJ, (0, eJ.K)(cJ));
+          return new fe(nJ, (JJ => Lc(sJ, JJ)))
         }
-        async function jq(tt, jt, bt) {
-          const qt = (0, dt.M)(tt),
-            Kt = await bq(qt.auth, jt, (0, dt.M)(bt));
-          return new wd(Kt, (tt => Yb(qt, tt)))
+        async function Te(JJ, ZJ, cJ) {
+          const sJ = (0, eJ.K)(JJ),
+            nJ = await oe(sJ.auth, ZJ, (0, eJ.K)(cJ));
+          return new fe(nJ, (JJ => Ac(sJ, JJ)))
         }
-        async function bq(tt, jt, bt) {
-          var dt;
-          const qt = await bt.verify();
+        async function oe(JJ, ZJ, cJ) {
+          var eJ;
+          const sJ = await cJ.verify();
           try {
-            let Kt;
-            if (vt("string" === typeof qt, tt, "argument-error"), vt(bt.type === Ld, tt, "argument-error"), Kt = "string" === typeof jt ? {
-                phoneNumber: jt
-              } : jt, "session" in Kt) {
-              const jt = Kt.session;
-              if ("phoneNumber" in Kt) {
-                vt("enroll" === jt.type, tt, "internal-error");
-                const bt = await
-                function(tt, jt) {
-                  return ht(tt, "POST", "/v2/accounts/mfaEnrollment:start", xt(tt, jt))
-                }(tt, {
-                  idToken: jt.credential,
+            let nJ;
+            if (EJ("string" === typeof sJ, JJ, "argument-error"), EJ(cJ.type === Be, JJ, "argument-error"), nJ = "string" === typeof ZJ ? {
+                phoneNumber: ZJ
+              } : ZJ, "session" in nJ) {
+              const ZJ = nJ.session;
+              if ("phoneNumber" in nJ) {
+                EJ("enroll" === ZJ.type, JJ, "internal-error");
+                const cJ = await
+                function(JJ, ZJ) {
+                  return uJ(JJ, "POST", "/v2/accounts/mfaEnrollment:start", YJ(JJ, ZJ))
+                }(JJ, {
+                  idToken: ZJ.credential,
                   phoneEnrollmentInfo: {
-                    phoneNumber: Kt.phoneNumber,
-                    recaptchaToken: qt
+                    phoneNumber: nJ.phoneNumber,
+                    recaptchaToken: sJ
                   }
                 });
-                return bt.phoneSessionInfo.sessionInfo
+                return cJ.phoneSessionInfo.sessionInfo
               } {
-                vt("signin" === jt.type, tt, "internal-error");
-                const bt = (null === (dt = Kt.multiFactorHint) || void 0 === dt ? void 0 : dt.uid) || Kt.multiFactorUid;
-                vt(bt, tt, "missing-multi-factor-info");
-                const Wt = await
-                function(tt, jt) {
-                  return ht(tt, "POST", "/v2/accounts/mfaSignIn:start", xt(tt, jt))
-                }(tt, {
-                  mfaPendingCredential: jt.credential,
-                  mfaEnrollmentId: bt,
+                EJ("signin" === ZJ.type, JJ, "internal-error");
+                const cJ = (null === (eJ = nJ.multiFactorHint) || void 0 === eJ ? void 0 : eJ.uid) || nJ.multiFactorUid;
+                EJ(cJ, JJ, "missing-multi-factor-info");
+                const WJ = await
+                function(JJ, ZJ) {
+                  return uJ(JJ, "POST", "/v2/accounts/mfaSignIn:start", YJ(JJ, ZJ))
+                }(JJ, {
+                  mfaPendingCredential: ZJ.credential,
+                  mfaEnrollmentId: cJ,
                   phoneSignInInfo: {
-                    recaptchaToken: qt
+                    recaptchaToken: sJ
                   }
                 });
-                return Wt.phoneResponseInfo.sessionInfo
+                return WJ.phoneResponseInfo.sessionInfo
               }
             } {
               const {
-                sessionInfo: jt
-              } = await async function(tt, jt) {
-                return ht(tt, "POST", "/v1/accounts:sendVerificationCode", xt(tt, jt))
-              }(tt, {
-                phoneNumber: Kt.phoneNumber,
-                recaptchaToken: qt
+                sessionInfo: ZJ
+              } = await async function(JJ, ZJ) {
+                return uJ(JJ, "POST", "/v1/accounts:sendVerificationCode", YJ(JJ, ZJ))
+              }(JJ, {
+                phoneNumber: nJ.phoneNumber,
+                recaptchaToken: sJ
               });
-              return jt
+              return ZJ
             }
           } finally {
-            bt._reset()
+            cJ._reset()
           }
         }
-        async function dq(tt, jt) {
-          await rb((0, dt.M)(tt), jt)
+        async function Zs(JJ, ZJ) {
+          await pc((0, eJ.K)(JJ), ZJ)
         }
-        class qq {
-          constructor(tt) {
-            this.providerId = qq.PROVIDER_ID, this.auth = sj(tt)
+        class cs {
+          constructor(JJ) {
+            this.providerId = cs.PROVIDER_ID, this.auth = VZ(JJ)
           }
-          verifyPhoneNumber(tt, jt) {
-            return bq(this.auth, tt, (0, dt.M)(jt))
+          verifyPhoneNumber(JJ, ZJ) {
+            return oe(this.auth, JJ, (0, eJ.K)(ZJ))
           }
-          static credential(tt, jt) {
-            return fj._fromVerification(tt, jt)
+          static credential(JJ, ZJ) {
+            return XZ._fromVerification(JJ, ZJ)
           }
-          static credentialFromResult(tt) {
-            const jt = tt;
-            return qq.credentialFromTaggedObject(jt)
+          static credentialFromResult(JJ) {
+            const ZJ = JJ;
+            return cs.credentialFromTaggedObject(ZJ)
           }
-          static credentialFromError(tt) {
-            return qq.credentialFromTaggedObject(tt.customData || {})
+          static credentialFromError(JJ) {
+            return cs.credentialFromTaggedObject(JJ.customData || {})
           }
-          static credentialFromTaggedObject(tt) {
+          static credentialFromTaggedObject(JJ) {
             let {
-              _tokenResponse: jt
-            } = tt;
-            if (!jt) return null;
+              _tokenResponse: ZJ
+            } = JJ;
+            if (!ZJ) return null;
             const {
-              phoneNumber: bt,
-              temporaryProof: dt
-            } = jt;
-            return bt && dt ? fj._fromTokenResponse(bt, dt) : null
+              phoneNumber: cJ,
+              temporaryProof: eJ
+            } = ZJ;
+            return cJ && eJ ? XZ._fromTokenResponse(cJ, eJ) : null
           }
         }
 
-        function Kq(tt, jt) {
-          return jt ? Wj(jt) : (vt(tt._popupRedirectResolver, tt, "argument-error"), tt._popupRedirectResolver)
+        function es(JJ, ZJ) {
+          return ZJ ? nZ(ZJ) : (EJ(JJ._popupRedirectResolver, JJ, "argument-error"), JJ._popupRedirectResolver)
         }
-        qq.PROVIDER_ID = "phone", qq.PHONE_SIGN_IN_METHOD = "phone";
-        class Wq extends hj {
-          constructor(tt) {
-            super("custom", "custom"), this.params = tt
+        cs.PROVIDER_ID = "phone", cs.PHONE_SIGN_IN_METHOD = "phone";
+        class ss extends uZ {
+          constructor(JJ) {
+            super("custom", "custom"), this.params = JJ
           }
-          _getIdTokenResponse(tt) {
-            return yj(tt, this._buildIdpRequest())
+          _getIdTokenResponse(JJ) {
+            return rZ(JJ, this._buildIdpRequest())
           }
-          _linkToIdToken(tt, jt) {
-            return yj(tt, this._buildIdpRequest(jt))
+          _linkToIdToken(JJ, ZJ) {
+            return rZ(JJ, this._buildIdpRequest(ZJ))
           }
-          _getReauthenticationResolver(tt) {
-            return yj(tt, this._buildIdpRequest())
+          _getReauthenticationResolver(JJ) {
+            return rZ(JJ, this._buildIdpRequest())
           }
-          _buildIdpRequest(tt) {
-            const jt = {
+          _buildIdpRequest(JJ) {
+            const ZJ = {
               requestUri: this.params.requestUri,
               sessionId: this.params.sessionId,
               postBody: this.params.postBody,
@@ -3535,187 +3535,187 @@ export const modules = {
               returnSecureToken: !0,
               returnIdpCredential: !0
             };
-            return tt && (jt.idToken = tt), jt
+            return JJ && (ZJ.idToken = JJ), ZJ
           }
         }
 
-        function Dq(tt) {
-          return zb(tt.auth, new Wq(tt), tt.bypassAuthState)
+        function ns(JJ) {
+          return Ic(JJ.auth, new ss(JJ), JJ.bypassAuthState)
         }
 
-        function aq(tt) {
+        function Ws(JJ) {
           const {
-            auth: jt,
-            user: bt
-          } = tt;
-          return vt(bt, jt, "internal-error"), Rb(bt, new Wq(tt), tt.bypassAuthState)
+            auth: ZJ,
+            user: cJ
+          } = JJ;
+          return EJ(cJ, ZJ, "internal-error"), jc(cJ, new ss(JJ), JJ.bypassAuthState)
         }
-        async function Qq(tt) {
+        async function Ps(JJ) {
           const {
-            auth: jt,
-            user: bt
-          } = tt;
-          return vt(bt, jt, "internal-error"), rb(bt, new Wq(tt), tt.bypassAuthState)
+            auth: ZJ,
+            user: cJ
+          } = JJ;
+          return EJ(cJ, ZJ, "internal-error"), pc(cJ, new ss(JJ), JJ.bypassAuthState)
         }
-        class Cq {
-          constructor(tt, jt, bt, dt) {
-            let qt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-            this.auth = tt, this.resolver = bt, this.user = dt, this.bypassAuthState = qt, this.pendingPromise = null, this.eventManager = null, this.filter = Array.isArray(jt) ? jt : [jt]
+        class xs {
+          constructor(JJ, ZJ, cJ, eJ) {
+            let sJ = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+            this.auth = JJ, this.resolver = cJ, this.user = eJ, this.bypassAuthState = sJ, this.pendingPromise = null, this.eventManager = null, this.filter = Array.isArray(ZJ) ? ZJ : [ZJ]
           }
           execute() {
-            return new Promise((async (tt, jt) => {
+            return new Promise((async (JJ, ZJ) => {
               this.pendingPromise = {
-                resolve: tt,
-                reject: jt
+                resolve: JJ,
+                reject: ZJ
               };
               try {
                 this.eventManager = await this.resolver._initialize(this.auth), await this.onExecution(), this.eventManager.registerConsumer(this)
-              } catch (bt) {
-                this.reject(bt)
+              } catch (cJ) {
+                this.reject(cJ)
               }
             }))
           }
-          async onAuthEvent(tt) {
+          async onAuthEvent(JJ) {
             const {
-              urlResponse: jt,
-              sessionId: bt,
-              postBody: dt,
-              tenantId: qt,
-              error: Kt,
-              type: Wt
-            } = tt;
-            if (Kt) return void this.reject(Kt);
-            const Dt = {
+              urlResponse: ZJ,
+              sessionId: cJ,
+              postBody: eJ,
+              tenantId: sJ,
+              error: nJ,
+              type: WJ
+            } = JJ;
+            if (nJ) return void this.reject(nJ);
+            const PJ = {
               auth: this.auth,
-              requestUri: jt,
-              sessionId: bt,
-              tenantId: qt || void 0,
-              postBody: dt || void 0,
+              requestUri: ZJ,
+              sessionId: cJ,
+              tenantId: sJ || void 0,
+              postBody: eJ || void 0,
               user: this.user,
               bypassAuthState: this.bypassAuthState
             };
             try {
-              this.resolve(await this.getIdpTask(Wt)(Dt))
-            } catch (Qt) {
-              this.reject(Qt)
+              this.resolve(await this.getIdpTask(WJ)(PJ))
+            } catch (xJ) {
+              this.reject(xJ)
             }
           }
-          onError(tt) {
-            this.reject(tt)
+          onError(JJ) {
+            this.reject(JJ)
           }
-          getIdpTask(tt) {
-            switch (tt) {
+          getIdpTask(JJ) {
+            switch (JJ) {
               case "signInViaPopup":
               case "signInViaRedirect":
-                return Dq;
+                return ns;
               case "linkViaPopup":
               case "linkViaRedirect":
-                return Qq;
+                return Ps;
               case "reauthViaPopup":
               case "reauthViaRedirect":
-                return aq;
+                return Ws;
               default:
-                zt(this.auth, "internal-error")
+                IJ(this.auth, "internal-error")
             }
           }
-          resolve(tt) {
-            St(this.pendingPromise, "Pending promise was never set"), this.pendingPromise.resolve(tt), this.unregisterAndCleanUp()
+          resolve(JJ) {
+            aJ(this.pendingPromise, "Pending promise was never set"), this.pendingPromise.resolve(JJ), this.unregisterAndCleanUp()
           }
-          reject(tt) {
-            St(this.pendingPromise, "Pending promise was never set"), this.pendingPromise.reject(tt), this.unregisterAndCleanUp()
+          reject(JJ) {
+            aJ(this.pendingPromise, "Pending promise was never set"), this.pendingPromise.reject(JJ), this.unregisterAndCleanUp()
           }
           unregisterAndCleanUp() {
             this.eventManager && this.eventManager.unregisterConsumer(this), this.pendingPromise = null, this.cleanUp()
           }
         }
-        const Jq = new st(2e3, 1e4);
-        async function Vq(tt, jt, bt) {
-          const dt = sj(tt);
-          Yt(tt, jt, jb);
-          const qt = Kq(dt, bt);
-          return new Tq(dt, "signInViaPopup", jt, qt).executeNotNull()
+        const Fs = new VJ(2e3, 1e4);
+        async function is(JJ, ZJ, cJ) {
+          const eJ = VZ(JJ);
+          AJ(JJ, ZJ, Jc);
+          const sJ = es(eJ, cJ);
+          return new Rs(eJ, "signInViaPopup", ZJ, sJ).executeNotNull()
         }
-        async function pq(tt, jt, bt) {
-          const qt = (0, dt.M)(tt);
-          Yt(qt.auth, jt, jb);
-          const Kt = Kq(qt.auth, bt);
-          return new Tq(qt.auth, "reauthViaPopup", jt, Kt, qt).executeNotNull()
+        async function hs(JJ, ZJ, cJ) {
+          const sJ = (0, eJ.K)(JJ);
+          AJ(sJ.auth, ZJ, Jc);
+          const nJ = es(sJ.auth, cJ);
+          return new Rs(sJ.auth, "reauthViaPopup", ZJ, nJ, sJ).executeNotNull()
         }
-        async function Iq(tt, jt, bt) {
-          const qt = (0, dt.M)(tt);
-          Yt(qt.auth, jt, jb);
-          const Kt = Kq(qt.auth, bt);
-          return new Tq(qt.auth, "linkViaPopup", jt, Kt, qt).executeNotNull()
+        async function Ss(JJ, ZJ, cJ) {
+          const sJ = (0, eJ.K)(JJ);
+          AJ(sJ.auth, ZJ, Jc);
+          const nJ = es(sJ.auth, cJ);
+          return new Rs(sJ.auth, "linkViaPopup", ZJ, nJ, sJ).executeNotNull()
         }
-        class Tq extends Cq {
-          constructor(tt, jt, bt, dt, qt) {
-            super(tt, jt, dt, qt), this.provider = bt, this.authWindow = null, this.pollId = null, Tq.currentPopupAction && Tq.currentPopupAction.cancel(), Tq.currentPopupAction = this
+        class Rs extends xs {
+          constructor(JJ, ZJ, cJ, eJ, sJ) {
+            super(JJ, ZJ, eJ, sJ), this.provider = cJ, this.authWindow = null, this.pollId = null, Rs.currentPopupAction && Rs.currentPopupAction.cancel(), Rs.currentPopupAction = this
           }
           async executeNotNull() {
-            const tt = await this.execute();
-            return vt(tt, this.auth, "internal-error"), tt
+            const JJ = await this.execute();
+            return EJ(JJ, this.auth, "internal-error"), JJ
           }
           async onExecution() {
-            St(1 === this.filter.length, "Popup operations only handle one event");
-            const tt = vd();
-            this.authWindow = await this.resolver._openPopup(this.auth, this.provider, this.filter[0], tt), this.authWindow.associatedEvent = tt, this.resolver._originValidation(this.auth).catch((tt => {
-              this.reject(tt)
-            })), this.resolver._isIframeWebStorageSupported(this.auth, (tt => {
-              tt || this.reject(lt(this.auth, "web-storage-unsupported"))
+            aJ(1 === this.filter.length, "Popup operations only handle one event");
+            const JJ = Ae();
+            this.authWindow = await this.resolver._openPopup(this.auth, this.provider, this.filter[0], JJ), this.authWindow.associatedEvent = JJ, this.resolver._originValidation(this.auth).catch((JJ => {
+              this.reject(JJ)
+            })), this.resolver._isIframeWebStorageSupported(this.auth, (JJ => {
+              JJ || this.reject(wJ(this.auth, "web-storage-unsupported"))
             })), this.pollUserCancellation()
           }
           get eventId() {
-            var tt;
-            return (null === (tt = this.authWindow) || void 0 === tt ? void 0 : tt.associatedEvent) || null
+            var JJ;
+            return (null === (JJ = this.authWindow) || void 0 === JJ ? void 0 : JJ.associatedEvent) || null
           }
           cancel() {
-            this.reject(lt(this.auth, "cancelled-popup-request"))
+            this.reject(wJ(this.auth, "cancelled-popup-request"))
           }
           cleanUp() {
-            this.authWindow && this.authWindow.close(), this.pollId && window.clearTimeout(this.pollId), this.authWindow = null, this.pollId = null, Tq.currentPopupAction = null
+            this.authWindow && this.authWindow.close(), this.pollId && window.clearTimeout(this.pollId), this.authWindow = null, this.pollId = null, Rs.currentPopupAction = null
           }
           pollUserCancellation() {
-            const tt = () => {
-              var jt, bt;
-              (null === (bt = null === (jt = this.authWindow) || void 0 === jt ? void 0 : jt.window) || void 0 === bt ? void 0 : bt.closed) ? this.pollId = window.setTimeout((() => {
-                this.pollId = null, this.reject(lt(this.auth, "popup-closed-by-user"))
-              }), 8e3): this.pollId = window.setTimeout(tt, Jq.get())
+            const JJ = () => {
+              var ZJ, cJ;
+              (null === (cJ = null === (ZJ = this.authWindow) || void 0 === ZJ ? void 0 : ZJ.window) || void 0 === cJ ? void 0 : cJ.closed) ? this.pollId = window.setTimeout((() => {
+                this.pollId = null, this.reject(wJ(this.auth, "popup-closed-by-user"))
+              }), 8e3): this.pollId = window.setTimeout(JJ, Fs.get())
             };
-            tt()
+            JJ()
           }
         }
-        Tq.currentPopupAction = null;
-        const nq = "pendingRedirect",
-          oq = new Map;
-        class rq extends Cq {
-          constructor(tt, jt) {
-            super(tt, ["signInViaRedirect", "linkViaRedirect", "reauthViaRedirect", "unknown"], jt, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), this.eventId = null
+        Rs.currentPopupAction = null;
+        const Cs = "pendingRedirect",
+          ts = new Map;
+        class gs extends xs {
+          constructor(JJ, ZJ) {
+            super(JJ, ["signInViaRedirect", "linkViaRedirect", "reauthViaRedirect", "unknown"], ZJ, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), this.eventId = null
           }
           async execute() {
-            let tt = oq.get(this.auth._key());
-            if (!tt) {
+            let JJ = ts.get(this.auth._key());
+            if (!JJ) {
               try {
-                const jt = await async function(tt, jt) {
-                  const bt = lq(jt),
-                    dt = zq(tt);
-                  if (!await dt._isAvailable()) return !1;
-                  const qt = "true" === await dt._get(bt);
-                  return await dt._remove(bt), qt
+                const ZJ = await async function(JJ, ZJ) {
+                  const cJ = ws(ZJ),
+                    eJ = Is(JJ);
+                  if (!await eJ._isAvailable()) return !1;
+                  const sJ = "true" === await eJ._get(cJ);
+                  return await eJ._remove(cJ), sJ
                 }(this.resolver, this.auth) ? await super.execute() : null;
-                tt = () => Promise.resolve(jt)
-              } catch (jt) {
-                tt = () => Promise.reject(jt)
+                JJ = () => Promise.resolve(ZJ)
+              } catch (ZJ) {
+                JJ = () => Promise.reject(ZJ)
               }
-              oq.set(this.auth._key(), tt)
+              ts.set(this.auth._key(), JJ)
             }
-            return this.bypassAuthState || oq.set(this.auth._key(), (() => Promise.resolve(null))), tt()
+            return this.bypassAuthState || ts.set(this.auth._key(), (() => Promise.resolve(null))), JJ()
           }
-          async onAuthEvent(tt) {
-            if ("signInViaRedirect" === tt.type) return super.onAuthEvent(tt);
-            if ("unknown" !== tt.type) {
-              if (tt.eventId) {
-                const jt = await this.auth._redirectUserForId(tt.eventId);
-                if (jt) return this.user = jt, super.onAuthEvent(tt);
+          async onAuthEvent(JJ) {
+            if ("signInViaRedirect" === JJ.type) return super.onAuthEvent(JJ);
+            if ("unknown" !== JJ.type) {
+              if (JJ.eventId) {
+                const ZJ = await this.auth._redirectUserForId(JJ.eventId);
+                if (ZJ) return this.user = ZJ, super.onAuthEvent(JJ);
                 this.resolve(null)
               }
             } else this.resolve(null)
@@ -3723,199 +3723,199 @@ export const modules = {
           async onExecution() {}
           cleanUp() {}
         }
-        async function iq(tt, jt) {
-          return zq(tt)._set(lq(jt), "true")
+        async function ps(JJ, ZJ) {
+          return Is(JJ)._set(ws(ZJ), "true")
         }
 
-        function Rq(tt, jt) {
-          oq.set(tt._key(), jt)
+        function qs(JJ, ZJ) {
+          ts.set(JJ._key(), ZJ)
         }
 
-        function zq(tt) {
-          return Wj(tt._redirectPersistence)
+        function Is(JJ) {
+          return nZ(JJ._redirectPersistence)
         }
 
-        function lq(tt) {
-          return Qj(nq, tt.config.apiKey, tt.name)
+        function ws(JJ) {
+          return xZ(Cs, JJ.config.apiKey, JJ.name)
         }
 
-        function Bq(tt, jt, bt) {
-          return async function(tt, jt, bt) {
-            const dt = sj(tt);
-            Yt(tt, jt, jb), await dt._initializationPromise;
-            const qt = Kq(dt, bt);
-            return await iq(qt, dt), qt._openRedirect(dt, jt, "signInViaRedirect")
-          }(tt, jt, bt)
+        function Ls(JJ, ZJ, cJ) {
+          return async function(JJ, ZJ, cJ) {
+            const eJ = VZ(JJ);
+            AJ(JJ, ZJ, Jc), await eJ._initializationPromise;
+            const sJ = es(eJ, cJ);
+            return await ps(sJ, eJ), sJ._openRedirect(eJ, ZJ, "signInViaRedirect")
+          }(JJ, ZJ, cJ)
         }
 
-        function Yq(tt, jt, bt) {
-          return async function(tt, jt, bt) {
-            const qt = (0, dt.M)(tt);
-            Yt(qt.auth, jt, jb), await qt.auth._initializationPromise;
-            const Kt = Kq(qt.auth, bt);
-            await iq(Kt, qt.auth);
-            const Wt = await Sq(qt);
-            return Kt._openRedirect(qt.auth, jt, "reauthViaRedirect", Wt)
-          }(tt, jt, bt)
+        function As(JJ, ZJ, cJ) {
+          return async function(JJ, ZJ, cJ) {
+            const sJ = (0, eJ.K)(JJ);
+            AJ(sJ.auth, ZJ, Jc), await sJ.auth._initializationPromise;
+            const nJ = es(sJ.auth, cJ);
+            await ps(nJ, sJ.auth);
+            const WJ = await as(sJ);
+            return nJ._openRedirect(sJ.auth, ZJ, "reauthViaRedirect", WJ)
+          }(JJ, ZJ, cJ)
         }
 
-        function Nq(tt, jt, bt) {
-          return async function(tt, jt, bt) {
-            const qt = (0, dt.M)(tt);
-            Yt(qt.auth, jt, jb), await qt.auth._initializationPromise;
-            const Kt = Kq(qt.auth, bt);
-            await ib(!1, qt, jt.providerId), await iq(Kt, qt.auth);
-            const Wt = await Sq(qt);
-            return Kt._openRedirect(qt.auth, jt, "linkViaRedirect", Wt)
-          }(tt, jt, bt)
+        function bs(JJ, ZJ, cJ) {
+          return async function(JJ, ZJ, cJ) {
+            const sJ = (0, eJ.K)(JJ);
+            AJ(sJ.auth, ZJ, Jc), await sJ.auth._initializationPromise;
+            const nJ = es(sJ.auth, cJ);
+            await qc(!1, sJ, ZJ.providerId), await ps(nJ, sJ.auth);
+            const WJ = await as(sJ);
+            return nJ._openRedirect(sJ.auth, ZJ, "linkViaRedirect", WJ)
+          }(JJ, ZJ, cJ)
         }
-        async function vq(tt, jt) {
-          return await sj(tt)._initializationPromise, Oq(tt, jt, !1)
+        async function Es(JJ, ZJ) {
+          return await VZ(JJ)._initializationPromise, Hs(JJ, ZJ, !1)
         }
-        async function Oq(tt, jt) {
-          let bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-          const dt = sj(tt),
-            qt = Kq(dt, jt),
-            Kt = new rq(dt, qt, bt),
-            Wt = await Kt.execute();
-          return Wt && !bt && (delete Wt.user._redirectEventId, await dt._persistUserIfCurrent(Wt.user), await dt._setRedirectUser(null, jt)), Wt
+        async function Hs(JJ, ZJ) {
+          let cJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+          const eJ = VZ(JJ),
+            sJ = es(eJ, ZJ),
+            nJ = new gs(eJ, sJ, cJ),
+            WJ = await nJ.execute();
+          return WJ && !cJ && (delete WJ.user._redirectEventId, await eJ._persistUserIfCurrent(WJ.user), await eJ._setRedirectUser(null, ZJ)), WJ
         }
-        async function Sq(tt) {
-          const jt = vd(`${tt.uid}:::`);
-          return tt._redirectEventId = jt, await tt.auth._setRedirectUser(tt), await tt.auth._persistUserIfCurrent(tt), jt
+        async function as(JJ) {
+          const ZJ = Ae(`${JJ.uid}:::`);
+          return JJ._redirectEventId = ZJ, await JJ.auth._setRedirectUser(JJ), await JJ.auth._persistUserIfCurrent(JJ), ZJ
         }
-        class Mq {
-          constructor(tt) {
-            this.auth = tt, this.cachedEventUids = new Set, this.consumers = new Set, this.queuedRedirectEvent = null, this.hasHandledPotentialRedirect = !1, this.lastProcessedEventTime = Date.now()
+        class vs {
+          constructor(JJ) {
+            this.auth = JJ, this.cachedEventUids = new Set, this.consumers = new Set, this.queuedRedirectEvent = null, this.hasHandledPotentialRedirect = !1, this.lastProcessedEventTime = Date.now()
           }
-          registerConsumer(tt) {
-            this.consumers.add(tt), this.queuedRedirectEvent && this.isEventForConsumer(this.queuedRedirectEvent, tt) && (this.sendToConsumer(this.queuedRedirectEvent, tt), this.saveEventToCache(this.queuedRedirectEvent), this.queuedRedirectEvent = null)
+          registerConsumer(JJ) {
+            this.consumers.add(JJ), this.queuedRedirectEvent && this.isEventForConsumer(this.queuedRedirectEvent, JJ) && (this.sendToConsumer(this.queuedRedirectEvent, JJ), this.saveEventToCache(this.queuedRedirectEvent), this.queuedRedirectEvent = null)
           }
-          unregisterConsumer(tt) {
-            this.consumers.delete(tt)
+          unregisterConsumer(JJ) {
+            this.consumers.delete(JJ)
           }
-          onEvent(tt) {
-            if (this.hasEventBeenHandled(tt)) return !1;
-            let jt = !1;
-            return this.consumers.forEach((bt => {
-              this.isEventForConsumer(tt, bt) && (jt = !0, this.sendToConsumer(tt, bt), this.saveEventToCache(tt))
-            })), this.hasHandledPotentialRedirect || ! function(tt) {
-              switch (tt.type) {
+          onEvent(JJ) {
+            if (this.hasEventBeenHandled(JJ)) return !1;
+            let ZJ = !1;
+            return this.consumers.forEach((cJ => {
+              this.isEventForConsumer(JJ, cJ) && (ZJ = !0, this.sendToConsumer(JJ, cJ), this.saveEventToCache(JJ))
+            })), this.hasHandledPotentialRedirect || ! function(JJ) {
+              switch (JJ.type) {
                 case "signInViaRedirect":
                 case "linkViaRedirect":
                 case "reauthViaRedirect":
                   return !0;
                 case "unknown":
-                  return cq(tt);
+                  return Qs(JJ);
                 default:
                   return !1
               }
-            }(tt) || (this.hasHandledPotentialRedirect = !0, jt || (this.queuedRedirectEvent = tt, jt = !0)), jt
+            }(JJ) || (this.hasHandledPotentialRedirect = !0, ZJ || (this.queuedRedirectEvent = JJ, ZJ = !0)), ZJ
           }
-          sendToConsumer(tt, jt) {
-            var bt;
-            if (tt.error && !cq(tt)) {
-              const dt = (null === (bt = tt.error.code) || void 0 === bt ? void 0 : bt.split("auth/")[1]) || "internal-error";
-              jt.onError(lt(this.auth, dt))
-            } else jt.onAuthEvent(tt)
+          sendToConsumer(JJ, ZJ) {
+            var cJ;
+            if (JJ.error && !Qs(JJ)) {
+              const eJ = (null === (cJ = JJ.error.code) || void 0 === cJ ? void 0 : cJ.split("auth/")[1]) || "internal-error";
+              ZJ.onError(wJ(this.auth, eJ))
+            } else ZJ.onAuthEvent(JJ)
           }
-          isEventForConsumer(tt, jt) {
-            const bt = null === jt.eventId || !!tt.eventId && tt.eventId === jt.eventId;
-            return jt.filter.includes(tt.type) && bt
+          isEventForConsumer(JJ, ZJ) {
+            const cJ = null === ZJ.eventId || !!JJ.eventId && JJ.eventId === ZJ.eventId;
+            return ZJ.filter.includes(JJ.type) && cJ
           }
-          hasEventBeenHandled(tt) {
-            return Date.now() - this.lastProcessedEventTime >= 6e5 && this.cachedEventUids.clear(), this.cachedEventUids.has(Hq(tt))
+          hasEventBeenHandled(JJ) {
+            return Date.now() - this.lastProcessedEventTime >= 6e5 && this.cachedEventUids.clear(), this.cachedEventUids.has(zs(JJ))
           }
-          saveEventToCache(tt) {
-            this.cachedEventUids.add(Hq(tt)), this.lastProcessedEventTime = Date.now()
+          saveEventToCache(JJ) {
+            this.cachedEventUids.add(zs(JJ)), this.lastProcessedEventTime = Date.now()
           }
         }
 
-        function Hq(tt) {
-          return [tt.type, tt.eventId, tt.sessionId, tt.tenantId].filter((tt => tt)).join("-")
+        function zs(JJ) {
+          return [JJ.type, JJ.eventId, JJ.sessionId, JJ.tenantId].filter((JJ => JJ)).join("-")
         }
 
-        function cq(tt) {
+        function Qs(JJ) {
           let {
-            type: jt,
-            error: bt
-          } = tt;
-          return "unknown" === jt && "auth/no-auth-event" === (null === bt || void 0 === bt ? void 0 : bt.code)
+            type: ZJ,
+            error: cJ
+          } = JJ;
+          return "unknown" === ZJ && "auth/no-auth-event" === (null === cJ || void 0 === cJ ? void 0 : cJ.code)
         }
-        const sq = /^\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}$/,
-          mq = /^https?/;
-        async function eq(tt) {
-          if (tt.config.emulator) return;
+        const Vs = /^\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}$/,
+          Gs = /^https?/;
+        async function ks(JJ) {
+          if (JJ.config.emulator) return;
           const {
-            authorizedDomains: jt
-          } = await async function(tt) {
-            return ht(tt, "GET", "/v1/projects", arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
-          }(tt);
-          for (const dt of jt) try {
-            if (Uq(dt)) return
-          } catch (bt) {}
-          zt(tt, "unauthorized-domain")
+            authorizedDomains: ZJ
+          } = await async function(JJ) {
+            return uJ(JJ, "GET", "/v1/projects", arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
+          }(JJ);
+          for (const eJ of ZJ) try {
+            if (ds(eJ)) return
+          } catch (cJ) {}
+          IJ(JJ, "unauthorized-domain")
         }
 
-        function Uq(tt) {
-          const jt = Mt(),
+        function ds(JJ) {
+          const ZJ = vJ(),
             {
-              protocol: bt,
-              hostname: dt
-            } = new URL(jt);
-          if (tt.startsWith("chrome-extension://")) {
-            const qt = new URL(tt);
-            return "" === qt.hostname && "" === dt ? "chrome-extension:" === bt && tt.replace("chrome-extension://", "") === jt.replace("chrome-extension://", "") : "chrome-extension:" === bt && qt.hostname === dt
+              protocol: cJ,
+              hostname: eJ
+            } = new URL(ZJ);
+          if (JJ.startsWith("chrome-extension://")) {
+            const sJ = new URL(JJ);
+            return "" === sJ.hostname && "" === eJ ? "chrome-extension:" === cJ && JJ.replace("chrome-extension://", "") === ZJ.replace("chrome-extension://", "") : "chrome-extension:" === cJ && sJ.hostname === eJ
           }
-          if (!mq.test(bt)) return !1;
-          if (sq.test(tt)) return dt === tt;
-          const qt = tt.replace(/\./g, "\\.");
-          return new RegExp("^(.+\\." + qt + "|" + qt + ")$", "i").test(dt)
+          if (!Gs.test(cJ)) return !1;
+          if (Vs.test(JJ)) return eJ === JJ;
+          const sJ = JJ.replace(/\./g, "\\.");
+          return new RegExp("^(.+\\." + sJ + "|" + sJ + ")$", "i").test(eJ)
         }
-        const Gq = new st(3e4, 6e4);
+        const Ms = new VJ(3e4, 6e4);
 
-        function xq() {
-          const tt = Sd().___jsl;
-          if (null === tt || void 0 === tt ? void 0 : tt.H)
-            for (const jt of Object.keys(tt.H))
-              if (tt.H[jt].r = tt.H[jt].r || [], tt.H[jt].L = tt.H[jt].L || [], tt.H[jt].r = [...tt.H[jt].L], tt.CP)
-                for (let bt = 0; bt < tt.CP.length; bt++) tt.CP[bt] = null
+        function Ys() {
+          const JJ = Ee().___jsl;
+          if (null === JJ || void 0 === JJ ? void 0 : JJ.H)
+            for (const ZJ of Object.keys(JJ.H))
+              if (JJ.H[ZJ].r = JJ.H[ZJ].r || [], JJ.H[ZJ].L = JJ.H[ZJ].L || [], JJ.H[ZJ].r = [...JJ.H[ZJ].L], JJ.CP)
+                for (let cJ = 0; cJ < JJ.CP.length; cJ++) JJ.CP[cJ] = null
         }
-        let hq = null;
+        let us = null;
 
-        function Zq(tt) {
-          return hq = hq || function(tt) {
-            return new Promise(((jt, bt) => {
-              var dt, qt, Kt;
+        function Os(JJ) {
+          return us = us || function(JJ) {
+            return new Promise(((ZJ, cJ) => {
+              var eJ, sJ, nJ;
 
-              function Wt() {
-                xq(), gapi.load("gapi.iframes", {
+              function WJ() {
+                Ys(), gapi.load("gapi.iframes", {
                   callback: () => {
-                    jt(gapi.iframes.getContext())
+                    ZJ(gapi.iframes.getContext())
                   },
                   ontimeout: () => {
-                    xq(), bt(lt(tt, "network-request-failed"))
+                    Ys(), cJ(wJ(JJ, "network-request-failed"))
                   },
-                  timeout: Gq.get()
+                  timeout: Ms.get()
                 })
               }
-              if (null === (qt = null === (dt = Sd().gapi) || void 0 === dt ? void 0 : dt.iframes) || void 0 === qt ? void 0 : qt.Iframe) jt(gapi.iframes.getContext());
+              if (null === (sJ = null === (eJ = Ee().gapi) || void 0 === eJ ? void 0 : eJ.iframes) || void 0 === sJ ? void 0 : sJ.Iframe) ZJ(gapi.iframes.getContext());
               else {
-                if (!(null === (Kt = Sd().gapi) || void 0 === Kt ? void 0 : Kt.load)) {
-                  const jt = Oj("iframefcb");
-                  return Sd()[jt] = () => {
-                    gapi.load ? Wt() : bt(lt(tt, "network-request-failed"))
-                  }, vj(`https://apis.google.com/js/api.js?onload=${jt}`).catch((tt => bt(tt)))
+                if (!(null === (nJ = Ee().gapi) || void 0 === nJ ? void 0 : nJ.load)) {
+                  const ZJ = HZ("iframefcb");
+                  return Ee()[ZJ] = () => {
+                    gapi.load ? WJ() : cJ(wJ(JJ, "network-request-failed"))
+                  }, EZ(`https://apis.google.com/js/api.js?onload=${ZJ}`).catch((JJ => cJ(JJ)))
                 }
-                Wt()
+                WJ()
               }
-            })).catch((tt => {
-              throw hq = null, tt
+            })).catch((JJ => {
+              throw us = null, JJ
             }))
-          }(tt), hq
+          }(JJ), us
         }
-        const Pq = new st(5e3, 15e3),
-          uq = {
+        const Ks = new VJ(5e3, 15e3),
+          ls = {
             style: {
               position: "absolute",
               top: "-100px",
@@ -3925,102 +3925,102 @@ export const modules = {
             "aria-hidden": "true",
             tabindex: "-1"
           },
-          gq = new Map([
+          Ns = new Map([
             ["identitytoolkit.googleapis.com", "p"],
             ["staging-identitytoolkit.sandbox.googleapis.com", "s"],
             ["test-identitytoolkit.sandbox.googleapis.com", "t"]
           ]);
 
-        function Xq(tt) {
-          const jt = tt.config;
-          vt(jt.authDomain, tt, "auth-domain-config-required");
-          const bt = jt.emulator ? mt(jt, "emulator/auth/iframe") : `https://${tt.config.authDomain}/__/auth/iframe`,
-            Kt = {
-              apiKey: jt.apiKey,
-              appName: tt.name,
-              v: qt.h
+        function ys(JJ) {
+          const ZJ = JJ.config;
+          EJ(ZJ.authDomain, JJ, "auth-domain-config-required");
+          const cJ = ZJ.emulator ? GJ(ZJ, "emulator/auth/iframe") : `https://${JJ.config.authDomain}/__/auth/iframe`,
+            nJ = {
+              apiKey: ZJ.apiKey,
+              appName: JJ.name,
+              v: sJ.h
             },
-            Wt = gq.get(tt.config.apiHost);
-          Wt && (Kt.eid = Wt);
-          const Dt = tt._getFrameworks();
-          return Dt.length && (Kt.fw = Dt.join(",")), `${bt}?${(0,dt.gb)(Kt).slice(1)}`
+            WJ = Ns.get(JJ.config.apiHost);
+          WJ && (nJ.eid = WJ);
+          const PJ = JJ._getFrameworks();
+          return PJ.length && (nJ.fw = PJ.join(",")), `${cJ}?${(0,eJ.jb)(nJ).slice(1)}`
         }
-        const Eq = {
+        const Ds = {
           location: "yes",
           resizable: "yes",
           statusbar: "yes",
           toolbar: "no"
         };
-        class Fq {
-          constructor(tt) {
-            this.window = tt, this.associatedEvent = null
+        class Bs {
+          constructor(JJ) {
+            this.window = JJ, this.associatedEvent = null
           }
           close() {
             if (this.window) try {
               this.window.close()
-            } catch (tt) {}
+            } catch (JJ) {}
           }
         }
 
-        function yq(tt, jt, bt) {
-          let qt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 500,
-            Kt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 600;
-          const Wt = Math.max((window.screen.availHeight - Kt) / 2, 0).toString(),
-            Dt = Math.max((window.screen.availWidth - qt) / 2, 0).toString();
-          let Qt = "";
-          const Ct = Object.assign(Object.assign({}, Eq), {
-              width: qt.toString(),
-              height: Kt.toString(),
-              top: Wt,
-              left: Dt
+        function rs(JJ, ZJ, cJ) {
+          let sJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 500,
+            nJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 600;
+          const WJ = Math.max((window.screen.availHeight - nJ) / 2, 0).toString(),
+            PJ = Math.max((window.screen.availWidth - sJ) / 2, 0).toString();
+          let xJ = "";
+          const FJ = Object.assign(Object.assign({}, Ds), {
+              width: sJ.toString(),
+              height: nJ.toString(),
+              top: WJ,
+              left: PJ
             }),
-            Jt = (0, dt.O)().toLowerCase();
-          bt && (Qt = Ij(Jt) ? "_blank" : bt), Vj(Jt) && (jt = jt || "http://localhost", Ct.scrollbars = "yes");
-          const Vt = Object.entries(Ct).reduce(((tt, jt) => {
-            let [bt, dt] = jt;
-            return `${tt}${bt}=${dt},`
+            iJ = (0, eJ.M)().toLowerCase();
+          cJ && (xJ = RZ(iJ) ? "_blank" : cJ), hZ(iJ) && (ZJ = ZJ || "http://localhost", FJ.scrollbars = "yes");
+          const hJ = Object.entries(FJ).reduce(((JJ, ZJ) => {
+            let [cJ, eJ] = ZJ;
+            return `${JJ}${cJ}=${eJ},`
           }), "");
           if (function() {
-              var tt;
-              return ij(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, dt.O)()) && !!(null === (tt = window.navigator) || void 0 === tt ? void 0 : tt.standalone)
-            }(Jt) && "_self" !== Qt) return function(tt, jt) {
-            const bt = document.createElement("a");
-            bt.href = tt, bt.target = jt;
-            const dt = document.createEvent("MouseEvent");
-            dt.initMouseEvent("click", !0, !0, window, 1, 0, 0, 0, 0, !1, !1, !1, !1, 1, null), bt.dispatchEvent(dt)
-          }(jt || "", Qt), new Fq(null);
-          const pt = window.open(jt || "", Qt, Vt);
-          vt(pt, tt, "popup-blocked");
+              var JJ;
+              return qZ(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, eJ.M)()) && !!(null === (JJ = window.navigator) || void 0 === JJ ? void 0 : JJ.standalone)
+            }(iJ) && "_self" !== xJ) return function(JJ, ZJ) {
+            const cJ = document.createElement("a");
+            cJ.href = JJ, cJ.target = ZJ;
+            const eJ = document.createEvent("MouseEvent");
+            eJ.initMouseEvent("click", !0, !0, window, 1, 0, 0, 0, 0, !1, !1, !1, !1, 1, null), cJ.dispatchEvent(eJ)
+          }(ZJ || "", xJ), new Bs(null);
+          const SJ = window.open(ZJ || "", xJ, hJ);
+          EJ(SJ, JJ, "popup-blocked");
           try {
-            pt.focus()
-          } catch (It) {}
-          return new Fq(pt)
+            SJ.focus()
+          } catch (RJ) {}
+          return new Bs(SJ)
         }
-        const Lq = "__/auth/handler",
-          kq = "emulator/auth/handler",
-          fq = encodeURIComponent("fac");
-        async function wq(tt, jt, bt, Kt, Wt, Dt) {
-            vt(tt.config.authDomain, tt, "auth-domain-config-required"), vt(tt.config.apiKey, tt, "invalid-api-key");
-            const Qt = {
-              apiKey: tt.config.apiKey,
-              appName: tt.name,
-              authType: bt,
-              redirectUrl: Kt,
-              v: qt.h,
-              eventId: Wt
+        const ms = "__/auth/handler",
+          fs = "emulator/auth/handler",
+          Xs = encodeURIComponent("fac");
+        async function Us(JJ, ZJ, cJ, nJ, WJ, PJ) {
+            EJ(JJ.config.authDomain, JJ, "auth-domain-config-required"), EJ(JJ.config.apiKey, JJ, "invalid-api-key");
+            const xJ = {
+              apiKey: JJ.config.apiKey,
+              appName: JJ.name,
+              authType: cJ,
+              redirectUrl: nJ,
+              v: sJ.h,
+              eventId: WJ
             };
-            if (jt instanceof jb) {
-              jt.setDefaultLanguage(tt.languageCode), Qt.providerId = jt.providerId || "", (0, dt.S)(jt.getCustomParameters()) || (Qt.customParameters = JSON.stringify(jt.getCustomParameters()));
-              for (const [tt, jt] of Object.entries(Dt || {})) Qt[tt] = jt
+            if (ZJ instanceof Jc) {
+              ZJ.setDefaultLanguage(JJ.languageCode), xJ.providerId = ZJ.providerId || "", (0, eJ.U)(ZJ.getCustomParameters()) || (xJ.customParameters = JSON.stringify(ZJ.getCustomParameters()));
+              for (const [JJ, ZJ] of Object.entries(PJ || {})) xJ[JJ] = ZJ
             }
-            if (jt instanceof bb) {
-              const tt = jt.getScopes().filter((tt => "" !== tt));
-              tt.length > 0 && (Qt.scopes = tt.join(","))
+            if (ZJ instanceof Zc) {
+              const JJ = ZJ.getScopes().filter((JJ => "" !== JJ));
+              JJ.length > 0 && (xJ.scopes = JJ.join(","))
             }
-            tt.tenantId && (Qt.tid = tt.tenantId);
-            const Ct = Qt;
-            for (const dt of Object.keys(Ct)) void 0 === Ct[dt] && delete Ct[dt];
-            const Jt = await tt._getAppCheckToken(),
-              Vt = Jt ? `#${fq}=${encodeURIComponent(Jt)}` : "";
-            return `${function(tt){let{config:jt}=tt;if(!jt.emulator)return`
-            https: //${jt.authDomain}/${Lq}`;return mt(jt,kq)}(tt)}?${(0,dt.gb)(Ct).slice(1)}${Vt}`}const Aq="webStorageSupport";const tK=class{constructor(){this.eventManagers={},this.iframes={},this.originValidationPromises={},this._redirectPersistence=Yd,this._completeRedirectFn=Oq,this._overrideRedirectResult=Rq}async _openPopup(tt,jt,bt,dt){var qt;St(null===(qt=this.eventManagers[tt._key()])||void 0===qt?void 0:qt.manager,"_initialize() not called before _openPopup()");return yq(tt,await wq(tt,jt,bt,Mt(),dt),vd())}async _openRedirect(tt,jt,bt,dt){await this._originValidation(tt);return function(tt){Sd().location.href=tt}(await wq(tt,jt,bt,Mt(),dt)),new Promise((()=>{}))}_initialize(tt){const jt=tt._key();if(this.eventManagers[jt]){const{manager:tt,promise:bt}=this.eventManagers[jt];return tt?Promise.resolve(tt):(St(bt,"If manager is not set, promise should be"),bt)}const bt=this.initAndGetManager(tt);return this.eventManagers[jt]={promise:bt},bt.catch((()=>{delete this.eventManagers[jt]})),bt}async initAndGetManager(tt){const jt=await async function(tt){const jt=await Zq(tt),bt=Sd().gapi;return vt(bt,tt,"internal-error"),jt.open({where:document.body,url:Xq(tt),messageHandlersFilter:bt.iframes.CROSS_ORIGIN_IFRAMES_FILTER,attributes:uq,dontclear:!0},(jt=>new Promise((async(bt,dt)=>{await jt.restyle({setHideOnLeave:!1});const qt=lt(tt,"network-request-failed"),Kt=Sd().setTimeout((()=>{dt(qt)}),Pq.get());function Wt(){Sd().clearTimeout(Kt),bt(jt)}jt.ping(Wt).then(Wt,(()=>{dt(qt)}))}))))}(tt),bt=new Mq(tt);return jt.register("authEvent",(jt=>{vt(null===jt||void 0===jt?void 0:jt.authEvent,tt,"invalid-auth-event");return{status:bt.onEvent(jt.authEvent)?"ACK":"ERROR"}}),gapi.iframes.CROSS_ORIGIN_IFRAMES_FILTER),this.eventManagers[tt._key()]={manager:bt},this.iframes[tt._key()]=jt,bt}_isIframeWebStorageSupported(tt,jt){this.iframes[tt._key()].send(Aq,{type:Aq},(bt=>{var dt;const qt=null===(dt=null===bt||void 0===bt?void 0:bt[0])||void 0===dt?void 0:dt[Aq];void 0!==qt&&jt(!!qt),zt(tt,"internal-error")}),gapi.iframes.CROSS_ORIGIN_IFRAMES_FILTER)}_originValidation(tt){const jt=tt._key();return this.originValidationPromises[jt]||(this.originValidationPromises[jt]=eq(tt)),this.originValidationPromises[jt]}get _shouldInitProactively(){return Rj()||pj()||ij()}};class jK{constructor(tt){this.factorId=tt}_process(tt,jt,bt){switch(jt.type){case"enroll":return this._finalizeEnroll(tt,jt.credential,bt);case"signin":return this._finalizeSignIn(tt,jt.credential);default:return Ot("unexpected MultiFactorSessionType")}}}class bK extends jK{constructor(tt){super("phone"),this.credential=tt}static _fromCredential(tt){return new bK(tt)}_finalizeEnroll(tt,jt,bt){return function(tt,jt){return ht(tt,"POST","/v2/accounts/mfaEnrollment:finalize",xt(tt,jt))}(tt,{idToken:jt,displayName:bt,phoneVerificationInfo:this.credential._makeVerificationRequest()})}_finalizeSignIn(tt,jt){return function(tt,jt){return ht(tt,"POST","/v2/accounts/mfaSignIn:finalize",xt(tt,jt))}(tt,{mfaPendingCredential:jt,phoneVerificationInfo:this.credential._makeVerificationRequest()})}}class dK{constructor(){}static assertion(tt){return bK._fromCredential(tt)}}dK.FACTOR_ID="phone";class qK{static assertionForEnrollment(tt,jt){return KK._fromSecret(tt,jt)}static assertionForSignIn(tt,jt){return KK._fromEnrollmentId(tt,jt)}static async generateSecret(tt){const jt=tt;vt("undefined"!==typeof jt.auth,"internal-error");const bt=await(dt=jt.auth,qt={idToken:jt.credential,totpEnrollmentInfo:{}},ht(dt,"POST","/v2/accounts/mfaEnrollment:start",xt(dt,qt)));var dt,qt;return WK._fromStartTotpMfaEnrollmentResponse(bt,jt.auth)}}qK.FACTOR_ID="totp";class KK extends jK{constructor(tt,jt,bt){super("totp"),this.otp=tt,this.enrollmentId=jt,this.secret=bt}static _fromSecret(tt,jt){return new KK(jt,void 0,tt)}static _fromEnrollmentId(tt,jt){return new KK(jt,tt)}async _finalizeEnroll(tt,jt,bt){return vt("undefined"!==typeof this.secret,tt,"argument-error"),function(tt,jt){return ht(tt,"POST","/v2/accounts/mfaEnrollment:finalize",xt(tt,jt))}(tt,{idToken:jt,displayName:bt,totpVerificationInfo:this.secret._makeTotpVerificationInfo(this.otp)})}async _finalizeSignIn(tt,jt){vt(void 0!==this.enrollmentId&&void 0!==this.otp,tt,"argument-error");const bt={verificationCode:this.otp};return function(tt,jt){return ht(tt,"POST","/v2/accounts/mfaSignIn:finalize",xt(tt,jt))}(tt,{mfaPendingCredential:jt,mfaEnrollmentId:this.enrollmentId,totpVerificationInfo:bt})}}class WK{constructor(tt,jt,bt,dt,qt,Kt,Wt){this.sessionInfo=Kt,this.auth=Wt,this.secretKey=tt,this.hashingAlgorithm=jt,this.codeLength=bt,this.codeIntervalSeconds=dt,this.enrollmentCompletionDeadline=qt}static _fromStartTotpMfaEnrollmentResponse(tt,jt){return new WK(tt.totpSessionInfo.sharedSecretKey,tt.totpSessionInfo.hashingAlgorithm,tt.totpSessionInfo.verificationCodeLength,tt.totpSessionInfo.periodSec,new Date(tt.totpSessionInfo.finalizeEnrollmentTime).toUTCString(),tt.totpSessionInfo.sessionInfo,jt)}_makeTotpVerificationInfo(tt){return{sessionInfo:this.sessionInfo,verificationCode:tt}}generateQrCodeUrl(tt,jt){var bt;let dt=!1;return(DK(tt)||DK(jt))&&(dt=!0),dt&&(DK(tt)&&(tt=(null===(bt=this.auth.currentUser)||void 0===bt?void 0:bt.email)||"unknownuser"),DK(jt)&&(jt=this.auth.name)),`otpauth://totp/${jt}:${tt}?secret=${this.secretKey}&issuer=${jt}&algorithm=${this.hashingAlgorithm}&digits=${this.codeLength}`}}function DK(tt){return"undefined"===typeof tt||0===(null===tt||void 0===tt?void 0:tt.length)}var aK="@firebase/auth",QK="0.23.2";class CK{constructor(tt){this.auth=tt,this.internalListeners=new Map}getUid(){var tt;return this.assertAuthConfigured(),(null===(tt=this.auth.currentUser)||void 0===tt?void 0:tt.uid)||null}async getToken(tt){if(this.assertAuthConfigured(),await this.auth._initializationPromise,!this.auth.currentUser)return null;return{accessToken:await this.auth.currentUser.getIdToken(tt)}}addAuthTokenListener(tt){if(this.assertAuthConfigured(),this.internalListeners.has(tt))return;const jt=this.auth.onIdTokenChanged((jt=>{tt((null===jt||void 0===jt?void 0:jt.stsTokenManager.accessToken)||null)}));this.internalListeners.set(tt,jt),this.updateProactiveRefresh()}removeAuthTokenListener(tt){this.assertAuthConfigured();const jt=this.internalListeners.get(tt);jt&&(this.internalListeners.delete(tt),jt(),this.updateProactiveRefresh())}assertAuthConfigured(){vt(this.auth._initializationPromise,"dependent-sdk-initialized-before-auth")}updateProactiveRefresh(){this.internalListeners.size>0?this.auth._startProactiveRefresh():this.auth._stopProactiveRefresh()}}const JK=(0,dt.K)("authIdTokenMaxAge")||300;let VK=null;const pK=tt=>async jt=>{const bt=jt&&await jt.getIdTokenResult(),dt=bt&&((new Date).getTime()-Date.parse(bt.issuedAtTime))/1e3;if(dt&&dt>JK)return;const qt=null===bt||void 0===bt?void 0:bt.token;VK!==qt&&(VK=qt,await fetch(tt,{method:qt?"POST":"DELETE",headers:qt?{Authorization:`Bearer ${qt}`}:{}}))};function IK(){let tt=arguments.length>0&&void 0!==arguments[0]?arguments[0]:(0,qt.H)();const jt=(0,qt.w)(tt,"auth");if(jt.isInitialized())return jt.getImmediate();const bt=ej(tt,{popupRedirectResolver:tK,persistence:[Zd,ld,Yd]}),Kt=(0,dt.K)("authTokenSyncURL");if(Kt){const tt=pK(Kt);Kd(bt,tt,(()=>tt(bt.currentUser))),qd(bt,(jt=>tt(jt)))}const Wt=(0,dt.G)("auth");return Wt&&Uj(bt,`http://${Wt}`),bt}var TK;TK="Browser",(0,qt.y)(new Dt.f("auth",((tt,jt)=>{let{options:bt}=jt;const dt=tt.getProvider("app").getImmediate(),qt=tt.getProvider("heartbeat"),Kt=tt.getProvider("app-check-internal"),{apiKey:Wt,authDomain:Dt}=dt.options;vt(Wt&&!Wt.includes(":"),"invalid-api-key",{appName:dt.name});const Qt={apiKey:Wt,authDomain:Dt,clientPlatform:TK,apiHost:"identitytoolkit.googleapis.com",tokenApiHost:"securetoken.googleapis.com",apiScheme:"https",sdkClientVersion:zj(TK)},Ct=new cj(dt,qt,Kt,Qt);return function(tt,jt){const bt=(null===jt||void 0===jt?void 0:jt.persistence)||[],dt=(Array.isArray(bt)?bt:[bt]).map(Wj);(null===jt||void 0===jt?void 0:jt.errorMap)&&tt._updateErrorMap(jt.errorMap),tt._initializeWithPersistence(dt,null===jt||void 0===jt?void 0:jt.popupRedirectResolver)}(Ct,bt),Ct}),"PUBLIC").setInstantiationMode("EXPLICIT").setInstanceCreatedCallback(((tt,jt,bt)=>{tt.getProvider("auth-internal").initialize()}))),(0,qt.y)(new Dt.f("auth-internal",(tt=>(tt=>new CK(tt))(sj(tt.getProvider("auth").getImmediate()))),"PRIVATE").setInstantiationMode("EXPLICIT")),(0,qt.Q)(aK,QK,function(tt){switch(tt){case"Node":return"node";case"ReactNative":return"rn";case"Worker":return"webworker";case"Cordova":return"cordova";default:return}}(TK)),(0,qt.Q)(aK,QK,"esm2017")}};Object.freeze(modules);for(const tt in modules)Object.freeze(modules[tt]);
+            JJ.tenantId && (xJ.tid = JJ.tenantId);
+            const FJ = xJ;
+            for (const eJ of Object.keys(FJ)) void 0 === FJ[eJ] && delete FJ[eJ];
+            const iJ = await JJ._getAppCheckToken(),
+              hJ = iJ ? `#${Xs}=${encodeURIComponent(iJ)}` : "";
+            return `${function(JJ){let{config:ZJ}=JJ;if(!ZJ.emulator)return`
+            https: //${ZJ.authDomain}/${ms}`;return GJ(ZJ,fs)}(JJ)}?${(0,eJ.jb)(FJ).slice(1)}${hJ}`}const Ts="webStorageSupport";const os=class{constructor(){this.eventManagers={},this.iframes={},this.originValidationPromises={},this._redirectPersistence=we,this._completeRedirectFn=Hs,this._overrideRedirectResult=qs}async _openPopup(JJ,ZJ,cJ,eJ){var sJ;aJ(null===(sJ=this.eventManagers[JJ._key()])||void 0===sJ?void 0:sJ.manager,"_initialize() not called before _openPopup()");return rs(JJ,await Us(JJ,ZJ,cJ,vJ(),eJ),Ae())}async _openRedirect(JJ,ZJ,cJ,eJ){await this._originValidation(JJ);return function(JJ){Ee().location.href=JJ}(await Us(JJ,ZJ,cJ,vJ(),eJ)),new Promise((()=>{}))}_initialize(JJ){const ZJ=JJ._key();if(this.eventManagers[ZJ]){const{manager:JJ,promise:cJ}=this.eventManagers[ZJ];return JJ?Promise.resolve(JJ):(aJ(cJ,"If manager is not set, promise should be"),cJ)}const cJ=this.initAndGetManager(JJ);return this.eventManagers[ZJ]={promise:cJ},cJ.catch((()=>{delete this.eventManagers[ZJ]})),cJ}async initAndGetManager(JJ){const ZJ=await async function(JJ){const ZJ=await Os(JJ),cJ=Ee().gapi;return EJ(cJ,JJ,"internal-error"),ZJ.open({where:document.body,url:ys(JJ),messageHandlersFilter:cJ.iframes.CROSS_ORIGIN_IFRAMES_FILTER,attributes:ls,dontclear:!0},(ZJ=>new Promise((async(cJ,eJ)=>{await ZJ.restyle({setHideOnLeave:!1});const sJ=wJ(JJ,"network-request-failed"),nJ=Ee().setTimeout((()=>{eJ(sJ)}),Ks.get());function WJ(){Ee().clearTimeout(nJ),cJ(ZJ)}ZJ.ping(WJ).then(WJ,(()=>{eJ(sJ)}))}))))}(JJ),cJ=new vs(JJ);return ZJ.register("authEvent",(ZJ=>{EJ(null===ZJ||void 0===ZJ?void 0:ZJ.authEvent,JJ,"invalid-auth-event");return{status:cJ.onEvent(ZJ.authEvent)?"ACK":"ERROR"}}),gapi.iframes.CROSS_ORIGIN_IFRAMES_FILTER),this.eventManagers[JJ._key()]={manager:cJ},this.iframes[JJ._key()]=ZJ,cJ}_isIframeWebStorageSupported(JJ,ZJ){this.iframes[JJ._key()].send(Ts,{type:Ts},(cJ=>{var eJ;const sJ=null===(eJ=null===cJ||void 0===cJ?void 0:cJ[0])||void 0===eJ?void 0:eJ[Ts];void 0!==sJ&&ZJ(!!sJ),IJ(JJ,"internal-error")}),gapi.iframes.CROSS_ORIGIN_IFRAMES_FILTER)}_originValidation(JJ){const ZJ=JJ._key();return this.originValidationPromises[ZJ]||(this.originValidationPromises[ZJ]=ks(JJ)),this.originValidationPromises[ZJ]}get _shouldInitProactively(){return jZ()||SZ()||qZ()}};class Jn{constructor(JJ){this.factorId=JJ}_process(JJ,ZJ,cJ){switch(ZJ.type){case"enroll":return this._finalizeEnroll(JJ,ZJ.credential,cJ);case"signin":return this._finalizeSignIn(JJ,ZJ.credential);default:return HJ("unexpected MultiFactorSessionType")}}}class Zn extends Jn{constructor(JJ){super("phone"),this.credential=JJ}static _fromCredential(JJ){return new Zn(JJ)}_finalizeEnroll(JJ,ZJ,cJ){return function(JJ,ZJ){return uJ(JJ,"POST","/v2/accounts/mfaEnrollment:finalize",YJ(JJ,ZJ))}(JJ,{idToken:ZJ,displayName:cJ,phoneVerificationInfo:this.credential._makeVerificationRequest()})}_finalizeSignIn(JJ,ZJ){return function(JJ,ZJ){return uJ(JJ,"POST","/v2/accounts/mfaSignIn:finalize",YJ(JJ,ZJ))}(JJ,{mfaPendingCredential:ZJ,phoneVerificationInfo:this.credential._makeVerificationRequest()})}}class cn{constructor(){}static assertion(JJ){return Zn._fromCredential(JJ)}}cn.FACTOR_ID="phone";class en{static assertionForEnrollment(JJ,ZJ){return sn._fromSecret(JJ,ZJ)}static assertionForSignIn(JJ,ZJ){return sn._fromEnrollmentId(JJ,ZJ)}static async generateSecret(JJ){const ZJ=JJ;EJ("undefined"!==typeof ZJ.auth,"internal-error");const cJ=await(eJ=ZJ.auth,sJ={idToken:ZJ.credential,totpEnrollmentInfo:{}},uJ(eJ,"POST","/v2/accounts/mfaEnrollment:start",YJ(eJ,sJ)));var eJ,sJ;return nn._fromStartTotpMfaEnrollmentResponse(cJ,ZJ.auth)}}en.FACTOR_ID="totp";class sn extends Jn{constructor(JJ,ZJ,cJ){super("totp"),this.otp=JJ,this.enrollmentId=ZJ,this.secret=cJ}static _fromSecret(JJ,ZJ){return new sn(ZJ,void 0,JJ)}static _fromEnrollmentId(JJ,ZJ){return new sn(ZJ,JJ)}async _finalizeEnroll(JJ,ZJ,cJ){return EJ("undefined"!==typeof this.secret,JJ,"argument-error"),function(JJ,ZJ){return uJ(JJ,"POST","/v2/accounts/mfaEnrollment:finalize",YJ(JJ,ZJ))}(JJ,{idToken:ZJ,displayName:cJ,totpVerificationInfo:this.secret._makeTotpVerificationInfo(this.otp)})}async _finalizeSignIn(JJ,ZJ){EJ(void 0!==this.enrollmentId&&void 0!==this.otp,JJ,"argument-error");const cJ={verificationCode:this.otp};return function(JJ,ZJ){return uJ(JJ,"POST","/v2/accounts/mfaSignIn:finalize",YJ(JJ,ZJ))}(JJ,{mfaPendingCredential:ZJ,mfaEnrollmentId:this.enrollmentId,totpVerificationInfo:cJ})}}class nn{constructor(JJ,ZJ,cJ,eJ,sJ,nJ,WJ){this.sessionInfo=nJ,this.auth=WJ,this.secretKey=JJ,this.hashingAlgorithm=ZJ,this.codeLength=cJ,this.codeIntervalSeconds=eJ,this.enrollmentCompletionDeadline=sJ}static _fromStartTotpMfaEnrollmentResponse(JJ,ZJ){return new nn(JJ.totpSessionInfo.sharedSecretKey,JJ.totpSessionInfo.hashingAlgorithm,JJ.totpSessionInfo.verificationCodeLength,JJ.totpSessionInfo.periodSec,new Date(JJ.totpSessionInfo.finalizeEnrollmentTime).toUTCString(),JJ.totpSessionInfo.sessionInfo,ZJ)}_makeTotpVerificationInfo(JJ){return{sessionInfo:this.sessionInfo,verificationCode:JJ}}generateQrCodeUrl(JJ,ZJ){var cJ;let eJ=!1;return(Wn(JJ)||Wn(ZJ))&&(eJ=!0),eJ&&(Wn(JJ)&&(JJ=(null===(cJ=this.auth.currentUser)||void 0===cJ?void 0:cJ.email)||"unknownuser"),Wn(ZJ)&&(ZJ=this.auth.name)),`otpauth://totp/${ZJ}:${JJ}?secret=${this.secretKey}&issuer=${ZJ}&algorithm=${this.hashingAlgorithm}&digits=${this.codeLength}`}}function Wn(JJ){return"undefined"===typeof JJ||0===(null===JJ||void 0===JJ?void 0:JJ.length)}var Pn="@firebase/auth",xn="0.23.2";class Fn{constructor(JJ){this.auth=JJ,this.internalListeners=new Map}getUid(){var JJ;return this.assertAuthConfigured(),(null===(JJ=this.auth.currentUser)||void 0===JJ?void 0:JJ.uid)||null}async getToken(JJ){if(this.assertAuthConfigured(),await this.auth._initializationPromise,!this.auth.currentUser)return null;return{accessToken:await this.auth.currentUser.getIdToken(JJ)}}addAuthTokenListener(JJ){if(this.assertAuthConfigured(),this.internalListeners.has(JJ))return;const ZJ=this.auth.onIdTokenChanged((ZJ=>{JJ((null===ZJ||void 0===ZJ?void 0:ZJ.stsTokenManager.accessToken)||null)}));this.internalListeners.set(JJ,ZJ),this.updateProactiveRefresh()}removeAuthTokenListener(JJ){this.assertAuthConfigured();const ZJ=this.internalListeners.get(JJ);ZJ&&(this.internalListeners.delete(JJ),ZJ(),this.updateProactiveRefresh())}assertAuthConfigured(){EJ(this.auth._initializationPromise,"dependent-sdk-initialized-before-auth")}updateProactiveRefresh(){this.internalListeners.size>0?this.auth._startProactiveRefresh():this.auth._stopProactiveRefresh()}}const hn=(0,eJ.J)("authIdTokenMaxAge")||300;let Sn=null;const Rn=JJ=>async ZJ=>{const cJ=ZJ&&await ZJ.getIdTokenResult(),eJ=cJ&&((new Date).getTime()-Date.parse(cJ.issuedAtTime))/1e3;if(eJ&&eJ>hn)return;const sJ=null===cJ||void 0===cJ?void 0:cJ.token;Sn!==sJ&&(Sn=sJ,await fetch(JJ,{method:sJ?"POST":"DELETE",headers:sJ?{Authorization:`Bearer ${sJ}`}:{}}))};function Cn(){let JJ=arguments.length>0&&void 0!==arguments[0]?arguments[0]:(0,sJ.I)();const ZJ=(0,sJ.z)(JJ,"auth");if(ZJ.isInitialized())return ZJ.getImmediate();const cJ=kZ(JJ,{popupRedirectResolver:os,persistence:[Ye,je,we]}),nJ=(0,eJ.J)("authTokenSyncURL");if(nJ){const JJ=Rn(nJ);se(cJ,JJ,(()=>JJ(cJ.currentUser))),ee(cJ,(ZJ=>JJ(ZJ)))}const WJ=(0,eJ.G)("auth");return WJ&&dZ(cJ,`http://${WJ}`),cJ}var tn;tn="Browser",(0,sJ.B)(new PJ.g("auth",((JJ,ZJ)=>{let{options:cJ}=ZJ;const eJ=JJ.getProvider("app").getImmediate(),sJ=JJ.getProvider("heartbeat"),nJ=JJ.getProvider("app-check-internal"),{apiKey:WJ,authDomain:PJ}=eJ.options;EJ(WJ&&!WJ.includes(":"),"invalid-api-key",{appName:eJ.name});const xJ={apiKey:WJ,authDomain:PJ,clientPlatform:tn,apiHost:"identitytoolkit.googleapis.com",tokenApiHost:"securetoken.googleapis.com",apiScheme:"https",sdkClientVersion:IZ(tn)},FJ=new QZ(eJ,sJ,nJ,xJ);return function(JJ,ZJ){const cJ=(null===ZJ||void 0===ZJ?void 0:ZJ.persistence)||[],eJ=(Array.isArray(cJ)?cJ:[cJ]).map(nZ);(null===ZJ||void 0===ZJ?void 0:ZJ.errorMap)&&JJ._updateErrorMap(ZJ.errorMap),JJ._initializeWithPersistence(eJ,null===ZJ||void 0===ZJ?void 0:ZJ.popupRedirectResolver)}(FJ,cJ),FJ}),"PUBLIC").setInstantiationMode("EXPLICIT").setInstanceCreatedCallback(((JJ,ZJ,cJ)=>{JJ.getProvider("auth-internal").initialize()}))),(0,sJ.B)(new PJ.g("auth-internal",(JJ=>(JJ=>new Fn(JJ))(VZ(JJ.getProvider("auth").getImmediate()))),"PRIVATE").setInstantiationMode("EXPLICIT")),(0,sJ.R)(Pn,xn,function(JJ){switch(JJ){case"Node":return"node";case"ReactNative":return"rn";case"Worker":return"webworker";case"Cordova":return"cordova";default:return}}(tn)),(0,sJ.R)(Pn,xn,"esm2017")}};Object.freeze(modules);for(const JJ in modules)Object.freeze(modules[JJ]);

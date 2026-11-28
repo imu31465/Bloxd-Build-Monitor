@@ -1,13 +1,13 @@
 export const id = 171;
 export const ids = [171];
 export const modules = {
-  7694: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      CoolMathGamesSdkAdaptor: () => Kt
+  7807: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      CoolMathGamesSdkAdaptor: () => nJ
     });
-    var dt = bt(1399),
-      qt = bt(1195);
-    class Kt extends dt.b {
+    var eJ = cJ(1382),
+      sJ = cJ(1191);
+    class nJ extends eJ.e {
       constructor() {
         super(), this.name = "coolmathgames", this.adBreakStartCallback = () => {
           console.error("adBreakStartCallback not set")
@@ -17,22 +17,22 @@ export const modules = {
       }
       doAdBreakStart() {
         this.adBreakStartCallback();
-        const tt = document.getElementsByClassName("ads-popup");
-        for (const jt of tt) jt instanceof HTMLElement && (jt.style.position = "fixed")
+        const JJ = document.getElementsByClassName("ads-popup");
+        for (const ZJ of JJ) ZJ instanceof HTMLElement && (ZJ.style.position = "fixed")
       }
       doAdBreakComplete() {
         this.adBreakCompleteCallback()
       }
       static async setup() {
-        return await (0, qt.c)("https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"), await (0, qt.c)("https://www.coolmathgames.com/sites/default/files/cmg-ads.js"), new Kt
+        return await (0, sJ.c)("https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"), await (0, sJ.c)("https://www.coolmathgames.com/sites/default/files/cmg-ads.js"), new nJ
       }
-      playVideoAd(tt, jt) {
+      playVideoAd(JJ, ZJ) {
         this.adBreakStartCallback = () => {
           console.log("CoolMathGames adBreak Started"), window.adStartSoPause(null, {
             preventMovement: !0
           })
         }, this.adBreakCompleteCallback = () => {
-          console.log("CoolMathGames adBreak Complete"), window.adCompleteSoResume(), tt()
+          console.log("CoolMathGames adBreak Complete"), window.adCompleteSoResume(), JJ()
         }, window.hasOwnProperty("cmgAdBreak") && window.cmgAdBreak()
       }
       onGameplayStart() {
@@ -55,4 +55,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

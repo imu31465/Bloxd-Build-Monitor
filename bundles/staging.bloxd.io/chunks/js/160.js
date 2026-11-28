@@ -1,94 +1,94 @@
 export const id = 160;
 export const ids = [159, 160];
 export const modules = {
-  7620: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      forgetShaderPackActiveHint: () => Mt,
-      isOtherApiVersion: () => Nt,
-      isShaderPackActive: () => zt,
-      isShaderPackChangePending: () => Yt,
-      markShaderPackChangePending: () => Bt,
-      pageShaderPackValidationVersion: () => vt,
-      reconcileStoredShaderPackHint: () => St,
-      removeShaderPack: () => Rt,
-      replaceShaderPack: () => ot,
-      saveShaderPack: () => nt,
-      shaderPackNeedsCheck: () => Ot,
-      storedPackOutcome: () => lt,
-      storedShaderPackFiles: () => pt,
-      toStoredShaderPack: () => Vt
+  7726: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      forgetShaderPackActiveHint: () => vJ,
+      isOtherApiVersion: () => bJ,
+      isShaderPackActive: () => IJ,
+      isShaderPackChangePending: () => AJ,
+      markShaderPackChangePending: () => LJ,
+      pageShaderPackValidationVersion: () => EJ,
+      reconcileStoredShaderPackHint: () => aJ,
+      removeShaderPack: () => jJ,
+      replaceShaderPack: () => gJ,
+      saveShaderPack: () => tJ,
+      shaderPackNeedsCheck: () => HJ,
+      storedPackOutcome: () => wJ,
+      storedShaderPackFiles: () => SJ,
+      toStoredShaderPack: () => hJ
     });
-    var dt = bt(5970),
-      qt = bt(5966),
-      Kt = bt(27),
-      Wt = bt(4710),
-      Dt = bt(7629),
-      Qt = bt(7588);
-    const Ct = "shaderPackChangePending";
-    let Jt = null;
+    var eJ = cJ(6045),
+      sJ = cJ(6039),
+      nJ = cJ(31),
+      WJ = cJ(4775),
+      PJ = cJ(7729),
+      xJ = cJ(7701);
+    const FJ = "shaderPackChangePending";
+    let iJ = null;
 
-    function Vt(tt, jt, bt) {
+    function hJ(JJ, ZJ, cJ) {
       return {
-        manifest: tt.manifest,
-        files: (0, dt.w)(tt.files),
-        validation: jt,
-        ...bt && {
-          listing: bt
+        manifest: JJ.manifest,
+        files: (0, eJ.r)(JJ.files),
+        validation: ZJ,
+        ...cJ && {
+          listing: cJ
         }
       }
     }
 
-    function pt(tt) {
-      return Object.keys(tt.files).map((jt => ({
-        path: jt,
-        source: tt.files[jt]
+    function SJ(JJ) {
+      return Object.keys(JJ.files).map((ZJ => ({
+        path: ZJ,
+        source: JJ.files[ZJ]
       })))
     }
-    let It = Promise.resolve();
+    let RJ = Promise.resolve();
 
-    function Tt(tt) {
-      const jt = It.then(tt);
-      return It = jt.catch((() => {})), jt
-    }
-
-    function nt(tt, jt) {
-      return Tt((() => rt(tt, jt)))
+    function CJ(JJ) {
+      const ZJ = RJ.then(JJ);
+      return RJ = ZJ.catch((() => {})), ZJ
     }
 
-    function ot(tt, jt, bt) {
-      return Tt((async () => JSON.stringify(await (0, Dt.h)()) === JSON.stringify(tt) && (null === jt ? (await it(), !0) : rt(jt, bt))))
-    }
-    async function rt(tt, jt) {
-      const bt = await Kt.e.setItem(Dt.e, tt);
-      return bt && Ht(tt, jt), bt
-    }
-    async function it() {
-      await Kt.e.removeItem(Dt.e), Kt.f.removeItem(Wt.c)
+    function tJ(JJ, ZJ) {
+      return CJ((() => pJ(JJ, ZJ)))
     }
 
-    function Rt() {
-      return Tt(it)
+    function gJ(JJ, ZJ, cJ) {
+      return CJ((async () => JSON.stringify(await (0, PJ.f)()) === JSON.stringify(JJ) && (null === ZJ ? (await qJ(), !0) : pJ(ZJ, cJ))))
+    }
+    async function pJ(JJ, ZJ) {
+      const cJ = await nJ.h.setItem(PJ.b, JJ);
+      return cJ && zJ(JJ, ZJ), cJ
+    }
+    async function qJ() {
+      await nJ.h.removeItem(PJ.b), nJ.k.removeItem(WJ.e)
     }
 
-    function zt(tt, jt) {
-      return "active" === lt(tt, jt).kind
+    function jJ() {
+      return CJ(qJ)
     }
 
-    function lt(tt, jt) {
-      var bt;
-      return null === tt ? {
+    function IJ(JJ, ZJ) {
+      return "active" === wJ(JJ, ZJ).kind
+    }
+
+    function wJ(JJ, ZJ) {
+      var cJ;
+      return null === JJ ? {
         kind: "none",
         reason: "nothingStored"
-      } : Nt(tt) ? {
+      } : bJ(JJ) ? {
         kind: "none",
         reason: "otherApiVersion"
-      } : !1 !== (null === (bt = tt.validation) || void 0 === bt ? void 0 : bt.ok) || tt.validation.fromRecheck ? null === jt ? {
+      } : !1 !== (null === (cJ = JJ.validation) || void 0 === cJ ? void 0 : cJ.ok) || JJ.validation.fromRecheck ? null === ZJ ? {
         kind: "none",
         reason: "noCompiler"
-      } : Ot(tt, jt) ? {
+      } : HJ(JJ, ZJ) ? {
         kind: "blocked",
         messageKey: "shaderPack:failedUnchecked"
-      } : tt.validation.ok ? {
+      } : JJ.validation.ok ? {
         kind: "active"
       } : {
         kind: "blocked",
@@ -99,68 +99,68 @@ export const modules = {
       }
     }
 
-    function Bt() {
-      Kt.j.setItem(Ct, performance.timeOrigin)
+    function LJ() {
+      nJ.m.setItem(FJ, performance.timeOrigin)
     }
 
-    function Yt() {
-      return Kt.j.getItem(Ct) === performance.timeOrigin
+    function AJ() {
+      return nJ.m.getItem(FJ) === performance.timeOrigin
     }
 
-    function Nt(tt) {
-      return !(0, qt.i)(tt.manifest.apiVersion)
+    function bJ(JJ) {
+      return !(0, sJ.g)(JJ.manifest.apiVersion)
     }
 
-    function vt(tt) {
-      return Jt ??= tt.vG((0, Qt.shaderPackTextures)()), Jt
+    function EJ(JJ) {
+      return iJ ??= JJ.Lk((0, xJ.shaderPackTextures)()), iJ
     }
 
-    function Ot(tt, jt) {
-      var bt;
-      return (null === (bt = tt.validation) || void 0 === bt ? void 0 : bt.headerVersion) !== vt(jt)
+    function HJ(JJ, ZJ) {
+      var cJ;
+      return (null === (cJ = JJ.validation) || void 0 === cJ ? void 0 : cJ.headerVersion) !== EJ(ZJ)
     }
 
-    function St(tt) {
-      return Tt((async () => {
-        Ht(await (0, Dt.h)(!0), tt)
+    function aJ(JJ) {
+      return CJ((async () => {
+        zJ(await (0, PJ.f)(!0), JJ)
       }))
     }
 
-    function Mt() {
-      return Tt((async () => {
-        Kt.f.removeItem(Wt.c)
+    function vJ() {
+      return CJ((async () => {
+        nJ.k.removeItem(WJ.e)
       }))
     }
 
-    function Ht(tt, jt) {
-      zt(tt, jt) ? Kt.f.setItem(Wt.c, !0) : Kt.f.removeItem(Wt.c)
+    function zJ(JJ, ZJ) {
+      IJ(JJ, ZJ) ? nJ.k.setItem(WJ.e, !0) : nJ.k.removeItem(WJ.e)
     }
   },
-  7588: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      loadShaderPackTextures: () => Wt,
-      shaderPackTextures: () => Dt
+  7701: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      loadShaderPackTextures: () => WJ,
+      shaderPackTextures: () => PJ
     });
-    var dt = bt(5970);
-    let qt = null,
-      Kt = null;
+    var eJ = cJ(6045);
+    let sJ = null,
+      nJ = null;
 
-    function Wt() {
-      return Kt ??= Promise.all([bt.e(85), bt.e(126)]).then((() => bt(42323))).then((tt => {
+    function WJ() {
+      return nJ ??= Promise.all([cJ.e(85), cJ.e(126)]).then((() => cJ(42471))).then((JJ => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: jt,
-          textureNameToIndex: bt,
-          textureAnimationData: Kt
-        } = tt;
-        return qt ??= (0, dt.i)(bt, Kt, jt), qt
-      })), Kt
+          FORMER_BLOCK_IMAGE_NAMES: ZJ,
+          textureNameToIndex: cJ,
+          textureAnimationData: nJ
+        } = JJ;
+        return sJ ??= (0, eJ.k)(cJ, nJ, ZJ), sJ
+      })), nJ
     }
 
-    function Dt() {
-      if (null === qt) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return qt
+    function PJ() {
+      if (null === sJ) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return sJ
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

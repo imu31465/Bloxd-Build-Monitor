@@ -1,36 +1,36 @@
 export const id = 126;
 export const ids = [126];
 export const modules = {
-  42323: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      FORMER_BLOCK_IMAGE_NAMES: () => dt.d,
-      textureAnimationData: () => qt.q,
-      textureNameToIndex: () => qt.u
+  42471: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      FORMER_BLOCK_IMAGE_NAMES: () => eJ.e,
+      textureAnimationData: () => sJ.A,
+      textureNameToIndex: () => sJ.B
     });
-    var dt = bt(40233),
-      qt = bt(5751)
+    var eJ = cJ(40308),
+      sJ = cJ(5835)
   },
-  5847: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => qt,
-      g: () => Kt
+  5932: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => sJ,
+      h: () => nJ
     });
-    var dt = bt(5798);
-    const qt = "Air",
-      Kt = Object.freeze(new dt.f(qt, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var eJ = cJ(5875);
+    const sJ = "Air",
+      nJ = Object.freeze(new eJ.f(sJ, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  40233: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => dt,
-      g: () => qt
+  40308: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => eJ,
+      g: () => sJ
     });
-    const dt = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((tt => [tt, `${tt}_block`])));
+    const eJ = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((JJ => [JJ, `${JJ}_block`])));
 
-    function qt(tt) {
-      var jt;
-      return null !== (jt = dt.get(tt)) && void 0 !== jt ? jt : tt
+    function sJ(JJ) {
+      var ZJ;
+      return null !== (ZJ = eJ.get(JJ)) && void 0 !== ZJ ? ZJ : JJ
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

@@ -1,127 +1,127 @@
 export const id = 262;
 export const ids = [262, 268, 273];
 export const modules = {
-  42054: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => Wt,
-      i: () => Dt
+  42195: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => WJ,
+      g: () => PJ
     });
-    var dt = bt(40187),
-      qt = bt(41818),
-      Kt = bt(42030),
-      Wt = {};
-    class Dt {
-      constructor(tt) {
-        this.attachedToElement = !1, this.attached = {}, this.camera = tt, this.checkInputs = () => {}
+    var eJ = cJ(40256),
+      sJ = cJ(41968),
+      nJ = cJ(42159),
+      WJ = {};
+    class PJ {
+      constructor(JJ) {
+        this.attachedToElement = !1, this.attached = {}, this.camera = JJ, this.checkInputs = () => {}
       }
-      add(tt) {
-        const jt = tt.getSimpleName();
-        this.attached[jt] ? dt.d.Warn("camera input of type " + jt + " already exists on camera") : (this.attached[jt] = tt, tt.camera = this.camera, tt.checkInputs && (this.checkInputs = this._addCheckInputs(tt.checkInputs.bind(tt))), this.attachedToElement && tt.attachControl(this.noPreventDefault))
+      add(JJ) {
+        const ZJ = JJ.getSimpleName();
+        this.attached[ZJ] ? eJ.b.Warn("camera input of type " + ZJ + " already exists on camera") : (this.attached[ZJ] = JJ, JJ.camera = this.camera, JJ.checkInputs && (this.checkInputs = this._addCheckInputs(JJ.checkInputs.bind(JJ))), this.attachedToElement && JJ.attachControl(this.noPreventDefault))
       }
-      remove(tt) {
-        for (const jt in this.attached) {
-          const bt = this.attached[jt];
-          if (bt === tt) return bt.detachControl(), bt.camera = null, delete this.attached[jt], void this.rebuildInputCheck()
+      remove(JJ) {
+        for (const ZJ in this.attached) {
+          const cJ = this.attached[ZJ];
+          if (cJ === JJ) return cJ.detachControl(), cJ.camera = null, delete this.attached[ZJ], void this.rebuildInputCheck()
         }
       }
-      removeByType(tt) {
-        for (const jt in this.attached) {
-          const bt = this.attached[jt];
-          bt.getClassName() === tt && (bt.detachControl(), bt.camera = null, delete this.attached[jt], this.rebuildInputCheck())
+      removeByType(JJ) {
+        for (const ZJ in this.attached) {
+          const cJ = this.attached[ZJ];
+          cJ.getClassName() === JJ && (cJ.detachControl(), cJ.camera = null, delete this.attached[ZJ], this.rebuildInputCheck())
         }
       }
-      _addCheckInputs(tt) {
-        const jt = this.checkInputs;
+      _addCheckInputs(JJ) {
+        const ZJ = this.checkInputs;
         return () => {
-          jt(), tt()
+          ZJ(), JJ()
         }
       }
-      attachInput(tt) {
-        this.attachedToElement && tt.attachControl(this.noPreventDefault)
+      attachInput(JJ) {
+        this.attachedToElement && JJ.attachControl(this.noPreventDefault)
       }
       attachElement() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if (!this.attachedToElement) {
-          tt = !Kt.d.ForceAttachControlToAlwaysPreventDefault && tt, this.attachedToElement = !0, this.noPreventDefault = tt;
-          for (const jt in this.attached) this.attached[jt].attachControl(tt)
+          JJ = !nJ.b.ForceAttachControlToAlwaysPreventDefault && JJ, this.attachedToElement = !0, this.noPreventDefault = JJ;
+          for (const ZJ in this.attached) this.attached[ZJ].attachControl(JJ)
         }
       }
       detachElement() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        for (const jt in this.attached) this.attached[jt].detachControl(), tt && (this.attached[jt].camera = null);
+        let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        for (const ZJ in this.attached) this.attached[ZJ].detachControl(), JJ && (this.attached[ZJ].camera = null);
         this.attachedToElement = !1
       }
       rebuildInputCheck() {
         this.checkInputs = () => {};
-        for (const tt in this.attached) {
-          const jt = this.attached[tt];
-          jt.checkInputs && (this.checkInputs = this._addCheckInputs(jt.checkInputs.bind(jt)))
+        for (const JJ in this.attached) {
+          const ZJ = this.attached[JJ];
+          ZJ.checkInputs && (this.checkInputs = this._addCheckInputs(ZJ.checkInputs.bind(ZJ)))
         }
       }
       clear() {
         this.attachedToElement && this.detachElement(!0), this.attached = {}, this.attachedToElement = !1, this.checkInputs = () => {}
       }
-      serialize(tt) {
-        const jt = {};
-        for (const bt in this.attached) {
-          const tt = this.attached[bt],
-            dt = qt.e.Serialize(tt);
-          jt[tt.getClassName()] = dt
+      serialize(JJ) {
+        const ZJ = {};
+        for (const cJ in this.attached) {
+          const JJ = this.attached[cJ],
+            eJ = sJ.e.Serialize(JJ);
+          ZJ[JJ.getClassName()] = eJ
         }
-        tt.inputsmgr = jt
+        JJ.inputsmgr = ZJ
       }
-      parse(tt) {
-        const jt = tt.inputsmgr;
-        if (jt) {
+      parse(JJ) {
+        const ZJ = JJ.inputsmgr;
+        if (ZJ) {
           this.clear();
-          for (const tt in jt) {
-            const bt = Wt[tt];
-            if (bt) {
-              const dt = jt[tt],
-                Kt = qt.e.Parse((() => new bt), dt, null);
-              this.add(Kt)
+          for (const JJ in ZJ) {
+            const cJ = WJ[JJ];
+            if (cJ) {
+              const eJ = ZJ[JJ],
+                nJ = sJ.e.Parse((() => new cJ), eJ, null);
+              this.add(nJ)
             }
           }
         } else
-          for (const bt in this.attached) {
-            const jt = Wt[this.attached[bt].getClassName()];
-            if (jt) {
-              const dt = qt.e.Parse((() => new jt), tt, null);
-              this.remove(this.attached[bt]), this.add(dt)
+          for (const cJ in this.attached) {
+            const ZJ = WJ[this.attached[cJ].getClassName()];
+            if (ZJ) {
+              const eJ = sJ.e.Parse((() => new ZJ), JJ, null);
+              this.remove(this.attached[cJ]), this.add(eJ)
             }
           }
       }
     }
   },
-  42063: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => dt.d
+  42198: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => eJ.d
     });
-    var dt = bt(42070);
-    (0, dt.e)()
+    var eJ = cJ(42205);
+    (0, eJ.g)()
   },
-  42070: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Jt,
-      e: () => pt
+  42205: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => iJ,
+      g: () => SJ
     });
-    var dt = bt(41802),
-      qt = bt(41805),
-      Kt = bt(38548),
-      Wt = bt(38663),
-      Dt = bt(42073),
-      Qt = bt(42037),
-      Ct = bt(38591);
-    let Jt = (() => {
-        var tt;
-        let jt, bt, Qt = Dt.c,
-          Ct = [],
-          Jt = [],
-          Vt = [],
-          pt = [];
-        return tt = class extends Qt {
-          constructor(tt, jt, bt, qt) {
-            super(tt, bt, qt), this.groundColor = (0, dt.l)(this, Ct, new Wt.b(0, 0, 0)), this.direction = ((0, dt.l)(this, Jt), (0, dt.l)(this, Vt, void 0)), (0, dt.l)(this, pt), this.direction = jt || Kt.o.Up()
+    var eJ = cJ(41949),
+      sJ = cJ(41952),
+      nJ = cJ(38579),
+      WJ = cJ(38702),
+      PJ = cJ(42213),
+      xJ = cJ(42162),
+      FJ = cJ(38627);
+    let iJ = (() => {
+        var JJ;
+        let ZJ, cJ, xJ = PJ.c,
+          FJ = [],
+          iJ = [],
+          hJ = [],
+          SJ = [];
+        return JJ = class extends xJ {
+          constructor(JJ, ZJ, cJ, sJ) {
+            super(JJ, cJ, sJ), this.groundColor = (0, eJ.i)(this, FJ, new WJ.b(0, 0, 0)), this.direction = ((0, eJ.i)(this, iJ), (0, eJ.i)(this, hJ, void 0)), (0, eJ.i)(this, SJ), this.direction = ZJ || nJ.o.Up()
           }
           _buildUniformLayout() {
             this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("vLightGround", 3), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
@@ -129,499 +129,499 @@ export const modules = {
           getClassName() {
             return "HemisphericLight"
           }
-          setDirectionToTarget(tt) {
-            return this.direction = Kt.o.Normalize(tt.subtract(Kt.o.Zero())), this.direction
+          setDirectionToTarget(JJ) {
+            return this.direction = nJ.o.Normalize(JJ.subtract(nJ.o.Zero())), this.direction
           }
           getShadowGenerator() {
             return null
           }
-          transferToEffect(tt, jt) {
-            const bt = Kt.o.Normalize(this.direction);
-            return this._uniformBuffer.updateFloat4("vLightData", bt.x, bt.y, bt.z, 0, jt), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), jt), this
+          transferToEffect(JJ, ZJ) {
+            const cJ = nJ.o.Normalize(this.direction);
+            return this._uniformBuffer.updateFloat4("vLightData", cJ.x, cJ.y, cJ.z, 0, ZJ), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), ZJ), this
           }
-          transferToNodeMaterialEffect(tt, jt) {
-            const bt = Kt.o.Normalize(this.direction);
-            return tt.setFloat3(jt, bt.x, bt.y, bt.z), this
+          transferToNodeMaterialEffect(JJ, ZJ) {
+            const cJ = nJ.o.Normalize(this.direction);
+            return JJ.setFloat3(ZJ, cJ.x, cJ.y, cJ.z), this
           }
           computeWorldMatrix() {
-            return this._worldMatrix || (this._worldMatrix = Kt.c.Identity()), this._worldMatrix
+            return this._worldMatrix || (this._worldMatrix = nJ.e.Identity()), this._worldMatrix
           }
           getTypeID() {
-            return Dt.c.LIGHTTYPEID_HEMISPHERICLIGHT
+            return PJ.c.LIGHTTYPEID_HEMISPHERICLIGHT
           }
-          prepareLightSpecificDefines(tt, jt) {
-            tt["HEMILIGHT" + jt] = !0
+          prepareLightSpecificDefines(JJ, ZJ) {
+            JJ["HEMILIGHT" + ZJ] = !0
           }
         }, (() => {
-          const Kt = "function" === typeof Symbol && Symbol.metadata ? Object.create(Qt[Symbol.metadata] ?? null) : void 0;
-          jt = [(0, qt.n)()], bt = [(0, qt.I)()], (0, dt.i)(null, null, jt, {
+          const nJ = "function" === typeof Symbol && Symbol.metadata ? Object.create(xJ[Symbol.metadata] ?? null) : void 0;
+          ZJ = [(0, sJ.l)()], cJ = [(0, sJ.F)()], (0, eJ.h)(null, null, ZJ, {
             kind: "field",
             name: "groundColor",
             static: !1,
             private: !1,
             access: {
-              has: tt => "groundColor" in tt,
-              get: tt => tt.groundColor,
-              set: (tt, jt) => {
-                tt.groundColor = jt
+              has: JJ => "groundColor" in JJ,
+              get: JJ => JJ.groundColor,
+              set: (JJ, ZJ) => {
+                JJ.groundColor = ZJ
               }
             },
-            metadata: Kt
-          }, Ct, Jt), (0, dt.i)(null, null, bt, {
+            metadata: nJ
+          }, FJ, iJ), (0, eJ.h)(null, null, cJ, {
             kind: "field",
             name: "direction",
             static: !1,
             private: !1,
             access: {
-              has: tt => "direction" in tt,
-              get: tt => tt.direction,
-              set: (tt, jt) => {
-                tt.direction = jt
+              has: JJ => "direction" in JJ,
+              get: JJ => JJ.direction,
+              set: (JJ, ZJ) => {
+                JJ.direction = ZJ
               }
             },
-            metadata: Kt
-          }, Vt, pt), Kt && Object.defineProperty(tt, Symbol.metadata, {
+            metadata: nJ
+          }, hJ, SJ), nJ && Object.defineProperty(JJ, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Kt
+            value: nJ
           })
-        })(), tt
+        })(), JJ
       })(),
-      Vt = !1;
+      hJ = !1;
 
-    function pt() {
-      Vt || (Vt = !0, Qt.b.AddNodeConstructor("Light_Type_3", ((tt, jt) => () => new Jt(tt, Kt.o.Zero(), jt))), (0, Ct.g)("BABYLON.HemisphericLight", Jt))
+    function SJ() {
+      hJ || (hJ = !0, xJ.c.AddNodeConstructor("Light_Type_3", ((JJ, ZJ) => () => new iJ(JJ, nJ.o.Zero(), ZJ))), (0, FJ.f)("BABYLON.HemisphericLight", iJ))
     }
   },
-  38660: (tt, jt, bt) => {
-    bt.d(jt, {
-      Color3: () => dt.b,
-      d: () => dt.d
+  38699: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      Color3: () => eJ.b,
+      b: () => eJ.f
     });
-    var dt = bt(38663);
-    (0, dt.e)()
+    var eJ = cJ(38702);
+    (0, eJ.g)()
   },
-  39236: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => qt
+  39259: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => sJ
     });
-    var dt = bt(39243);
-    class qt {
-      static GetPlanes(tt) {
-        const jt = [];
-        for (let bt = 0; bt < 6; bt++) jt.push(new dt.c(0, 0, 0, 0));
-        return qt.GetPlanesToRef(tt, jt), jt
+    var eJ = cJ(39268);
+    class sJ {
+      static GetPlanes(JJ) {
+        const ZJ = [];
+        for (let cJ = 0; cJ < 6; cJ++) ZJ.push(new eJ.c(0, 0, 0, 0));
+        return sJ.GetPlanesToRef(JJ, ZJ), ZJ
       }
-      static GetNearPlaneToRef(tt, jt) {
-        const bt = tt.m;
-        jt.normal.x = bt[3] + bt[2], jt.normal.y = bt[7] + bt[6], jt.normal.z = bt[11] + bt[10], jt.d = bt[15] + bt[14], jt.normalize()
+      static GetNearPlaneToRef(JJ, ZJ) {
+        const cJ = JJ.m;
+        ZJ.normal.x = cJ[3] + cJ[2], ZJ.normal.y = cJ[7] + cJ[6], ZJ.normal.z = cJ[11] + cJ[10], ZJ.d = cJ[15] + cJ[14], ZJ.normalize()
       }
-      static GetFarPlaneToRef(tt, jt) {
-        const bt = tt.m;
-        jt.normal.x = bt[3] - bt[2], jt.normal.y = bt[7] - bt[6], jt.normal.z = bt[11] - bt[10], jt.d = bt[15] - bt[14], jt.normalize()
+      static GetFarPlaneToRef(JJ, ZJ) {
+        const cJ = JJ.m;
+        ZJ.normal.x = cJ[3] - cJ[2], ZJ.normal.y = cJ[7] - cJ[6], ZJ.normal.z = cJ[11] - cJ[10], ZJ.d = cJ[15] - cJ[14], ZJ.normalize()
       }
-      static GetLeftPlaneToRef(tt, jt) {
-        const bt = tt.m;
-        jt.normal.x = bt[3] + bt[0], jt.normal.y = bt[7] + bt[4], jt.normal.z = bt[11] + bt[8], jt.d = bt[15] + bt[12], jt.normalize()
+      static GetLeftPlaneToRef(JJ, ZJ) {
+        const cJ = JJ.m;
+        ZJ.normal.x = cJ[3] + cJ[0], ZJ.normal.y = cJ[7] + cJ[4], ZJ.normal.z = cJ[11] + cJ[8], ZJ.d = cJ[15] + cJ[12], ZJ.normalize()
       }
-      static GetRightPlaneToRef(tt, jt) {
-        const bt = tt.m;
-        jt.normal.x = bt[3] - bt[0], jt.normal.y = bt[7] - bt[4], jt.normal.z = bt[11] - bt[8], jt.d = bt[15] - bt[12], jt.normalize()
+      static GetRightPlaneToRef(JJ, ZJ) {
+        const cJ = JJ.m;
+        ZJ.normal.x = cJ[3] - cJ[0], ZJ.normal.y = cJ[7] - cJ[4], ZJ.normal.z = cJ[11] - cJ[8], ZJ.d = cJ[15] - cJ[12], ZJ.normalize()
       }
-      static GetTopPlaneToRef(tt, jt) {
-        const bt = tt.m;
-        jt.normal.x = bt[3] - bt[1], jt.normal.y = bt[7] - bt[5], jt.normal.z = bt[11] - bt[9], jt.d = bt[15] - bt[13], jt.normalize()
+      static GetTopPlaneToRef(JJ, ZJ) {
+        const cJ = JJ.m;
+        ZJ.normal.x = cJ[3] - cJ[1], ZJ.normal.y = cJ[7] - cJ[5], ZJ.normal.z = cJ[11] - cJ[9], ZJ.d = cJ[15] - cJ[13], ZJ.normalize()
       }
-      static GetBottomPlaneToRef(tt, jt) {
-        const bt = tt.m;
-        jt.normal.x = bt[3] + bt[1], jt.normal.y = bt[7] + bt[5], jt.normal.z = bt[11] + bt[9], jt.d = bt[15] + bt[13], jt.normalize()
+      static GetBottomPlaneToRef(JJ, ZJ) {
+        const cJ = JJ.m;
+        ZJ.normal.x = cJ[3] + cJ[1], ZJ.normal.y = cJ[7] + cJ[5], ZJ.normal.z = cJ[11] + cJ[9], ZJ.d = cJ[15] + cJ[13], ZJ.normalize()
       }
-      static GetPlanesToRef(tt, jt) {
-        qt.GetNearPlaneToRef(tt, jt[0]), qt.GetFarPlaneToRef(tt, jt[1]), qt.GetLeftPlaneToRef(tt, jt[2]), qt.GetRightPlaneToRef(tt, jt[3]), qt.GetTopPlaneToRef(tt, jt[4]), qt.GetBottomPlaneToRef(tt, jt[5])
+      static GetPlanesToRef(JJ, ZJ) {
+        sJ.GetNearPlaneToRef(JJ, ZJ[0]), sJ.GetFarPlaneToRef(JJ, ZJ[1]), sJ.GetLeftPlaneToRef(JJ, ZJ[2]), sJ.GetRightPlaneToRef(JJ, ZJ[3]), sJ.GetTopPlaneToRef(JJ, ZJ[4]), sJ.GetBottomPlaneToRef(JJ, ZJ[5])
       }
-      static IsPointInFrustum(tt, jt) {
-        for (let bt = 0; bt < 6; bt++)
-          if (jt[bt].dotCoordinate(tt) < 0) return !1;
+      static IsPointInFrustum(JJ, ZJ) {
+        for (let cJ = 0; cJ < 6; cJ++)
+          if (ZJ[cJ].dotCoordinate(JJ) < 0) return !1;
         return !0
       }
     }
   },
-  39243: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => qt
+  39268: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => sJ
     });
-    var dt = bt(38548);
-    class qt {
-      constructor(tt, jt, bt, qt) {
-        this.normal = new dt.o(tt, jt, bt), this.d = qt
+    var eJ = cJ(38579);
+    class sJ {
+      constructor(JJ, ZJ, cJ, sJ) {
+        this.normal = new eJ.o(JJ, ZJ, cJ), this.d = sJ
       }
-      RKt() {
+      gsJ() {
         return [this.normal.x, this.normal.y, this.normal.z, this.d]
       }
       clone() {
-        return new qt(this.normal.x, this.normal.y, this.normal.z, this.d)
+        return new sJ(this.normal.x, this.normal.y, this.normal.z, this.d)
       }
       getClassName() {
         return "Plane"
       }
       getHashCode() {
-        let tt = this.normal.getHashCode();
-        return tt = 397 * tt ^ this.d, tt
+        let JJ = this.normal.getHashCode();
+        return JJ = 397 * JJ ^ this.d, JJ
       }
       normalize() {
-        const tt = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let jt = 0;
-        return 0 !== tt && (jt = 1 / tt), this.normal.x *= jt, this.normal.y *= jt, this.normal.z *= jt, this.d *= jt, this
+        const JJ = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
+        let ZJ = 0;
+        return 0 !== JJ && (ZJ = 1 / JJ), this.normal.x *= ZJ, this.normal.y *= ZJ, this.normal.z *= ZJ, this.d *= ZJ, this
       }
-      transform(tt) {
-        const jt = qt._TmpMatrix;
-        tt.invertToRef(jt);
-        const bt = jt.m,
-          dt = this.normal.x,
-          Kt = this.normal.y,
-          Wt = this.normal.z,
-          Dt = this.d,
-          Qt = dt * bt[0] + Kt * bt[1] + Wt * bt[2] + Dt * bt[3],
-          Ct = dt * bt[4] + Kt * bt[5] + Wt * bt[6] + Dt * bt[7],
-          Jt = dt * bt[8] + Kt * bt[9] + Wt * bt[10] + Dt * bt[11],
-          Vt = dt * bt[12] + Kt * bt[13] + Wt * bt[14] + Dt * bt[15];
-        return new qt(Qt, Ct, Jt, Vt)
+      transform(JJ) {
+        const ZJ = sJ._TmpMatrix;
+        JJ.invertToRef(ZJ);
+        const cJ = ZJ.m,
+          eJ = this.normal.x,
+          nJ = this.normal.y,
+          WJ = this.normal.z,
+          PJ = this.d,
+          xJ = eJ * cJ[0] + nJ * cJ[1] + WJ * cJ[2] + PJ * cJ[3],
+          FJ = eJ * cJ[4] + nJ * cJ[5] + WJ * cJ[6] + PJ * cJ[7],
+          iJ = eJ * cJ[8] + nJ * cJ[9] + WJ * cJ[10] + PJ * cJ[11],
+          hJ = eJ * cJ[12] + nJ * cJ[13] + WJ * cJ[14] + PJ * cJ[15];
+        return new sJ(xJ, FJ, iJ, hJ)
       }
-      dotCoordinate(tt) {
-        return this.normal.x * tt.x + this.normal.y * tt.y + this.normal.z * tt.z + this.d
+      dotCoordinate(JJ) {
+        return this.normal.x * JJ.x + this.normal.y * JJ.y + this.normal.z * JJ.z + this.d
       }
-      copyFromPoints(tt, jt, bt) {
-        const dt = jt.x - tt.x,
-          qt = jt.y - tt.y,
-          Kt = jt.z - tt.z,
-          Wt = bt.x - tt.x,
-          Dt = bt.y - tt.y,
-          Qt = bt.z - tt.z,
-          Ct = qt * Qt - Kt * Dt,
-          Jt = Kt * Wt - dt * Qt,
-          Vt = dt * Dt - qt * Wt,
-          pt = Math.sqrt(Ct * Ct + Jt * Jt + Vt * Vt);
-        let It;
-        return It = 0 !== pt ? 1 / pt : 0, this.normal.x = Ct * It, this.normal.y = Jt * It, this.normal.z = Vt * It, this.d = -(this.normal.x * tt.x + this.normal.y * tt.y + this.normal.z * tt.z), this
+      copyFromPoints(JJ, ZJ, cJ) {
+        const eJ = ZJ.x - JJ.x,
+          sJ = ZJ.y - JJ.y,
+          nJ = ZJ.z - JJ.z,
+          WJ = cJ.x - JJ.x,
+          PJ = cJ.y - JJ.y,
+          xJ = cJ.z - JJ.z,
+          FJ = sJ * xJ - nJ * PJ,
+          iJ = nJ * WJ - eJ * xJ,
+          hJ = eJ * PJ - sJ * WJ,
+          SJ = Math.sqrt(FJ * FJ + iJ * iJ + hJ * hJ);
+        let RJ;
+        return RJ = 0 !== SJ ? 1 / SJ : 0, this.normal.x = FJ * RJ, this.normal.y = iJ * RJ, this.normal.z = hJ * RJ, this.d = -(this.normal.x * JJ.x + this.normal.y * JJ.y + this.normal.z * JJ.z), this
       }
-      isFrontFacingTo(tt, jt) {
-        return dt.o.Dot(this.normal, tt) <= jt
+      isFrontFacingTo(JJ, ZJ) {
+        return eJ.o.Dot(this.normal, JJ) <= ZJ
       }
-      signedDistanceTo(tt) {
-        return dt.o.Dot(tt, this.normal) + this.d
+      signedDistanceTo(JJ) {
+        return eJ.o.Dot(JJ, this.normal) + this.d
       }
-      static FromArray(tt) {
-        return new qt(tt[0], tt[1], tt[2], tt[3])
+      static FromArray(JJ) {
+        return new sJ(JJ[0], JJ[1], JJ[2], JJ[3])
       }
-      static FromPoints(tt, jt, bt) {
-        const dt = new qt(0, 0, 0, 0);
-        return dt.copyFromPoints(tt, jt, bt), dt
+      static FromPoints(JJ, ZJ, cJ) {
+        const eJ = new sJ(0, 0, 0, 0);
+        return eJ.copyFromPoints(JJ, ZJ, cJ), eJ
       }
-      static FromPositionAndNormal(tt, jt) {
-        const bt = new qt(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(tt, jt, bt)
+      static FromPositionAndNormal(JJ, ZJ) {
+        const cJ = new sJ(0, 0, 0, 0);
+        return this.FromPositionAndNormalToRef(JJ, ZJ, cJ)
       }
-      static FromPositionAndNormalToRef(tt, jt, bt) {
-        return bt.normal.Tm(jt), bt.normal.normalize(), bt.d = -tt.dot(bt.normal), bt
+      static FromPositionAndNormalToRef(JJ, ZJ, cJ) {
+        return cJ.normal.yV(ZJ), cJ.normal.normalize(), cJ.d = -JJ.dot(cJ.normal), cJ
       }
-      static SignedDistanceToPlaneFromPositionAndNormal(tt, jt, bt) {
-        const qt = -(jt.x * tt.x + jt.y * tt.y + jt.z * tt.z);
-        return dt.o.Dot(bt, jt) + qt
+      static SignedDistanceToPlaneFromPositionAndNormal(JJ, ZJ, cJ) {
+        const sJ = -(ZJ.x * JJ.x + ZJ.y * JJ.y + ZJ.z * JJ.z);
+        return eJ.o.Dot(cJ, ZJ) + sJ
       }
     }
-    qt._TmpMatrix = dt.c.Identity()
+    sJ._TmpMatrix = eJ.e.Identity()
   },
-  38543: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      Matrix: () => dt.c,
-      Quaternion: () => dt.e,
-      RegisterMathVector: () => dt.g,
-      TmpVectors: () => dt.j,
-      Vector2: () => dt.n,
-      sI: () => dt.o,
-      Vector4: () => dt.s
+  38576: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      Matrix: () => eJ.e,
+      Quaternion: () => eJ.f,
+      RegisterMathVector: () => eJ.j,
+      TmpVectors: () => eJ.k,
+      Vector2: () => eJ.n,
+      Jt: () => eJ.o,
+      Vector4: () => eJ.r
     });
-    var dt = bt(38548);
-    (0, dt.g)()
+    var eJ = cJ(38579);
+    (0, eJ.j)()
   },
-  39612: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => dt
+  39584: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => eJ
     });
-    class dt {
-      constructor(tt, jt, bt, dt) {
-        this.x = tt, this.y = jt, this.width = bt, this.height = dt
+    class eJ {
+      constructor(JJ, ZJ, cJ, eJ) {
+        this.x = JJ, this.y = ZJ, this.width = cJ, this.height = eJ
       }
-      toGlobal(tt, jt) {
-        return new dt(this.x * tt, this.y * jt, this.width * tt, this.height * jt)
+      toGlobal(JJ, ZJ) {
+        return new eJ(this.x * JJ, this.y * ZJ, this.width * JJ, this.height * ZJ)
       }
-      toGlobalToRef(tt, jt, bt) {
-        return bt.x = this.x * tt, bt.y = this.y * jt, bt.width = this.width * tt, bt.height = this.height * jt, this
+      toGlobalToRef(JJ, ZJ, cJ) {
+        return cJ.x = this.x * JJ, cJ.y = this.y * ZJ, cJ.width = this.width * JJ, cJ.height = this.height * ZJ, this
       }
       clone() {
-        return new dt(this.x, this.y, this.width, this.height)
+        return new eJ(this.x, this.y, this.width, this.height)
       }
     }
   },
-  42215: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Ct
+  42362: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => FJ
     });
-    var dt = bt(38548),
-      qt = bt(38663),
-      Kt = bt(42224),
-      Wt = bt(42237),
-      Dt = bt(42256);
+    var eJ = cJ(38579),
+      sJ = cJ(38702),
+      nJ = cJ(42366),
+      WJ = cJ(42377),
+      PJ = cJ(42397);
 
-    function Qt(tt) {
-      let jt = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
-      const bt = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
-        Kt = [],
-        Qt = tt.width || tt.size || 1,
-        Ct = tt.height || tt.size || 1,
-        Jt = tt.depth || tt.size || 1,
-        Vt = tt.wrap || !1;
-      let pt = void 0 === tt.topBaseAt ? 1 : tt.topBaseAt,
-        It = void 0 === tt.bottomBaseAt ? 0 : tt.bottomBaseAt;
-      pt = (pt + 4) % 4, It = (It + 4) % 4;
-      let Tt = [2, 0, 3, 1][pt],
-        nt = [2, 0, 1, 3][It],
-        ot = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
-      if (Vt) {
-        jt = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], ot = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
-        let tt = [
+    function xJ(JJ) {
+      let ZJ = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
+      const cJ = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
+        nJ = [],
+        xJ = JJ.width || JJ.size || 1,
+        FJ = JJ.height || JJ.size || 1,
+        iJ = JJ.depth || JJ.size || 1,
+        hJ = JJ.wrap || !1;
+      let SJ = void 0 === JJ.topBaseAt ? 1 : JJ.topBaseAt,
+        RJ = void 0 === JJ.bottomBaseAt ? 0 : JJ.bottomBaseAt;
+      SJ = (SJ + 4) % 4, RJ = (RJ + 4) % 4;
+      let CJ = [2, 0, 3, 1][SJ],
+        tJ = [2, 0, 1, 3][RJ],
+        gJ = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
+      if (hJ) {
+        ZJ = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], gJ = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
+        let JJ = [
             [1, 1, 1],
             [-1, 1, 1],
             [-1, 1, -1],
             [1, 1, -1]
           ],
-          bt = [
+          cJ = [
             [-1, -1, 1],
             [1, -1, 1],
             [1, -1, -1],
             [-1, -1, -1]
           ];
-        const dt = [17, 18, 19, 16],
-          qt = [22, 23, 20, 21];
-        for (; Tt > 0;) tt.unshift(tt.pop()), dt.unshift(dt.pop()), Tt--;
-        for (; nt > 0;) bt.unshift(bt.pop()), qt.unshift(qt.pop()), nt--;
-        tt = tt.flat(), bt = bt.flat(), ot = ot.concat(tt).concat(bt), jt.push(dt[0], dt[2], dt[3], dt[0], dt[1], dt[2]), jt.push(qt[0], qt[2], qt[3], qt[0], qt[1], qt[2])
+        const eJ = [17, 18, 19, 16],
+          sJ = [22, 23, 20, 21];
+        for (; CJ > 0;) JJ.unshift(JJ.pop()), eJ.unshift(eJ.pop()), CJ--;
+        for (; tJ > 0;) cJ.unshift(cJ.pop()), sJ.unshift(sJ.pop()), tJ--;
+        JJ = JJ.flat(), cJ = cJ.flat(), gJ = gJ.concat(JJ).concat(cJ), ZJ.push(eJ[0], eJ[2], eJ[3], eJ[0], eJ[1], eJ[2]), ZJ.push(sJ[0], sJ[2], sJ[3], sJ[0], sJ[1], sJ[2])
       }
-      const rt = [Qt / 2, Ct / 2, Jt / 2],
-        it = ot.reduce(((tt, jt, bt) => tt.concat(jt * rt[bt % 3])), []),
-        Rt = 0 === tt.sideOrientation ? 0 : tt.sideOrientation || Wt.d.DEFAULTSIDE,
-        zt = tt.faceUV || new Array(6),
-        lt = tt.faceColors,
-        Bt = [];
-      for (let Wt = 0; Wt < 6; Wt++) void 0 === zt[Wt] && (zt[Wt] = new dt.s(0, 0, 1, 1)), lt && void 0 === lt[Wt] && (lt[Wt] = new qt.d(1, 1, 1, 1));
-      for (let dt = 0; dt < 6; dt++)
-        if (Kt.push(zt[dt].z, Dt.c ? 1 - zt[dt].w : zt[dt].w), Kt.push(zt[dt].x, Dt.c ? 1 - zt[dt].w : zt[dt].w), Kt.push(zt[dt].x, Dt.c ? 1 - zt[dt].y : zt[dt].y), Kt.push(zt[dt].z, Dt.c ? 1 - zt[dt].y : zt[dt].y), lt)
-          for (let tt = 0; tt < 4; tt++) Bt.push(lt[dt].r, lt[dt].g, lt[dt].b, lt[dt].a);
-      Wt.d._ComputeSides(Rt, it, jt, bt, Kt, tt.frontUVs, tt.backUVs);
-      const Yt = new Wt.d;
-      if (Yt.indices = jt, Yt.positions = it, Yt.normals = bt, Yt.uvs = Kt, lt) {
-        const tt = Rt === Wt.d.DOUBLESIDE ? Bt.concat(Bt) : Bt;
-        Yt.colors = tt
+      const pJ = [xJ / 2, FJ / 2, iJ / 2],
+        qJ = gJ.reduce(((JJ, ZJ, cJ) => JJ.concat(ZJ * pJ[cJ % 3])), []),
+        jJ = 0 === JJ.sideOrientation ? 0 : JJ.sideOrientation || WJ.b.DEFAULTSIDE,
+        IJ = JJ.faceUV || new Array(6),
+        wJ = JJ.faceColors,
+        LJ = [];
+      for (let WJ = 0; WJ < 6; WJ++) void 0 === IJ[WJ] && (IJ[WJ] = new eJ.r(0, 0, 1, 1)), wJ && void 0 === wJ[WJ] && (wJ[WJ] = new sJ.f(1, 1, 1, 1));
+      for (let eJ = 0; eJ < 6; eJ++)
+        if (nJ.push(IJ[eJ].z, PJ.e ? 1 - IJ[eJ].w : IJ[eJ].w), nJ.push(IJ[eJ].x, PJ.e ? 1 - IJ[eJ].w : IJ[eJ].w), nJ.push(IJ[eJ].x, PJ.e ? 1 - IJ[eJ].y : IJ[eJ].y), nJ.push(IJ[eJ].z, PJ.e ? 1 - IJ[eJ].y : IJ[eJ].y), wJ)
+          for (let JJ = 0; JJ < 4; JJ++) LJ.push(wJ[eJ].r, wJ[eJ].g, wJ[eJ].b, wJ[eJ].a);
+      WJ.b._ComputeSides(jJ, qJ, ZJ, cJ, nJ, JJ.frontUVs, JJ.backUVs);
+      const AJ = new WJ.b;
+      if (AJ.indices = ZJ, AJ.positions = qJ, AJ.normals = cJ, AJ.uvs = nJ, wJ) {
+        const JJ = jJ === WJ.b.DOUBLESIDE ? LJ.concat(LJ) : LJ;
+        AJ.colors = JJ
       }
-      return Yt
+      return AJ
     }
 
-    function Ct(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const dt = new Kt.d(tt, bt);
-      jt.sideOrientation = Kt.d._GetDefaultSideOrientation(jt.sideOrientation), dt._originalBuilderSideOrientation = jt.sideOrientation;
-      return Qt(jt).applyToMesh(dt, jt.updatable), dt
+    function FJ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const eJ = new nJ.b(JJ, cJ);
+      ZJ.sideOrientation = nJ.b._GetDefaultSideOrientation(ZJ.sideOrientation), eJ._originalBuilderSideOrientation = ZJ.sideOrientation;
+      return xJ(ZJ).applyToMesh(eJ, ZJ.updatable), eJ
     }
-    let Jt = !1;
-    Jt || (Jt = !0, Wt.d.CreateBox = Qt, Kt.d.CreateBox = function(tt, jt) {
-      return Ct(tt, {
-        size: jt,
+    let iJ = !1;
+    iJ || (iJ = !0, WJ.b.CreateBox = xJ, nJ.b.CreateBox = function(JJ, ZJ) {
+      return FJ(JJ, {
+        size: ZJ,
         sideOrientation: arguments.length > 4 ? arguments[4] : void 0,
         updatable: arguments.length > 3 ? arguments[3] : void 0
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     })
   },
-  42281: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Vt
+  42424: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => hJ
     });
-    var dt = bt(38548),
-      qt = bt(42224),
-      Kt = bt(42237),
-      Wt = bt(42283),
-      Dt = bt(41955),
-      Qt = bt(40187);
+    var eJ = cJ(38579),
+      sJ = cJ(42366),
+      nJ = cJ(42377),
+      WJ = cJ(42428),
+      PJ = cJ(42085),
+      xJ = cJ(40256);
 
-    function Ct(tt) {
-      const jt = [],
-        bt = [],
-        dt = tt.lines,
-        qt = tt.colors,
-        Wt = [];
-      let Dt = 0;
-      for (let Kt = 0; Kt < dt.length; Kt++) {
-        const tt = dt[Kt];
-        for (let dt = 0; dt < tt.length; dt++) {
+    function FJ(JJ) {
+      const ZJ = [],
+        cJ = [],
+        eJ = JJ.lines,
+        sJ = JJ.colors,
+        WJ = [];
+      let PJ = 0;
+      for (let nJ = 0; nJ < eJ.length; nJ++) {
+        const JJ = eJ[nJ];
+        for (let eJ = 0; eJ < JJ.length; eJ++) {
           const {
-            x: Qt,
-            y: Ct,
-            z: Jt
-          } = tt[dt];
-          if (bt.push(Qt, Ct, Jt), qt) {
-            const tt = qt[Kt],
+            x: xJ,
+            y: FJ,
+            z: iJ
+          } = JJ[eJ];
+          if (cJ.push(xJ, FJ, iJ), sJ) {
+            const JJ = sJ[nJ],
               {
-                r: jt,
-                g: bt,
-                b: Dt,
-                a: Qt
-              } = tt[dt];
-            Wt.push(jt, bt, Dt, Qt)
+                r: ZJ,
+                g: cJ,
+                b: PJ,
+                a: xJ
+              } = JJ[eJ];
+            WJ.push(ZJ, cJ, PJ, xJ)
           }
-          dt > 0 && (jt.push(Dt - 1), jt.push(Dt)), Dt++
+          eJ > 0 && (ZJ.push(PJ - 1), ZJ.push(PJ)), PJ++
         }
       }
-      const Qt = new Kt.d;
-      return Qt.indices = jt, Qt.positions = bt, qt && (Qt.colors = Wt), Qt
+      const xJ = new nJ.b;
+      return xJ.indices = ZJ, xJ.positions = cJ, sJ && (xJ.colors = WJ), xJ
     }
 
-    function Jt(tt) {
-      const jt = tt.dashSize || 3,
-        bt = tt.gapSize || 1,
-        qt = tt.dashNb || 200,
-        Wt = tt.points,
-        Dt = [],
-        Qt = [],
-        Ct = dt.o.Zero();
-      let Jt, Vt, pt, It = 0,
-        Tt = 0;
-      for (pt = 0; pt < Wt.length - 1; pt++) Wt[pt + 1].subtractToRef(Wt[pt], Ct), It += Ct.length();
-      const nt = It / qt,
-        ot = jt * nt / (jt + bt);
-      for (pt = 0; pt < Wt.length - 1; pt++) {
-        Wt[pt + 1].subtractToRef(Wt[pt], Ct), Jt = Math.floor(Ct.length() / nt), Ct.normalize();
-        for (let tt = 0; tt < Jt; tt++) Vt = nt * tt, Dt.push(Wt[pt].x + Vt * Ct.x, Wt[pt].y + Vt * Ct.y, Wt[pt].z + Vt * Ct.z), Dt.push(Wt[pt].x + (Vt + ot) * Ct.x, Wt[pt].y + (Vt + ot) * Ct.y, Wt[pt].z + (Vt + ot) * Ct.z), Qt.push(Tt, Tt + 1), Tt += 2
+    function iJ(JJ) {
+      const ZJ = JJ.dashSize || 3,
+        cJ = JJ.gapSize || 1,
+        sJ = JJ.dashNb || 200,
+        WJ = JJ.points,
+        PJ = [],
+        xJ = [],
+        FJ = eJ.o.Zero();
+      let iJ, hJ, SJ, RJ = 0,
+        CJ = 0;
+      for (SJ = 0; SJ < WJ.length - 1; SJ++) WJ[SJ + 1].subtractToRef(WJ[SJ], FJ), RJ += FJ.length();
+      const tJ = RJ / sJ,
+        gJ = ZJ * tJ / (ZJ + cJ);
+      for (SJ = 0; SJ < WJ.length - 1; SJ++) {
+        WJ[SJ + 1].subtractToRef(WJ[SJ], FJ), iJ = Math.floor(FJ.length() / tJ), FJ.normalize();
+        for (let JJ = 0; JJ < iJ; JJ++) hJ = tJ * JJ, PJ.push(WJ[SJ].x + hJ * FJ.x, WJ[SJ].y + hJ * FJ.y, WJ[SJ].z + hJ * FJ.z), PJ.push(WJ[SJ].x + (hJ + gJ) * FJ.x, WJ[SJ].y + (hJ + gJ) * FJ.y, WJ[SJ].z + (hJ + gJ) * FJ.z), xJ.push(CJ, CJ + 1), CJ += 2
       }
-      const rt = new Kt.d;
-      return rt.positions = Dt, rt.indices = Qt, rt
+      const pJ = new nJ.b;
+      return pJ.positions = PJ, pJ.indices = xJ, pJ
     }
 
-    function Vt(tt, jt) {
-      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const dt = jt.instance,
-        qt = jt.lines,
-        Kt = jt.colors;
-      if (dt) {
-        const tt = dt.getVerticesData(Dt.m.PositionKind);
-        let jt, bt;
-        Kt && (jt = dt.getVerticesData(Dt.m.ColorKind));
-        let Wt = 0,
-          Qt = 0;
-        for (let dt = 0; dt < qt.length; dt++) {
-          const Dt = qt[dt];
-          for (let qt = 0; qt < Dt.length; qt++) tt[Wt] = Dt[qt].x, tt[Wt + 1] = Dt[qt].y, tt[Wt + 2] = Dt[qt].z, Kt && jt && (bt = Kt[dt], jt[Qt] = bt[qt].r, jt[Qt + 1] = bt[qt].g, jt[Qt + 2] = bt[qt].b, jt[Qt + 3] = bt[qt].a, Qt += 4), Wt += 3
+    function hJ(JJ, ZJ) {
+      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const eJ = ZJ.instance,
+        sJ = ZJ.lines,
+        nJ = ZJ.colors;
+      if (eJ) {
+        const JJ = eJ.getVerticesData(PJ.j.PositionKind);
+        let ZJ, cJ;
+        nJ && (ZJ = eJ.getVerticesData(PJ.j.ColorKind));
+        let WJ = 0,
+          xJ = 0;
+        for (let eJ = 0; eJ < sJ.length; eJ++) {
+          const PJ = sJ[eJ];
+          for (let sJ = 0; sJ < PJ.length; sJ++) JJ[WJ] = PJ[sJ].x, JJ[WJ + 1] = PJ[sJ].y, JJ[WJ + 2] = PJ[sJ].z, nJ && ZJ && (cJ = nJ[eJ], ZJ[xJ] = cJ[sJ].r, ZJ[xJ + 1] = cJ[sJ].g, ZJ[xJ + 2] = cJ[sJ].b, ZJ[xJ + 3] = cJ[sJ].a, xJ += 4), WJ += 3
         }
-        return dt.updateVerticesData(Dt.m.PositionKind, tt, !1, !1), Kt && jt && dt.updateVerticesData(Dt.m.ColorKind, jt, !1, !1), dt.refreshBoundingInfo(), dt
+        return eJ.updateVerticesData(PJ.j.PositionKind, JJ, !1, !1), nJ && ZJ && eJ.updateVerticesData(PJ.j.ColorKind, ZJ, !1, !1), eJ.refreshBoundingInfo(), eJ
       }
-      const Qt = !!Kt,
-        Jt = new Wt.b(tt, bt, null, void 0, void 0, Qt, jt.useVertexAlpha, jt.material);
-      return Ct(jt).applyToMesh(Jt, jt.updatable), Jt
+      const xJ = !!nJ,
+        iJ = new WJ.e(JJ, cJ, null, void 0, void 0, xJ, ZJ.useVertexAlpha, ZJ.material);
+      return FJ(ZJ).applyToMesh(iJ, ZJ.updatable), iJ
     }
 
-    function pt(tt, jt) {
-      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const dt = jt.colors ? [jt.colors] : null;
-      return Vt(tt, {
-        lines: [jt.points],
-        updatable: jt.updatable,
-        instance: jt.instance,
-        colors: dt,
-        useVertexAlpha: jt.useVertexAlpha,
-        material: jt.material
-      }, bt)
+    function SJ(JJ, ZJ) {
+      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const eJ = ZJ.colors ? [ZJ.colors] : null;
+      return hJ(JJ, {
+        lines: [ZJ.points],
+        updatable: ZJ.updatable,
+        instance: ZJ.instance,
+        colors: eJ,
+        useVertexAlpha: ZJ.useVertexAlpha,
+        material: ZJ.material
+      }, cJ)
     }
 
-    function It(tt, jt) {
-      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Kt = jt.points,
-        Dt = jt.instance,
-        Ct = jt.gapSize || 1,
-        Vt = jt.dashSize || 3;
-      if (Dt) {
-        const tt = tt => {
-          const jt = dt.o.Zero(),
-            bt = tt.length / 6;
-          let qt, Wt, Qt, Ct, Jt = 0,
-            Vt = 0;
-          for (Qt = 0; Qt < Kt.length - 1; Qt++) Kt[Qt + 1].subtractToRef(Kt[Qt], jt), Jt += jt.length();
-          const pt = Jt / bt,
-            It = Dt._creationDataStorage.dashSize,
-            Tt = It * pt / (It + Dt._creationDataStorage.gapSize);
-          for (Qt = 0; Qt < Kt.length - 1; Qt++)
-            for (Kt[Qt + 1].subtractToRef(Kt[Qt], jt), qt = Math.floor(jt.length() / pt), jt.normalize(), Ct = 0; Ct < qt && Vt < tt.length;) Wt = pt * Ct, tt[Vt] = Kt[Qt].x + Wt * jt.x, tt[Vt + 1] = Kt[Qt].y + Wt * jt.y, tt[Vt + 2] = Kt[Qt].z + Wt * jt.z, tt[Vt + 3] = Kt[Qt].x + (Wt + Tt) * jt.x, tt[Vt + 4] = Kt[Qt].y + (Wt + Tt) * jt.y, tt[Vt + 5] = Kt[Qt].z + (Wt + Tt) * jt.z, Vt += 6, Ct++;
-          for (; Vt < tt.length;) tt[Vt] = Kt[Qt].x, tt[Vt + 1] = Kt[Qt].y, tt[Vt + 2] = Kt[Qt].z, Vt += 3
+    function RJ(JJ, ZJ) {
+      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const nJ = ZJ.points,
+        PJ = ZJ.instance,
+        FJ = ZJ.gapSize || 1,
+        hJ = ZJ.dashSize || 3;
+      if (PJ) {
+        const JJ = JJ => {
+          const ZJ = eJ.o.Zero(),
+            cJ = JJ.length / 6;
+          let sJ, WJ, xJ, FJ, iJ = 0,
+            hJ = 0;
+          for (xJ = 0; xJ < nJ.length - 1; xJ++) nJ[xJ + 1].subtractToRef(nJ[xJ], ZJ), iJ += ZJ.length();
+          const SJ = iJ / cJ,
+            RJ = PJ._creationDataStorage.dashSize,
+            CJ = RJ * SJ / (RJ + PJ._creationDataStorage.gapSize);
+          for (xJ = 0; xJ < nJ.length - 1; xJ++)
+            for (nJ[xJ + 1].subtractToRef(nJ[xJ], ZJ), sJ = Math.floor(ZJ.length() / SJ), ZJ.normalize(), FJ = 0; FJ < sJ && hJ < JJ.length;) WJ = SJ * FJ, JJ[hJ] = nJ[xJ].x + WJ * ZJ.x, JJ[hJ + 1] = nJ[xJ].y + WJ * ZJ.y, JJ[hJ + 2] = nJ[xJ].z + WJ * ZJ.z, JJ[hJ + 3] = nJ[xJ].x + (WJ + CJ) * ZJ.x, JJ[hJ + 4] = nJ[xJ].y + (WJ + CJ) * ZJ.y, JJ[hJ + 5] = nJ[xJ].z + (WJ + CJ) * ZJ.z, hJ += 6, FJ++;
+          for (; hJ < JJ.length;) JJ[hJ] = nJ[xJ].x, JJ[hJ + 1] = nJ[xJ].y, JJ[hJ + 2] = nJ[xJ].z, hJ += 3
         };
-        return (jt.dashNb || jt.dashSize || jt.gapSize || jt.useVertexAlpha || jt.material) && Qt.d.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), Dt.updateMeshPositions(tt, !1), Dt
+        return (ZJ.dashNb || ZJ.dashSize || ZJ.gapSize || ZJ.useVertexAlpha || ZJ.material) && xJ.b.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), PJ.updateMeshPositions(JJ, !1), PJ
       }
-      const pt = new Wt.b(tt, bt, null, void 0, void 0, void 0, jt.useVertexAlpha, jt.material);
-      return Jt(jt).applyToMesh(pt, jt.updatable), pt._creationDataStorage = new qt.j, pt._creationDataStorage.dashSize = Vt, pt._creationDataStorage.gapSize = Ct, pt
+      const SJ = new WJ.e(JJ, cJ, null, void 0, void 0, void 0, ZJ.useVertexAlpha, ZJ.material);
+      return iJ(ZJ).applyToMesh(SJ, ZJ.updatable), SJ._creationDataStorage = new sJ.h, SJ._creationDataStorage.dashSize = hJ, SJ._creationDataStorage.gapSize = FJ, SJ
     }
-    let Tt = !1;
-    Tt || (Tt = !0, Kt.d.CreateLineSystem = Ct, Kt.d.CreateDashedLines = Jt, qt.d.CreateLines = function(tt, jt) {
-      return pt(tt, {
-        points: jt,
+    let CJ = !1;
+    CJ || (CJ = !0, nJ.b.CreateLineSystem = FJ, nJ.b.CreateDashedLines = iJ, sJ.b.CreateLines = function(JJ, ZJ) {
+      return SJ(JJ, {
+        points: ZJ,
         updatable: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
         instance: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }, qt.d.CreateDashedLines = function(tt, jt, bt, dt, qt) {
-      return It(tt, {
-        points: jt,
-        dashSize: bt,
-        gapSize: dt,
-        dashNb: qt,
+    }, sJ.b.CreateDashedLines = function(JJ, ZJ, cJ, eJ, sJ) {
+      return RJ(JJ, {
+        points: ZJ,
+        dashSize: cJ,
+        gapSize: eJ,
+        dashNb: sJ,
         updatable: arguments.length > 6 ? arguments[6] : void 0,
         instance: arguments.length > 7 ? arguments[7] : void 0
       }, arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null)
     })
   },
-  42283: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => pt,
-      c: () => nt
+  42428: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => SJ,
+      g: () => tJ
     });
-    var dt, qt, Kt = bt(38663),
-      Wt = bt(41955),
-      Dt = bt(42224),
-      Qt = bt(42287),
-      Ct = bt(42101),
-      Jt = bt(42289),
-      Vt = bt(41707);
-    class pt extends Dt.d {
-      _isShaderMaterial(tt) {
-        return !!tt && "ShaderMaterial" === tt.getClassName()
+    var eJ, sJ, nJ = cJ(38702),
+      WJ = cJ(42085),
+      PJ = cJ(42366),
+      xJ = cJ(42435),
+      FJ = cJ(42243),
+      iJ = cJ(42440),
+      hJ = cJ(41835);
+    class SJ extends PJ.b {
+      _isShaderMaterial(JJ) {
+        return !!JJ && "ShaderMaterial" === JJ.getClassName()
       }
-      constructor(tt) {
-        let jt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          dt = arguments.length > 5 ? arguments[5] : void 0,
-          qt = arguments.length > 6 ? arguments[6] : void 0,
-          Dt = arguments.length > 7 ? arguments[7] : void 0;
-        super(tt, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, jt, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = dt, this.useVertexAlpha = qt, this.color = new Kt.b(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, jt && (this.color = jt.color.clone(), this.alpha = jt.alpha, this.useVertexColor = jt.useVertexColor, this.useVertexAlpha = jt.useVertexAlpha), this.intersectionThreshold = .1;
-        const Qt = {
-          attributes: [Wt.m.PositionKind],
+      constructor(JJ) {
+        let ZJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          eJ = arguments.length > 5 ? arguments[5] : void 0,
+          sJ = arguments.length > 6 ? arguments[6] : void 0,
+          PJ = arguments.length > 7 ? arguments[7] : void 0;
+        super(JJ, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, ZJ, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = eJ, this.useVertexAlpha = sJ, this.color = new nJ.b(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, ZJ && (this.color = ZJ.color.clone(), this.alpha = ZJ.alpha, this.useVertexColor = ZJ.useVertexColor, this.useVertexAlpha = ZJ.useVertexAlpha), this.intersectionThreshold = .1;
+        const xJ = {
+          attributes: [WJ.j.PositionKind],
           uniforms: ["world", "viewProjection"],
           needAlphaBlending: !0,
           defines: [],
           useClipPlane: null,
           shaderLanguage: 0
         };
-        if (this.useVertexAlpha ? Qt.defines.push("#define VERTEXALPHA") : Qt.needAlphaBlending = !1, this.useVertexColor ? (Qt.defines.push("#define VERTEXCOLOR"), Qt.attributes.push(Wt.m.ColorKind)) : (Qt.uniforms.push("color"), this._color4 = new Kt.d), Dt) this.material = Dt;
+        if (this.useVertexAlpha ? xJ.defines.push("#define VERTEXALPHA") : xJ.needAlphaBlending = !1, this.useVertexColor ? (xJ.defines.push("#define VERTEXCOLOR"), xJ.attributes.push(WJ.j.ColorKind)) : (xJ.uniforms.push("color"), this._color4 = new nJ.f), PJ) this.material = PJ;
         else {
-          this.Hx().HI().isWebGPU && !pt.ForceGLSL && (this._shaderLanguage = 1), Qt.shaderLanguage = this._shaderLanguage, Qt.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([bt.e(663).then((() => bt(54940))), bt.e(669).then((() => bt(54945)))]) : await Promise.all([bt.e(645).then((() => bt(54947))), bt.e(651).then((() => bt(54954)))])
+          this.rM().TC().isWebGPU && !SJ.ForceGLSL && (this._shaderLanguage = 1), xJ.shaderLanguage = this._shaderLanguage, xJ.extraInitializationsAsync = async () => {
+            1 === this._shaderLanguage ? await Promise.all([cJ.e(663).then((() => cJ(55195))), cJ.e(669).then((() => cJ(55200)))]) : await Promise.all([cJ.e(645).then((() => cJ(55203))), cJ.e(651).then((() => cJ(55210)))])
           };
-          const tt = new Jt.q("colorShader", this.Hx(), "color", Qt, !1);
-          tt.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(tt)
+          const JJ = new iJ.r("colorShader", this.rM(), "color", xJ, !1);
+          JJ.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(JJ)
         }
       }
       getClassName() {
@@ -630,193 +630,193 @@ export const modules = {
       get material() {
         return this._internalAbstractMeshDataInfo._material
       }
-      set material(tt) {
-        const jt = this.material;
-        if (jt === tt) return;
-        const bt = jt && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(tt), bt && jt?.dispose()
+      set material(JJ) {
+        const ZJ = this.material;
+        if (ZJ === JJ) return;
+        const cJ = ZJ && this._ownsMaterial;
+        this._ownsMaterial = !1, this._setInternalMaterial(JJ), cJ && ZJ?.dispose()
       }
-      _setInternalMaterial(tt) {
-        this._setMaterial(tt), this.material && (this.material.fillMode = Ct.e.LineListDrawMode, this.material.disableLighting = !0)
+      _setInternalMaterial(JJ) {
+        this._setMaterial(JJ), this.material && (this.material.fillMode = FJ.b.LineListDrawMode, this.material.disableLighting = !0)
       }
       get checkCollisions() {
         return !1
       }
-      set checkCollisions(tt) {}
-      _bind(tt, jt) {
+      set checkCollisions(JJ) {}
+      _bind(JJ, ZJ) {
         if (!this._geometry) return this;
-        const bt = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(jt, bt) : this._geometry._bind(jt, bt, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
+        const cJ = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
+        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(ZJ, cJ) : this._geometry._bind(ZJ, cJ, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
           const {
-            r: tt,
-            g: jt,
-            b: bt
+            r: JJ,
+            g: ZJ,
+            b: cJ
           } = this.color;
-          this._color4.set(tt, jt, bt, this.alpha), this.material.setColor4("color", this._color4)
+          this._color4.set(JJ, ZJ, cJ, this.alpha), this.material.setColor4("color", this._color4)
         }
         return this
       }
-      _draw(tt, jt, bt) {
+      _draw(JJ, ZJ, cJ) {
         if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const dt = this.Hx().HI();
-        return this._unIndexed ? dt.drawArraysType(Ct.e.LineListDrawMode, tt.verticesStart, tt.verticesCount, bt) : dt.drawElementsType(Ct.e.LineListDrawMode, tt.indexStart, tt.indexCount, bt), this
+        const eJ = this.rM().TC();
+        return this._unIndexed ? eJ.drawArraysType(FJ.b.LineListDrawMode, JJ.verticesStart, JJ.verticesCount, cJ) : eJ.drawElementsType(FJ.b.LineListDrawMode, JJ.indexStart, JJ.indexCount, cJ), this
       }
-      dispose(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || jt) && this.material?.dispose(!1, !1, !0), super.dispose(tt)
+      dispose(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || ZJ) && this.material?.dispose(!1, !1, !0), super.dispose(JJ)
       }
-      clone(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          bt = arguments.length > 2 ? arguments[2] : void 0;
-        if (jt && void 0 === jt._addToSceneRootNodes) {
-          const bt = jt;
-          return bt.source = this, new pt(tt, this.Hx(), bt.parent, bt.source, bt.doNotCloneChildren)
+      clone(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          cJ = arguments.length > 2 ? arguments[2] : void 0;
+        if (ZJ && void 0 === ZJ._addToSceneRootNodes) {
+          const cJ = ZJ;
+          return cJ.source = this, new SJ(JJ, this.rM(), cJ.parent, cJ.source, cJ.doNotCloneChildren)
         }
-        return new pt(tt, this.Hx(), jt, this, bt)
+        return new SJ(JJ, this.rM(), ZJ, this, cJ)
       }
-      createInstance(tt) {
-        const jt = new It(tt, this);
-        if (this.qE) {
-          jt.qE = {};
-          for (const tt in this.qE) jt.qE[tt] = this.qE[tt]
+      createInstance(JJ) {
+        const ZJ = new RJ(JJ, this);
+        if (this.mY) {
+          ZJ.mY = {};
+          for (const JJ in this.mY) ZJ.mY[JJ] = this.mY[JJ]
         }
-        return jt
+        return ZJ
       }
-      serialize(tt) {
-        super.serialize(tt), tt.color = this.color.RKt(), tt.alpha = this.alpha
+      serialize(JJ) {
+        super.serialize(JJ), JJ.color = this.color.gsJ(), JJ.alpha = this.alpha
       }
-      static Parse(tt, jt) {
-        const bt = new pt(tt.name, jt);
-        return bt.color = Kt.b.FromArray(tt.color), bt.alpha = tt.alpha, bt
+      static Parse(JJ, ZJ) {
+        const cJ = new SJ(JJ.name, ZJ);
+        return cJ.color = nJ.b.FromArray(JJ.color), cJ.alpha = JJ.alpha, cJ
       }
     }
-    pt.ForceGLSL = !1;
-    class It extends Qt.d {
-      constructor(tt, jt) {
-        super(tt, jt), this.intersectionThreshold = jt.intersectionThreshold
+    SJ.ForceGLSL = !1;
+    class RJ extends xJ.e {
+      constructor(JJ, ZJ) {
+        super(JJ, ZJ), this.intersectionThreshold = ZJ.intersectionThreshold
       }
       getClassName() {
         return "InstancedLinesMesh"
       }
     }
-    let Tt = !1;
+    let CJ = !1;
 
-    function nt() {
-      Tt || (Tt = !0, Dt.d._LinesMeshParser = (tt, jt) => pt.Parse(tt, jt))
-    }(dt = pt.prototype).enableEdgesRendering ?? (dt.enableEdgesRendering = (0, Vt.j)("LinesMesh", "enableEdgesRendering")), (qt = It.prototype).enableEdgesRendering ?? (qt.enableEdgesRendering = (0, Vt.j)("InstancedLinesMesh", "enableEdgesRendering"))
+    function tJ() {
+      CJ || (CJ = !0, PJ.b._LinesMeshParser = (JJ, ZJ) => SJ.Parse(JJ, ZJ))
+    }(eJ = SJ.prototype).enableEdgesRendering ?? (eJ.enableEdgesRendering = (0, hJ.g)("LinesMesh", "enableEdgesRendering")), (sJ = RJ.prototype).enableEdgesRendering ?? (sJ.enableEdgesRendering = (0, hJ.g)("InstancedLinesMesh", "enableEdgesRendering"))
   },
-  40185: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Kt
+  40249: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => nJ
     });
-    var dt = bt(40187);
-    const qt = (tt, jt, bt) => tt ? tt.getClassName && "Mesh" === tt.getClassName() ? null : !tt.getClassName || "SubMesh" !== tt.getClassName() && "PhysicsBody" !== tt.getClassName() ? tt.clone ? tt.clone() : Array.isArray(tt) ? tt.slice() : bt && "object" === typeof tt ? {
-      ...tt
-    } : null : tt.clone(jt) : null;
-    class Kt {
-      static DeepCopy(tt, jt, bt, Kt) {
-        let Wt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Dt = function(tt) {
-          const jt = [];
+    var eJ = cJ(40256);
+    const sJ = (JJ, ZJ, cJ) => JJ ? JJ.getClassName && "Mesh" === JJ.getClassName() ? null : !JJ.getClassName || "SubMesh" !== JJ.getClassName() && "PhysicsBody" !== JJ.getClassName() ? JJ.clone ? JJ.clone() : Array.isArray(JJ) ? JJ.slice() : cJ && "object" === typeof JJ ? {
+      ...JJ
+    } : null : JJ.clone(ZJ) : null;
+    class nJ {
+      static DeepCopy(JJ, ZJ, cJ, nJ) {
+        let WJ = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const PJ = function(JJ) {
+          const ZJ = [];
           do {
-            const bt = Object.getOwnPropertyNames(tt);
-            for (const tt of bt) - 1 === jt.indexOf(tt) && jt.push(tt)
-          } while (tt = Object.getPrototypeOf(tt));
-          return jt
-        }(tt);
-        for (const Ct of Dt) {
-          if ("_" === Ct[0] && (!Kt || -1 === Kt.indexOf(Ct))) continue;
-          if (Ct.endsWith("Observable")) continue;
-          if (bt && -1 !== bt.indexOf(Ct)) continue;
-          const Dt = tt[Ct],
-            Jt = typeof Dt;
-          if ("function" !== Jt) try {
-            if ("object" === Jt)
-              if (Dt instanceof Uint8Array) jt[Ct] = Uint8Array.from(Dt);
-              else if (Dt instanceof Array) {
-              if (jt[Ct] = [], Dt.length > 0)
-                if ("object" == typeof Dt[0])
-                  for (let tt = 0; tt < Dt.length; tt++) {
-                    const bt = qt(Dt[tt], jt, Wt); - 1 === jt[Ct].indexOf(bt) && jt[Ct].push(bt)
-                  } else jt[Ct] = Dt.slice(0)
-            } else jt[Ct] = qt(Dt, jt, Wt);
-            else jt[Ct] = Dt
-          } catch (Qt) {
-            dt.d.Warn(Qt.message)
+            const cJ = Object.getOwnPropertyNames(JJ);
+            for (const JJ of cJ) - 1 === ZJ.indexOf(JJ) && ZJ.push(JJ)
+          } while (JJ = Object.getPrototypeOf(JJ));
+          return ZJ
+        }(JJ);
+        for (const FJ of PJ) {
+          if ("_" === FJ[0] && (!nJ || -1 === nJ.indexOf(FJ))) continue;
+          if (FJ.endsWith("Observable")) continue;
+          if (cJ && -1 !== cJ.indexOf(FJ)) continue;
+          const PJ = JJ[FJ],
+            iJ = typeof PJ;
+          if ("function" !== iJ) try {
+            if ("object" === iJ)
+              if (PJ instanceof Uint8Array) ZJ[FJ] = Uint8Array.from(PJ);
+              else if (PJ instanceof Array) {
+              if (ZJ[FJ] = [], PJ.length > 0)
+                if ("object" == typeof PJ[0])
+                  for (let JJ = 0; JJ < PJ.length; JJ++) {
+                    const cJ = sJ(PJ[JJ], ZJ, WJ); - 1 === ZJ[FJ].indexOf(cJ) && ZJ[FJ].push(cJ)
+                  } else ZJ[FJ] = PJ.slice(0)
+            } else ZJ[FJ] = sJ(PJ, ZJ, WJ);
+            else ZJ[FJ] = PJ
+          } catch (xJ) {
+            eJ.b.Warn(xJ.message)
           }
         }
       }
     }
   },
-  39409: (tt, jt, bt) => {
-    function dt() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (tt => {
-        const jt = 16 * Math.random() | 0;
-        return ("x" === tt ? jt : 3 & jt | 8).toString(16)
+  39407: (JJ, ZJ, cJ) => {
+    function eJ() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (JJ => {
+        const ZJ = 16 * Math.random() | 0;
+        return ("x" === JJ ? ZJ : 3 & ZJ | 8).toString(16)
       }))
     }
-    bt.d(jt, {
-      d: () => dt
+    cJ.d(ZJ, {
+      c: () => eJ
     })
   },
-  40187: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => dt
+  40256: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => eJ
     });
-    class dt {
-      static _CheckLimit(tt, jt) {
-        let bt = dt._LogLimitOutputs[tt];
-        return bt ? bt.current++ : (bt = {
-          limit: jt,
+    class eJ {
+      static _CheckLimit(JJ, ZJ) {
+        let cJ = eJ._LogLimitOutputs[JJ];
+        return cJ ? cJ.current++ : (cJ = {
+          limit: ZJ,
           current: 1
-        }, dt._LogLimitOutputs[tt] = bt), bt.current <= bt.limit
+        }, eJ._LogLimitOutputs[JJ] = cJ), cJ.current <= cJ.limit
       }
-      static _GenerateLimitMessage(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const bt = dt._LogLimitOutputs[tt];
-        if (!bt || !dt.MessageLimitReached) return;
-        const qt = this._Levels[jt];
-        bt.current === bt.limit && dt[qt.name](dt.MessageLimitReached.replace(/%LIMIT%/g, "" + bt.limit).replace(/%TYPE%/g, qt.name ?? ""))
+      static _GenerateLimitMessage(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const cJ = eJ._LogLimitOutputs[JJ];
+        if (!cJ || !eJ.MessageLimitReached) return;
+        const sJ = this._Levels[ZJ];
+        cJ.current === cJ.limit && eJ[sJ.name](eJ.MessageLimitReached.replace(/%LIMIT%/g, "" + cJ.limit).replace(/%TYPE%/g, sJ.name ?? ""))
       }
-      static _AddLogEntry(tt) {
-        dt._LogCache = tt + dt._LogCache, dt.OnNewCacheEntry && dt.OnNewCacheEntry(tt)
+      static _AddLogEntry(JJ) {
+        eJ._LogCache = JJ + eJ._LogCache, eJ.OnNewCacheEntry && eJ.OnNewCacheEntry(JJ)
       }
-      static _FormatMessage(tt) {
-        const jt = tt => tt < 10 ? "0" + tt : "" + tt,
-          bt = new Date;
-        return "[" + jt(bt.getHours()) + ":" + jt(bt.getMinutes()) + ":" + jt(bt.getSeconds()) + "]: " + tt
+      static _FormatMessage(JJ) {
+        const ZJ = JJ => JJ < 10 ? "0" + JJ : "" + JJ,
+          cJ = new Date;
+        return "[" + ZJ(cJ.getHours()) + ":" + ZJ(cJ.getMinutes()) + ":" + ZJ(cJ.getSeconds()) + "]: " + JJ
       }
-      static _LogDisabled(tt, jt) {}
+      static _LogDisabled(JJ, ZJ) {}
       static _LogEnabled() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          jt = arguments.length > 1 ? arguments[1] : void 0,
-          bt = arguments.length > 2 ? arguments[2] : void 0;
-        const qt = Array.isArray(jt) ? jt[0] : jt;
-        if (void 0 !== bt && !dt._CheckLimit(qt, bt)) return;
-        const Kt = dt._FormatMessage(qt),
-          Wt = this._Levels[tt],
-          Dt = Array.isArray(jt) ? jt.slice(1) : [];
-        Wt.logFunc && Wt.logFunc("BJS - " + Kt, ...Dt);
-        const Qt = `<div style='color:${Wt.color}'>${Kt}</div><br>`;
-        dt._AddLogEntry(Qt), dt._GenerateLimitMessage(qt, tt)
+        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ZJ = arguments.length > 1 ? arguments[1] : void 0,
+          cJ = arguments.length > 2 ? arguments[2] : void 0;
+        const sJ = Array.isArray(ZJ) ? ZJ[0] : ZJ;
+        if (void 0 !== cJ && !eJ._CheckLimit(sJ, cJ)) return;
+        const nJ = eJ._FormatMessage(sJ),
+          WJ = this._Levels[JJ],
+          PJ = Array.isArray(ZJ) ? ZJ.slice(1) : [];
+        WJ.logFunc && WJ.logFunc("BJS - " + nJ, ...PJ);
+        const xJ = `<div style='color:${WJ.color}'>${nJ}</div><br>`;
+        eJ._AddLogEntry(xJ), eJ._GenerateLimitMessage(sJ, JJ)
       }
       static get LogCache() {
-        return dt._LogCache
+        return eJ._LogCache
       }
       static ClearLogCache() {
-        dt._LogCache = "", dt._LogLimitOutputs = {}, dt.errorsCount = 0
+        eJ._LogCache = "", eJ._LogLimitOutputs = {}, eJ.errorsCount = 0
       }
-      static set LogLevels(tt) {
-        dt.Log = dt._LogDisabled, dt.Warn = dt._LogDisabled, dt.Error = dt._LogDisabled;
-        const jt = [dt.MessageLogLevel, dt.WarningLogLevel, dt.ErrorLogLevel];
-        for (const bt of jt)
-          if ((tt & bt) === bt) {
-            const tt = this._Levels[bt];
-            dt[tt.name] = dt._LogEnabled.bind(dt, bt)
+      static set LogLevels(JJ) {
+        eJ.Log = eJ._LogDisabled, eJ.Warn = eJ._LogDisabled, eJ.Error = eJ._LogDisabled;
+        const ZJ = [eJ.MessageLogLevel, eJ.WarningLogLevel, eJ.ErrorLogLevel];
+        for (const cJ of ZJ)
+          if ((JJ & cJ) === cJ) {
+            const JJ = this._Levels[cJ];
+            eJ[JJ.name] = eJ._LogEnabled.bind(eJ, cJ)
           }
       }
     }
-    dt.NoneLogLevel = 0, dt.MessageLogLevel = 1, dt.WarningLogLevel = 2, dt.ErrorLogLevel = 4, dt.AllLogLevel = 7, dt.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", dt._LogCache = "", dt._LogLimitOutputs = {}, dt._Levels = [{}, {
+    eJ.NoneLogLevel = 0, eJ.MessageLogLevel = 1, eJ.WarningLogLevel = 2, eJ.ErrorLogLevel = 4, eJ.AllLogLevel = 7, eJ.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", eJ._LogCache = "", eJ._LogLimitOutputs = {}, eJ._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -828,15 +828,15 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], dt.errorsCount = 0, dt.Log = dt._LogEnabled.bind(dt, dt.MessageLogLevel), dt.Warn = dt._LogEnabled.bind(dt, dt.WarningLogLevel), dt.Error = dt._LogEnabled.bind(dt, dt.ErrorLogLevel)
+    }], eJ.errorsCount = 0, eJ.Log = eJ._LogEnabled.bind(eJ, eJ.MessageLogLevel), eJ.Warn = eJ._LogEnabled.bind(eJ, eJ.WarningLogLevel), eJ.Error = eJ._LogEnabled.bind(eJ, eJ.ErrorLogLevel)
   },
-  41896: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => dt.f
+  42033: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => eJ.h
     });
-    var dt = bt(41904);
-    (0, dt.c)()
+    var eJ = cJ(42035);
+    (0, eJ.e)()
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

@@ -1,266 +1,266 @@
 export const id = 222;
 export const ids = [222];
 export const modules = {
-  37789: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      isMoreOptionsInFooter: () => Zt,
-      showOnboardingPopup: () => Pt
+  37860: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      isMoreOptionsInFooter: () => OJ,
+      showOnboardingPopup: () => KJ
     });
-    var dt = bt(44),
-      qt = bt(1204),
-      Kt = bt(1461),
-      Wt = bt(1545),
-      Dt = bt(1130),
-      Qt = bt(5029),
-      Ct = bt(1653),
-      Jt = bt(348),
-      Vt = bt(1649),
-      pt = bt(3099),
-      It = bt(1116),
-      Tt = bt.n(It),
-      nt = bt(1145),
-      ot = bt(37795),
-      rt = bt(3256),
-      it = bt(4748),
-      Rt = bt(1136),
-      zt = bt(1434),
-      lt = bt(1317);
-    const Bt = "OnboardingMorePanel";
+    var eJ = cJ(45),
+      sJ = cJ(1201),
+      nJ = cJ(1427),
+      WJ = cJ(1536),
+      PJ = cJ(1134),
+      xJ = cJ(5078),
+      FJ = cJ(1660),
+      iJ = cJ(378),
+      hJ = cJ(1656),
+      SJ = cJ(3198),
+      RJ = cJ(1116),
+      CJ = cJ.n(RJ),
+      tJ = cJ(1140),
+      gJ = cJ(37866),
+      pJ = cJ(3380),
+      qJ = cJ(4824),
+      jJ = cJ(1138),
+      IJ = cJ(1409),
+      wJ = cJ(1317);
+    const LJ = "OnboardingMorePanel";
 
-    function Yt(tt) {
+    function AJ(JJ) {
       let {
-        open: jt,
-        onToggle: bt
-      } = tt;
+        open: ZJ,
+        onToggle: cJ
+      } = JJ;
       const {
-        t: dt
-      } = (0, qt.J)();
-      return (0, lt.jsxs)("button", {
+        t: eJ
+      } = (0, sJ.y)();
+      return (0, wJ.jsxs)("button", {
         type: "button",
         className: "OnboardingMoreOptions",
-        "aria-expanded": jt,
-        "aria-controls": jt ? Bt : void 0,
+        "aria-expanded": ZJ,
+        "aria-controls": ZJ ? LJ : void 0,
         onClick: () => {
-          jt || (0, Qt.l)("more"), bt()
+          ZJ || (0, xJ.o)("more"), cJ()
         },
-        children: [dt("homePage:onboardingMoreOptions"), (0, lt.jsx)(zt.d, {
-          name: jt ? "caret-up" : "caret-down"
+        children: [eJ("homePage:onboardingMoreOptions"), (0, wJ.jsx)(IJ.e, {
+          name: ZJ ? "caret-up" : "caret-down"
         })]
       })
     }
-    const Nt = Object.entries(Ct.c).filter((tt => {
-      let [, jt] = tt;
-      return "default" === jt.cosmeticPack
+    const bJ = Object.entries(FJ.d).filter((JJ => {
+      let [, ZJ] = JJ;
+      return "default" === ZJ.cosmeticPack
     }));
 
-    function vt(tt) {
-      return Vt.d.default.colourGroups[tt].colours.map(((tt, jt) => {
+    function EJ(JJ) {
+      return hJ.d.default.colourGroups[JJ].colours.map(((JJ, ZJ) => {
         let {
-          rbg: bt,
-          order: dt
-        } = tt;
+          rbg: cJ,
+          order: eJ
+        } = JJ;
         return {
-          rbg: bt,
-          order: dt,
-          index: jt
+          rbg: cJ,
+          order: eJ,
+          index: ZJ
         }
-      })).sort(((tt, jt) => tt.order - jt.order))
+      })).sort(((JJ, ZJ) => JJ.order - ZJ.order))
     }
-    const Ot = vt("eyes"),
-      St = vt("skin");
+    const HJ = EJ("eyes"),
+      aJ = EJ("skin");
 
-    function Mt(tt, jt) {
-      var bt;
-      if (void 0 === jt || "default" !== (null === (bt = (0, pt.n)(tt, jt)) || void 0 === bt ? void 0 : bt.cosmeticPack)) return null;
-      const dt = (0, pt.k)(jt);
-      return dt && [dt[0], Number(dt[1])]
-    }
-
-    function Ht(tt, jt, bt) {
-      return `${tt}_${jt}_${bt}`
+    function vJ(JJ, ZJ) {
+      var cJ;
+      if (void 0 === ZJ || "default" !== (null === (cJ = (0, SJ.k)(JJ, ZJ)) || void 0 === cJ ? void 0 : cJ.cosmeticPack)) return null;
+      const eJ = (0, SJ.i)(ZJ);
+      return eJ && [eJ[0], Number(eJ[1])]
     }
 
-    function ct(tt) {
+    function zJ(JJ, ZJ, cJ) {
+      return `${JJ}_${ZJ}_${cJ}`
+    }
+
+    function QJ(JJ) {
       let {
-        label: jt,
-        colours: bt,
-        picked: dt,
-        onPick: Kt
-      } = tt;
+        label: ZJ,
+        colours: cJ,
+        picked: eJ,
+        onPick: nJ
+      } = JJ;
       const {
-        t: Wt
-      } = (0, qt.J)();
-      return (0, lt.jsxs)("div", {
+        t: WJ
+      } = (0, sJ.y)();
+      return (0, wJ.jsxs)("div", {
         className: "OnboardingColours",
-        children: [(0, lt.jsx)("div", {
+        children: [(0, wJ.jsx)("div", {
           className: "OnboardingColoursLabel",
-          children: jt
-        }), (0, lt.jsx)("div", {
+          children: ZJ
+        }), (0, wJ.jsx)("div", {
           className: "OnboardingSwatches",
           role: "radiogroup",
-          "aria-label": jt,
-          children: bt.map(((tt, jt) => {
+          "aria-label": ZJ,
+          children: cJ.map(((JJ, ZJ) => {
             let {
-              rbg: bt,
-              index: qt
-            } = tt;
-            return (0, lt.jsx)("button", {
+              rbg: cJ,
+              index: sJ
+            } = JJ;
+            return (0, wJ.jsx)("button", {
               type: "button",
-              className: Tt()("OnboardingSwatch", {
-                OnboardingSwatchSelected: qt === dt
+              className: CJ()("OnboardingSwatch", {
+                OnboardingSwatchSelected: sJ === eJ
               }),
               style: {
-                backgroundColor: `rgb(${bt.join(",")})`
+                backgroundColor: `rgb(${cJ.join(",")})`
               },
               role: "radio",
-              "aria-checked": qt === dt,
-              "aria-label": Wt("homePage:onboardingColour", {
-                number: jt + 1
+              "aria-checked": sJ === eJ,
+              "aria-label": WJ("homePage:onboardingColour", {
+                number: ZJ + 1
               }),
               onClick: () => {
-                Kt(qt)
+                nJ(sJ)
               }
-            }, qt)
+            }, sJ)
           }))
         })]
       })
     }
 
-    function st(tt) {
+    function VJ(JJ) {
       let {
-        moreOptions: jt,
-        onToggleMoreOptions: bt,
-        moreOptionsBelowPresets: Kt
-      } = tt;
+        moreOptions: ZJ,
+        onToggleMoreOptions: cJ,
+        moreOptionsBelowPresets: nJ
+      } = JJ;
       const {
-        t: Wt
-      } = (0, qt.J)(), {
-        userContext: Dt,
-        isUserContextUpdating: Ct
-      } = (0, Rt.d)(), [, Vt] = (0, dt.useReducer)((tt => tt + 1), 0), pt = (0, dt.useRef)({}), It = (0, dt.useRef)(null), zt = (0, dt.useRef)({}), vt = (0, it.e)(), st = {
-        ...Dt.getPlayerCosmetics(),
-        ...It.current
-      }, mt = (0, dt.useRef)(null);
-      (0, dt.useEffect)((() => {
-        var tt;
-        jt && (null === (tt = mt.current) || void 0 === tt || tt.scrollIntoView({
+        t: WJ
+      } = (0, sJ.y)(), {
+        userContext: PJ,
+        isUserContextUpdating: FJ
+      } = (0, jJ.b)(), [, hJ] = (0, eJ.useReducer)((JJ => JJ + 1), 0), SJ = (0, eJ.useRef)({}), RJ = (0, eJ.useRef)(null), IJ = (0, eJ.useRef)({}), EJ = (0, qJ.b)(), VJ = {
+        ...PJ.getPlayerCosmetics(),
+        ...RJ.current
+      }, GJ = (0, eJ.useRef)(null);
+      (0, eJ.useEffect)((() => {
+        var JJ;
+        ZJ && (null === (JJ = GJ.current) || void 0 === JJ || JJ.scrollIntoView({
           block: "nearest"
         }))
-      }), [jt]);
-      const et = (tt, jt) => {
-          (0, ot.b)(tt, Object.entries(jt)), vt.current ? Vt() : tt.publishUpdateIfCurrent()
+      }), [ZJ]);
+      const kJ = (JJ, ZJ) => {
+          (0, gJ.b)(JJ, Object.entries(ZJ)), EJ.current ? hJ() : JJ.publishUpdateIfCurrent()
         },
-        Ut = function(tt) {
+        dJ = function(JJ) {
           let {
-            isDefault: jt = !1
+            isDefault: ZJ = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const bt = {
-            ...!Ct && Dt.isLoggedIn() ? zt.current : It.current,
-            ...tt
+          const cJ = {
+            ...!FJ && PJ.isLoggedIn() ? IJ.current : RJ.current,
+            ...JJ
           };
-          if (!Ct) return It.current = null, zt.current = {}, void et(Dt, bt);
-          It.current = bt, jt || (zt.current = {
-            ...zt.current,
-            ...tt
-          }), Vt(), nt.userContextManager.getCurrentUserContext().then((tt => {
-            if (It.current !== bt) return;
-            It.current = null;
-            const jt = zt.current;
-            zt.current = {};
-            const dt = tt.isLoggedIn() ? jt : bt;
-            0 !== Object.keys(dt).length ? et(tt, dt) : vt.current && Vt()
-          })).catch((tt => {
-            console.warn("Couldn't put on the onboarding look held for the account", tt), It.current === bt && (It.current = null, zt.current = {}, vt.current && Vt())
+          if (!FJ) return RJ.current = null, IJ.current = {}, void kJ(PJ, cJ);
+          RJ.current = cJ, ZJ || (IJ.current = {
+            ...IJ.current,
+            ...JJ
+          }), hJ(), tJ.userContextManager.getCurrentUserContext().then((JJ => {
+            if (RJ.current !== cJ) return;
+            RJ.current = null;
+            const ZJ = IJ.current;
+            IJ.current = {};
+            const eJ = JJ.isLoggedIn() ? ZJ : cJ;
+            0 !== Object.keys(eJ).length ? kJ(JJ, eJ) : EJ.current && hJ()
+          })).catch((JJ => {
+            console.warn("Couldn't put on the onboarding look held for the account", JJ), RJ.current === cJ && (RJ.current = null, IJ.current = {}, EJ.current && hJ())
           }))
         },
-        Gt = (0, dt.useRef)(!1);
-      (0, dt.useEffect)((() => {
-        Gt.current || (Gt.current = !0, !Ct && Dt.isLoggedIn() || Ut((0, Jt.hc)(Nt)[1].cosmetics, {
+        MJ = (0, eJ.useRef)(!1);
+      (0, eJ.useEffect)((() => {
+        MJ.current || (MJ.current = !0, !FJ && PJ.isLoggedIn() || dJ((0, iJ.qc)(bJ)[1].cosmetics, {
           isDefault: !0
         }))
-      }), []), (0, dt.useEffect)((() => () => {
-        Dt.publishUpdateIfCurrent()
-      }), [Dt]);
-      const xt = Mt("eyes", st.eyes),
-        ht = Mt("skin", st.skin);
-      return (0, lt.jsxs)(lt.Fragment, {
-        children: [(0, lt.jsx)("div", {
+      }), []), (0, eJ.useEffect)((() => () => {
+        PJ.publishUpdateIfCurrent()
+      }), [PJ]);
+      const YJ = vJ("eyes", VJ.eyes),
+        uJ = vJ("skin", VJ.skin);
+      return (0, wJ.jsxs)(wJ.Fragment, {
+        children: [(0, wJ.jsx)("div", {
           className: "OnboardingPresets",
-          children: Nt.map(((tt, jt) => {
-            let [bt, {
-              cosmetics: dt
-            }] = tt;
-            const qt = function(tt, jt) {
-              return Object.entries(jt).every((jt => {
-                let [bt, dt] = jt;
-                return "skin" === bt || ("eyes" === bt ? (null === (qt = Mt("eyes", tt.eyes)) || void 0 === qt ? void 0 : qt[0]) === (null === (Kt = Mt("eyes", dt)) || void 0 === Kt ? void 0 : Kt[0]) : tt[bt] === dt);
-                var qt, Kt
+          children: bJ.map(((JJ, ZJ) => {
+            let [cJ, {
+              cosmetics: eJ
+            }] = JJ;
+            const sJ = function(JJ, ZJ) {
+              return Object.entries(ZJ).every((ZJ => {
+                let [cJ, eJ] = ZJ;
+                return "skin" === cJ || ("eyes" === cJ ? (null === (sJ = vJ("eyes", JJ.eyes)) || void 0 === sJ ? void 0 : sJ[0]) === (null === (nJ = vJ("eyes", eJ)) || void 0 === nJ ? void 0 : nJ[0]) : JJ[cJ] === eJ);
+                var sJ, nJ
               }))
-            }(st, dt);
-            return (0, lt.jsx)("button", {
+            }(VJ, eJ);
+            return (0, wJ.jsx)("button", {
               type: "button",
-              className: Tt()("OnboardingPreset", {
-                OnboardingPresetSelected: qt
+              className: CJ()("OnboardingPreset", {
+                OnboardingPresetSelected: sJ
               }),
-              "aria-label": Wt("homePage:onboardingPreset", {
-                number: jt + 1
+              "aria-label": WJ("homePage:onboardingPreset", {
+                number: ZJ + 1
               }),
-              "aria-pressed": qt,
+              "aria-pressed": sJ,
               onClick: () => {
-                (0, Qt.l)(`preset.${bt}`);
+                (0, xJ.o)(`preset.${cJ}`);
                 const {
-                  eyes: tt,
-                  skin: jt
-                } = pt.current;
-                Ut({
-                  ...dt,
-                  ...void 0 !== tt && {
-                    eyes: Ht("eyes", Mt("eyes", dt.eyes)[0], tt)
+                  eyes: JJ,
+                  skin: ZJ
+                } = SJ.current;
+                dJ({
+                  ...eJ,
+                  ...void 0 !== JJ && {
+                    eyes: zJ("eyes", vJ("eyes", eJ.eyes)[0], JJ)
                   },
-                  ...void 0 !== jt && {
-                    skin: Ht("skin", "0", jt)
+                  ...void 0 !== ZJ && {
+                    skin: zJ("skin", "0", ZJ)
                   }
                 })
               },
-              children: (0, lt.jsx)("div", {
+              children: (0, wJ.jsx)("div", {
                 className: "OnboardingPresetImage",
                 style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${bt}_preview.png)`
+                  backgroundImage: `url(/textures/charSkins/previews/character_${cJ}_preview.png)`
                 }
               })
-            }, bt)
+            }, cJ)
           }))
-        }), Kt && (0, lt.jsx)(Yt, {
-          open: jt,
-          onToggle: bt
-        }), jt && (0, lt.jsxs)("div", {
-          ref: mt,
-          id: Bt,
+        }), nJ && (0, wJ.jsx)(AJ, {
+          open: ZJ,
+          onToggle: cJ
+        }), ZJ && (0, wJ.jsxs)("div", {
+          ref: GJ,
+          id: LJ,
           className: "OnboardingMore",
-          children: [(0, lt.jsx)("div", {
+          children: [(0, wJ.jsx)("div", {
             className: "OnboardingMorePreview",
-            children: (0, lt.jsx)(rt.c, {
-              cosmetics: st
+            children: (0, wJ.jsx)(pJ.b, {
+              cosmetics: VJ
             })
-          }), (0, lt.jsxs)("div", {
+          }), (0, wJ.jsxs)("div", {
             className: "OnboardingMoreColours",
-            children: [(0, lt.jsx)(ct, {
-              label: Wt("homePage:onboardingEyeColour"),
-              colours: Ot,
-              picked: null === xt || void 0 === xt ? void 0 : xt[1],
-              onPick: tt => {
-                var jt;
-                (0, Qt.l)("eyes"), pt.current.eyes = tt, Ut({
-                  eyes: Ht("eyes", null !== (jt = null === xt || void 0 === xt ? void 0 : xt[0]) && void 0 !== jt ? jt : "0", tt)
+            children: [(0, wJ.jsx)(QJ, {
+              label: WJ("homePage:onboardingEyeColour"),
+              colours: HJ,
+              picked: null === YJ || void 0 === YJ ? void 0 : YJ[1],
+              onPick: JJ => {
+                var ZJ;
+                (0, xJ.o)("eyes"), SJ.current.eyes = JJ, dJ({
+                  eyes: zJ("eyes", null !== (ZJ = null === YJ || void 0 === YJ ? void 0 : YJ[0]) && void 0 !== ZJ ? ZJ : "0", JJ)
                 })
               }
-            }), (0, lt.jsx)(ct, {
-              label: Wt("homePage:onboardingSkinColour"),
-              colours: St,
-              picked: null === ht || void 0 === ht ? void 0 : ht[1],
-              onPick: tt => {
-                (0, Qt.l)("skin"), pt.current.skin = tt, Ut({
-                  skin: Ht("skin", "0", tt)
+            }), (0, wJ.jsx)(QJ, {
+              label: WJ("homePage:onboardingSkinColour"),
+              colours: aJ,
+              picked: null === uJ || void 0 === uJ ? void 0 : uJ[1],
+              onPick: JJ => {
+                (0, xJ.o)("skin"), SJ.current.skin = JJ, dJ({
+                  skin: zJ("skin", "0", JJ)
                 })
               }
             })]
@@ -268,371 +268,371 @@ export const modules = {
         })]
       })
     }
-    var mt = bt(1295),
-      et = bt(16),
-      Ut = bt(35333),
-      Gt = bt(1427),
-      xt = bt(1814);
+    var GJ = cJ(1297),
+      kJ = cJ(16),
+      dJ = cJ(35363),
+      MJ = cJ(1400),
+      YJ = cJ(1803);
 
-    function ht(tt) {
+    function uJ(JJ) {
       const {
-        t: jt
-      } = (0, qt.J)(), {
-        userContext: bt,
-        isUserContextUpdating: Kt
-      } = (0, Rt.d)(), Dt = Kt ? null : bt.getPlayerName(), Ct = (0, dt.useRef)(null), [Jt, Vt] = (0, dt.useState)((() => null === Dt ? (0, mt.e)() : null)), [pt, It] = (0, dt.useState)(null), [Tt, nt] = (0, dt.useState)(!1), ot = (0, dt.useRef)("tJ"), rt = (0, it.e)(), Bt = (0, dt.useRef)(null !== Jt), Yt = (0, dt.useRef)(!1), Nt = (0, dt.useRef)(null), vt = null !== Jt && void 0 !== Jt ? Jt : Dt, Ot = (0, dt.useRef)(null), St = tt => {
-        Ct.current && (Ct.current.value = tt), Vt(tt)
-      }, Mt = (0, dt.useRef)(!1);
-      (0, dt.useEffect)((() => {
-        var tt, jt;
-        !Tt && Mt.current && (Mt.current = !1, null === (tt = Ct.current) || void 0 === tt || tt.focus(), null === (jt = Ct.current) || void 0 === jt || jt.select())
-      }), [Tt]);
-      const Ht = (0, dt.useRef)(null);
-      (0, dt.useEffect)((() => {
-        var tt;
-        null !== pt && (null === (tt = Ht.current) || void 0 === tt || tt.scrollIntoView({
+        t: ZJ
+      } = (0, sJ.y)(), {
+        userContext: cJ,
+        isUserContextUpdating: nJ
+      } = (0, jJ.b)(), PJ = nJ ? null : cJ.getPlayerName(), FJ = (0, eJ.useRef)(null), [iJ, hJ] = (0, eJ.useState)((() => null === PJ ? (0, GJ.h)() : null)), [SJ, RJ] = (0, eJ.useState)(null), [CJ, tJ] = (0, eJ.useState)(!1), gJ = (0, eJ.useRef)("Ih"), pJ = (0, qJ.b)(), LJ = (0, eJ.useRef)(null !== iJ), AJ = (0, eJ.useRef)(!1), bJ = (0, eJ.useRef)(null), EJ = null !== iJ && void 0 !== iJ ? iJ : PJ, HJ = (0, eJ.useRef)(null), aJ = JJ => {
+        FJ.current && (FJ.current.value = JJ), hJ(JJ)
+      }, vJ = (0, eJ.useRef)(!1);
+      (0, eJ.useEffect)((() => {
+        var JJ, ZJ;
+        !CJ && vJ.current && (vJ.current = !1, null === (JJ = FJ.current) || void 0 === JJ || JJ.focus(), null === (ZJ = FJ.current) || void 0 === ZJ || ZJ.select())
+      }), [CJ]);
+      const zJ = (0, eJ.useRef)(null);
+      (0, eJ.useEffect)((() => {
+        var JJ;
+        null !== SJ && (null === (JJ = zJ.current) || void 0 === JJ || JJ.scrollIntoView({
           block: "nearest"
         }))
-      }), [pt]);
-      const ct = (tt, jt) => {
-        const bt = document.activeElement === Ct.current || Mt.current;
-        nt(!0), It(null), tt.then((tt => {
-          rt.current && (nt(!1), Mt.current = bt, jt(tt))
+      }), [SJ]);
+      const QJ = (JJ, ZJ) => {
+        const cJ = document.activeElement === FJ.current || vJ.current;
+        tJ(!0), RJ(null), JJ.then((JJ => {
+          pJ.current && (tJ(!1), vJ.current = cJ, ZJ(JJ))
         }))
       };
-      (0, dt.useEffect)((() => {
-        var tt, jt;
-        et.e.get("isTouchScreen") || (null === (tt = Ct.current) || void 0 === tt || tt.focus(), null === (jt = Ct.current) || void 0 === jt || jt.select())
+      (0, eJ.useEffect)((() => {
+        var JJ, ZJ;
+        kJ.d.get("isTouchScreen") || (null === (JJ = FJ.current) || void 0 === JJ || JJ.focus(), null === (ZJ = FJ.current) || void 0 === ZJ || ZJ.select())
       }), []);
-      const st = () => {
-          (0, Qt.p)(ot.current), tt()
+      const VJ = () => {
+          (0, xJ.p)(gJ.current), JJ()
         },
-        ht = (tt, jt) => {
-          var bt, dt;
-          if (Nt.current === tt) return ot.current = null !== (bt = null === (dt = Ot.current) || void 0 === dt ? void 0 : dt.outcome) && void 0 !== bt ? bt : "tJ", void st();
-          Nt.current = tt, It(jt)
+        uJ = (JJ, ZJ) => {
+          var cJ, eJ;
+          if (bJ.current === JJ) return gJ.current = null !== (cJ = null === (eJ = HJ.current) || void 0 === eJ ? void 0 : eJ.outcome) && void 0 !== cJ ? cJ : "Ih", void VJ();
+          bJ.current = JJ, RJ(ZJ)
         },
-        Zt = tt => "refused" === tt.outcome ? tt.message : jt((0, Ut.e)(tt.failure)),
-        Pt = tt => !(tt.length >= mt.h) && (It({
+        OJ = JJ => "refused" === JJ.outcome ? JJ.message : ZJ((0, dJ.i)(JJ.failure)),
+        KJ = JJ => !(JJ.length >= GJ.n) && (RJ({
           kind: "error",
-          message: jt("homePage:changeNameMinLengthError", {
-            length: mt.h
+          message: ZJ("homePage:changeNameMinLengthError", {
+            length: GJ.n
           })
         }), !0),
-        ut = tt => {
-          var dt, qt, Kt;
-          tt.toLowerCase() !== (null === (dt = null !== (qt = null === (Kt = Ot.current) || void 0 === Kt ? void 0 : Kt.name) && void 0 !== qt ? qt : Dt) || void 0 === dt ? void 0 : dt.toLowerCase()) ? Pt(tt) || ct((0, Ut.b)(bt, tt), (bt => {
-            "taken" !== bt.outcome ? "refused" !== bt.outcome && "failed" !== bt.outcome ? bt.name !== tt ? (ot.current = "suffixed", Ot.current = {
-              name: bt.name,
-              outcome: ot.current
-            }, St(bt.name), It({
+        lJ = JJ => {
+          var eJ, sJ, nJ;
+          JJ.toLowerCase() !== (null === (eJ = null !== (sJ = null === (nJ = HJ.current) || void 0 === nJ ? void 0 : nJ.name) && void 0 !== sJ ? sJ : PJ) || void 0 === eJ ? void 0 : eJ.toLowerCase()) ? KJ(JJ) || QJ((0, dJ.e)(cJ, JJ), (cJ => {
+            "taken" !== cJ.outcome ? "refused" !== cJ.outcome && "failed" !== cJ.outcome ? cJ.name !== JJ ? (gJ.current = "suffixed", HJ.current = {
+              name: cJ.name,
+              outcome: gJ.current
+            }, aJ(cJ.name), RJ({
               kind: "suffixed",
-              taken: tt,
-              name: bt.name
-            })) : st() : ht(tt, {
+              taken: JJ,
+              name: cJ.name
+            })) : VJ() : uJ(JJ, {
               kind: "error",
-              message: Zt(bt)
-            }) : ht(tt, {
+              message: OJ(cJ)
+            }) : uJ(JJ, {
               kind: "error",
-              message: jt("homePage:onboardingNameAllTaken")
+              message: ZJ("homePage:onboardingNameAllTaken")
             })
-          })) : st()
+          })) : VJ()
         };
-      (0, dt.useEffect)((() => {
-        if (!Tt || null !== Dt || !Yt.current) return;
-        const tt = setTimeout((() => {
-          Yt.current = !1, nt(!1), ht(vt, {
+      (0, eJ.useEffect)((() => {
+        if (!CJ || null !== PJ || !AJ.current) return;
+        const JJ = setTimeout((() => {
+          AJ.current = !1, tJ(!1), uJ(EJ, {
             kind: "noAccount"
           })
         }), 2e4);
         return () => {
-          clearTimeout(tt)
+          clearTimeout(JJ)
         }
-      }), [Tt, Dt]), (0, dt.useEffect)((() => {
-        if (null === Dt) return;
-        const tt = Bt.current && "tJ" === ot.current && bt.isLoggedIn();
-        Bt.current = !1, Nt.current = null, "noAccount" === (null === pt || void 0 === pt ? void 0 : pt.kind) && It(null), tt && St(Dt), Yt.current && (Yt.current = !1, nt(!1), ut(tt ? Dt : vt))
-      }), [Dt]);
-      const gt = "error" === (null === pt || void 0 === pt ? void 0 : pt.kind) ? pt.message : "noAccount" === (null === pt || void 0 === pt ? void 0 : pt.kind) ? jt("homePage:onboardingNameNoAccount") : null;
+      }), [CJ, PJ]), (0, eJ.useEffect)((() => {
+        if (null === PJ) return;
+        const JJ = LJ.current && "Ih" === gJ.current && cJ.isLoggedIn();
+        LJ.current = !1, bJ.current = null, "noAccount" === (null === SJ || void 0 === SJ ? void 0 : SJ.kind) && RJ(null), JJ && aJ(PJ), AJ.current && (AJ.current = !1, tJ(!1), lJ(JJ ? PJ : EJ))
+      }), [PJ]);
+      const NJ = "error" === (null === SJ || void 0 === SJ ? void 0 : SJ.kind) ? SJ.message : "noAccount" === (null === SJ || void 0 === SJ ? void 0 : SJ.kind) ? ZJ("homePage:onboardingNameNoAccount") : null;
       return {
-        field: (0, lt.jsxs)("div", {
+        field: (0, wJ.jsxs)("div", {
           className: "OnboardingNameField",
-          ref: Ht,
-          children: [(0, lt.jsx)("div", {
+          ref: zJ,
+          children: [(0, wJ.jsx)("div", {
             className: "OnboardingSubtitle",
-            children: jt("general:name")
-          }), null === vt && (0, lt.jsx)(Gt.b, {}), null !== vt && (0, lt.jsxs)("div", {
+            children: ZJ("general:name")
+          }), null === EJ && (0, wJ.jsx)(MJ.d, {}), null !== EJ && (0, wJ.jsxs)("div", {
             className: "OnboardingNameRow",
-            children: [(0, lt.jsx)(xt.c, {
+            children: [(0, wJ.jsx)(YJ.d, {
               className: "OnboardingNameInput",
-              ariaLabel: jt("general:name"),
-              maxLength: mt.f,
-              defaultValue: vt,
-              domRef: Ct,
-              forcedText: Tt ? vt : null,
+              ariaLabel: ZJ("general:name"),
+              maxLength: GJ.l,
+              defaultValue: EJ,
+              domRef: FJ,
+              forcedText: CJ ? EJ : null,
               onEnter: () => {
-                var tt;
-                null === (tt = Ct.current) || void 0 === tt || tt.blur()
+                var JJ;
+                null === (JJ = FJ.current) || void 0 === JJ || JJ.blur()
               },
-              onValueChange: tt => {
-                const bt = (0, mt.o)(tt);
-                bt !== tt && Ct.current && (Ct.current.value = bt), It(bt !== tt ? {
+              onValueChange: JJ => {
+                const cJ = (0, GJ.r)(JJ);
+                cJ !== JJ && FJ.current && (FJ.current.value = cJ), RJ(cJ !== JJ ? {
                   kind: "error",
-                  message: jt("homePage:nameCharacters")
-                } : null), bt !== vt && (ot.current = "changed"), Vt(bt)
+                  message: ZJ("homePage:nameCharacters")
+                } : null), cJ !== EJ && (gJ.current = "changed"), hJ(cJ)
               }
-            }), (0, lt.jsx)(Wt.f, {
+            }), (0, wJ.jsx)(WJ.e, {
               className: "OnboardingRandomName",
-              ariaLabel: jt("homePage:onboardingRandomName"),
-              disabled: Tt,
+              ariaLabel: ZJ("homePage:onboardingRandomName"),
+              disabled: CJ,
               onClick: () => {
                 (() => {
-                  if (It(null), null === Dt || bt.isLoggedIn()) return St((0, mt.e)()), void(ot.current = "rolled");
-                  ct((0, Ut.j)(bt), (tt => {
-                    var jt, dt;
-                    if ("refused" === tt.outcome || "failed" === tt.outcome) return St(bt.getPlayerName()), ot.current = null !== (jt = null === (dt = Ot.current) || void 0 === dt ? void 0 : dt.outcome) && void 0 !== jt ? jt : "tJ", void It({
+                  if (RJ(null), null === PJ || cJ.isLoggedIn()) return aJ((0, GJ.h)()), void(gJ.current = "rolled");
+                  QJ((0, dJ.o)(cJ), (JJ => {
+                    var ZJ, eJ;
+                    if ("refused" === JJ.outcome || "failed" === JJ.outcome) return aJ(cJ.getPlayerName()), gJ.current = null !== (ZJ = null === (eJ = HJ.current) || void 0 === eJ ? void 0 : eJ.outcome) && void 0 !== ZJ ? ZJ : "Ih", void RJ({
                       kind: "error",
-                      message: Zt(tt)
+                      message: OJ(JJ)
                     });
-                    ot.current = "rolled", Ot.current = {
-                      name: tt.name,
+                    gJ.current = "rolled", HJ.current = {
+                      name: JJ.name,
                       outcome: "rolled"
-                    }, St(tt.name)
+                    }, aJ(JJ.name)
                   }))
                 })()
               },
-              children: (0, lt.jsx)(zt.d, {
+              children: (0, wJ.jsx)(IJ.e, {
                 name: "dice"
               })
             })]
-          }), "suffixed" === (null === pt || void 0 === pt ? void 0 : pt.kind) && (0, lt.jsx)("div", {
+          }), "suffixed" === (null === SJ || void 0 === SJ ? void 0 : SJ.kind) && (0, wJ.jsx)("div", {
             className: "OnboardingNameNote",
-            children: jt("homePage:onboardingNameSuffixed", {
-              taken: pt.taken,
-              name: pt.name
+            children: ZJ("homePage:onboardingNameSuffixed", {
+              taken: SJ.taken,
+              name: SJ.name
             })
-          }), null !== gt && (0, lt.jsx)("div", {
+          }), null !== NJ && (0, wJ.jsx)("div", {
             className: "OnboardingNameNote OnboardingNameError",
-            children: gt
+            children: NJ
           })]
         }),
         submit: () => {
-          if (!Tt && null !== vt) {
-            if (null === Dt) {
-              if (Pt(vt)) return;
-              return Mt.current = document.activeElement === Ct.current, Yt.current = !0, nt(!0), void It(null)
+          if (!CJ && null !== EJ) {
+            if (null === PJ) {
+              if (KJ(EJ)) return;
+              return vJ.current = document.activeElement === FJ.current, AJ.current = !0, tJ(!0), void RJ(null)
             }
-            ut(vt)
+            lJ(EJ)
           }
         },
-        busy: Tt,
-        ready: null !== vt
+        busy: CJ,
+        ready: null !== EJ
       }
     }
 
-    function Zt(tt) {
-      return tt < 500
+    function OJ(JJ) {
+      return JJ < 500
     }
 
-    function Pt() {
-      const tt = {
+    function KJ() {
+      const JJ = {
           finished: !1
         },
-        jt = {
+        ZJ = {
           press: null
         };
-      return Kt.NotificationProvider.showCustomPopup({
-        body: bt => (0, lt.jsx)(ut, {
+      return nJ.NotificationProvider.showCustomPopup({
+        body: cJ => (0, wJ.jsx)(lJ, {
           onFinish: () => {
-            (0, Qt.h)(), tt.finished = !0, bt()
+            (0, xJ.k)(), JJ.finished = !0, cJ()
           },
-          doneRef: jt
+          doneRef: ZJ
         }),
         middleScreenPopupClassName: "OnboardingPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         dismiss: () => {
-          var tt;
-          null === (tt = jt.press) || void 0 === tt || tt.call(jt)
+          var JJ;
+          null === (JJ = ZJ.press) || void 0 === JJ || JJ.call(ZJ)
         },
         onClose: () => {
-          tt.finished || (0, Qt.g)()
+          JJ.finished || (0, xJ.h)()
         }
       })
     }
 
-    function ut(tt) {
+    function lJ(JJ) {
       let {
-        onFinish: jt,
-        doneRef: bt
-      } = tt;
+        onFinish: ZJ,
+        doneRef: cJ
+      } = JJ;
       const {
-        t: Kt
-      } = (0, qt.J)(), Ct = ht(jt), Jt = Ct.ready && !Ct.busy ? Ct.submit : null;
-      (0, dt.useEffect)((() => (bt.press = Jt, () => {
-        bt.press = null
+        t: nJ
+      } = (0, sJ.y)(), FJ = uJ(ZJ), iJ = FJ.ready && !FJ.busy ? FJ.submit : null;
+      (0, eJ.useEffect)((() => (cJ.press = iJ, () => {
+        cJ.press = null
       })));
-      const [Vt, pt] = (0, dt.useState)(!1), It = (0, Dt.l)(((tt, jt) => Zt(jt))), Tt = () => {
-        pt(!Vt)
+      const [hJ, SJ] = (0, eJ.useState)(!1), RJ = (0, PJ.k)(((JJ, ZJ) => OJ(ZJ))), CJ = () => {
+        SJ(!hJ)
       };
-      return (0, dt.useEffect)((() => {
-        (0, Qt.r)()
-      }), []), (0, lt.jsxs)("div", {
+      return (0, eJ.useEffect)((() => {
+        (0, xJ.t)()
+      }), []), (0, wJ.jsxs)("div", {
         className: "Onboarding",
-        children: [(0, lt.jsx)("div", {
+        children: [(0, wJ.jsx)("div", {
           className: "OnboardingTitle",
-          children: Kt("homePage:onboardingTitle")
-        }), (0, lt.jsxs)("div", {
+          children: nJ("homePage:onboardingTitle")
+        }), (0, wJ.jsxs)("div", {
           className: "OnboardingBody",
-          children: [Ct.field, (0, lt.jsx)(st, {
-            moreOptions: Vt,
-            onToggleMoreOptions: Tt,
-            moreOptionsBelowPresets: !It
+          children: [FJ.field, (0, wJ.jsx)(VJ, {
+            moreOptions: hJ,
+            onToggleMoreOptions: CJ,
+            moreOptionsBelowPresets: !RJ
           })]
-        }), (0, lt.jsxs)("div", {
+        }), (0, wJ.jsxs)("div", {
           className: "OnboardingFooter",
-          children: [It && (0, lt.jsx)(Yt, {
-            open: Vt,
-            onToggle: Tt
-          }), (0, lt.jsx)(Wt.q, {
+          children: [RJ && (0, wJ.jsx)(AJ, {
+            open: hJ,
+            onToggle: CJ
+          }), (0, wJ.jsx)(WJ.o, {
             className: "OnboardingPrimaryButton",
             padDefaultFocus: !0,
-            loading: Ct.busy,
-            disabled: !Ct.ready,
-            onClick: Ct.submit,
-            children: Kt("homePage:onboardingDone")
+            loading: FJ.busy,
+            disabled: !FJ.ready,
+            onClick: FJ.submit,
+            children: nJ("homePage:onboardingDone")
           })]
         })]
       })
     }
   },
-  37795: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Wt
+  37866: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => WJ
     });
-    var dt = bt(2063),
-      qt = bt(1590);
-    const Kt = new class {
+    var eJ = cJ(2085),
+      sJ = cJ(1591);
+    const nJ = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(tt, jt) {
-        tt !== this.userContext && this.sendHeld(), this.userContext = tt;
-        for (const [dt, qt] of jt) this.pending.set(dt, qt);
+      save(JJ, ZJ) {
+        JJ !== this.userContext && this.sendHeld(), this.userContext = JJ;
+        for (const [eJ, sJ] of ZJ) this.pending.set(eJ, sJ);
         if (null !== this.timer) return;
-        const bt = this.lastSentAt + 1100 - Date.now();
-        bt <= 0 ? this.send(tt) : (this.timer = setTimeout((() => {
+        const cJ = this.lastSentAt + 1100 - Date.now();
+        cJ <= 0 ? this.send(JJ) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), bt), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), cJ), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(tt) {
-        const jt = Array.from(this.pending, (tt => {
-          let [jt, bt] = tt;
+      send(JJ) {
+        const ZJ = Array.from(this.pending, (JJ => {
+          let [ZJ, cJ] = JJ;
           return {
-            aq: jt,
-            Qq: bt
+            xs: ZJ,
+            Fs: cJ
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), qt.c.updateCosmetics(tt, jt).catch((tt => {
-          console.error("Failed to update cosmetics", tt)
+        this.pending.clear(), this.lastSentAt = Date.now(), sJ.b.updateCosmetics(JJ, ZJ).catch((JJ => {
+          console.error("Failed to update cosmetics", JJ)
         }))
       }
     };
 
-    function Wt(tt, jt) {
-      for (const [bt, dt] of jt) tt.setPlayerCosmetics(bt, dt);
-      if (null === dt.gameBridge.latest("connectedGame").websocketUrl) Kt.save(tt, jt);
+    function WJ(JJ, ZJ) {
+      for (const [cJ, eJ] of ZJ) JJ.setPlayerCosmetics(cJ, eJ);
+      if (null === eJ.gameBridge.latest("connectedGame").websocketUrl) nJ.save(JJ, ZJ);
       else
-        for (const [bt, qt] of jt) dt.gameBridge.send("updateMyCosmetic", {
-          aq: bt,
-          Qq: qt
+        for (const [cJ, sJ] of ZJ) eJ.gameBridge.send("updateMyCosmetic", {
+          xs: cJ,
+          Fs: sJ
         })
     }
   },
-  35333: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => it,
-      e: () => Ct,
-      h: () => nt,
-      j: () => Tt
+  35363: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => qJ,
+      i: () => FJ,
+      l: () => tJ,
+      o: () => CJ
     });
-    var dt = bt(142),
-      qt = bt(1295),
-      Kt = bt(1215),
-      Wt = bt(1145),
-      Dt = bt(1873);
-    const Qt = {
+    var eJ = cJ(150),
+      sJ = cJ(1297),
+      nJ = cJ(1215),
+      WJ = cJ(1140),
+      PJ = cJ(1877);
+    const xJ = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function Ct(tt) {
-      return Qt[tt]
+    function FJ(JJ) {
+      return xJ[JJ]
     }
 
-    function Jt(tt) {
-      return (0, Dt.c)(tt) ? "outdated" : tt instanceof dt.e ? 429 === tt.httpCode ? "busy" : "server" : "offline"
+    function iJ(JJ) {
+      return (0, PJ.c)(JJ) ? "outdated" : JJ instanceof eJ.b ? 429 === JJ.httpCode ? "busy" : "server" : "offline"
     }
 
-    function Vt(tt, jt, bt) {
-      return (0, Wt.postJsonWithMetricsCookiesAndJsonResponse)(`${Kt.clientSideServerUrls.indexUrl}${jt}`, bt, {
+    function hJ(JJ, ZJ, cJ) {
+      return (0, WJ.postJsonWithMetricsCookiesAndJsonResponse)(`${nJ.clientSideServerUrls.indexUrl}${ZJ}`, cJ, {
         retries: 3
-      }, tt.getMetricsCookies()).catch((tt => (console.error("Bad response from the server when trying to change name:", jt, tt), {
+      }, JJ.getMetricsCookies()).catch((JJ => (console.error("Bad response from the server when trying to change name:", ZJ, JJ), {
         outcome: "failed",
-        failure: Jt(tt)
+        failure: iJ(JJ)
       })))
     }
 
-    function pt(tt) {
-      return "outcome" in tt && "failed" === tt.outcome
+    function SJ(JJ) {
+      return "outcome" in JJ && "failed" === JJ.outcome
     }
 
-    function It(tt) {
-      return console.error("Error when trying to get with new name from DB", tt), {
+    function RJ(JJ) {
+      return console.error("Error when trying to get with new name from DB", JJ), {
         outcome: "refused",
-        message: tt
+        message: JJ
       }
     }
-    async function Tt(tt) {
-      const jt = await Vt(tt, "/index/name/random", {});
-      return pt(jt) ? jt : "err" in jt ? It(jt.err) : (tt.setPlayerName(jt.name), {
+    async function CJ(JJ) {
+      const ZJ = await hJ(JJ, "/index/name/random", {});
+      return SJ(ZJ) ? ZJ : "err" in ZJ ? RJ(ZJ.err) : (JJ.setPlayerName(ZJ.name), {
         outcome: "changed",
-        name: jt.name
+        name: ZJ.name
       })
     }
-    async function nt(tt, jt) {
-      const bt = await Vt(tt, "/index/name/update", {
-        name: jt
+    async function tJ(JJ, ZJ) {
+      const cJ = await hJ(JJ, "/index/name/update", {
+        name: ZJ
       });
-      return pt(bt) ? bt : "err" in bt ? It(bt.err) : bt.nameExists ? {
+      return SJ(cJ) ? cJ : "err" in cJ ? RJ(cJ.err) : cJ.nameExists ? {
         outcome: "taken"
-      } : (tt.setPlayerName(jt), {
+      } : (JJ.setPlayerName(ZJ), {
         outcome: "changed",
-        name: jt
+        name: ZJ
       })
     }
 
-    function ot(tt, jt) {
-      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const dt = 1 === jt ? 1 : 10 ** (jt - 1),
-        Kt = String(dt + Math.floor(bt() * (10 ** jt - dt)));
-      return `${tt.slice(0,qt.f-jt)}${Kt}`
+    function gJ(JJ, ZJ) {
+      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const eJ = 1 === ZJ ? 1 : 10 ** (ZJ - 1),
+        nJ = String(eJ + Math.floor(cJ() * (10 ** ZJ - eJ)));
+      return `${JJ.slice(0,sJ.l-ZJ)}${nJ}`
     }
-    const rt = [1, 2, 3, 4];
-    async function it(tt, jt) {
-      const bt = await nt(tt, jt);
-      if ("taken" !== bt.outcome) return bt;
-      for (const dt of rt) {
-        const bt = ot(jt, dt),
-          qt = await nt(tt, bt);
-        if ("taken" !== qt.outcome) return qt
+    const pJ = [1, 2, 3, 4];
+    async function qJ(JJ, ZJ) {
+      const cJ = await tJ(JJ, ZJ);
+      if ("taken" !== cJ.outcome) return cJ;
+      for (const eJ of pJ) {
+        const cJ = gJ(ZJ, eJ),
+          sJ = await tJ(JJ, cJ);
+        if ("taken" !== sJ.outcome) return sJ
       }
       return {
         outcome: "taken"
@@ -641,4 +641,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

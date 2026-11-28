@@ -1,197 +1,197 @@
 export const id = 711;
 export const ids = [711];
 export const modules = {
-  65294: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      rebuildScenePbrPipelines: () => Dt,
-      rebuildSceneRenderables: () => Qt
+  65508: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      rebuildScenePbrPipelines: () => PJ,
+      rebuildSceneRenderables: () => xJ
     });
-    var dt = bt(54083),
-      qt = (tt, jt) => tt.order - jt.order,
-      Kt = 8,
-      Wt = tt => Qt(tt);
-    async function Dt(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      await Ct(tt, "pbr", jt)
+    var eJ = cJ(54298),
+      sJ = (JJ, ZJ) => JJ.order - ZJ.order,
+      nJ = 8,
+      WJ = JJ => xJ(JJ);
+    async function PJ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      await FJ(JJ, "pbr", ZJ)
     }
-    async function Qt(tt) {
-      await Ct(tt, void 0, !1)
+    async function xJ(JJ) {
+      await FJ(JJ, void 0, !1)
     }
-    async function Ct(tt, jt, Dt) {
-      const Qt = tt;
-      if (!Qt._built && !Dt) return;
-      const Ct = Qt._lightListVersion ?? 0,
-        Jt = Qt.surface.engine,
-        Vt = tt => {
-          Qt._z ? tt.forEach((tt => tt())) : (0, dt.i)(Jt, (() => tt.forEach((tt => tt()))))
+    async function FJ(JJ, ZJ, PJ) {
+      const xJ = JJ;
+      if (!xJ._built && !PJ) return;
+      const FJ = xJ._lightListVersion ?? 0,
+        iJ = xJ.surface.engine,
+        hJ = JJ => {
+          xJ._z ? JJ.forEach((JJ => JJ())) : (0, eJ.c)(iJ, (() => JJ.forEach((JJ => JJ()))))
         };
-      let pt = !1,
-        It = !1,
-        Tt = !1,
-        nt = !1;
+      let SJ = !1,
+        RJ = !1,
+        CJ = !1,
+        tJ = !1;
       try {
-        for (let tt = 1;; tt++) {
-          if (void 0 !== jt) {
-            await ot();
+        for (let JJ = 1;; JJ++) {
+          if (void 0 !== ZJ) {
+            await gJ();
             break
           }
-          if (it(Qt), await ot(), !rt(Qt)) break;
-          if (tt >= Kt) {
-            Qt._rebuildHook = Wt, nt = !0, It = !0;
+          if (qJ(xJ), await gJ(), !pJ(xJ)) break;
+          if (JJ >= nJ) {
+            xJ._rebuildHook = WJ, tJ = !0, RJ = !0;
             break
           }
         }
-        Tt = !0
+        CJ = !0
       } finally {
-        if (pt && (Qt._renderables.sort(qt), Qt._renderableVersion++, Qt._materialEpoch++, Qt._built && Qt._frameGraph.build()), void 0 === jt && Tt && !It && (Qt._lightListVersion ?? 0) === Ct) {
-          const tt = Qt._pendingTopologyRetirements?.splice(0);
-          tt?.length && Vt(tt), nt || (Qt._rebuildHook = void 0)
+        if (SJ && (xJ._renderables.sort(sJ), xJ._renderableVersion++, xJ._materialEpoch++, xJ._built && xJ._frameGraph.build()), void 0 === ZJ && CJ && !RJ && (xJ._lightListVersion ?? 0) === FJ) {
+          const JJ = xJ._pendingTopologyRetirements?.splice(0);
+          JJ?.length && hJ(JJ), tJ || (xJ._rebuildHook = void 0)
         }
       }
-      async function ot() {
-        for (const [tt, dt] of Qt._groups) {
-          if (void 0 !== jt && tt._materialFamily !== jt) continue;
-          if (0 === dt.length) {
-            (dt.o || dt.r) && (Rt(tt, dt), pt = !0);
+      async function gJ() {
+        for (const [JJ, eJ] of xJ._groups) {
+          if (void 0 !== ZJ && JJ._materialFamily !== ZJ) continue;
+          if (0 === eJ.length) {
+            (eJ.o || eJ.r) && (jJ(JJ, eJ), SJ = !0);
             continue
           }
-          const qt = Qt._runtimeBuilds;
-          await (qt?.wait(dt));
-          let Kt = !1;
-          const Dt = async () => {
-            const jt = Qt._runtimeBuilds,
-              bt = [...dt].filter((jt => Qt.meshes.includes(jt) && jt.material?._buildGroup === tt));
-            if (0 === bt.length) return void Rt(tt, dt);
-            const Wt = !!dt.r,
-              Dt = Qt._disposables.length,
-              Ct = new Map,
-              Jt = new Map(bt.map((tt => [tt, tt.material])));
-            for (const tt of bt) {
-              const bt = Qt._meshDisposables.get(tt);
-              bt && (Ct.set(tt, bt), Qt._meshDisposables.delete(tt), jt?.holdPendingDisposers(tt, bt))
+          const sJ = xJ._runtimeBuilds;
+          await (sJ?.wait(eJ));
+          let nJ = !1;
+          const PJ = async () => {
+            const ZJ = xJ._runtimeBuilds,
+              cJ = [...eJ].filter((ZJ => xJ.meshes.includes(ZJ) && ZJ.material?._buildGroup === JJ));
+            if (0 === cJ.length) return void jJ(JJ, eJ);
+            const WJ = !!eJ.r,
+              PJ = xJ._disposables.length,
+              FJ = new Map,
+              iJ = new Map(cJ.map((JJ => [JJ, JJ.material])));
+            for (const JJ of cJ) {
+              const cJ = xJ._meshDisposables.get(JJ);
+              cJ && (FJ.set(JJ, cJ), xJ._meshDisposables.delete(JJ), ZJ?.holdPendingDisposers(JJ, cJ))
             }
-            let pt, It;
-            Qt._p = tt => (It = tt, !0);
+            let SJ, RJ;
+            xJ._p = JJ => (RJ = JJ, !0);
             try {
-              pt = await tt(Qt, bt)
-            } catch (Bt) {
-              It?.[1]();
-              for (const qt of bt) {
-                const bt = Ct.get(qt),
-                  Kt = Qt._meshDisposables.get(qt);
-                if (Kt && Kt !== bt)
-                  for (const tt of Kt) tt();
-                const Wt = Qt.meshes.includes(qt) && qt.material === Jt.get(qt) && qt.material?._buildGroup === tt && dt.includes(qt);
-                bt && Wt ? Qt._meshDisposables.set(qt, bt) : (Qt._meshDisposables.delete(qt), bt && Vt(bt)), bt && jt?.releasePendingDisposers(qt, bt)
+              SJ = await JJ(xJ, cJ)
+            } catch (LJ) {
+              RJ?.[1]();
+              for (const sJ of cJ) {
+                const cJ = FJ.get(sJ),
+                  nJ = xJ._meshDisposables.get(sJ);
+                if (nJ && nJ !== cJ)
+                  for (const JJ of nJ) JJ();
+                const WJ = xJ.meshes.includes(sJ) && sJ.material === iJ.get(sJ) && sJ.material?._buildGroup === JJ && eJ.includes(sJ);
+                cJ && WJ ? xJ._meshDisposables.set(sJ, cJ) : (xJ._meshDisposables.delete(sJ), cJ && hJ(cJ)), cJ && ZJ?.releasePendingDisposers(sJ, cJ)
               }
-              throw Bt
+              throw LJ
             } finally {
-              delete Qt._p
+              delete xJ._p
             }
-            if (Qt._z || qt?._d()) {
-              It?.[1]();
-              for (const jt of bt) {
-                const tt = Qt._meshDisposables.get(jt),
-                  bt = Ct.get(jt);
-                if (tt && tt !== bt)
-                  for (const jt of tt) jt();
-                Qt._meshDisposables.delete(jt)
+            if (xJ._z || sJ?._d()) {
+              RJ?.[1]();
+              for (const ZJ of cJ) {
+                const JJ = xJ._meshDisposables.get(ZJ),
+                  cJ = FJ.get(ZJ);
+                if (JJ && JJ !== cJ)
+                  for (const ZJ of JJ) ZJ();
+                xJ._meshDisposables.delete(ZJ)
               }
-              for (const jt of Qt._disposables.splice(0)) jt();
-              const tt = [...Ct.values()].flat();
-              Vt(tt);
-              for (const [bt, dt] of Ct) jt?.releasePendingDisposers(bt, dt);
+              for (const ZJ of xJ._disposables.splice(0)) ZJ();
+              const JJ = [...FJ.values()].flat();
+              hJ(JJ);
+              for (const [cJ, eJ] of FJ) ZJ?.releasePendingDisposers(cJ, eJ);
               return
             }
-            It?.[0](), tt._rebuildSingle = pt.rebuildSingle, dt.r = Qt._runtimeBuilds?.base(tt, pt.rebuildSingle) ?? pt.rebuildSingle, "pbr" === tt._materialFamily && pt._G && (dt._w = null), Wt && zt(Qt, Dt);
-            const Tt = new Set(bt.filter((jt => Qt.meshes.includes(jt) && jt.material === Jt.get(jt) && jt.material?._buildGroup === tt && dt.includes(jt))));
-            if (Tt.size !== bt.length && pt.renderables.some((tt => !tt.mesh))) {
-              for (const tt of bt) {
-                const bt = Qt._meshDisposables.get(tt),
-                  dt = Ct.get(tt);
-                if (bt && bt !== dt)
-                  for (const tt of bt) tt();
-                dt && Qt.meshes.includes(tt) ? Qt._meshDisposables.set(tt, dt) : (Qt._meshDisposables.delete(tt), dt && Vt(dt)), dt && jt?.releasePendingDisposers(tt, dt)
+            RJ?.[0](), JJ._rebuildSingle = SJ.rebuildSingle, eJ.r = xJ._runtimeBuilds?.base(JJ, SJ.rebuildSingle) ?? SJ.rebuildSingle, "pbr" === JJ._materialFamily && SJ._G && (eJ._w = null), WJ && IJ(xJ, PJ);
+            const CJ = new Set(cJ.filter((ZJ => xJ.meshes.includes(ZJ) && ZJ.material === iJ.get(ZJ) && ZJ.material?._buildGroup === JJ && eJ.includes(ZJ))));
+            if (CJ.size !== cJ.length && SJ.renderables.some((JJ => !JJ.mesh))) {
+              for (const JJ of cJ) {
+                const cJ = xJ._meshDisposables.get(JJ),
+                  eJ = FJ.get(JJ);
+                if (cJ && cJ !== eJ)
+                  for (const JJ of cJ) JJ();
+                eJ && xJ.meshes.includes(JJ) ? xJ._meshDisposables.set(JJ, eJ) : (xJ._meshDisposables.delete(JJ), eJ && hJ(eJ)), eJ && ZJ?.releasePendingDisposers(JJ, eJ)
               }
-              return void(Kt = !0)
+              return void(nJ = !0)
             }
-            const nt = new Set;
-            for (const tt of bt)
-              if (Tt.has(tt)) nt.add(tt.material), Qt._runtimeBuilds?.reset(tt);
+            const tJ = new Set;
+            for (const JJ of cJ)
+              if (CJ.has(JJ)) tJ.add(JJ.material), xJ._runtimeBuilds?.reset(JJ);
               else {
-                const bt = Ct.get(tt),
-                  dt = Qt._meshDisposables.get(tt);
-                if (dt && dt !== bt)
-                  for (const tt of dt) tt();
-                bt && Qt.meshes.includes(tt) ? (Qt._meshDisposables.set(tt, bt), Ct.delete(tt), jt?.releasePendingDisposers(tt, bt)) : Qt._meshDisposables.delete(tt)
-              } for (const tt of nt) tt._csmGen = (tt._csmGen ?? 0) + 1;
-            const ot = dt.o,
-              rt = ot?.length ? new Set(ot) : null;
-            for (let tt = Qt._renderables.length - 1; tt >= 0; tt--) {
-              const jt = Qt._renderables[tt];
-              (Tt.has(jt.mesh) || rt?.has(jt)) && Qt._renderables.splice(tt, 1)
+                const cJ = FJ.get(JJ),
+                  eJ = xJ._meshDisposables.get(JJ);
+                if (eJ && eJ !== cJ)
+                  for (const JJ of eJ) JJ();
+                cJ && xJ.meshes.includes(JJ) ? (xJ._meshDisposables.set(JJ, cJ), FJ.delete(JJ), ZJ?.releasePendingDisposers(JJ, cJ)) : xJ._meshDisposables.delete(JJ)
+              } for (const JJ of tJ) JJ._csmGen = (JJ._csmGen ?? 0) + 1;
+            const gJ = eJ.o,
+              pJ = gJ?.length ? new Set(gJ) : null;
+            for (let JJ = xJ._renderables.length - 1; JJ >= 0; JJ--) {
+              const ZJ = xJ._renderables[JJ];
+              (CJ.has(ZJ.mesh) || pJ?.has(ZJ)) && xJ._renderables.splice(JJ, 1)
             }
-            const it = pt.renderables.filter((tt => !tt.mesh || Tt.has(tt.mesh)));
-            Qt._renderables.push(...it), dt.o = it;
-            const lt = [...Ct.values()].flat();
-            Vt(lt);
-            for (const [tt, dt] of Ct) jt?.releasePendingDisposers(tt, dt)
+            const qJ = SJ.renderables.filter((JJ => !JJ.mesh || CJ.has(JJ.mesh)));
+            xJ._renderables.push(...qJ), eJ.o = qJ;
+            const wJ = [...FJ.values()].flat();
+            hJ(wJ);
+            for (const [JJ, eJ] of FJ) ZJ?.releasePendingDisposers(JJ, eJ)
           }, {
-            X: Ct
-          } = await Promise.resolve().then((() => bt(64768))), Jt = 3;
-          for (let jt = 1;; jt++) {
-            if (Kt = !1, await Ct(Qt, tt, Dt), Qt._z || qt?._d()) return void(It = !0);
-            if (!Kt) break;
-            if (jt >= Jt) {
-              Rt(tt, dt), Qt._rebuildHook = Wt, nt = !0, It = !0;
+            X: FJ
+          } = await Promise.resolve().then((() => cJ(64995))), iJ = 3;
+          for (let ZJ = 1;; ZJ++) {
+            if (nJ = !1, await FJ(xJ, JJ, PJ), xJ._z || sJ?._d()) return void(RJ = !0);
+            if (!nJ) break;
+            if (ZJ >= iJ) {
+              jJ(JJ, eJ), xJ._rebuildHook = WJ, tJ = !0, RJ = !0;
               break
             }
           }
-          Kt ? pt = !0 : pt = !0
+          nJ ? SJ = !0 : SJ = !0
         }
       }
 
-      function rt(tt) {
-        for (const jt of tt.meshes) {
-          const bt = jt.material?._buildGroup;
-          if (bt && !tt._groups.get(bt)?.includes(jt)) return !0
+      function pJ(JJ) {
+        for (const ZJ of JJ.meshes) {
+          const cJ = ZJ.material?._buildGroup;
+          if (cJ && !JJ._groups.get(cJ)?.includes(ZJ)) return !0
         }
         return !1
       }
 
-      function it(tt) {
-        const jt = new Map;
-        for (const bt of tt.meshes) {
-          const tt = bt.material?._buildGroup;
-          if (!tt) continue;
-          const dt = jt.get(tt);
-          dt ? dt.push(bt) : jt.set(tt, [bt])
+      function qJ(JJ) {
+        const ZJ = new Map;
+        for (const cJ of JJ.meshes) {
+          const JJ = cJ.material?._buildGroup;
+          if (!JJ) continue;
+          const eJ = ZJ.get(JJ);
+          eJ ? eJ.push(cJ) : ZJ.set(JJ, [cJ])
         }
-        for (const [bt, dt] of tt._groups) {
-          const tt = jt.get(bt) ?? [];
-          (dt.length !== tt.length || tt.some(((tt, jt) => dt[jt] !== tt))) && (dt.length = 0, dt.push(...tt)), jt.delete(bt)
+        for (const [cJ, eJ] of JJ._groups) {
+          const JJ = ZJ.get(cJ) ?? [];
+          (eJ.length !== JJ.length || JJ.some(((JJ, ZJ) => eJ[ZJ] !== JJ))) && (eJ.length = 0, eJ.push(...JJ)), ZJ.delete(cJ)
         }
-        for (const [bt, dt] of jt) {
-          const jt = dt;
-          tt._groups.set(bt, jt)
+        for (const [cJ, eJ] of ZJ) {
+          const ZJ = eJ;
+          JJ._groups.set(cJ, ZJ)
         }
       }
 
-      function Rt(tt, jt) {
-        const bt = jt.o;
-        if (bt?.length) {
-          const tt = new Set(bt);
-          for (let jt = Qt._renderables.length - 1; jt >= 0; jt--) tt.has(Qt._renderables[jt]) && Qt._renderables.splice(jt, 1)
+      function jJ(JJ, ZJ) {
+        const cJ = ZJ.o;
+        if (cJ?.length) {
+          const JJ = new Set(cJ);
+          for (let ZJ = xJ._renderables.length - 1; ZJ >= 0; ZJ--) JJ.has(xJ._renderables[ZJ]) && xJ._renderables.splice(ZJ, 1)
         }
-        jt.o = void 0, jt.r = void 0, Qt._runtimeBuilds?.dropBase(tt), Qt._rebuildHook = Wt, nt = !0
+        ZJ.o = void 0, ZJ.r = void 0, xJ._runtimeBuilds?.dropBase(JJ), xJ._rebuildHook = WJ, tJ = !0
       }
 
-      function zt(tt, jt) {
-        const bt = new Set(tt._disposables.slice(0, jt));
-        for (let dt = tt._disposables.length - 1; dt >= jt; dt--) bt.has(tt._disposables[dt]) && tt._disposables.splice(dt, 1)
+      function IJ(JJ, ZJ) {
+        const cJ = new Set(JJ._disposables.slice(0, ZJ));
+        for (let eJ = JJ._disposables.length - 1; eJ >= ZJ; eJ--) cJ.has(JJ._disposables[eJ]) && JJ._disposables.splice(eJ, 1)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

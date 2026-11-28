@@ -1,19 +1,19 @@
 export const id = 689;
 export const ids = [689];
 export const modules = {
-  64838: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      passPixelShaderWGSL: () => Wt
+  65060: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      passPixelShaderWGSL: () => WJ
     });
-    var dt = bt(41674);
-    const qt = "passPixelShader",
-      Kt = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
-    dt.b.ShadersStoreWGSL[qt] || (dt.b.ShadersStoreWGSL[qt] = Kt);
-    const Wt = {
-      name: qt,
-      shader: Kt
+    var eJ = cJ(41811);
+    const sJ = "passPixelShader",
+      nJ = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
+    eJ.c.ShadersStoreWGSL[sJ] || (eJ.c.ShadersStoreWGSL[sJ] = nJ);
+    const WJ = {
+      name: sJ,
+      shader: nJ
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

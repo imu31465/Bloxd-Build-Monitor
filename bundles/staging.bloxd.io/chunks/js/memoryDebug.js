@@ -1,66 +1,66 @@
 export const id = 48;
 export const ids = [48];
 export const modules = {
-  5506: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      startMemoryDebug: () => Jt
+  5585: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      startMemoryDebug: () => iJ
     });
-    var dt = bt(2395),
-      qt = bt(3942);
-    const Kt = 6e4,
-      Wt = 5,
-      Dt = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS"];
-    var Qt = bt(672);
-    const Ct = [];
+    var eJ = cJ(2407),
+      sJ = cJ(4010);
+    const nJ = 6e4,
+      WJ = 5,
+      PJ = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS"];
+    var xJ = cJ(680);
+    const FJ = [];
 
-    function Jt() {
-      (0, qt.t)() && (0, qt.y)(pt), Vt(), setInterval(Vt, Kt)
+    function iJ() {
+      (0, sJ.t)() && (0, sJ.z)(SJ), hJ(), setInterval(hJ, nJ)
     }
 
-    function Vt() {
-      var tt;
+    function hJ() {
+      var JJ;
       const {
-        client: jt,
-        playedS: bt,
-        snapshot: Kt
-      } = (0, Qt.p)(), Jt = null !== (tt = Kt.wasmMainMiB) && void 0 !== tt ? tt : function() {
+        client: ZJ,
+        playedS: cJ,
+        snapshot: nJ
+      } = (0, xJ.u)(), iJ = null !== (JJ = nJ.wasmMainMiB) && void 0 !== JJ ? JJ : function() {
         try {
-          return (0, Qt.Q)((0, dt.x)().buffer.byteLength)
+          return (0, xJ.T)((0, eJ.t)().buffer.byteLength)
         } catch {
           return null
         }
-      }(), Vt = function(tt) {
+      }(), hJ = function(JJ) {
         let {
-          client: jt,
-          playedS: bt,
-          hidden: dt,
-          snapshot: qt
-        } = tt;
-        const Kt = [`client=${null!==jt&&void 0!==jt?jt:"none"}`];
-        null !== bt && Kt.push(`playedS=${bt}`);
-        const Wt = qt.pageAgeS;
-        "number" === typeof Wt && Kt.push(`pageAgeS=${Wt}`), Kt.push("hidden=" + (dt ? 1 : 0));
-        for (const Qt of Dt) {
-          const tt = qt[Qt];
-          "number" === typeof tt && Number.isFinite(tt) && Kt.push(`${Qt}=${tt}`)
+          client: ZJ,
+          playedS: cJ,
+          hidden: eJ,
+          snapshot: sJ
+        } = JJ;
+        const nJ = [`client=${null!==ZJ&&void 0!==ZJ?ZJ:"none"}`];
+        null !== cJ && nJ.push(`playedS=${cJ}`);
+        const WJ = sJ.pageAgeS;
+        "number" === typeof WJ && nJ.push(`pageAgeS=${WJ}`), nJ.push("hidden=" + (eJ ? 1 : 0));
+        for (const xJ of PJ) {
+          const JJ = sJ[xJ];
+          "number" === typeof JJ && Number.isFinite(JJ) && nJ.push(`${xJ}=${JJ}`)
         }
-        return Kt.join(" ")
+        return nJ.join(" ")
       }({
-        client: jt,
-        playedS: bt,
+        client: ZJ,
+        playedS: cJ,
         hidden: document.hidden,
         snapshot: {
-          ...Kt,
-          wasmMainMiB: Jt
+          ...nJ,
+          wasmMainMiB: iJ
         }
       });
-      (0, qt.t)() ? (Ct.push(Vt), Ct.length >= Wt && pt()) : (0, qt.k)("memory", Vt)
+      (0, sJ.t)() ? (FJ.push(hJ), FJ.length >= WJ && SJ()) : (0, sJ.l)("memory", hJ)
     }
 
-    function pt() {
-      for (const tt of Ct.splice(0))(0, qt.k)("memory", tt)
+    function SJ() {
+      for (const JJ of FJ.splice(0))(0, sJ.l)("memory", JJ)
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

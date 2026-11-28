@@ -1,22 +1,22 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  40767: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      default: () => dt
+  40908: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      default: () => eJ
     });
-    const dt = function(tt, jt, bt) {
-      let dt;
+    const eJ = function(JJ, ZJ, cJ) {
+      let eJ;
       return {
-        onCreate: tt => {
-          dt = tt
+        onCreate: JJ => {
+          eJ = JJ
         },
-        onPlayerAltAction: (tt, jt, bt, qt, Kt, Wt) => {
-          Wt && "Mesh" === dt.getEntityType(Wt) && ("Permanent Upgrades" === dt.getEntityName(Wt) ? dt.openShop(tt, !1, "Upgrades") : "Items" === dt.getEntityName(Wt) ? dt.openShop(tt, !1, "Items") : "Prestige" === dt.getEntityName(Wt) && dt.openShop(tt, !1, "Prestige"))
+        onPlayerAltAction: (JJ, ZJ, cJ, sJ, nJ, WJ) => {
+          WJ && "Mesh" === eJ.getEntityType(WJ) && ("Permanent Upgrades" === eJ.getEntityName(WJ) ? eJ.openShop(JJ, !1, "Upgrades") : "Items" === eJ.getEntityName(WJ) ? eJ.openShop(JJ, !1, "Items") : "Prestige" === eJ.getEntityName(WJ) && eJ.openShop(JJ, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

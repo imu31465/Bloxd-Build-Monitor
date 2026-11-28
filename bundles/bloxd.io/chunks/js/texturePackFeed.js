@@ -1,30 +1,30 @@
 export const id = 67;
 export const ids = [67];
 export const modules = {
-  55069: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      startPageTexturePackFeed: () => Wt
+  55306: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      startPageTexturePackFeed: () => WJ
     });
-    var dt = bt(1215),
-      qt = bt(27),
-      Kt = bt(55057);
+    var eJ = cJ(1215),
+      sJ = cJ(31),
+      nJ = cJ(55299);
 
-    function Wt(tt, jt) {
-      const bt = new Kt.d({
-        store: qt.e,
-        warn: tt,
-        oneShot: jt,
-        fetchLatest: async tt => {
-          const jt = await fetch(`${dt.clientSideServerUrls.texturePackUrl}/${tt}.json`, {
+    function WJ(JJ, ZJ) {
+      const cJ = new nJ.e({
+        store: sJ.h,
+        warn: JJ,
+        oneShot: ZJ,
+        fetchLatest: async JJ => {
+          const ZJ = await fetch(`${eJ.clientSideServerUrls.texturePackUrl}/${JJ}.json`, {
             cache: "reload"
           });
-          if (!jt.ok) throw new Error(`fetching texture pack ${tt} answered HTTP ${jt.status}`);
-          return await jt.json()
+          if (!ZJ.ok) throw new Error(`fetching texture pack ${JJ} answered HTTP ${ZJ.status}`);
+          return await ZJ.json()
         }
       });
-      return (0, Kt.g)(bt), bt
+      return (0, nJ.f)(cJ), cJ
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

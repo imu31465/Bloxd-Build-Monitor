@@ -1,477 +1,477 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var tt = __webpack_require__.u,
-        jt = __webpack_require__.e,
-        bt = {},
-        dt = {};
-      __webpack_require__.u = function(jt) {
-        return tt(jt) + (bt.hasOwnProperty(jt) ? "?" + bt[jt] : "")
-      }, __webpack_require__.e = function(qt) {
-        return jt(qt).catch((function(jt) {
-          var Kt = dt.hasOwnProperty(qt) ? dt[qt] : 4;
-          if (Kt < 1) {
-            var Wt = tt(qt);
-            if (jt.message = "Loading chunk " + qt + " failed after 4 retries.\n(" + Wt + ")", jt.request = Wt, bt[qt] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete dt[qt]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === jt.code) {
-              var Dt = __webpack_require__.miniCssF(qt);
-              jt.message = jt.message.replace("Loading chunk", "Loading CSS chunk").replace(Wt, Dt), jt.request = Dt
+      var JJ = __webpack_require__.u,
+        ZJ = __webpack_require__.e,
+        cJ = {},
+        eJ = {};
+      __webpack_require__.u = function(ZJ) {
+        return JJ(ZJ) + (cJ.hasOwnProperty(ZJ) ? "?" + cJ[ZJ] : "")
+      }, __webpack_require__.e = function(sJ) {
+        return ZJ(sJ).catch((function(ZJ) {
+          var nJ = eJ.hasOwnProperty(sJ) ? eJ[sJ] : 4;
+          if (nJ < 1) {
+            var WJ = JJ(sJ);
+            if (ZJ.message = "Loading chunk " + sJ + " failed after 4 retries.\n(" + WJ + ")", ZJ.request = WJ, cJ[sJ] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete eJ[sJ]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === ZJ.code) {
+              var PJ = __webpack_require__.miniCssF(sJ);
+              ZJ.message = ZJ.message.replace("Loading chunk", "Loading CSS chunk").replace(WJ, PJ), ZJ.request = PJ
             }
-            throw jt
+            throw ZJ
           }
-          return new Promise((function(tt) {
-            var jt = 4 - Kt + 1;
+          return new Promise((function(JJ) {
+            var ZJ = 4 - nJ + 1;
             setTimeout((function() {
-              var jt = "cache-bust=" + Date.now();
-              bt[qt] = jt, dt[qt] = Kt - 1, tt(__webpack_require__.e(qt))
-            }), function(tt) {
-              return 500 * Math.pow(2, tt)
-            }(jt))
+              var ZJ = "cache-bust=" + Date.now();
+              cJ[sJ] = ZJ, eJ[sJ] = nJ - 1, JJ(__webpack_require__.e(sJ))
+            }), function(JJ) {
+              return 500 * Math.pow(2, JJ)
+            }(ZJ))
           }))
         }))
       }
     }
   })();
 
-  function tt(tt) {
-    return tt instanceof Error ? tt.message : String(tt)
+  function JJ(JJ) {
+    return JJ instanceof Error ? JJ.message : String(JJ)
   }
-  const jt = ArrayBuffer,
-    bt = Uint8Array,
-    dt = Uint16Array,
-    qt = Int16Array,
-    Kt = Int32Array,
-    Wt = (tt, jt, dt) => {
-      if (bt.prototype.slice) return bt.prototype.slice.call(tt, jt, dt);
-      (null == jt || jt < 0) && (jt = 0), (null == dt || dt > tt.length) && (dt = tt.length);
-      const qt = new bt(dt - jt);
-      return qt.set(tt.subarray(jt, dt)), qt
+  const ZJ = ArrayBuffer,
+    cJ = Uint8Array,
+    eJ = Uint16Array,
+    sJ = Int16Array,
+    nJ = Int32Array,
+    WJ = (JJ, ZJ, eJ) => {
+      if (cJ.prototype.slice) return cJ.prototype.slice.call(JJ, ZJ, eJ);
+      (null == ZJ || ZJ < 0) && (ZJ = 0), (null == eJ || eJ > JJ.length) && (eJ = JJ.length);
+      const sJ = new cJ(eJ - ZJ);
+      return sJ.set(JJ.subarray(ZJ, eJ)), sJ
     },
-    Dt = (tt, jt, dt, qt) => {
-      if (bt.prototype.fill) return bt.prototype.fill.call(tt, jt, dt, qt);
-      for ((null == dt || dt < 0) && (dt = 0), (null == qt || qt > tt.length) && (qt = tt.length); dt < qt; ++dt) tt[dt] = jt;
-      return tt
+    PJ = (JJ, ZJ, eJ, sJ) => {
+      if (cJ.prototype.fill) return cJ.prototype.fill.call(JJ, ZJ, eJ, sJ);
+      for ((null == eJ || eJ < 0) && (eJ = 0), (null == sJ || sJ > JJ.length) && (sJ = JJ.length); eJ < sJ; ++eJ) JJ[eJ] = ZJ;
+      return JJ
     },
-    Qt = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    Ct = (tt, jt, bt) => {
-      const dt = new Error(jt || Qt[tt]);
-      if (dt.code = tt, Error.captureStackTrace && Error.captureStackTrace(dt, Ct), !bt) throw dt;
-      return dt
+    xJ = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    FJ = (JJ, ZJ, cJ) => {
+      const eJ = new Error(ZJ || xJ[JJ]);
+      if (eJ.code = JJ, Error.captureStackTrace && Error.captureStackTrace(eJ, FJ), !cJ) throw eJ;
+      return eJ
     },
-    Jt = (tt, jt, bt) => {
-      let dt = 0,
-        qt = 0;
-      for (; dt < bt; ++dt) qt |= tt[jt++] << (dt << 3);
-      return qt
+    iJ = (JJ, ZJ, cJ) => {
+      let eJ = 0,
+        sJ = 0;
+      for (; eJ < cJ; ++eJ) sJ |= JJ[ZJ++] << (eJ << 3);
+      return sJ
     },
-    Vt = (tt, jt) => {
-      const dt = tt[0] | tt[1] << 8 | tt[2] << 16;
-      if (3126568 == dt && 253 == tt[3]) {
-        const dt = tt[4],
-          qt = dt >> 5 & 1,
-          Wt = dt >> 2 & 1,
-          Dt = 3 & dt,
-          Qt = dt >> 6;
-        8 & dt && Ct(0);
-        let Vt = 6 - qt;
-        const pt = 3 == Dt ? 4 : Dt,
-          It = Jt(tt, Vt, pt);
-        Vt += pt;
-        const Tt = Qt ? 1 << Qt : qt,
-          nt = Jt(tt, Vt, Tt) + (1 == Qt && 256);
-        let ot = nt;
-        if (!qt) {
-          const jt = 1 << 10 + (tt[5] >> 3);
-          ot = jt + (jt >> 3) * (7 & tt[5])
+    hJ = (JJ, ZJ) => {
+      const eJ = JJ[0] | JJ[1] << 8 | JJ[2] << 16;
+      if (3126568 == eJ && 253 == JJ[3]) {
+        const eJ = JJ[4],
+          sJ = eJ >> 5 & 1,
+          WJ = eJ >> 2 & 1,
+          PJ = 3 & eJ,
+          xJ = eJ >> 6;
+        8 & eJ && FJ(0);
+        let hJ = 6 - sJ;
+        const SJ = 3 == PJ ? 4 : PJ,
+          RJ = iJ(JJ, hJ, SJ);
+        hJ += SJ;
+        const CJ = xJ ? 1 << xJ : sJ,
+          tJ = iJ(JJ, hJ, CJ) + (1 == xJ && 256);
+        let gJ = tJ;
+        if (!sJ) {
+          const ZJ = 1 << 10 + (JJ[5] >> 3);
+          gJ = ZJ + (ZJ >> 3) * (7 & JJ[5])
         }
-        ot > 2145386496 && Ct(1);
-        const rt = new bt((1 == jt ? nt || ot : jt ? 0 : ot) + 12);
-        return rt[0] = 1, rt[4] = 4, rt[8] = 8, {
-          b: Vt + Tt,
+        gJ > 2145386496 && FJ(1);
+        const pJ = new cJ((1 == ZJ ? tJ || gJ : ZJ ? 0 : gJ) + 12);
+        return pJ[0] = 1, pJ[4] = 4, pJ[8] = 8, {
+          b: hJ + CJ,
           y: 0,
           l: 0,
-          d: It,
-          w: jt && 1 != jt ? jt : rt.subarray(12),
-          e: ot,
-          o: new Kt(rt.buffer, 0, 3),
-          u: nt,
-          c: Wt,
-          m: Math.min(131072, ot)
+          d: RJ,
+          w: ZJ && 1 != ZJ ? ZJ : pJ.subarray(12),
+          e: gJ,
+          o: new nJ(pJ.buffer, 0, 3),
+          u: tJ,
+          c: WJ,
+          m: Math.min(131072, gJ)
         }
       }
-      if (25481893 == (dt >> 4 | tt[3] << 20)) return 8 + (((qt = tt)[Wt = 4] | qt[Wt + 1] << 8 | qt[Wt + 2] << 16 | qt[Wt + 3] << 24) >>> 0);
-      var qt, Wt;
-      Ct(0)
+      if (25481893 == (eJ >> 4 | JJ[3] << 20)) return 8 + (((sJ = JJ)[WJ = 4] | sJ[WJ + 1] << 8 | sJ[WJ + 2] << 16 | sJ[WJ + 3] << 24) >>> 0);
+      var sJ, WJ;
+      FJ(0)
     },
-    pt = tt => {
-      let jt = 0;
-      for (; 1 << jt <= tt; ++jt);
-      return jt - 1
+    SJ = JJ => {
+      let ZJ = 0;
+      for (; 1 << ZJ <= JJ; ++ZJ);
+      return ZJ - 1
     },
-    It = (tt, Kt, Wt) => {
-      let Dt = 4 + (Kt << 3);
-      const Qt = 5 + (15 & tt[Kt]);
-      Qt > Wt && Ct(3);
-      const Jt = 1 << Qt;
-      let Vt = Jt,
-        It = -1,
-        Tt = -1,
-        nt = -1,
-        ot = Jt;
-      const rt = new jt(512 + (Jt << 2)),
-        it = new qt(rt, 0, 256),
-        Rt = new dt(rt, 0, 256),
-        zt = new dt(rt, 512, Jt),
-        lt = 512 + (Jt << 1),
-        Bt = new bt(rt, lt, Jt),
-        Yt = new bt(rt, lt + Jt);
-      for (; It < 255 && Vt > 0;) {
-        const jt = pt(Vt + 1),
-          bt = Dt >> 3,
-          dt = (1 << jt + 1) - 1;
-        let qt = (tt[bt] | tt[bt + 1] << 8 | tt[bt + 2] << 16) >> (7 & Dt) & dt;
-        const Kt = (1 << jt) - 1,
-          Wt = dt - Vt - 1,
-          Qt = qt & Kt;
-        if (Qt < Wt ? (Dt += jt, qt = Qt) : (Dt += jt + 1, qt > Kt && (qt -= Wt)), it[++It] = --qt, -1 == qt ? (Vt += qt, Bt[--ot] = It) : Vt -= qt, !qt)
+    RJ = (JJ, nJ, WJ) => {
+      let PJ = 4 + (nJ << 3);
+      const xJ = 5 + (15 & JJ[nJ]);
+      xJ > WJ && FJ(3);
+      const iJ = 1 << xJ;
+      let hJ = iJ,
+        RJ = -1,
+        CJ = -1,
+        tJ = -1,
+        gJ = iJ;
+      const pJ = new ZJ(512 + (iJ << 2)),
+        qJ = new sJ(pJ, 0, 256),
+        jJ = new eJ(pJ, 0, 256),
+        IJ = new eJ(pJ, 512, iJ),
+        wJ = 512 + (iJ << 1),
+        LJ = new cJ(pJ, wJ, iJ),
+        AJ = new cJ(pJ, wJ + iJ);
+      for (; RJ < 255 && hJ > 0;) {
+        const ZJ = SJ(hJ + 1),
+          cJ = PJ >> 3,
+          eJ = (1 << ZJ + 1) - 1;
+        let sJ = (JJ[cJ] | JJ[cJ + 1] << 8 | JJ[cJ + 2] << 16) >> (7 & PJ) & eJ;
+        const nJ = (1 << ZJ) - 1,
+          WJ = eJ - hJ - 1,
+          xJ = sJ & nJ;
+        if (xJ < WJ ? (PJ += ZJ, sJ = xJ) : (PJ += ZJ + 1, sJ > nJ && (sJ -= WJ)), qJ[++RJ] = --sJ, -1 == sJ ? (hJ += sJ, LJ[--gJ] = RJ) : hJ -= sJ, !sJ)
           do {
-            const jt = Dt >> 3;
-            Tt = (tt[jt] | tt[jt + 1] << 8) >> (7 & Dt) & 3, Dt += 2, It += Tt
-          } while (3 == Tt)
-      }(It > 255 || Vt) && Ct(0);
-      let Nt = 0;
-      const vt = (Jt >> 1) + (Jt >> 3) + 3,
-        Ot = Jt - 1;
-      for (let jt = 0; jt <= It; ++jt) {
-        const tt = it[jt];
-        if (tt < 1) Rt[jt] = -tt;
+            const ZJ = PJ >> 3;
+            CJ = (JJ[ZJ] | JJ[ZJ + 1] << 8) >> (7 & PJ) & 3, PJ += 2, RJ += CJ
+          } while (3 == CJ)
+      }(RJ > 255 || hJ) && FJ(0);
+      let bJ = 0;
+      const EJ = (iJ >> 1) + (iJ >> 3) + 3,
+        HJ = iJ - 1;
+      for (let ZJ = 0; ZJ <= RJ; ++ZJ) {
+        const JJ = qJ[ZJ];
+        if (JJ < 1) jJ[ZJ] = -JJ;
         else
-          for (nt = 0; nt < tt; ++nt) {
-            Bt[Nt] = jt;
+          for (tJ = 0; tJ < JJ; ++tJ) {
+            LJ[bJ] = ZJ;
             do {
-              Nt = Nt + vt & Ot
-            } while (Nt >= ot)
+              bJ = bJ + EJ & HJ
+            } while (bJ >= gJ)
           }
       }
-      for (Nt && Ct(0), nt = 0; nt < Jt; ++nt) {
-        const tt = Rt[Bt[nt]]++,
-          jt = Yt[nt] = Qt - pt(tt);
-        zt[nt] = (tt << jt) - Jt
+      for (bJ && FJ(0), tJ = 0; tJ < iJ; ++tJ) {
+        const JJ = jJ[LJ[tJ]]++,
+          ZJ = AJ[tJ] = xJ - SJ(JJ);
+        IJ[tJ] = (JJ << ZJ) - iJ
       }
-      return [Dt + 7 >> 3, {
-        b: Qt,
-        s: Bt,
-        n: Yt,
-        t: zt
+      return [PJ + 7 >> 3, {
+        b: xJ,
+        s: LJ,
+        n: AJ,
+        t: IJ
       }]
     },
-    Tt = It(new bt([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    nt = It(new bt([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    ot = It(new bt([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    rt = (tt, jt) => {
-      const bt = tt.length,
-        dt = new Kt(bt);
-      for (let qt = 0; qt < bt; ++qt) dt[qt] = jt, jt += 1 << tt[qt];
-      return dt
+    CJ = RJ(new cJ([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    tJ = RJ(new cJ([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    gJ = RJ(new cJ([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    pJ = (JJ, ZJ) => {
+      const cJ = JJ.length,
+        eJ = new nJ(cJ);
+      for (let sJ = 0; sJ < cJ; ++sJ) eJ[sJ] = ZJ, ZJ += 1 << JJ[sJ];
+      return eJ
     },
-    it = new bt(new Kt([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    Rt = rt(it, 0),
-    zt = new bt(new Kt([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    lt = rt(zt, 3),
-    Bt = (tt, jt, bt) => {
-      const dt = tt.length,
-        qt = jt.length,
-        Kt = tt[dt - 1],
-        Wt = (1 << bt.b) - 1,
-        Dt = -bt.b;
-      Kt || Ct(0);
-      let Qt = 0,
-        Jt = bt.b,
-        Vt = (dt << 3) - 8 + pt(Kt) - Jt,
-        It = -1;
-      for (; Vt > Dt && It < qt;) {
-        const dt = Vt >> 3;
-        Qt = (Qt << Jt | (tt[dt] | tt[dt + 1] << 8 | tt[dt + 2] << 16) >> (7 & Vt)) & Wt, jt[++It] = bt.s[Qt], Vt -= Jt = bt.n[Qt]
+    qJ = new cJ(new nJ([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    jJ = pJ(qJ, 0),
+    IJ = new cJ(new nJ([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    wJ = pJ(IJ, 3),
+    LJ = (JJ, ZJ, cJ) => {
+      const eJ = JJ.length,
+        sJ = ZJ.length,
+        nJ = JJ[eJ - 1],
+        WJ = (1 << cJ.b) - 1,
+        PJ = -cJ.b;
+      nJ || FJ(0);
+      let xJ = 0,
+        iJ = cJ.b,
+        hJ = (eJ << 3) - 8 + SJ(nJ) - iJ,
+        RJ = -1;
+      for (; hJ > PJ && RJ < sJ;) {
+        const eJ = hJ >> 3;
+        xJ = (xJ << iJ | (JJ[eJ] | JJ[eJ + 1] << 8 | JJ[eJ + 2] << 16) >> (7 & hJ)) & WJ, ZJ[++RJ] = cJ.s[xJ], hJ -= iJ = cJ.n[xJ]
       }
-      Vt == Dt && It + 1 == qt || Ct(0)
+      hJ == PJ && RJ + 1 == sJ || FJ(0)
     },
-    Yt = (tt, jt, bt) => {
-      let dt = 6;
-      const qt = jt.length + 3 >> 2,
-        Kt = qt << 1,
-        Wt = qt + Kt;
-      Bt(tt.subarray(dt, dt += tt[0] | tt[1] << 8), jt.subarray(0, qt), bt), Bt(tt.subarray(dt, dt += tt[2] | tt[3] << 8), jt.subarray(qt, Kt), bt), Bt(tt.subarray(dt, dt += tt[4] | tt[5] << 8), jt.subarray(Kt, Wt), bt), Bt(tt.subarray(dt), jt.subarray(Wt), bt)
+    AJ = (JJ, ZJ, cJ) => {
+      let eJ = 6;
+      const sJ = ZJ.length + 3 >> 2,
+        nJ = sJ << 1,
+        WJ = sJ + nJ;
+      LJ(JJ.subarray(eJ, eJ += JJ[0] | JJ[1] << 8), ZJ.subarray(0, sJ), cJ), LJ(JJ.subarray(eJ, eJ += JJ[2] | JJ[3] << 8), ZJ.subarray(sJ, nJ), cJ), LJ(JJ.subarray(eJ, eJ += JJ[4] | JJ[5] << 8), ZJ.subarray(nJ, WJ), cJ), LJ(JJ.subarray(eJ), ZJ.subarray(WJ), cJ)
     },
-    Nt = (tt, jt, qt) => {
-      let Kt = jt.b;
-      const Qt = tt[Kt],
-        Jt = Qt >> 1 & 3;
-      jt.l = 1 & Qt;
-      const Vt = Qt >> 3 | tt[Kt + 1] << 5 | tt[Kt + 2] << 13,
-        rt = (Kt += 3) + Vt;
-      if (1 == Jt) {
-        if (Kt >= tt.length) return;
-        return jt.b = Kt + 1, qt ? (Dt(qt, tt[Kt], jt.y, jt.y += Vt), qt) : Dt(new bt(Vt), tt[Kt])
+    bJ = (JJ, ZJ, sJ) => {
+      let nJ = ZJ.b;
+      const xJ = JJ[nJ],
+        iJ = xJ >> 1 & 3;
+      ZJ.l = 1 & xJ;
+      const hJ = xJ >> 3 | JJ[nJ + 1] << 5 | JJ[nJ + 2] << 13,
+        pJ = (nJ += 3) + hJ;
+      if (1 == iJ) {
+        if (nJ >= JJ.length) return;
+        return ZJ.b = nJ + 1, sJ ? (PJ(sJ, JJ[nJ], ZJ.y, ZJ.y += hJ), sJ) : PJ(new cJ(hJ), JJ[nJ])
       }
-      if (!(rt > tt.length)) {
-        if (0 == Jt) return jt.b = rt, qt ? (qt.set(tt.subarray(Kt, rt), jt.y), jt.y += Vt, qt) : Wt(tt, Kt, rt);
-        if (2 == Jt) {
-          const Qt = tt[Kt],
-            Jt = 3 & Qt,
-            Vt = Qt >> 2 & 3;
-          let Nt = Qt >> 4,
-            vt = 0,
-            Ot = 0;
-          Jt < 2 ? 1 & Vt ? Nt |= tt[++Kt] << 4 | (2 & Vt && tt[++Kt] << 12) : Nt = Qt >> 3 : (Ot = Vt, Vt < 2 ? (Nt |= (63 & tt[++Kt]) << 4, vt = tt[Kt] >> 6 | tt[++Kt] << 2) : 2 == Vt ? (Nt |= tt[++Kt] << 4 | (3 & tt[++Kt]) << 12, vt = tt[Kt] >> 2 | tt[++Kt] << 6) : (Nt |= tt[++Kt] << 4 | (63 & tt[++Kt]) << 12, vt = tt[Kt] >> 6 | tt[++Kt] << 2 | tt[++Kt] << 10)), ++Kt;
-          let St = qt ? qt.subarray(jt.y, jt.y + jt.m) : new bt(jt.m),
-            Mt = St.length - Nt;
-          if (Mt < 0 && Ct(0), 0 == Jt) St.set(tt.subarray(Kt, Kt += Nt), Mt);
-          else if (1 == Jt) Dt(St, tt[Kt++], Mt);
+      if (!(pJ > JJ.length)) {
+        if (0 == iJ) return ZJ.b = pJ, sJ ? (sJ.set(JJ.subarray(nJ, pJ), ZJ.y), ZJ.y += hJ, sJ) : WJ(JJ, nJ, pJ);
+        if (2 == iJ) {
+          const xJ = JJ[nJ],
+            iJ = 3 & xJ,
+            hJ = xJ >> 2 & 3;
+          let bJ = xJ >> 4,
+            EJ = 0,
+            HJ = 0;
+          iJ < 2 ? 1 & hJ ? bJ |= JJ[++nJ] << 4 | (2 & hJ && JJ[++nJ] << 12) : bJ = xJ >> 3 : (HJ = hJ, hJ < 2 ? (bJ |= (63 & JJ[++nJ]) << 4, EJ = JJ[nJ] >> 6 | JJ[++nJ] << 2) : 2 == hJ ? (bJ |= JJ[++nJ] << 4 | (3 & JJ[++nJ]) << 12, EJ = JJ[nJ] >> 2 | JJ[++nJ] << 6) : (bJ |= JJ[++nJ] << 4 | (63 & JJ[++nJ]) << 12, EJ = JJ[nJ] >> 6 | JJ[++nJ] << 2 | JJ[++nJ] << 10)), ++nJ;
+          let aJ = sJ ? sJ.subarray(ZJ.y, ZJ.y + ZJ.m) : new cJ(ZJ.m),
+            vJ = aJ.length - bJ;
+          if (vJ < 0 && FJ(0), 0 == iJ) aJ.set(JJ.subarray(nJ, nJ += bJ), vJ);
+          else if (1 == iJ) PJ(aJ, JJ[nJ++], vJ);
           else {
-            let qt = jt.h;
-            if (2 == Jt) {
-              const Wt = ((tt, jt) => {
-                let qt = 0,
-                  Kt = -1;
-                const Wt = new bt(292),
-                  Qt = tt[jt],
-                  Jt = Wt.subarray(0, 256),
-                  Vt = Wt.subarray(256, 268),
-                  Tt = new dt(Wt.buffer, 268);
-                if (Qt < 128) {
-                  const [bt, dt] = It(tt, jt + 1, 6), qt = bt << 3, Wt = tt[jt += Qt];
-                  Wt || Ct(0);
-                  let Dt = 0,
-                    Vt = 0,
-                    Tt = dt.b,
-                    nt = Tt,
-                    ot = (++jt << 3) - 8 + pt(Wt);
-                  for (; Kt > 254 && Ct(0), ot -= Tt, !(ot < qt);) {
-                    let jt = ot >> 3;
-                    if (Dt += (tt[jt] | tt[jt + 1] << 8) >> (7 & ot) & (1 << Tt) - 1, Jt[++Kt] = dt.s[Dt], ot -= nt, ot < qt) break;
-                    jt = ot >> 3, Vt += (tt[jt] | tt[jt + 1] << 8) >> (7 & ot) & (1 << nt) - 1, Jt[++Kt] = dt.s[Vt], Tt = dt.n[Dt], Dt = dt.t[Dt], nt = dt.n[Vt], Vt = dt.t[Vt]
-                  }++Kt > 255 && Ct(0)
+            let sJ = ZJ.h;
+            if (2 == iJ) {
+              const WJ = ((JJ, ZJ) => {
+                let sJ = 0,
+                  nJ = -1;
+                const WJ = new cJ(292),
+                  xJ = JJ[ZJ],
+                  iJ = WJ.subarray(0, 256),
+                  hJ = WJ.subarray(256, 268),
+                  CJ = new eJ(WJ.buffer, 268);
+                if (xJ < 128) {
+                  const [cJ, eJ] = RJ(JJ, ZJ + 1, 6), sJ = cJ << 3, WJ = JJ[ZJ += xJ];
+                  WJ || FJ(0);
+                  let PJ = 0,
+                    hJ = 0,
+                    CJ = eJ.b,
+                    tJ = CJ,
+                    gJ = (++ZJ << 3) - 8 + SJ(WJ);
+                  for (; nJ > 254 && FJ(0), gJ -= CJ, !(gJ < sJ);) {
+                    let ZJ = gJ >> 3;
+                    if (PJ += (JJ[ZJ] | JJ[ZJ + 1] << 8) >> (7 & gJ) & (1 << CJ) - 1, iJ[++nJ] = eJ.s[PJ], gJ -= tJ, gJ < sJ) break;
+                    ZJ = gJ >> 3, hJ += (JJ[ZJ] | JJ[ZJ + 1] << 8) >> (7 & gJ) & (1 << tJ) - 1, iJ[++nJ] = eJ.s[hJ], CJ = eJ.n[PJ], PJ = eJ.t[PJ], tJ = eJ.n[hJ], hJ = eJ.t[hJ]
+                  }++nJ > 255 && FJ(0)
                 } else {
-                  for (Kt = Qt - 127; qt < Kt; qt += 2) {
-                    const bt = tt[++jt];
-                    Jt[qt] = bt >> 4, Jt[qt + 1] = 15 & bt
-                  }++jt
+                  for (nJ = xJ - 127; sJ < nJ; sJ += 2) {
+                    const cJ = JJ[++ZJ];
+                    iJ[sJ] = cJ >> 4, iJ[sJ + 1] = 15 & cJ
+                  }++ZJ
                 }
-                let nt = 0;
-                for (qt = 0; qt < Kt; ++qt) {
-                  const tt = Jt[qt];
-                  tt > 11 && Ct(0), nt += tt && 1 << tt - 1
+                let tJ = 0;
+                for (sJ = 0; sJ < nJ; ++sJ) {
+                  const JJ = iJ[sJ];
+                  JJ > 11 && FJ(0), tJ += JJ && 1 << JJ - 1
                 }
-                const ot = pt(nt) + 1,
-                  rt = 1 << ot,
-                  it = rt - nt;
-                for (it & it - 1 && Ct(0), Jt[Kt++] = pt(it) + 1, qt = 0; qt < Kt; ++qt) {
-                  const tt = Jt[qt];
-                  ++Vt[Jt[qt] = tt && ot + 1 - tt]
+                const gJ = SJ(tJ) + 1,
+                  pJ = 1 << gJ,
+                  qJ = pJ - tJ;
+                for (qJ & qJ - 1 && FJ(0), iJ[nJ++] = SJ(qJ) + 1, sJ = 0; sJ < nJ; ++sJ) {
+                  const JJ = iJ[sJ];
+                  ++hJ[iJ[sJ] = JJ && gJ + 1 - JJ]
                 }
-                const Rt = new bt(rt << 1),
-                  zt = Rt.subarray(0, rt),
-                  lt = Rt.subarray(rt);
-                for (Tt[ot] = 0, qt = ot; qt > 0; --qt) {
-                  const tt = Tt[qt];
-                  Dt(lt, qt, tt, Tt[qt - 1] = tt + Vt[qt] * (1 << ot - qt))
+                const jJ = new cJ(pJ << 1),
+                  IJ = jJ.subarray(0, pJ),
+                  wJ = jJ.subarray(pJ);
+                for (CJ[gJ] = 0, sJ = gJ; sJ > 0; --sJ) {
+                  const JJ = CJ[sJ];
+                  PJ(wJ, sJ, JJ, CJ[sJ - 1] = JJ + hJ[sJ] * (1 << gJ - sJ))
                 }
-                for (Tt[0] != rt && Ct(0), qt = 0; qt < Kt; ++qt) {
-                  const tt = Jt[qt];
-                  if (tt) {
-                    const jt = Tt[tt];
-                    Dt(zt, qt, jt, Tt[tt] = jt + (1 << ot - tt))
+                for (CJ[0] != pJ && FJ(0), sJ = 0; sJ < nJ; ++sJ) {
+                  const JJ = iJ[sJ];
+                  if (JJ) {
+                    const ZJ = CJ[JJ];
+                    PJ(IJ, sJ, ZJ, CJ[JJ] = ZJ + (1 << gJ - JJ))
                   }
                 }
-                return [jt, {
-                  n: lt,
-                  b: ot,
-                  s: zt
+                return [ZJ, {
+                  n: wJ,
+                  b: gJ,
+                  s: IJ
                 }]
-              })(tt, Kt);
-              vt += Kt - (Kt = Wt[0]), jt.h = qt = Wt[1]
-            } else qt || Ct(0);
-            (Ot ? Yt : Bt)(tt.subarray(Kt, Kt += vt), St.subarray(Mt), qt)
+              })(JJ, nJ);
+              EJ += nJ - (nJ = WJ[0]), ZJ.h = sJ = WJ[1]
+            } else sJ || FJ(0);
+            (HJ ? AJ : LJ)(JJ.subarray(nJ, nJ += EJ), aJ.subarray(vJ), sJ)
           }
-          let Ht = tt[Kt++];
-          if (Ht) {
-            255 == Ht ? Ht = 32512 + (tt[Kt++] | tt[Kt++] << 8) : Ht > 127 && (Ht = Ht - 128 << 8 | tt[Kt++]);
-            const Dt = tt[Kt++];
-            3 & Dt && Ct(0);
-            const Qt = [nt, ot, Tt];
-            for (let qt = 2; qt > -1; --qt) {
-              const Wt = Dt >> 2 + (qt << 1) & 3;
-              if (1 == Wt) {
-                const jt = new bt([0, 0, tt[Kt++]]);
-                Qt[qt] = {
-                  s: jt.subarray(2, 3),
-                  n: jt.subarray(0, 1),
-                  t: new dt(jt.buffer, 0, 1),
+          let zJ = JJ[nJ++];
+          if (zJ) {
+            255 == zJ ? zJ = 32512 + (JJ[nJ++] | JJ[nJ++] << 8) : zJ > 127 && (zJ = zJ - 128 << 8 | JJ[nJ++]);
+            const PJ = JJ[nJ++];
+            3 & PJ && FJ(0);
+            const xJ = [tJ, gJ, CJ];
+            for (let sJ = 2; sJ > -1; --sJ) {
+              const WJ = PJ >> 2 + (sJ << 1) & 3;
+              if (1 == WJ) {
+                const ZJ = new cJ([0, 0, JJ[nJ++]]);
+                xJ[sJ] = {
+                  s: ZJ.subarray(2, 3),
+                  n: ZJ.subarray(0, 1),
+                  t: new eJ(ZJ.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == Wt ? [Kt, Qt[qt]] = It(tt, Kt, 9 - (1 & qt)) : 3 == Wt && (jt.t || Ct(0), Qt[qt] = jt.t[qt])
+              } else 2 == WJ ? [nJ, xJ[sJ]] = RJ(JJ, nJ, 9 - (1 & sJ)) : 3 == WJ && (ZJ.t || FJ(0), xJ[sJ] = ZJ.t[sJ])
             }
-            const [Jt, Vt, Bt] = jt.t = Qt, Yt = tt[rt - 1];
-            Yt || Ct(0);
-            let Nt = (rt << 3) - 8 + pt(Yt) - Bt.b,
-              vt = Nt >> 3,
-              Ot = 0,
-              ct = (tt[vt] | tt[vt + 1] << 8) >> (7 & Nt) & (1 << Bt.b) - 1;
-            vt = (Nt -= Vt.b) >> 3;
-            let st = (tt[vt] | tt[vt + 1] << 8) >> (7 & Nt) & (1 << Vt.b) - 1;
-            vt = (Nt -= Jt.b) >> 3;
-            let mt = (tt[vt] | tt[vt + 1] << 8) >> (7 & Nt) & (1 << Jt.b) - 1;
-            for (++Ht; --Ht;) {
-              const bt = Bt.s[ct],
-                dt = Bt.n[ct],
-                qt = Jt.s[mt],
-                Kt = Jt.n[mt],
-                Wt = Vt.s[st],
-                Dt = Vt.n[st];
-              vt = (Nt -= Wt) >> 3;
-              const Qt = 1 << Wt;
-              let pt = Qt + ((tt[vt] | tt[vt + 1] << 8 | tt[vt + 2] << 16 | tt[vt + 3] << 24) >>> (7 & Nt) & Qt - 1);
-              vt = (Nt -= zt[qt]) >> 3;
-              let It = lt[qt] + ((tt[vt] | tt[vt + 1] << 8 | tt[vt + 2] << 16) >> (7 & Nt) & (1 << zt[qt]) - 1);
-              vt = (Nt -= it[bt]) >> 3;
-              const Tt = Rt[bt] + ((tt[vt] | tt[vt + 1] << 8 | tt[vt + 2] << 16) >> (7 & Nt) & (1 << it[bt]) - 1);
-              if ((Nt < 0 || Mt + Tt > St.length || Ot + Tt + It > St.length) && Ct(0), vt = (Nt -= dt) >> 3, ct = Bt.t[ct] + ((tt[vt] | tt[vt + 1] << 8) >> (7 & Nt) & (1 << dt) - 1), vt = (Nt -= Kt) >> 3, mt = Jt.t[mt] + ((tt[vt] | tt[vt + 1] << 8) >> (7 & Nt) & (1 << Kt) - 1), vt = (Nt -= Dt) >> 3, st = Vt.t[st] + ((tt[vt] | tt[vt + 1] << 8) >> (7 & Nt) & (1 << Dt) - 1), pt > 3) jt.o[2] = jt.o[1], jt.o[1] = jt.o[0], jt.o[0] = pt -= 3;
+            const [iJ, hJ, LJ] = ZJ.t = xJ, AJ = JJ[pJ - 1];
+            AJ || FJ(0);
+            let bJ = (pJ << 3) - 8 + SJ(AJ) - LJ.b,
+              EJ = bJ >> 3,
+              HJ = 0,
+              QJ = (JJ[EJ] | JJ[EJ + 1] << 8) >> (7 & bJ) & (1 << LJ.b) - 1;
+            EJ = (bJ -= hJ.b) >> 3;
+            let VJ = (JJ[EJ] | JJ[EJ + 1] << 8) >> (7 & bJ) & (1 << hJ.b) - 1;
+            EJ = (bJ -= iJ.b) >> 3;
+            let GJ = (JJ[EJ] | JJ[EJ + 1] << 8) >> (7 & bJ) & (1 << iJ.b) - 1;
+            for (++zJ; --zJ;) {
+              const cJ = LJ.s[QJ],
+                eJ = LJ.n[QJ],
+                sJ = iJ.s[GJ],
+                nJ = iJ.n[GJ],
+                WJ = hJ.s[VJ],
+                PJ = hJ.n[VJ];
+              EJ = (bJ -= WJ) >> 3;
+              const xJ = 1 << WJ;
+              let SJ = xJ + ((JJ[EJ] | JJ[EJ + 1] << 8 | JJ[EJ + 2] << 16 | JJ[EJ + 3] << 24) >>> (7 & bJ) & xJ - 1);
+              EJ = (bJ -= IJ[sJ]) >> 3;
+              let RJ = wJ[sJ] + ((JJ[EJ] | JJ[EJ + 1] << 8 | JJ[EJ + 2] << 16) >> (7 & bJ) & (1 << IJ[sJ]) - 1);
+              EJ = (bJ -= qJ[cJ]) >> 3;
+              const CJ = jJ[cJ] + ((JJ[EJ] | JJ[EJ + 1] << 8 | JJ[EJ + 2] << 16) >> (7 & bJ) & (1 << qJ[cJ]) - 1);
+              if ((bJ < 0 || vJ + CJ > aJ.length || HJ + CJ + RJ > aJ.length) && FJ(0), EJ = (bJ -= eJ) >> 3, QJ = LJ.t[QJ] + ((JJ[EJ] | JJ[EJ + 1] << 8) >> (7 & bJ) & (1 << eJ) - 1), EJ = (bJ -= nJ) >> 3, GJ = iJ.t[GJ] + ((JJ[EJ] | JJ[EJ + 1] << 8) >> (7 & bJ) & (1 << nJ) - 1), EJ = (bJ -= PJ) >> 3, VJ = hJ.t[VJ] + ((JJ[EJ] | JJ[EJ + 1] << 8) >> (7 & bJ) & (1 << PJ) - 1), SJ > 3) ZJ.o[2] = ZJ.o[1], ZJ.o[1] = ZJ.o[0], ZJ.o[0] = SJ -= 3;
               else {
-                const tt = pt - (0 != Tt);
-                tt ? (pt = 3 == tt ? jt.o[0] - 1 : jt.o[tt], tt > 1 && (jt.o[2] = jt.o[1]), jt.o[1] = jt.o[0], jt.o[0] = pt) : pt = jt.o[0]
+                const JJ = SJ - (0 != CJ);
+                JJ ? (SJ = 3 == JJ ? ZJ.o[0] - 1 : ZJ.o[JJ], JJ > 1 && (ZJ.o[2] = ZJ.o[1]), ZJ.o[1] = ZJ.o[0], ZJ.o[0] = SJ) : SJ = ZJ.o[0]
               }
-              for (let tt = 0; tt < Tt; ++tt) St[Ot + tt] = St[Mt + tt];
-              Ot += Tt, Mt += Tt;
-              let nt = Ot - pt;
-              if (nt < 0) {
-                let tt = -nt;
-                const bt = jt.e + nt;
-                bt < 0 && Ct(4), tt > It && (tt = It);
-                for (let dt = 0; dt < tt; ++dt) St[Ot + dt] = jt.w[bt + dt];
-                Ot += tt, It -= tt, nt = 0
+              for (let JJ = 0; JJ < CJ; ++JJ) aJ[HJ + JJ] = aJ[vJ + JJ];
+              HJ += CJ, vJ += CJ;
+              let tJ = HJ - SJ;
+              if (tJ < 0) {
+                let JJ = -tJ;
+                const cJ = ZJ.e + tJ;
+                cJ < 0 && FJ(4), JJ > RJ && (JJ = RJ);
+                for (let eJ = 0; eJ < JJ; ++eJ) aJ[HJ + eJ] = ZJ.w[cJ + eJ];
+                HJ += JJ, RJ -= JJ, tJ = 0
               }
-              for (let tt = 0; tt < It; ++tt) St[Ot + tt] = St[nt + tt];
-              Ot += It
+              for (let JJ = 0; JJ < RJ; ++JJ) aJ[HJ + JJ] = aJ[tJ + JJ];
+              HJ += RJ
             }
-            if (Ot != Mt)
-              for (; Mt < St.length;) St[Ot++] = St[Mt++];
-            else Ot = St.length;
-            qt ? jt.y += Ot : St = Wt(St, 0, Ot)
-          } else if (qt) {
-            if (jt.y += Nt, Mt)
-              for (let tt = 0; tt < Nt; ++tt) St[tt] = St[Mt + tt]
-          } else Mt && (St = Wt(St, Mt));
-          return jt.b = rt, St
+            if (HJ != vJ)
+              for (; vJ < aJ.length;) aJ[HJ++] = aJ[vJ++];
+            else HJ = aJ.length;
+            sJ ? ZJ.y += HJ : aJ = WJ(aJ, 0, HJ)
+          } else if (sJ) {
+            if (ZJ.y += bJ, vJ)
+              for (let JJ = 0; JJ < bJ; ++JJ) aJ[JJ] = aJ[vJ + JJ]
+          } else vJ && (aJ = WJ(aJ, vJ));
+          return ZJ.b = pJ, aJ
         }
-        Ct(2)
+        FJ(2)
       }
     };
-  class vt {
+  class EJ {
     output = null;
     decoded = 0;
     done = !1;
     st = null;
     parts = [];
-    ED = 0;
+    xx = 0;
     needed = 18;
     size;
-    constructor(tt) {
-      this.size = tt
+    constructor(JJ) {
+      this.size = JJ
     }
-    push(tt) {
+    push(JJ) {
       if (this.done) return;
-      if (this.parts.push(tt), this.ED += tt.length, this.ED < this.needed) return;
-      const jt = ((tt, jt) => {
-        if (1 == tt.length) return tt[0];
-        const dt = new bt(jt);
-        for (let bt = 0, qt = 0; bt < tt.length; ++bt) {
-          const jt = tt[bt];
-          dt.set(jt, qt), qt += jt.length
+      if (this.parts.push(JJ), this.xx += JJ.length, this.xx < this.needed) return;
+      const ZJ = ((JJ, ZJ) => {
+        if (1 == JJ.length) return JJ[0];
+        const eJ = new cJ(ZJ);
+        for (let cJ = 0, sJ = 0; cJ < JJ.length; ++cJ) {
+          const ZJ = JJ[cJ];
+          eJ.set(ZJ, sJ), sJ += ZJ.length
         }
-        return dt
-      })(this.parts, this.ED);
-      let dt = this.st;
-      if (!dt) {
-        const tt = Vt(jt, new bt(0));
-        "number" != typeof tt && tt.u === this.size || Ct(0, `not a zstd frame of ${this.size} bytes`), dt = this.st = Vt(jt, 1), dt.e = 0, this.output = dt.w
+        return eJ
+      })(this.parts, this.xx);
+      let eJ = this.st;
+      if (!eJ) {
+        const JJ = hJ(ZJ, new cJ(0));
+        "number" != typeof JJ && JJ.u === this.size || FJ(0, `not a zstd frame of ${this.size} bytes`), eJ = this.st = hJ(ZJ, 1), eJ.e = 0, this.output = eJ.w
       }
       for (;;) {
-        const tt = jt.length - dt.b;
-        if (tt < 3) {
+        const JJ = ZJ.length - eJ.b;
+        if (JJ < 3) {
           this.needed = 3;
           break
         }
-        const bt = jt[dt.b],
-          qt = bt >> 1 & 3;
-        3 == qt && Ct(2);
-        const Kt = bt >> 3 | jt[dt.b + 1] << 5 | jt[dt.b + 2] << 13;
-        Kt > dt.m && Ct(0), 0 == qt && dt.y + Kt > dt.u && Ct(0);
-        const Wt = 1 == qt ? 4 : 3 + Kt;
-        if (tt < Wt) {
-          this.needed = Wt;
+        const cJ = ZJ[eJ.b],
+          sJ = cJ >> 1 & 3;
+        3 == sJ && FJ(2);
+        const nJ = cJ >> 3 | ZJ[eJ.b + 1] << 5 | ZJ[eJ.b + 2] << 13;
+        nJ > eJ.m && FJ(0), 0 == sJ && eJ.y + nJ > eJ.u && FJ(0);
+        const WJ = 1 == sJ ? 4 : 3 + nJ;
+        if (JJ < WJ) {
+          this.needed = WJ;
           break
         }
-        if (Nt(jt, dt, dt.w) || Ct(5), dt.e = dt.y, (dt.y > dt.u || dt.l && dt.y != dt.u) && Ct(0), dt.l) {
+        if (bJ(ZJ, eJ, eJ.w) || FJ(5), eJ.e = eJ.y, (eJ.y > eJ.u || eJ.l && eJ.y != eJ.u) && FJ(0), eJ.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = dt.y;
-      const qt = jt.subarray(dt.b);
-      this.parts = qt.length ? [qt] : [], this.ED = qt.length, dt.b = 0
+      this.decoded = eJ.y;
+      const sJ = ZJ.subarray(eJ.b);
+      this.parts = sJ.length ? [sJ] : [], this.xx = sJ.length, eJ.b = 0
     }
   }
-  class Ot {
+  class HJ {
     post;
     href = "";
-    WJ = null;
+    Hh = null;
     given = 0;
     stopped = !1;
-    constructor(tt) {
-      this.post = tt
+    constructor(JJ) {
+      this.post = JJ
     }
-    take(jt) {
+    take(ZJ) {
       if (!this.stopped) try {
-        this.answer(jt)
-      } catch (bt) {
-        this.stop(bt instanceof RangeError ? `out of memory decoding ${this.href}: ${tt(bt)}` : `${this.href} did not decode: ${tt(bt)}`)
+        this.answer(ZJ)
+      } catch (cJ) {
+        this.stop(cJ instanceof RangeError ? `out of memory decoding ${this.href}: ${JJ(cJ)}` : `${this.href} did not decode: ${JJ(cJ)}`)
       }
     }
-    answer(tt) {
-      if (null === this.WJ) {
-        const [jt, bt] = tt;
-        return this.href = jt, void(this.WJ = new vt(bt))
+    answer(JJ) {
+      if (null === this.Hh) {
+        const [ZJ, cJ] = JJ;
+        return this.href = ZJ, void(this.Hh = new EJ(cJ))
       }
-      if (null === tt) return void this.stop(`${this.href} ended before its module did`);
-      const jt = this.WJ;
-      jt.push(tt);
+      if (null === JJ) return void this.stop(`${this.href} ended before its module did`);
+      const ZJ = this.Hh;
+      ZJ.push(JJ);
       const {
-        output: bt,
-        decoded: dt
-      } = jt;
-      if (null !== bt && dt > this.given) {
-        const tt = bt.slice(this.given, dt).buffer;
-        this.given = dt, this.post(tt, [tt])
+        output: cJ,
+        decoded: eJ
+      } = ZJ;
+      if (null !== cJ && eJ > this.given) {
+        const JJ = cJ.slice(this.given, eJ).buffer;
+        this.given = eJ, this.post(JJ, [JJ])
       }
-      jt.done && this.stop(!0)
+      ZJ.done && this.stop(!0)
     }
-    stop(tt) {
-      this.stopped = !0, this.post(tt)
+    stop(JJ) {
+      this.stopped = !0, this.post(JJ)
     }
   }
-  const St = globalThis.WorkerGlobalScope;
-  if (void 0 !== St && globalThis instanceof St) {
-    const tt = globalThis,
-      jt = new Ot((function(jt) {
-        let bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        tt.postMessage(jt, bt)
+  const aJ = globalThis.WorkerGlobalScope;
+  if (void 0 !== aJ && globalThis instanceof aJ) {
+    const JJ = globalThis,
+      ZJ = new HJ((function(ZJ) {
+        let cJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        JJ.postMessage(ZJ, cJ)
       }));
-    tt.addEventListener("message", (tt => {
+    JJ.addEventListener("message", (JJ => {
       let {
-        data: bt
-      } = tt;
-      jt.take(bt)
+        data: cJ
+      } = JJ;
+      ZJ.take(cJ)
     }))
   }
 })();

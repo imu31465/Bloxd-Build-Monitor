@@ -1,247 +1,247 @@
 export const id = 182;
 export const ids = [182];
 export const modules = {
-  38134: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => ot,
-      f: () => rt,
-      j: () => pt,
-      m: () => Vt
+  38177: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => gJ,
+      g: () => pJ,
+      h: () => SJ,
+      i: () => hJ
     });
-    var dt = bt(35445),
-      qt = bt(3398),
-      Kt = bt(3406),
-      Wt = bt(9865),
-      Dt = bt(1539),
-      Qt = bt(44),
-      Ct = bt(64),
-      Jt = bt(1317);
+    var eJ = cJ(35462),
+      sJ = cJ(3511),
+      nJ = cJ(3516),
+      WJ = cJ(10020),
+      PJ = cJ(1532),
+      xJ = cJ(45),
+      FJ = cJ(56),
+      iJ = cJ(1317);
 
-    function Vt() {
-      var tt;
-      return (0, Dt.j)(qt.g, (0, qt.y)()), (0, Jt.jsx)(Jt.Fragment, {
-        children: null === (tt = (0, qt.y)()) || void 0 === tt ? void 0 : tt.content
+    function hJ() {
+      var JJ;
+      return (0, PJ.h)(sJ.g, (0, sJ.z)()), (0, iJ.jsx)(iJ.Fragment, {
+        children: null === (JJ = (0, sJ.z)()) || void 0 === JJ ? void 0 : JJ.content
       })
     }
 
-    function pt(tt) {
-      var jt;
+    function SJ(JJ) {
+      var ZJ;
       let {
-        show: bt
-      } = tt;
-      (0, Dt.j)(qt.g, (0, qt.y)());
-      const Ct = null === (jt = (0, qt.y)()) || void 0 === jt ? void 0 : jt.menu;
-      return (0, Qt.useEffect)((() => {
-        var tt;
-        bt || (null === Ct || void 0 === Ct || null === (tt = Ct.onClose) || void 0 === tt || tt.call(Ct), (0, Kt.p)())
-      }), [bt, Ct]), (0, Qt.useEffect)((() => bt ? (0, Wt.g)(Kt.y, Kt.h) : void 0), [bt]), (0, Jt.jsx)(dt.c, {
-        showing: bt,
+        show: cJ
+      } = JJ;
+      (0, PJ.h)(sJ.g, (0, sJ.z)());
+      const FJ = null === (ZJ = (0, sJ.z)()) || void 0 === ZJ ? void 0 : ZJ.menu;
+      return (0, xJ.useEffect)((() => {
+        var JJ;
+        cJ || (null === FJ || void 0 === FJ || null === (JJ = FJ.onClose) || void 0 === JJ || JJ.call(FJ), (0, nJ.p)())
+      }), [cJ, FJ]), (0, xJ.useEffect)((() => cJ ? (0, WJ.f)(nJ.x, nJ.h) : void 0), [cJ]), (0, iJ.jsx)(eJ.e, {
+        showing: cJ,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Ct || void 0 === Ct ? void 0 : Ct.content
+        children: null === FJ || void 0 === FJ ? void 0 : FJ.content
       })
     }
-    const It = new Map,
-      Tt = new Set;
+    const RJ = new Map,
+      CJ = new Set;
 
-    function nt(tt, jt) {
-      jt ? It.set(tt, jt) : It.delete(tt);
-      for (const bt of Tt) bt()
+    function tJ(JJ, ZJ) {
+      ZJ ? RJ.set(JJ, ZJ) : RJ.delete(JJ);
+      for (const cJ of CJ) cJ()
     }
 
-    function ot(tt) {
+    function gJ(JJ) {
       let {
-        placement: jt = "bottom"
-      } = tt;
-      const bt = (0, Qt.useRef)(null);
-      return (0, Qt.useLayoutEffect)((() => {
-        const tt = bt.current;
-        return nt(jt, tt), () => {
-          It.get(jt) === tt && nt(jt, null)
+        placement: ZJ = "bottom"
+      } = JJ;
+      const cJ = (0, xJ.useRef)(null);
+      return (0, xJ.useLayoutEffect)((() => {
+        const JJ = cJ.current;
+        return tJ(ZJ, JJ), () => {
+          RJ.get(ZJ) === JJ && tJ(ZJ, null)
         }
-      }), [jt]), (0, Jt.jsx)("div", {
-        ref: bt,
-        id: `clientGameHud-${jt}`,
+      }), [ZJ]), (0, iJ.jsx)("div", {
+        ref: cJ,
+        id: `clientGameHud-${ZJ}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function rt(tt) {
+    function pJ(JJ) {
       let {
-        children: jt,
-        placement: bt = "bottom"
-      } = tt;
-      const [dt, qt] = (0, Qt.useState)((() => {
-        var tt;
-        return null !== (tt = It.get(bt)) && void 0 !== tt ? tt : null
+        children: ZJ,
+        placement: cJ = "bottom"
+      } = JJ;
+      const [eJ, sJ] = (0, xJ.useState)((() => {
+        var JJ;
+        return null !== (JJ = RJ.get(cJ)) && void 0 !== JJ ? JJ : null
       }));
-      return (0, Qt.useEffect)((() => {
-        const tt = () => {
-          var tt;
-          qt(null !== (tt = It.get(bt)) && void 0 !== tt ? tt : null)
+      return (0, xJ.useEffect)((() => {
+        const JJ = () => {
+          var JJ;
+          sJ(null !== (JJ = RJ.get(cJ)) && void 0 !== JJ ? JJ : null)
         };
-        return Tt.add(tt), tt(), () => {
-          Tt.delete(tt)
+        return CJ.add(JJ), JJ(), () => {
+          CJ.delete(JJ)
         }
-      }), [bt]), dt ? (0, Ct.createPortal)(jt, dt) : null
+      }), [cJ]), eJ ? (0, FJ.createPortal)(ZJ, eJ) : null
     }
   },
-  35445: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Kt
+  35462: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => nJ
     });
-    var dt = bt(5287),
-      qt = bt(5289);
+    var eJ = cJ(5345),
+      sJ = cJ(5353);
 
-    function Kt(tt) {
+    function nJ(JJ) {
       let {
-        children: jt,
-        showing: bt,
-        globallyUniqueKey: Kt,
-        alwaysMountChildren: Wt = !1,
-        doGameplayStartStopOnShow: Dt = !0,
-        keepsMovement: Qt = !1
-      } = tt;
-      return (0, qt.c)(!0, bt, Kt, Qt), (0, dt.e)(Dt, bt), bt || Wt ? jt : null
+        children: ZJ,
+        showing: cJ,
+        globallyUniqueKey: nJ,
+        alwaysMountChildren: WJ = !1,
+        doGameplayStartStopOnShow: PJ = !0,
+        keepsMovement: xJ = !1
+      } = JJ;
+      return (0, sJ.c)(!0, cJ, nJ, xJ), (0, eJ.d)(PJ, cJ), cJ || WJ ? ZJ : null
     }
   },
-  9865: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Kt,
-      g: () => qt
+  10020: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => nJ,
+      f: () => sJ
     });
-    let dt = null;
-    const qt = function(tt) {
-        const jt = {
-          cycle: tt,
+    let eJ = null;
+    const sJ = function(JJ) {
+        const ZJ = {
+          cycle: JJ,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return dt = jt, () => {
-          dt === jt && (dt = null)
+        return eJ = ZJ, () => {
+          eJ === ZJ && (eJ = null)
         }
       },
-      Kt = () => {
-        var tt;
-        return null !== (tt = dt) && void 0 !== tt && tt.canCycle() ? dt.cycle : null
+      nJ = () => {
+        var JJ;
+        return null !== (JJ = eJ) && void 0 !== JJ && JJ.canCycle() ? eJ.cycle : null
       }
   },
-  54133: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      Smp2OnboardingUi: () => nt
+  54349: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      Smp2OnboardingUi: () => tJ
     });
-    var dt = bt(44),
-      qt = bt(1116),
-      Kt = bt.n(qt),
-      Wt = bt(40795),
-      Dt = bt(19),
-      Qt = bt(38134),
-      Ct = bt(2993),
-      Jt = bt(2051),
-      Vt = bt(3666),
-      pt = bt(16),
-      It = bt(40787),
-      Tt = bt(1317);
+    var eJ = cJ(45),
+      sJ = cJ(1116),
+      nJ = cJ.n(sJ),
+      WJ = cJ(40930),
+      PJ = cJ(18),
+      xJ = cJ(38177),
+      FJ = cJ(3091),
+      iJ = cJ(2072),
+      hJ = cJ(3742),
+      SJ = cJ(16),
+      RJ = cJ(40924),
+      CJ = cJ(1317);
 
-    function nt(tt) {
+    function tJ(JJ) {
       let {
-        store: jt
-      } = tt;
-      const bt = function(tt) {
-          const [jt, bt] = (0, dt.useState)((() => tt.get()));
-          return (0, dt.useEffect)((() => {
-            const jt = Dt.k.subscribe(It.b, (tt => {
-              bt(tt)
+        store: ZJ
+      } = JJ;
+      const cJ = function(JJ) {
+          const [ZJ, cJ] = (0, eJ.useState)((() => JJ.get()));
+          return (0, eJ.useEffect)((() => {
+            const ZJ = PJ.j.subscribe(RJ.b, (JJ => {
+              cJ(JJ)
             }));
-            return bt(tt.get()), () => {
-              Dt.k.unsubscribe(jt)
+            return cJ(JJ.get()), () => {
+              PJ.j.unsubscribe(ZJ)
             }
-          }), [tt]), jt
-        }(jt),
-        qt = (0, Vt.e)(),
+          }), [JJ]), ZJ
+        }(ZJ),
+        sJ = (0, hJ.e)(),
         {
-          openInGameMenuName: Kt,
-          openEverythingMenuName: Wt
-        } = (0, pt.m)(["openInGameMenuName", "openEverythingMenuName"]),
-        nt = !qt && null === Kt && null === Wt;
-      (0, dt.useEffect)((() => {
-        jt.setShowing(nt)
-      }), [jt, nt]);
-      const rt = Boolean(bt.path);
-      return (0, dt.useEffect)((() => {
-        if (rt) return (0, Ct.d)()
-      }), [rt]), nt ? (0, Tt.jsxs)(Tt.Fragment, {
-        children: [bt.path && (0, Tt.jsx)(Qt.f, {
+          openInGameMenuName: nJ,
+          openEverythingMenuName: WJ
+        } = (0, SJ.n)(["openInGameMenuName", "openEverythingMenuName"]),
+        tJ = !sJ && null === nJ && null === WJ;
+      (0, eJ.useEffect)((() => {
+        ZJ.setShowing(tJ)
+      }), [ZJ, tJ]);
+      const pJ = Boolean(cJ.path);
+      return (0, eJ.useEffect)((() => {
+        if (pJ) return (0, FJ.f)()
+      }), [pJ]), tJ ? (0, CJ.jsxs)(CJ.Fragment, {
+        children: [cJ.path && (0, CJ.jsx)(xJ.g, {
           placement: "topRight",
-          children: (0, Tt.jsx)(ot, {
-            path: bt.path
+          children: (0, CJ.jsx)(gJ, {
+            path: cJ.path
           })
-        }), bt.reward && (0, Tt.jsxs)("div", {
+        }), cJ.reward && (0, CJ.jsxs)("div", {
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${It.f}ms`
+            "--smp2-reward-show-ms": `${RJ.c}ms`
           },
-          children: [(0, Tt.jsx)("span", {
+          children: [(0, CJ.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, Tt.jsx)("div", {
+          }), (0, CJ.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, Tt.jsx)(Jt.d, {
-              itemName: bt.reward.icon,
+            children: (0, CJ.jsx)(iJ.b, {
+              itemName: cJ.reward.icon,
               amount: 1
             })
-          }), (0, Tt.jsxs)("div", {
+          }), (0, CJ.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, Tt.jsx)("strong", {
-              children: bt.reward.title
-            }), (0, Tt.jsx)("span", {
-              children: bt.reward.text
+            children: [(0, CJ.jsx)("strong", {
+              children: cJ.reward.title
+            }), (0, CJ.jsx)("span", {
+              children: cJ.reward.text
             })]
           })]
-        }, bt.reward.id)]
+        }, cJ.reward.id)]
       }) : null
     }
 
-    function ot(tt) {
+    function gJ(JJ) {
       let {
-        path: jt
-      } = tt;
-      const bt = jt.steps[jt.step],
-        dt = (0, Wt.k)(bt);
-      return (0, Tt.jsxs)("div", {
+        path: ZJ
+      } = JJ;
+      const cJ = ZJ.steps[ZJ.step],
+        eJ = (0, WJ.k)(cJ);
+      return (0, CJ.jsxs)("div", {
         className: "Smp2PathCard",
-        children: [(0, Tt.jsx)("span", {
+        children: [(0, CJ.jsx)("span", {
           className: "Smp2PathTitle",
-          children: jt.title
-        }), (0, Tt.jsx)("div", {
+          children: ZJ.title
+        }), (0, CJ.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: jt.steps.map(((tt, bt) => (0, Tt.jsx)("span", {
-            className: Kt()("Smp2PathSegment", {
-              Filled: bt < jt.step,
-              Current: bt === jt.step
+          children: ZJ.steps.map(((JJ, cJ) => (0, CJ.jsx)("span", {
+            className: nJ()("Smp2PathSegment", {
+              Filled: cJ < ZJ.step,
+              Current: cJ === ZJ.step
             })
-          }, tt.key)))
-        }), (0, Tt.jsxs)("div", {
+          }, JJ.key)))
+        }), (0, CJ.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, Tt.jsx)("div", {
+          children: [(0, CJ.jsx)("div", {
             className: "Smp2PathStepIcon",
-            children: (0, Tt.jsx)(Jt.d, {
-              itemName: bt.icon,
+            children: (0, CJ.jsx)(iJ.b, {
+              itemName: cJ.icon,
               amount: 1
             })
-          }), (0, Tt.jsx)("span", {
+          }), (0, CJ.jsx)("span", {
             className: "Smp2PathStepText",
-            children: bt.text
-          }), dt > 1 && (0, Tt.jsxs)("span", {
+            children: cJ.text
+          }), eJ > 1 && (0, CJ.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [jt.progress, "/", dt]
+            children: [ZJ.progress, "/", eJ]
           })]
-        }, `${jt.step}`)]
+        }, `${ZJ.step}`)]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

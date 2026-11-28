@@ -1,165 +1,165 @@
 export const id = 131;
 export const ids = [131, 186];
 export const modules = {
-  10094: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      default: () => zj
+  10234: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      default: () => IZ
     });
-    var dt = bt(1616),
-      qt = bt(16),
-      Kt = bt(5398),
-      Wt = bt(44),
-      Dt = bt(1539);
-    var Qt = bt(2063),
-      Ct = bt(1600),
-      Jt = bt(1461),
-      Vt = bt(1204),
-      pt = bt(10097),
-      It = bt(10102),
-      Tt = bt(5329),
-      nt = bt(142),
-      ot = bt(1145),
-      rt = bt(19),
-      it = bt(1265),
-      Rt = bt(1880),
-      zt = bt(75),
-      lt = bt(1390),
-      Bt = bt(1535),
-      Yt = bt(5278),
-      Nt = bt(5077),
-      vt = bt(5013),
-      Ot = bt(4461),
-      St = bt(3253),
-      Mt = bt(1412),
-      Ht = bt(830),
-      ct = bt(1254),
-      st = bt(1076),
-      mt = bt(1246),
-      et = bt(4521),
-      Ut = bt(4381),
-      Gt = bt(1466),
-      xt = bt(1427),
-      ht = bt(5917),
-      Zt = bt(10112),
-      Pt = bt(4085),
-      ut = bt(1317);
+    var eJ = cJ(1623),
+      sJ = cJ(16),
+      nJ = cJ(5479),
+      WJ = cJ(45),
+      PJ = cJ(1532);
+    var xJ = cJ(2085),
+      FJ = cJ(1610),
+      iJ = cJ(1427),
+      hJ = cJ(1201),
+      SJ = cJ(10239),
+      RJ = cJ(10243),
+      CJ = cJ(5399),
+      tJ = cJ(150),
+      gJ = cJ(1140),
+      pJ = cJ(18),
+      qJ = cJ(1273),
+      jJ = cJ(1880),
+      IJ = cJ(80),
+      wJ = cJ(1377),
+      LJ = cJ(1515),
+      AJ = cJ(5329),
+      bJ = cJ(5119),
+      EJ = cJ(5070),
+      HJ = cJ(4538),
+      aJ = cJ(3376),
+      vJ = cJ(1389),
+      zJ = cJ(829),
+      QJ = cJ(1250),
+      VJ = cJ(1084),
+      GJ = cJ(1247),
+      kJ = cJ(4599),
+      dJ = cJ(4468),
+      MJ = cJ(1433),
+      YJ = cJ(1400),
+      uJ = cJ(5992),
+      OJ = cJ(10258),
+      KJ = cJ(4171),
+      lJ = cJ(1317);
 
-    function gt(tt) {
+    function NJ(JJ) {
       let {
-        onApply: jt,
-        onSkip: bt
-      } = tt;
+        onApply: ZJ,
+        onSkip: cJ
+      } = JJ;
       const {
-        t: dt
-      } = (0, Vt.J)();
-      return (0, Wt.useEffect)((() => {
-        Pt.d.skipPlayWait()
-      }), []), (0, ut.jsx)(Gt.j, {
+        t: eJ
+      } = (0, hJ.y)();
+      return (0, WJ.useEffect)((() => {
+        KJ.g.skipPlayWait()
+      }), []), (0, lJ.jsx)(MJ.i, {
         icon: "download",
         title: "customTexturePack:downloadTitle",
-        subtitle: (0, ut.jsxs)("div", {
+        subtitle: (0, lJ.jsxs)("div", {
           className: "CustomTexturePackDownloaderSubtitleText",
-          children: [dt("customTexturePack:downloadPrompt"), (0, ut.jsx)("div", {
+          children: [eJ("customTexturePack:downloadPrompt"), (0, lJ.jsx)("div", {
             className: "CustomTexturePackDownloaderWarningText",
-            children: dt("customTexturePack:authorWarning")
-          }), (0, ut.jsx)("div", {
+            children: eJ("customTexturePack:authorWarning")
+          }), (0, lJ.jsx)("div", {
             className: "CustomTexturePackDownloaderSecondaryText",
-            children: dt("customTexturePack:existingPackSaved")
+            children: eJ("customTexturePack:existingPackSaved")
           })]
         }),
         confirm: {
           text: "general:apply",
-          onClick: jt
+          onClick: ZJ
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: bt
+          onClick: cJ
         }
       })
     }
-    async function Xt() {
-      let tt = !1;
-      const jt = Jt.NotificationProvider.showCustomPopup({
-        body: jt => (0, ut.jsx)(gt, {
+    async function yJ() {
+      let JJ = !1;
+      const ZJ = iJ.NotificationProvider.showCustomPopup({
+        body: ZJ => (0, lJ.jsx)(NJ, {
           onApply: () => {
-            tt = !0, jt()
+            JJ = !0, ZJ()
           },
-          onSkip: jt
+          onSkip: ZJ
         }),
         disableExitButton: !0,
         disablePressBackgroundToClose: !0
       });
-      return await jt.getResult(), tt
+      return await ZJ.getResult(), JJ
     }
-    let Et = {
+    let DJ = {
       wanted: !1
     };
-    let Ft = null;
+    let BJ = null;
 
-    function yt(tt) {
-      tt.setGamePackConfirm(Xt), Ft = tt
+    function rJ(JJ) {
+      JJ.setGamePackConfirm(yJ), BJ = JJ
     }
-    var Lt = bt(4748),
-      kt = bt(1590),
-      ft = bt(27),
-      wt = bt(4472);
+    var mJ = cJ(4824),
+      fJ = cJ(1591),
+      XJ = cJ(31),
+      UJ = cJ(4549);
 
-    function At(tt) {
+    function TJ(JJ) {
       let {
-        schematicId: jt,
-        texturePackKey: bt,
-        onClose: dt
-      } = tt;
-      const [qt, Kt] = (0, Wt.useState)("prompt"), [Dt, Qt] = (0, Wt.useState)(null), Ct = (0, Lt.e)();
+        schematicId: ZJ,
+        texturePackKey: cJ,
+        onClose: eJ
+      } = JJ;
+      const [sJ, nJ] = (0, WJ.useState)("prompt"), [PJ, xJ] = (0, WJ.useState)(null), FJ = (0, mJ.b)();
 
-      function Jt() {
-        dt()
+      function iJ() {
+        eJ()
       }
-      return "prompt" === qt ? (0, ut.jsx)(gt, {
+      return "prompt" === sJ ? (0, lJ.jsx)(NJ, {
         onApply: async function() {
-          Kt("downloading");
+          nJ("downloading");
           try {
-            const tt = await async function(tt, jt) {
-              const bt = await (0, ht.e)(jt);
-              if (bt) return {
-                pack: bt,
-                key: jt
+            const JJ = await async function(JJ, ZJ) {
+              const cJ = await (0, uJ.e)(ZJ);
+              if (cJ) return {
+                pack: cJ,
+                key: ZJ
               };
-              const dt = await ot.userContextManager.getCurrentUserContext(),
-                qt = (await kt.c.getGame(dt, tt, !0)).customTexturePackKey;
-              if (!qt) return null;
-              const Kt = await (0, ht.e)(qt);
-              if (!Kt) throw new Error("The texture pack could not be found");
+              const eJ = await gJ.userContextManager.getCurrentUserContext(),
+                sJ = (await fJ.b.getGame(eJ, JJ, !0)).customTexturePackKey;
+              if (!sJ) return null;
+              const nJ = await (0, uJ.e)(sJ);
+              if (!nJ) throw new Error("The texture pack could not be found");
               return {
-                pack: Kt,
-                key: qt
+                pack: nJ,
+                key: sJ
               }
-            }(jt, bt);
-            if (!Ct.current) return;
-            if (!tt) return void dt();
-            if ((0, et.j)(tt.pack)) return void Kt("refused");
-            const qt = Ut.e.toJson(),
-              Wt = Ut.e.isUsingTemporaryTexturePack() ? "customGame" : "player";
-            if (Ut.e.setFromJson(tt.pack, "customGame"), await Ut.e.saveTemporaryTexturePack(tt.key), Ct.current) return void(0, Rt.reloadBloxd)();
-            Ut.e.setFromJson(qt, Wt), await (0, wt.s)(ft.e)
-          } catch (tt) {
-            Qt(tt instanceof Error ? tt.message : String(tt)), Kt("error")
+            }(ZJ, cJ);
+            if (!FJ.current) return;
+            if (!JJ) return void eJ();
+            if ((0, kJ.k)(JJ.pack)) return void nJ("refused");
+            const sJ = dJ.e.toJson(),
+              WJ = dJ.e.isUsingTemporaryTexturePack() ? "customGame" : "player";
+            if (dJ.e.setFromJson(JJ.pack, "customGame"), await dJ.e.saveTemporaryTexturePack(JJ.key), FJ.current) return void(0, jJ.reloadBloxd)();
+            dJ.e.setFromJson(sJ, WJ), await (0, UJ.n)(XJ.h)
+          } catch (JJ) {
+            xJ(JJ instanceof Error ? JJ.message : String(JJ)), nJ("error")
           }
         },
-        onSkip: Jt
-      }) : "downloading" === qt ? (0, ut.jsx)(Gt.j, {
+        onSkip: iJ
+      }) : "downloading" === sJ ? (0, lJ.jsx)(MJ.i, {
         icon: "download",
         title: "customTexturePack:downloading",
-        subtitle: (0, ut.jsx)("div", {
+        subtitle: (0, lJ.jsx)("div", {
           className: "CustomTexturePackDownloaderLogoLoaderContainer",
-          children: (0, ut.jsx)(xt.b, {
+          children: (0, lJ.jsx)(YJ.d, {
             showFace: !0
           })
         })
-      }) : "error" === qt ? (0, ut.jsx)(Gt.j, {
+      }) : "error" === sJ ? (0, lJ.jsx)(MJ.i, {
         icon: "face-worried",
         title: "customTexturePack:errorTitle",
-        subtitle: Dt,
+        subtitle: PJ,
         confirm: {
           text: "customTexturePack:refreshPage",
           onClick: () => {
@@ -168,872 +168,872 @@ export const modules = {
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: Jt
+          onClick: iJ
         }
-      }) : "refused" === qt ? (0, ut.jsx)(Gt.j, {
+      }) : "refused" === sJ ? (0, lJ.jsx)(MJ.i, {
         icon: "face-worried",
         title: "customTexturePack:cantApplyTitle",
         subtitle: "customTexturePack:gamePackHasExternalUrls",
         confirm: {
           text: "general:continue",
-          onClick: Jt
+          onClick: iJ
         }
       }) : null
     }
-    var tj = bt(10120),
-      jj = bt(5003),
-      bj = bt(1929),
-      dj = bt(10117),
-      qj = bt(1908),
-      Kj = bt(10126),
-      Wj = bt(2285),
-      Dj = bt(10131);
-    var aj = bt(5465),
-      Qj = bt(10140),
-      Cj = bt(1340),
-      Jj = bt(1873),
-      Vj = bt(670),
-      pj = bt(10145),
-      Ij = bt(772),
-      Tj = bt(1775);
+    var oJ = cJ(10269),
+      JZ = cJ(5061),
+      ZZ = cJ(1929),
+      cZ = cJ(10266),
+      eZ = cJ(1911),
+      sZ = cJ(10275),
+      nZ = cJ(2310),
+      WZ = cJ(10280);
+    var PZ = cJ(5542),
+      xZ = cJ(10289),
+      FZ = cJ(1332),
+      iZ = cJ(1877),
+      hZ = cJ(676),
+      SZ = cJ(10291),
+      RZ = cJ(770),
+      CZ = cJ(1777);
 
-    function nj() {
-      const tt = qt.e.get("clientEscMenuOptions");
-      Qt.gameBridge.send("setLookSensitivity", qt.e.get("isTouchScreen") ? (0, Ij.p)(tt) : tt.mouseSensitivity)
+    function tZ() {
+      const JJ = sJ.d.get("clientEscMenuOptions");
+      xJ.gameBridge.send("setLookSensitivity", sJ.d.get("isTouchScreen") ? (0, RZ.s)(JJ) : JJ.mouseSensitivity)
     }
-    const oj = 45e3;
+    const gZ = 45e3;
 
-    function rj(tt) {
-      if (null === tt || void 0 === tt || !tt.isError()) return !1;
-      const jt = tt.asError();
-      return jt.code === nt.k.REQUEST_TO_MATCHMAKING && !(0, Jj.c)(jt.debugResult.error)
+    function pZ(JJ) {
+      if (null === JJ || void 0 === JJ || !JJ.isError()) return !1;
+      const ZJ = JJ.asError();
+      return ZJ.code === tJ.j.REQUEST_TO_MATCHMAKING && !(0, iZ.c)(ZJ.debugResult.error)
     }
 
-    function ij(tt) {
-      return !0 === (null === tt || void 0 === tt ? void 0 : tt.isError()) && !0 === tt.asError().debugResult.serverWaitEnded
+    function qZ(JJ) {
+      return !0 === (null === JJ || void 0 === JJ ? void 0 : JJ.isError()) && !0 === JJ.asError().debugResult.serverWaitEnded
     }
-    async function Rj(tt, jt, bt, dt) {
-      const Wt = (0, aj.I)(jt);
-      async function Dt(tt, jt, bt, Dt) {
-        if (Dt.aborted) return null;
-        null === qt.e.get("gameEntrySource") && (0, qt.j)("directPlayUrl"), Vj.C && (0, Zt.loadWasmPlay)().catch((() => {})), qt.e.set({
+    async function jZ(JJ, ZJ, cJ, eJ) {
+      const WJ = (0, PZ.L)(ZJ);
+      async function PJ(JJ, ZJ, cJ, PJ) {
+        if (PJ.aborted) return null;
+        null === sJ.d.get("gameEntrySource") && (0, sJ.m)("directPlayUrl"), hZ.E && (0, OJ.loadWasmPlay)().catch((() => {})), sJ.d.set({
           gameState: "findingLobby"
-        }), rt.k.kC("loadingScreenState", "loadingPage:findingLobby");
-        const Ct = await ot.userContextManager.getCurrentUserContext();
-        Qt.gameBridge.send("setRequestedGame", {
-          gameNameWithVariation: jt,
-          discordContext: tt instanceof ct.e ? tt.getSerialisableParams() : null
+        }), pJ.j.ph("loadingScreenState", "loadingPage:findingLobby");
+        const FJ = await gJ.userContextManager.getCurrentUserContext();
+        xJ.gameBridge.send("setRequestedGame", {
+          gameNameWithVariation: ZJ,
+          discordContext: JJ instanceof QJ.f ? JJ.getSerialisableParams() : null
         });
-        const Jt = Pt.d.playInputAt();
-        (0, bj.i)(null !== Jt && void 0 !== Jt ? Jt : performance.now()), dt.fromTap = null !== Jt, dt.mark("phase_join_started");
-        const Vt = await async function(tt, jt, bt, dt, qt, Wt, Dt) {
+        const iJ = KJ.g.playInputAt();
+        (0, ZZ.f)(null !== iJ && void 0 !== iJ ? iJ : performance.now()), eJ.fromTap = null !== iJ, eJ.mark("phase_join_started");
+        const hJ = await async function(JJ, ZJ, cJ, eJ, sJ, WJ, PJ) {
           try {
-            await (0, Tj.h)(Kt.reqLibsLoadedPromise, oj, "Required libraries timed out")
-          } catch (Qt) {
-            const tt = Qt instanceof Tj.d ? `Required libraries still loading after ${oj/1e3} s: ${(0,Kt.requiredLibsPending)().join(", ")}` : Qt.toString();
-            return it.b.errorWithCode(tt, nt.k.LOAD_REQUIRED_LIBS, {
-              error: Qt,
+            await (0, CZ.f)(nJ.reqLibsLoadedPromise, gZ, "Required libraries timed out")
+          } catch (xJ) {
+            const JJ = xJ instanceof CZ.d ? `Required libraries still loading after ${gZ/1e3} s: ${(0,nJ.requiredLibsPending)().join(", ")}` : xJ.toString();
+            return qJ.b.errorWithCode(JJ, tJ.j.LOAD_REQUIRED_LIBS, {
+              error: xJ,
               severity: "medium"
             })
           }
-          return rt.k.kC("matchmakeAndPlayStepCompleted", {
-            step: nt.k.LOAD_REQUIRED_LIBS,
+          return pJ.j.ph("matchmakeAndPlayStepCompleted", {
+            step: tJ.j.LOAD_REQUIRED_LIBS,
             totalSubSteps: 1
-          }), Dt.mark("phase_libs"), (0, Kt.matchmakeAndPlayMaybeUnloaded)(tt, jt, bt, dt, qt, Wt, Dt)
-        }(tt, jt, bt, Ct, Dt, Wt, dt), pt = Vt.isError() ? Vt.asError() : null;
-        if (Dt.aborted) return pt && (0, Kj.g)(Vt), Qt.gameBridge.send("leaveGame", {
+          }), PJ.mark("phase_libs"), (0, nJ.matchmakeAndPlayMaybeUnloaded)(JJ, ZJ, cJ, eJ, sJ, WJ, PJ)
+        }(JJ, ZJ, cJ, FJ, PJ, WJ, eJ), SJ = hJ.isError() ? hJ.asError() : null;
+        if (PJ.aborted) return SJ && (0, sZ.f)(hJ), xJ.gameBridge.send("leaveGame", {
           reloadPath: null
         }), null;
-        if (null !== pt && void 0 !== pt && pt.debugResult.Gt) return console.log("Join cancelled:", pt.message), null;
-        if (pt) return Vt;
+        if (null !== SJ && void 0 !== SJ && SJ.debugResult.QJ) return console.log("Join cancelled:", SJ.message), null;
+        if (SJ) return hJ;
         const {
-          gameNameWithVariation: It,
-          lobbyName: Tt
-        } = Vt.getValue();
-        return nj(), (0, Cj.J)().setGameViewShown(!0), Ct.recordJoin(It, Tt), (0, lt.J)(), Vt
+          gameNameWithVariation: RJ,
+          lobbyName: CJ
+        } = hJ.getValue();
+        return tZ(), (0, FZ.N)().setGameViewShown(!0), FJ.recordJoin(RJ, CJ), (0, wJ.N)(), hJ
       }
-      return Wt && (0, qt.j)("updateRejoin"), (0, Wj.g)((async qt => {
-        dt.mark("phase_prepared");
+      return WJ && (0, sJ.m)("updateRejoin"), (0, nZ.i)((async sJ => {
+        eJ.mark("phase_prepared");
         try {
-          var Kt;
-          let dt = tt,
-            Qt = await Dt(dt, jt, bt, qt);
-          for (let tt = 0; Wt && tt < aj.h; tt++) {
-            if (ij(Qt)) {
-              if ("string" !== typeof dt || !(0, mt.F)(dt)) break;
-              tt = aj.h - 1, (0, Qj.d)(qt)
+          var nJ;
+          let eJ = JJ,
+            xJ = await PJ(eJ, ZJ, cJ, sJ);
+          for (let JJ = 0; WJ && JJ < PZ.k; JJ++) {
+            if (qZ(xJ)) {
+              if ("string" !== typeof eJ || !(0, GJ.G)(eJ)) break;
+              JJ = PZ.k - 1, (0, xZ.g)(sJ)
             }
-            if (!rj(Qt) || !await (0, aj.K)((0, aj.u)(tt), qt)) break;
-            dt = (0, aj.x)(dt, tt + 1, "string" === typeof dt && (0, mt.F)(dt)), Qt = await Dt(dt, jt, bt, qt)
+            if (!pZ(xJ) || !await (0, PZ.O)((0, PZ.x)(JJ), sJ)) break;
+            eJ = (0, PZ.y)(eJ, JJ + 1, "string" === typeof eJ && (0, GJ.G)(eJ)), xJ = await PJ(eJ, ZJ, cJ, sJ)
           }
-          return null !== (Kt = Qt) && void 0 !== Kt && Kt.isError() && (0, Kj.g)(Qt), Qt
-        } catch (Ct) {
-          if ((0, qj.reportClientError)("matchmake_failed", Ct, "unexpected"), Qt.gameBridge.send("leaveGame", {
-              reloadPath: qt.aborted ? null : "/"
-            }), qt.aborted) return null;
-          throw Ct
+          return null !== (nJ = xJ) && void 0 !== nJ && nJ.isError() && (0, sZ.f)(xJ), xJ
+        } catch (FJ) {
+          if ((0, eZ.reportClientError)("matchmake_failed", FJ, "unexpected"), xJ.gameBridge.send("leaveGame", {
+              reloadPath: sJ.aborted ? null : "/"
+            }), sJ.aborted) return null;
+          throw FJ
         }
-      }), (async tt => {
-        var bt;
-        if (Wt) return;
-        const dt = (0, lt.C)();
-        null !== dt && (await dt, tt.aborted) || (null !== (bt = Ht.d[jt]) && void 0 !== bt && bt.playAdBeforeMatchmaking ? (Pt.d.skipPlayWait(), await new Promise((tt => {
-          (0, lt.Z)((() => {
-            tt(!0)
+      }), (async JJ => {
+        var cJ;
+        if (WJ) return;
+        const eJ = (0, wJ.F)();
+        null !== eJ && (await eJ, JJ.aborted) || (null !== (cJ = zJ.d[ZJ]) && void 0 !== cJ && cJ.playAdBeforeMatchmaking ? (KJ.g.skipPlayWait(), await new Promise((JJ => {
+          (0, wJ.eb)((() => {
+            JJ(!0)
           }), "video_start")
-        }))) : (0, lt.Z)((() => {}), "video_start"))
+        }))) : (0, wJ.eb)((() => {}), "video_start"))
       }))
     }
 
-    function zj() {
+    function IZ() {
       const {
-        t: tt
-      } = (0, Vt.J)(), jt = (0, Ct.useNavigatePreserveSearch)(), bt = (0, dt.r)(), ct = (0, dt.C)(), et = (0, Wt.useRef)({
-        t: tt,
-        navigate: jt
+        t: JJ
+      } = (0, hJ.y)(), ZJ = (0, FJ.useNavigatePreserveSearch)(), cJ = (0, eJ.q)(), QJ = (0, eJ.y)(), kJ = (0, WJ.useRef)({
+        t: JJ,
+        navigate: ZJ
       });
-      et.current = {
-        t: tt,
-        navigate: jt
+      kJ.current = {
+        t: JJ,
+        navigate: ZJ
       };
-      const Gt = (0, Wt.useRef)("");
-      Gt.current = bt.pathname + bt.search;
+      const MJ = (0, WJ.useRef)("");
+      MJ.current = cJ.pathname + cJ.search;
       const {
-        gameState: xt,
-        clientEscMenuOptions: ht
-      } = (0, qt.m)(["gameState", "clientEscMenuOptions"]), Pt = (0, Wt.useRef)(null), gt = (0, Wt.useRef)(!1), Xt = (0, Wt.useRef)(!1), [Lt, ft] = (0, Wt.useState)(0);
-      var wt;
-      (0, Dt.g)(Cj.d, (() => {
-        Xt.current = !0, ft((tt => tt + 1))
-      })), (0, Wt.useEffect)((() => () => {
-        rt.k.kC("leftPlayPage")
-      }), []), (0, Wj.i)(), (0, Wj.j)(), wt = Vj.C, (0, Wt.useEffect)((() => {
-        if (!wt) return;
-        let tt = !0;
-        return (0, Zt.loadWasmPlay)().then((jt => {
-          tt && yt(jt)
+        gameState: YJ,
+        clientEscMenuOptions: uJ
+      } = (0, sJ.n)(["gameState", "clientEscMenuOptions"]), KJ = (0, WJ.useRef)(null), NJ = (0, WJ.useRef)(!1), yJ = (0, WJ.useRef)(!1), [mJ, XJ] = (0, WJ.useState)(0);
+      var UJ;
+      (0, PJ.f)(FZ.d, (() => {
+        yJ.current = !0, XJ((JJ => JJ + 1))
+      })), (0, WJ.useEffect)((() => () => {
+        pJ.j.ph("leftPlayPage")
+      }), []), (0, nZ.j)(), (0, nZ.n)(), UJ = hZ.E, (0, WJ.useEffect)((() => {
+        if (!UJ) return;
+        let JJ = !0;
+        return (0, OJ.loadWasmPlay)().then((ZJ => {
+          JJ && rJ(ZJ)
         })).catch((() => {})), () => {
-          var jt;
-          tt = !1, Et.wanted = !1, null === (jt = Ft) || void 0 === jt || jt.setGamePackConfirm(null), Ft = null
+          var ZJ;
+          JJ = !1, DJ.wanted = !1, null === (ZJ = BJ) || void 0 === ZJ || ZJ.setGamePackConfirm(null), BJ = null
         }
-      }), [wt]), (0, Wt.useEffect)((() => {
-        var tt, jt, dt;
-        (0, Kt.needGameClientNow)();
-        const Wt = Xt.current;
-        Xt.current = !1;
+      }), [UJ]), (0, WJ.useEffect)((() => {
+        var JJ, ZJ, eJ;
+        (0, nJ.needGameClientNow)();
+        const WJ = yJ.current;
+        yJ.current = !1;
         const {
-          t: Dt,
-          navigate: Vt
-        } = et.current, Bt = (0, tj.d)(ct, bt.search);
-        if (ct.lobbyName && !new URLSearchParams(bt.search).has("lobby")) return void Vt((0, Mt.e)(Bt.gameNameWithVariation, Bt.lobbyName), {
+          t: PJ,
+          navigate: hJ
+        } = kJ.current, LJ = (0, oJ.d)(QJ, cJ.search);
+        if (QJ.lobbyName && !new URLSearchParams(cJ.search).has("lobby")) return void hJ((0, vJ.c)(LJ.gameNameWithVariation, LJ.lobbyName), {
           replace: !0
         });
-        let xt = Promise.resolve({
+        let YJ = Promise.resolve({
           shouldMatchmake: !0
         });
-        const ht = new AbortController;
-        if ("/play/discord-custom-lobby" === bt.pathname) {
-          const tt = qt.e.get("discordContext");
-          if (!tt) return void Vt("/");
-          xt = Tt.c.setupDiscordLobby(tt, "classic").then((() => ({
+        const uJ = new AbortController;
+        if ("/play/discord-custom-lobby" === cJ.pathname) {
+          const JJ = sJ.d.get("discordContext");
+          if (!JJ) return void hJ("/");
+          YJ = CJ.c.setupDiscordLobby(JJ, "classic").then((() => ({
             shouldMatchmake: !0,
-            discordContext: tt
-          }))).catch((jt => (console.error("Failed to setup discord lobby", jt), {
+            discordContext: JJ
+          }))).catch((ZJ => (console.error("Failed to setup discord lobby", ZJ), {
             shouldMatchmake: !1,
-            discordContext: tt
+            discordContext: JJ
           })))
-        } else if (!Bt.gameNameWithVariation || !(0, mt.E)(Bt.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${Bt.gameNameWithVariation}`), void Vt(-1);
-        const Ft = Pt.current;
-        if (!Wt && null !== Ft && Bt.gameNameWithVariation === Ft.gameNameWithVariation && Bt.lobbyName === Ft.lobbyName) return;
-        if (Qt.gameBridge.latest("connectedGame").replay) return void(0, Wj.f)(null);
-        if ("releaseCountdown" === (null === (tt = (0, St.h)(Bt.gameNameWithVariation)) || void 0 === tt ? void 0 : tt.type)) return console.error(`Game hasn't been released yet: ${Bt.gameNameWithVariation}`), void Vt(-1);
-        const Lt = gt.current;
-        gt.current = !1, (0, lt.F)(), qt.e.set({
+        } else if (!LJ.gameNameWithVariation || !(0, GJ.F)(LJ.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${LJ.gameNameWithVariation}`), void hJ(-1);
+        const BJ = KJ.current;
+        if (!WJ && null !== BJ && LJ.gameNameWithVariation === BJ.gameNameWithVariation && LJ.lobbyName === BJ.lobbyName) return;
+        if (xJ.gameBridge.latest("connectedGame").replay) return void(0, nZ.f)(null);
+        if ("releaseCountdown" === (null === (JJ = (0, aJ.j)(LJ.gameNameWithVariation)) || void 0 === JJ ? void 0 : JJ.type)) return console.error(`Game hasn't been released yet: ${LJ.gameNameWithVariation}`), void hJ(-1);
+        const mJ = NJ.current;
+        NJ.current = !1, (0, wJ.I)(), sJ.d.set({
           gameState: "loadingScreen"
         });
-        const ft = function() {
-            Et.wanted = !1;
-            const tt = {
+        const XJ = function() {
+            DJ.wanted = !1;
+            const JJ = {
               wanted: !0
             };
-            return Et = tt, () => tt.wanted
+            return DJ = JJ, () => JJ.wanted
           }(),
-          wt = new dj.b,
-          bj = Bt.gameNameWithVariation,
-          qj = void 0 !== bj && (0, st.m)(bj);
-        let Kj = Promise.resolve();
-        if (bj && (Vj.C || qj)) {
-          const tt = Vj.C ? Promise.all([(0, Zt.loadWasmPlay)(), ot.userContextManager.getCurrentUserContext()]).then((tt => {
-            let [jt, bt] = tt;
-            if (wt.mark("phase_pack_begin"), ft()) return yt(jt), jt.packForGame(bj, bt, ft)
-          })) : async function(tt, jt) {
-            await Ut.e.indexedDbValuesAreLoaded();
-            const bt = await ot.userContextManager.getCurrentUserContext(),
-              dt = (0, st.q)(tt);
-            let qt;
+          UJ = new cZ.b,
+          ZZ = LJ.gameNameWithVariation,
+          eZ = void 0 !== ZZ && (0, VJ.k)(ZZ);
+        let sZ = Promise.resolve();
+        if (ZZ && (hZ.E || eZ)) {
+          const JJ = hZ.E ? Promise.all([(0, OJ.loadWasmPlay)(), gJ.userContextManager.getCurrentUserContext()]).then((JJ => {
+            let [ZJ, cJ] = JJ;
+            if (UJ.mark("phase_pack_begin"), XJ()) return rJ(ZJ), ZJ.packForGame(ZZ, cJ, XJ)
+          })) : async function(JJ, ZJ) {
+            await dJ.e.indexedDbValuesAreLoaded();
+            const cJ = await gJ.userContextManager.getCurrentUserContext(),
+              eJ = (0, VJ.q)(JJ);
+            let sJ;
             try {
-              qt = await kt.c.getGame(bt, dt, !0)
-            } catch (Qt) {
-              return void console.error("Failed to get game", Qt)
+              sJ = await fJ.b.getGame(cJ, eJ, !0)
+            } catch (xJ) {
+              return void console.error("Failed to get game", xJ)
             }
-            if (null !== jt && void 0 !== jt && jt.aborted) return;
-            const Kt = qt.customTexturePackKey;
-            if (!Kt) return void(Ut.e.isUsingTemporaryTexturePack() && ((0, Rt.reloadBloxd)(), await new Promise((() => {}))));
-            if (Ut.e.isUsingTemporaryTexturePack() && Ut.e.getTemporaryTexturePackSource() === Kt) return;
-            const Wt = Jt.NotificationProvider.showCustomPopup({
-                body: tt => (0, ut.jsx)(At, {
-                  schematicId: dt,
-                  texturePackKey: Kt,
-                  onClose: tt
+            if (null !== ZJ && void 0 !== ZJ && ZJ.aborted) return;
+            const nJ = sJ.customTexturePackKey;
+            if (!nJ) return void(dJ.e.isUsingTemporaryTexturePack() && ((0, jJ.reloadBloxd)(), await new Promise((() => {}))));
+            if (dJ.e.isUsingTemporaryTexturePack() && dJ.e.getTemporaryTexturePackSource() === nJ) return;
+            const WJ = iJ.NotificationProvider.showCustomPopup({
+                body: JJ => (0, lJ.jsx)(TJ, {
+                  schematicId: eJ,
+                  texturePackKey: nJ,
+                  onClose: JJ
                 }),
                 disableExitButton: !0,
                 disablePressBackgroundToClose: !0
               }),
-              Dt = () => {
-                Wt.tearDownNotification()
+              PJ = () => {
+                WJ.tearDownNotification()
               };
-            null === jt || void 0 === jt || jt.addEventListener("abort", Dt, {
+            null === ZJ || void 0 === ZJ || ZJ.addEventListener("abort", PJ, {
               once: !0
-            }), await Wt.getResult(), null === jt || void 0 === jt || jt.removeEventListener("abort", Dt)
-          }(bj, ht.signal), jt = tt.catch((tt => {
-            console.error("Failed to check for custom texture pack", tt)
+            }), await WJ.getResult(), null === ZJ || void 0 === ZJ || ZJ.removeEventListener("abort", PJ)
+          }(ZZ, uJ.signal), ZJ = JJ.catch((JJ => {
+            console.error("Failed to check for custom texture pack", JJ)
           })).then((() => {
-            wt.mark("phase_pack")
+            UJ.mark("phase_pack")
           }));
-          Kj = jt;
-          const bt = Vj.C && !qj ? (0, Zt.loadWasmPlay)().catch((() => {})) : jt,
-            dt = xt;
-          xt = bt.then((() => dt))
+          sZ = ZJ;
+          const cJ = hZ.E && !eZ ? (0, OJ.loadWasmPlay)().catch((() => {})) : ZJ,
+            eJ = YJ;
+          YJ = cJ.then((() => eJ))
         }
-        Vj.C && (0, pj.g)(Kj);
-        const aj = {
-          wasm: Vj.C,
-          game: Bt.gameNameWithVariation,
-          custom: qj,
-          lobbyName: null !== (jt = Bt.lobbyName) && void 0 !== jt ? jt : null,
-          direct: null !== Bt.directJoinVmUrl && void 0 !== Bt.directJoinVmUrl,
-          discord: "/play/discord-custom-lobby" === bt.pathname,
-          adBeforeMatchmaking: void 0 !== bj && !0 === (null === (dt = Ht.d[bj]) || void 0 === dt ? void 0 : dt.playAdBeforeMatchmaking),
-          afterAnother: null !== Pt.current || (0, Wj.d)()
+        hZ.E && (0, SZ.f)(sZ);
+        const PZ = {
+          wasm: hZ.E,
+          game: LJ.gameNameWithVariation,
+          custom: eZ,
+          lobbyName: null !== (ZJ = LJ.lobbyName) && void 0 !== ZJ ? ZJ : null,
+          direct: null !== LJ.directJoinVmUrl && void 0 !== LJ.directJoinVmUrl,
+          discord: "/play/discord-custom-lobby" === cJ.pathname,
+          adBeforeMatchmaking: void 0 !== ZZ && !0 === (null === (eJ = zJ.d[ZZ]) || void 0 === eJ ? void 0 : eJ.playAdBeforeMatchmaking),
+          afterAnother: null !== KJ.current || (0, nZ.c)()
         };
-        (0, Dj.j)(null);
-        const Qj = !(Cj = aj).wasm || void 0 === Cj.game || Cj.custom || Cj.direct || Cj.discord || Cj.adBeforeMatchmaking || Cj.afterAnother ? null : () => {
-          ! function(tt, jt, bt) {
-            (0, Dj.j)({
-              key: (0, Dj.g)(tt, jt),
-              settled: Promise.all([Kt.matchmakingLibrariesPromise, ot.userContextManager.getCurrentUserContext()]).then((dt => {
-                let [qt, Kt] = dt;
-                if (void 0 === qt.matchmakeForAhead) throw new Error("the matchmaking chunk has no matchmaking ahead");
-                return bt.mark("phase_ahead_sent"), qt.matchmakeForAhead(tt, jt, Kt).then((tt => (bt.mark("phase_ahead_answered", tt.at), tt)))
-              })).catch((tt => ({
-                result: it.b.errorWithCode(String(tt), nt.k.REQUEST_TO_MATCHMAKING, {
-                  error: tt,
+        (0, WZ.e)(null);
+        const xZ = !(FZ = PZ).wasm || void 0 === FZ.game || FZ.custom || FZ.direct || FZ.discord || FZ.adBeforeMatchmaking || FZ.afterAnother ? null : () => {
+          ! function(JJ, ZJ, cJ) {
+            (0, WZ.e)({
+              key: (0, WZ.c)(JJ, ZJ),
+              settled: Promise.all([nJ.matchmakingLibrariesPromise, gJ.userContextManager.getCurrentUserContext()]).then((eJ => {
+                let [sJ, nJ] = eJ;
+                if (void 0 === sJ.matchmakeForAhead) throw new Error("the matchmaking chunk has no matchmaking ahead");
+                return cJ.mark("phase_ahead_sent"), sJ.matchmakeForAhead(JJ, ZJ, nJ).then((JJ => (cJ.mark("phase_ahead_answered", JJ.at), JJ)))
+              })).catch((JJ => ({
+                result: qJ.b.errorWithCode(String(JJ), tJ.j.REQUEST_TO_MATCHMAKING, {
+                  error: JJ,
                   severity: "medium"
                 }),
                 at: performance.now()
               })))
             })
-          }(aj.lobbyName, aj.game, wt)
+          }(PZ.lobbyName, PZ.game, UJ)
         };
-        var Cj;
-        const Ij = null !== Pt.current;
-        Pt.current = null, (0, Wj.f)(null);
-        const nj = () => {
-          Lt ? (0, Ct.navigateToHomePage)() : (gt.current = Ij, Vt(-1))
+        var FZ;
+        const RZ = null !== KJ.current;
+        KJ.current = null, (0, nZ.f)(null);
+        const tZ = () => {
+          mJ ? (0, FJ.navigateToHomePage)() : (NJ.current = RZ, hJ(-1))
         };
-        let oj = !1;
-        const rj = bt.pathname + bt.search,
-          ij = () => !oj && Gt.current === rj;
-        return (0, Dj.c)(xt, Qj, (tt => {
+        let gZ = !1;
+        const pZ = cJ.pathname + cJ.search,
+          qZ = () => !gZ && MJ.current === pZ;
+        return (0, WZ.b)(YJ, xZ, (JJ => {
           let {
-            shouldMatchmake: jt,
-            discordContext: bt
-          } = tt;
-          ij() && (wt.mark("phase_gate"), jt ? Rj(null !== bt && void 0 !== bt ? bt : Bt.lobbyName, bt ? "classic" : Bt.gameNameWithVariation, Bt.directJoinVmUrl, wt).then((tt => {
-            if (null !== tt && ij())
-              if (tt.isError()) {
-                var jt, bt;
-                const dt = tt.asError(),
-                  Kt = null !== (jt = dt.debugResult.severity) && void 0 !== jt ? jt : "high";
-                if (rt.k.kC("joinFailed", {
-                    step: null !== (bt = dt.code) && void 0 !== bt ? bt : null,
-                    severity: Kt
-                  }), (0, Jj.c)(dt.debugResult.error)) return void Jj.d.reload();
-                if (dt.code === nt.k.SHADER_PACK) return void(0, jj.c)(dt.message, Vt);
-                const Wt = qt.e.get("gameEntrySource"),
-                  Ct = dt.code === nt.k.INITIALISE_WEBGL ? (0, Nt.e)() : null,
+            shouldMatchmake: ZJ,
+            discordContext: cJ
+          } = JJ;
+          qZ() && (UJ.mark("phase_gate"), ZJ ? jZ(null !== cJ && void 0 !== cJ ? cJ : LJ.lobbyName, cJ ? "classic" : LJ.gameNameWithVariation, LJ.directJoinVmUrl, UJ).then((JJ => {
+            if (null !== JJ && qZ())
+              if (JJ.isError()) {
+                var ZJ, cJ;
+                const eJ = JJ.asError(),
+                  nJ = null !== (ZJ = eJ.debugResult.severity) && void 0 !== ZJ ? ZJ : "high";
+                if (pJ.j.ph("joinFailed", {
+                    step: null !== (cJ = eJ.code) && void 0 !== cJ ? cJ : null,
+                    severity: nJ
+                  }), (0, iZ.c)(eJ.debugResult.error)) return void iZ.g.reload();
+                if (eJ.code === tJ.j.SHADER_PACK) return void(0, JZ.d)(eJ.message, hJ);
+                const WJ = sJ.d.get("gameEntrySource"),
+                  FJ = eJ.code === tJ.j.INITIALISE_WEBGL ? (0, bJ.d)() : null,
                   {
-                    error: Tt
-                  } = dt.debugResult;
-                let ot;
-                if ((0, It.c)(Dt, dt)) ot = Promise.resolve(!1);
-                else if (null !== Ct) ot = (0, Nt.n)(Ct);
-                else if (Tt instanceof Ot.o) ot = (0, vt.i)(Tt);
+                    error: CJ
+                  } = eJ.debugResult;
+                let gJ;
+                if ((0, RJ.c)(PJ, eJ)) gJ = Promise.resolve(!1);
+                else if (null !== FJ) gJ = (0, bJ.j)(FJ);
+                else if (CJ instanceof HJ.q) gJ = (0, EJ.g)(CJ);
                 else {
-                  let tt;
-                  switch (Kt) {
+                  let JJ;
+                  switch (nJ) {
                     case "low":
-                      tt = "face-diagonal-mouth";
+                      JJ = "face-diagonal-mouth";
                       break;
                     case "medium":
-                      tt = "face-worried";
+                      JJ = "face-worried";
                       break;
                     case "high":
-                      tt = "face-dizzy"
+                      JJ = "face-dizzy"
                   }
-                  const jt = Tt instanceof Tj.d;
-                  let bt = (0, pt.d)(dt.message);
-                  jt ? bt = Dt("general:gameFilesStalled") : dt.debugResult.gameServerUnreachable && (bt = Dt((0, zt.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable"));
-                  ot = Jt.NotificationProvider.showPromptPopup({
-                    icon: tt,
-                    title: nt.G[dt.code],
-                    subtitle: (0, ut.jsxs)(ut.Fragment, {
-                      children: [bt, Tt instanceof Error && !jt && (0, ut.jsx)("div", {
+                  const ZJ = CJ instanceof CZ.d;
+                  let cJ = (0, SJ.f)(eJ.message);
+                  ZJ ? cJ = PJ("general:gameFilesStalled") : eJ.debugResult.gameServerUnreachable && (cJ = PJ((0, IJ.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable"));
+                  gJ = iJ.NotificationProvider.showPromptPopup({
+                    icon: JJ,
+                    title: tJ.A[eJ.code],
+                    subtitle: (0, lJ.jsxs)(lJ.Fragment, {
+                      children: [cJ, CJ instanceof Error && !ZJ && (0, lJ.jsx)("div", {
                         style: {
                           fontSize: "0.9rem",
                           paddingTop: "1rem"
                         },
-                        children: (0, ut.jsx)(Yt.b, {
-                          errorString: Tt.stack
+                        children: (0, lJ.jsx)(AJ.d, {
+                          errorString: CJ.stack
                         })
                       })]
                     }),
-                    confirmText: Dt("general:tryAgain"),
-                    cancelText: Dt("general:cancel")
-                  }).getResult().then((tt => !0 === tt))
+                    confirmText: PJ("general:tryAgain"),
+                    cancelText: PJ("general:cancel")
+                  }).getResult().then((JJ => !0 === JJ))
                 }
-                ot.then((tt => {
-                  if (tt) {
-                    (0, qt.j)(Wt);
-                    const tt = (0, Mt.e)(Bt.gameNameWithVariation, Bt.lobbyName);
-                    "low" === Kt ? Vt(tt) : (0, Rt.reloadBloxd)(tt)
+                gJ.then((JJ => {
+                  if (JJ) {
+                    (0, sJ.m)(WJ);
+                    const JJ = (0, vJ.c)(LJ.gameNameWithVariation, LJ.lobbyName);
+                    "low" === nJ ? hJ(JJ) : (0, jJ.reloadBloxd)(JJ)
                   }
-                })), Qt.gameBridge.send("leaveGame", {
+                })), xJ.gameBridge.send("leaveGame", {
                   reloadPath: "/"
-                }), nj()
+                }), tZ()
               } else {
                 const {
-                  gameNameWithVariation: jt,
-                  lobbyName: bt
-                } = tt.getValue();
-                Pt.current = {
-                  gameNameWithVariation: jt,
-                  lobbyName: bt
+                  gameNameWithVariation: ZJ,
+                  lobbyName: cJ
+                } = JJ.getValue();
+                KJ.current = {
+                  gameNameWithVariation: ZJ,
+                  lobbyName: cJ
                 };
-                const dt = (0, Mt.e)(jt, bt);
-                Vt(dt, {
+                const eJ = (0, vJ.c)(ZJ, cJ);
+                hJ(eJ, {
                   replace: !0
                 })
               }
-          })).catch((tt => {
-            if (!ij()) return;
-            rt.k.kC("joinFailed", {
+          })).catch((JJ => {
+            if (!qZ()) return;
+            pJ.j.ph("joinFailed", {
               step: null,
               severity: "unexpected"
             });
-            Jt.NotificationProvider.showPromptPopup({
+            iJ.NotificationProvider.showPromptPopup({
               icon: "face-dizzy",
               title: "Unexpected Error",
-              subtitle: (0, ut.jsxs)(ut.Fragment, {
-                children: [Dt("homePage:pleaseCopyError"), (0, ut.jsx)("div", {
+              subtitle: (0, lJ.jsxs)(lJ.Fragment, {
+                children: [PJ("homePage:pleaseCopyError"), (0, lJ.jsx)("div", {
                   style: {
                     fontSize: "0.9rem",
                     paddingTop: "1rem"
                   },
-                  children: (0, ut.jsx)(Yt.b, {
-                    errorString: tt.stack
+                  children: (0, lJ.jsx)(AJ.d, {
+                    errorString: JJ.stack
                   })
                 })]
               }),
-              confirmText: Dt("general:tryAgain"),
-              cancelText: Dt("general:cancel")
-            }).getResult().then((tt => {
-              !0 === tt && (0, Rt.reloadBloxd)((0, Mt.e)(Bt.gameNameWithVariation, Bt.lobbyName))
-            })), nj()
-          })) : Vt(-1))
-        }), ij), () => {
-          oj = !0, ht.abort()
+              confirmText: PJ("general:tryAgain"),
+              cancelText: PJ("general:cancel")
+            }).getResult().then((JJ => {
+              !0 === JJ && (0, jJ.reloadBloxd)((0, vJ.c)(LJ.gameNameWithVariation, LJ.lobbyName))
+            })), tZ()
+          })) : hJ(-1))
+        }), qZ), () => {
+          gZ = !0, uJ.abort()
         }
-      }), [ct, bt.search, bt.pathname, Lt]), (0, Wt.useEffect)((() => {
-        ht.disableFullscreen && (0, Bt.d)() ? (0, Bt.f)() : !ht.disableFullscreen && (0, Bt.e)() && (0, Bt.o)({
+      }), [QJ, cJ.search, cJ.pathname, mJ]), (0, WJ.useEffect)((() => {
+        uJ.disableFullscreen && (0, LJ.e)() ? (0, LJ.i)() : !uJ.disableFullscreen && (0, LJ.h)() && (0, LJ.r)({
           automatic: !0
         })
-      }), [xt, ht]), (0, Wt.useEffect)((() => {
-        "inGame" === xt && nj()
-      }), [xt, ht]), (0, Wt.useEffect)((() => {
-        "inGame" !== xt && qt.e.set({
+      }), [YJ, uJ]), (0, WJ.useEffect)((() => {
+        "inGame" === YJ && tZ()
+      }), [YJ, uJ]), (0, WJ.useEffect)((() => {
+        "inGame" !== YJ && sJ.d.set({
           openInGameMenuName: null
         })
-      }), [xt]);
-      const bj = function(tt) {
-        const jt = (0, qt.h)(tt),
-          [bt, dt] = (0, Wt.useState)(0),
-          [Kt, Qt] = (0, Wt.useState)(!1);
-        (0, Dt.g)("gameJoined", (() => {
-          (0, qt.h)(qt.e.get("gameState")) && (dt((tt => tt + 1)), Qt(!0))
-        })), (0, Wt.useEffect)((() => {
-          jt || Qt(!1)
-        }), [jt]);
-        const Ct = "inGame" === tt;
+      }), [YJ]);
+      const ZZ = function(JJ) {
+        const ZJ = (0, sJ.j)(JJ),
+          [cJ, eJ] = (0, WJ.useState)(0),
+          [nJ, xJ] = (0, WJ.useState)(!1);
+        (0, PJ.f)("gameJoined", (() => {
+          (0, sJ.j)(sJ.d.get("gameState")) && (eJ((JJ => JJ + 1)), xJ(!0))
+        })), (0, WJ.useEffect)((() => {
+          ZJ || xJ(!1)
+        }), [ZJ]);
+        const FJ = "inGame" === JJ;
         return {
-          mounted: Ct || jt && Kt,
-          shown: Ct,
-          key: bt
+          mounted: FJ || ZJ && nJ,
+          shown: FJ,
+          key: cJ
         }
-      }(xt);
-      return (0, ut.jsx)(ut.Fragment, {
-        children: bj.mounted && (0, ut.jsx)(Kt.InGameUi, {
-          shown: bj.shown
-        }, bj.key)
+      }(YJ);
+      return (0, lJ.jsx)(lJ.Fragment, {
+        children: ZZ.mounted && (0, lJ.jsx)(nJ.InGameUi, {
+          shown: ZZ.shown
+        }, ZZ.key)
       })
     }
   },
-  5917: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => qt
+  5992: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => sJ
     });
-    var dt = bt(1215);
-    async function qt(tt) {
-      const jt = await fetch(`${dt.clientSideServerUrls.s3Url}/${tt}`, {
+    var eJ = cJ(1215);
+    async function sJ(JJ) {
+      const ZJ = await fetch(`${eJ.clientSideServerUrls.s3Url}/${JJ}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === jt.status || 403 === jt.status) return null;
-      if (!jt.ok) throw new Error(`Failed to download the texture pack (${jt.status})`);
-      return await jt.json()
+      if (404 === ZJ.status || 403 === ZJ.status) return null;
+      if (!ZJ.ok) throw new Error(`Failed to download the texture pack (${ZJ.status})`);
+      return await ZJ.json()
     }
   },
-  10102: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => ot,
-      d: () => rt
+  10243: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => gJ,
+      f: () => pJ
     });
-    var dt = bt(142),
-      qt = bt(182),
-      Kt = bt(1076),
-      Wt = bt(1093),
-      Dt = bt(1246),
-      Qt = bt(2063),
-      Ct = bt(3253),
-      Jt = bt(1590),
-      Vt = bt(1461),
-      pt = bt(1145),
-      It = bt(10105),
-      Tt = bt(1600),
-      nt = bt(1632);
+    var eJ = cJ(150),
+      sJ = cJ(186),
+      nJ = cJ(1084),
+      WJ = cJ(1091),
+      PJ = cJ(1247),
+      xJ = cJ(2085),
+      FJ = cJ(3376),
+      iJ = cJ(1591),
+      hJ = cJ(1427),
+      SJ = cJ(1140),
+      RJ = cJ(10250),
+      CJ = cJ(1610),
+      tJ = cJ(1637);
 
-    function ot(tt, jt) {
-      const bt = !0 === jt.debugResult.gameRefused,
-        Kt = bt || jt.code === dt.k.REQUEST_TO_MATCHMAKING ? (0, It.g)(jt.message) : null;
-      if (null !== Kt) return lt(tt, tt((0, It.l)(Kt)), tt(It.k[Kt])), !0;
-      if (bt) return async function(tt) {
+    function gJ(JJ, ZJ) {
+      const cJ = !0 === ZJ.debugResult.gameRefused,
+        nJ = cJ || ZJ.code === eJ.j.REQUEST_TO_MATCHMAKING ? (0, RJ.f)(ZJ.message) : null;
+      if (null !== nJ) return wJ(JJ, JJ((0, RJ.k)(nJ)), JJ(RJ.h[nJ])), !0;
+      if (cJ) return async function(JJ) {
         const {
-          gameNameWithVariation: jt,
-          lobbyName: bt,
-          shownLobbyName: dt
-        } = Qt.gameBridge.latest("connectedGame"), qt = "classic" === jt && (0, Dt.D)(bt) ? dt : await (0, Ct.f)(tt, jt, bt);
-        return "" !== qt ? tt("general:cantJoinGame", {
-          game: qt
-        }) : tt("general:cantJoinThisGame")
-      }(tt).then((bt => {
-        lt(tt, bt, jt.message)
+          gameNameWithVariation: ZJ,
+          lobbyName: cJ,
+          shownLobbyName: eJ
+        } = xJ.gameBridge.latest("connectedGame"), sJ = "classic" === ZJ && (0, PJ.C)(cJ) ? eJ : await (0, FJ.i)(JJ, ZJ, cJ);
+        return "" !== sJ ? JJ("general:cantJoinGame", {
+          game: sJ
+        }) : JJ("general:cantJoinThisGame")
+      }(JJ).then((cJ => {
+        wJ(JJ, cJ, ZJ.message)
       })), !0;
       const {
-        joinFailure: Wt
-      } = jt.debugResult, Jt = "refused" === (null === Wt || void 0 === Wt ? void 0 : Wt.at) ? Wt.code : null;
-      return Jt === qt.b.schematicNotPublished.code ? (async function(tt, jt) {
-        const bt = it(),
-          dt = await zt(bt);
-        if (null === dt || dt.gamePublished) return void lt(tt, tt("general:cantJoinThisGame"), jt);
-        await Rt(tt, "rocket-launch", tt("studio:gameNotPublishedTitle", {
-          game: dt.name
-        }), tt("studio:publishInStudio"), bt)
-      }(tt, jt.message), !0) : (Jt === qt.b.schematicBanned.code || Jt === qt.b.customGameTakenDown.code) && (zt(it()).then((jt => {
-        rt(tt, jt)
+        joinFailure: WJ
+      } = ZJ.debugResult, iJ = "refused" === (null === WJ || void 0 === WJ ? void 0 : WJ.at) ? WJ.code : null;
+      return iJ === sJ.e.schematicNotPublished.code ? (async function(JJ, ZJ) {
+        const cJ = qJ(),
+          eJ = await IJ(cJ);
+        if (null === eJ || eJ.gamePublished) return void wJ(JJ, JJ("general:cantJoinThisGame"), ZJ);
+        await jJ(JJ, "rocket-launch", JJ("studio:gameNotPublishedTitle", {
+          game: eJ.name
+        }), JJ("studio:publishInStudio"), cJ)
+      }(JJ, ZJ.message), !0) : (iJ === sJ.e.schematicBanned.code || iJ === sJ.e.customGameTakenDown.code) && (IJ(qJ()).then((ZJ => {
+        pJ(JJ, ZJ)
       })), !0)
     }
 
-    function rt(tt, jt) {
-      !0 !== (null === jt || void 0 === jt ? void 0 : jt.takenDown) ? lt(tt, tt("general:cantJoinThisGame"), qt.b.customGameTakenDown.text) : Rt(tt, "lock", tt("studio:gameTakenDownTitle", {
-        game: jt.name
-      }), tt("studio:viewInStudio"), jt.schematicId)
+    function pJ(JJ, ZJ) {
+      !0 !== (null === ZJ || void 0 === ZJ ? void 0 : ZJ.takenDown) ? wJ(JJ, JJ("general:cantJoinThisGame"), sJ.e.customGameTakenDown.text) : jJ(JJ, "lock", JJ("studio:gameTakenDownTitle", {
+        game: ZJ.name
+      }), JJ("studio:viewInStudio"), ZJ.schematicId)
     }
 
-    function it() {
-      return (0, Kt.q)(Qt.gameBridge.latest("connectedGame").gameNameWithVariation)
+    function qJ() {
+      return (0, nJ.q)(xJ.gameBridge.latest("connectedGame").gameNameWithVariation)
     }
-    async function Rt(tt, jt, bt, dt, qt) {
-      !0 === await Vt.NotificationProvider.showPromptPopup({
-        icon: jt,
-        title: bt,
-        confirmText: dt,
-        cancelText: tt("general:cancel")
-      }).getResult() && (0, Tt.navigatePreserveSearch)((0, nt.u)((0, Wt.b)(qt), "manage"))
+    async function jJ(JJ, ZJ, cJ, eJ, sJ) {
+      !0 === await hJ.NotificationProvider.showPromptPopup({
+        icon: ZJ,
+        title: cJ,
+        confirmText: eJ,
+        cancelText: JJ("general:cancel")
+      }).getResult() && (0, CJ.navigatePreserveSearch)((0, tJ.q)((0, WJ.d)(sJ), "manage"))
     }
-    async function zt(tt) {
+    async function IJ(JJ) {
       try {
-        return await Jt.c.getGame(await pt.userContextManager.getCurrentUserContext(), tt, !0)
-      } catch (jt) {
-        return (0, Jt.g)(jt) || console.error(`Failed to get game ${tt}`, jt), null
+        return await iJ.b.getGame(await SJ.userContextManager.getCurrentUserContext(), JJ, !0)
+      } catch (ZJ) {
+        return (0, iJ.f)(ZJ) || console.error(`Failed to get game ${JJ}`, ZJ), null
       }
     }
 
-    function lt(tt, jt, bt) {
-      Vt.NotificationProvider.showPromptPopup({
+    function wJ(JJ, ZJ, cJ) {
+      hJ.NotificationProvider.showPromptPopup({
         icon: "lock",
-        title: jt,
-        subtitle: bt,
-        confirmText: tt("general:ok"),
+        title: ZJ,
+        subtitle: cJ,
+        confirmText: JJ("general:ok"),
         cancelText: ""
       })
     }
   },
-  10120: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Wt
+  10269: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => WJ
     });
-    var dt = bt(1412),
-      qt = bt(1246),
-      Kt = bt(645);
+    var eJ = cJ(1389),
+      sJ = cJ(1247),
+      nJ = cJ(640);
 
-    function Wt(tt) {
-      return tt = function(tt, jt) {
-        var bt;
-        const dt = new URLSearchParams(jt),
-          qt = dt.get("lobby"),
-          Kt = dt.get("vm"),
-          Wt = null !== (bt = qt) && void 0 !== bt ? bt : tt.lobbyName,
-          Dt = null !== Kt && void 0 !== Kt ? Kt : tt.directJoinVmUrl;
-        if (Wt === tt.lobbyName && Dt === tt.directJoinVmUrl) return tt;
+    function WJ(JJ) {
+      return JJ = function(JJ, ZJ) {
+        var cJ;
+        const eJ = new URLSearchParams(ZJ),
+          sJ = eJ.get("lobby"),
+          nJ = eJ.get("vm"),
+          WJ = null !== (cJ = sJ) && void 0 !== cJ ? cJ : JJ.lobbyName,
+          PJ = null !== nJ && void 0 !== nJ ? nJ : JJ.directJoinVmUrl;
+        if (WJ === JJ.lobbyName && PJ === JJ.directJoinVmUrl) return JJ;
         return {
-          ...tt,
-          lobbyName: Wt,
-          directJoinVmUrl: Dt
+          ...JJ,
+          lobbyName: WJ,
+          directJoinVmUrl: PJ
         }
-      }(tt, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ""), tt = function(tt) {
-        if ((0, Kt.C)(tt.directJoinVmUrl)) return tt;
-        const jt = (0, qt.T)(tt.directJoinVmUrl);
-        null === jt && (tt.directJoinVmUrl = void 0);
-        return tt
-      }(tt = function(tt) {
-        if ((0, Kt.C)(tt.gameNameWithVariation)) return tt;
-        return tt.gameNameWithVariation = (0, dt.n)(tt.gameNameWithVariation), tt
-      }(tt))
+      }(JJ, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ""), JJ = function(JJ) {
+        if ((0, nJ.G)(JJ.directJoinVmUrl)) return JJ;
+        const ZJ = (0, sJ.V)(JJ.directJoinVmUrl);
+        null === ZJ && (JJ.directJoinVmUrl = void 0);
+        return JJ
+      }(JJ = function(JJ) {
+        if ((0, nJ.G)(JJ.gameNameWithVariation)) return JJ;
+        return JJ.gameNameWithVariation = (0, eJ.j)(JJ.gameNameWithVariation), JJ
+      }(JJ))
     }
   },
-  10117: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => qt,
-      e: () => Wt
+  10266: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => sJ,
+      e: () => WJ
     });
-    var dt = bt(175);
-    class qt {
+    var eJ = cJ(171);
+    class sJ {
       constructor() {
         this.marks = new Map, this.fromTap = !1
       }
-      mark(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(tt) || this.marks.set(tt, jt)
+      mark(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(JJ) || this.marks.set(JJ, ZJ)
       }
       marked() {
-        return dt.P.flatMap((tt => {
-          var jt;
-          const bt = null !== (jt = this.marks.get(tt)) && void 0 !== jt ? jt : Kt.marks.get(tt);
-          return void 0 === bt ? [] : [
-            [tt, bt]
+        return eJ.M.flatMap((JJ => {
+          var ZJ;
+          const cJ = null !== (ZJ = this.marks.get(JJ)) && void 0 !== ZJ ? ZJ : nJ.marks.get(JJ);
+          return void 0 === cJ ? [] : [
+            [JJ, cJ]
           ]
         }))
       }
     }
-    const Kt = new qt;
+    const nJ = new sJ;
 
-    function Wt(tt) {
-      Kt.mark(tt)
+    function WJ(JJ) {
+      nJ.mark(JJ)
     }
   },
-  10145: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Kt,
-      g: () => qt
+  10291: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => nJ,
+      f: () => sJ
     });
-    let dt = Promise.resolve();
+    let eJ = Promise.resolve();
 
-    function qt(tt) {
-      dt = tt
+    function sJ(JJ) {
+      eJ = JJ
     }
 
-    function Kt() {
-      return dt
+    function nJ() {
+      return eJ
     }
   },
-  10131: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Dt,
-      g: () => qt,
-      j: () => Kt,
-      m: () => Wt
+  10280: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => PJ,
+      c: () => sJ,
+      e: () => nJ,
+      g: () => WJ
     });
-    let dt = null;
+    let eJ = null;
 
-    function qt(tt, jt) {
-      return `${jt}\n${null!==tt&&void 0!==tt?tt:""}`
+    function sJ(JJ, ZJ) {
+      return `${ZJ}\n${null!==JJ&&void 0!==JJ?JJ:""}`
     }
 
-    function Kt(tt) {
-      dt = tt
+    function nJ(JJ) {
+      eJ = JJ
     }
 
-    function Wt(tt) {
-      const jt = dt;
-      return dt = null, null !== jt && jt.key === tt ? jt.settled : null
+    function WJ(JJ) {
+      const ZJ = eJ;
+      return eJ = null, null !== ZJ && ZJ.key === JJ ? ZJ.settled : null
     }
 
-    function Dt(tt, jt, bt, dt) {
-      let qt = !1;
-      const Kt = () => {
-        null !== jt && !qt && dt() && (qt = !0, jt())
+    function PJ(JJ, ZJ, cJ, eJ) {
+      let sJ = !1;
+      const nJ = () => {
+        null !== ZJ && !sJ && eJ() && (sJ = !0, ZJ())
       };
-      null !== jt && setTimeout(Kt, 0), tt.then((tt => {
-        Kt(), bt(tt)
+      null !== ZJ && setTimeout(nJ, 0), JJ.then((JJ => {
+        nJ(), cJ(JJ)
       }))
     }
   },
-  10112: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      importClientLoad: () => Vt,
-      loadWasmPlay: () => Tt,
-      loadWasmPlayAhead: () => nt,
-      loadWasmPreviews: () => ot
+  10258: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      importClientLoad: () => hJ,
+      loadWasmPlay: () => CJ,
+      loadWasmPlayAhead: () => tJ,
+      loadWasmPreviews: () => gJ
     });
-    var dt = bt(4381),
-      qt = bt(3169),
-      Kt = bt(2293),
-      Wt = bt(5387),
-      Dt = bt(4763),
-      Qt = bt(5405),
-      Ct = bt(10117);
-    let Jt = null;
+    var eJ = cJ(4468),
+      sJ = cJ(3260),
+      nJ = cJ(2315),
+      WJ = cJ(5469),
+      PJ = cJ(4847),
+      xJ = cJ(5487),
+      FJ = cJ(10266);
+    let iJ = null;
 
-    function Vt() {
-      return Promise.all([bt.e(91), bt.e(105), bt.e(241), bt.e(158), bt.e(245), bt.e(161), bt.e(256), bt.e(71)]).then((() => bt(42523)))
+    function hJ() {
+      return Promise.all([cJ.e(91), cJ.e(105), cJ.e(241), cJ.e(158), cJ.e(245), cJ.e(161), cJ.e(256), cJ.e(71)]).then((() => cJ(42647)))
     }
 
-    function pt() {
-      return Promise.all([bt.e(88), bt.e(91), bt.e(105), bt.e(241), bt.e(158), bt.e(245), bt.e(223), bt.e(161), bt.e(251), bt.e(243), bt.e(103), bt.e(247), bt.e(256), bt.e(76)]).then((() => bt(42699)))
+    function SJ() {
+      return Promise.all([cJ.e(88), cJ.e(91), cJ.e(105), cJ.e(241), cJ.e(158), cJ.e(245), cJ.e(223), cJ.e(161), cJ.e(251), cJ.e(243), cJ.e(103), cJ.e(247), cJ.e(256), cJ.e(76)]).then((() => cJ(42841)))
     }
 
-    function It() {
-      Promise.all([bt.e(85), bt.e(89), bt.e(86), bt.e(87), bt.e(88), bt.e(105), bt.e(102), bt.e(307), bt.e(127), bt.e(281), bt.e(255), bt.e(247), bt.e(55)]).then((() => bt(42835))).catch((() => {}))
+    function RJ() {
+      Promise.all([cJ.e(85), cJ.e(89), cJ.e(86), cJ.e(87), cJ.e(88), cJ.e(105), cJ.e(102), cJ.e(307), cJ.e(127), cJ.e(281), cJ.e(255), cJ.e(247), cJ.e(55)]).then((() => cJ(42981))).catch((() => {}))
     }
 
-    function Tt() {
-      return Wt.b.cancelDownloadForJoin(), (0, Dt.c)(), (0, qt.e)(), (0, Qt.f)(), (0, Kt.e)(), It(), Vt().then((tt => {
+    function CJ() {
+      return WJ.e.cancelDownloadForJoin(), (0, PJ.c)(), (0, sJ.d)(), (0, xJ.f)(), (0, nJ.j)(), RJ(), hJ().then((JJ => {
         let {
-          startJoinLoad: jt
-        } = tt;
-        jt()
-      }), (() => {})), Jt ??= pt().then((tt => ((0, Ct.e)("phase_chunk"), tt.startWasmPlay(), (0, Ct.e)("phase_start"), tt.followPageUiPack((tt => {
-        dt.e.showGamePack(tt)
-      })), tt)), (tt => {
-        throw Jt = null, tt
-      })), Jt
+          startJoinLoad: ZJ
+        } = JJ;
+        ZJ()
+      }), (() => {})), iJ ??= SJ().then((JJ => ((0, FJ.e)("phase_chunk"), JJ.startWasmPlay(), (0, FJ.e)("phase_start"), JJ.followPageUiPack((JJ => {
+        eJ.e.showGamePack(JJ)
+      })), JJ)), (JJ => {
+        throw iJ = null, JJ
+      })), iJ
     }
 
-    function nt() {
-      return It(), bt.e(132).then((() => bt(42875))).catch((() => {})), pt().then((() => {
-        (0, Ct.e)("phase_chunk")
+    function tJ() {
+      return RJ(), cJ.e(132).then((() => cJ(43023))).catch((() => {})), SJ().then((() => {
+        (0, FJ.e)("phase_chunk")
       }))
     }
 
-    function ot() {
-      return pt().then((tt => {
-        tt.startWasmPreviews(), tt.prefetchWasmPreviews()
+    function gJ() {
+      return SJ().then((JJ => {
+        JJ.startWasmPreviews(), JJ.prefetchWasmPreviews()
       }))
     }
   },
-  10126: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Ct,
-      g: () => Jt
+  10275: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => FJ,
+      f: () => iJ
     });
-    var dt = bt(142),
-      qt = bt(1908),
-      Kt = bt(4461),
-      Wt = bt(5009),
-      Dt = bt(1873);
-    const Qt = new WeakSet;
+    var eJ = cJ(150),
+      sJ = cJ(1911),
+      nJ = cJ(4538),
+      WJ = cJ(5064),
+      PJ = cJ(1877);
+    const xJ = new WeakSet;
 
-    function Ct(tt) {
-      return !0 !== tt.Gt && !(0, Dt.c)(tt.error)
+    function FJ(JJ) {
+      return !0 !== JJ.QJ && !(0, PJ.c)(JJ.error)
     }
 
-    function Jt(tt) {
-      const jt = tt.asError(),
+    function iJ(JJ) {
+      const ZJ = JJ.asError(),
         {
-          debugResult: bt
-        } = jt;
-      if (Qt.has(bt) || !Ct(bt)) return;
-      Qt.add(bt), console.log("Failed to join lobby:", jt.message);
-      const Dt = "timedOut" === bt.gameServerUnreachable;
-      (0, qt.reportClientError)("matchmake_failed", jt.message, Dt ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : dt.k[jt.code]);
+          debugResult: cJ
+        } = ZJ;
+      if (xJ.has(cJ) || !FJ(cJ)) return;
+      xJ.add(cJ), console.log("Failed to join lobby:", ZJ.message);
+      const PJ = "timedOut" === cJ.gameServerUnreachable;
+      (0, sJ.reportClientError)("matchmake_failed", ZJ.message, PJ ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : eJ.j[ZJ.code]);
       const {
-        error: Jt
-      } = bt;
-      if (Jt instanceof Kt.o && "default" !== Jt.packSource) {
-        const tt = (0, Wt.h)("js", "game" === Jt.packSource ? "game" : "page", (0, Wt.j)(Jt));
-        (0, qt.reportClientError)("texture_pack", Jt, tt)
+        error: iJ
+      } = cJ;
+      if (iJ instanceof nJ.q && "default" !== iJ.packSource) {
+        const JJ = (0, WJ.h)("js", "game" === iJ.packSource ? "game" : "page", (0, WJ.j)(iJ));
+        (0, sJ.reportClientError)("texture_pack", iJ, JJ)
       }
     }
   },
-  10105: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => Kt,
-      f: () => Wt,
-      g: () => Dt,
-      k: () => Ct,
-      l: () => Qt
+  10250: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => nJ,
+      c: () => WJ,
+      f: () => PJ,
+      h: () => FJ,
+      k: () => xJ
     });
-    var dt = bt(182),
-      qt = bt(5363);
+    var eJ = cJ(186),
+      sJ = cJ(5438);
 
-    function Kt(tt) {
-      return Wt(tt) === dt.b.gameOrPluginOnPlayerAuthRejected.code
+    function nJ(JJ) {
+      return WJ(JJ) === eJ.e.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function Wt(tt) {
-      return "object" === typeof tt && null !== tt ? tt.code : void 0
+    function WJ(JJ) {
+      return "object" === typeof JJ && null !== JJ ? JJ.code : void 0
     }
 
-    function Dt(tt) {
-      var jt;
-      return null !== (jt = Object.keys(qt.b).find((jt => qt.b[jt] === tt))) && void 0 !== jt ? jt : null
+    function PJ(JJ) {
+      var ZJ;
+      return null !== (ZJ = Object.keys(sJ.e).find((ZJ => sJ.e[ZJ] === JJ))) && void 0 !== ZJ ? ZJ : null
     }
 
-    function Qt(tt) {
-      return "notWhitelisted" === tt ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function xJ(JJ) {
+      return "notWhitelisted" === JJ ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
     }
-    const Ct = {
+    const FJ = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  10097: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Ct,
-      d: () => Qt
+  10239: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => FJ,
+      f: () => xJ
     });
-    var dt = bt(348);
+    var eJ = cJ(378);
 
-    function qt(tt) {
-      if (!tt.startsWith("{")) return tt;
-      let jt;
+    function sJ(JJ) {
+      if (!JJ.startsWith("{")) return JJ;
+      let ZJ;
       try {
-        jt = JSON.parse(tt)
+        ZJ = JSON.parse(JJ)
       } catch {
-        return tt
+        return JJ
       }
-      return function(tt) {
-        if (null === (0, dt.Ne)(tt)) return !1;
+      return function(JJ) {
+        if (null === (0, eJ.Ze)(JJ)) return !1;
         const {
-          params: jt
-        } = tt;
-        return void 0 === jt || "object" === typeof jt && null !== jt && Object.values(jt).every((tt => "string" === typeof tt))
-      }(jt) ? jt : tt
+          params: ZJ
+        } = JJ;
+        return void 0 === ZJ || "object" === typeof ZJ && null !== ZJ && Object.values(ZJ).every((JJ => "string" === typeof JJ))
+      }(ZJ) ? ZJ : JJ
     }
-    var Kt = bt(1204),
-      Wt = bt(1274);
+    var nJ = cJ(1201),
+      WJ = cJ(1278);
 
-    function Dt(tt) {
-      return (0, Kt.D)(Wt.g.get().getCurrentLanguageCode(), tt.translationKey, tt.params)
-    }
-
-    function Qt(tt) {
-      const jt = qt(tt);
-      return "string" === typeof jt ? jt : Dt(jt)
+    function PJ(JJ) {
+      return (0, nJ.t)(WJ.d.get().getCurrentLanguageCode(), JJ.translationKey, JJ.params)
     }
 
-    function Ct(tt) {
-      const jt = qt(tt);
-      return "string" === typeof jt ? jt : Dt({
+    function xJ(JJ) {
+      const ZJ = sJ(JJ);
+      return "string" === typeof ZJ ? ZJ : PJ(ZJ)
+    }
+
+    function FJ(JJ) {
+      const ZJ = sJ(JJ);
+      return "string" === typeof ZJ ? ZJ : PJ({
         translationKey: "moderation:kicked",
         params: {
-          reason: Dt(jt)
+          reason: PJ(ZJ)
         }
       })
     }
   },
-  10140: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Wt,
-      d: () => Kt,
-      h: () => Dt
+  10289: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => WJ,
+      g: () => nJ,
+      k: () => PJ
     });
-    var dt = bt(1265);
-    const qt = new WeakSet;
+    var eJ = cJ(1273);
+    const sJ = new WeakSet;
 
-    function Kt(tt) {
-      qt.add(tt)
+    function nJ(JJ) {
+      sJ.add(JJ)
     }
-    class Wt {
-      constructor(tt, jt) {
-        this.joinSignal = tt, this.onWaiting = jt, this.deadline = null, this.waits = 0, qt.has(tt) && (this.deadline = performance.now())
+    class WJ {
+      constructor(JJ, ZJ) {
+        this.joinSignal = JJ, this.onWaiting = ZJ, this.deadline = null, this.waits = 0, sJ.has(JJ) && (this.deadline = performance.now())
       }
-      async waitToAskAgain(tt) {
+      async waitToAskAgain(JJ) {
         if (this.joinSignal.aborted) return "left";
-        const jt = function(tt, jt) {
-            let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-            const dt = Math.min(Math.max(tt * 2 ** jt, 2e3), 15e3);
-            return Math.round(dt * (.75 + .5 * bt()))
-          }(tt, this.waits),
-          bt = performance.now();
-        return this.deadline ??= bt + 18e4, bt + jt > this.deadline ? "over" : (this.waits++, this.onWaiting(!0), await
-          function(tt, jt) {
-            if (jt.aborted) return Promise.resolve(!1);
-            return new Promise((bt => {
-              const dt = () => {
-                  clearTimeout(qt), bt(!1)
+        const ZJ = function(JJ, ZJ) {
+            let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+            const eJ = Math.min(Math.max(JJ * 2 ** ZJ, 2e3), 15e3);
+            return Math.round(eJ * (.75 + .5 * cJ()))
+          }(JJ, this.waits),
+          cJ = performance.now();
+        return this.deadline ??= cJ + 18e4, cJ + ZJ > this.deadline ? "over" : (this.waits++, this.onWaiting(!0), await
+          function(JJ, ZJ) {
+            if (ZJ.aborted) return Promise.resolve(!1);
+            return new Promise((cJ => {
+              const eJ = () => {
+                  clearTimeout(sJ), cJ(!1)
                 },
-                qt = setTimeout((() => {
-                  jt.removeEventListener("abort", dt), bt(!0)
-                }), tt);
-              jt.addEventListener("abort", dt, {
+                sJ = setTimeout((() => {
+                  ZJ.removeEventListener("abort", eJ), cJ(!0)
+                }), JJ);
+              ZJ.addEventListener("abort", eJ, {
                 once: !0
               })
             }))
-          }(jt, this.joinSignal) ? "again" : "left")
+          }(ZJ, this.joinSignal) ? "again" : "left")
       }
       placed() {
         this.waits > 0 && this.onWaiting(!1)
       }
     }
-    async function Dt(tt, jt, bt) {
-      let qt = tt;
+    async function PJ(JJ, ZJ, cJ) {
+      let sJ = JJ;
       for (;;) {
-        if (!qt.result.isError()) return bt.placed(), qt;
-        const tt = qt.result.asError(),
+        if (!sJ.result.isError()) return cJ.placed(), sJ;
+        const JJ = sJ.result.asError(),
           {
-            retryAfterMs: Kt,
-            ...Wt
-          } = tt.debugResult;
-        if (void 0 === Kt) return qt;
-        const Dt = await bt.waitToAskAgain(Kt);
-        if ("left" === Dt) return null;
-        if ("over" === Dt) {
+            retryAfterMs: nJ,
+            ...WJ
+          } = JJ.debugResult;
+        if (void 0 === nJ) return sJ;
+        const PJ = await cJ.waitToAskAgain(nJ);
+        if ("left" === PJ) return null;
+        if ("over" === PJ) {
           return {
-            result: dt.b.errorWithCode(tt.message, tt.code, {
-              ...Wt,
+            result: eJ.b.errorWithCode(JJ.message, JJ.code, {
+              ...WJ,
               serverWaitEnded: !0
             }),
-            at: qt.at
+            at: sJ.at
           }
         }
-        qt = await jt()
+        sJ = await ZJ()
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

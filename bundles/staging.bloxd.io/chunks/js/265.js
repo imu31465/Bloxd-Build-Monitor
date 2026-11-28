@@ -1,39 +1,39 @@
 export const id = 265;
 export const ids = [265];
 export const modules = {
-  38663: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Vt,
-      d: () => pt,
-      e: () => nt,
-      i: () => It
+  38702: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => hJ,
+      f: () => SJ,
+      g: () => tJ,
+      k: () => RJ
     });
-    var dt = bt(38561),
-      qt = bt(38553),
-      Kt = bt(38584),
-      Wt = bt(38591);
+    var eJ = cJ(38590),
+      sJ = cJ(38584),
+      nJ = cJ(38615),
+      WJ = cJ(38627);
 
-    function Dt(tt) {
-      return Math.pow(tt, qt.i)
+    function PJ(JJ) {
+      return Math.pow(JJ, sJ.f)
     }
 
-    function Qt(tt) {
-      return tt <= .04045 ? .0773993808 * tt : Math.pow(.947867299 * (tt + .055), 2.4)
+    function xJ(JJ) {
+      return JJ <= .04045 ? .0773993808 * JJ : Math.pow(.947867299 * (JJ + .055), 2.4)
     }
 
-    function Ct(tt) {
-      return Math.pow(tt, qt.e)
+    function FJ(JJ) {
+      return Math.pow(JJ, sJ.d)
     }
 
-    function Jt(tt) {
-      return tt <= .0031308 ? 12.92 * tt : 1.055 * Math.pow(tt, .41666) - .055
+    function iJ(JJ) {
+      return JJ <= .0031308 ? 12.92 * JJ : 1.055 * Math.pow(JJ, .41666) - .055
     }
-    class Vt {
+    class hJ {
       constructor() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.r = tt, this.g = jt, this.b = bt
+        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.r = JJ, this.g = ZJ, this.b = cJ
       }
       toString() {
         return "{R: " + this.r + " G:" + this.g + " B:" + this.b + "}"
@@ -42,416 +42,416 @@ export const modules = {
         return "Color3"
       }
       getHashCode() {
-        let tt = 255 * this.r | 0;
-        return tt = 397 * tt ^ 255 * this.g, tt = 397 * tt ^ 255 * this.b, tt
+        let JJ = 255 * this.r | 0;
+        return JJ = 397 * JJ ^ 255 * this.g, JJ = 397 * JJ ^ 255 * this.b, JJ
       }
-      toArray(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return tt[jt] = this.r, tt[jt + 1] = this.g, tt[jt + 2] = this.b, this
+      toArray(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return JJ[ZJ] = this.r, JJ[ZJ + 1] = this.g, JJ[ZJ + 2] = this.b, this
       }
-      wC(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return Vt.FromArrayToRef(tt, jt, this), this
+      jh(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return hJ.FromArrayToRef(JJ, ZJ, this), this
       }
       toColor4() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-        return new pt(this.r, this.g, this.b, tt)
+        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+        return new SJ(this.r, this.g, this.b, JJ)
       }
-      RKt() {
+      gsJ() {
         return [this.r, this.g, this.b]
       }
       toLuminance() {
         return .3 * this.r + .59 * this.g + .11 * this.b
       }
-      multiply(tt) {
-        return new Vt(this.r * tt.r, this.g * tt.g, this.b * tt.b)
+      multiply(JJ) {
+        return new hJ(this.r * JJ.r, this.g * JJ.g, this.b * JJ.b)
       }
-      multiplyToRef(tt, jt) {
-        return jt.r = this.r * tt.r, jt.g = this.g * tt.g, jt.b = this.b * tt.b, jt
+      multiplyToRef(JJ, ZJ) {
+        return ZJ.r = this.r * JJ.r, ZJ.g = this.g * JJ.g, ZJ.b = this.b * JJ.b, ZJ
       }
-      multiplyInPlace(tt) {
-        return this.r *= tt.r, this.g *= tt.g, this.b *= tt.b, this
+      multiplyInPlace(JJ) {
+        return this.r *= JJ.r, this.g *= JJ.g, this.b *= JJ.b, this
       }
-      multiplyByFloats(tt, jt, bt) {
-        return new Vt(this.r * tt, this.g * jt, this.b * bt)
+      multiplyByFloats(JJ, ZJ, cJ) {
+        return new hJ(this.r * JJ, this.g * ZJ, this.b * cJ)
       }
-      divide(tt) {
+      divide(JJ) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideToRef(tt, jt) {
+      divideToRef(JJ, ZJ) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideInPlace(tt) {
+      divideInPlace(JJ) {
         throw new ReferenceError("Can not divide a color")
       }
-      minimizeInPlace(tt) {
-        return this.minimizeInPlaceFromFloats(tt.r, tt.g, tt.b)
+      minimizeInPlace(JJ) {
+        return this.minimizeInPlaceFromFloats(JJ.r, JJ.g, JJ.b)
       }
-      maximizeInPlace(tt) {
-        return this.maximizeInPlaceFromFloats(tt.r, tt.g, tt.b)
+      maximizeInPlace(JJ) {
+        return this.maximizeInPlaceFromFloats(JJ.r, JJ.g, JJ.b)
       }
-      minimizeInPlaceFromFloats(tt, jt, bt) {
-        return this.r = Math.min(tt, this.r), this.g = Math.min(jt, this.g), this.b = Math.min(bt, this.b), this
+      minimizeInPlaceFromFloats(JJ, ZJ, cJ) {
+        return this.r = Math.min(JJ, this.r), this.g = Math.min(ZJ, this.g), this.b = Math.min(cJ, this.b), this
       }
-      maximizeInPlaceFromFloats(tt, jt, bt) {
-        return this.r = Math.max(tt, this.r), this.g = Math.max(jt, this.g), this.b = Math.max(bt, this.b), this
+      maximizeInPlaceFromFloats(JJ, ZJ, cJ) {
+        return this.r = Math.max(JJ, this.r), this.g = Math.max(ZJ, this.g), this.b = Math.max(cJ, this.b), this
       }
-      floorToRef(tt) {
+      floorToRef(JJ) {
         throw new ReferenceError("Can not floor a color")
       }
       floor() {
         throw new ReferenceError("Can not floor a color")
       }
-      fractToRef(tt) {
+      fractToRef(JJ) {
         throw new ReferenceError("Can not fract a color")
       }
       fract() {
         throw new ReferenceError("Can not fract a color")
       }
-      equals(tt) {
-        return tt && this.r === tt.r && this.g === tt.g && this.b === tt.b
+      equals(JJ) {
+        return JJ && this.r === JJ.r && this.g === JJ.g && this.b === JJ.b
       }
-      equalsFloats(tt, jt, bt) {
-        return this.Aat(tt, jt, bt)
+      equalsFloats(JJ, ZJ, cJ) {
+        return this.APJ(JJ, ZJ, cJ)
       }
-      Aat(tt, jt, bt) {
-        return this.r === tt && this.g === jt && this.b === bt
+      APJ(JJ, ZJ, cJ) {
+        return this.r === JJ && this.g === ZJ && this.b === cJ
       }
-      equalsWithEpsilon(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qt.b;
-        return (0, Kt.WithinEpsilon)(this.r, tt.r, jt) && (0, Kt.WithinEpsilon)(this.g, tt.g, jt) && (0, Kt.WithinEpsilon)(this.b, tt.b, jt)
+      equalsWithEpsilon(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sJ.b;
+        return (0, nJ.WithinEpsilon)(this.r, JJ.r, ZJ) && (0, nJ.WithinEpsilon)(this.g, JJ.g, ZJ) && (0, nJ.WithinEpsilon)(this.b, JJ.b, ZJ)
       }
-      kT() {
+      bg() {
         throw new ReferenceError("Can not negate a color")
       }
       negateInPlace() {
         throw new ReferenceError("Can not negate a color")
       }
-      negateToRef(tt) {
+      negateToRef(JJ) {
         throw new ReferenceError("Can not negate a color")
       }
-      scale(tt) {
-        return new Vt(this.r * tt, this.g * tt, this.b * tt)
+      scale(JJ) {
+        return new hJ(this.r * JJ, this.g * JJ, this.b * JJ)
       }
-      scaleInPlace(tt) {
-        return this.r *= tt, this.g *= tt, this.b *= tt, this
+      scaleInPlace(JJ) {
+        return this.r *= JJ, this.g *= JJ, this.b *= JJ, this
       }
-      scaleToRef(tt, jt) {
-        return jt.r = this.r * tt, jt.g = this.g * tt, jt.b = this.b * tt, jt
+      scaleToRef(JJ, ZJ) {
+        return ZJ.r = this.r * JJ, ZJ.g = this.g * JJ, ZJ.b = this.b * JJ, ZJ
       }
-      scaleAndAddToRef(tt, jt) {
-        return jt.r += this.r * tt, jt.g += this.g * tt, jt.b += this.b * tt, jt
+      scaleAndAddToRef(JJ, ZJ) {
+        return ZJ.r += this.r * JJ, ZJ.g += this.g * JJ, ZJ.b += this.b * JJ, ZJ
       }
       clampToRef() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          bt = arguments.length > 2 ? arguments[2] : void 0;
-        return bt.r = (0, Kt.Clamp)(this.r, tt, jt), bt.g = (0, Kt.Clamp)(this.g, tt, jt), bt.b = (0, Kt.Clamp)(this.b, tt, jt), bt
+        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          cJ = arguments.length > 2 ? arguments[2] : void 0;
+        return cJ.r = (0, nJ.Clamp)(this.r, JJ, ZJ), cJ.g = (0, nJ.Clamp)(this.g, JJ, ZJ), cJ.b = (0, nJ.Clamp)(this.b, JJ, ZJ), cJ
       }
-      add(tt) {
-        return new Vt(this.r + tt.r, this.g + tt.g, this.b + tt.b)
+      add(JJ) {
+        return new hJ(this.r + JJ.r, this.g + JJ.g, this.b + JJ.b)
       }
-      addInPlace(tt) {
-        return this.r += tt.r, this.g += tt.g, this.b += tt.b, this
+      addInPlace(JJ) {
+        return this.r += JJ.r, this.g += JJ.g, this.b += JJ.b, this
       }
-      addInPlaceFromFloats(tt, jt, bt) {
-        return this.r += tt, this.g += jt, this.b += bt, this
+      addInPlaceFromFloats(JJ, ZJ, cJ) {
+        return this.r += JJ, this.g += ZJ, this.b += cJ, this
       }
-      addToRef(tt, jt) {
-        return jt.r = this.r + tt.r, jt.g = this.g + tt.g, jt.b = this.b + tt.b, jt
+      addToRef(JJ, ZJ) {
+        return ZJ.r = this.r + JJ.r, ZJ.g = this.g + JJ.g, ZJ.b = this.b + JJ.b, ZJ
       }
-      subtract(tt) {
-        return new Vt(this.r - tt.r, this.g - tt.g, this.b - tt.b)
+      subtract(JJ) {
+        return new hJ(this.r - JJ.r, this.g - JJ.g, this.b - JJ.b)
       }
-      subtractToRef(tt, jt) {
-        return jt.r = this.r - tt.r, jt.g = this.g - tt.g, jt.b = this.b - tt.b, jt
+      subtractToRef(JJ, ZJ) {
+        return ZJ.r = this.r - JJ.r, ZJ.g = this.g - JJ.g, ZJ.b = this.b - JJ.b, ZJ
       }
-      GKt(tt) {
-        return this.r -= tt.r, this.g -= tt.g, this.b -= tt.b, this
+      VsJ(JJ) {
+        return this.r -= JJ.r, this.g -= JJ.g, this.b -= JJ.b, this
       }
-      subtractFromFloats(tt, jt, bt) {
-        return new Vt(this.r - tt, this.g - jt, this.b - bt)
+      subtractFromFloats(JJ, ZJ, cJ) {
+        return new hJ(this.r - JJ, this.g - ZJ, this.b - cJ)
       }
-      subtractFromFloatsToRef(tt, jt, bt, dt) {
-        return dt.r = this.r - tt, dt.g = this.g - jt, dt.b = this.b - bt, dt
+      subtractFromFloatsToRef(JJ, ZJ, cJ, eJ) {
+        return eJ.r = this.r - JJ, eJ.g = this.g - ZJ, eJ.b = this.b - cJ, eJ
       }
       clone() {
-        return new Vt(this.r, this.g, this.b)
+        return new hJ(this.r, this.g, this.b)
       }
-      Tm(tt) {
-        return this.r = tt.r, this.g = tt.g, this.b = tt.b, this
+      yV(JJ) {
+        return this.r = JJ.r, this.g = JJ.g, this.b = JJ.b, this
       }
-      ljt(tt, jt, bt) {
-        return this.r = tt, this.g = jt, this.b = bt, this
+      VJJ(JJ, ZJ, cJ) {
+        return this.r = JJ, this.g = ZJ, this.b = cJ, this
       }
-      set(tt, jt, bt) {
-        return this.ljt(tt, jt, bt)
+      set(JJ, ZJ, cJ) {
+        return this.VJJ(JJ, ZJ, cJ)
       }
-      Ett(tt) {
-        return this.r = this.g = this.b = tt, this
+      eJJ(JJ) {
+        return this.r = this.g = this.b = JJ, this
       }
       toHexString() {
-        const tt = Math.round(255 * this.r),
-          jt = Math.round(255 * this.g),
-          bt = Math.round(255 * this.b);
-        return "#" + (0, Kt.ToHex)(tt) + (0, Kt.ToHex)(jt) + (0, Kt.ToHex)(bt)
+        const JJ = Math.round(255 * this.r),
+          ZJ = Math.round(255 * this.g),
+          cJ = Math.round(255 * this.b);
+        return "#" + (0, nJ.ToHex)(JJ) + (0, nJ.ToHex)(ZJ) + (0, nJ.ToHex)(cJ)
       }
-      fromHexString(tt) {
-        return "#" !== tt.substring(0, 1) || 7 !== tt.length || (this.r = parseInt(tt.substring(1, 3), 16) / 255, this.g = parseInt(tt.substring(3, 5), 16) / 255, this.b = parseInt(tt.substring(5, 7), 16) / 255), this
+      fromHexString(JJ) {
+        return "#" !== JJ.substring(0, 1) || 7 !== JJ.length || (this.r = parseInt(JJ.substring(1, 3), 16) / 255, this.g = parseInt(JJ.substring(3, 5), 16) / 255, this.b = parseInt(JJ.substring(5, 7), 16) / 255), this
       }
       toHSV() {
-        return this.toHSVToRef(new Vt)
+        return this.toHSVToRef(new hJ)
       }
-      toHSVToRef(tt) {
-        const jt = this.r,
-          bt = this.g,
-          dt = this.b,
-          qt = Math.max(jt, bt, dt),
-          Kt = Math.min(jt, bt, dt);
-        let Wt = 0,
-          Dt = 0;
-        const Qt = qt,
-          Ct = qt - Kt;
-        return 0 !== qt && (Dt = Ct / qt), qt != Kt && (qt == jt ? (Wt = (bt - dt) / Ct, bt < dt && (Wt += 6)) : qt == bt ? Wt = (dt - jt) / Ct + 2 : qt == dt && (Wt = (jt - bt) / Ct + 4), Wt *= 60), tt.r = Wt, tt.g = Dt, tt.b = Qt, tt
+      toHSVToRef(JJ) {
+        const ZJ = this.r,
+          cJ = this.g,
+          eJ = this.b,
+          sJ = Math.max(ZJ, cJ, eJ),
+          nJ = Math.min(ZJ, cJ, eJ);
+        let WJ = 0,
+          PJ = 0;
+        const xJ = sJ,
+          FJ = sJ - nJ;
+        return 0 !== sJ && (PJ = FJ / sJ), sJ != nJ && (sJ == ZJ ? (WJ = (cJ - eJ) / FJ, cJ < eJ && (WJ += 6)) : sJ == cJ ? WJ = (eJ - ZJ) / FJ + 2 : sJ == eJ && (WJ = (ZJ - cJ) / FJ + 4), WJ *= 60), JJ.r = WJ, JJ.g = PJ, JJ.b = xJ, JJ
       }
       toLinearSpace() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const jt = new Vt;
-        return this.toLinearSpaceToRef(jt, tt), jt
+        let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ZJ = new hJ;
+        return this.toLinearSpaceToRef(ZJ, JJ), ZJ
       }
-      toLinearSpaceToRef(tt) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (tt.r = Qt(this.r), tt.g = Qt(this.g), tt.b = Qt(this.b)) : (tt.r = Dt(this.r), tt.g = Dt(this.g), tt.b = Dt(this.b)), this
+      toLinearSpaceToRef(JJ) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (JJ.r = xJ(this.r), JJ.g = xJ(this.g), JJ.b = xJ(this.b)) : (JJ.r = PJ(this.r), JJ.g = PJ(this.g), JJ.b = PJ(this.b)), this
       }
       toGammaSpace() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const jt = new Vt;
-        return this.toGammaSpaceToRef(jt, tt), jt
+        let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ZJ = new hJ;
+        return this.toGammaSpaceToRef(ZJ, JJ), ZJ
       }
-      toGammaSpaceToRef(tt) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (tt.r = Jt(this.r), tt.g = Jt(this.g), tt.b = Jt(this.b)) : (tt.r = Ct(this.r), tt.g = Ct(this.g), tt.b = Ct(this.b)), this
+      toGammaSpaceToRef(JJ) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (JJ.r = iJ(this.r), JJ.g = iJ(this.g), JJ.b = iJ(this.b)) : (JJ.r = FJ(this.r), JJ.g = FJ(this.g), JJ.b = FJ(this.b)), this
       }
-      static HSVtoRGBToRef(tt, jt, bt, dt) {
-        const qt = bt * jt,
-          Kt = tt / 60,
-          Wt = qt * (1 - Math.abs(Kt % 2 - 1));
-        let Dt = 0,
-          Qt = 0,
-          Ct = 0;
-        Kt >= 0 && Kt <= 1 ? (Dt = qt, Qt = Wt) : Kt >= 1 && Kt <= 2 ? (Dt = Wt, Qt = qt) : Kt >= 2 && Kt <= 3 ? (Qt = qt, Ct = Wt) : Kt >= 3 && Kt <= 4 ? (Qt = Wt, Ct = qt) : Kt >= 4 && Kt <= 5 ? (Dt = Wt, Ct = qt) : Kt >= 5 && Kt <= 6 && (Dt = qt, Ct = Wt);
-        const Jt = bt - qt;
-        return dt.r = Dt + Jt, dt.g = Qt + Jt, dt.b = Ct + Jt, dt
+      static HSVtoRGBToRef(JJ, ZJ, cJ, eJ) {
+        const sJ = cJ * ZJ,
+          nJ = JJ / 60,
+          WJ = sJ * (1 - Math.abs(nJ % 2 - 1));
+        let PJ = 0,
+          xJ = 0,
+          FJ = 0;
+        nJ >= 0 && nJ <= 1 ? (PJ = sJ, xJ = WJ) : nJ >= 1 && nJ <= 2 ? (PJ = WJ, xJ = sJ) : nJ >= 2 && nJ <= 3 ? (xJ = sJ, FJ = WJ) : nJ >= 3 && nJ <= 4 ? (xJ = WJ, FJ = sJ) : nJ >= 4 && nJ <= 5 ? (PJ = WJ, FJ = sJ) : nJ >= 5 && nJ <= 6 && (PJ = sJ, FJ = WJ);
+        const iJ = cJ - sJ;
+        return eJ.r = PJ + iJ, eJ.g = xJ + iJ, eJ.b = FJ + iJ, eJ
       }
-      static FromHSV(tt, jt, bt) {
-        const dt = new Vt(0, 0, 0);
-        return Vt.HSVtoRGBToRef(tt, jt, bt, dt), dt
+      static FromHSV(JJ, ZJ, cJ) {
+        const eJ = new hJ(0, 0, 0);
+        return hJ.HSVtoRGBToRef(JJ, ZJ, cJ, eJ), eJ
       }
-      static FromHexString(tt) {
-        return new Vt(0, 0, 0).fromHexString(tt)
+      static FromHexString(JJ) {
+        return new hJ(0, 0, 0).fromHexString(JJ)
       }
-      static FromArray(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new Vt(tt[jt], tt[jt + 1], tt[jt + 2])
+      static FromArray(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new hJ(JJ[ZJ], JJ[ZJ + 1], JJ[ZJ + 2])
       }
-      static FromArrayToRef(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          bt = arguments.length > 2 ? arguments[2] : void 0;
-        bt.r = tt[jt], bt.g = tt[jt + 1], bt.b = tt[jt + 2]
+      static FromArrayToRef(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          cJ = arguments.length > 2 ? arguments[2] : void 0;
+        cJ.r = JJ[ZJ], cJ.g = JJ[ZJ + 1], cJ.b = JJ[ZJ + 2]
       }
-      static FromInts(tt, jt, bt) {
-        return new Vt(tt / 255, jt / 255, bt / 255)
+      static FromInts(JJ, ZJ, cJ) {
+        return new hJ(JJ / 255, ZJ / 255, cJ / 255)
       }
-      static Lerp(tt, jt, bt) {
-        const dt = new Vt(0, 0, 0);
-        return Vt.LerpToRef(tt, jt, bt, dt), dt
+      static Lerp(JJ, ZJ, cJ) {
+        const eJ = new hJ(0, 0, 0);
+        return hJ.LerpToRef(JJ, ZJ, cJ, eJ), eJ
       }
-      static LerpToRef(tt, jt, bt, dt) {
-        dt.r = tt.r + (jt.r - tt.r) * bt, dt.g = tt.g + (jt.g - tt.g) * bt, dt.b = tt.b + (jt.b - tt.b) * bt
+      static LerpToRef(JJ, ZJ, cJ, eJ) {
+        eJ.r = JJ.r + (ZJ.r - JJ.r) * cJ, eJ.g = JJ.g + (ZJ.g - JJ.g) * cJ, eJ.b = JJ.b + (ZJ.b - JJ.b) * cJ
       }
-      static Hermite(tt, jt, bt, dt, qt) {
-        const Kt = qt * qt,
-          Wt = qt * Kt,
-          Dt = 2 * Wt - 3 * Kt + 1,
-          Qt = -2 * Wt + 3 * Kt,
-          Ct = Wt - 2 * Kt + qt,
-          Jt = Wt - Kt,
-          pt = tt.r * Dt + bt.r * Qt + jt.r * Ct + dt.r * Jt,
-          It = tt.g * Dt + bt.g * Qt + jt.g * Ct + dt.g * Jt,
-          Tt = tt.b * Dt + bt.b * Qt + jt.b * Ct + dt.b * Jt;
-        return new Vt(pt, It, Tt)
+      static Hermite(JJ, ZJ, cJ, eJ, sJ) {
+        const nJ = sJ * sJ,
+          WJ = sJ * nJ,
+          PJ = 2 * WJ - 3 * nJ + 1,
+          xJ = -2 * WJ + 3 * nJ,
+          FJ = WJ - 2 * nJ + sJ,
+          iJ = WJ - nJ,
+          SJ = JJ.r * PJ + cJ.r * xJ + ZJ.r * FJ + eJ.r * iJ,
+          RJ = JJ.g * PJ + cJ.g * xJ + ZJ.g * FJ + eJ.g * iJ,
+          CJ = JJ.b * PJ + cJ.b * xJ + ZJ.b * FJ + eJ.b * iJ;
+        return new hJ(SJ, RJ, CJ)
       }
-      static Hermite1stDerivative(tt, jt, bt, dt, qt) {
-        const Kt = Vt.Black();
-        return this.Hermite1stDerivativeToRef(tt, jt, bt, dt, qt, Kt), Kt
+      static Hermite1stDerivative(JJ, ZJ, cJ, eJ, sJ) {
+        const nJ = hJ.Black();
+        return this.Hermite1stDerivativeToRef(JJ, ZJ, cJ, eJ, sJ, nJ), nJ
       }
-      static Hermite1stDerivativeToRef(tt, jt, bt, dt, qt, Kt) {
-        const Wt = qt * qt;
-        Kt.r = 6 * (Wt - qt) * tt.r + (3 * Wt - 4 * qt + 1) * jt.r + 6 * (-Wt + qt) * bt.r + (3 * Wt - 2 * qt) * dt.r, Kt.g = 6 * (Wt - qt) * tt.g + (3 * Wt - 4 * qt + 1) * jt.g + 6 * (-Wt + qt) * bt.g + (3 * Wt - 2 * qt) * dt.g, Kt.b = 6 * (Wt - qt) * tt.b + (3 * Wt - 4 * qt + 1) * jt.b + 6 * (-Wt + qt) * bt.b + (3 * Wt - 2 * qt) * dt.b
+      static Hermite1stDerivativeToRef(JJ, ZJ, cJ, eJ, sJ, nJ) {
+        const WJ = sJ * sJ;
+        nJ.r = 6 * (WJ - sJ) * JJ.r + (3 * WJ - 4 * sJ + 1) * ZJ.r + 6 * (-WJ + sJ) * cJ.r + (3 * WJ - 2 * sJ) * eJ.r, nJ.g = 6 * (WJ - sJ) * JJ.g + (3 * WJ - 4 * sJ + 1) * ZJ.g + 6 * (-WJ + sJ) * cJ.g + (3 * WJ - 2 * sJ) * eJ.g, nJ.b = 6 * (WJ - sJ) * JJ.b + (3 * WJ - 4 * sJ + 1) * ZJ.b + 6 * (-WJ + sJ) * cJ.b + (3 * WJ - 2 * sJ) * eJ.b
       }
       static Red() {
-        return new Vt(1, 0, 0)
+        return new hJ(1, 0, 0)
       }
       static Green() {
-        return new Vt(0, 1, 0)
+        return new hJ(0, 1, 0)
       }
       static Blue() {
-        return new Vt(0, 0, 1)
+        return new hJ(0, 0, 1)
       }
       static Black() {
-        return new Vt(0, 0, 0)
+        return new hJ(0, 0, 0)
       }
       static get BlackReadOnly() {
-        return Vt._BlackReadOnly
+        return hJ._BlackReadOnly
       }
       static White() {
-        return new Vt(1, 1, 1)
+        return new hJ(1, 1, 1)
       }
       static Purple() {
-        return new Vt(.5, 0, .5)
+        return new hJ(.5, 0, .5)
       }
       static Magenta() {
-        return new Vt(1, 0, 1)
+        return new hJ(1, 0, 1)
       }
       static Yellow() {
-        return new Vt(1, 1, 0)
+        return new hJ(1, 1, 0)
       }
       static Gray() {
-        return new Vt(.5, .5, .5)
+        return new hJ(.5, .5, .5)
       }
       static Teal() {
-        return new Vt(0, 1, 1)
+        return new hJ(0, 1, 1)
       }
       static Random() {
-        return new Vt(Math.random(), Math.random(), Math.random())
+        return new hJ(Math.random(), Math.random(), Math.random())
       }
     }
-    Vt._V8PerformanceHack = new Vt(.5, .5, .5), Vt._BlackReadOnly = Vt.Black();
-    class pt {
+    hJ._V8PerformanceHack = new hJ(.5, .5, .5), hJ._BlackReadOnly = hJ.Black();
+    class SJ {
       constructor() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
-        this.r = tt, this.g = jt, this.b = bt, this.a = dt
+        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this.r = JJ, this.g = ZJ, this.b = cJ, this.a = eJ
       }
-      RKt() {
+      gsJ() {
         return [this.r, this.g, this.b, this.a]
       }
-      toArray(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return tt[jt] = this.r, tt[jt + 1] = this.g, tt[jt + 2] = this.b, tt[jt + 3] = this.a, this
+      toArray(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return JJ[ZJ] = this.r, JJ[ZJ + 1] = this.g, JJ[ZJ + 2] = this.b, JJ[ZJ + 3] = this.a, this
       }
-      wC(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.r = tt[jt], this.g = tt[jt + 1], this.b = tt[jt + 2], this.a = tt[jt + 3], this
+      jh(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.r = JJ[ZJ], this.g = JJ[ZJ + 1], this.b = JJ[ZJ + 2], this.a = JJ[ZJ + 3], this
       }
-      equals(tt) {
-        return tt && this.r === tt.r && this.g === tt.g && this.b === tt.b && this.a === tt.a
+      equals(JJ) {
+        return JJ && this.r === JJ.r && this.g === JJ.g && this.b === JJ.b && this.a === JJ.a
       }
-      add(tt) {
-        return new pt(this.r + tt.r, this.g + tt.g, this.b + tt.b, this.a + tt.a)
+      add(JJ) {
+        return new SJ(this.r + JJ.r, this.g + JJ.g, this.b + JJ.b, this.a + JJ.a)
       }
-      addToRef(tt, jt) {
-        return jt.r = this.r + tt.r, jt.g = this.g + tt.g, jt.b = this.b + tt.b, jt.a = this.a + tt.a, jt
+      addToRef(JJ, ZJ) {
+        return ZJ.r = this.r + JJ.r, ZJ.g = this.g + JJ.g, ZJ.b = this.b + JJ.b, ZJ.a = this.a + JJ.a, ZJ
       }
-      addInPlace(tt) {
-        return this.r += tt.r, this.g += tt.g, this.b += tt.b, this.a += tt.a, this
+      addInPlace(JJ) {
+        return this.r += JJ.r, this.g += JJ.g, this.b += JJ.b, this.a += JJ.a, this
       }
-      addInPlaceFromFloats(tt, jt, bt, dt) {
-        return this.r += tt, this.g += jt, this.b += bt, this.a += dt, this
+      addInPlaceFromFloats(JJ, ZJ, cJ, eJ) {
+        return this.r += JJ, this.g += ZJ, this.b += cJ, this.a += eJ, this
       }
-      subtract(tt) {
-        return new pt(this.r - tt.r, this.g - tt.g, this.b - tt.b, this.a - tt.a)
+      subtract(JJ) {
+        return new SJ(this.r - JJ.r, this.g - JJ.g, this.b - JJ.b, this.a - JJ.a)
       }
-      subtractToRef(tt, jt) {
-        return jt.r = this.r - tt.r, jt.g = this.g - tt.g, jt.b = this.b - tt.b, jt.a = this.a - tt.a, jt
+      subtractToRef(JJ, ZJ) {
+        return ZJ.r = this.r - JJ.r, ZJ.g = this.g - JJ.g, ZJ.b = this.b - JJ.b, ZJ.a = this.a - JJ.a, ZJ
       }
-      GKt(tt) {
-        return this.r -= tt.r, this.g -= tt.g, this.b -= tt.b, this.a -= tt.a, this
+      VsJ(JJ) {
+        return this.r -= JJ.r, this.g -= JJ.g, this.b -= JJ.b, this.a -= JJ.a, this
       }
-      subtractFromFloats(tt, jt, bt, dt) {
-        return new pt(this.r - tt, this.g - jt, this.b - bt, this.a - dt)
+      subtractFromFloats(JJ, ZJ, cJ, eJ) {
+        return new SJ(this.r - JJ, this.g - ZJ, this.b - cJ, this.a - eJ)
       }
-      subtractFromFloatsToRef(tt, jt, bt, dt, qt) {
-        return qt.r = this.r - tt, qt.g = this.g - jt, qt.b = this.b - bt, qt.a = this.a - dt, qt
+      subtractFromFloatsToRef(JJ, ZJ, cJ, eJ, sJ) {
+        return sJ.r = this.r - JJ, sJ.g = this.g - ZJ, sJ.b = this.b - cJ, sJ.a = this.a - eJ, sJ
       }
-      scale(tt) {
-        return new pt(this.r * tt, this.g * tt, this.b * tt, this.a * tt)
+      scale(JJ) {
+        return new SJ(this.r * JJ, this.g * JJ, this.b * JJ, this.a * JJ)
       }
-      scaleInPlace(tt) {
-        return this.r *= tt, this.g *= tt, this.b *= tt, this.a *= tt, this
+      scaleInPlace(JJ) {
+        return this.r *= JJ, this.g *= JJ, this.b *= JJ, this.a *= JJ, this
       }
-      scaleToRef(tt, jt) {
-        return jt.r = this.r * tt, jt.g = this.g * tt, jt.b = this.b * tt, jt.a = this.a * tt, jt
+      scaleToRef(JJ, ZJ) {
+        return ZJ.r = this.r * JJ, ZJ.g = this.g * JJ, ZJ.b = this.b * JJ, ZJ.a = this.a * JJ, ZJ
       }
-      scaleAndAddToRef(tt, jt) {
-        return jt.r += this.r * tt, jt.g += this.g * tt, jt.b += this.b * tt, jt.a += this.a * tt, jt
+      scaleAndAddToRef(JJ, ZJ) {
+        return ZJ.r += this.r * JJ, ZJ.g += this.g * JJ, ZJ.b += this.b * JJ, ZJ.a += this.a * JJ, ZJ
       }
       clampToRef() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          bt = arguments.length > 2 ? arguments[2] : void 0;
-        return bt.r = (0, Kt.Clamp)(this.r, tt, jt), bt.g = (0, Kt.Clamp)(this.g, tt, jt), bt.b = (0, Kt.Clamp)(this.b, tt, jt), bt.a = (0, Kt.Clamp)(this.a, tt, jt), bt
+        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          cJ = arguments.length > 2 ? arguments[2] : void 0;
+        return cJ.r = (0, nJ.Clamp)(this.r, JJ, ZJ), cJ.g = (0, nJ.Clamp)(this.g, JJ, ZJ), cJ.b = (0, nJ.Clamp)(this.b, JJ, ZJ), cJ.a = (0, nJ.Clamp)(this.a, JJ, ZJ), cJ
       }
-      multiply(tt) {
-        return new pt(this.r * tt.r, this.g * tt.g, this.b * tt.b, this.a * tt.a)
+      multiply(JJ) {
+        return new SJ(this.r * JJ.r, this.g * JJ.g, this.b * JJ.b, this.a * JJ.a)
       }
-      multiplyToRef(tt, jt) {
-        return jt.r = this.r * tt.r, jt.g = this.g * tt.g, jt.b = this.b * tt.b, jt.a = this.a * tt.a, jt
+      multiplyToRef(JJ, ZJ) {
+        return ZJ.r = this.r * JJ.r, ZJ.g = this.g * JJ.g, ZJ.b = this.b * JJ.b, ZJ.a = this.a * JJ.a, ZJ
       }
-      multiplyInPlace(tt) {
-        return this.r *= tt.r, this.g *= tt.g, this.b *= tt.b, this.a *= tt.a, this
+      multiplyInPlace(JJ) {
+        return this.r *= JJ.r, this.g *= JJ.g, this.b *= JJ.b, this.a *= JJ.a, this
       }
-      multiplyByFloats(tt, jt, bt, dt) {
-        return new pt(this.r * tt, this.g * jt, this.b * bt, this.a * dt)
+      multiplyByFloats(JJ, ZJ, cJ, eJ) {
+        return new SJ(this.r * JJ, this.g * ZJ, this.b * cJ, this.a * eJ)
       }
-      divide(tt) {
+      divide(JJ) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideToRef(tt, jt) {
+      divideToRef(JJ, ZJ) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideInPlace(tt) {
+      divideInPlace(JJ) {
         throw new ReferenceError("Can not divide a color")
       }
-      minimizeInPlace(tt) {
-        return this.r = Math.min(this.r, tt.r), this.g = Math.min(this.g, tt.g), this.b = Math.min(this.b, tt.b), this.a = Math.min(this.a, tt.a), this
+      minimizeInPlace(JJ) {
+        return this.r = Math.min(this.r, JJ.r), this.g = Math.min(this.g, JJ.g), this.b = Math.min(this.b, JJ.b), this.a = Math.min(this.a, JJ.a), this
       }
-      maximizeInPlace(tt) {
-        return this.r = Math.max(this.r, tt.r), this.g = Math.max(this.g, tt.g), this.b = Math.max(this.b, tt.b), this.a = Math.max(this.a, tt.a), this
+      maximizeInPlace(JJ) {
+        return this.r = Math.max(this.r, JJ.r), this.g = Math.max(this.g, JJ.g), this.b = Math.max(this.b, JJ.b), this.a = Math.max(this.a, JJ.a), this
       }
-      minimizeInPlaceFromFloats(tt, jt, bt, dt) {
-        return this.r = Math.min(tt, this.r), this.g = Math.min(jt, this.g), this.b = Math.min(bt, this.b), this.a = Math.min(dt, this.a), this
+      minimizeInPlaceFromFloats(JJ, ZJ, cJ, eJ) {
+        return this.r = Math.min(JJ, this.r), this.g = Math.min(ZJ, this.g), this.b = Math.min(cJ, this.b), this.a = Math.min(eJ, this.a), this
       }
-      maximizeInPlaceFromFloats(tt, jt, bt, dt) {
-        return this.r = Math.max(tt, this.r), this.g = Math.max(jt, this.g), this.b = Math.max(bt, this.b), this.a = Math.max(dt, this.a), this
+      maximizeInPlaceFromFloats(JJ, ZJ, cJ, eJ) {
+        return this.r = Math.max(JJ, this.r), this.g = Math.max(ZJ, this.g), this.b = Math.max(cJ, this.b), this.a = Math.max(eJ, this.a), this
       }
-      floorToRef(tt) {
+      floorToRef(JJ) {
         throw new ReferenceError("Can not floor a color")
       }
       floor() {
         throw new ReferenceError("Can not floor a color")
       }
-      fractToRef(tt) {
+      fractToRef(JJ) {
         throw new ReferenceError("Can not fract a color")
       }
       fract() {
         throw new ReferenceError("Can not fract a color")
       }
-      kT() {
+      bg() {
         throw new ReferenceError("Can not negate a color")
       }
       negateInPlace() {
         throw new ReferenceError("Can not negate a color")
       }
-      negateToRef(tt) {
+      negateToRef(JJ) {
         throw new ReferenceError("Can not negate a color")
       }
-      equalsWithEpsilon(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qt.b;
-        return (0, Kt.WithinEpsilon)(this.r, tt.r, jt) && (0, Kt.WithinEpsilon)(this.g, tt.g, jt) && (0, Kt.WithinEpsilon)(this.b, tt.b, jt) && (0, Kt.WithinEpsilon)(this.a, tt.a, jt)
+      equalsWithEpsilon(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sJ.b;
+        return (0, nJ.WithinEpsilon)(this.r, JJ.r, ZJ) && (0, nJ.WithinEpsilon)(this.g, JJ.g, ZJ) && (0, nJ.WithinEpsilon)(this.b, JJ.b, ZJ) && (0, nJ.WithinEpsilon)(this.a, JJ.a, ZJ)
       }
-      Aat(tt, jt, bt, dt) {
-        return this.r === tt && this.g === jt && this.b === bt && this.a === dt
+      APJ(JJ, ZJ, cJ, eJ) {
+        return this.r === JJ && this.g === ZJ && this.b === cJ && this.a === eJ
       }
       toString() {
         return "{R: " + this.r + " G:" + this.g + " B:" + this.b + " A:" + this.a + "}"
@@ -460,346 +460,346 @@ export const modules = {
         return "Color4"
       }
       getHashCode() {
-        let tt = 255 * this.r | 0;
-        return tt = 397 * tt ^ 255 * this.g, tt = 397 * tt ^ 255 * this.b, tt = 397 * tt ^ 255 * this.a, tt
+        let JJ = 255 * this.r | 0;
+        return JJ = 397 * JJ ^ 255 * this.g, JJ = 397 * JJ ^ 255 * this.b, JJ = 397 * JJ ^ 255 * this.a, JJ
       }
       clone() {
-        return (new pt).Tm(this)
+        return (new SJ).yV(this)
       }
-      Tm(tt) {
-        return this.r = tt.r, this.g = tt.g, this.b = tt.b, this.a = tt.a, this
+      yV(JJ) {
+        return this.r = JJ.r, this.g = JJ.g, this.b = JJ.b, this.a = JJ.a, this
       }
-      ljt(tt, jt, bt, dt) {
-        return this.r = tt, this.g = jt, this.b = bt, this.a = dt, this
+      VJJ(JJ, ZJ, cJ, eJ) {
+        return this.r = JJ, this.g = ZJ, this.b = cJ, this.a = eJ, this
       }
-      set(tt, jt, bt, dt) {
-        return this.ljt(tt, jt, bt, dt)
+      set(JJ, ZJ, cJ, eJ) {
+        return this.VJJ(JJ, ZJ, cJ, eJ)
       }
-      Ett(tt) {
-        return this.r = this.g = this.b = this.a = tt, this
+      eJJ(JJ) {
+        return this.r = this.g = this.b = this.a = JJ, this
       }
       toHexString() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const jt = Math.round(255 * this.r),
-          bt = Math.round(255 * this.g),
-          dt = Math.round(255 * this.b);
-        if (tt) return "#" + (0, Kt.ToHex)(jt) + (0, Kt.ToHex)(bt) + (0, Kt.ToHex)(dt);
-        const qt = Math.round(255 * this.a);
-        return "#" + (0, Kt.ToHex)(jt) + (0, Kt.ToHex)(bt) + (0, Kt.ToHex)(dt) + (0, Kt.ToHex)(qt)
+        let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ZJ = Math.round(255 * this.r),
+          cJ = Math.round(255 * this.g),
+          eJ = Math.round(255 * this.b);
+        if (JJ) return "#" + (0, nJ.ToHex)(ZJ) + (0, nJ.ToHex)(cJ) + (0, nJ.ToHex)(eJ);
+        const sJ = Math.round(255 * this.a);
+        return "#" + (0, nJ.ToHex)(ZJ) + (0, nJ.ToHex)(cJ) + (0, nJ.ToHex)(eJ) + (0, nJ.ToHex)(sJ)
       }
-      fromHexString(tt) {
-        return "#" !== tt.substring(0, 1) || 9 !== tt.length && 7 !== tt.length || (this.r = parseInt(tt.substring(1, 3), 16) / 255, this.g = parseInt(tt.substring(3, 5), 16) / 255, this.b = parseInt(tt.substring(5, 7), 16) / 255, 9 === tt.length && (this.a = parseInt(tt.substring(7, 9), 16) / 255)), this
+      fromHexString(JJ) {
+        return "#" !== JJ.substring(0, 1) || 9 !== JJ.length && 7 !== JJ.length || (this.r = parseInt(JJ.substring(1, 3), 16) / 255, this.g = parseInt(JJ.substring(3, 5), 16) / 255, this.b = parseInt(JJ.substring(5, 7), 16) / 255, 9 === JJ.length && (this.a = parseInt(JJ.substring(7, 9), 16) / 255)), this
       }
       toLinearSpace() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const jt = new pt;
-        return this.toLinearSpaceToRef(jt, tt), jt
+        let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ZJ = new SJ;
+        return this.toLinearSpaceToRef(ZJ, JJ), ZJ
       }
-      toLinearSpaceToRef(tt) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (tt.r = Qt(this.r), tt.g = Qt(this.g), tt.b = Qt(this.b)) : (tt.r = Dt(this.r), tt.g = Dt(this.g), tt.b = Dt(this.b)), tt.a = this.a, this
+      toLinearSpaceToRef(JJ) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (JJ.r = xJ(this.r), JJ.g = xJ(this.g), JJ.b = xJ(this.b)) : (JJ.r = PJ(this.r), JJ.g = PJ(this.g), JJ.b = PJ(this.b)), JJ.a = this.a, this
       }
       toGammaSpace() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const jt = new pt;
-        return this.toGammaSpaceToRef(jt, tt), jt
+        let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ZJ = new SJ;
+        return this.toGammaSpaceToRef(ZJ, JJ), ZJ
       }
-      toGammaSpaceToRef(tt) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (tt.r = Jt(this.r), tt.g = Jt(this.g), tt.b = Jt(this.b)) : (tt.r = Ct(this.r), tt.g = Ct(this.g), tt.b = Ct(this.b)), tt.a = this.a, this
+      toGammaSpaceToRef(JJ) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (JJ.r = iJ(this.r), JJ.g = iJ(this.g), JJ.b = iJ(this.b)) : (JJ.r = FJ(this.r), JJ.g = FJ(this.g), JJ.b = FJ(this.b)), JJ.a = this.a, this
       }
-      static FromHexString(tt) {
-        return "#" !== tt.substring(0, 1) || 9 !== tt.length && 7 !== tt.length ? new pt(0, 0, 0, 0) : new pt(0, 0, 0, 1).fromHexString(tt)
+      static FromHexString(JJ) {
+        return "#" !== JJ.substring(0, 1) || 9 !== JJ.length && 7 !== JJ.length ? new SJ(0, 0, 0, 0) : new SJ(0, 0, 0, 1).fromHexString(JJ)
       }
-      static Lerp(tt, jt, bt) {
-        return pt.LerpToRef(tt, jt, bt, new pt)
+      static Lerp(JJ, ZJ, cJ) {
+        return SJ.LerpToRef(JJ, ZJ, cJ, new SJ)
       }
-      static LerpToRef(tt, jt, bt, dt) {
-        return dt.r = tt.r + (jt.r - tt.r) * bt, dt.g = tt.g + (jt.g - tt.g) * bt, dt.b = tt.b + (jt.b - tt.b) * bt, dt.a = tt.a + (jt.a - tt.a) * bt, dt
+      static LerpToRef(JJ, ZJ, cJ, eJ) {
+        return eJ.r = JJ.r + (ZJ.r - JJ.r) * cJ, eJ.g = JJ.g + (ZJ.g - JJ.g) * cJ, eJ.b = JJ.b + (ZJ.b - JJ.b) * cJ, eJ.a = JJ.a + (ZJ.a - JJ.a) * cJ, eJ
       }
-      static Hermite(tt, jt, bt, dt, qt) {
-        const Kt = qt * qt,
-          Wt = qt * Kt,
-          Dt = 2 * Wt - 3 * Kt + 1,
-          Qt = -2 * Wt + 3 * Kt,
-          Ct = Wt - 2 * Kt + qt,
-          Jt = Wt - Kt,
-          Vt = tt.r * Dt + bt.r * Qt + jt.r * Ct + dt.r * Jt,
-          It = tt.g * Dt + bt.g * Qt + jt.g * Ct + dt.g * Jt,
-          Tt = tt.b * Dt + bt.b * Qt + jt.b * Ct + dt.b * Jt,
-          nt = tt.a * Dt + bt.a * Qt + jt.a * Ct + dt.a * Jt;
-        return new pt(Vt, It, Tt, nt)
+      static Hermite(JJ, ZJ, cJ, eJ, sJ) {
+        const nJ = sJ * sJ,
+          WJ = sJ * nJ,
+          PJ = 2 * WJ - 3 * nJ + 1,
+          xJ = -2 * WJ + 3 * nJ,
+          FJ = WJ - 2 * nJ + sJ,
+          iJ = WJ - nJ,
+          hJ = JJ.r * PJ + cJ.r * xJ + ZJ.r * FJ + eJ.r * iJ,
+          RJ = JJ.g * PJ + cJ.g * xJ + ZJ.g * FJ + eJ.g * iJ,
+          CJ = JJ.b * PJ + cJ.b * xJ + ZJ.b * FJ + eJ.b * iJ,
+          tJ = JJ.a * PJ + cJ.a * xJ + ZJ.a * FJ + eJ.a * iJ;
+        return new SJ(hJ, RJ, CJ, tJ)
       }
-      static Hermite1stDerivative(tt, jt, bt, dt, qt) {
-        const Kt = new pt;
-        return this.Hermite1stDerivativeToRef(tt, jt, bt, dt, qt, Kt), Kt
+      static Hermite1stDerivative(JJ, ZJ, cJ, eJ, sJ) {
+        const nJ = new SJ;
+        return this.Hermite1stDerivativeToRef(JJ, ZJ, cJ, eJ, sJ, nJ), nJ
       }
-      static Hermite1stDerivativeToRef(tt, jt, bt, dt, qt, Kt) {
-        const Wt = qt * qt;
-        Kt.r = 6 * (Wt - qt) * tt.r + (3 * Wt - 4 * qt + 1) * jt.r + 6 * (-Wt + qt) * bt.r + (3 * Wt - 2 * qt) * dt.r, Kt.g = 6 * (Wt - qt) * tt.g + (3 * Wt - 4 * qt + 1) * jt.g + 6 * (-Wt + qt) * bt.g + (3 * Wt - 2 * qt) * dt.g, Kt.b = 6 * (Wt - qt) * tt.b + (3 * Wt - 4 * qt + 1) * jt.b + 6 * (-Wt + qt) * bt.b + (3 * Wt - 2 * qt) * dt.b, Kt.a = 6 * (Wt - qt) * tt.a + (3 * Wt - 4 * qt + 1) * jt.a + 6 * (-Wt + qt) * bt.a + (3 * Wt - 2 * qt) * dt.a
+      static Hermite1stDerivativeToRef(JJ, ZJ, cJ, eJ, sJ, nJ) {
+        const WJ = sJ * sJ;
+        nJ.r = 6 * (WJ - sJ) * JJ.r + (3 * WJ - 4 * sJ + 1) * ZJ.r + 6 * (-WJ + sJ) * cJ.r + (3 * WJ - 2 * sJ) * eJ.r, nJ.g = 6 * (WJ - sJ) * JJ.g + (3 * WJ - 4 * sJ + 1) * ZJ.g + 6 * (-WJ + sJ) * cJ.g + (3 * WJ - 2 * sJ) * eJ.g, nJ.b = 6 * (WJ - sJ) * JJ.b + (3 * WJ - 4 * sJ + 1) * ZJ.b + 6 * (-WJ + sJ) * cJ.b + (3 * WJ - 2 * sJ) * eJ.b, nJ.a = 6 * (WJ - sJ) * JJ.a + (3 * WJ - 4 * sJ + 1) * ZJ.a + 6 * (-WJ + sJ) * cJ.a + (3 * WJ - 2 * sJ) * eJ.a
       }
-      static FromColor3(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new pt(tt.r, tt.g, tt.b, jt)
+      static FromColor3(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new SJ(JJ.r, JJ.g, JJ.b, ZJ)
       }
-      static FromArray(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new pt(tt[jt], tt[jt + 1], tt[jt + 2], tt[jt + 3])
+      static FromArray(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new SJ(JJ[ZJ], JJ[ZJ + 1], JJ[ZJ + 2], JJ[ZJ + 3])
       }
-      static FromArrayToRef(tt) {
-        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          bt = arguments.length > 2 ? arguments[2] : void 0;
-        bt.r = tt[jt], bt.g = tt[jt + 1], bt.b = tt[jt + 2], bt.a = tt[jt + 3]
+      static FromArrayToRef(JJ) {
+        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          cJ = arguments.length > 2 ? arguments[2] : void 0;
+        cJ.r = JJ[ZJ], cJ.g = JJ[ZJ + 1], cJ.b = JJ[ZJ + 2], cJ.a = JJ[ZJ + 3]
       }
-      static FromInts(tt, jt, bt, dt) {
-        return new pt(tt / 255, jt / 255, bt / 255, dt / 255)
+      static FromInts(JJ, ZJ, cJ, eJ) {
+        return new SJ(JJ / 255, ZJ / 255, cJ / 255, eJ / 255)
       }
-      static CheckColors4(tt, jt) {
-        if (tt.length === 3 * jt) {
-          const jt = [];
-          for (let bt = 0; bt < tt.length; bt += 3) {
-            const dt = bt / 3 * 4;
-            jt[dt] = tt[bt], jt[dt + 1] = tt[bt + 1], jt[dt + 2] = tt[bt + 2], jt[dt + 3] = 1
+      static CheckColors4(JJ, ZJ) {
+        if (JJ.length === 3 * ZJ) {
+          const ZJ = [];
+          for (let cJ = 0; cJ < JJ.length; cJ += 3) {
+            const eJ = cJ / 3 * 4;
+            ZJ[eJ] = JJ[cJ], ZJ[eJ + 1] = JJ[cJ + 1], ZJ[eJ + 2] = JJ[cJ + 2], ZJ[eJ + 3] = 1
           }
-          return jt
+          return ZJ
         }
-        return tt
+        return JJ
       }
     }
-    pt._V8PerformanceHack = new pt(.5, .5, .5, .5);
-    class It {}
-    It.Color3 = (0, dt.e)(3, Vt.Black), It.Color4 = (0, dt.e)(3, (() => new pt(0, 0, 0, 0)));
-    let Tt = !1;
+    SJ._V8PerformanceHack = new SJ(.5, .5, .5, .5);
+    class RJ {}
+    RJ.Color3 = (0, eJ.d)(3, hJ.Black), RJ.Color4 = (0, eJ.d)(3, (() => new SJ(0, 0, 0, 0)));
+    let CJ = !1;
 
-    function nt() {
-      Tt || (Tt = !0, Object.defineProperties(Vt.prototype, {
+    function tJ() {
+      CJ || (CJ = !0, Object.defineProperties(hJ.prototype, {
         dimension: {
           value: [3]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(pt.prototype, {
+      }), Object.defineProperties(SJ.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), (0, Wt.g)("BABYLON.Color3", Vt), (0, Wt.g)("BABYLON.Color4", pt))
+      }), (0, WJ.f)("BABYLON.Color3", hJ), (0, WJ.f)("BABYLON.Color4", SJ))
     }
   },
-  38553: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Kt,
-      e: () => dt,
-      i: () => qt
+  38584: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => nJ,
+      d: () => eJ,
+      f: () => sJ
     });
-    const dt = 1 / 2.2,
-      qt = 2.2;
+    const eJ = 1 / 2.2,
+      sJ = 2.2;
     Math.sqrt(5);
-    let Kt = .001
+    let nJ = .001
   },
-  38584: (tt, jt, bt) => {
-    function dt(tt) {
-      return parseInt(tt.toString().replace(/\W/g, ""))
+  38615: (JJ, ZJ, cJ) => {
+    function eJ(JJ) {
+      return parseInt(JJ.toString().replace(/\W/g, ""))
     }
 
-    function qt(tt, jt) {
-      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
-      return Math.abs(tt - jt) <= bt
+    function sJ(JJ, ZJ) {
+      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
+      return Math.abs(JJ - ZJ) <= cJ
     }
 
-    function Kt(tt, jt, bt) {
-      let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
-      return tt < jt - dt || tt > bt + dt
+    function nJ(JJ, ZJ, cJ) {
+      let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
+      return JJ < ZJ - eJ || JJ > cJ + eJ
     }
 
-    function Wt(tt, jt) {
-      return tt === jt ? tt : Math.random() * (jt - tt) + tt
+    function WJ(JJ, ZJ) {
+      return JJ === ZJ ? JJ : Math.random() * (ZJ - JJ) + JJ
     }
 
-    function Dt(tt, jt, bt) {
-      return tt + (jt - tt) * bt
+    function PJ(JJ, ZJ, cJ) {
+      return JJ + (ZJ - JJ) * cJ
     }
 
-    function Qt(tt, jt, bt) {
-      let dt = ot(jt - tt, 360);
-      return dt > 180 && (dt -= 360), tt + dt * pt(bt)
+    function xJ(JJ, ZJ, cJ) {
+      let eJ = gJ(ZJ - JJ, 360);
+      return eJ > 180 && (eJ -= 360), JJ + eJ * SJ(cJ)
     }
 
-    function Ct(tt, jt, bt) {
-      let dt;
-      return dt = tt != jt ? pt((bt - tt) / (jt - tt)) : 0, dt
+    function FJ(JJ, ZJ, cJ) {
+      let eJ;
+      return eJ = JJ != ZJ ? SJ((cJ - JJ) / (ZJ - JJ)) : 0, eJ
     }
 
-    function Jt(tt, jt, bt, dt, qt) {
-      const Kt = qt * qt,
-        Wt = qt * Kt;
-      return tt * (2 * Wt - 3 * Kt + 1) + bt * (-2 * Wt + 3 * Kt) + jt * (Wt - 2 * Kt + qt) + dt * (Wt - Kt)
+    function iJ(JJ, ZJ, cJ, eJ, sJ) {
+      const nJ = sJ * sJ,
+        WJ = sJ * nJ;
+      return JJ * (2 * WJ - 3 * nJ + 1) + cJ * (-2 * WJ + 3 * nJ) + ZJ * (WJ - 2 * nJ + sJ) + eJ * (WJ - nJ)
     }
 
-    function Vt(tt, jt, bt, dt, qt) {
-      const Kt = qt * qt;
-      return 6 * (Kt - qt) * tt + (3 * Kt - 4 * qt + 1) * jt + 6 * (-Kt + qt) * bt + (3 * Kt - 2 * qt) * dt
+    function hJ(JJ, ZJ, cJ, eJ, sJ) {
+      const nJ = sJ * sJ;
+      return 6 * (nJ - sJ) * JJ + (3 * nJ - 4 * sJ + 1) * ZJ + 6 * (-nJ + sJ) * cJ + (3 * nJ - 2 * sJ) * eJ
     }
 
-    function pt(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return Math.min(bt, Math.max(jt, tt))
+    function SJ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Math.min(cJ, Math.max(ZJ, JJ))
     }
 
-    function It(tt) {
-      return tt -= 2 * Math.PI * Math.floor((tt + Math.PI) / (2 * Math.PI))
+    function RJ(JJ) {
+      return JJ -= 2 * Math.PI * Math.floor((JJ + Math.PI) / (2 * Math.PI))
     }
 
-    function Tt(tt) {
-      const jt = tt.toString(16);
-      return tt <= 15 ? ("0" + jt).toUpperCase() : jt.toUpperCase()
+    function CJ(JJ) {
+      const ZJ = JJ.toString(16);
+      return JJ <= 15 ? ("0" + ZJ).toUpperCase() : ZJ.toUpperCase()
     }
 
-    function nt(tt) {
-      if (Math.log2) return Math.floor(Math.log2(tt));
-      if (tt < 0) return NaN;
-      if (0 === tt) return -1 / 0;
-      let jt = 0;
-      if (tt < 1) {
-        for (; tt < 1;) jt++, tt *= 2;
-        jt = -jt
-      } else if (tt > 1)
-        for (; tt > 1;) jt++, tt = Math.floor(tt / 2);
-      return jt
+    function tJ(JJ) {
+      if (Math.log2) return Math.floor(Math.log2(JJ));
+      if (JJ < 0) return NaN;
+      if (0 === JJ) return -1 / 0;
+      let ZJ = 0;
+      if (JJ < 1) {
+        for (; JJ < 1;) ZJ++, JJ *= 2;
+        ZJ = -ZJ
+      } else if (JJ > 1)
+        for (; JJ > 1;) ZJ++, JJ = Math.floor(JJ / 2);
+      return ZJ
     }
 
-    function ot(tt, jt) {
-      return tt - Math.floor(tt / jt) * jt
+    function gJ(JJ, ZJ) {
+      return JJ - Math.floor(JJ / ZJ) * ZJ
     }
 
-    function rt(tt, jt, bt) {
-      return (tt - jt) / (bt - jt)
+    function pJ(JJ, ZJ, cJ) {
+      return (JJ - ZJ) / (cJ - ZJ)
     }
 
-    function it(tt, jt, bt) {
-      return tt * (bt - jt) + jt
+    function qJ(JJ, ZJ, cJ) {
+      return JJ * (cJ - ZJ) + ZJ
     }
 
-    function Rt(tt, jt) {
-      let bt = ot(jt - tt, 360);
-      return bt > 180 && (bt -= 360), bt
+    function jJ(JJ, ZJ) {
+      let cJ = gJ(ZJ - JJ, 360);
+      return cJ > 180 && (cJ -= 360), cJ
     }
 
-    function zt(tt, jt) {
-      const bt = ot(tt, 2 * jt);
-      return jt - Math.abs(bt - jt)
+    function IJ(JJ, ZJ) {
+      const cJ = gJ(JJ, 2 * ZJ);
+      return ZJ - Math.abs(cJ - ZJ)
     }
 
-    function lt(tt, jt, bt) {
-      let dt = pt(bt);
-      return dt = -2 * dt * dt * dt + 3 * dt * dt, jt * dt + tt * (1 - dt)
+    function wJ(JJ, ZJ, cJ) {
+      let eJ = SJ(cJ);
+      return eJ = -2 * eJ * eJ * eJ + 3 * eJ * eJ, ZJ * eJ + JJ * (1 - eJ)
     }
 
-    function Bt(tt, jt, bt) {
-      let dt;
-      return dt = Math.abs(jt - tt) <= bt ? jt : tt + Math.sign(jt - tt) * bt, dt
+    function LJ(JJ, ZJ, cJ) {
+      let eJ;
+      return eJ = Math.abs(ZJ - JJ) <= cJ ? ZJ : JJ + Math.sign(ZJ - JJ) * cJ, eJ
     }
 
-    function Yt(tt, jt, bt) {
-      const dt = Rt(tt, jt);
-      let qt;
-      return qt = -bt < dt && dt < bt ? jt : Bt(tt, jt = tt + dt, bt), qt
+    function AJ(JJ, ZJ, cJ) {
+      const eJ = jJ(JJ, ZJ);
+      let sJ;
+      return sJ = -cJ < eJ && eJ < cJ ? ZJ : LJ(JJ, ZJ = JJ + eJ, cJ), sJ
     }
 
-    function Nt(tt, jt, bt) {
-      return (tt - jt) / (bt - jt)
+    function bJ(JJ, ZJ, cJ) {
+      return (JJ - ZJ) / (cJ - ZJ)
     }
 
-    function vt(tt, jt, bt) {
-      return (bt - jt) * tt + jt
+    function EJ(JJ, ZJ, cJ) {
+      return (cJ - ZJ) * JJ + ZJ
     }
 
-    function Ot(tt, jt) {
-      const bt = tt % jt;
-      return 0 === bt ? jt : Ot(jt, bt)
+    function HJ(JJ, ZJ) {
+      const cJ = JJ % ZJ;
+      return 0 === cJ ? ZJ : HJ(ZJ, cJ)
     }
-    bt.r(jt), bt.d(jt, {
-      Clamp: () => pt,
-      DeltaAngle: () => Rt,
-      Denormalize: () => it,
-      ExtractAsInt: () => dt,
-      Hermite: () => Jt,
-      Hermite1stDerivative: () => Vt,
-      HighestCommonFactor: () => Ot,
-      ILog2: () => nt,
-      InverseLerp: () => Ct,
-      Lerp: () => Dt,
-      LerpAngle: () => Qt,
-      MoveTowards: () => Bt,
-      MoveTowardsAngle: () => Yt,
-      Normalize: () => rt,
-      NormalizeRadians: () => It,
-      OutsideRange: () => Kt,
-      PercentToRange: () => vt,
-      PingPong: () => zt,
-      RandomRange: () => Wt,
-      RangeToPercent: () => Nt,
-      Repeat: () => ot,
-      SmoothStep: () => lt,
-      ToHex: () => Tt,
-      WithinEpsilon: () => qt
+    cJ.r(ZJ), cJ.d(ZJ, {
+      Clamp: () => SJ,
+      DeltaAngle: () => jJ,
+      Denormalize: () => qJ,
+      ExtractAsInt: () => eJ,
+      Hermite: () => iJ,
+      Hermite1stDerivative: () => hJ,
+      HighestCommonFactor: () => HJ,
+      ILog2: () => tJ,
+      InverseLerp: () => FJ,
+      Lerp: () => PJ,
+      LerpAngle: () => xJ,
+      MoveTowards: () => LJ,
+      MoveTowardsAngle: () => AJ,
+      Normalize: () => pJ,
+      NormalizeRadians: () => RJ,
+      OutsideRange: () => nJ,
+      PercentToRange: () => EJ,
+      PingPong: () => IJ,
+      RandomRange: () => WJ,
+      RangeToPercent: () => bJ,
+      Repeat: () => gJ,
+      SmoothStep: () => wJ,
+      ToHex: () => CJ,
+      WithinEpsilon: () => sJ
     })
   },
-  38561: (tt, jt, bt) => {
-    function dt(tt, jt) {
-      const bt = [];
-      for (let dt = 0; dt < tt; ++dt) bt.push(jt());
-      return bt
+  38590: (JJ, ZJ, cJ) => {
+    function eJ(JJ, ZJ) {
+      const cJ = [];
+      for (let eJ = 0; eJ < JJ; ++eJ) cJ.push(ZJ());
+      return cJ
     }
 
-    function qt(tt, jt) {
-      return dt(tt, jt)
+    function sJ(JJ, ZJ) {
+      return eJ(JJ, ZJ)
     }
-    bt.d(jt, {
-      e: () => dt,
-      g: () => qt,
-      k: () => Wt
+    cJ.d(ZJ, {
+      d: () => eJ,
+      g: () => sJ,
+      i: () => WJ
     });
-    const Kt = ["push", "splice", "pop", "shift", "unshift"];
+    const nJ = ["push", "splice", "pop", "shift", "unshift"];
 
-    function Wt(tt, jt) {
-      const bt = Kt.map((bt => function(tt, jt, bt) {
-        const dt = tt[jt];
-        if ("function" !== typeof dt) return null;
-        const qt = function() {
-          const dt = tt.length,
-            Kt = qt.previous.apply(tt, arguments);
-          return bt(jt, dt), Kt
+    function WJ(JJ, ZJ) {
+      const cJ = nJ.map((cJ => function(JJ, ZJ, cJ) {
+        const eJ = JJ[ZJ];
+        if ("function" !== typeof eJ) return null;
+        const sJ = function() {
+          const eJ = JJ.length,
+            nJ = sJ.previous.apply(JJ, arguments);
+          return cJ(ZJ, eJ), nJ
         };
-        return dt.next = qt, qt.previous = dt, tt[jt] = qt, () => {
-          const bt = qt.previous;
-          if (!bt) return;
-          const dt = qt.next;
-          dt ? (bt.next = dt, dt.previous = bt) : (bt.next = void 0, tt[jt] = bt), qt.next = void 0, qt.previous = void 0
+        return eJ.next = sJ, sJ.previous = eJ, JJ[ZJ] = sJ, () => {
+          const cJ = sJ.previous;
+          if (!cJ) return;
+          const eJ = sJ.next;
+          eJ ? (cJ.next = eJ, eJ.previous = cJ) : (cJ.next = void 0, JJ[ZJ] = cJ), sJ.next = void 0, sJ.previous = void 0
         }
-      }(tt, bt, jt)));
+      }(JJ, cJ, ZJ)));
       return () => {
-        for (const tt of bt) tt?.()
+        for (const JJ of cJ) JJ?.()
       }
     }
   },
-  38591: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Kt,
-      g: () => qt
+  38627: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => nJ,
+      f: () => sJ
     });
-    const dt = {};
+    const eJ = {};
 
-    function qt(tt, jt) {
-      dt[tt] = jt
+    function sJ(JJ, ZJ) {
+      eJ[JJ] = ZJ
     }
 
-    function Kt(tt) {
-      return dt[tt]
+    function nJ(JJ) {
+      return eJ[JJ]
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

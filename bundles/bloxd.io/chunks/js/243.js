@@ -1,113 +1,113 @@
 export const id = 243;
 export const ids = [243];
 export const modules = {
-  42810: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Wt,
-      d: () => Kt
+  42948: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => WJ,
+      e: () => nJ
     });
-    var dt = bt(2316),
-      qt = bt(1076);
+    var eJ = cJ(2333),
+      sJ = cJ(1084);
 
-    function Kt(tt, jt) {
-      return null !== tt.gameSource && (0, dt.t)(jt, tt.gameSource)
+    function nJ(JJ, ZJ) {
+      return null !== JJ.gameSource && (0, eJ.o)(ZJ, JJ.gameSource)
     }
 
-    function Wt(tt, jt) {
-      if (null === tt.gameSource || "" === tt.gameSource || null === jt) return !0;
-      const bt = (0, qt.m)(jt) ? (0, qt.q)(jt) : null;
-      return null !== bt && Kt(tt, bt)
+    function WJ(JJ, ZJ) {
+      if (null === JJ.gameSource || "" === JJ.gameSource || null === ZJ) return !0;
+      const cJ = (0, sJ.k)(ZJ) ? (0, sJ.q)(ZJ) : null;
+      return null !== cJ && nJ(JJ, cJ)
     }
   },
-  42788: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Dt
+  42925: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => PJ
     });
-    var dt = bt(635),
-      qt = bt(42791),
-      Kt = bt(42678);
-    async function Wt(tt) {
-      const jt = await (0, qt.j)({
-        Helmet: bt(39469),
-        Chestplate: bt(39477),
-        Gauntlets: bt(39495),
-        Leggings: bt(39486),
-        Boots: bt(39493)
-      } [dt.e[tt]]);
+    var eJ = cJ(636),
+      sJ = cJ(42932),
+      nJ = cJ(42817);
+    async function WJ(JJ) {
+      const ZJ = await (0, sJ.m)({
+        Helmet: cJ(39461),
+        Chestplate: cJ(39463),
+        Gauntlets: cJ(39473),
+        Leggings: cJ(39465),
+        Boots: cJ(39469)
+      } [eJ.e[JJ]]);
       try {
-        return (0, Kt.m)(jt)
+        return (0, nJ.p)(ZJ)
       } finally {
-        jt.close()
+        ZJ.close()
       }
     }
-    const Dt = new class {
+    const PJ = new class {
       constructor() {
-        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Wt,
-          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qt.p;
-        this.decode = tt, this.register = jt, this.decoded = new Map
+        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : WJ,
+          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sJ.t;
+        this.decode = JJ, this.register = ZJ, this.decoded = new Map
       }
       warm() {
-        for (let tt = 0; tt < dt.e.length; tt++) this.part(tt).catch((jt => {
-          console.warn(`The grayscale armour ${dt.e[tt]} image didn't decode ahead of use`, jt)
+        for (let JJ = 0; JJ < eJ.e.length; JJ++) this.part(JJ).catch((ZJ => {
+          console.warn(`The grayscale armour ${eJ.e[JJ]} image didn't decode ahead of use`, ZJ)
         }))
       }
-      async load(tt, jt) {
+      async load(JJ, ZJ) {
         const {
-          width: bt,
-          height: Kt,
-          pixels: Wt
-        } = await this.part(tt), Dt = new ImageData(function(tt, jt) {
-          const bt = new Uint8ClampedArray(tt.length);
-          for (let dt = 0; dt < tt.length; dt += 4) bt[dt] = Math.round(tt[dt] * jt[0] / 255), bt[dt + 1] = Math.round(tt[dt + 1] * jt[1] / 255), bt[dt + 2] = Math.round(tt[dt + 2] * jt[2] / 255), bt[dt + 3] = tt[dt + 3];
-          return bt
-        }(Wt, function(tt) {
-          return [tt >>> 16 & 255, tt >>> 8 & 255, 255 & tt]
-        }(jt)), bt, Kt);
-        let Qt;
+          width: cJ,
+          height: nJ,
+          pixels: WJ
+        } = await this.part(JJ), PJ = new ImageData(function(JJ, ZJ) {
+          const cJ = new Uint8ClampedArray(JJ.length);
+          for (let eJ = 0; eJ < JJ.length; eJ += 4) cJ[eJ] = Math.round(JJ[eJ] * ZJ[0] / 255), cJ[eJ + 1] = Math.round(JJ[eJ + 1] * ZJ[1] / 255), cJ[eJ + 2] = Math.round(JJ[eJ + 2] * ZJ[2] / 255), cJ[eJ + 3] = JJ[eJ + 3];
+          return cJ
+        }(WJ, function(JJ) {
+          return [JJ >>> 16 & 255, JJ >>> 8 & 255, 255 & JJ]
+        }(ZJ)), cJ, nJ);
+        let xJ;
         try {
-          Qt = await createImageBitmap(Dt, {
+          xJ = await createImageBitmap(PJ, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
           })
-        } catch (Ct) {
-          throw new qt.d("decode", `grayscale armour ${dt.e[tt]}`, {
-            cause: Ct
+        } catch (FJ) {
+          throw new sJ.e("decode", `grayscale armour ${eJ.e[JJ]}`, {
+            cause: FJ
           })
         }
         return {
-          id: this.register(Qt),
-          width: bt,
-          height: Kt
+          id: this.register(xJ),
+          width: cJ,
+          height: nJ
         }
       }
-      part(tt) {
-        const jt = this.decoded.get(tt);
-        if (void 0 !== jt) return jt;
-        const bt = this.decode(tt).catch((jt => {
-          throw this.decoded.delete(tt), jt instanceof qt.d ? jt : new qt.d("decode", `grayscale armour ${dt.e[tt]}`, {
-            cause: jt
+      part(JJ) {
+        const ZJ = this.decoded.get(JJ);
+        if (void 0 !== ZJ) return ZJ;
+        const cJ = this.decode(JJ).catch((ZJ => {
+          throw this.decoded.delete(JJ), ZJ instanceof sJ.e ? ZJ : new sJ.e("decode", `grayscale armour ${eJ.e[JJ]}`, {
+            cause: ZJ
           })
         }));
-        return this.decoded.set(tt, bt), bt
+        return this.decoded.set(JJ, cJ), cJ
       }
     }
   },
-  42783: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Wt,
-      d: () => ot,
-      f: () => Jt,
-      h: () => Vt,
-      i: () => nt
+  42917: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => WJ,
+      e: () => gJ,
+      h: () => iJ,
+      l: () => hJ,
+      p: () => tJ
     });
-    var dt = bt(42666),
-      qt = bt(42788),
-      Kt = bt(42791);
-    const Wt = 396,
-      Dt = 1,
-      Qt = 2,
-      Ct = 3,
-      Jt = {
+    var eJ = cJ(42801),
+      sJ = cJ(42925),
+      nJ = cJ(42932);
+    const WJ = 396,
+      PJ = 1,
+      xJ = 2,
+      FJ = 3,
+      iJ = {
         Glb: 1,
         LifeformAtlas: 2,
         ArmourAtlas: 3,
@@ -118,37 +118,37 @@ export const modules = {
         BlockImage: 8,
         GreyscaleArmour: 9
       },
-      Vt = {
+      hJ = {
         File: 0,
         Item: 1
       },
-      pt = 0,
-      It = 1,
-      Tt = 2;
+      SJ = 0,
+      RJ = 1,
+      CJ = 2;
 
-    function nt(tt) {
-      const jt = (0, dt.k)();
-      jt.catch((() => {}));
-      let qt = null;
+    function tJ(JJ) {
+      const ZJ = (0, eJ.l)();
+      ZJ.catch((() => {}));
+      let sJ = null;
       return {
-        glbUrl: tt,
-        lifeformAtlasUrl: async tt => (await jt).lifeformAtlasUrl(tt),
-        armourAtlasUrl: async () => (await bt.e(235).then((() => bt(35575)))).armourAtlasUrl,
-        capeUrl: async tt => (await jt).capeUrl(tt),
-        attachmentImageUrl: async tt => (await jt).attachmentImageUrl(tt),
-        blockImageUrl: async tt => (await jt).blockImageUrl(tt),
-        groupAtlasUrl: async tt => (await jt).groupAtlasUrl(tt),
-        particleTextureUrl: async tt => (await jt).particleTextureUrl(tt),
-        particleItemUrl: async tt => (qt ??= bt.e(45).then((() => bt(55093))).catch((tt => {
-          throw qt = null, tt
-        })), (await qt).particleItemUrl(tt))
+        glbUrl: JJ,
+        lifeformAtlasUrl: async JJ => (await ZJ).lifeformAtlasUrl(JJ),
+        armourAtlasUrl: async () => (await cJ.e(235).then((() => cJ(35566)))).armourAtlasUrl,
+        capeUrl: async JJ => (await ZJ).capeUrl(JJ),
+        attachmentImageUrl: async JJ => (await ZJ).attachmentImageUrl(JJ),
+        blockImageUrl: async JJ => (await ZJ).blockImageUrl(JJ),
+        groupAtlasUrl: async JJ => (await ZJ).groupAtlasUrl(JJ),
+        particleTextureUrl: async JJ => (await ZJ).particleTextureUrl(JJ),
+        particleItemUrl: async JJ => (sJ ??= cJ.e(45).then((() => cJ(55326))).catch((JJ => {
+          throw sJ = null, JJ
+        })), (await sJ).particleItemUrl(JJ))
       }
     }
-    class ot {
-      constructor(tt, jt) {
-        var bt, Wt, Dt, Qt;
-        let Ct = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = tt, this.onFailure = jt, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.iI = !1, this.load = null !== (bt = Ct.load) && void 0 !== bt ? bt : (tt, jt, bt) => (0, Kt.l)(tt, Ct.fetchImage, jt, bt), this.release = null !== (Wt = Ct.release) && void 0 !== Wt ? Wt : Kt.s, this.fetchFile = null !== (Dt = Ct.fetchFile) && void 0 !== Dt ? Dt : tt => (0, dt.h)(tt), this.greyscaleArmour = null !== (Qt = Ct.greyscaleArmour) && void 0 !== Qt ? Qt : qt.b
+    class gJ {
+      constructor(JJ, ZJ) {
+        var cJ, WJ, PJ, xJ;
+        let FJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = JJ, this.onFailure = ZJ, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.KC = !1, this.load = null !== (cJ = FJ.load) && void 0 !== cJ ? cJ : (JJ, ZJ, cJ) => (0, nJ.q)(JJ, FJ.fetchImage, ZJ, cJ), this.release = null !== (WJ = FJ.release) && void 0 !== WJ ? WJ : nJ.v, this.fetchFile = null !== (PJ = FJ.fetchFile) && void 0 !== PJ ? PJ : JJ => (0, eJ.f)(JJ), this.greyscaleArmour = null !== (xJ = FJ.greyscaleArmour) && void 0 !== xJ ? xJ : sJ.b
       }
       get waiting() {
         return this.ready.length
@@ -156,706 +156,706 @@ export const modules = {
       get inFlight() {
         return this.loading.size
       }
-      glbWritten(tt, jt) {
-        this.glbWrittenImages.set(tt, Yt(jt))
+      glbWritten(JJ, ZJ) {
+        this.glbWrittenImages.set(JJ, AJ(ZJ))
       }
-      glbTaken(tt, jt) {
-        const bt = this.glbWrittenImages.get(tt);
-        this.glbWrittenImages.delete(tt), jt && this.setGlbImages(tt, void 0 !== bt && bt.length > 0 ? bt : void 0)
+      glbTaken(JJ, ZJ) {
+        const cJ = this.glbWrittenImages.get(JJ);
+        this.glbWrittenImages.delete(JJ), ZJ && this.setGlbImages(JJ, void 0 !== cJ && cJ.length > 0 ? cJ : void 0)
       }
-      setGlbImages(tt, jt) {
-        var bt;
-        this.glbTakenCount.set(tt, (null !== (bt = this.glbTakenCount.get(tt)) && void 0 !== bt ? bt : 0) + 1), void 0 === jt ? this.glbImages.delete(tt) : this.glbImages.set(tt, jt);
-        const dt = [];
+      setGlbImages(JJ, ZJ) {
+        var cJ;
+        this.glbTakenCount.set(JJ, (null !== (cJ = this.glbTakenCount.get(JJ)) && void 0 !== cJ ? cJ : 0) + 1), void 0 === ZJ ? this.glbImages.delete(JJ) : this.glbImages.set(JJ, ZJ);
+        const eJ = [];
         for (const {
-            key: qt
+            key: sJ
           }
-          of this.loading.values()) qt.kind === Jt.Glb && qt.word === tt && dt.push(qt);
-        for (let qt = this.ready.length - 1; qt >= 0; qt--) {
+          of this.loading.values()) sJ.kind === iJ.Glb && sJ.word === JJ && eJ.push(sJ);
+        for (let sJ = this.ready.length - 1; sJ >= 0; sJ--) {
           const {
-            key: jt,
-            id: bt
-          } = this.ready[qt];
-          jt.kind === Jt.Glb && jt.word === tt && (this.ready.splice(qt, 1), null !== bt && (this.answered.delete(bt), this.release(bt)), dt.push(jt))
+            key: ZJ,
+            id: cJ
+          } = this.ready[sJ];
+          ZJ.kind === iJ.Glb && ZJ.word === JJ && (this.ready.splice(sJ, 1), null !== cJ && (this.answered.delete(cJ), this.release(cJ)), eJ.push(ZJ))
         }
-        this.loadAgain(dt)
+        this.loadAgain(eJ)
       }
-      onEvent(tt) {
-        if (this.iI) return;
-        const jt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
-        for (let bt = 0; bt + 8 <= tt.byteLength; bt += 8) {
-          const tt = jt.getUint8(bt),
-            dt = jt.getUint32(bt + 4, !0);
-          if (tt === Ct) {
-            this.answered.delete(dt), this.release(dt);
+      onEvent(JJ) {
+        if (this.KC) return;
+        const ZJ = new DataView(JJ.buffer, JJ.byteOffset, JJ.byteLength);
+        for (let cJ = 0; cJ + 8 <= JJ.byteLength; cJ += 8) {
+          const JJ = ZJ.getUint8(cJ),
+            eJ = ZJ.getUint32(cJ + 4, !0);
+          if (JJ === FJ) {
+            this.answered.delete(eJ), this.release(eJ);
             continue
           }
-          const qt = {
-            kind: jt.getUint8(bt + 1),
-            index: jt.getUint8(bt + 2),
-            word: dt
+          const sJ = {
+            kind: ZJ.getUint8(cJ + 1),
+            index: ZJ.getUint8(cJ + 2),
+            word: eJ
           };
-          tt === Dt ? this.want(qt) : tt === Qt && this.loading.delete(rt(qt))
+          JJ === PJ ? this.want(sJ) : JJ === xJ && this.loading.delete(pJ(sJ))
         }
       }
-      reload(tt, jt) {
-        const bt = bt => tt.includes(bt.kind) && (void 0 === jt || jt(bt)),
-          dt = new Map;
-        for (const qt of this.answered.values()) bt(qt) && dt.set(rt(qt), qt);
-        for (const [qt, {
-            key: Kt
-          }] of this.loading) bt(Kt) && dt.set(qt, Kt);
-        this.loadAgain(dt.values())
+      reload(JJ, ZJ) {
+        const cJ = cJ => JJ.includes(cJ.kind) && (void 0 === ZJ || ZJ(cJ)),
+          eJ = new Map;
+        for (const sJ of this.answered.values()) cJ(sJ) && eJ.set(pJ(sJ), sJ);
+        for (const [sJ, {
+            key: nJ
+          }] of this.loading) cJ(nJ) && eJ.set(sJ, nJ);
+        this.loadAgain(eJ.values())
       }
-      loadAgain(tt) {
-        for (const jt of tt) this.loading.delete(rt(jt)), this.want(jt)
+      loadAgain(JJ) {
+        for (const ZJ of JJ) this.loading.delete(pJ(ZJ)), this.want(ZJ)
       }
-      drain(tt) {
-        if (null !== tt)
+      drain(JJ) {
+        if (null !== JJ)
           for (; this.ready.length > 0;) {
-            if (!tt(Wt, 0, this.ready[0].record)) return;
+            if (!JJ(WJ, 0, this.ready[0].record)) return;
             this.ready.shift()
           }
       }
       dispose() {
-        this.iI = !0, this.loading.clear(), this.ready.length = 0;
-        for (const tt of this.answered.keys()) this.release(tt);
+        this.KC = !0, this.loading.clear(), this.ready.length = 0;
+        for (const JJ of this.answered.keys()) this.release(JJ);
         this.answered.clear()
       }
-      want(tt) {
-        const jt = rt(tt);
-        if (this.loading.has(jt)) return;
-        const bt = {
-          key: tt
+      want(JJ) {
+        const ZJ = pJ(JJ);
+        if (this.loading.has(ZJ)) return;
+        const cJ = {
+          key: JJ
         };
-        this.loading.set(jt, bt), this.loadKey(tt).then((dt => {
-          this.iI || this.loading.get(jt) !== bt ? this.release(dt.id) : (this.loading.delete(jt), this.answered.set(dt.id, tt), this.ready.push({
-            record: Rt(tt, pt, dt),
-            key: tt,
-            id: dt.id
+        this.loading.set(ZJ, cJ), this.loadKey(JJ).then((eJ => {
+          this.KC || this.loading.get(ZJ) !== cJ ? this.release(eJ.id) : (this.loading.delete(ZJ), this.answered.set(eJ.id, JJ), this.ready.push({
+            record: jJ(JJ, SJ, eJ),
+            key: JJ,
+            id: eJ.id
           }))
-        }), (dt => {
-          if (this.iI || this.loading.get(jt) !== bt) return;
-          this.loading.delete(jt), this.onFailure({
-            key: tt,
-            error: dt
+        }), (eJ => {
+          if (this.KC || this.loading.get(ZJ) !== cJ) return;
+          this.loading.delete(ZJ), this.onFailure({
+            key: JJ,
+            error: eJ
           });
-          const qt = dt instanceof Kt.d && "decode" === dt.stage ? It : Tt;
+          const sJ = eJ instanceof nJ.e && "decode" === eJ.stage ? RJ : CJ;
           this.ready.push({
-            record: Rt(tt, qt, null),
-            key: tt,
+            record: jJ(JJ, sJ, null),
+            key: JJ,
             id: null
           })
         }))
       }
-      async loadKey(tt) {
-        switch (tt.kind) {
-          case Jt.Glb:
-            return this.load(await this.glbImage(tt), "none");
-          case Jt.LifeformAtlas:
-            return this.load(it(await this.sources.lifeformAtlasUrl(tt.word), tt), "none", !0);
-          case Jt.ArmourAtlas:
-            return this.load(it(await this.sources.armourAtlasUrl(), tt), "none");
-          case Jt.Cape:
-            return this.load(it(await this.sources.capeUrl(tt.word), tt), "none");
-          case Jt.AttachmentImage:
-            return this.load(it(await this.sources.attachmentImageUrl(tt.word), tt), "none");
-          case Jt.GroupAtlas:
-            return this.load(it(await this.sources.groupAtlasUrl(tt.word), tt), "none");
-          case Jt.BlockImage:
-            return this.load(it(await this.sources.blockImageUrl(tt.word), tt), "none");
-          case Jt.Particle: {
-            const jt = await (tt.index === Vt.Item ? this.sources.particleItemUrl(tt.word) : this.sources.particleTextureUrl(tt.word));
-            return this.load(it(jt, tt), "flipY")
+      async loadKey(JJ) {
+        switch (JJ.kind) {
+          case iJ.Glb:
+            return this.load(await this.glbImage(JJ), "none");
+          case iJ.LifeformAtlas:
+            return this.load(qJ(await this.sources.lifeformAtlasUrl(JJ.word), JJ), "none", !0);
+          case iJ.ArmourAtlas:
+            return this.load(qJ(await this.sources.armourAtlasUrl(), JJ), "none");
+          case iJ.Cape:
+            return this.load(qJ(await this.sources.capeUrl(JJ.word), JJ), "none");
+          case iJ.AttachmentImage:
+            return this.load(qJ(await this.sources.attachmentImageUrl(JJ.word), JJ), "none");
+          case iJ.GroupAtlas:
+            return this.load(qJ(await this.sources.groupAtlasUrl(JJ.word), JJ), "none");
+          case iJ.BlockImage:
+            return this.load(qJ(await this.sources.blockImageUrl(JJ.word), JJ), "none");
+          case iJ.Particle: {
+            const ZJ = await (JJ.index === hJ.Item ? this.sources.particleItemUrl(JJ.word) : this.sources.particleTextureUrl(JJ.word));
+            return this.load(qJ(ZJ, JJ), "flipY")
           }
-          case Jt.GreyscaleArmour:
-            return this.greyscaleArmour.load(tt.index, tt.word);
+          case iJ.GreyscaleArmour:
+            return this.greyscaleArmour.load(JJ.index, JJ.word);
           default:
-            throw new Kt.d("fetch", `image kind ${tt.kind}`, {
+            throw new nJ.e("fetch", `image kind ${JJ.kind}`, {
               cause: null
             })
         }
       }
-      async glbImage(tt) {
-        var jt;
-        let bt = this.glbImages.get(tt.word);
-        if (void 0 === bt) {
-          const jt = this.glbTakenCount.get(tt.word),
-            dt = it(await this.sources.glbUrl(tt.word), tt);
+      async glbImage(JJ) {
+        var ZJ;
+        let cJ = this.glbImages.get(JJ.word);
+        if (void 0 === cJ) {
+          const ZJ = this.glbTakenCount.get(JJ.word),
+            eJ = qJ(await this.sources.glbUrl(JJ.word), JJ);
           try {
-            bt = Yt(await this.fetchFile(dt))
-          } catch (qt) {
-            throw new Kt.d("fetch", dt, {
-              cause: qt
+            cJ = AJ(await this.fetchFile(eJ))
+          } catch (sJ) {
+            throw new nJ.e("fetch", eJ, {
+              cause: sJ
             })
           }
-          this.glbTakenCount.get(tt.word) === jt && this.glbImages.set(tt.word, bt)
+          this.glbTakenCount.get(JJ.word) === ZJ && this.glbImages.set(JJ.word, cJ)
         }
-        const dt = null === (jt = bt) || void 0 === jt ? void 0 : jt[tt.index];
-        if (!dt) throw new Kt.d("decode", `image ${tt.index} of file ${2147483647&tt.word}`, {
+        const eJ = null === (ZJ = cJ) || void 0 === ZJ ? void 0 : ZJ[JJ.index];
+        if (!eJ) throw new nJ.e("decode", `image ${JJ.index} of file ${2147483647&JJ.word}`, {
           cause: null
         });
-        return dt
+        return eJ
       }
     }
 
-    function rt(tt) {
+    function pJ(JJ) {
       let {
-        kind: jt,
-        index: bt,
-        word: dt
-      } = tt;
-      return `${jt}:${bt}:${dt}`
+        kind: ZJ,
+        index: cJ,
+        word: eJ
+      } = JJ;
+      return `${ZJ}:${cJ}:${eJ}`
     }
 
-    function it(tt, jt) {
-      if (null === tt) throw new Kt.d("fetch", `no URL for image ${rt(jt)}`, {
+    function qJ(JJ, ZJ) {
+      if (null === JJ) throw new nJ.e("fetch", `no URL for image ${pJ(ZJ)}`, {
         cause: null
       });
-      return tt
+      return JJ
     }
 
-    function Rt(tt, jt, bt) {
-      var dt, qt, Kt;
-      const Wt = new Uint8Array(16),
-        Dt = new DataView(Wt.buffer);
-      return Dt.setUint8(0, tt.kind), Dt.setUint8(1, tt.index), Dt.setUint8(2, jt), Dt.setUint32(4, tt.word, !0), Dt.setUint32(8, null !== (dt = null === bt || void 0 === bt ? void 0 : bt.id) && void 0 !== dt ? dt : 0, !0), Dt.setUint16(12, Math.min(null !== (qt = null === bt || void 0 === bt ? void 0 : bt.width) && void 0 !== qt ? qt : 0, 65535), !0), Dt.setUint16(14, Math.min(null !== (Kt = null === bt || void 0 === bt ? void 0 : bt.height) && void 0 !== Kt ? Kt : 0, 65535), !0), Wt
+    function jJ(JJ, ZJ, cJ) {
+      var eJ, sJ, nJ;
+      const WJ = new Uint8Array(16),
+        PJ = new DataView(WJ.buffer);
+      return PJ.setUint8(0, JJ.kind), PJ.setUint8(1, JJ.index), PJ.setUint8(2, ZJ), PJ.setUint32(4, JJ.word, !0), PJ.setUint32(8, null !== (eJ = null === cJ || void 0 === cJ ? void 0 : cJ.id) && void 0 !== eJ ? eJ : 0, !0), PJ.setUint16(12, Math.min(null !== (sJ = null === cJ || void 0 === cJ ? void 0 : cJ.width) && void 0 !== sJ ? sJ : 0, 65535), !0), PJ.setUint16(14, Math.min(null !== (nJ = null === cJ || void 0 === cJ ? void 0 : cJ.height) && void 0 !== nJ ? nJ : 0, 65535), !0), WJ
     }
-    const zt = 1179937895,
-      lt = 1313821514,
-      Bt = 5130562;
+    const IJ = 1179937895,
+      wJ = 1313821514,
+      LJ = 5130562;
 
-    function Yt(tt) {
-      var jt;
-      const bt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
-      if (tt.byteLength < 20 || bt.getUint32(0, !0) !== zt || bt.getUint32(16, !0) !== lt) return [];
-      let dt, qt = 20 + bt.getUint32(12, !0);
+    function AJ(JJ) {
+      var ZJ;
+      const cJ = new DataView(JJ.buffer, JJ.byteOffset, JJ.byteLength);
+      if (JJ.byteLength < 20 || cJ.getUint32(0, !0) !== IJ || cJ.getUint32(16, !0) !== wJ) return [];
+      let eJ, sJ = 20 + cJ.getUint32(12, !0);
       try {
-        dt = JSON.parse((new TextDecoder).decode(tt.subarray(20, qt)))
+        eJ = JSON.parse((new TextDecoder).decode(JJ.subarray(20, sJ)))
       } catch {
         return []
       }
-      for (; qt + 8 <= tt.byteLength && bt.getUint32(qt + 4, !0) !== Bt;) qt += 8 + bt.getUint32(qt, !0);
-      const Kt = null !== (jt = dt.images) && void 0 !== jt ? jt : [];
-      if (0 === Kt.length || qt + 8 > tt.byteLength) return Kt.map((() => null));
-      const Wt = tt.subarray(qt + 8, Math.min(tt.byteLength, qt + 8 + bt.getUint32(qt, !0)));
-      return Kt.map((tt => {
-        var jt, bt, qt;
-        const Kt = void 0 === tt.bufferView || null === (jt = dt.bufferViews) || void 0 === jt ? void 0 : jt[tt.bufferView];
-        if (!Kt || 0 !== (null !== (bt = Kt.buffer) && void 0 !== bt ? bt : 0) || void 0 === Kt.byteLength) return null;
-        const Dt = null !== (qt = Kt.byteOffset) && void 0 !== qt ? qt : 0,
-          Qt = Dt + Kt.byteLength;
-        return Qt <= Wt.byteLength ? Wt.slice(Dt, Qt) : null
+      for (; sJ + 8 <= JJ.byteLength && cJ.getUint32(sJ + 4, !0) !== LJ;) sJ += 8 + cJ.getUint32(sJ, !0);
+      const nJ = null !== (ZJ = eJ.images) && void 0 !== ZJ ? ZJ : [];
+      if (0 === nJ.length || sJ + 8 > JJ.byteLength) return nJ.map((() => null));
+      const WJ = JJ.subarray(sJ + 8, Math.min(JJ.byteLength, sJ + 8 + cJ.getUint32(sJ, !0)));
+      return nJ.map((JJ => {
+        var ZJ, cJ, sJ;
+        const nJ = void 0 === JJ.bufferView || null === (ZJ = eJ.bufferViews) || void 0 === ZJ ? void 0 : ZJ[JJ.bufferView];
+        if (!nJ || 0 !== (null !== (cJ = nJ.buffer) && void 0 !== cJ ? cJ : 0) || void 0 === nJ.byteLength) return null;
+        const PJ = null !== (sJ = nJ.byteOffset) && void 0 !== sJ ? sJ : 0,
+          xJ = PJ + nJ.byteLength;
+        return xJ <= WJ.byteLength ? WJ.slice(PJ, xJ) : null
       }))
     }
   },
-  42796: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Jt,
-      e: () => Kt,
-      h: () => Vt,
-      l: () => Wt
+  42939: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => iJ,
+      d: () => nJ,
+      e: () => hJ,
+      h: () => WJ
     });
-    var dt = bt(42783),
-      qt = bt(42666);
-    const Kt = new class {
+    var eJ = cJ(42917),
+      sJ = cJ(42801);
+    const nJ = new class {
       constructor() {
         this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
       }
       get current() {
         return void 0 === this.session ? this.page : this.session
       }
-      setPageFiles(tt) {
+      setPageFiles(JJ) {
         this.change((() => {
-          this.page = tt
+          this.page = JJ
         }))
       }
-      setSessionFiles(tt) {
-        const jt = void 0 !== this.session && void 0 === tt;
+      setSessionFiles(JJ) {
+        const ZJ = void 0 !== this.session && void 0 === JJ;
         if (this.change((() => {
-            this.session = tt
-          })), jt)
-          for (const bt of [...this.pageListeners]) bt()
+            this.session = JJ
+          })), ZJ)
+          for (const cJ of [...this.pageListeners]) cJ()
       }
       showsPage() {
         return void 0 === this.session
       }
-      onPageShown(tt) {
-        return this.pageListeners.add(tt), () => {
-          this.pageListeners.delete(tt)
+      onPageShown(JJ) {
+        return this.pageListeners.add(JJ), () => {
+          this.pageListeners.delete(JJ)
         }
       }
-      setFollower(tt) {
-        this.follower = tt, this.startFollower()
+      setFollower(JJ) {
+        this.follower = JJ, this.startFollower()
       }
       wanted() {
         this.isWanted = !0;
-        for (const tt of [...this.wantedListeners]) tt();
+        for (const JJ of [...this.wantedListeners]) JJ();
         this.startFollower()
       }
-      onWanted(tt) {
-        return this.wantedListeners.add(tt), () => {
-          this.wantedListeners.delete(tt)
+      onWanted(JJ) {
+        return this.wantedListeners.add(JJ), () => {
+          this.wantedListeners.delete(JJ)
         }
       }
-      onChange(tt) {
-        return this.listeners.add(tt), () => {
-          this.listeners.delete(tt)
+      onChange(JJ) {
+        return this.listeners.add(JJ), () => {
+          this.listeners.delete(JJ)
         }
       }
       startFollower() {
-        const tt = this.follower;
-        this.isWanted && null !== tt && (this.follower = null, tt((() => {
-          this.follower = tt
+        const JJ = this.follower;
+        this.isWanted && null !== JJ && (this.follower = null, JJ((() => {
+          this.follower = JJ
         })))
       }
-      change(tt) {
-        const jt = this.current;
-        if (tt(), this.current !== jt)
-          for (const bt of this.listeners) bt()
+      change(JJ) {
+        const ZJ = this.current;
+        if (JJ(), this.current !== ZJ)
+          for (const cJ of this.listeners) cJ()
       }
     };
 
-    function Wt(tt, jt) {
+    function WJ(JJ, ZJ) {
       return {
-        ...tt,
+        ...JJ,
         armourAtlasUrl: () => {
-          var bt, dt;
-          return null !== (bt = null === (dt = jt()) || void 0 === dt ? void 0 : dt.armourAtlasUrl()) && void 0 !== bt ? bt : tt.armourAtlasUrl()
+          var cJ, eJ;
+          return null !== (cJ = null === (eJ = ZJ()) || void 0 === eJ ? void 0 : eJ.armourAtlasUrl()) && void 0 !== cJ ? cJ : JJ.armourAtlasUrl()
         },
-        lifeformAtlasUrl: bt => Qt(jt(), (tt => tt.LIFEFORM_ATLAS_PATHS[bt]), (() => tt.lifeformAtlasUrl(bt))),
-        groupAtlasUrl: bt => Qt(jt(), (tt => tt.GROUP_ATLAS_PATHS[bt]), (() => tt.groupAtlasUrl(bt))),
-        particleItemUrl: dt => Ct(jt(), (async () => {
-          const tt = await bt.e(45).then((() => bt(55093))).catch((() => null));
-          return (null === tt || void 0 === tt ? void 0 : tt.particleItemSprite(dt)) || null
-        }), (() => tt.particleItemUrl(dt))),
-        blockImageUrl: bt => Ct(jt(), (async () => {
-          var tt, jt;
-          return null !== (tt = null === (jt = await Dt()) || void 0 === jt ? void 0 : jt.blockImageName(bt)) && void 0 !== tt ? tt : null
-        }), (() => tt.blockImageUrl(bt)))
+        lifeformAtlasUrl: cJ => xJ(ZJ(), (JJ => JJ.LIFEFORM_ATLAS_PATHS[cJ]), (() => JJ.lifeformAtlasUrl(cJ))),
+        groupAtlasUrl: cJ => xJ(ZJ(), (JJ => JJ.GROUP_ATLAS_PATHS[cJ]), (() => JJ.groupAtlasUrl(cJ))),
+        particleItemUrl: eJ => FJ(ZJ(), (async () => {
+          const JJ = await cJ.e(45).then((() => cJ(55326))).catch((() => null));
+          return (null === JJ || void 0 === JJ ? void 0 : JJ.particleItemSprite(eJ)) || null
+        }), (() => JJ.particleItemUrl(eJ))),
+        blockImageUrl: cJ => FJ(ZJ(), (async () => {
+          var JJ, ZJ;
+          return null !== (JJ = null === (ZJ = await PJ()) || void 0 === ZJ ? void 0 : ZJ.blockImageName(cJ)) && void 0 !== JJ ? JJ : null
+        }), (() => JJ.blockImageUrl(cJ)))
       }
     }
 
-    function Dt() {
-      return (0, qt.k)().catch((() => null))
+    function PJ() {
+      return (0, sJ.l)().catch((() => null))
     }
 
-    function Qt(tt, jt, bt) {
-      return Ct(tt, (async () => {
-        var tt;
-        const bt = await Dt(),
-          dt = null === bt ? null : jt(bt),
-          qt = null !== (tt = null === dt || void 0 === dt ? void 0 : dt.slice(dt.lastIndexOf("/") + 1)) && void 0 !== tt ? tt : null;
-        return "Player_Atlas" === qt ? null : qt
-      }), bt)
+    function xJ(JJ, ZJ, cJ) {
+      return FJ(JJ, (async () => {
+        var JJ;
+        const cJ = await PJ(),
+          eJ = null === cJ ? null : ZJ(cJ),
+          sJ = null !== (JJ = null === eJ || void 0 === eJ ? void 0 : eJ.slice(eJ.lastIndexOf("/") + 1)) && void 0 !== JJ ? JJ : null;
+        return "Player_Atlas" === sJ ? null : sJ
+      }), cJ)
     }
-    async function Ct(tt, jt, bt) {
-      if (null !== tt) {
-        const bt = await jt(),
-          dt = null === bt ? null : tt.textureUrl(bt);
-        if (null !== dt) return dt
+    async function FJ(JJ, ZJ, cJ) {
+      if (null !== JJ) {
+        const cJ = await ZJ(),
+          eJ = null === cJ ? null : JJ.textureUrl(cJ);
+        if (null !== eJ) return eJ
       }
-      return bt()
+      return cJ()
     }
-    const Jt = 0;
+    const iJ = 0;
 
-    function Vt(tt) {
-      const jt = [dt.f.ArmourAtlas, dt.f.LifeformAtlas, dt.f.GroupAtlas, dt.f.BlockImage, dt.f.Particle];
-      tt.reload(jt, (tt => {
-        switch (tt.kind) {
-          case dt.f.Particle:
-            return tt.index === dt.h.Item;
-          case dt.f.LifeformAtlas:
-            return tt.word !== Jt;
+    function hJ(JJ) {
+      const ZJ = [eJ.h.ArmourAtlas, eJ.h.LifeformAtlas, eJ.h.GroupAtlas, eJ.h.BlockImage, eJ.h.Particle];
+      JJ.reload(ZJ, (JJ => {
+        switch (JJ.kind) {
+          case eJ.h.Particle:
+            return JJ.index === eJ.l.Item;
+          case eJ.h.LifeformAtlas:
+            return JJ.word !== iJ;
           default:
             return !0
         }
       }))
     }
   },
-  42721: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => dt,
-      d: () => Dt,
-      h: () => qt,
-      j: () => Kt
+  42858: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => eJ,
+      h: () => PJ,
+      k: () => sJ,
+      l: () => nJ
     });
-    const dt = 1e3;
+    const eJ = 1e3;
 
-    function qt() {
-      Qt((() => {
+    function sJ() {
+      xJ((() => {
         window.location.reload()
       }))
     }
 
-    function Kt() {
+    function nJ() {
       return new Promise((() => {}))
     }
 
-    function Wt(tt) {
-      Qt((() => {
-        window.location.replace(tt(window.location.href))
+    function WJ(JJ) {
+      xJ((() => {
+        window.location.replace(JJ(window.location.href))
       }))
     }
 
-    function Dt(tt) {
-      Promise.resolve().then((() => bt(87))).then((jt => {
+    function PJ(JJ) {
+      Promise.resolve().then((() => cJ(90))).then((ZJ => {
         let {
-          currentUrl: bt
-        } = jt;
-        Wt((() => bt.mergeSearchParamsInto(tt)))
+          currentUrl: cJ
+        } = ZJ;
+        WJ((() => cJ.mergeSearchParamsInto(JJ)))
       }), (() => {
-        Wt((() => tt))
+        WJ((() => JJ))
       }))
     }
 
-    function Qt(tt) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => bt(1880))).then((jt => {
+    function xJ(JJ) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => cJ(1880))).then((ZJ => {
         let {
-          prepareForUnloadWithoutConfirmation: bt
-        } = jt;
+          prepareForUnloadWithoutConfirmation: cJ
+        } = ZJ;
         try {
-          bt()
-        } catch (dt) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", dt), window.onbeforeunload = null
+          cJ()
+        } catch (eJ) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", eJ), window.onbeforeunload = null
         }
-        tt()
+        JJ()
       }), (() => {
-        window.onbeforeunload = null, tt()
-      })) : tt()
+        window.onbeforeunload = null, JJ()
+      })) : JJ()
     }
   },
-  37597: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => ot,
-      c: () => Jt,
-      f: () => It,
-      h: () => Vt,
-      j: () => rt,
-      l: () => Tt,
-      n: () => nt,
-      r: () => pt
+  37642: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => gJ,
+      d: () => iJ,
+      h: () => RJ,
+      j: () => hJ,
+      m: () => pJ,
+      q: () => CJ,
+      u: () => tJ,
+      w: () => SJ
     });
-    const dt = 30,
-      qt = 4;
-    let Kt = 0,
-      Wt = !1,
-      Dt = !1,
-      Qt = Number.NEGATIVE_INFINITY,
-      Ct = [];
+    const eJ = 30,
+      sJ = 4;
+    let nJ = 0,
+      WJ = !1,
+      PJ = !1,
+      xJ = Number.NEGATIVE_INFINITY,
+      FJ = [];
 
-    function Jt() {
-      0 === Kt && (Wt = !1, Dt = !1), Kt++;
-      let tt = !1;
+    function iJ() {
+      0 === nJ && (WJ = !1, PJ = !1), nJ++;
+      let JJ = !1;
       return () => {
-        tt || (tt = !0, Kt--)
+        JJ || (JJ = !0, nJ--)
       }
     }
 
-    function Vt(tt) {
-      tt && (Dt = !0)
+    function hJ(JJ) {
+      JJ && (PJ = !0)
     }
 
-    function pt() {
-      return Dt
+    function SJ() {
+      return PJ
     }
 
-    function It(tt) {
-      Wt = tt
+    function RJ(JJ) {
+      WJ = JJ
     }
 
-    function Tt() {
-      return Kt > 0
+    function CJ() {
+      return nJ > 0
     }
 
-    function nt(tt) {
-      return !(Kt > 0 && (Wt || tt - Qt < 1e3 / dt - qt)) && (Qt = tt, !0)
+    function tJ(JJ) {
+      return !(nJ > 0 && (WJ || JJ - xJ < 1e3 / eJ - sJ)) && (xJ = JJ, !0)
     }
 
-    function ot(tt) {
-      return Ct.push(tt), () => {
-        Ct = Ct.filter((jt => jt !== tt))
+    function gJ(JJ) {
+      return FJ.push(JJ), () => {
+        FJ = FJ.filter((ZJ => ZJ !== JJ))
       }
     }
 
-    function rt() {
-      if (0 === Ct.length) return;
-      const tt = Ct;
-      Ct = [];
-      for (const bt of tt) try {
-        bt()
-      } catch (jt) {
-        console.warn("[bloxd-previews] an after-draw callback threw", jt)
+    function pJ() {
+      if (0 === FJ.length) return;
+      const JJ = FJ;
+      FJ = [];
+      for (const cJ of JJ) try {
+        cJ()
+      } catch (ZJ) {
+        console.warn("[bloxd-previews] an after-draw callback threw", ZJ)
       }
     }
   },
-  42728: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Bt,
-      e: () => pt,
-      i: () => Rt,
-      j: () => lt,
-      l: () => zt,
-      n: () => Yt
+  42870: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => LJ,
+      f: () => SJ,
+      i: () => jJ,
+      m: () => wJ,
+      n: () => IJ,
+      p: () => AJ
     });
-    var dt = bt(167),
-      qt = bt(16),
-      Kt = bt(19),
-      Wt = bt(4012),
-      Dt = bt(1340),
-      Qt = bt(35386),
-      Ct = bt(287),
-      Jt = bt(75),
-      Vt = bt(160);
+    var eJ = cJ(160),
+      sJ = cJ(16),
+      nJ = cJ(18),
+      WJ = cJ(4084),
+      PJ = cJ(1332),
+      xJ = cJ(35402),
+      FJ = cJ(308),
+      iJ = cJ(80),
+      hJ = cJ(155);
 
-    function pt() {
-      var tt;
-      const jt = (0, Wt.E)(),
-        bt = function(tt, jt) {
+    function SJ() {
+      var JJ;
+      const ZJ = (0, WJ.Q)(),
+        cJ = function(JJ, ZJ) {
           return {
-            sampleCount: tt.antiAliasing ? 4 : 1,
-            n: (0, Wt.u)(tt.pixelScale, jt),
-            pixelated: (0, Wt.s)(tt.pixelSmoothing)
+            sampleCount: JJ.antiAliasing ? 4 : 1,
+            n: (0, WJ.E)(JJ.pixelScale, ZJ),
+            pixelated: (0, WJ.B)(JJ.pixelSmoothing)
           }
-        }(qt.e.get("clientEscMenuOptions"), jt);
-      return bt.sampleCount > 1 && (0, Qt.c)() && (bt.sampleCount = 1), bt.n = null !== (tt = (0, Qt.l)()) && void 0 !== tt ? tt : bt.n, dt.h.includes((0, Jt.getSoftwareRenderer)()) && (bt.sampleCount = 1, bt.n = Math.max(bt.n, (0, Wt.u)(Vt.q.pixelScale, jt))), bt
+        }(sJ.d.get("clientEscMenuOptions"), ZJ);
+      return cJ.sampleCount > 1 && (0, xJ.d)() && (cJ.sampleCount = 1), cJ.n = null !== (JJ = (0, xJ.n)()) && void 0 !== JJ ? JJ : cJ.n, eJ.i.includes((0, iJ.getSoftwareRenderer)()) && (cJ.sampleCount = 1, cJ.n = Math.max(cJ.n, (0, WJ.E)(hJ.s.pixelScale, ZJ))), cJ
     }
-    let It = null,
-      Tt = null;
-    const nt = new Set;
-    let ot = null;
+    let RJ = null,
+      CJ = null;
+    const tJ = new Set;
+    let gJ = null;
 
-    function rt() {
-      for (const tt of nt) tt()
+    function pJ() {
+      for (const JJ of tJ) JJ()
     }
 
-    function it() {
-      if (null === It) {
-        const tt = document.createElement("div");
-        tt.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", tt.setAttribute("aria-hidden", "true"), document.body.append(tt), Tt = tt, It = new Wt.b(tt, rt)
+    function qJ() {
+      if (null === RJ) {
+        const JJ = document.createElement("div");
+        JJ.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", JJ.setAttribute("aria-hidden", "true"), document.body.append(JJ), CJ = JJ, RJ = new WJ.e(JJ, pJ)
       }
-      return It
+      return RJ
     }
 
-    function Rt(tt) {
-      const jt = (0, Wt.k)(),
-        [bt, dt] = it().size(jt);
-      return (0, Wt.e)(bt, dt, jt, tt.n)
+    function jJ(JJ) {
+      const ZJ = (0, WJ.m)(),
+        [cJ, eJ] = qJ().size(ZJ);
+      return (0, WJ.h)(cJ, eJ, ZJ, JJ.n)
     }
 
-    function zt(tt) {
-      var jt, bt, dt, qt;
-      const Kt = (0, Wt.k)(),
-        [Qt, Ct] = it().size(Kt);
-      if (Qt <= 0 || Ct <= 0) return null;
-      const Jt = (0, Wt.e)(Qt, Ct, Kt, pt().n);
-      return (0, Wt.c)(tt, Jt), tt.style.left = `${null!==(jt=null===(bt=ot)||void 0===bt?void 0:bt.rect.left)&&void 0!==jt?jt:0}px`, tt.style.top = `${null!==(dt=null===(qt=ot)||void 0===qt?void 0:qt.rect.top)&&void 0!==dt?dt:0}px`, (0, Dt.U)(tt.style, ot), Jt
+    function IJ(JJ) {
+      var ZJ, cJ, eJ, sJ;
+      const nJ = (0, WJ.m)(),
+        [xJ, FJ] = qJ().size(nJ);
+      if (xJ <= 0 || FJ <= 0) return null;
+      const iJ = (0, WJ.h)(xJ, FJ, nJ, SJ().n);
+      return (0, WJ.f)(JJ, iJ), JJ.style.left = `${null!==(ZJ=null===(cJ=gJ)||void 0===cJ?void 0:cJ.rect.left)&&void 0!==ZJ?ZJ:0}px`, JJ.style.top = `${null!==(eJ=null===(sJ=gJ)||void 0===sJ?void 0:sJ.rect.top)&&void 0!==eJ?eJ:0}px`, (0, PJ.U)(JJ.style, gJ), iJ
     }
 
-    function lt(tt) {
-      ot = tt, it(), (0, Dt.M)(Tt.style, tt, ""), rt()
+    function wJ(JJ) {
+      gJ = JJ, qJ(), (0, PJ.O)(CJ.style, JJ, ""), pJ()
     }
 
-    function Bt(tt, jt) {
-      tt.style.imageRendering = (0, Wt.H)(jt.pixelated)
+    function LJ(JJ, ZJ) {
+      JJ.style.imageRendering = (0, WJ.S)(ZJ.pixelated)
     }
 
-    function Yt(tt, jt) {
-      const bt = (0, Kt.o)("appManagerUpdated|clientEscMenuOptions", (() => {
-          Bt(tt, pt()), jt()
+    function AJ(JJ, ZJ) {
+      const cJ = (0, nJ.k)("appManagerUpdated|clientEscMenuOptions", (() => {
+          LJ(JJ, SJ()), ZJ()
         })),
-        dt = (0, Qt.w)(jt),
-        qt = (0, Ct.h)(jt);
-      return it(), nt.add(jt), () => {
-        bt(), dt(), qt(), nt.delete(jt)
+        eJ = (0, xJ.B)(ZJ),
+        sJ = (0, FJ.o)(ZJ);
+      return qJ(), tJ.add(ZJ), () => {
+        cJ(), eJ(), sJ(), tJ.delete(ZJ)
       }
     }
   },
-  42801: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Kt
+  42944: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => nJ
     });
-    var dt = bt(42810),
-      qt = bt(42796);
-    const Kt = new class {
-      constructor(tt) {
-        this.pack = tt, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, tt.onWanted((() => {
+    var eJ = cJ(42948),
+      sJ = cJ(42939);
+    const nJ = new class {
+      constructor(JJ) {
+        this.pack = JJ, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, JJ.onWanted((() => {
           this.release()
         }))
       }
-      setGame(tt) {
-        if (void 0 === tt && null !== this.hold) return void(this.endedWhileHeld = !0);
+      setGame(JJ) {
+        if (void 0 === JJ && null !== this.hold) return void(this.endedWhileHeld = !0);
         this.hold = null, this.endedWhileHeld = !1;
-        const jt = this.inGame();
-        if (this.game = tt, this.update(), this.inGame() !== jt)
-          for (const bt of this.gameListeners) bt()
+        const ZJ = this.inGame();
+        if (this.game = JJ, this.update(), this.inGame() !== ZJ)
+          for (const cJ of this.gameListeners) cJ()
       }
       inGame() {
         return void 0 !== this.game
       }
-      onGameChange(tt) {
-        return this.gameListeners.add(tt), () => {
-          this.gameListeners.delete(tt)
+      onGameChange(JJ) {
+        return this.gameListeners.add(JJ), () => {
+          this.gameListeners.delete(JJ)
         }
       }
-      unwantedLeave(tt) {
-        tt && void 0 !== this.game ? this.hold = {
+      unwantedLeave(JJ) {
+        JJ && void 0 !== this.game ? this.hold = {
           game: this.game
         } : this.release()
       }
       rejoinHold() {
         return this.hold
       }
-      releaseHold(tt) {
-        null !== tt && tt === this.hold && this.release()
+      releaseHold(JJ) {
+        null !== JJ && JJ === this.hold && this.release()
       }
       release() {
         if (null === this.hold) return;
-        const tt = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, tt && this.setGame(void 0)
+        const JJ = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, JJ && this.setGame(void 0)
       }
-      setSettled(tt) {
-        this.settle = tt, this.update()
+      setSettled(JJ) {
+        this.settle = JJ, this.update()
       }
       update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, dt.b)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, eJ.d)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
       }
-    }(qt.e)
+    }(sJ.d)
   },
-  42791: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Dt,
-      h: () => nt,
-      j: () => Qt,
-      l: () => zt,
-      p: () => Rt,
-      s: () => lt
+  42932: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => PJ,
+      i: () => tJ,
+      m: () => xJ,
+      q: () => IJ,
+      t: () => jJ,
+      v: () => wJ
     });
-    var dt = bt(2404);
-    const qt = 8388608,
-      Kt = 1e3,
-      Wt = 3e4;
-    class Dt extends Error {
-      constructor(tt, jt, bt) {
-        super(`${"fetch"===tt?"fetching":"decoding"} ${jt} failed`, bt), this.stage = tt, this.source = jt, this.name = "ShellImageError"
+    var eJ = cJ(2414);
+    const sJ = 8388608,
+      nJ = 1e3,
+      WJ = 3e4;
+    class PJ extends Error {
+      constructor(JJ, ZJ, cJ) {
+        super(`${"fetch"===JJ?"fetching":"decoding"} ${ZJ} failed`, cJ), this.stage = JJ, this.source = ZJ, this.name = "ShellImageError"
       }
     }
-    async function Qt(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dt.G,
-        bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return Jt(await Ct(tt, jt), "string" === typeof tt ? tt : null, bt)
+    async function xJ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eJ.G,
+        cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return iJ(await FJ(JJ, ZJ), "string" === typeof JJ ? JJ : null, cJ)
     }
-    async function Ct(tt, jt) {
-      if ("string" !== typeof tt) return tt;
+    async function FJ(JJ, ZJ) {
+      if ("string" !== typeof JJ) return JJ;
       try {
-        return await jt(tt)
-      } catch (bt) {
-        throw new Dt("fetch", tt, {
-          cause: bt
+        return await ZJ(JJ)
+      } catch (cJ) {
+        throw new PJ("fetch", JJ, {
+          cause: cJ
         })
       }
     }
-    async function Jt(tt, jt, bt) {
+    async function iJ(JJ, ZJ, cJ) {
       try {
-        const jt = new Blob([tt.slice()], {
+        const ZJ = new Blob([JJ.slice()], {
           type: "image/png"
         });
-        return await createImageBitmap(jt, {
+        return await createImageBitmap(ZJ, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
-          imageOrientation: bt
+          imageOrientation: cJ
         })
-      } catch (dt) {
-        throw new Dt("decode", null !== jt && void 0 !== jt ? jt : `${tt.byteLength} bytes`, {
-          cause: dt
+      } catch (eJ) {
+        throw new PJ("decode", null !== ZJ && void 0 !== ZJ ? ZJ : `${JJ.byteLength} bytes`, {
+          cause: eJ
         })
       }
     }
-    let Vt = null;
-    const pt = new Map;
-    let It = 1;
-    const Tt = new Map;
+    let hJ = null;
+    const SJ = new Map;
+    let RJ = 1;
+    const CJ = new Map;
 
-    function nt(tt) {
-      var jt;
-      if (Vt = tt, null !== tt) {
-        null === (jt = tt.oKt) || void 0 === jt || jt.call(tt, it);
-        for (const [jt, bt] of pt) ot(tt, jt, bt);
-        pt.clear()
+    function tJ(JJ) {
+      var ZJ;
+      if (hJ = JJ, null !== JJ) {
+        null === (ZJ = JJ.RsJ) || void 0 === ZJ || ZJ.call(JJ, qJ);
+        for (const [ZJ, cJ] of SJ) gJ(JJ, ZJ, cJ);
+        SJ.clear()
       }
     }
 
-    function ot(tt, jt, bt) {
-      Tt.has(jt) && void 0 !== tt.nKt ? tt.nKt(jt, bt) : tt.IKt(jt, bt)
+    function gJ(JJ, ZJ, cJ) {
+      CJ.has(ZJ) && void 0 !== JJ.SsJ ? JJ.SsJ(ZJ, cJ) : JJ.isJ(ZJ, cJ)
     }
 
-    function rt(tt, jt) {
-      Vt ? ot(Vt, tt, jt) : pt.set(tt, jt)
+    function pJ(JJ, ZJ) {
+      hJ ? gJ(hJ, JJ, ZJ) : SJ.set(JJ, ZJ)
     }
 
-    function it(tt) {
-      const jt = Tt.get(tt);
-      void 0 === jt || jt.decoding || (jt.decoding = !0, Jt(jt.bytes, jt.url, jt.orientation).then((bt => {
-        jt.decoding = !1, Tt.get(tt) === jt ? (jt.failures = 0, rt(tt, bt)) : bt.close()
-      }), (bt => {
-        jt.decoding = !1, jt.failures++, 1 === jt.failures && console.warn(`shellImages: decoding image ${tt} again failed; trying again until it decodes`, bt), setTimeout((() => {
-          it(tt)
-        }), Math.min(Kt * 2 ** (jt.failures - 1), Wt))
+    function qJ(JJ) {
+      const ZJ = CJ.get(JJ);
+      void 0 === ZJ || ZJ.decoding || (ZJ.decoding = !0, iJ(ZJ.bytes, ZJ.url, ZJ.orientation).then((cJ => {
+        ZJ.decoding = !1, CJ.get(JJ) === ZJ ? (ZJ.failures = 0, pJ(JJ, cJ)) : cJ.close()
+      }), (cJ => {
+        ZJ.decoding = !1, ZJ.failures++, 1 === ZJ.failures && console.warn(`shellImages: decoding image ${JJ} again failed; trying again until it decodes`, cJ), setTimeout((() => {
+          qJ(JJ)
+        }), Math.min(nJ * 2 ** (ZJ.failures - 1), WJ))
       })))
     }
 
-    function Rt(tt) {
-      const jt = It++;
-      return rt(jt, tt), jt
+    function jJ(JJ) {
+      const ZJ = RJ++;
+      return pJ(ZJ, JJ), ZJ
     }
-    async function zt(tt) {
-      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dt.G,
-        bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none",
-        Kt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const Wt = "string" === typeof tt ? tt : null,
-        Dt = await Ct(tt, jt),
-        Qt = await Jt(Dt, Wt, bt),
+    async function IJ(JJ) {
+      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eJ.G,
+        cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none",
+        nJ = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const WJ = "string" === typeof JJ ? JJ : null,
+        PJ = await FJ(JJ, ZJ),
+        xJ = await iJ(PJ, WJ, cJ),
         {
-          width: Vt,
-          height: pt
-        } = Qt,
-        nt = It++;
-      return Kt && Vt * pt * 4 >= qt && Tt.set(nt, {
-        bytes: Dt.slice(),
-        url: Wt,
-        orientation: bt,
+          width: hJ,
+          height: SJ
+        } = xJ,
+        tJ = RJ++;
+      return nJ && hJ * SJ * 4 >= sJ && CJ.set(tJ, {
+        bytes: PJ.slice(),
+        url: WJ,
+        orientation: cJ,
         decoding: !1,
         failures: 0
-      }), rt(nt, Qt), {
-        id: nt,
-        width: Vt,
-        height: pt
+      }), pJ(tJ, xJ), {
+        id: tJ,
+        width: hJ,
+        height: SJ
       }
     }
 
-    function lt(tt) {
-      var jt;
-      Tt.delete(tt);
-      const bt = pt.get(tt);
-      if (bt) return bt.close(), void pt.delete(tt);
-      null === (jt = Vt) || void 0 === jt || jt.TKt(tt)
+    function wJ(JJ) {
+      var ZJ;
+      CJ.delete(JJ);
+      const cJ = SJ.get(JJ);
+      if (cJ) return cJ.close(), void SJ.delete(JJ);
+      null === (ZJ = hJ) || void 0 === ZJ || ZJ.hsJ(JJ)
     }
   },
-  39493: tt => {
-    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  39469: JJ => {
+    JJ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
   },
-  39477: tt => {
-    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
+  39463: JJ => {
+    JJ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
   },
-  39495: tt => {
-    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  39473: JJ => {
+    JJ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  39469: tt => {
-    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
+  39461: JJ => {
+    JJ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
   },
-  39486: tt => {
-    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  39465: JJ => {
+    JJ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

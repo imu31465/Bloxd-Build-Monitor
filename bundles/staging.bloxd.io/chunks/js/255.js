@@ -1,343 +1,343 @@
 export const id = 255;
 export const ids = [255];
 export const modules = {
-  41211: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => dt,
-      f: () => qt
+  41375: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => eJ,
+      h: () => sJ
     });
-    const dt = "The world isn't loaded, so no blocks can be seen.",
-      qt = "The world isn't loaded, so nothing in it can be seen."
+    const eJ = "The world isn't loaded, so no blocks can be seen.",
+      sJ = "The world isn't loaded, so nothing in it can be seen."
   },
-  40580: (tt, jt, bt) => {
-    function dt(tt) {
-      return !(!tt.lobbyLeaderboardInfo && !tt.lobbyManage)
+  40690: (JJ, ZJ, cJ) => {
+    function eJ(JJ) {
+      return !(!JJ.lobbyLeaderboardInfo && !JJ.lobbyManage)
     }
-    bt.d(jt, {
-      b: () => dt
+    cJ.d(ZJ, {
+      c: () => eJ
     })
   },
-  38250: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => qt,
-      g: () => dt
+  38285: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => sJ,
+      g: () => eJ
     });
-    const dt = 3,
-      qt = {
+    const eJ = 3,
+      sJ = {
         recording: !1,
         clipping: !1,
         hasClipBuffer: !1,
         seconds: 0
       }
   },
-  38259: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Kt,
-      f: () => qt
+  38290: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => nJ,
+      h: () => sJ
     });
-    let dt = () => null;
+    let eJ = () => null;
 
-    function qt(tt) {
-      dt = tt
+    function sJ(JJ) {
+      eJ = JJ
     }
 
-    function Kt(tt, jt) {
-      return dt(tt, jt)
+    function nJ(JJ, ZJ) {
+      return eJ(JJ, ZJ)
     }
   },
-  42448: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => nt,
-      e: () => Rt,
-      f: () => it,
-      i: () => ot
+  42585: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => tJ,
+      e: () => jJ,
+      f: () => qJ,
+      i: () => gJ
     });
-    var dt = bt(19),
-      qt = bt(42454),
-      Kt = bt(42435),
-      Wt = bt(42456),
-      Dt = bt(42442),
-      Qt = bt(42463),
-      Ct = bt(42483);
+    var eJ = cJ(18),
+      sJ = cJ(42593),
+      nJ = cJ(42576),
+      WJ = cJ(42596),
+      PJ = cJ(42579),
+      xJ = cJ(42598),
+      FJ = cJ(42617);
 
-    function Jt(tt) {
-      var jt, bt;
-      const dt = (0, Kt.k)();
-      return dt ? null === (jt = (0, qt.e)(dt.api, tt[0], tt[1], tt[2])) || void 0 === jt || null === (bt = jt.persisted) || void 0 === bt ? void 0 : bt.shared : void 0
+    function iJ(JJ) {
+      var ZJ, cJ;
+      const eJ = (0, nJ.f)();
+      return eJ ? null === (ZJ = (0, sJ.b)(eJ.api, JJ[0], JJ[1], JJ[2])) || void 0 === ZJ || null === (cJ = ZJ.persisted) || void 0 === cJ ? void 0 : cJ.shared : void 0
     }
 
-    function Vt(tt) {
-      return `${tt[0]},${tt[1]},${tt[2]}`
+    function hJ(JJ) {
+      return `${JJ[0]},${JJ[1]},${JJ[2]}`
     }
-    const pt = new Map;
-    let It = null,
-      Tt = 0;
+    const SJ = new Map;
+    let RJ = null,
+      CJ = 0;
 
-    function nt() {
-      return Tt
+    function tJ() {
+      return CJ
     }
 
-    function ot(tt) {
-      const jt = null !== It && It.key === Vt(tt.pos) ? It.type : null;
-      if (null === jt) return tt;
-      let bt = null;
-      if ("Iron" === jt) {
+    function gJ(JJ) {
+      const ZJ = null !== RJ && RJ.key === hJ(JJ.pos) ? RJ.type : null;
+      if (null === ZJ) return JJ;
+      let cJ = null;
+      if ("Iron" === ZJ) {
         const {
-          cachedPasskey: jt,
-          ...dt
-        } = rt(tt.pos);
-        bt = {
-          AD: null !== jt && void 0 !== jt ? jt : [0, 0, 0, 0],
-          ...dt
+          cachedPasskey: ZJ,
+          ...eJ
+        } = pJ(JJ.pos);
+        cJ = {
+          Cx: null !== ZJ && void 0 !== ZJ ? ZJ : [0, 0, 0, 0],
+          ...eJ
         }
       }
       return {
-        ...tt,
-        type: jt,
-        ironChest: bt
+        ...JJ,
+        type: ZJ,
+        ironChest: cJ
       }
     }
 
-    function rt(tt) {
-      const jt = Jt(tt),
-        bt = null === jt || void 0 === jt ? void 0 : jt.ownerDbId,
-        dt = function(tt) {
-          var jt;
-          let bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Jt(tt);
-          const dt = Vt(tt),
-            qt = pt.get(dt);
-          return qt ? qt.lastOpened < (null !== (jt = null === bt || void 0 === bt ? void 0 : bt.passkeyLastUpdated) && void 0 !== jt ? jt : 0) ? (pt.delete(dt), null) : [...qt.AD] : null
-        }(tt, jt);
-      return void 0 === bt ? {
-        cachedPasskey: dt
+    function pJ(JJ) {
+      const ZJ = iJ(JJ),
+        cJ = null === ZJ || void 0 === ZJ ? void 0 : ZJ.ownerDbId,
+        eJ = function(JJ) {
+          var ZJ;
+          let cJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : iJ(JJ);
+          const eJ = hJ(JJ),
+            sJ = SJ.get(eJ);
+          return sJ ? sJ.lastOpened < (null !== (ZJ = null === cJ || void 0 === cJ ? void 0 : cJ.passkeyLastUpdated) && void 0 !== ZJ ? ZJ : 0) ? (SJ.delete(eJ), null) : [...sJ.Cx] : null
+        }(JJ, ZJ);
+      return void 0 === cJ ? {
+        cachedPasskey: eJ
       } : {
-        ownerDbId: bt,
-        cachedPasskey: dt
+        ownerDbId: cJ,
+        cachedPasskey: eJ
       }
-    }(0, Ct.m)(Wt.d, (tt => {
-      const jt = (0, Qt.f)(Wt.d, tt);
-      if (!(0, Qt.d)(jt) || jt.Fq) return;
-      if (Tt++, !jt.Pq || null === jt.Xq) return void(It = null);
-      const bt = Vt(jt.Xq);
-      It = {
-        key: bt,
-        type: jt.gq
-      }, null !== jt.Eq && pt.set(bt, {
-        AD: [...jt.Eq],
+    }(0, FJ.l)(WJ.e, (JJ => {
+      const ZJ = (0, xJ.g)(WJ.e, JJ);
+      if (!(0, xJ.c)(ZJ) || ZJ.Jn) return;
+      if (CJ++, !ZJ.rs || null === ZJ.Ts) return void(RJ = null);
+      const cJ = hJ(ZJ.Ts);
+      RJ = {
+        key: cJ,
+        type: ZJ.Us
+      }, null !== ZJ.os && SJ.set(cJ, {
+        Cx: [...ZJ.os],
         lastOpened: Date.now()
       })
-    })), (0, Ct.g)((() => {
-      pt.clear(), It = null, Tt++
-    })), (0, Ct.i)((() => {
-      null !== It && (It = null, Tt++, dt.k.kC("chestToggleFromServer", !1, !0))
+    })), (0, FJ.f)((() => {
+      SJ.clear(), RJ = null, CJ++
+    })), (0, FJ.j)((() => {
+      null !== RJ && (RJ = null, CJ++, eJ.j.ph("chestToggleFromServer", !1, !0))
     }));
-    const it = {
+    const qJ = {
         boardEditRequested: {
-          watch: tt => (0, dt.o)("EditBoard", (jt => {
+          watch: JJ => (0, eJ.k)("EditBoard", (ZJ => {
             let {
-              pos: bt
-            } = jt;
-            if (null === bt) return void tt(null);
-            const dt = (0, Kt.k)(),
-              qt = (0, Kt.u)();
-            dt && qt && tt(qt.readBoardToEdit(dt.api, dt.chunks, bt))
+              pos: cJ
+            } = ZJ;
+            if (null === cJ) return void JJ(null);
+            const eJ = (0, nJ.f)(),
+              sJ = (0, nJ.t)();
+            eJ && sJ && JJ(sJ.readBoardToEdit(eJ.api, eJ.chunks, cJ))
           }))
         },
         ironChestOpenRequested: {
-          watch: tt => (0, dt.o)("OpenIronChest", (jt => {
+          watch: JJ => (0, eJ.k)("OpenIronChest", (ZJ => {
             let {
-              pos: bt
-            } = jt;
-            tt(function(tt) {
+              pos: cJ
+            } = ZJ;
+            JJ(function(JJ) {
               return {
-                pos: tt,
-                ...rt(tt)
+                pos: JJ,
+                ...pJ(JJ)
               }
-            }(bt))
+            }(cJ))
           }))
         }
       },
-      Rt = {
-        writeOnBoard(tt) {
-          var jt;
+      jJ = {
+        writeOnBoard(JJ) {
+          var ZJ;
           let {
-            pos: bt,
-            text: dt,
-            qa: qt,
-            textSize: Wt
-          } = tt;
-          null === (jt = (0, Kt.k)()) || void 0 === jt || jt.send(Dt.c.UpdateBoard, (0, Dt.U)({
-            ba: bt,
-            da: dt,
-            qa: qt,
-            Ka: Wt
+            pos: cJ,
+            text: eJ,
+            wx: sJ,
+            textSize: WJ
+          } = JJ;
+          null === (ZJ = (0, nJ.f)()) || void 0 === ZJ || ZJ.send(PJ.b.UpdateBoard, (0, PJ.S)({
+            jx: cJ,
+            Ix: eJ,
+            wx: sJ,
+            Lx: WJ
           }))
         },
-        writeBook(tt) {
-          var jt;
+        writeBook(JJ) {
+          var ZJ;
           let {
-            pages: bt,
-            title: dt,
-            published: qt
-          } = tt;
-          null === (jt = (0, Kt.k)()) || void 0 === jt || jt.send(Dt.c.UpdateBook, (0, Dt.X)({
-            pC: bt,
-            IC: dt,
-            TC: qt
+            pages: cJ,
+            title: eJ,
+            published: sJ
+          } = JJ;
+          null === (ZJ = (0, nJ.f)()) || void 0 === ZJ || ZJ.send(PJ.b.UpdateBook, (0, PJ.U)({
+            di: cJ,
+            Mi: eJ,
+            Yi: sJ
           }))
         },
-        writeNameTag(tt) {
-          var jt;
-          null === (jt = (0, Kt.k)()) || void 0 === jt || jt.send(Dt.c.UpdateNameTag, tt)
+        writeNameTag(JJ) {
+          var ZJ;
+          null === (ZJ = (0, nJ.f)()) || void 0 === ZJ || ZJ.send(PJ.b.UpdateNameTag, JJ)
         },
-        setCustomLobbyBlock(tt) {
+        setCustomLobbyBlock(JJ) {
           let {
-            pos: jt,
-            blockName: bt
-          } = tt;
-          const dt = (0, Kt.u)(),
-            qt = (0, Kt.k)();
-          dt && qt && qt.send(Dt.c.SetCustomLobbyBlock, (0, Dt.J)({
-            WD: dt.blockIdOf(bt),
-            KD: jt
+            pos: ZJ,
+            blockName: cJ
+          } = JJ;
+          const eJ = (0, nJ.t)(),
+            sJ = (0, nJ.f)();
+          eJ && sJ && sJ.send(PJ.b.SetCustomLobbyBlock, (0, PJ.J)({
+            IP: eJ.blockIdOf(cJ),
+            jP: ZJ
           }))
         }
       }
   },
-  42496: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Qt,
-      c: () => Wt,
-      d: () => Dt
+  42629: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => xJ,
+      h: () => WJ,
+      i: () => PJ
     });
-    var dt = bt(42419),
-      qt = bt(5581),
-      Kt = bt(42435);
+    var eJ = cJ(42561),
+      sJ = cJ(5671),
+      nJ = cJ(42576);
 
-    function Wt() {
-      var tt;
-      const jt = null === (tt = (0, Kt.k)()) || void 0 === tt ? void 0 : tt.api.localId;
-      return void 0 === jt || jt === dt.jd ? null : String(jt)
+    function WJ() {
+      var JJ;
+      const ZJ = null === (JJ = (0, nJ.f)()) || void 0 === JJ ? void 0 : JJ.api.localId;
+      return void 0 === ZJ || ZJ === eJ.wd ? null : String(ZJ)
     }
 
-    function Dt(tt) {
-      const jt = (0, Kt.k)();
-      if (null !== jt) return tt(jt);
-      let bt = null;
-      const dt = (0, qt.o)((() => {
-        const jt = (0, Kt.k)();
-        null !== jt && null === bt && (dt(), bt = tt(jt))
+    function PJ(JJ) {
+      const ZJ = (0, nJ.f)();
+      if (null !== ZJ) return JJ(ZJ);
+      let cJ = null;
+      const eJ = (0, sJ.u)((() => {
+        const ZJ = (0, nJ.f)();
+        null !== ZJ && null === cJ && (eJ(), cJ = JJ(ZJ))
       }));
       return () => {
-        var tt;
-        dt(), null === (tt = bt) || void 0 === tt || tt()
+        var JJ;
+        eJ(), null === (JJ = cJ) || void 0 === JJ || JJ()
       }
     }
 
-    function Qt(tt, jt, bt) {
+    function xJ(JJ, ZJ, cJ) {
       return {
         current: () => {
-          const bt = (0, Kt.k)();
-          return null === bt ? jt : tt(bt)()
+          const cJ = (0, nJ.f)();
+          return null === cJ ? ZJ : JJ(cJ)()
         },
-        watch: jt => Dt((dt => {
-          const qt = tt(dt);
-          let Kt = qt();
-          return jt(Kt), bt((() => {
-            const tt = qt();
-            tt !== Kt && (Kt = tt, jt(tt))
+        watch: ZJ => PJ((eJ => {
+          const sJ = JJ(eJ);
+          let nJ = sJ();
+          return ZJ(nJ), cJ((() => {
+            const JJ = sJ();
+            JJ !== nJ && (nJ = JJ, ZJ(JJ))
           }))
         }))
       }
     }
   },
-  42489: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Ct
+  42626: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => FJ
     });
-    var dt = bt(42435),
-      qt = bt(42496),
-      Kt = bt(42503);
+    var eJ = cJ(42576),
+      sJ = cJ(42629),
+      nJ = cJ(42634);
 
-    function Wt() {
-      var tt, jt;
-      return null !== (tt = null === (jt = (0, dt.k)()) || void 0 === jt ? void 0 : jt.itemBridgeSources) && void 0 !== tt ? tt : Kt.b
+    function WJ() {
+      var JJ, ZJ;
+      return null !== (JJ = null === (ZJ = (0, eJ.f)()) || void 0 === ZJ ? void 0 : ZJ.itemBridgeSources) && void 0 !== JJ ? JJ : nJ.c
     }
 
-    function Dt(tt) {
+    function PJ(JJ) {
       return {
-        current: () => Wt().states[tt].current(),
-        watch: jt => (0, qt.d)((bt => {
-          const dt = bt.itemBridgeSources.states[tt];
-          return jt(dt.current()), dt.watch(jt)
+        current: () => WJ().states[JJ].current(),
+        watch: ZJ => (0, sJ.i)((cJ => {
+          const eJ = cJ.itemBridgeSources.states[JJ];
+          return ZJ(eJ.current()), eJ.watch(ZJ)
         }))
       }
     }
 
-    function Qt(tt) {
+    function xJ(JJ) {
       return {
-        watch: jt => (0, qt.d)((bt => bt.itemBridgeSources.events[tt].watch(jt)))
+        watch: ZJ => (0, sJ.i)((cJ => cJ.itemBridgeSources.events[JJ].watch(ZJ)))
       }
     }
-    const Ct = {
+    const FJ = {
       states: {
-        inventory: Dt("inventory"),
-        hotbar: Dt("hotbar"),
-        crafting: Dt("crafting"),
-        heldItemAim: Dt("heldItemAim")
+        inventory: PJ("inventory"),
+        hotbar: PJ("hotbar"),
+        crafting: PJ("crafting"),
+        heldItemAim: PJ("heldItemAim")
       },
       events: {
-        hotbarSlotRequested: Qt("hotbarSlotRequested"),
-        hotbarScrolled: Qt("hotbarScrolled"),
-        numberKeyPressed: Qt("numberKeyPressed"),
-        inventoryDropRequested: Qt("inventoryDropRequested"),
-        chestToggled: Qt("chestToggled"),
-        chestRefreshed: Qt("chestRefreshed"),
-        inventorySynced: Qt("inventorySynced"),
-        enchantingTableOpened: Qt("enchantingTableOpened")
+        hotbarSlotRequested: xJ("hotbarSlotRequested"),
+        hotbarScrolled: xJ("hotbarScrolled"),
+        numberKeyPressed: xJ("numberKeyPressed"),
+        inventoryDropRequested: xJ("inventoryDropRequested"),
+        chestToggled: xJ("chestToggled"),
+        chestRefreshed: xJ("chestRefreshed"),
+        inventorySynced: xJ("inventorySynced"),
+        enchantingTableOpened: xJ("enchantingTableOpened")
       },
       commands: {
-        selectHotbarSlot: tt => Wt().commands.selectHotbarSlot(tt),
-        removeInventoryItem: tt => Wt().commands.removeInventoryItem(tt),
-        swapInventorySlots: tt => Wt().commands.swapInventorySlots(tt),
-        moveInventoryItem: tt => Wt().commands.moveInventoryItem(tt),
-        quickMoveInventoryItem: tt => Wt().commands.quickMoveInventoryItem(tt),
-        closeChest: tt => Wt().commands.closeChest(tt),
-        focusCrafting: tt => Wt().commands.focusCrafting(tt),
-        craftRecipe: tt => Wt().commands.craftRecipe(tt),
-        salvageItem: tt => Wt().commands.salvageItem(tt),
-        enchantItem: tt => Wt().commands.enchantItem(tt)
+        selectHotbarSlot: JJ => WJ().commands.selectHotbarSlot(JJ),
+        removeInventoryItem: JJ => WJ().commands.removeInventoryItem(JJ),
+        swapInventorySlots: JJ => WJ().commands.swapInventorySlots(JJ),
+        moveInventoryItem: JJ => WJ().commands.moveInventoryItem(JJ),
+        quickMoveInventoryItem: JJ => WJ().commands.quickMoveInventoryItem(JJ),
+        closeChest: JJ => WJ().commands.closeChest(JJ),
+        focusCrafting: JJ => WJ().commands.focusCrafting(JJ),
+        craftRecipe: JJ => WJ().commands.craftRecipe(JJ),
+        salvageItem: JJ => WJ().commands.salvageItem(JJ),
+        enchantItem: JJ => WJ().commands.enchantItem(JJ)
       },
       queries: {
-        enchantingOffer: tt => Wt().queries.enchantingOffer(tt)
+        enchantingOffer: JJ => WJ().queries.enchantingOffer(JJ)
       }
     }
   },
-  42503: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Qt
+  42634: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => xJ
     });
-    var dt = bt(41211),
-      qt = bt(38250);
+    var eJ = cJ(41375),
+      sJ = cJ(38285);
 
-    function Kt(tt) {
+    function nJ(JJ) {
       return {
-        current: () => tt,
+        current: () => JJ,
         watch: () => () => {}
       }
     }
 
-    function Wt() {}
-    const Dt = Object.freeze([0, 0, 0]),
-      Qt = {
+    function WJ() {}
+    const PJ = Object.freeze([0, 0, 0]),
+      xJ = {
         states: {
-          health: Kt({
+          health: nJ({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: Kt({
+          inventory: nJ({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -345,58 +345,58 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: Kt({
+          hotbar: nJ({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: Kt({
+          stationItems: nJ({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: Kt({}),
-          creativeVisibility: Kt({
+          itemInfo: nJ({}),
+          creativeVisibility: nJ({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: Kt(null),
-          heldItemAim: Kt({
+          aura: nJ(null),
+          heldItemAim: nJ({
             gun: !1,
             aimable: !1,
             chargeName: null
           }),
-          crouching: Kt(!1),
-          gliderBoostFuel: Kt(0),
-          flight: Kt({
+          crouching: nJ(!1),
+          gliderBoostFuel: nJ(0),
+          flight: nJ({
             canFly: !1,
             flying: !1
           }),
-          crafting: Kt({
+          crafting: nJ({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: Kt({
+          players: nJ({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: Kt({}),
-          fullInventory: Kt(!1),
-          crosshairTarget: Kt({
+          lobbyLeaderboardRows: nJ({}),
+          fullInventory: nJ(!1),
+          crosshairTarget: nJ({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: Kt(!0),
-          freeCamera: Kt({
+          localPlayerAlive: nJ(!0),
+          freeCamera: nJ({
             allowed: !1,
             movesFly: !1
           }),
-          replay: Kt(null),
-          replayEdits: Kt(null),
-          replayRecorder: Kt(qt.d),
-          replayVideoExporting: Kt(!1)
+          replay: nJ(null),
+          replayEdits: nJ(null),
+          replayRecorder: nJ(sJ.d),
+          replayVideoExporting: nJ(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -461,87 +461,87 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: Wt,
+          selectHotbarSlot: WJ,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: Wt,
-          setInventoryOpen: Wt,
-          changeIronChestPasskey: Wt,
-          dragReplayCamera: Wt,
-          applyTemporaryThirdPerson: Wt,
-          holdEmoteWheel: Wt,
-          recordFlyingMiddleText: Wt,
-          focusCrafting: Wt,
+          closeChest: WJ,
+          setInventoryOpen: WJ,
+          changeIronChestPasskey: WJ,
+          dragReplayCamera: WJ,
+          applyTemporaryThirdPerson: WJ,
+          holdEmoteWheel: WJ,
+          recordFlyingMiddleText: WJ,
+          focusCrafting: WJ,
           craftRecipe: () => ({
-            TD: 0,
-            yC: null,
+            vP: 0,
+            gh: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: Wt,
-          setShopOpen: Wt,
-          buyShopItem: Wt,
-          lobbyManage: Wt,
+          enchantItem: WJ,
+          setShopOpen: WJ,
+          buyShopItem: WJ,
+          lobbyManage: WJ,
           sendChatMessage: () => !1,
-          ignorePlayer: Wt,
-          reportPlayer: Wt,
-          reportWorldCodeChat: Wt,
-          requestDiscordReportKey: Wt,
-          reportLobbyOrGame: Wt,
-          playEmote: Wt,
-          updateMyCosmetic: Wt,
-          writeOnBoard: Wt,
-          writeBook: Wt,
-          writeNameTag: Wt,
-          setCustomLobbyBlock: Wt,
-          openIronChest: Wt,
-          sendCodeCollab: Wt,
-          clickCodeBlock: Wt,
-          bindCustomButtonKeys: Wt,
-          pressCustomButton: Wt,
-          moveReplayFreecam: Wt,
-          holdReplayFreecamVertical: Wt,
-          respawn: Wt,
-          wakeUp: Wt,
-          requestLeaderboard: Wt,
-          completeTask: Wt,
-          setServerCookie: Wt,
-          answerUiRequest: Wt,
-          chooseRewardedAd: Wt,
-          setCameraZoom: Wt,
-          setFreeCameraMovesFly: Wt,
-          setBlockHighlight: Wt,
-          setCrosshairInteractPrompt: Wt,
-          setLookSensitivity: Wt,
-          replayAction: Wt,
-          setReplayPlaying: Wt,
-          seekReplay: Wt,
-          setReplayCameraMode: Wt,
-          syncReplayCameraMode: Wt,
-          setReplayCameraKeyframe: Wt,
-          moveReplayCameraKeyframe: Wt,
-          deleteReplayCameraKeyframes: Wt,
-          setReplayPlaybackMark: Wt,
+          ignorePlayer: WJ,
+          reportPlayer: WJ,
+          reportWorldCodeChat: WJ,
+          requestDiscordReportKey: WJ,
+          reportLobbyOrGame: WJ,
+          playEmote: WJ,
+          updateMyCosmetic: WJ,
+          writeOnBoard: WJ,
+          writeBook: WJ,
+          writeNameTag: WJ,
+          setCustomLobbyBlock: WJ,
+          openIronChest: WJ,
+          sendCodeCollab: WJ,
+          clickCodeBlock: WJ,
+          bindCustomButtonKeys: WJ,
+          pressCustomButton: WJ,
+          moveReplayFreecam: WJ,
+          holdReplayFreecamVertical: WJ,
+          respawn: WJ,
+          wakeUp: WJ,
+          requestLeaderboard: WJ,
+          completeTask: WJ,
+          setServerCookie: WJ,
+          answerUiRequest: WJ,
+          chooseRewardedAd: WJ,
+          setCameraZoom: WJ,
+          setFreeCameraMovesFly: WJ,
+          setBlockHighlight: WJ,
+          setCrosshairInteractPrompt: WJ,
+          setLookSensitivity: WJ,
+          replayAction: WJ,
+          setReplayPlaying: WJ,
+          seekReplay: WJ,
+          setReplayCameraMode: WJ,
+          syncReplayCameraMode: WJ,
+          setReplayCameraKeyframe: WJ,
+          moveReplayCameraKeyframe: WJ,
+          deleteReplayCameraKeyframes: WJ,
+          setReplayPlaybackMark: WJ,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: Wt,
-          exportReplayVideo: Wt,
-          toggleRecording: Wt,
-          saveClip: Wt,
-          setRecorderPrefs: Wt,
-          setReplayViewerOpen: Wt
+          holdReplayForShaderPackFailure: WJ,
+          exportReplayVideo: WJ,
+          toggleRecording: WJ,
+          saveClip: WJ,
+          setRecorderPrefs: WJ,
+          setReplayViewerOpen: WJ
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => dt.c,
-          worldCodeAiGameState: () => dt.f
+          worldCodeAiChunk: () => eJ.e,
+          worldCodeAiGameState: () => eJ.h
         },
         lookups: {
-          localPos: () => Dt,
+          localPos: () => PJ,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -559,316 +559,316 @@ export const modules = {
         }
       }
   },
-  42426: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => vt,
-      d: () => Nt,
-      g: () => Ot,
-      k: () => Yt,
-      o: () => lt
+  42569: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => EJ,
+      f: () => bJ,
+      h: () => HJ,
+      k: () => AJ,
+      l: () => wJ
     });
-    var dt = bt(40732),
-      qt = bt(1246),
-      Kt = bt(2085),
-      Wt = bt(2089),
-      Dt = bt(4507),
-      Qt = bt(38259),
-      Ct = bt(1403),
-      Jt = bt(42435),
-      Vt = bt(5609),
-      pt = bt(3329),
-      It = bt(42442),
-      Tt = bt(42448),
-      nt = bt(42489);
-    let ot = null;
+    var eJ = cJ(40875),
+      sJ = cJ(1247),
+      nJ = cJ(2113),
+      WJ = cJ(2129),
+      PJ = cJ(4588),
+      xJ = cJ(38290),
+      FJ = cJ(1385),
+      iJ = cJ(42576),
+      hJ = cJ(5695),
+      SJ = cJ(3445),
+      RJ = cJ(42579),
+      CJ = cJ(42585),
+      tJ = cJ(42626);
+    let gJ = null;
 
-    function rt(tt) {
-      const jt = new Map,
-        bt = bt => {
-          if ("string" !== typeof bt) return;
-          let dt = jt.get(bt);
-          return void 0 === dt && (dt = tt(bt), void 0 !== dt && jt.set(bt, dt)), dt
+    function pJ(JJ) {
+      const ZJ = new Map,
+        cJ = cJ => {
+          if ("string" !== typeof cJ) return;
+          let eJ = ZJ.get(cJ);
+          return void 0 === eJ && (eJ = JJ(cJ), void 0 !== eJ && ZJ.set(cJ, eJ)), eJ
         };
       return new Proxy({}, {
-        get: (tt, jt) => bt(jt),
-        has: (tt, jt) => void 0 !== bt(jt)
+        get: (JJ, ZJ) => cJ(ZJ),
+        has: (JJ, ZJ) => void 0 !== cJ(ZJ)
       })
     }
 
-    function it(tt) {
-      const jt = (0, Dt.b)(tt);
-      return void 0 !== jt && (0, Dt.c)(jt) === tt
+    function qJ(JJ) {
+      const ZJ = (0, PJ.d)(JJ);
+      return void 0 !== ZJ && (0, PJ.g)(ZJ) === JJ
     }
 
-    function Rt(tt) {
-      var jt;
-      const bt = null === (jt = (0, Jt.k)()) || void 0 === jt ? void 0 : jt.tables;
-      if (void 0 === bt || !it(tt)) return;
-      const dt = {
-          displayName: bt.getDisplayName(tt)
+    function jJ(JJ) {
+      var ZJ;
+      const cJ = null === (ZJ = (0, iJ.f)()) || void 0 === ZJ ? void 0 : ZJ.tables;
+      if (void 0 === cJ || !qJ(JJ)) return;
+      const eJ = {
+          displayName: cJ.getDisplayName(JJ)
         },
-        qt = bt.getItemStat(tt, "description");
-      void 0 !== qt && null !== qt && (dt.description = qt);
+        sJ = cJ.getItemStat(JJ, "description");
+      void 0 !== sJ && null !== sJ && (eJ.description = sJ);
       const {
-        rootName: Kt
-      } = bt.getMetaInfo(tt);
-      Kt !== tt && (dt.rootName = Kt);
-      const Wt = bt.getItemStat(tt, "armourReduction");
-      return void 0 !== Wt && null !== Wt && (dt.armourReduction = Wt), dt
-    }(0, Jt.w)((tt => {
-      ot = tt
+        rootName: nJ
+      } = cJ.getMetaInfo(JJ);
+      nJ !== JJ && (eJ.rootName = nJ);
+      const WJ = cJ.getItemStat(JJ, "armourReduction");
+      return void 0 !== WJ && null !== WJ && (eJ.armourReduction = WJ), eJ
+    }(0, iJ.u)((JJ => {
+      gJ = JJ
     }));
-    const zt = (0, Wt.h)("DisplayName", "Description");
+    const IJ = (0, WJ.g)("DisplayName", "Description");
 
-    function lt() {
-      return Boolean(Kt.e.get("useInventory") && Kt.e.get("useFullInventory"))
+    function wJ() {
+      return Boolean(nJ.b.get("useInventory") && nJ.b.get("useFullInventory"))
     }
-    let Bt = null;
-    const Yt = {
+    let LJ = null;
+    const AJ = {
         inventory: function() {
-          const tt = nt.c.states.inventory;
-          let jt = null;
-          const bt = tt => {
-            var bt;
-            return null === tt.chest ? tt : ((null === (bt = jt) || void 0 === bt ? void 0 : bt.from) === tt && jt.chestVersion === (0, Tt.d)() || (jt = {
-              from: tt,
-              chestVersion: (0, Tt.d)(),
+          const JJ = tJ.e.states.inventory;
+          let ZJ = null;
+          const cJ = JJ => {
+            var cJ;
+            return null === JJ.chest ? JJ : ((null === (cJ = ZJ) || void 0 === cJ ? void 0 : cJ.from) === JJ && ZJ.chestVersion === (0, CJ.d)() || (ZJ = {
+              from: JJ,
+              chestVersion: (0, CJ.d)(),
               view: {
-                ...tt,
-                chest: (0, Tt.i)(tt.chest)
+                ...JJ,
+                chest: (0, CJ.i)(JJ.chest)
               }
-            }), jt.view)
+            }), ZJ.view)
           };
           return {
-            current: () => bt(tt.current()),
-            watch: jt => tt.watch((tt => {
-              jt(bt(tt))
+            current: () => cJ(JJ.current()),
+            watch: ZJ => JJ.watch((JJ => {
+              ZJ(cJ(JJ))
             }))
           }
         }(),
-        crafting: nt.c.states.crafting,
+        crafting: tJ.e.states.crafting,
         stationItems: {
           current() {
-            var tt;
-            return (null === (tt = Bt) || void 0 === tt ? void 0 : tt.namesVersion) !== (0, Dt.d)() && (Bt = {
-              namesVersion: (0, Dt.d)(),
+            var JJ;
+            return (null === (JJ = LJ) || void 0 === JJ ? void 0 : JJ.namesVersion) !== (0, PJ.h)() && (LJ = {
+              namesVersion: (0, PJ.h)(),
               items: {
-                enchantable: rt((tt => {
-                  const jt = (0, Dt.b)(tt);
-                  return void 0 !== jt && null !== ot && ot.enchantmentPerksOf(jt).length > 0 || void 0
+                enchantable: pJ((JJ => {
+                  const ZJ = (0, PJ.d)(JJ);
+                  return void 0 !== ZJ && null !== gJ && gJ.enchantmentPerksOf(ZJ).length > 0 || void 0
                 })),
-                salvageable: rt((tt => !(!it(tt) || null === (0, Qt.b)(tt)) || void 0))
+                salvageable: pJ((JJ => !(!qJ(JJ) || null === (0, xJ.d)(JJ)) || void 0))
               }
-            }), Bt.items
+            }), LJ.items
           },
           watch: () => () => {}
         },
         itemInfo: function() {
-          let tt = null;
-          const jt = () => {
-            var jt;
-            return (null === (jt = tt) || void 0 === jt ? void 0 : jt.namesVersion) !== (0, Dt.d)() && (tt = {
-              namesVersion: (0, Dt.d)(),
-              infos: rt(Rt)
-            }), tt.infos
+          let JJ = null;
+          const ZJ = () => {
+            var ZJ;
+            return (null === (ZJ = JJ) || void 0 === ZJ ? void 0 : ZJ.namesVersion) !== (0, PJ.h)() && (JJ = {
+              namesVersion: (0, PJ.h)(),
+              infos: pJ(jJ)
+            }), JJ.infos
           };
           return {
-            current: jt,
-            watch: bt => (0, Wt.o)((dt => {
-              dt.some(zt) && (tt = null, bt(jt()))
+            current: ZJ,
+            watch: cJ => (0, WJ.r)((eJ => {
+              eJ.some(IJ) && (JJ = null, cJ(ZJ()))
             }))
           }
         }(),
-        creativeVisibility: (0, Wt.m)((function() {
-          const tt = {};
-          for (const qt of null !== (jt = null === (bt = ot) || void 0 === bt ? void 0 : bt.creativeItemIds()) && void 0 !== jt ? jt : []) {
-            var jt, bt, Wt, Qt;
-            const Ct = (0, Dt.c)(qt);
-            if (void 0 === Ct) continue;
-            const Jt = null !== (Wt = Kt.e.get((0, dt.d)(Ct, "showInCreativeInven"))) && void 0 !== Wt ? Wt : null === (Qt = ot) || void 0 === Qt ? void 0 : Qt.showInCreativeInvenOf(qt);
-            "boolean" === typeof Jt && (tt[Ct] = Jt)
+        creativeVisibility: (0, WJ.j)((function() {
+          const JJ = {};
+          for (const sJ of null !== (ZJ = null === (cJ = gJ) || void 0 === cJ ? void 0 : cJ.creativeItemIds()) && void 0 !== ZJ ? ZJ : []) {
+            var ZJ, cJ, WJ, xJ;
+            const FJ = (0, PJ.g)(sJ);
+            if (void 0 === FJ) continue;
+            const iJ = null !== (WJ = nJ.b.get((0, eJ.h)(FJ, "showInCreativeInven"))) && void 0 !== WJ ? WJ : null === (xJ = gJ) || void 0 === xJ ? void 0 : xJ.showInCreativeInvenOf(sJ);
+            "boolean" === typeof iJ && (JJ[FJ] = iJ)
           }
           return {
-            publicLobby: (0, qt.F)((0, Ct.e)().lobbyName),
-            shownInGame: tt
+            publicLobby: (0, sJ.G)((0, FJ.b)().lobbyName),
+            shownInGame: JJ
           }
-        }), ["connectedGameChanged"], (0, Wt.h)("ShowInCreativeInven")),
-        fullInventory: (0, Wt.m)(lt, [], (0, Wt.l)("useInventory", "useFullInventory"))
+        }), ["connectedGameChanged"], (0, WJ.g)("ShowInCreativeInven")),
+        fullInventory: (0, WJ.j)(wJ, [], (0, WJ.i)("useInventory", "useFullInventory"))
       },
-      Nt = {
-        inventoryDropRequested: nt.c.events.inventoryDropRequested,
-        chestToggled: nt.c.events.chestToggled,
-        chestRefreshed: nt.c.events.chestRefreshed,
-        inventorySynced: nt.c.events.inventorySynced,
-        enchantingTableOpened: nt.c.events.enchantingTableOpened
+      bJ = {
+        inventoryDropRequested: tJ.e.events.inventoryDropRequested,
+        chestToggled: tJ.e.events.chestToggled,
+        chestRefreshed: tJ.e.events.chestRefreshed,
+        inventorySynced: tJ.e.events.inventorySynced,
+        enchantingTableOpened: tJ.e.events.enchantingTableOpened
       },
-      vt = {
-        removeInventoryItem: nt.c.commands.removeInventoryItem,
-        swapInventorySlots: nt.c.commands.swapInventorySlots,
-        moveInventoryItem: nt.c.commands.moveInventoryItem,
-        quickMoveInventoryItem: nt.c.commands.quickMoveInventoryItem,
-        closeChest: nt.c.commands.closeChest,
-        setInventoryOpen(tt) {
-          (0, Vt.i)(pt.s.InventoryOpen, tt ? pt.s.InventoryOpen : 0)
+      EJ = {
+        removeInventoryItem: tJ.e.commands.removeInventoryItem,
+        swapInventorySlots: tJ.e.commands.swapInventorySlots,
+        moveInventoryItem: tJ.e.commands.moveInventoryItem,
+        quickMoveInventoryItem: tJ.e.commands.quickMoveInventoryItem,
+        closeChest: tJ.e.commands.closeChest,
+        setInventoryOpen(JJ) {
+          (0, hJ.h)(SJ.z.InventoryOpen, JJ ? SJ.z.InventoryOpen : 0)
         },
-        focusCrafting: nt.c.commands.focusCrafting,
-        craftRecipe: nt.c.commands.craftRecipe,
-        salvageItem: nt.c.commands.salvageItem,
-        enchantItem: nt.c.commands.enchantItem,
-        changeIronChestPasskey(tt) {
-          var jt;
+        focusCrafting: tJ.e.commands.focusCrafting,
+        craftRecipe: tJ.e.commands.craftRecipe,
+        salvageItem: tJ.e.commands.salvageItem,
+        enchantItem: tJ.e.commands.enchantItem,
+        changeIronChestPasskey(JJ) {
+          var ZJ;
           let {
-            pos: bt,
-            AD: dt
-          } = tt;
-          null === (jt = (0, Jt.k)()) || void 0 === jt || jt.send(It.c.ChangeIronChestPasskey, (0, It.h)({
-            Xq: bt,
-            AD: dt
+            pos: cJ,
+            Cx: eJ
+          } = JJ;
+          null === (ZJ = (0, iJ.f)()) || void 0 === ZJ || ZJ.send(RJ.b.ChangeIronChestPasskey, (0, RJ.f)({
+            Ts: cJ,
+            Cx: eJ
           }))
         },
-        openIronChest(tt) {
-          var jt;
+        openIronChest(JJ) {
+          var ZJ;
           let {
-            pos: bt,
-            AD: dt
-          } = tt;
-          null === (jt = (0, Jt.k)()) || void 0 === jt || jt.send(It.c.OpenIronChest, (0, It.A)({
-            Xq: bt,
-            AD: dt
+            pos: cJ,
+            Cx: eJ
+          } = JJ;
+          null === (ZJ = (0, iJ.f)()) || void 0 === ZJ || ZJ.send(RJ.b.OpenIronChest, (0, RJ.D)({
+            Ts: cJ,
+            Cx: eJ
           }))
         }
       },
-      Ot = {
-        enchantingOffer: nt.c.queries.enchantingOffer
+      HJ = {
+        enchantingOffer: tJ.e.queries.enchantingOffer
       }
   },
-  42485: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => dt,
-      c: () => Jt,
-      f: () => Wt,
-      i: () => qt,
-      j: () => Dt,
-      m: () => Ct
+  42624: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => eJ,
+      e: () => iJ,
+      h: () => WJ,
+      i: () => sJ,
+      j: () => PJ,
+      m: () => FJ
     });
-    class dt extends Error {
+    class eJ extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function qt(tt) {
-      return tt instanceof RangeError && /call stack/i.test(tt.message) || tt instanceof Error && "InternalError" === tt.name && /recursion/i.test(tt.message)
+    function sJ(JJ) {
+      return JJ instanceof RangeError && /call stack/i.test(JJ.message) || JJ instanceof Error && "InternalError" === JJ.name && /recursion/i.test(JJ.message)
     }
-    const Kt = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const nJ = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function Wt(tt) {
-      var jt;
-      return tt instanceof WebAssembly.RuntimeError || tt instanceof dt || qt(tt) && Kt.test(null !== (jt = tt.stack) && void 0 !== jt ? jt : "")
-    }
-
-    function Dt(tt, jt) {
-      if (Wt(tt)) throw tt;
-      console.error(jt, tt)
+    function WJ(JJ) {
+      var ZJ;
+      return JJ instanceof WebAssembly.RuntimeError || JJ instanceof eJ || sJ(JJ) && nJ.test(null !== (ZJ = JJ.stack) && void 0 !== ZJ ? ZJ : "")
     }
 
-    function Qt(tt, jt, bt, qt, Kt) {
-      if (jt % qt !== 0 || jt + bt > tt.byteLength) throw new dt(`${Kt}: ${bt} bytes at ${jt}, ${qt}-aligned, outside ${tt.byteLength} bytes of memory`)
+    function PJ(JJ, ZJ) {
+      if (WJ(JJ)) throw JJ;
+      console.error(ZJ, JJ)
     }
 
-    function Ct(tt, jt, bt, dt, qt) {
-      return 0 === bt ? null : (Qt(jt, bt, dt * tt.BYTES_PER_ELEMENT, tt.BYTES_PER_ELEMENT, qt), new tt(jt, bt, dt))
+    function xJ(JJ, ZJ, cJ, sJ, nJ) {
+      if (ZJ % sJ !== 0 || ZJ + cJ > JJ.byteLength) throw new eJ(`${nJ}: ${cJ} bytes at ${ZJ}, ${sJ}-aligned, outside ${JJ.byteLength} bytes of memory`)
     }
 
-    function Jt(tt, jt, bt, dt, qt) {
-      return 0 === jt ? null : (Qt(tt, jt, bt, dt, qt), new DataView(tt, jt, bt))
+    function FJ(JJ, ZJ, cJ, eJ, sJ) {
+      return 0 === cJ ? null : (xJ(ZJ, cJ, eJ * JJ.BYTES_PER_ELEMENT, JJ.BYTES_PER_ELEMENT, sJ), new JJ(ZJ, cJ, eJ))
+    }
+
+    function iJ(JJ, ZJ, cJ, eJ, sJ) {
+      return 0 === ZJ ? null : (xJ(JJ, ZJ, cJ, eJ, sJ), new DataView(JJ, ZJ, cJ))
     }
   },
-  42435: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => dt,
-      g: () => rt,
-      k: () => nt,
-      o: () => ot,
-      p: () => pt,
-      r: () => It,
-      u: () => Jt,
-      w: () => Vt,
-      x: () => Tt
+  42576: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => eJ,
+      d: () => pJ,
+      f: () => tJ,
+      i: () => gJ,
+      m: () => SJ,
+      q: () => RJ,
+      t: () => iJ,
+      u: () => hJ,
+      w: () => CJ
     });
-    class dt extends Error {
-      constructor(tt) {
-        super(`the join's code did not load: ${tt instanceof Error?tt.message:String(tt)}`, {
-          cause: tt
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === tt || void 0 === tt ? void 0 : tt.request
+    class eJ extends Error {
+      constructor(JJ) {
+        super(`the join's code did not load: ${JJ instanceof Error?JJ.message:String(JJ)}`, {
+          cause: JJ
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === JJ || void 0 === JJ ? void 0 : JJ.request
       }
     }
-    let qt = null,
-      Kt = null,
-      Wt = null;
-    const Dt = [];
-    let Qt = null;
+    let sJ = null,
+      nJ = null,
+      WJ = null;
+    const PJ = [];
+    let xJ = null;
 
-    function Ct(tt, jt) {
+    function FJ(JJ, ZJ) {
       try {
-        tt(jt)
-      } catch (bt) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", bt)
+        JJ(ZJ)
+      } catch (cJ) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", cJ)
       }
     }
 
-    function Jt() {
-      return Qt
+    function iJ() {
+      return xJ
     }
 
-    function Vt(tt) {
-      Dt.push(tt), null !== Qt && Ct(tt, Qt)
+    function hJ(JJ) {
+      PJ.push(JJ), null !== xJ && FJ(JJ, xJ)
     }
 
-    function pt(tt) {
-      return qt ??= Promise.all([bt.e(85), bt.e(113), bt.e(88), bt.e(177), bt.e(91), bt.e(225), bt.e(253), bt.e(112), bt.e(142), bt.e(246), bt.e(245), bt.e(307), bt.e(244), bt.e(223), bt.e(50), bt.e(224), bt.e(127), bt.e(214), bt.e(281), bt.e(143), bt.e(103), bt.e(69)]).then((() => bt(54958))).then((jt => {
-        jt.loadAudio(tt), Qt = jt;
-        for (const tt of Dt) Ct(tt, jt);
-        return jt
-      })).catch((tt => {
-        throw qt = null, tt
-      })), qt
+    function SJ(JJ) {
+      return sJ ??= Promise.all([cJ.e(85), cJ.e(113), cJ.e(88), cJ.e(177), cJ.e(91), cJ.e(225), cJ.e(253), cJ.e(112), cJ.e(142), cJ.e(246), cJ.e(245), cJ.e(307), cJ.e(244), cJ.e(223), cJ.e(50), cJ.e(224), cJ.e(127), cJ.e(214), cJ.e(281), cJ.e(143), cJ.e(103), cJ.e(69)]).then((() => cJ(55212))).then((ZJ => {
+        ZJ.loadAudio(JJ), xJ = ZJ;
+        for (const JJ of PJ) FJ(JJ, ZJ);
+        return ZJ
+      })).catch((JJ => {
+        throw sJ = null, JJ
+      })), sJ
     }
-    async function It(tt, jt) {
+    async function RJ(JJ, ZJ) {
       try {
-        const bt = await pt(tt);
-        await bt.loadClientGame(jt)
-      } catch (bt) {
-        throw new dt(bt)
+        const cJ = await SJ(JJ);
+        await cJ.loadClientGame(ZJ)
+      } catch (cJ) {
+        throw new eJ(cJ)
       }
     }
 
-    function Tt(tt, jt) {
-      Kt = {
-        running: tt,
-        shell: jt
+    function CJ(JJ, ZJ) {
+      nJ = {
+        running: JJ,
+        shell: ZJ
       }
     }
 
-    function nt() {
-      return Wt
+    function tJ() {
+      return WJ
     }
-    async function ot(tt) {
-      const jt = Kt;
-      if ((null === jt || void 0 === jt ? void 0 : jt.running) !== tt) throw new Error("the core's session has ended");
-      const bt = await pt(jt.shell.audio).catch((tt => {
-        throw new dt(tt)
+    async function gJ(JJ) {
+      const ZJ = nJ;
+      if ((null === ZJ || void 0 === ZJ ? void 0 : ZJ.running) !== JJ) throw new Error("the core's session has ended");
+      const cJ = await SJ(ZJ.shell.audio).catch((JJ => {
+        throw new eJ(JJ)
       }));
-      if (null !== Wt) return Wt;
-      if (Kt !== jt || tt.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (Wt = bt.startGameHost(tt, jt.shell), null === Wt) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return Wt
+      if (null !== WJ) return WJ;
+      if (nJ !== ZJ || JJ.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (WJ = cJ.startGameHost(JJ, ZJ.shell), null === WJ) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return WJ
     }
 
-    function rt() {
-      null !== Wt && (null !== Qt ? Qt.endGameHost(Wt) : Wt.closeGame()), Wt = null, Kt = null
+    function pJ() {
+      null !== WJ && (null !== xJ ? xJ.endGameHost(WJ) : WJ.closeGame()), WJ = null, nJ = null
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

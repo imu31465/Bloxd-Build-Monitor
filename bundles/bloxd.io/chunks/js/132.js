@@ -1,36 +1,36 @@
 export const id = 132;
 export const ids = [132];
 export const modules = {
-  5917: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => qt
+  5992: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => sJ
     });
-    var dt = bt(1215);
-    async function qt(tt) {
-      const jt = await fetch(`${dt.clientSideServerUrls.s3Url}/${tt}`, {
+    var eJ = cJ(1215);
+    async function sJ(JJ) {
+      const ZJ = await fetch(`${eJ.clientSideServerUrls.s3Url}/${JJ}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === jt.status || 403 === jt.status) return null;
-      if (!jt.ok) throw new Error(`Failed to download the texture pack (${jt.status})`);
-      return await jt.json()
+      if (404 === ZJ.status || 403 === ZJ.status) return null;
+      if (!ZJ.ok) throw new Error(`Failed to download the texture pack (${ZJ.status})`);
+      return await ZJ.json()
     }
   },
-  42875: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      gamePackSource: () => Kt
+  43023: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      gamePackSource: () => nJ
     });
-    var dt = bt(5917),
-      qt = bt(1590);
+    var eJ = cJ(5992),
+      sJ = cJ(1591);
 
-    function Kt(tt) {
+    function nJ(JJ) {
       return {
-        packKey: async jt => (await qt.c.getGame(tt, jt, !0)).customTexturePackKey,
-        fetchPack: dt.e
+        packKey: async ZJ => (await sJ.b.getGame(JJ, ZJ, !0)).customTexturePackKey,
+        fetchPack: eJ.e
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

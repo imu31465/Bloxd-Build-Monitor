@@ -1,92 +1,92 @@
 export const id = 142;
 export const ids = [142];
 export const modules = {
-  38155: (tt, jt, bt) => {
-    function dt(tt, jt, bt, dt) {
-      return !(bt && !tt.aimable) && (!jt || tt.gun && "head" !== dt)
+  38205: (JJ, ZJ, cJ) => {
+    function eJ(JJ, ZJ, cJ, eJ) {
+      return !(cJ && !JJ.aimable) && (!ZJ || JJ.gun && "head" !== eJ)
     }
 
-    function qt(tt) {
-      return Math.max(.1 * tt, 1)
+    function sJ(JJ) {
+      return Math.max(.1 * JJ, 1)
     }
 
-    function Kt(tt, jt) {
-      return !tt && jt
+    function nJ(JJ, ZJ) {
+      return !JJ && ZJ
     }
-    bt.d(jt, {
-      b: () => Kt,
-      c: () => qt,
-      e: () => dt
+    cJ.d(ZJ, {
+      d: () => nJ,
+      h: () => sJ,
+      l: () => eJ
     })
   },
-  38159: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Dt,
-      e: () => Wt
+  38207: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => PJ,
+      g: () => WJ
     });
-    let dt = null;
-    const qt = {
+    let eJ = null;
+    const sJ = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      Kt = {
-        crosshairAccuracy: tt => {
-          const jt = qt.crosshairAccuracy.at(-1);
-          jt ? jt.hook(tt) : dt = tt
+      nJ = {
+        crosshairAccuracy: JJ => {
+          const ZJ = sJ.crosshairAccuracy.at(-1);
+          ZJ ? ZJ.hook(JJ) : eJ = JJ
         },
-        turnDamageIndicators: tt => {
-          var jt;
-          null === (jt = qt.turnDamageIndicators.at(-1)) || void 0 === jt || jt.hook(tt)
+        turnDamageIndicators: JJ => {
+          var ZJ;
+          null === (ZJ = sJ.turnDamageIndicators.at(-1)) || void 0 === ZJ || ZJ.hook(JJ)
         },
-        turnSoundCues: tt => {
-          var jt;
-          null === (jt = qt.turnSoundCues.at(-1)) || void 0 === jt || jt.hook(tt)
+        turnSoundCues: JJ => {
+          var ZJ;
+          null === (ZJ = sJ.turnSoundCues.at(-1)) || void 0 === ZJ || ZJ.hook(JJ)
         }
       };
 
-    function Wt(tt, jt) {
-      const bt = {
-          hook: jt
+    function WJ(JJ, ZJ) {
+      const cJ = {
+          hook: ZJ
         },
-        Wt = qt[tt];
-      if (Wt.push(bt), "crosshairAccuracy" === tt && null !== dt) {
-        const tt = dt;
-        dt = null, Kt.crosshairAccuracy(tt)
+        WJ = sJ[JJ];
+      if (WJ.push(cJ), "crosshairAccuracy" === JJ && null !== eJ) {
+        const JJ = eJ;
+        eJ = null, nJ.crosshairAccuracy(JJ)
       }
       return () => {
-        const tt = Wt.indexOf(bt); - 1 !== tt && Wt.splice(tt, 1)
+        const JJ = WJ.indexOf(cJ); - 1 !== JJ && WJ.splice(JJ, 1)
       }
     }
 
-    function Dt() {
-      return Kt
+    function PJ() {
+      return nJ
     }
   },
-  35406: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Kt,
-      e: () => qt
+  35427: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => nJ,
+      h: () => sJ
     });
-    var dt = bt(16);
+    var eJ = cJ(16);
 
-    function qt(tt, jt) {
-      return tt && !jt
+    function sJ(JJ, ZJ) {
+      return JJ && !ZJ
     }
 
-    function Kt() {
-      return qt(dt.e.get("isTouchScreen"), dt.e.get("clientEscMenuOptions").touchActionButtons)
+    function nJ() {
+      return sJ(eJ.d.get("isTouchScreen"), eJ.d.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  39297: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Vt,
-      g: () => Wt
+  39314: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => hJ,
+      f: () => WJ
     });
-    var dt = bt(5770),
-      qt = bt(5751),
-      Kt = bt(348);
-    const Wt = {
+    var eJ = cJ(5851),
+      sJ = cJ(5835),
+      nJ = cJ(378);
+    const WJ = {
       "Maple Door": {
         positions: [{
           block: "Maple Door",
@@ -3025,52 +3025,52 @@ export const modules = {
           z: 0
         }]
       },
-      ...Dt("White"),
-      ...Dt("Orange"),
-      ...Dt("Magenta"),
-      ...Dt("Light Blue"),
-      ...Dt("Yellow"),
-      ...Dt("Lime"),
-      ...Dt("Pink"),
-      ...Dt("Gray"),
-      ...Dt("Light Gray"),
-      ...Dt("Cyan"),
-      ...Dt("Purple"),
-      ...Dt("Blue"),
-      ...Dt("Brown"),
-      ...Dt("Green"),
-      ...Dt("Red"),
-      ...Dt("Black"),
-      ...Dt("Draugr"),
-      ...Dt("Skull"),
-      ...Dt("Rainbow"),
-      ...Qt("Sheep"),
-      ...Qt("Cow"),
-      ...Qt("Pig"),
-      ...Qt("Horse"),
-      ...Qt("Camel"),
-      ...Qt("Wolf"),
-      ...Qt("Deer"),
-      ...Qt("Wildcat"),
-      ...Ct("Radar"),
-      ...Ct("Inactive Radar"),
-      ...Ct("Active Radar"),
-      ...Jt("Magenta"),
-      ...Jt("Light Gray"),
-      ...Jt("Red"),
-      ...Jt("White"),
-      ...Jt("Orange"),
-      ...Jt("Light Blue"),
-      ...Jt("Yellow"),
-      ...Jt("Lime"),
-      ...Jt("Pink"),
-      ...Jt("Gray"),
-      ...Jt("Cyan"),
-      ...Jt("Purple"),
-      ...Jt("Blue"),
-      ...Jt("Brown"),
-      ...Jt("Green"),
-      ...Jt("Black"),
+      ...PJ("White"),
+      ...PJ("Orange"),
+      ...PJ("Magenta"),
+      ...PJ("Light Blue"),
+      ...PJ("Yellow"),
+      ...PJ("Lime"),
+      ...PJ("Pink"),
+      ...PJ("Gray"),
+      ...PJ("Light Gray"),
+      ...PJ("Cyan"),
+      ...PJ("Purple"),
+      ...PJ("Blue"),
+      ...PJ("Brown"),
+      ...PJ("Green"),
+      ...PJ("Red"),
+      ...PJ("Black"),
+      ...PJ("Draugr"),
+      ...PJ("Skull"),
+      ...PJ("Rainbow"),
+      ...xJ("Sheep"),
+      ...xJ("Cow"),
+      ...xJ("Pig"),
+      ...xJ("Horse"),
+      ...xJ("Camel"),
+      ...xJ("Wolf"),
+      ...xJ("Deer"),
+      ...xJ("Wildcat"),
+      ...FJ("Radar"),
+      ...FJ("Inactive Radar"),
+      ...FJ("Active Radar"),
+      ...iJ("Magenta"),
+      ...iJ("Light Gray"),
+      ...iJ("Red"),
+      ...iJ("White"),
+      ...iJ("Orange"),
+      ...iJ("Light Blue"),
+      ...iJ("Yellow"),
+      ...iJ("Lime"),
+      ...iJ("Pink"),
+      ...iJ("Gray"),
+      ...iJ("Cyan"),
+      ...iJ("Purple"),
+      ...iJ("Blue"),
+      ...iJ("Brown"),
+      ...iJ("Green"),
+      ...iJ("Black"),
       "Auto Miner": {
         positions: [{
           block: "Auto Miner",
@@ -3184,11 +3184,11 @@ export const modules = {
         }]
       },
       ... function() {
-        const tt = "Lunite Auto Miner";
+        const JJ = "Lunite Auto Miner";
         return {
-          [tt]: {
+          [JJ]: {
             positions: [{
-              block: tt,
+              block: JJ,
               x: 0,
               y: 0,
               z: 0
@@ -3214,9 +3214,9 @@ export const modules = {
               z: -2
             }]
           },
-          [`${tt}|meta|rot2`]: {
+          [`${JJ}|meta|rot2`]: {
             positions: [{
-              block: `${tt}|meta|rot2`,
+              block: `${JJ}|meta|rot2`,
               x: 0,
               y: 0,
               z: 0
@@ -3242,9 +3242,9 @@ export const modules = {
               z: 0
             }]
           },
-          [`${tt}|meta|rot3`]: {
+          [`${JJ}|meta|rot3`]: {
             positions: [{
-              block: `${tt}|meta|rot3`,
+              block: `${JJ}|meta|rot3`,
               x: 0,
               y: 0,
               z: 0
@@ -3270,9 +3270,9 @@ export const modules = {
               z: 2
             }]
           },
-          [`${tt}|meta|rot4`]: {
+          [`${JJ}|meta|rot4`]: {
             positions: [{
-              block: `${tt}|meta|rot4`,
+              block: `${JJ}|meta|rot4`,
               x: 0,
               y: 0,
               z: 0
@@ -3301,74 +3301,74 @@ export const modules = {
         }
       }(),
       ... function() {
-        const tt = {
-            1: tt => ({
+        const JJ = {
+            1: JJ => ({
               x: 0,
-              z: tt
+              z: JJ
             }),
-            2: tt => ({
-              x: tt,
+            2: JJ => ({
+              x: JJ,
               z: 0
             }),
-            3: tt => ({
+            3: JJ => ({
               x: 0,
-              z: -tt
+              z: -JJ
             }),
-            4: tt => ({
-              x: -tt,
+            4: JJ => ({
+              x: -JJ,
               z: 0
             })
           },
-          jt = {};
-        for (let bt = 1; bt <= 4; bt++) {
-          const qt = 1 === bt ? "" : `|meta|rot${bt}`;
-          jt[`${dt.c[0].block}${qt}`] = {
-            positions: dt.c.map((jt => {
+          ZJ = {};
+        for (let cJ = 1; cJ <= 4; cJ++) {
+          const sJ = 1 === cJ ? "" : `|meta|rot${cJ}`;
+          ZJ[`${eJ.c[0].block}${sJ}`] = {
+            positions: eJ.c.map((ZJ => {
               let {
-                block: dt,
-                y: Kt,
-                z: Wt
-              } = jt;
+                block: eJ,
+                y: nJ,
+                z: WJ
+              } = ZJ;
               return {
-                block: `${dt}${qt}`,
-                y: Kt,
-                ...tt[bt](Wt)
+                block: `${eJ}${sJ}`,
+                y: nJ,
+                ...JJ[cJ](WJ)
               }
             }))
           }
         }
-        return jt
+        return ZJ
       }(),
       ... function() {
-        const tt = {};
-        for (let jt = 1; jt <= dt.j; jt++) {
-          const bt = (0, dt.dc)(jt),
-            qt = dt.m[jt - 1],
-            Kt = [{
-              block: bt,
+        const JJ = {};
+        for (let ZJ = 1; ZJ <= eJ.g; ZJ++) {
+          const cJ = (0, eJ.bc)(ZJ),
+            sJ = eJ.j[ZJ - 1],
+            nJ = [{
+              block: cJ,
               x: 0,
               y: 0,
               z: 0
             }];
-          for (const tt of dt.e)
-            for (let jt = 1; jt <= qt; jt++) {
-              if ("southwest" === tt && 1 === jt) continue;
+          for (const JJ of eJ.e)
+            for (let ZJ = 1; ZJ <= sJ; ZJ++) {
+              if ("southwest" === JJ && 1 === ZJ) continue;
               const {
-                x: bt,
-                z: qt
-              } = dt.h[tt];
-              Kt.push({
-                block: (0, dt.bc)(tt, jt),
-                x: bt,
-                y: jt - 1,
-                z: qt
+                x: cJ,
+                z: sJ
+              } = eJ.f[JJ];
+              nJ.push({
+                block: (0, eJ.$b)(JJ, ZJ),
+                x: cJ,
+                y: ZJ - 1,
+                z: sJ
               })
             }
-          tt[bt] = {
-            positions: Kt
+          JJ[cJ] = {
+            positions: nJ
           }
         }
-        return tt
+        return JJ
       }(),
       "Solar Panel": {
         positions: [{
@@ -3482,159 +3482,159 @@ export const modules = {
       }
     };
 
-    function Dt(tt) {
+    function PJ(JJ) {
       return {
-        [`${tt} Banner`]: {
+        [`${JJ} Banner`]: {
           positions: [{
-            block: `${tt} Banner`,
+            block: `${JJ} Banner`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${tt} Banner Flag|meta|rot1|bot`,
+            block: `_${JJ} Banner Flag|meta|rot1|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${tt} Banner|meta|rot2|bot`]: {
+        [`${JJ} Banner|meta|rot2|bot`]: {
           positions: [{
-            block: `${tt} Banner|meta|rot2|bot`,
+            block: `${JJ} Banner|meta|rot2|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${tt} Banner Flag|meta|rot2|bot`,
+            block: `_${JJ} Banner Flag|meta|rot2|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${tt} Banner|meta|rot3|bot`]: {
+        [`${JJ} Banner|meta|rot3|bot`]: {
           positions: [{
-            block: `${tt} Banner|meta|rot3|bot`,
+            block: `${JJ} Banner|meta|rot3|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${tt} Banner Flag|meta|rot3|bot`,
+            block: `_${JJ} Banner Flag|meta|rot3|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${tt} Banner|meta|rot4|bot`]: {
+        [`${JJ} Banner|meta|rot4|bot`]: {
           positions: [{
-            block: `${tt} Banner|meta|rot4|bot`,
+            block: `${JJ} Banner|meta|rot4|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${tt} Banner Flag|meta|rot4|bot`,
+            block: `_${JJ} Banner Flag|meta|rot4|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${tt} Banner|meta|rot1|side`]: {
+        [`${JJ} Banner|meta|rot1|side`]: {
           positions: [{
-            block: `${tt} Banner|meta|rot1|side`,
+            block: `${JJ} Banner|meta|rot1|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${tt} Banner Flag|meta|rot1|side`,
+            block: `_${JJ} Banner Flag|meta|rot1|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${tt} Banner|meta|rot2|side`]: {
+        [`${JJ} Banner|meta|rot2|side`]: {
           positions: [{
-            block: `${tt} Banner|meta|rot2|side`,
+            block: `${JJ} Banner|meta|rot2|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${tt} Banner Flag|meta|rot2|side`,
+            block: `_${JJ} Banner Flag|meta|rot2|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${tt} Banner|meta|rot3|side`]: {
+        [`${JJ} Banner|meta|rot3|side`]: {
           positions: [{
-            block: `${tt} Banner|meta|rot3|side`,
+            block: `${JJ} Banner|meta|rot3|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${tt} Banner Flag|meta|rot3|side`,
+            block: `_${JJ} Banner Flag|meta|rot3|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${tt} Banner|meta|rot4|side`]: {
+        [`${JJ} Banner|meta|rot4|side`]: {
           positions: [{
-            block: `${tt} Banner|meta|rot4|side`,
+            block: `${JJ} Banner|meta|rot4|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${tt} Banner Flag|meta|rot4|side`,
+            block: `_${JJ} Banner Flag|meta|rot4|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${tt} Banner|meta|rot1|top`]: {
+        [`${JJ} Banner|meta|rot1|top`]: {
           positions: [{
-            block: `${tt} Banner|meta|rot1|top`,
+            block: `${JJ} Banner|meta|rot1|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${tt} Banner Flag`,
+            block: `_${JJ} Banner Flag`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${tt} Banner|meta|rot2|top`]: {
+        [`${JJ} Banner|meta|rot2|top`]: {
           positions: [{
-            block: `${tt} Banner|meta|rot2|top`,
+            block: `${JJ} Banner|meta|rot2|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${tt} Banner Flag|meta|rot2|top`,
+            block: `_${JJ} Banner Flag|meta|rot2|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${tt} Banner|meta|rot3|top`]: {
+        [`${JJ} Banner|meta|rot3|top`]: {
           positions: [{
-            block: `${tt} Banner|meta|rot3|top`,
+            block: `${JJ} Banner|meta|rot3|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${tt} Banner Flag|meta|rot3|top`,
+            block: `_${JJ} Banner Flag|meta|rot3|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${tt} Banner|meta|rot4|top`]: {
+        [`${JJ} Banner|meta|rot4|top`]: {
           positions: [{
-            block: `${tt} Banner|meta|rot4|top`,
+            block: `${JJ} Banner|meta|rot4|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${tt} Banner Flag|meta|rot4|top`,
+            block: `_${JJ} Banner Flag|meta|rot4|top`,
             x: 0,
             y: -1,
             z: 0
@@ -3643,96 +3643,96 @@ export const modules = {
       }
     }
 
-    function Qt(tt) {
-      const jt = (0, Kt.bc)(tt);
+    function xJ(JJ) {
+      const ZJ = (0, nJ.hc)(JJ);
       return {
-        [jt]: {
+        [ZJ]: {
           positions: [{
-            block: jt,
+            block: ZJ,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${jt} Top Left`,
+            block: `_${ZJ} Top Left`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${jt} Top Right`,
+            block: `_${ZJ} Top Right`,
             x: -1,
             y: 1,
             z: 0
           }, {
-            block: `_${jt} Bottom Right`,
+            block: `_${ZJ} Bottom Right`,
             x: -1,
             y: 0,
             z: 0
           }]
         },
-        [`${jt}|meta|rot2`]: {
+        [`${ZJ}|meta|rot2`]: {
           positions: [{
-            block: `${jt}|meta|rot2`,
+            block: `${ZJ}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${jt} Top Left|meta|rot2`,
+            block: `_${ZJ} Top Left|meta|rot2`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${jt} Top Right|meta|rot2`,
+            block: `_${ZJ} Top Right|meta|rot2`,
             x: 0,
             y: 1,
             z: 1
           }, {
-            block: `_${jt} Bottom Right|meta|rot2`,
+            block: `_${ZJ} Bottom Right|meta|rot2`,
             x: 0,
             y: 0,
             z: 1
           }]
         },
-        [`${jt}|meta|rot3`]: {
+        [`${ZJ}|meta|rot3`]: {
           positions: [{
-            block: `${jt}|meta|rot3`,
+            block: `${ZJ}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${jt} Top Left|meta|rot3`,
+            block: `_${ZJ} Top Left|meta|rot3`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${jt} Top Right|meta|rot3`,
+            block: `_${ZJ} Top Right|meta|rot3`,
             x: 1,
             y: 1,
             z: 0
           }, {
-            block: `_${jt} Bottom Right|meta|rot3`,
+            block: `_${ZJ} Bottom Right|meta|rot3`,
             x: 1,
             y: 0,
             z: 0
           }]
         },
-        [`${jt}|meta|rot4`]: {
+        [`${ZJ}|meta|rot4`]: {
           positions: [{
-            block: `${jt}|meta|rot4`,
+            block: `${ZJ}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${jt} Top Left|meta|rot4`,
+            block: `_${ZJ} Top Left|meta|rot4`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${jt} Top Right|meta|rot4`,
+            block: `_${ZJ} Top Right|meta|rot4`,
             x: 0,
             y: 1,
             z: -1
           }, {
-            block: `_${jt} Bottom Right|meta|rot4`,
+            block: `_${ZJ} Bottom Right|meta|rot4`,
             x: 0,
             y: 0,
             z: -1
@@ -3741,77 +3741,77 @@ export const modules = {
       }
     }
 
-    function Ct(tt) {
-      const jt = `_${tt} Back`,
-        bt = `_${tt} Dish`;
+    function FJ(JJ) {
+      const ZJ = `_${JJ} Back`,
+        cJ = `_${JJ} Dish`;
       return {
-        [tt]: {
+        [JJ]: {
           positions: [{
-            block: tt,
+            block: JJ,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: jt,
+            block: ZJ,
             x: 0,
             y: 0,
             z: -1
           }, {
-            block: bt,
+            block: cJ,
             x: 0,
             y: 1,
             z: -1
           }]
         },
-        [`${tt}|meta|rot2`]: {
+        [`${JJ}|meta|rot2`]: {
           positions: [{
-            block: `${tt}|meta|rot2`,
+            block: `${JJ}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${jt}|meta|rot2`,
+            block: `${ZJ}|meta|rot2`,
             x: -1,
             y: 0,
             z: 0
           }, {
-            block: `${bt}|meta|rot2`,
+            block: `${cJ}|meta|rot2`,
             x: -1,
             y: 1,
             z: 0
           }]
         },
-        [`${tt}|meta|rot3`]: {
+        [`${JJ}|meta|rot3`]: {
           positions: [{
-            block: `${tt}|meta|rot3`,
+            block: `${JJ}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${jt}|meta|rot3`,
+            block: `${ZJ}|meta|rot3`,
             x: 0,
             y: 0,
             z: 1
           }, {
-            block: `${bt}|meta|rot3`,
+            block: `${cJ}|meta|rot3`,
             x: 0,
             y: 1,
             z: 1
           }]
         },
-        [`${tt}|meta|rot4`]: {
+        [`${JJ}|meta|rot4`]: {
           positions: [{
-            block: `${tt}|meta|rot4`,
+            block: `${JJ}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${jt}|meta|rot4`,
+            block: `${ZJ}|meta|rot4`,
             x: 1,
             y: 0,
             z: 0
           }, {
-            block: `${bt}|meta|rot4`,
+            block: `${cJ}|meta|rot4`,
             x: 1,
             y: 1,
             z: 0
@@ -3820,22 +3820,22 @@ export const modules = {
       }
     }
 
-    function Jt(tt) {
-      const jt = `Small ${tt} Pod`;
+    function iJ(JJ) {
+      const ZJ = `Small ${JJ} Pod`;
       return {
-        [jt]: {
+        [ZJ]: {
           positions: [{
-            block: jt,
+            block: ZJ,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_Small ${tt} Pod Mid`,
+            block: `_Small ${JJ} Pod Mid`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_Small ${tt} Pod Top`,
+            block: `_Small ${JJ} Pod Top`,
             x: 0,
             y: 2,
             z: 0
@@ -3843,286 +3843,286 @@ export const modules = {
         }
       }
     }
-    for (const pt in Wt) {
-      for (const tt of Wt[pt].positions)
-        if (tt.id = qt.h[tt.block].id, pt === tt.block && (0 !== tt.x || 0 !== tt.y || 0 !== tt.z)) throw new Error(`Multiblock "${pt}" has main block "${tt.block}" at non-origin position (${tt.x}, ${tt.y}, ${tt.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
-      Wt[qt.h[pt].id] = Wt[pt]
+    for (const SJ in WJ) {
+      for (const JJ of WJ[SJ].positions)
+        if (JJ.id = sJ.k[JJ.block].id, SJ === JJ.block && (0 !== JJ.x || 0 !== JJ.y || 0 !== JJ.z)) throw new Error(`Multiblock "${SJ}" has main block "${JJ.block}" at non-origin position (${JJ.x}, ${JJ.y}, ${JJ.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
+      WJ[sJ.k[SJ].id] = WJ[SJ]
     }
-    const Vt = {};
-    for (const pt in Wt)
+    const hJ = {};
+    for (const SJ in WJ)
       for (const {
-          block: tt,
-          x: jt,
-          y: bt,
-          z: dt
+          block: JJ,
+          x: ZJ,
+          y: cJ,
+          z: eJ
         }
-        of Wt[pt].positions) {
-        const Kt = {
-          mainMultiblock: pt,
-          compX: jt,
-          compY: bt,
-          compZ: dt
+        of WJ[SJ].positions) {
+        const nJ = {
+          mainMultiblock: SJ,
+          compX: ZJ,
+          compY: cJ,
+          compZ: eJ
         };
-        Vt[tt] = Kt, Vt[qt.h[tt].id] = Kt
+        hJ[JJ] = nJ, hJ[sJ.k[JJ].id] = nJ
       }
   },
-  39725: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Qt,
-      d: () => Dt
+  39722: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => xJ,
+      e: () => PJ
     });
-    var dt = bt(5751),
-      qt = bt(5800),
-      Kt = bt(5803);
-    const Wt = qt.u.map((tt => {
+    var eJ = cJ(5835),
+      sJ = cJ(5878),
+      nJ = cJ(5887);
+    const WJ = sJ.p.map((JJ => {
       let {
-        dx: jt,
-        dz: bt
-      } = tt;
-      return [jt, 0, bt]
+        dx: ZJ,
+        dz: cJ
+      } = JJ;
+      return [ZJ, 0, cJ]
     }));
 
-    function Dt(tt) {
-      const jt = dt.h[tt];
-      return !!jt && tt !== dt.d && !jt.model && !jt.zp && !1 !== jt.solid && !jt.Qn
+    function PJ(JJ) {
+      const ZJ = eJ.k[JJ];
+      return !!ZJ && JJ !== eJ.d && !ZJ.model && !ZJ.BR && !1 !== ZJ.solid && !ZJ.Yg
     }
-    class Qt {
-      constructor(tt) {
-        this.model = tt, this.reshapeOffsets = [...Wt, [0, -1, 0]]
+    class xJ {
+      constructor(JJ) {
+        this.model = JJ, this.reshapeOffsets = [...WJ, [0, -1, 0]]
       }
-      handles(tt) {
-        const jt = dt.h[tt];
-        return (null === jt || void 0 === jt ? void 0 : jt.model) === this.model && void 0 !== jt.attachedTop
+      handles(JJ) {
+        const ZJ = eJ.k[JJ];
+        return (null === ZJ || void 0 === ZJ ? void 0 : ZJ.model) === this.model && void 0 !== ZJ.attachedTop
       }
-      affects(tt) {
-        return this.handles(tt) || Dt(tt) || (0, Kt.D)(dt.h[tt])
+      affects(JJ) {
+        return this.handles(JJ) || PJ(JJ) || (0, nJ.w)(eJ.k[JJ])
       }
-      shape(tt, jt, bt, Wt, Qt) {
-        let Ct = this.handles(tt(jt, bt + 1, Wt)) ? qt.k : 0;
-        return qt.u.forEach(((Qt, Jt) => {
+      shape(JJ, ZJ, cJ, WJ, xJ) {
+        let FJ = this.handles(JJ(ZJ, cJ + 1, WJ)) ? sJ.h : 0;
+        return sJ.p.forEach(((xJ, iJ) => {
           let {
-            dx: Vt,
-            dz: pt
-          } = Qt;
-          const It = tt(jt + Vt, bt, Wt + pt);
-          (this.handles(It) || Dt(It) || function(tt, jt) {
-            const bt = dt.h[tt];
-            return (0, Kt.D)(bt) && (0, Kt.x)(bt.meta.rot) === (0 !== qt.u[jt].dx)
-          }(It, Jt)) && (Ct |= 1 << Jt)
-        })), (0, dt.j)((0, qt.m)(dt.h[Qt].meta.rootName, Ct))
+            dx: hJ,
+            dz: SJ
+          } = xJ;
+          const RJ = JJ(ZJ + hJ, cJ, WJ + SJ);
+          (this.handles(RJ) || PJ(RJ) || function(JJ, ZJ) {
+            const cJ = eJ.k[JJ];
+            return (0, nJ.w)(cJ) && (0, nJ.t)(cJ.meta.rot) === (0 !== sJ.p[ZJ].dx)
+          }(RJ, iJ)) && (FJ |= 1 << iJ)
+        })), (0, eJ.m)((0, sJ.k)(eJ.k[xJ].meta.rootName, FJ))
       }
     }
   },
-  39514: (tt, jt, bt) => {
-    function dt(tt, jt) {
-      var bt;
-      jt || (jt = {});
-      const dt = null !== (bt = jt.customAttributes) && void 0 !== bt ? bt : {};
-      var qt, Kt, Wt;
-      "Gun" === (null === tt || void 0 === tt ? void 0 : tt.type) && (dt.shotsLeft = null !== (qt = null !== (Kt = dt.shotsLeft) && void 0 !== Kt ? Kt : null === (Wt = dt.gunStats) || void 0 === Wt ? void 0 : Wt.clipSize) && void 0 !== qt ? qt : tt.clipSize);
-      if (dt.enchantmentTier && (dt.enchantmentTier = dt.enchantmentTier.toString()), dt.enchantments)
-        for (const Vt in dt.enchantments) {
-          const tt = dt.enchantments[Vt];
-          if ("number" !== typeof tt) {
-            const jt = parseInt(tt);
-            isNaN(jt) || jt < 0 ? dt.enchantments[Vt] = void 0 : dt.enchantments[Vt] = jt > 1e9 ? 1e9 : jt
+  39483: (JJ, ZJ, cJ) => {
+    function eJ(JJ, ZJ) {
+      var cJ;
+      ZJ || (ZJ = {});
+      const eJ = null !== (cJ = ZJ.customAttributes) && void 0 !== cJ ? cJ : {};
+      var sJ, nJ, WJ;
+      "Gun" === (null === JJ || void 0 === JJ ? void 0 : JJ.type) && (eJ.shotsLeft = null !== (sJ = null !== (nJ = eJ.shotsLeft) && void 0 !== nJ ? nJ : null === (WJ = eJ.gunStats) || void 0 === WJ ? void 0 : WJ.clipSize) && void 0 !== sJ ? sJ : JJ.clipSize);
+      if (eJ.enchantmentTier && (eJ.enchantmentTier = eJ.enchantmentTier.toString()), eJ.enchantments)
+        for (const hJ in eJ.enchantments) {
+          const JJ = eJ.enchantments[hJ];
+          if ("number" !== typeof JJ) {
+            const ZJ = parseInt(JJ);
+            isNaN(ZJ) || ZJ < 0 ? eJ.enchantments[hJ] = void 0 : eJ.enchantments[hJ] = ZJ > 1e9 ? 1e9 : ZJ
           }
         }
-      if (dt.enchantmentData)
-        for (const Vt in dt.enchantmentData) {
-          const tt = dt.enchantmentData[Vt];
-          if (!tt) continue;
-          if ("object" !== typeof tt) {
-            dt.enchantmentData[Vt] = void 0;
+      if (eJ.enchantmentData)
+        for (const hJ in eJ.enchantmentData) {
+          const JJ = eJ.enchantmentData[hJ];
+          if (!JJ) continue;
+          if ("object" !== typeof JJ) {
+            eJ.enchantmentData[hJ] = void 0;
             continue
           }
-          const jt = tt.icon,
-            bt = tt.description;
-          var Dt, Qt, Ct, Jt;
-          if ("string" !== typeof jt) dt.enchantmentData[Vt].icon = null !== (Dt = null === jt || void 0 === jt || null === (Qt = jt.toString) || void 0 === Qt ? void 0 : Qt.call(jt)) && void 0 !== Dt ? Dt : void 0;
-          if ("string" !== typeof bt) dt.enchantmentData[Vt].description = null !== (Ct = null === bt || void 0 === bt || null === (Jt = bt.toString) || void 0 === Jt ? void 0 : Jt.call(bt)) && void 0 !== Ct ? Ct : void 0
+          const ZJ = JJ.icon,
+            cJ = JJ.description;
+          var PJ, xJ, FJ, iJ;
+          if ("string" !== typeof ZJ) eJ.enchantmentData[hJ].icon = null !== (PJ = null === ZJ || void 0 === ZJ || null === (xJ = ZJ.toString) || void 0 === xJ ? void 0 : xJ.call(ZJ)) && void 0 !== PJ ? PJ : void 0;
+          if ("string" !== typeof cJ) eJ.enchantmentData[hJ].description = null !== (FJ = null === cJ || void 0 === cJ || null === (iJ = cJ.toString) || void 0 === iJ ? void 0 : iJ.call(cJ)) && void 0 !== FJ ? FJ : void 0
         }
-      return jt.customAttributes = dt, jt
+      return ZJ.customAttributes = eJ, ZJ
     }
-    bt.d(jt, {
-      c: () => dt
+    cJ.d(ZJ, {
+      b: () => eJ
     })
   },
-  39722: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Yt,
-      h: () => rt,
-      l: () => Qt,
-      o: () => Vt,
-      p: () => Nt
+  39714: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => AJ,
+      f: () => pJ,
+      h: () => xJ,
+      j: () => hJ,
+      n: () => bJ
     });
-    var dt = bt(5751),
-      qt = bt(5781),
-      Kt = bt(39725);
-    const Wt = (0, dt.j)("Noticeboard"),
-      Dt = (0, dt.j)("Standing Noticeboard|meta|rot4|lrud");
+    var eJ = cJ(5835),
+      sJ = cJ(5866),
+      nJ = cJ(39722);
+    const WJ = (0, eJ.m)("Noticeboard"),
+      PJ = (0, eJ.m)("Standing Noticeboard|meta|rot4|lrud");
 
-    function Qt(tt) {
-      return Wt <= tt && tt <= Dt
+    function xJ(JJ) {
+      return WJ <= JJ && JJ <= PJ
     }
-    const Ct = new Uint8Array(Dt - Wt + 1);
-    for (let vt = Wt; vt <= Dt; vt++) Ct[vt - Wt] = (0, qt.u)(dt.h[vt].meta.metaStr);
-    const Jt = 64,
-      Vt = Jt * Jt,
-      [pt, It, Tt, nt] = [0, 1, 2, 3];
+    const FJ = new Uint8Array(PJ - WJ + 1);
+    for (let EJ = WJ; EJ <= PJ; EJ++) FJ[EJ - WJ] = (0, sJ.p)(eJ.k[EJ].meta.metaStr);
+    const iJ = 64,
+      hJ = iJ * iJ,
+      [SJ, RJ, CJ, tJ] = [0, 1, 2, 3];
 
-    function ot(tt) {
-      var jt, bt;
-      return "string" === typeof(null === tt || void 0 === tt || null === (jt = tt.persisted) || void 0 === jt || null === (bt = jt.shared) || void 0 === bt ? void 0 : bt.text)
-    }
-
-    function rt(tt) {
-      return ot(tt) && "" !== tt.persisted.shared.text.trim()
+    function gJ(JJ) {
+      var ZJ, cJ;
+      return "string" === typeof(null === JJ || void 0 === JJ || null === (ZJ = JJ.persisted) || void 0 === ZJ || null === (cJ = ZJ.shared) || void 0 === cJ ? void 0 : cJ.text)
     }
 
-    function it(tt, jt) {
-      let [bt, , dt] = jt;
-      const [Kt, , Wt] = qt.z[tt][It];
-      return bt * Kt + dt * Wt
+    function pJ(JJ) {
+      return gJ(JJ) && "" !== JJ.persisted.shared.text.trim()
     }
 
-    function Rt(tt, jt, bt) {
-      return bt[1] - jt[1] || it(tt, jt) - it(tt, bt)
+    function qJ(JJ, ZJ) {
+      let [cJ, , eJ] = ZJ;
+      const [nJ, , WJ] = sJ.r[JJ][RJ];
+      return cJ * nJ + eJ * WJ
     }
 
-    function zt(tt, jt, bt, Kt, Dt) {
-      var Qt;
-      let Jt = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : tt(jt[0], jt[1], jt[2]);
-      if (!(Ct[Jt - Wt] & 1 << bt)) return null;
-      const [Vt, pt, It] = qt.z[Dt][bt], Tt = [jt[0] + Vt, jt[1] + pt, jt[2] + It], nt = tt(Tt[0], Tt[1], Tt[2]), ot = null === (Qt = dt.h[nt]) || void 0 === Qt ? void 0 : Qt.meta;
-      return (null === ot || void 0 === ot ? void 0 : ot.rootId) === Kt && ot.rot === Dt && Ct[nt - Wt] & 1 << (1 ^ bt) ? Tt : null
+    function jJ(JJ, ZJ, cJ) {
+      return cJ[1] - ZJ[1] || qJ(JJ, ZJ) - qJ(JJ, cJ)
     }
 
-    function lt(tt, jt, bt, Kt) {
-      const Wt = tt(jt, bt, Kt);
-      if (!Qt(Wt)) return null;
+    function IJ(JJ, ZJ, cJ, nJ, PJ) {
+      var xJ;
+      let iJ = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : JJ(ZJ[0], ZJ[1], ZJ[2]);
+      if (!(FJ[iJ - WJ] & 1 << cJ)) return null;
+      const [hJ, SJ, RJ] = sJ.r[PJ][cJ], CJ = [ZJ[0] + hJ, ZJ[1] + SJ, ZJ[2] + RJ], tJ = JJ(CJ[0], CJ[1], CJ[2]), gJ = null === (xJ = eJ.k[tJ]) || void 0 === xJ ? void 0 : xJ.meta;
+      return (null === gJ || void 0 === gJ ? void 0 : gJ.rootId) === nJ && gJ.rot === PJ && FJ[tJ - WJ] & 1 << (1 ^ cJ) ? CJ : null
+    }
+
+    function wJ(JJ, ZJ, cJ, nJ) {
+      const WJ = JJ(ZJ, cJ, nJ);
+      if (!xJ(WJ)) return null;
       const {
-        rootId: Dt,
-        rot: Ct
-      } = dt.h[Wt].meta, Vt = (jt, bt) => {
-        let dt = jt,
-          qt = 1;
-        for (let Kt = zt(tt, dt, bt, Dt, Ct); Kt && qt < Jt; Kt = zt(tt, dt, bt, Dt, Ct)) dt = Kt, qt++;
+        rootId: PJ,
+        rot: FJ
+      } = eJ.k[WJ].meta, hJ = (ZJ, cJ) => {
+        let eJ = ZJ,
+          sJ = 1;
+        for (let nJ = IJ(JJ, eJ, cJ, PJ, FJ); nJ && sJ < iJ; nJ = IJ(JJ, eJ, cJ, PJ, FJ)) eJ = nJ, sJ++;
         return {
-          end: dt,
-          cells: qt
+          end: eJ,
+          cells: sJ
         }
-      }, ot = Vt(Vt([jt, bt, Kt], pt).end, Tt).end, rt = Vt(ot, It).cells, [it, , Rt] = qt.z[Ct][It];
-      let lt = 1;
-      tt: for (; lt < Jt; lt++)
-        for (let jt = 0; jt < rt; jt++)
-          if (!zt(tt, [ot[0] + it * jt, ot[1] - lt + 1, ot[2] + Rt * jt], nt, Dt, Ct)) break tt;
+      }, gJ = hJ(hJ([ZJ, cJ, nJ], SJ).end, CJ).end, pJ = hJ(gJ, RJ).cells, [qJ, , jJ] = sJ.r[FJ][RJ];
+      let wJ = 1;
+      JJ: for (; wJ < iJ; wJ++)
+        for (let ZJ = 0; ZJ < pJ; ZJ++)
+          if (!IJ(JJ, [gJ[0] + qJ * ZJ, gJ[1] - wJ + 1, gJ[2] + jJ * ZJ], tJ, PJ, FJ)) break JJ;
       return {
-        anchor: ot,
-        rootId: Dt,
-        rot: Ct,
-        width: rt,
-        height: lt
+        anchor: gJ,
+        rootId: PJ,
+        rot: FJ,
+        width: pJ,
+        height: wJ
       }
     }
 
-    function Bt(tt, jt) {
-      for (const bt of function(tt) {
+    function LJ(JJ, ZJ) {
+      for (const cJ of function(JJ) {
           let {
-            anchor: jt,
-            rot: bt,
-            width: dt,
-            height: Kt
-          } = tt;
-          const [Wt, , Dt] = qt.z[bt][It], Qt = [];
-          for (let qt = 0; qt < Kt; qt++)
-            for (let tt = 0; tt < dt; tt++) Qt.push([jt[0] + Wt * tt, jt[1] - qt, jt[2] + Dt * tt]);
-          return Qt
-        }(tt))
-        if (ot(jt(bt[0], bt[1], bt[2]))) return bt;
+            anchor: ZJ,
+            rot: cJ,
+            width: eJ,
+            height: nJ
+          } = JJ;
+          const [WJ, , PJ] = sJ.r[cJ][RJ], xJ = [];
+          for (let sJ = 0; sJ < nJ; sJ++)
+            for (let JJ = 0; JJ < eJ; JJ++) xJ.push([ZJ[0] + WJ * JJ, ZJ[1] - sJ, ZJ[2] + PJ * JJ]);
+          return xJ
+        }(JJ))
+        if (gJ(ZJ(cJ[0], cJ[1], cJ[2]))) return cJ;
       return null
     }
 
-    function Yt(tt, jt, bt, qt, Kt) {
-      const Wt = tt(bt, qt, Kt);
-      if (!Qt(Wt)) return null;
+    function AJ(JJ, ZJ, cJ, sJ, nJ) {
+      const WJ = JJ(cJ, sJ, nJ);
+      if (!xJ(WJ)) return null;
       const {
-        rootId: Dt,
-        rot: Ct
-      } = dt.h[Wt].meta, Jt = [
-        [bt, qt, Kt]
-      ], pt = new Set([Jt[0].join()]);
-      let It = Jt[0],
-        Tt = null;
-      for (let dt = 0; dt < Jt.length; dt++) {
-        const bt = Jt[dt];
-        if (Rt(Ct, bt, It) < 0 && (It = bt), ot(jt(bt[0], bt[1], bt[2]))) {
-          const jt = lt(tt, bt[0], bt[1], bt[2]);
-          (!Tt || Rt(Ct, jt.anchor, Tt.anchor) < 0) && (Tt = jt)
+        rootId: PJ,
+        rot: FJ
+      } = eJ.k[WJ].meta, iJ = [
+        [cJ, sJ, nJ]
+      ], SJ = new Set([iJ[0].join()]);
+      let RJ = iJ[0],
+        CJ = null;
+      for (let eJ = 0; eJ < iJ.length; eJ++) {
+        const cJ = iJ[eJ];
+        if (jJ(FJ, cJ, RJ) < 0 && (RJ = cJ), gJ(ZJ(cJ[0], cJ[1], cJ[2]))) {
+          const ZJ = wJ(JJ, cJ[0], cJ[1], cJ[2]);
+          (!CJ || jJ(FJ, ZJ.anchor, CJ.anchor) < 0) && (CJ = ZJ)
         }
-        for (let jt = 0; jt < 4 && Jt.length < Vt; jt++) {
-          const dt = zt(tt, bt, jt, Dt, Ct);
-          dt && !pt.has(dt.join()) && (pt.add(dt.join()), Jt.push(dt))
+        for (let ZJ = 0; ZJ < 4 && iJ.length < hJ; ZJ++) {
+          const eJ = IJ(JJ, cJ, ZJ, PJ, FJ);
+          eJ && !SJ.has(eJ.join()) && (SJ.add(eJ.join()), iJ.push(eJ))
         }
       }
-      return Tt ??= lt(tt, It[0], It[1], It[2]), {
-        cells: Jt,
-        topLeft: It,
-        rect: Tt,
-        textCell: Bt(Tt, jt)
+      return CJ ??= wJ(JJ, RJ[0], RJ[1], RJ[2]), {
+        cells: iJ,
+        topLeft: RJ,
+        rect: CJ,
+        textCell: LJ(CJ, ZJ)
       }
     }
 
-    function Nt(tt, jt, bt, Wt, Dt) {
-      if (null !== bt && Qt(bt)) {
+    function bJ(JJ, ZJ, cJ, WJ, PJ) {
+      if (null !== cJ && xJ(cJ)) {
         const {
-          rootName: tt,
-          rot: jt
-        } = dt.h[bt].meta;
-        if (qt.z[jt].some((tt => {
-            let [jt, bt, dt] = tt;
-            return jt === Wt[0] && bt === Wt[1] && dt === Wt[2]
+          rootName: JJ,
+          rot: ZJ
+        } = eJ.k[cJ].meta;
+        if (sJ.r[ZJ].some((JJ => {
+            let [ZJ, cJ, eJ] = JJ;
+            return ZJ === WJ[0] && cJ === WJ[1] && eJ === WJ[2]
           }))) return {
-          root: tt,
-          rot: jt
+          root: JJ,
+          rot: ZJ
         }
       }
-      const [Ct, Jt] = qt.p[Dt], Vt = tt(jt[0] - Ct, jt[1], jt[2] - Jt);
+      const [FJ, iJ] = sJ.j[PJ], hJ = JJ(ZJ[0] - FJ, ZJ[1], ZJ[2] - iJ);
       return {
-        root: (0, Kt.d)(Vt) ? qt.F : qt.C,
-        rot: Dt
+        root: (0, nJ.e)(hJ) ? sJ.y : sJ.u,
+        rot: PJ
       }
     }
   },
-  39719: (tt, jt, bt) => {
-    bt.d(jt, {
-      A: () => pt,
-      d: () => rt,
-      g: () => zt,
-      j: () => Yt,
-      l: () => Nt,
-      o: () => Tt,
-      p: () => Vt,
-      t: () => It,
-      v: () => vt,
-      y: () => Ot
+  39712: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      A: () => SJ,
+      d: () => pJ,
+      e: () => IJ,
+      f: () => AJ,
+      i: () => bJ,
+      j: () => CJ,
+      n: () => hJ,
+      r: () => RJ,
+      t: () => EJ,
+      w: () => HJ
     });
-    var dt = bt(7407),
-      qt = bt(38504),
-      Kt = bt(5751);
-    const Wt = (0, Kt.j)("Water"),
-      Dt = (0, Kt.j)("Lava"),
-      Qt = (0, Kt.j)("Air"),
-      Ct = {
+    var eJ = cJ(7537),
+      sJ = cJ(38543),
+      nJ = cJ(5835);
+    const WJ = (0, nJ.m)("Water"),
+      PJ = (0, nJ.m)("Lava"),
+      xJ = (0, nJ.m)("Air"),
+      FJ = {
         physicsState: {
-          type: dt.t.CAR,
-          tier: dt.l.KART
+          type: eJ.o.CAR,
+          tier: eJ.f.KART
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null
       },
-      Jt = {
+      iJ = {
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null,
@@ -4131,41 +4131,41 @@ export const modules = {
           localOffset: [0, .75, -.35]
         }]
       },
-      Vt = {
+      hJ = {
         Boat: {
           meshItemName: "INTERNAL_MESH_Boat",
           physicsState: {
-            type: dt.t.BOAT,
-            tier: dt.i.WOOD
+            type: eJ.o.BOAT,
+            tier: eJ.e.WOOD
           },
-          validBlockIds: [Wt, Dt],
+          validBlockIds: [WJ, PJ],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         "Obsidian Boat": {
           meshItemName: "INTERNAL_MESH_Obsidian Boat",
           physicsState: {
-            type: dt.t.BOAT,
-            tier: dt.i.OBSIDIAN
+            type: eJ.o.BOAT,
+            tier: eJ.e.OBSIDIAN
           },
-          validBlockIds: [Wt, Dt],
+          validBlockIds: [WJ, PJ],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Speedboat: {
           meshItemName: "INTERNAL_MESH_Speedboat",
           physicsState: {
-            type: dt.t.BOAT,
-            tier: dt.i.SPEED
+            type: eJ.o.BOAT,
+            tier: eJ.e.SPEED
           },
-          validBlockIds: [Wt],
+          validBlockIds: [WJ],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Hovercraft: {
           meshItemName: "INTERNAL_MESH_Hovercraft",
           physicsState: {
-            type: dt.t.HOVERCRAFT,
+            type: eJ.o.HOVERCRAFT,
             tier: null
           },
           validBlockIds: "solidBlocksOrFluid",
@@ -4173,74 +4173,74 @@ export const modules = {
           placeSound: null
         },
         "Yellow Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_Yellow Kart"
         },
         "White Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_White Kart"
         },
         "Red Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_Red Kart"
         },
         "Purple Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_Purple Kart"
         },
         "Pink Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_Pink Kart"
         },
         "Orange Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_Orange Kart"
         },
         "Magenta Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_Magenta Kart"
         },
         "Lime Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_Lime Kart"
         },
         "Light Gray Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_Light Gray Kart"
         },
         "Light Blue Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_Light Blue Kart"
         },
         "Green Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_Green Kart"
         },
         "Gray Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_Gray Kart"
         },
         "Cyan Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_Cyan Kart"
         },
         "Brown Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_Brown Kart"
         },
         "Blue Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_Blue Kart"
         },
         "Black Kart": {
-          ...Ct,
+          ...FJ,
           meshItemName: "INTERNAL_MESH_Black Kart"
         },
         "Off Roader": {
           meshItemName: "INTERNAL_MESH_Off Roader",
           physicsState: {
-            type: dt.t.CAR,
-            tier: dt.l.OFF_ROADER
+            type: eJ.o.CAR,
+            tier: eJ.f.OFF_ROADER
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -4254,42 +4254,42 @@ export const modules = {
           }]
         },
         "Gold Mining Drill": {
-          ...Jt,
+          ...iJ,
           meshItemName: "INTERNAL_MESH_Gold Mining Drill",
           physicsState: {
-            type: dt.t.CAR,
-            tier: dt.l.GOLD_MINING_DRILL
+            type: eJ.o.CAR,
+            tier: eJ.f.GOLD_MINING_DRILL
           }
         },
         "Iron Mining Drill": {
-          ...Jt,
+          ...iJ,
           meshItemName: "INTERNAL_MESH_Iron Mining Drill",
           physicsState: {
-            type: dt.t.CAR,
-            tier: dt.l.IRON_MINING_DRILL
+            type: eJ.o.CAR,
+            tier: eJ.f.IRON_MINING_DRILL
           }
         },
         "Diamond Mining Drill": {
-          ...Jt,
+          ...iJ,
           meshItemName: "INTERNAL_MESH_Diamond Mining Drill",
           physicsState: {
-            type: dt.t.CAR,
-            tier: dt.l.DIAMOND_MINING_DRILL
+            type: eJ.o.CAR,
+            tier: eJ.f.DIAMOND_MINING_DRILL
           }
         },
         "Moonstone Mining Drill": {
-          ...Jt,
+          ...iJ,
           meshItemName: "INTERNAL_MESH_Moonstone Mining Drill",
           physicsState: {
-            type: dt.t.CAR,
-            tier: dt.l.MOONSTONE_MINING_DRILL
+            type: eJ.o.CAR,
+            tier: eJ.f.MOONSTONE_MINING_DRILL
           }
         },
         "Armored Car": {
           meshItemName: "INTERNAL_MESH_Armored Car",
           physicsState: {
-            type: dt.t.CAR,
-            tier: dt.l.ARMORED_CAR
+            type: eJ.o.CAR,
+            tier: eJ.f.ARMORED_CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -4305,275 +4305,275 @@ export const modules = {
         "Light Blue Car": {
           meshItemName: "INTERNAL_MESH_Car",
           physicsState: {
-            type: dt.t.CAR,
-            tier: dt.l.CAR
+            type: eJ.o.CAR,
+            tier: eJ.f.CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
           placeSound: null
         }
       },
-      pt = Object.values(Vt).map((tt => tt.meshItemName));
+      SJ = Object.values(hJ).map((JJ => JJ.meshItemName));
 
-    function It(tt) {
-      for (const jt of qt.e)
-        if (Vt[jt].meshItemName === tt) return jt;
+    function RJ(JJ) {
+      for (const ZJ of sJ.c)
+        if (hJ[ZJ].meshItemName === JJ) return ZJ;
       return null
     }
 
-    function Tt(tt, jt) {
-      const bt = tt.validBlockIds;
-      if (Array.isArray(bt)) return bt.includes(jt);
-      if (jt === Qt) return !1;
-      if ("solidBlocks" === bt) return !0 !== Kt.h[jt].zp;
-      if ("solidBlocksOrFluid" === bt) return !0;
-      throw new Error(`Unsupported validBlockIds for ${jt}: ${JSON.stringify(bt)}`)
+    function CJ(JJ, ZJ) {
+      const cJ = JJ.validBlockIds;
+      if (Array.isArray(cJ)) return cJ.includes(ZJ);
+      if (ZJ === xJ) return !1;
+      if ("solidBlocks" === cJ) return !0 !== nJ.k[ZJ].BR;
+      if ("solidBlocksOrFluid" === cJ) return !0;
+      throw new Error(`Unsupported validBlockIds for ${ZJ}: ${JSON.stringify(cJ)}`)
     }
-    const nt = {
+    const tJ = {
         meshAttachment: {
           size: .12,
           offset: [0, 1.8, -.24],
           rotation: [0, 0, 0]
         }
       },
-      ot = {
+      gJ = {
         "Yellow Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.YELLOW
+            type: eJ.o.BALLOON,
+            tier: eJ.c.YELLOW
           }
         },
         "White Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.WHITE
+            type: eJ.o.BALLOON,
+            tier: eJ.c.WHITE
           }
         },
         "Red Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.RED
+            type: eJ.o.BALLOON,
+            tier: eJ.c.RED
           }
         },
         "Purple Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.PURPLE
+            type: eJ.o.BALLOON,
+            tier: eJ.c.PURPLE
           }
         },
         "Pink Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.PINK
+            type: eJ.o.BALLOON,
+            tier: eJ.c.PINK
           }
         },
         "Orange Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.ORANGE
+            type: eJ.o.BALLOON,
+            tier: eJ.c.ORANGE
           }
         },
         "Magenta Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.MAGENTA
+            type: eJ.o.BALLOON,
+            tier: eJ.c.MAGENTA
           }
         },
         "Lime Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.LIME
+            type: eJ.o.BALLOON,
+            tier: eJ.c.LIME
           }
         },
         "Light Gray Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.LIGHT_GRAY
+            type: eJ.o.BALLOON,
+            tier: eJ.c.LIGHT_GRAY
           }
         },
         "Light Blue Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.LIGHT_BLUE
+            type: eJ.o.BALLOON,
+            tier: eJ.c.LIGHT_BLUE
           }
         },
         "Green Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.GREEN
+            type: eJ.o.BALLOON,
+            tier: eJ.c.GREEN
           }
         },
         "Gray Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.GRAY
+            type: eJ.o.BALLOON,
+            tier: eJ.c.GRAY
           }
         },
         "Cyan Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.CYAN
+            type: eJ.o.BALLOON,
+            tier: eJ.c.CYAN
           }
         },
         "Brown Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.BROWN
+            type: eJ.o.BALLOON,
+            tier: eJ.c.BROWN
           }
         },
         "Blue Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.BLUE
+            type: eJ.o.BALLOON,
+            tier: eJ.c.BLUE
           }
         },
         "Black Balloon": {
-          ...nt,
+          ...tJ,
           physicsState: {
-            type: dt.t.BALLOON,
-            tier: dt.e.BLACK
+            type: eJ.o.BALLOON,
+            tier: eJ.c.BLACK
           }
         }
       };
 
-    function rt(tt) {
-      var jt;
-      return null === tt || void 0 === tt ? null : null !== (jt = ot[tt]) && void 0 !== jt ? jt : null
+    function pJ(JJ) {
+      var ZJ;
+      return null === JJ || void 0 === JJ ? null : null !== (ZJ = gJ[JJ]) && void 0 !== ZJ ? ZJ : null
     }
-    const it = {
+    const qJ = {
         meshAttachment: {
           size: 3,
           offset: [0, .72, .3],
           rotation: [-Math.PI / 2, Math.PI, Math.PI]
         }
       },
-      Rt = {
+      jJ = {
         "Wood Hang Glider": {
-          ...it,
+          ...qJ,
           physicsState: {
-            type: dt.t.GLIDER,
-            tier: dt.o.WOOD
+            type: eJ.o.GLIDER,
+            tier: eJ.i.WOOD
           }
         },
         "Iron Hang Glider": {
-          ...it,
+          ...qJ,
           physicsState: {
-            type: dt.t.GLIDER,
-            tier: dt.o.IRON
+            type: eJ.o.GLIDER,
+            tier: eJ.i.IRON
           }
         },
         "Gold Hang Glider": {
-          ...it,
+          ...qJ,
           physicsState: {
-            type: dt.t.GLIDER,
-            tier: dt.o.GOLD
+            type: eJ.o.GLIDER,
+            tier: eJ.i.GOLD
           }
         },
         "Diamond Hang Glider": {
-          ...it,
+          ...qJ,
           physicsState: {
-            type: dt.t.GLIDER,
-            tier: dt.o.DIAMOND
+            type: eJ.o.GLIDER,
+            tier: eJ.i.DIAMOND
           }
         }
       };
 
-    function zt(tt) {
-      var jt;
-      return null === tt || void 0 === tt ? null : null !== (jt = Rt[tt]) && void 0 !== jt ? jt : null
+    function IJ(JJ) {
+      var ZJ;
+      return null === JJ || void 0 === JJ ? null : null !== (ZJ = jJ[JJ]) && void 0 !== ZJ ? ZJ : null
     }
-    const lt = new Set(Object.values(ot).map((tt => tt.physicsState.type))),
-      Bt = new Set(Object.values(Rt).map((tt => tt.physicsState.type)));
+    const wJ = new Set(Object.values(gJ).map((JJ => JJ.physicsState.type))),
+      LJ = new Set(Object.values(jJ).map((JJ => JJ.physicsState.type)));
 
-    function Yt(tt) {
-      return lt.has(tt)
-    }
-
-    function Nt(tt) {
-      return Bt.has(tt)
+    function AJ(JJ) {
+      return wJ.has(JJ)
     }
 
-    function vt(tt) {
-      return tt === dt.t.DEFAULT || function(tt) {
-        return lt.has(tt) || Bt.has(tt)
-      }(tt)
+    function bJ(JJ) {
+      return LJ.has(JJ)
     }
 
-    function Ot(tt) {
-      return !vt(tt) && tt !== dt.t.SLEEPING
+    function EJ(JJ) {
+      return JJ === eJ.o.DEFAULT || function(JJ) {
+        return wJ.has(JJ) || LJ.has(JJ)
+      }(JJ)
+    }
+
+    function HJ(JJ) {
+      return !EJ(JJ) && JJ !== eJ.o.SLEEPING
     }
   },
-  7407: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => Wt,
-      i: () => qt,
-      l: () => Qt,
-      o: () => Kt,
-      p: () => Ct,
-      t: () => dt,
-      u: () => Dt
+  7537: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => WJ,
+      e: () => sJ,
+      f: () => xJ,
+      i: () => nJ,
+      k: () => FJ,
+      o: () => eJ,
+      r: () => PJ
     });
-    let dt = function(tt) {
-        return tt[tt.DEFAULT = 0] = "DEFAULT", tt[tt.BOAT = 1] = "BOAT", tt[tt.GLIDER = 2] = "GLIDER", tt[tt.BALLOON = 3] = "BALLOON", tt[tt.SLEEPING = 4] = "SLEEPING", tt[tt.RIDING_MOB = 5] = "RIDING_MOB", tt[tt.CAR = 6] = "CAR", tt[tt.HOVERCRAFT = 7] = "HOVERCRAFT", tt
+    let eJ = function(JJ) {
+        return JJ[JJ.DEFAULT = 0] = "DEFAULT", JJ[JJ.BOAT = 1] = "BOAT", JJ[JJ.GLIDER = 2] = "GLIDER", JJ[JJ.BALLOON = 3] = "BALLOON", JJ[JJ.SLEEPING = 4] = "SLEEPING", JJ[JJ.RIDING_MOB = 5] = "RIDING_MOB", JJ[JJ.CAR = 6] = "CAR", JJ[JJ.HOVERCRAFT = 7] = "HOVERCRAFT", JJ
       }({}),
-      qt = function(tt) {
-        return tt[tt.WOOD = 0] = "WOOD", tt[tt.OBSIDIAN = 1] = "OBSIDIAN", tt[tt.SPEED = 2] = "SPEED", tt
+      sJ = function(JJ) {
+        return JJ[JJ.WOOD = 0] = "WOOD", JJ[JJ.OBSIDIAN = 1] = "OBSIDIAN", JJ[JJ.SPEED = 2] = "SPEED", JJ
       }({}),
-      Kt = function(tt) {
-        return tt[tt.WOOD = 0] = "WOOD", tt[tt.IRON = 1] = "IRON", tt[tt.GOLD = 2] = "GOLD", tt[tt.DIAMOND = 3] = "DIAMOND", tt
+      nJ = function(JJ) {
+        return JJ[JJ.WOOD = 0] = "WOOD", JJ[JJ.IRON = 1] = "IRON", JJ[JJ.GOLD = 2] = "GOLD", JJ[JJ.DIAMOND = 3] = "DIAMOND", JJ
       }({}),
-      Wt = function(tt) {
-        return tt[tt.YELLOW = 0] = "YELLOW", tt[tt.WHITE = 1] = "WHITE", tt[tt.RED = 2] = "RED", tt[tt.PURPLE = 3] = "PURPLE", tt[tt.PINK = 4] = "PINK", tt[tt.ORANGE = 5] = "ORANGE", tt[tt.MAGENTA = 6] = "MAGENTA", tt[tt.LIME = 7] = "LIME", tt[tt.LIGHT_GRAY = 8] = "LIGHT_GRAY", tt[tt.LIGHT_BLUE = 9] = "LIGHT_BLUE", tt[tt.GREEN = 10] = "GREEN", tt[tt.GRAY = 11] = "GRAY", tt[tt.CYAN = 12] = "CYAN", tt[tt.BROWN = 13] = "BROWN", tt[tt.BLUE = 14] = "BLUE", tt[tt.BLACK = 15] = "BLACK", tt
+      WJ = function(JJ) {
+        return JJ[JJ.YELLOW = 0] = "YELLOW", JJ[JJ.WHITE = 1] = "WHITE", JJ[JJ.RED = 2] = "RED", JJ[JJ.PURPLE = 3] = "PURPLE", JJ[JJ.PINK = 4] = "PINK", JJ[JJ.ORANGE = 5] = "ORANGE", JJ[JJ.MAGENTA = 6] = "MAGENTA", JJ[JJ.LIME = 7] = "LIME", JJ[JJ.LIGHT_GRAY = 8] = "LIGHT_GRAY", JJ[JJ.LIGHT_BLUE = 9] = "LIGHT_BLUE", JJ[JJ.GREEN = 10] = "GREEN", JJ[JJ.GRAY = 11] = "GRAY", JJ[JJ.CYAN = 12] = "CYAN", JJ[JJ.BROWN = 13] = "BROWN", JJ[JJ.BLUE = 14] = "BLUE", JJ[JJ.BLACK = 15] = "BLACK", JJ
       }({}),
-      Dt = function(tt) {
-        return tt[tt.ROTATION_1 = 0] = "ROTATION_1", tt[tt.ROTATION_2 = 1] = "ROTATION_2", tt[tt.ROTATION_3 = 2] = "ROTATION_3", tt[tt.ROTATION_4 = 3] = "ROTATION_4", tt
+      PJ = function(JJ) {
+        return JJ[JJ.ROTATION_1 = 0] = "ROTATION_1", JJ[JJ.ROTATION_2 = 1] = "ROTATION_2", JJ[JJ.ROTATION_3 = 2] = "ROTATION_3", JJ[JJ.ROTATION_4 = 3] = "ROTATION_4", JJ
       }({}),
-      Qt = function(tt) {
-        return tt[tt.KART = 0] = "KART", tt[tt.OFF_ROADER = 1] = "OFF_ROADER", tt[tt.CAR = 2] = "CAR", tt[tt.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", tt[tt.ARMORED_CAR = 4] = "ARMORED_CAR", tt[tt.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", tt[tt.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", tt[tt.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", tt
+      xJ = function(JJ) {
+        return JJ[JJ.KART = 0] = "KART", JJ[JJ.OFF_ROADER = 1] = "OFF_ROADER", JJ[JJ.CAR = 2] = "CAR", JJ[JJ.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", JJ[JJ.ARMORED_CAR = 4] = "ARMORED_CAR", JJ[JJ.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", JJ[JJ.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", JJ[JJ.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", JJ
       }({});
-    dt.DEFAULT, dt.BOAT, qt.SPEED, dt.GLIDER, Kt.DIAMOND, dt.BALLOON, Wt.BLACK, dt.SLEEPING, Dt.ROTATION_4, dt.RIDING_MOB, dt.CAR, Qt.MOONSTONE_MINING_DRILL, dt.HOVERCRAFT;
-    let Ct = function(tt) {
-      return tt[tt.NORMAL = 0] = "NORMAL", tt[tt.GLIDING = 1] = "GLIDING", tt[tt.FLOATING = 2] = "FLOATING", tt
+    eJ.DEFAULT, eJ.BOAT, sJ.SPEED, eJ.GLIDER, nJ.DIAMOND, eJ.BALLOON, WJ.BLACK, eJ.SLEEPING, PJ.ROTATION_4, eJ.RIDING_MOB, eJ.CAR, xJ.MOONSTONE_MINING_DRILL, eJ.HOVERCRAFT;
+    let FJ = function(JJ) {
+      return JJ[JJ.NORMAL = 0] = "NORMAL", JJ[JJ.GLIDING = 1] = "GLIDING", JJ[JJ.FLOATING = 2] = "FLOATING", JJ
     }({})
   },
-  39727: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Kt,
-      g: () => Wt,
-      h: () => qt,
-      k: () => Dt
+  39725: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => nJ,
+      g: () => WJ,
+      i: () => sJ,
+      l: () => PJ
     });
-    var dt = bt(357);
-    const qt = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...bt(637).x.map((tt => `${tt} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...dt.k, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
-      Kt = ["Obby RPG"];
+    var eJ = cJ(384);
+    const sJ = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...cJ(638).x.map((JJ => `${JJ} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...eJ.h, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
+      nJ = ["Obby RPG"];
 
-    function Wt(tt) {
-      const jt = tt.indexOf("|");
-      return -1 === jt ? {
-        item: tt,
+    function WJ(JJ) {
+      const ZJ = JJ.indexOf("|");
+      return -1 === ZJ ? {
+        item: JJ,
         clientPredictedThrower: null
       } : {
-        item: tt.slice(0, jt),
-        clientPredictedThrower: tt.slice(jt + 1)
+        item: JJ.slice(0, ZJ),
+        clientPredictedThrower: JJ.slice(ZJ + 1)
       }
     }
-    const Dt = [...qt, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
+    const PJ = [...sJ, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

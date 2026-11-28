@@ -1,134 +1,134 @@
 export const id = 145;
 export const ids = [145];
 export const modules = {
-  9901: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Wt,
-      f: () => Kt
+  10051: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => WJ,
+      d: () => nJ
     });
-    var dt = bt(2123);
-    const qt = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      Kt = tt => "string" === typeof tt.icon && "" !== tt.icon && "string" === typeof tt.keycode && qt.test(tt.keycode),
-      Wt = tt => "Space" === tt ? "_" : dt.j[tt]
+    var eJ = cJ(2161);
+    const sJ = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      nJ = JJ => "string" === typeof JJ.icon && "" !== JJ.icon && "string" === typeof JJ.keycode && sJ.test(JJ.keycode),
+      WJ = JJ => "Space" === JJ ? "_" : eJ.i[JJ]
   },
-  38003: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => qt,
-      g: () => Kt
+  38062: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => sJ,
+      g: () => nJ
     });
-    let dt = !1;
+    let eJ = !1;
 
-    function qt() {
-      return dt
+    function sJ() {
+      return eJ
     }
 
-    function Kt(tt) {
-      return dt !== tt && (dt = tt, !0)
+    function nJ(JJ) {
+      return eJ !== JJ && (eJ = JJ, !0)
     }
   },
-  41335: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => dt
+  41488: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => eJ
     });
-    class dt {
-      constructor(tt) {
-        this.events = tt, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
+    class eJ {
+      constructor(JJ) {
+        this.events = JJ, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
       }
-      addSample(tt, jt) {
-        if (null === tt) return this.recent.length = 0, void this.endEpisode(jt);
-        if (this.sampleSum += tt, this.sampleCount++, this.recent.push(tt), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, tt), this.episode.sum += tt, this.episode.count++), this.recent.length < 5) return;
-        const bt = function(tt) {
-          let jt = 0;
-          for (const bt of tt) jt += bt;
-          return jt / tt.length
+      addSample(JJ, ZJ) {
+        if (null === JJ) return this.recent.length = 0, void this.endEpisode(ZJ);
+        if (this.sampleSum += JJ, this.sampleCount++, this.recent.push(JJ), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, JJ), this.episode.sum += JJ, this.episode.count++), this.recent.length < 5) return;
+        const cJ = function(JJ) {
+          let ZJ = 0;
+          for (const cJ of JJ) ZJ += cJ;
+          return ZJ / JJ.length
         }(this.recent);
-        this.minWindowAvg = null === this.minWindowAvg ? bt : Math.min(this.minWindowAvg, bt), null === this.episode && bt < 20 ? (this.episode = {
-          startedAtMs: jt - 5e3,
+        this.minWindowAvg = null === this.minWindowAvg ? cJ : Math.min(this.minWindowAvg, cJ), null === this.episode && cJ < 20 ? (this.episode = {
+          startedAtMs: ZJ - 5e3,
           minFps: Math.min(...this.recent),
-          sum: 5 * bt,
+          sum: 5 * cJ,
           count: 5
-        }, this.events.onEpisodeStarted(bt)) : null !== this.episode && bt >= 25 && this.endEpisode(jt)
+        }, this.events.onEpisodeStarted(cJ)) : null !== this.episode && cJ >= 25 && this.endEpisode(ZJ)
       }
-      endEpisode(tt) {
+      endEpisode(JJ) {
         if (null === this.episode) return;
         const {
-          startedAtMs: jt,
-          minFps: bt,
-          sum: dt,
-          count: qt
+          startedAtMs: ZJ,
+          minFps: cJ,
+          sum: eJ,
+          count: sJ
         } = this.episode;
         this.episode = null, this.events.onEpisodeEnded({
-          startedAtMs: jt,
-          durationMs: tt - jt,
-          minFps: Kt(bt),
-          avgFps: Kt(dt / qt)
+          startedAtMs: ZJ,
+          durationMs: JJ - ZJ,
+          minFps: nJ(cJ),
+          avgFps: nJ(eJ / sJ)
         })
       }
       getTags() {
         return null === this.minWindowAvg ? null : {
-          fps_min_bucket: qt(this.minWindowAvg),
-          fps_avg_bucket: qt(this.sampleSum / this.sampleCount)
+          fps_min_bucket: sJ(this.minWindowAvg),
+          fps_avg_bucket: sJ(this.sampleSum / this.sampleCount)
         }
       }
     }
 
-    function qt(tt) {
-      return tt < 15 ? "<15" : tt < 30 ? "15-30" : tt < 50 ? "30-50" : "50+"
+    function sJ(JJ) {
+      return JJ < 15 ? "<15" : JJ < 30 ? "15-30" : JJ < 50 ? "30-50" : "50+"
     }
 
-    function Kt(tt) {
-      return Math.round(10 * tt) / 10
+    function nJ(JJ) {
+      return Math.round(10 * JJ) / 10
     }
   },
-  41314: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => qt
+  41476: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => sJ
     });
-    var dt = bt(1351);
+    var eJ = cJ(1339);
 
-    function qt(tt) {
-      if ("error" === tt.type) {
+    function sJ(JJ) {
+      if ("error" === JJ.type) {
         const {
-          error: jt,
-          filename: bt
-        } = tt;
-        return jt instanceof Error && (bt.startsWith(window.location.origin) || bt.startsWith("wasm://"))
+          error: ZJ,
+          filename: cJ
+        } = JJ;
+        return ZJ instanceof Error && (cJ.startsWith(window.location.origin) || cJ.startsWith("wasm://"))
       }
-      const jt = tt.reason;
-      if (jt instanceof Error) {
-        var bt;
-        const tt = `${jt.name}: ${jt.message}`;
-        return !(0, dt.r)(null !== (bt = jt.stack) && void 0 !== bt ? bt : "") && !(0, dt.m)(tt) && !(0, dt.q)(tt)
+      const ZJ = JJ.reason;
+      if (ZJ instanceof Error) {
+        var cJ;
+        const JJ = `${ZJ.name}: ${ZJ.message}`;
+        return !(0, eJ.r)(null !== (cJ = ZJ.stack) && void 0 !== cJ ? cJ : "") && !(0, eJ.j)(JJ) && !(0, eJ.n)(JJ)
       }
-      return "string" === typeof jt && !(0, dt.m)(jt)
+      return "string" === typeof ZJ && !(0, eJ.j)(ZJ)
     }
   },
-  41323: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Ot
+  41481: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => HJ
     });
-    var dt = bt(16),
-      qt = bt(2085),
-      Kt = bt(38003),
-      Wt = bt(19),
-      Dt = bt(1745),
-      Qt = bt(41051),
-      Ct = bt(9901),
-      Jt = bt(1880),
-      Vt = bt(2116),
-      pt = bt(27),
-      It = bt(41291),
-      Tt = bt(2121),
-      nt = bt(7460);
-    const ot = [...Object.values(Tt.g).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
-      rt = [
+    var eJ = cJ(16),
+      sJ = cJ(2113),
+      nJ = cJ(38062),
+      WJ = cJ(18),
+      PJ = cJ(1748),
+      xJ = cJ(41180),
+      FJ = cJ(10051),
+      iJ = cJ(1880),
+      hJ = cJ(2149),
+      SJ = cJ(31),
+      RJ = cJ(41447),
+      CJ = cJ(2156),
+      tJ = cJ(7587);
+    const gJ = [...Object.values(CJ.f).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
+      pJ = [
         [1, "Mouse1"],
         [4, "Mouse2"],
         [2, "Mouse3"],
         [8, "Mouse4"],
         [16, "Mouse5"]
       ],
-      it = {
+      qJ = {
         forward: "forward",
         backward: "backward",
         left: "left",
@@ -140,254 +140,254 @@ export const modules = {
         "alt-fire": "secondary",
         "mid-fire": "middle"
       };
-    class Rt {
-      constructor(tt) {
-        this.source = tt, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.ED = new Uint8Array(nt.d.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.pointerLocked = !1, this.mouseButtons = 0, this.keyTable = null, tt.onBindingsChanged((() => {
+    class jJ {
+      constructor(JJ) {
+        this.source = JJ, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.xx = new Uint8Array(tJ.d.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.pointerLocked = !1, this.mouseButtons = 0, this.keyTable = null, JJ.onBindingsChanged((() => {
           this.keyTable = null
         }))
       }
-      onKey(tt) {
-        return lt(this.keyListeners, tt)
+      onKey(JJ) {
+        return wJ(this.keyListeners, JJ)
       }
-      onUnboundKey(tt) {
-        return this.onKey(((jt, bt, dt, qt, Kt, Wt) => {
-          bt && qt && !dt && tt(jt, Wt)
+      onUnboundKey(JJ) {
+        return this.onKey(((ZJ, cJ, eJ, sJ, nJ, WJ) => {
+          cJ && sJ && !eJ && JJ(ZJ, WJ)
         }))
       }
-      onActions(tt) {
-        return lt(this.actionsListeners, tt)
+      onActions(JJ) {
+        return wJ(this.actionsListeners, JJ)
       }
-      onPointerLock(tt) {
-        return lt(this.pointerLockListeners, tt)
+      onPointerLock(JJ) {
+        return wJ(this.pointerLockListeners, JJ)
       }
       getActionBits() {
         return this.actionBits
       }
-      listen(tt, jt) {
-        this.typing = this.source.isTyping(jt.activeElement), this.pointerLocked = null !== jt.pointerLockElement;
-        const bt = {
+      listen(JJ, ZJ) {
+        this.typing = this.source.isTyping(ZJ.activeElement), this.pointerLocked = null !== ZJ.pointerLockElement;
+        const cJ = {
           capture: !0,
           passive: !0
         };
-        tt.addEventListener("keydown", (tt => {
-          this.setTyping(this.source.isTyping(zt(tt))), tt.isComposing || this.typing || this.keyDown(tt.code, tt.altKey || tt.ctrlKey || tt.metaKey)
-        }), bt), tt.addEventListener("keyup", (tt => {
-          this.typing || ("MetaLeft" === tt.code || "MetaRight" === tt.code ? this.releaseAll() : this.keyUp((0, nt.h)(tt.code)))
-        }), bt);
-        const dt = tt => {
-          "mouse" === tt.pointerType && tt.isTrusted && this.setMouseButtons(tt.buttons, tt.altKey || tt.ctrlKey || tt.metaKey)
+        JJ.addEventListener("keydown", (JJ => {
+          this.setTyping(this.source.isTyping(IJ(JJ))), JJ.isComposing || this.typing || this.keyDown(JJ.code, JJ.altKey || JJ.ctrlKey || JJ.metaKey)
+        }), cJ), JJ.addEventListener("keyup", (JJ => {
+          this.typing || ("MetaLeft" === JJ.code || "MetaRight" === JJ.code ? this.releaseAll() : this.keyUp((0, tJ.g)(JJ.code)))
+        }), cJ);
+        const eJ = JJ => {
+          "mouse" === JJ.pointerType && JJ.isTrusted && this.setMouseButtons(JJ.buttons, JJ.altKey || JJ.ctrlKey || JJ.metaKey)
         };
-        tt.addEventListener("pointerdown", dt, bt), tt.addEventListener("pointermove", dt, bt), tt.addEventListener("pointerup", dt, bt), tt.addEventListener("focusin", (tt => {
-          this.setTyping(this.source.isTyping(zt(tt)))
-        }), bt), tt.addEventListener("focusout", (tt => {
-          this.setTyping(this.source.isTyping(tt.relatedTarget))
-        }), bt), tt.addEventListener("blur", (jt => {
-          jt.target === tt && this.releaseAll()
-        }), bt), jt.addEventListener("visibilitychange", (() => {
-          jt.hidden && this.releaseAll()
-        })), jt.addEventListener("pointerlockchange", (() => {
-          const tt = null !== jt.pointerLockElement;
-          if (tt !== this.pointerLocked) {
-            this.pointerLocked = tt;
-            const jt = this.source.now();
-            for (const bt of this.pointerLockListeners) bt(tt, jt)
+        JJ.addEventListener("pointerdown", eJ, cJ), JJ.addEventListener("pointermove", eJ, cJ), JJ.addEventListener("pointerup", eJ, cJ), JJ.addEventListener("focusin", (JJ => {
+          this.setTyping(this.source.isTyping(IJ(JJ)))
+        }), cJ), JJ.addEventListener("focusout", (JJ => {
+          this.setTyping(this.source.isTyping(JJ.relatedTarget))
+        }), cJ), JJ.addEventListener("blur", (ZJ => {
+          ZJ.target === JJ && this.releaseAll()
+        }), cJ), ZJ.addEventListener("visibilitychange", (() => {
+          ZJ.hidden && this.releaseAll()
+        })), ZJ.addEventListener("pointerlockchange", (() => {
+          const JJ = null !== ZJ.pointerLockElement;
+          if (JJ !== this.pointerLocked) {
+            this.pointerLocked = JJ;
+            const ZJ = this.source.now();
+            for (const cJ of this.pointerLockListeners) cJ(JJ, ZJ)
           }
         }))
       }
-      keyDown(tt, jt) {
-        const bt = (0, nt.h)(tt);
-        if (0 !== this.ED[bt]) return;
-        const dt = this.source.isInPlay(),
-          qt = dt ? this.getKeyTable() : null,
-          Kt = null === qt || jt || 1 === qt.bound[bt],
-          Wt = null !== qt && 0 !== qt.actionBits[bt];
-        this.ED[bt] = 1 + (Kt ? 1 : 0) + (dt ? 2 : 0) + (Wt ? 4 : 0), this.heldCount++, this.emit(bt, !0, Kt, dt, Wt), Wt && this.updateActionBits()
+      keyDown(JJ, ZJ) {
+        const cJ = (0, tJ.g)(JJ);
+        if (0 !== this.xx[cJ]) return;
+        const eJ = this.source.isInPlay(),
+          sJ = eJ ? this.getKeyTable() : null,
+          nJ = null === sJ || ZJ || 1 === sJ.bound[cJ],
+          WJ = null !== sJ && 0 !== sJ.actionBits[cJ];
+        this.xx[cJ] = 1 + (nJ ? 1 : 0) + (eJ ? 2 : 0) + (WJ ? 4 : 0), this.heldCount++, this.emit(cJ, !0, nJ, eJ, WJ), WJ && this.updateActionBits()
       }
-      keyUp(tt) {
-        this.release(tt) && this.updateActionBits()
+      keyUp(JJ) {
+        this.release(JJ) && this.updateActionBits()
       }
-      setMouseButtons(tt, jt) {
-        const bt = tt ^ this.mouseButtons;
-        if (0 !== bt) {
-          this.mouseButtons = tt;
-          for (const [dt, qt] of rt) 0 !== (bt & dt) && (0 === (tt & dt) ? this.keyUp((0, nt.h)(qt)) : !this.typing && this.source.isInPlay() && this.keyDown(qt, jt))
+      setMouseButtons(JJ, ZJ) {
+        const cJ = JJ ^ this.mouseButtons;
+        if (0 !== cJ) {
+          this.mouseButtons = JJ;
+          for (const [eJ, sJ] of pJ) 0 !== (cJ & eJ) && (0 === (JJ & eJ) ? this.keyUp((0, tJ.g)(sJ)) : !this.typing && this.source.isInPlay() && this.keyDown(sJ, ZJ))
         }
       }
       releaseAll() {
-        let tt = !1;
-        for (let jt = 0; this.heldCount > 0 && jt < this.ED.length; jt++) tt = this.release(jt) || tt;
-        this.mouseButtons = 0, tt && this.updateActionBits()
+        let JJ = !1;
+        for (let ZJ = 0; this.heldCount > 0 && ZJ < this.xx.length; ZJ++) JJ = this.release(ZJ) || JJ;
+        this.mouseButtons = 0, JJ && this.updateActionBits()
       }
-      release(tt) {
-        const jt = this.ED[tt];
-        if (0 === jt) return !1;
-        this.ED[tt] = 0, this.heldCount--;
-        const bt = 0 !== (jt - 1 & 2);
-        return this.emit(tt, !1, 0 !== (jt - 1 & 1), bt, 0 !== (jt - 1 & 4)), bt
+      release(JJ) {
+        const ZJ = this.xx[JJ];
+        if (0 === ZJ) return !1;
+        this.xx[JJ] = 0, this.heldCount--;
+        const cJ = 0 !== (ZJ - 1 & 2);
+        return this.emit(JJ, !1, 0 !== (ZJ - 1 & 1), cJ, 0 !== (ZJ - 1 & 4)), cJ
       }
       updateActionBits() {
-        let tt = 0;
+        let JJ = 0;
         if (this.heldCount > 0) {
-          const jt = this.getKeyTable().actionBits;
-          for (let bt = 0; bt < this.ED.length; bt++) {
-            const dt = this.ED[bt];
-            0 !== dt && 0 !== (dt - 1 & 2) && (tt |= jt[bt])
+          const ZJ = this.getKeyTable().actionBits;
+          for (let cJ = 0; cJ < this.xx.length; cJ++) {
+            const eJ = this.xx[cJ];
+            0 !== eJ && 0 !== (eJ - 1 & 2) && (JJ |= ZJ[cJ])
           }
         }
-        if (tt === this.actionBits) return;
-        this.actionBits = tt;
-        const jt = this.source.now();
-        for (const bt of this.actionsListeners) bt(tt, jt)
+        if (JJ === this.actionBits) return;
+        this.actionBits = JJ;
+        const ZJ = this.source.now();
+        for (const cJ of this.actionsListeners) cJ(JJ, ZJ)
       }
       getKeyTable() {
-        return this.keyTable ??= function(tt, jt) {
-          const bt = new Uint8Array(nt.d.length),
-            dt = new Uint16Array(nt.d.length);
-          bt[0] = 1;
-          for (const qt of ot) bt[(0, nt.h)(qt)] = 1;
-          for (const [qt, Kt] of Object.entries(tt)) {
-            if (jt.has(qt)) continue;
-            const tt = it[qt],
-              Wt = void 0 === tt ? 0 : (0, nt.l)(tt);
-            for (const jt of Kt) {
-              const tt = (0, nt.h)(jt);
-              bt[tt] = 1, 0 !== tt && (dt[tt] |= Wt)
+        return this.keyTable ??= function(JJ, ZJ) {
+          const cJ = new Uint8Array(tJ.d.length),
+            eJ = new Uint16Array(tJ.d.length);
+          cJ[0] = 1;
+          for (const sJ of gJ) cJ[(0, tJ.g)(sJ)] = 1;
+          for (const [sJ, nJ] of Object.entries(JJ)) {
+            if (ZJ.has(sJ)) continue;
+            const JJ = qJ[sJ],
+              WJ = void 0 === JJ ? 0 : (0, tJ.l)(JJ);
+            for (const ZJ of nJ) {
+              const JJ = (0, tJ.g)(ZJ);
+              cJ[JJ] = 1, 0 !== JJ && (eJ[JJ] |= WJ)
             }
           }
           return {
-            bound: bt,
-            actionBits: dt
+            bound: cJ,
+            actionBits: eJ
           }
         }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
       }
-      setTyping(tt) {
-        tt && !this.typing && (this.typing = !0, this.releaseAll()), this.typing = tt
+      setTyping(JJ) {
+        JJ && !this.typing && (this.typing = !0, this.releaseAll()), this.typing = JJ
       }
-      emit(tt, jt, bt, dt, qt) {
-        const Kt = nt.d[tt],
-          Wt = this.source.now();
-        for (const Dt of this.keyListeners) Dt(Kt, jt, bt, dt, qt, Wt)
-      }
-    }
-
-    function zt(tt) {
-      var jt;
-      return null !== (jt = tt.composedPath()[0]) && void 0 !== jt ? jt : tt.target
-    }
-
-    function lt(tt, jt) {
-      return tt.push(jt), () => {
-        const bt = tt.indexOf(jt); - 1 !== bt && tt.splice(bt, 1)
+      emit(JJ, ZJ, cJ, eJ, sJ) {
+        const nJ = tJ.d[JJ],
+          WJ = this.source.now();
+        for (const PJ of this.keyListeners) PJ(nJ, ZJ, cJ, eJ, sJ, WJ)
       }
     }
-    const Bt = "replayInput",
-      Yt = new Set([...Vt.G, ...Vt.o].filter((tt => "replayViewerOpen" !== tt && "toggleFreeCam" !== tt)));
-    let Nt = null;
 
-    function vt() {
-      var tt;
-      return (null !== (tt = qt.e.get("customButtons")) && void 0 !== tt ? tt : []).filter(Ct.f).map((tt => tt.keycode))
+    function IJ(JJ) {
+      var ZJ;
+      return null !== (ZJ = JJ.composedPath()[0]) && void 0 !== ZJ ? ZJ : JJ.target
     }
 
-    function Ot() {
-      return null === Nt && "0" !== String(pt.f.getItem(Bt)) && (Nt = new Rt({
-        isInPlay: () => "inGame" === dt.e.get("gameState") && !(0, Dt.u)() && !(0, Kt.d)(),
-        isTyping: Jt.isTextEntry,
+    function wJ(JJ, ZJ) {
+      return JJ.push(ZJ), () => {
+        const cJ = JJ.indexOf(ZJ); - 1 !== cJ && JJ.splice(cJ, 1)
+      }
+    }
+    const LJ = "replayInput",
+      AJ = new Set([...hJ.C, ...hJ.m].filter((JJ => "replayViewerOpen" !== JJ && "toggleFreeCam" !== JJ)));
+    let bJ = null;
+
+    function EJ() {
+      var JJ;
+      return (null !== (JJ = sJ.b.get("customButtons")) && void 0 !== JJ ? JJ : []).filter(FJ.d).map((JJ => JJ.keycode))
+    }
+
+    function HJ() {
+      return null === bJ && "0" !== String(SJ.k.getItem(LJ)) && (bJ = new jJ({
+        isInPlay: () => "inGame" === eJ.d.get("gameState") && !(0, PJ.l)() && !(0, nJ.c)(),
+        isTyping: iJ.isTextEntry,
         getBindings: () => ({
-          ...Vt.y,
-          customButtons: vt(),
-          pageKeys: (0, Qt.e)()
+          ...hJ.u,
+          customButtons: EJ(),
+          pageKeys: (0, xJ.g)()
         }),
-        ignoredActions: Yt,
-        onBindingsChanged: tt => {
-          Wt.k.subscribe("customBindingsChanged", tt), qt.e.subscribe("customButtons", tt), qt.e.subscribeReset(tt), (0, Qt.g)(tt)
+        ignoredActions: AJ,
+        onBindingsChanged: JJ => {
+          WJ.j.subscribe("customBindingsChanged", JJ), sJ.b.subscribe("customButtons", JJ), sJ.b.subscribeReset(JJ), (0, xJ.h)(JJ)
         },
-        now: It.d
-      }), Nt.listen(window, document)), Nt
+        now: RJ.b
+      }), bJ.listen(window, document)), bJ
     }
   },
-  41051: (tt, jt, bt) => {
-    bt.d(jt, {
-      b: () => Wt,
-      e: () => Dt,
-      g: () => Qt
+  41180: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => WJ,
+      g: () => PJ,
+      h: () => xJ
     });
-    const dt = new Map,
-      qt = [];
+    const eJ = new Map,
+      sJ = [];
 
-    function Kt() {
-      for (const tt of qt) tt()
+    function nJ() {
+      for (const JJ of sJ) JJ()
     }
 
-    function Wt(tt) {
-      var jt;
-      return dt.set(tt, (null !== (jt = dt.get(tt)) && void 0 !== jt ? jt : 0) + 1), Kt(), () => {
-        const jt = dt.get(tt) - 1;
-        0 === jt ? dt.delete(tt) : dt.set(tt, jt), Kt()
+    function WJ(JJ) {
+      var ZJ;
+      return eJ.set(JJ, (null !== (ZJ = eJ.get(JJ)) && void 0 !== ZJ ? ZJ : 0) + 1), nJ(), () => {
+        const ZJ = eJ.get(JJ) - 1;
+        0 === ZJ ? eJ.delete(JJ) : eJ.set(JJ, ZJ), nJ()
       }
     }
 
-    function Dt() {
-      return [...dt.keys()]
+    function PJ() {
+      return [...eJ.keys()]
     }
 
-    function Qt(tt) {
-      qt.push(tt)
+    function xJ(JJ) {
+      sJ.push(JJ)
     }
   },
-  7450: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => dt,
-      g: () => Kt,
-      k: () => qt,
-      o: () => Wt,
-      s: () => Qt,
-      u: () => Dt
+  7580: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => eJ,
+      g: () => nJ,
+      i: () => sJ,
+      j: () => WJ,
+      l: () => xJ,
+      p: () => PJ
     });
-    const dt = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
-      qt = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
-      Kt = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
-      Wt = 3;
+    const eJ = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
+      sJ = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
+      nJ = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
+      WJ = 3;
 
-    function Dt(tt) {
-      return void 0 === tt ? -1 : qt.indexOf(tt)
+    function PJ(JJ) {
+      return void 0 === JJ ? -1 : sJ.indexOf(JJ)
     }
 
-    function Qt(tt, jt) {
-      return Dt(jt) > Dt(tt) ? jt : tt
+    function xJ(JJ, ZJ) {
+      return PJ(ZJ) > PJ(JJ) ? ZJ : JJ
     }
   },
-  7460: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => dt,
-      h: () => Kt,
-      k: () => Dt,
-      l: () => Ct
+  7587: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => eJ,
+      g: () => nJ,
+      h: () => PJ,
+      l: () => FJ
     });
-    const dt = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((tt => `Key${tt}`)), ...Array.from({
+    const eJ = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((JJ => `Key${JJ}`)), ...Array.from({
         length: 10
-      }, ((tt, jt) => `Digit${jt}`)), ...Array.from({
+      }, ((JJ, ZJ) => `Digit${ZJ}`)), ...Array.from({
         length: 12
-      }, ((tt, jt) => `F${jt+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
+      }, ((JJ, ZJ) => `F${ZJ+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
         length: 10
-      }, ((tt, jt) => `Numpad${jt}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
-      qt = new Map(dt.map(((tt, jt) => [tt, jt])));
+      }, ((JJ, ZJ) => `Numpad${ZJ}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
+      sJ = new Map(eJ.map(((JJ, ZJ) => [JJ, ZJ])));
 
-    function Kt(tt) {
-      var jt;
-      return null !== (jt = qt.get(tt)) && void 0 !== jt ? jt : 0
+    function nJ(JJ) {
+      var ZJ;
+      return null !== (ZJ = sJ.get(JJ)) && void 0 !== ZJ ? ZJ : 0
     }
-    const Wt = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
+    const WJ = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
 
-    function Dt(tt) {
-      return /^Key[A-Z]$/.test(tt) ? "letter" : /^(Digit|Numpad)\d$/.test(tt) ? "digit" : Wt.has(tt) ? "symbol" : null
+    function PJ(JJ) {
+      return /^Key[A-Z]$/.test(JJ) ? "letter" : /^(Digit|Numpad)\d$/.test(JJ) ? "digit" : WJ.has(JJ) ? "symbol" : null
     }
-    const Qt = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
+    const xJ = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
 
-    function Ct(tt) {
-      return 1 << Qt.indexOf(tt)
+    function FJ(JJ) {
+      return 1 << xJ.indexOf(JJ)
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

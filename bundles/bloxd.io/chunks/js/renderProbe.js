@@ -1,17 +1,17 @@
 export const id = 59;
 export const ids = [59];
 export const modules = {
-  55041: (tt, jt, bt) => {
-    bt.d(jt, {
-      startRenderProbe: () => Vt
+  55283: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      startRenderProbe: () => hJ
     });
-    var dt = bt(651),
-      qt = bt(5100),
-      Kt = bt(3942),
-      Wt = bt(5264);
-    const Dt = 1e3,
-      Qt = 36e5,
-      Ct = [{
+    var eJ = cJ(646),
+      sJ = cJ(5151),
+      nJ = cJ(4010),
+      WJ = cJ(5310);
+    const PJ = 1e3,
+      xJ = 36e5,
+      FJ = [{
         field: "decodeProbe",
         name: "decode probe"
       }, {
@@ -19,32 +19,32 @@ export const modules = {
         name: "particle probe"
       }];
 
-    function Jt(tt, jt, bt) {
-      var qt, Kt;
-      return `${tt}; ${bt?`os ${bt.os}, gpu ${null!==(qt=bt.gpuFamily)&&void 0!==qt?qt:"unknown"} ${null!==(Kt=bt.gpuModel)&&void 0!==Kt?Kt:"unknown"}`:"device unknown"}, version ${dt.c}; ${jt}`
+    function iJ(JJ, ZJ, cJ) {
+      var sJ, nJ;
+      return `${JJ}; ${cJ?`os ${cJ.os}, gpu ${null!==(sJ=cJ.gpuFamily)&&void 0!==sJ?sJ:"unknown"} ${null!==(nJ=cJ.gpuModel)&&void 0!==nJ?nJ:"unknown"}`:"device unknown"}, version ${eJ.d}; ${ZJ}`
     }
 
-    function Vt(tt) {
-      var jt;
-      const bt = null !== (jt = null === tt || void 0 === tt ? void 0 : tt.backend) && void 0 !== jt ? jt : "none";
-      if ("webgl" !== bt) {
-        const tt = (0, Wt.h)();
+    function hJ(JJ) {
+      var ZJ;
+      const cJ = null !== (ZJ = null === JJ || void 0 === JJ ? void 0 : JJ.backend) && void 0 !== ZJ ? ZJ : "none";
+      if ("webgl" !== cJ) {
+        const JJ = (0, WJ.g)();
         for (const {
-            field: jt
+            field: ZJ
           }
-          of Ct) delete tt[jt];
-        return void(0, Kt.k)("renderprobe", `decode and particle probes not run: the renderer is ${bt}, and they read WebGL2's draws`)
+          of FJ) delete JJ[ZJ];
+        return void(0, nJ.l)("renderprobe", `decode and particle probes not run: the renderer is ${cJ}, and they read WebGL2's draws`)
       }
-      const dt = (0, Wt.h)();
+      const eJ = (0, WJ.g)();
       for (const {
-          field: Vt,
-          name: pt
+          field: hJ,
+          name: SJ
         }
-        of Ct)(0, Wt.j)(dt, Vt, ["1", "pending"], Qt, Dt).then((tt => {
-        void 0 !== tt && (0, Kt.k)("renderprobe", Jt(pt, tt, (0, qt.b)(!1)))
+        of FJ)(0, WJ.k)(eJ, hJ, ["1", "pending"], xJ, PJ).then((JJ => {
+        void 0 !== JJ && (0, nJ.l)("renderprobe", iJ(SJ, JJ, (0, sJ.d)(!1)))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

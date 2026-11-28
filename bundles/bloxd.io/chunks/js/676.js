@@ -1,62 +1,62 @@
 export const id = 676;
 export const ids = [676];
 export const modules = {
-  64739: (tt, jt, bt) => {
-    bt.r(jt), bt.d(jt, {
-      applyLightFoOffset: () => Wt,
-      getFloatingOriginOffset: () => qt,
-      lightFoVersion: () => Kt,
-      wrapRenderableForFO: () => Dt
+  64960: (JJ, ZJ, cJ) => {
+    cJ.r(ZJ), cJ.d(ZJ, {
+      applyLightFoOffset: () => WJ,
+      getFloatingOriginOffset: () => sJ,
+      lightFoVersion: () => nJ,
+      wrapRenderableForFO: () => PJ
     });
-    var dt = bt(54104);
+    var eJ = cJ(54314);
 
-    function qt(tt) {
-      const jt = tt.camera;
-      if (!jt) return {
+    function sJ(JJ) {
+      const ZJ = JJ.camera;
+      if (!ZJ) return {
         x: 0,
         y: 0,
         z: 0
       };
-      const bt = jt.worldMatrix;
+      const cJ = ZJ.worldMatrix;
       return {
-        x: bt[12],
-        y: bt[13],
-        z: bt[14]
+        x: cJ[12],
+        y: cJ[13],
+        z: cJ[14]
       }
     }
 
-    function Kt(tt) {
-      return tt.camera ? tt.camera.worldMatrixVersion : 0
+    function nJ(JJ) {
+      return JJ.camera ? JJ.camera.worldMatrixVersion : 0
     }
 
-    function Wt(tt, jt) {
-      const bt = jt.camera?.worldMatrix;
-      if (!bt) return;
-      const qt = bt[12],
-        Kt = bt[13],
-        Wt = bt[14];
-      let Dt = 0;
-      for (const Qt of jt.lights) {
-        if (Dt >= dt.d) break;
-        if (!Qt._writeLightUbo) continue;
-        const jt = 4 + 16 * Dt,
-          bt = tt[jt + 3];
-        if (0 === bt || 2 === bt) {
-          const bt = Qt.worldMatrix;
-          tt[jt] = bt[12] - qt, tt[jt + 1] = bt[13] - Kt, tt[jt + 2] = bt[14] - Wt
+    function WJ(JJ, ZJ) {
+      const cJ = ZJ.camera?.worldMatrix;
+      if (!cJ) return;
+      const sJ = cJ[12],
+        nJ = cJ[13],
+        WJ = cJ[14];
+      let PJ = 0;
+      for (const xJ of ZJ.lights) {
+        if (PJ >= eJ.e) break;
+        if (!xJ._writeLightUbo) continue;
+        const ZJ = 4 + 16 * PJ,
+          cJ = JJ[ZJ + 3];
+        if (0 === cJ || 2 === cJ) {
+          const cJ = xJ.worldMatrix;
+          JJ[ZJ] = cJ[12] - sJ, JJ[ZJ + 1] = cJ[13] - nJ, JJ[ZJ + 2] = cJ[14] - WJ
         }
-        Dt++
+        PJ++
       }
     }
 
-    function Dt(tt, jt, bt) {
-      let dt = -1;
+    function PJ(JJ, ZJ, cJ) {
+      let eJ = -1;
       return () => {
-        const qt = jt.camera ? jt.camera.worldMatrixVersion : -1;
-        qt !== dt && (bt(), dt = qt), tt()
+        const sJ = ZJ.camera ? ZJ.camera.worldMatrixVersion : -1;
+        sJ !== eJ && (cJ(), eJ = sJ), JJ()
       }
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);

@@ -1,56 +1,56 @@
 export const id = 20;
 export const ids = [20];
 export const modules = {
-  38140: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Wt,
-      e: () => qt,
-      h: () => Kt
+  38197: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      c: () => WJ,
+      e: () => sJ,
+      h: () => nJ
     });
-    var dt = bt(44);
+    var eJ = cJ(45);
 
-    function qt(tt) {
-      return Dt(tt, Qt)
+    function sJ(JJ) {
+      return PJ(JJ, xJ)
     }
 
-    function Kt(tt) {
-      return Dt(tt, Ct)
+    function nJ(JJ) {
+      return PJ(JJ, FJ)
     }
 
-    function Wt(tt) {
-      return `${Math.floor(tt/60)}:${String(tt%60).padStart(2,"0")}`
+    function WJ(JJ) {
+      return `${Math.floor(JJ/60)}:${String(JJ%60).padStart(2,"0")}`
     }
 
-    function Dt(tt, jt) {
-      const [, bt] = (0, dt.useState)(null);
-      return (0, dt.useEffect)((() => {
-        if (0 === tt) return;
-        const dt = window.setInterval((() => {
-          const dt = jt(tt);
-          bt((jt => (null === jt || void 0 === jt ? void 0 : jt.endsAt) === tt && jt.value === dt ? jt : {
-            endsAt: tt,
-            value: dt
+    function PJ(JJ, ZJ) {
+      const [, cJ] = (0, eJ.useState)(null);
+      return (0, eJ.useEffect)((() => {
+        if (0 === JJ) return;
+        const eJ = window.setInterval((() => {
+          const eJ = ZJ(JJ);
+          cJ((ZJ => (null === ZJ || void 0 === ZJ ? void 0 : ZJ.endsAt) === JJ && ZJ.value === eJ ? ZJ : {
+            endsAt: JJ,
+            value: eJ
           }))
         }), 250);
         return () => {
-          window.clearInterval(dt)
+          window.clearInterval(eJ)
         }
-      }), [tt, jt]), jt(tt)
+      }), [JJ, ZJ]), ZJ(JJ)
     }
 
-    function Qt(tt) {
-      return (tt - performance.now()) / 1e3
+    function xJ(JJ) {
+      return (JJ - performance.now()) / 1e3
     }
 
-    function Ct(tt) {
-      return Math.max(0, Math.ceil(Qt(tt)))
+    function FJ(JJ) {
+      return Math.max(0, Math.ceil(xJ(JJ)))
     }
   },
-  38180: (tt, jt, bt) => {
-    bt.d(jt, {
-      e: () => qt
+  38232: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => sJ
     });
-    const dt = [{
+    const eJ = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -67,79 +67,79 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function qt(tt, jt, bt) {
-      const qt = Math.abs(tt - jt),
-        Kt = Date.now() - bt;
-      for (const Wt of dt)
-        if (tt < Wt.maxDist) return qt >= Wt.hardUpdateDist || Kt > Wt.timeBetweenSoftChecks && qt >= Wt.softUpdateDist;
+    function sJ(JJ, ZJ, cJ) {
+      const sJ = Math.abs(JJ - ZJ),
+        nJ = Date.now() - cJ;
+      for (const WJ of eJ)
+        if (JJ < WJ.maxDist) return sJ >= WJ.hardUpdateDist || nJ > WJ.timeBetweenSoftChecks && sJ >= WJ.softUpdateDist;
       return !1
     }
   },
-  39955: (tt, jt, bt) => {
-    bt.d(jt, {
-      c: () => Wt,
-      d: () => Dt
+  39983: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      d: () => WJ,
+      h: () => PJ
     });
-    var dt = bt(348),
-      qt = bt(35472),
-      Kt = bt(4507);
+    var eJ = cJ(378),
+      sJ = cJ(35483),
+      nJ = cJ(4588);
 
-    function Wt(tt) {
-      const jt = (0, Kt.b)(tt);
-      return (0, dt.$b)(tt, void 0 === jt ? void 0 : (0, qt.displayNameOf)(jt))
+    function WJ(JJ) {
+      const ZJ = (0, nJ.d)(JJ);
+      return (0, eJ.dc)(JJ, void 0 === ZJ ? void 0 : (0, sJ.displayNameOf)(ZJ))
     }
 
-    function Dt(tt, jt) {
-      return tt(Wt(jt))
+    function PJ(JJ, ZJ) {
+      return JJ(WJ(ZJ))
     }
   },
-  39957: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Kt,
-      h: () => Dt,
-      j: () => Wt
+  39988: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      e: () => nJ,
+      f: () => PJ,
+      g: () => WJ
     });
-    var dt = bt(3512);
-    const qt = "(max-height: 420px), (max-width: 650px)";
+    var eJ = cJ(3606);
+    const sJ = "(max-height: 420px), (max-width: 650px)";
 
-    function Kt() {
-      return (0, dt.c)(qt)
+    function nJ() {
+      return (0, eJ.b)(sJ)
     }
 
-    function Wt(tt) {
-      return (0, dt.i)(qt, tt)
+    function WJ(JJ) {
+      return (0, eJ.g)(sJ, JJ)
     }
 
-    function Dt() {
-      return (0, dt.f)(qt)
+    function PJ() {
+      return (0, eJ.c)(sJ)
     }
   },
-  39960: (tt, jt, bt) => {
-    bt.d(jt, {
-      d: () => Wt,
-      f: () => Kt
+  39994: (JJ, ZJ, cJ) => {
+    cJ.d(ZJ, {
+      b: () => WJ,
+      d: () => nJ
     });
-    const dt = new WeakMap;
+    const eJ = new WeakMap;
 
-    function qt(tt) {
-      let jt = dt.get(tt);
-      return jt || (jt = {
-        hidden: tt.hidden,
+    function sJ(JJ) {
+      let ZJ = eJ.get(JJ);
+      return ZJ || (ZJ = {
+        hidden: JJ.hidden,
         x: NaN,
         y: NaN
-      }, dt.set(tt, jt)), jt
+      }, eJ.set(JJ, ZJ)), ZJ
     }
 
-    function Kt(tt, jt) {
-      const bt = qt(tt);
-      bt.hidden !== jt && (bt.hidden = jt, tt.hidden = jt)
+    function nJ(JJ, ZJ) {
+      const cJ = sJ(JJ);
+      cJ.hidden !== ZJ && (cJ.hidden = ZJ, JJ.hidden = ZJ)
     }
 
-    function Wt(tt, jt, bt) {
-      const dt = qt(tt);
-      dt.x === jt && dt.y === bt || (dt.x = jt, dt.y = bt, tt.style.translate = `${jt}vw ${bt}vh`)
+    function WJ(JJ, ZJ, cJ) {
+      const eJ = sJ(JJ);
+      eJ.x === ZJ && eJ.y === cJ || (eJ.x = ZJ, eJ.y = cJ, JJ.style.translate = `${ZJ}vw ${cJ}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const tt in modules) Object.freeze(modules[tt]);
+for (const JJ in modules) Object.freeze(modules[JJ]);
