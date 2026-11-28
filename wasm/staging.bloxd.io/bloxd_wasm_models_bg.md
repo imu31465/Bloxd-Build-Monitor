@@ -1,17 +1,13 @@
 # WASM module: `bloxd_wasm_models_bg`
 
-> environment **staging.bloxd.io** · build `welxxc.ffac0572` · analyzed 2026-11-28T21:24:47+09:00
-> source: https://staging.bloxd.io/static/media/bloxd_wasm_models_bg.fd4d14f832799978af36.wasm
-> 478,484 bytes (467.3 KB) · sha256 `6bd85ee20b75ed8b…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **staging.bloxd.io** · build `2ftl9.b431fc5e` · analyzed 2026-11-29T02:01:39+09:00
+> source: https://staging.bloxd.io/static/media/bloxd_wasm_models_bg.7ea0beb34bfd069d3cf9.wasm
+> 478,484 bytes (467.3 KB) · sha256 `8abf2c6aeb2d0a9a…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- size 478,723 → 478,484 bytes (-239)
-- data bytes 76,274 → 76,035
-- name-section module id `32d7472f8b7c4c24.893` → `bd99babec4e0c543.893` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- name-section module id `bd99babec4e0c543.893` → `c84fc5e50f4ee913.893` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/22 names kept (identifier names are randomly assigned per build; compare signatures instead)
-- new embedded strings: `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/pred`
-- removed embedded strings: `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`
 
 ## Overview
 
@@ -25,7 +21,7 @@
 | Data segments / bytes | 195 / 76,035 |
 | Element segments / entries | 1 / 46 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `bd99babec4e0c543.893` |
+| name-section module id | `c84fc5e50f4ee913.893` |
 | Sections | 12 |
 
 ## Sections
@@ -55,11 +51,11 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `izHN.uxZD` | func | `(i32) -> ()` |
-| 1 | `izHN.jlRZ` | func | `(i32) -> ()` |
-| 2 | `izHN.Fpmp` | func | `(i32 i32) -> ()` |
-| 3 | `izHN.gxzz` | func | `(i32 i32) -> (i32)` |
-| 4 | `izHN.ArVW` | func | `(i32 i32) -> ()` |
+| 0 | `mEAv.UCxg` | func | `(i32) -> ()` |
+| 1 | `mEAv.hsKk` | func | `(i32) -> ()` |
+| 2 | `mEAv.JiBI` | func | `(i32 i32) -> ()` |
+| 3 | `mEAv.RiY2` | func | `(i32 i32) -> (i32)` |
+| 4 | `mEAv.n4or` | func | `(i32 i32) -> ()` |
 
 ## Exports
 
@@ -67,28 +63,28 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
+| `X1nn` | func | 291 | `(i32) -> ()` |
+| `mVV8` | func | 137 | `(i32 i32) -> ()` |
+| `hZPU` | func | 245 | `() -> ()` |
+| `AxUK` | func | 93 | `() -> (i32)` |
+| `ZhSE` | func | 246 | `(i32 i32) -> (i32)` |
+| `edlA` | func | 273 | `(i32 i32 i32) -> ()` |
 | `memory` | memory | 0 | `` |
-| `Lpv7` | func | 267 | `() -> (i32)` |
-| `jE3t` | func | 93 | `() -> (i32)` |
-| `Mgji` | func | 220 | `(i32) -> ()` |
-| `eEAZ` | func | 256 | `(i32 i32 i32) -> (i32 i32)` |
-| `j0RC` | func | 152 | `() -> (i32)` |
-| `VA8K` | func | 273 | `(i32 i32 i32) -> ()` |
-| `lGAY` | func | 213 | `(i32) -> (i32)` |
-| `KP0t` | func | 252 | `(i32 i32 i32 i32) -> (i32 i32)` |
-| `D4h2` | func | 245 | `() -> ()` |
-| `BeiQ` | global | 1 | `` |
-| `bUZW` | func | 290 | `(i32) -> (i32)` |
-| `Z1Mm` | func | 258 | `() -> (i32 i32)` |
-| `n1o3` | func | 49 | `() -> (i32)` |
-| `sruK` | func | 74 | `() -> (i32)` |
-| `ALJB` | func | 248 | `(i32 i32 i32 i32) -> (i32)` |
-| `HfMx` | global | 2 | `` |
-| `ytK4` | func | 293 | `() -> (i32)` |
-| `t8Vg` | func | 245 | `() -> ()` |
-| `qHpc` | func | 137 | `(i32 i32) -> ()` |
-| `PN2X` | func | 246 | `(i32 i32) -> (i32)` |
-| `dzx8` | func | 291 | `(i32) -> ()` |
+| `YU0M` | func | 152 | `() -> (i32)` |
+| `JCTP` | func | 49 | `() -> (i32)` |
+| `NNPS` | global | 1 | `` |
+| `BQ3F` | func | 267 | `() -> (i32)` |
+| `NJEi` | func | 256 | `(i32 i32 i32) -> (i32 i32)` |
+| `lKcC` | func | 213 | `(i32) -> (i32)` |
+| `b0IL` | func | 252 | `(i32 i32 i32 i32) -> (i32 i32)` |
+| `QmiB` | func | 220 | `(i32) -> ()` |
+| `ZWrO` | func | 258 | `() -> (i32 i32)` |
+| `S1Vk` | func | 293 | `() -> (i32)` |
+| `TPaJ` | func | 248 | `(i32 i32 i32 i32) -> (i32)` |
+| `fk5q` | func | 290 | `(i32) -> (i32)` |
+| `d5xe` | func | 245 | `() -> ()` |
+| `gVOq` | func | 74 | `() -> (i32)` |
+| `UBe2` | global | 2 | `` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 

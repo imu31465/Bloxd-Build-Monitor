@@ -1,40 +1,40 @@
 export const id = 153;
 export const ids = [153];
 export const modules = {
-  42738: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      ShaderPackCategory: () => Zb
+  42899: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      ShaderPackCategory: () => st
     });
-    var eb = Mb(64),
-      Hb = Mb(1696),
-      pb = Mb(1616),
-      Vb = Mb(1686),
-      gb = Mb(1259),
-      lb = Mb(110),
-      Lb = Mb(26),
-      Ib = Mb(1821),
-      Ob = Mb(7798),
-      Ub = Mb(361),
-      tb = Mb(7840),
-      Cb = Mb(7833),
-      Eb = Mb(7848),
-      Fb = Mb(7754),
-      Bb = Mb(6050),
-      sb = Mb(6098),
-      mb = Mb(7795),
-      hb = Mb(4845);
+    var dt = bt(44),
+      qt = bt(1616),
+      Kt = bt(1545),
+      Wt = bt(1600),
+      Dt = bt(1204),
+      Qt = bt(75),
+      Ct = bt(16),
+      Jt = bt(1745),
+      Vt = bt(7575),
+      pt = bt(319),
+      It = bt(7620),
+      Tt = bt(7614),
+      nt = bt(7629),
+      ot = bt(7522),
+      rt = bt(5922),
+      it = bt(5959),
+      Rt = bt(7573),
+      zt = bt(4714);
 
-    function zb(bb, wb) {
-      const Mb = (0, tb.storedPackOutcome)(bb, wb);
-      return "none" !== Mb.kind || "noCompiler" === Mb.reason
+    function lt(tt, jt) {
+      const bt = (0, It.storedPackOutcome)(tt, jt);
+      return "none" !== bt.kind || "noCompiler" === bt.reason
     }
-    var Xb = Mb(1159),
-      xb = Mb.n(Xb),
-      jb = Mb(6105),
-      Kb = Mb(1475),
-      rb = Mb(7787),
-      Rb = Mb(1364);
-    const Db = {
+    var Bt = bt(1116),
+      Yt = bt.n(Bt),
+      Nt = bt(5966),
+      vt = bt(1434),
+      Ot = bt(7565),
+      St = bt(1317);
+    const Mt = {
       ready: "shaderPack:statusReady",
       readyAfterReload: "shaderPack:statusReadyAfterReload",
       noWebGpu: "shaderPack:statusNoWebGpu",
@@ -47,249 +47,249 @@ export const modules = {
       noCompiler: "shaderPack:statusNoCompiler"
     };
 
-    function cb(bb, wb) {
-      return "failedRecheck" === bb && wb.listing ? "shaderPack:statusFailedRecheckListed" : Db[bb]
+    function Ht(tt, jt) {
+      return "failedRecheck" === tt && jt.listing ? "shaderPack:statusFailedRecheckListed" : Mt[tt]
     }
 
-    function Yb(bb) {
+    function ct(tt) {
       let {
-        stored: wb,
-        checking: Mb,
-        webGpuUsable: eb,
-        changePending: Hb,
-        compiler: pb,
-        t: Vb
-      } = bb;
-      const gb = function(bb, wb, Mb, eb, Hb) {
-          const pb = (0, tb.storedPackOutcome)(bb, Hb);
-          return "none" === pb.kind ? "noCompiler" === pb.reason ? wb ? "checking" : "noCompiler" : "otherApiVersion" === pb.reason ? "wrongApiVersion" : "failed" : (0, hb.c)() ? "harnessBuild" : "blocked" === pb.kind ? (0, tb.shaderPackNeedsCheck)(bb, Hb) ? wb ? "checking" : !1 === Mb ? "noWebGpu" : "unchecked" : "failedRecheck" : !1 === Mb ? "offNoWebGpu" : eb ? "readyAfterReload" : "ready"
-        }(wb, Mb, eb, Hb, pb),
-        lb = "failed" === gb || "failedRecheck" === gb,
-        Lb = lb || "wrongApiVersion" === gb || "noCompiler" === gb,
-        Ib = "ready" === gb || "readyAfterReload" === gb ? wb.validation.offInStrict : [];
-      return (0, Rb.jsxs)(Rb.Fragment, {
-        children: [(0, Rb.jsxs)("div", {
-          className: xb()("ShaderPackStatus", {
-            Ready: "ready" === gb,
-            Failed: Lb
+        stored: jt,
+        checking: bt,
+        webGpuUsable: dt,
+        changePending: qt,
+        compiler: Kt,
+        t: Wt
+      } = tt;
+      const Dt = function(tt, jt, bt, dt, qt) {
+          const Kt = (0, It.storedPackOutcome)(tt, qt);
+          return "none" === Kt.kind ? "noCompiler" === Kt.reason ? jt ? "checking" : "noCompiler" : "otherApiVersion" === Kt.reason ? "wrongApiVersion" : "failed" : (0, zt.e)() ? "harnessBuild" : "blocked" === Kt.kind ? (0, It.shaderPackNeedsCheck)(tt, qt) ? jt ? "checking" : !1 === bt ? "noWebGpu" : "unchecked" : "failedRecheck" : !1 === bt ? "offNoWebGpu" : dt ? "readyAfterReload" : "ready"
+        }(jt, bt, dt, qt, Kt),
+        Qt = "failed" === Dt || "failedRecheck" === Dt,
+        Ct = Qt || "wrongApiVersion" === Dt || "noCompiler" === Dt,
+        Jt = "ready" === Dt || "readyAfterReload" === Dt ? jt.validation.offInStrict : [];
+      return (0, St.jsxs)(St.Fragment, {
+        children: [(0, St.jsxs)("div", {
+          className: Yt()("ShaderPackStatus", {
+            Ready: "ready" === Dt,
+            Failed: Ct
           }),
-          children: ["ready" === gb && (0, Rb.jsx)(Kb.b, {
+          children: ["ready" === Dt && (0, St.jsx)(vt.d, {
             name: "circle-check"
-          }), Lb && (0, Rb.jsx)(Kb.b, {
+          }), Ct && (0, St.jsx)(vt.d, {
             name: "triangle-exclamation"
-          }), "harnessBuild" === gb ? (0, hb.b)() : Vb(cb(gb, wb), {
-            packVersion: String(wb.manifest.apiVersion),
-            version: String(jb.b)
+          }), "harnessBuild" === Dt ? (0, zt.c)() : Wt(Ht(Dt, jt), {
+            packVersion: String(jt.manifest.apiVersion),
+            version: String(Nt.c)
           })]
-        }), lb && (0, Rb.jsx)(rb.e, {
-          diagnostics: wb.validation.errors,
-          more: wb.validation.moreErrors,
-          t: Vb
-        }), Ib.length > 0 && (0, Rb.jsxs)(Rb.Fragment, {
-          children: [(0, Rb.jsxs)("div", {
+        }), Qt && (0, St.jsx)(Ot.c, {
+          diagnostics: jt.validation.errors,
+          more: jt.validation.moreErrors,
+          t: Wt
+        }), Jt.length > 0 && (0, St.jsxs)(St.Fragment, {
+          children: [(0, St.jsxs)("div", {
             className: "ShaderPackStatus OffInStrict",
-            children: [(0, Rb.jsx)(Kb.b, {
+            children: [(0, St.jsx)(vt.d, {
               name: "triangle-exclamation"
-            }), Vb("shaderPack:offInStrict")]
-          }), (0, Rb.jsx)(rb.e, {
-            diagnostics: Ib,
-            t: Vb
+            }), Wt("shaderPack:offInStrict")]
+          }), (0, St.jsx)(Ot.c, {
+            diagnostics: Jt,
+            t: Wt
           })]
         })]
       })
     }
 
-    function Zb(bb) {
+    function st(tt) {
       let {
-        setApplySettingsCallback: wb
-      } = bb;
+        setApplySettingsCallback: jt
+      } = tt;
       const {
-        t: Mb
-      } = (0, gb.C)(), [Hb, Vb] = (0, eb.useState)(null), [Lb, Ib] = (0, eb.useState)(null), [hb, Xb] = (0, eb.useState)(null), [xb] = (0, eb.useState)(Ub.j), [jb, Kb] = (0, eb.useState)(!0), [rb, Db] = (0, eb.useState)(!1), {
-        loading: cb,
-        error: Zb,
-        setError: Ab,
-        onFiles: Wb
-      } = (0, mb.f)((async bb => {
-        const wb = await (0, Ob.loadPageShaderPackCompiler)();
-        if (!wb) return void Ab(Mb("shaderPack:compilerUnavailable"));
-        Ib(wb);
-        const eb = (0, tb.toStoredShaderPack)(bb, await (0, Cb.d)(wb, bb.files));
-        await (0, tb.saveShaderPack)(eb, wb) ? (Vb(eb), Jb(Hb, eb, wb)) : Ab(Mb("shaderPack:saveFailed"))
+        t: bt
+      } = (0, Dt.J)(), [qt, Wt] = (0, dt.useState)(null), [Ct, Jt] = (0, dt.useState)(null), [zt, Bt] = (0, dt.useState)(null), [Yt] = (0, dt.useState)(pt.o), [Nt, vt] = (0, dt.useState)(!0), [Ot, Mt] = (0, dt.useState)(!1), {
+        loading: Ht,
+        error: st,
+        setError: et,
+        onFiles: Ut
+      } = (0, Rt.c)((async tt => {
+        const jt = await (0, Vt.loadPageShaderPackCompiler)();
+        if (!jt) return void et(bt("shaderPack:compilerUnavailable"));
+        Jt(jt);
+        const dt = (0, It.toStoredShaderPack)(tt, await (0, Tt.h)(jt, tt.files));
+        await (0, It.saveShaderPack)(dt, jt) ? (Wt(dt), Gt(qt, dt, jt)) : et(bt("shaderPack:saveFailed"))
       }));
 
-      function Jb(bb, Mb, eb) {
-        (function(bb, wb, Mb, eb) {
-          return Mb || zb(bb, eb) || zb(wb, eb)
-        })(bb, Mb, (0, tb.isShaderPackChangePending)(), eb) && ((0, tb.markShaderPackChangePending)(), wb((() => Bb.l)))
+      function Gt(tt, bt, dt) {
+        (function(tt, jt, bt, dt) {
+          return bt || lt(tt, dt) || lt(jt, dt)
+        })(tt, bt, (0, It.isShaderPackChangePending)(), dt) && ((0, It.markShaderPackChangePending)(), jt((() => rt.m)))
       }
-      return (0, eb.useEffect)((() => {
-        let bb = !1;
+      return (0, dt.useEffect)((() => {
+        let tt = !1;
         return async function() {
-          const wb = (0, lb.hasUsableWebGpuAdapter)(),
-            Mb = await (0, Eb.g)();
-          if (bb) return;
-          Vb(Mb), Db(!0), Kb(!1);
-          const eb = null !== Mb ? (0, Ob.loadPageShaderPackCompiler)() : null,
-            Hb = await wb;
-          if (bb) return;
-          Xb(Hb);
-          const pb = await eb;
-          if (!bb && (Ib(pb), null !== Mb && Hb && null !== pb && (0, tb.shaderPackNeedsCheck)(Mb, pb))) {
-            const wb = await (0, Cb.c)(Mb, pb);
-            bb || Vb((bb => bb === Mb ? wb : bb))
+          const jt = (0, Qt.hasUsableWebGpuAdapter)(),
+            bt = await (0, nt.h)();
+          if (tt) return;
+          Wt(bt), Mt(!0), vt(!1);
+          const dt = null !== bt ? (0, Vt.loadPageShaderPackCompiler)() : null,
+            qt = await jt;
+          if (tt) return;
+          Bt(qt);
+          const Kt = await dt;
+          if (!tt && (Jt(Kt), null !== bt && qt && null !== Kt && (0, It.shaderPackNeedsCheck)(bt, Kt))) {
+            const jt = await (0, Tt.e)(bt, Kt);
+            tt || Wt((tt => tt === bt ? jt : tt))
           }
-        }().catch((wb => {
-          console.error("Failed to load the stored shader pack", wb), bb || Ab(Mb("shaderPack:unexpectedError"))
+        }().catch((jt => {
+          console.error("Failed to load the stored shader pack", jt), tt || et(bt("shaderPack:unexpectedError"))
         })).finally((() => {
-          bb || (Kb(!1), Db(!1))
+          tt || (vt(!1), Mt(!1))
         })), () => {
-          bb = !0
+          tt = !0
         }
-      }), []), (0, Rb.jsxs)("div", {
+      }), []), (0, St.jsxs)("div", {
         className: "ShaderPackCategory SettingsMenuRightInner",
-        children: [(0, Rb.jsx)("div", {
+        children: [(0, St.jsx)("div", {
           className: "ShaderPackIntro",
-          children: Mb("shaderPack:intro")
-        }), (0, Rb.jsx)(fb, {
-          to: Fb.N,
+          children: bt("shaderPack:intro")
+        }), (0, St.jsx)(mt, {
+          to: ot.Q,
           className: "ShaderPackBrowseLink",
-          children: (0, Rb.jsx)(pb.p, {
+          children: (0, St.jsx)(Kt.q, {
             className: "ShaderPackBrowseButton",
-            children: Mb("shaderPackListing:browse")
+            children: bt("shaderPackListing:browse")
           })
-        }), !1 === hb && (0, Rb.jsx)("div", {
+        }), !1 === zt && (0, St.jsx)("div", {
           className: "SettingsBoxWarning",
-          children: Mb(xb ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
-        }), null !== Zb && (0, Rb.jsxs)("div", {
+          children: bt(Yt ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
+        }), null !== st && (0, St.jsxs)("div", {
           className: "ShaderPackCategoryError",
-          children: [Mb("general:error"), ": ", Zb]
-        }), Hb && (0, Rb.jsxs)("div", {
+          children: [bt("general:error"), ": ", st]
+        }), qt && (0, St.jsxs)("div", {
           className: "SettingBox ShaderPackSummary",
-          children: [(0, Rb.jsxs)("div", {
+          children: [(0, St.jsxs)("div", {
             className: "ShaderPackSummaryHeader",
-            children: [(0, Rb.jsxs)("div", {
-              children: [(0, Rb.jsx)("div", {
+            children: [(0, St.jsxs)("div", {
+              children: [(0, St.jsx)("div", {
                 className: "ShaderPackName",
-                children: Hb.manifest.name
-              }), Hb.manifest.author && (0, Rb.jsx)("div", {
+                children: qt.manifest.name
+              }), qt.manifest.author && (0, St.jsx)("div", {
                 className: "ShaderPackAuthor",
-                children: (0, sb.i)(Mb, "shaderPack:byAuthor", {
-                  author: Hb.manifest.author
+                children: (0, it.j)(bt, "shaderPack:byAuthor", {
+                  author: qt.manifest.author
                 })
-              }), Hb.manifest.description && (0, Rb.jsx)("div", {
+              }), qt.manifest.description && (0, St.jsx)("div", {
                 className: "ShaderPackDescription",
-                children: Hb.manifest.description
-              }), Hb.listing && (0, Rb.jsx)("div", {
+                children: qt.manifest.description
+              }), qt.listing && (0, St.jsx)("div", {
                 className: "ShaderPackAuthor",
-                children: (0, Rb.jsx)(fb, {
-                  to: (0, Fb.T)(Hb.listing.packId),
+                children: (0, St.jsx)(mt, {
+                  to: (0, ot.U)(qt.listing.packId),
                   className: "ShaderPackListingLink",
-                  children: Mb("shaderPackListing:openPackPage")
+                  children: bt("shaderPackListing:openPackPage")
                 })
               })]
-            }), (0, Rb.jsx)(pb.S, {
-              disabled: jb || cb,
+            }), (0, St.jsx)(Kt.I, {
+              disabled: Nt || Ht,
               onClick: async function() {
-                Kb(!0), Ab(null), await (0, tb.removeShaderPack)(), Vb(null), Kb(!1), Jb(Hb, null, Lb)
+                vt(!0), et(null), await (0, It.removeShaderPack)(), Wt(null), vt(!1), Gt(qt, null, Ct)
               },
-              children: Mb("shaderPack:removePack")
+              children: bt("shaderPack:removePack")
             })]
-          }), (0, Rb.jsx)(Yb, {
-            stored: Hb,
-            checking: rb,
-            webGpuUsable: hb,
-            changePending: (0, tb.isShaderPackChangePending)(),
-            compiler: Lb,
-            t: Mb
+          }), (0, St.jsx)(ct, {
+            stored: qt,
+            checking: Ot,
+            webGpuUsable: zt,
+            changePending: (0, It.isShaderPackChangePending)(),
+            compiler: Ct,
+            t: bt
           })]
-        }), (0, Rb.jsx)(mb.c, {
-          busy: jb || cb || rb,
-          disabled: jb || cb || rb || !0 !== hb,
-          onFiles: Wb
+        }), (0, St.jsx)(Rt.b, {
+          busy: Nt || Ht || Ot,
+          disabled: Nt || Ht || Ot || !0 !== zt,
+          onFiles: Ut
         })]
       })
     }
 
-    function fb(bb) {
+    function mt(tt) {
       let {
-        to: wb,
-        className: Mb,
-        children: eb
-      } = bb;
+        to: jt,
+        className: bt,
+        children: dt
+      } = tt;
       const {
-        gameState: pb
-      } = (0, Lb.o)(["gameState"]), {
-        pathname: gb,
-        search: lb
-      } = (0, Hb.v)(), Ob = "landingPage" !== pb && "studio" !== pb;
-      return (0, Rb.jsx)(Vb.LinkPreserveSearch, {
-        to: wb,
-        className: Mb,
-        target: Ob ? "_blank" : void 0,
+        gameState: Kt
+      } = (0, Ct.m)(["gameState"]), {
+        pathname: Dt,
+        search: Qt
+      } = (0, qt.r)(), Vt = "landingPage" !== Kt && "studio" !== Kt;
+      return (0, St.jsx)(Wt.LinkPreserveSearch, {
+        to: jt,
+        className: bt,
+        target: Vt ? "_blank" : void 0,
         onClick: () => {
-          Ob || ((0, Fb.D)(`${gb}${lb}`), (0, Ib.g)())
+          Vt || ((0, ot.H)(`${Dt}${Qt}`), (0, Jt.i)())
         },
-        children: eb
+        children: dt
       })
     }
   },
-  7754: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      C: () => Rb,
-      D: () => Ib,
-      G: () => cb,
-      H: () => Eb,
-      I: () => Nb,
-      L: () => Jb,
-      N: () => Vb,
-      Q: () => Sb,
-      T: () => lb,
-      W: () => gb,
-      _: () => Ab,
-      b: () => sb,
-      cb: () => Wb,
-      d: () => Kb,
-      eb: () => mb,
-      fb: () => Db,
-      h: () => Fb,
-      i: () => Ub,
-      j: () => Ob,
-      l: () => Yb,
-      m: () => tb,
-      q: () => Zb,
-      t: () => vb,
-      w: () => Cb,
-      y: () => Bb
+  7522: (tt, jt, bt) => {
+    bt.d(jt, {
+      B: () => rt,
+      E: () => St,
+      H: () => Jt,
+      J: () => Ht,
+      K: () => nt,
+      L: () => ht,
+      N: () => Gt,
+      Q: () => Wt,
+      R: () => xt,
+      U: () => Qt,
+      X: () => Dt,
+      Y: () => et,
+      ab: () => Ut,
+      db: () => Rt,
+      e: () => it,
+      f: () => vt,
+      fb: () => Mt,
+      g: () => ot,
+      j: () => pt,
+      n: () => Vt,
+      o: () => ct,
+      r: () => It,
+      v: () => st,
+      w: () => Zt,
+      z: () => Tt
     });
-    var eb = Mb(7760),
-      Hb = Mb(192),
-      pb = Mb(5411);
-    const Vb = "/shader-packs",
-      gb = `${Vb}/publish`;
+    var dt = bt(7528),
+      qt = bt(142),
+      Kt = bt(5303);
+    const Wt = "/shader-packs",
+      Dt = `${Wt}/publish`;
 
-    function lb(bb) {
-      return `${Vb}/${encodeURIComponent(bb)}`
+    function Qt(tt) {
+      return `${Wt}/${encodeURIComponent(tt)}`
     }
-    let Lb = null;
+    let Ct = null;
 
-    function Ib(bb) {
-      Lb = bb
-    }
-
-    function Ob() {
-      return Lb
+    function Jt(tt) {
+      Ct = tt
     }
 
-    function Ub() {
-      Lb = null
+    function Vt() {
+      return Ct
     }
 
-    function tb(bb) {
-      return bb.playerHasRank("developer") || bb.playerHasRank("admin")
+    function pt() {
+      Ct = null
     }
-    const Cb = ["terrain", "water", "models", "sunShadows", "strict"],
-      Eb = {
+
+    function It(tt) {
+      return tt.playerHasRank("developer") || tt.playerHasRank("admin")
+    }
+    const Tt = ["terrain", "water", "models", "sunShadows", "strict"],
+      nt = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -297,89 +297,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function Fb(bb, wb) {
-      return bb.withFeatures.includes(wb) ? "with" : bb.withoutFeatures.includes(wb) ? "without" : null
+    function ot(tt, jt) {
+      return tt.withFeatures.includes(jt) ? "with" : tt.withoutFeatures.includes(jt) ? "without" : null
     }
 
-    function Bb(bb) {
-      return null === bb ? "with" : "with" === bb ? "without" : null
+    function rt(tt) {
+      return null === tt ? "with" : "with" === tt ? "without" : null
     }
 
-    function sb(bb) {
-      return "with" === bb ? "only" : null === bb ? "include" : void 0
+    function it(tt) {
+      return "with" === tt ? "only" : null === tt ? "include" : void 0
     }
 
-    function mb(bb, wb) {
-      const Mb = Fb(bb, wb),
-        eb = bb => bb.filter((bb => bb !== wb));
+    function Rt(tt, jt) {
+      const bt = ot(tt, jt),
+        dt = tt => tt.filter((tt => tt !== jt));
       return {
-        withFeatures: null === Mb ? [...bb.withFeatures, wb] : eb(bb.withFeatures),
-        withoutFeatures: "with" === Mb ? [...bb.withoutFeatures, wb] : eb(bb.withoutFeatures)
+        withFeatures: null === bt ? [...tt.withFeatures, jt] : dt(tt.withFeatures),
+        withoutFeatures: "with" === bt ? [...tt.withoutFeatures, jt] : dt(tt.withoutFeatures)
       }
     }
-    const hb = "section",
-      zb = "sort",
-      Xb = "filters",
-      xb = "q",
-      jb = "banned",
-      Kb = "popular",
-      rb = "strict";
+    const zt = "section",
+      lt = "sort",
+      Bt = "filters",
+      Yt = "q",
+      Nt = "banned",
+      vt = "popular",
+      Ot = "strict";
 
-    function Rb(bb) {
-      var wb, Mb, Hb;
-      const Vb = bb.get(hb),
-        gb = (null !== (wb = bb.get(Xb)) && void 0 !== wb ? wb : rb).split(","),
-        lb = bb.get(jb);
+    function St(tt) {
+      var jt, bt, qt;
+      const Wt = tt.get(zt),
+        Dt = (null !== (jt = tt.get(Bt)) && void 0 !== jt ? jt : Ot).split(","),
+        Qt = tt.get(Nt);
       return {
-        section: "favourites" === Vb || "mine" === Vb ? Vb : "explore",
-        sort: null !== (Mb = eb.C.find((wb => wb === bb.get(zb)))) && void 0 !== Mb ? Mb : Kb,
-        withFeatures: Cb.filter((bb => gb.includes(bb) && !gb.includes(`-${bb}`))),
-        withoutFeatures: Cb.filter((bb => gb.includes(`-${bb}`))),
-        searchQuery: (null === (Hb = bb.get(xb)) || void 0 === Hb ? void 0 : Hb.slice(0, eb.M)) || null,
-        pageNumber: (0, pb.f)(bb.get(pb.b)),
-        banned: "only" === lb ? "with" : "include" === lb ? null : "without"
+        section: "favourites" === Wt || "mine" === Wt ? Wt : "explore",
+        sort: null !== (bt = dt.z.find((jt => jt === tt.get(lt)))) && void 0 !== bt ? bt : vt,
+        withFeatures: Tt.filter((tt => Dt.includes(tt) && !Dt.includes(`-${tt}`))),
+        withoutFeatures: Tt.filter((tt => Dt.includes(`-${tt}`))),
+        searchQuery: (null === (qt = tt.get(Yt)) || void 0 === qt ? void 0 : qt.slice(0, dt.M)) || null,
+        pageNumber: (0, Kt.c)(tt.get(Kt.b)),
+        banned: "only" === Qt ? "with" : "include" === Qt ? null : "without"
       }
     }
 
-    function Db(bb, wb) {
-      var Mb;
-      const eb = fb(wb);
-      (0, pb.g)(bb, hb, "explore" === wb.section ? null : wb.section), (0, pb.g)(bb, zb, wb.sort === Kb ? null : wb.sort), (0, pb.g)(bb, Xb, eb === rb ? null : eb), (0, pb.g)(bb, xb, wb.searchQuery), (0, pb.g)(bb, jb, null !== (Mb = sb(wb.banned)) && void 0 !== Mb ? Mb : null), (0, pb.i)(bb, wb.pageNumber)
+    function Mt(tt, jt) {
+      var bt;
+      const dt = mt(jt);
+      (0, Kt.g)(tt, zt, "explore" === jt.section ? null : jt.section), (0, Kt.g)(tt, lt, jt.sort === vt ? null : jt.sort), (0, Kt.g)(tt, Bt, dt === Ot ? null : dt), (0, Kt.g)(tt, Yt, jt.searchQuery), (0, Kt.g)(tt, Nt, null !== (bt = it(jt.banned)) && void 0 !== bt ? bt : null), (0, Kt.i)(tt, jt.pageNumber)
     }
 
-    function cb(bb) {
-      const wb = new URLSearchParams;
-      return Db(wb, {
+    function Ht(tt) {
+      const jt = new URLSearchParams;
+      return Mt(jt, {
         section: "explore",
-        sort: Kb,
-        withFeatures: "strict" === bb ? [bb] : [bb, "strict"],
+        sort: vt,
+        withFeatures: "strict" === tt ? [tt] : [tt, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${Vb}?${wb.toString()}`
+      }), `${Wt}?${jt.toString()}`
     }
 
-    function Yb(bb) {
-      return fb(bb) === rb
+    function ct(tt) {
+      return mt(tt) === Ot
     }
 
-    function Zb(bb) {
-      return null !== bb.searchQuery || "with" === bb.banned || fb(bb) !== rb
+    function st(tt) {
+      return null !== tt.searchQuery || "with" === tt.banned || mt(tt) !== Ot
     }
 
-    function fb(bb) {
-      return Cb.flatMap((wb => {
-        const Mb = Fb(bb, wb);
-        return "with" === Mb ? [wb] : "without" === Mb ? [`-${wb}`] : []
+    function mt(tt) {
+      return Tt.flatMap((jt => {
+        const bt = ot(tt, jt);
+        return "with" === bt ? [jt] : "without" === bt ? [`-${jt}`] : []
       })).join(",")
     }
-    const Ab = {
+    const et = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      Wb = {
+      Ut = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -387,79 +387,79 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function Jb(bb) {
-      return Math.round(100 * Math.max(0, 1 - 1 / bb))
+    function Gt(tt) {
+      return Math.round(100 * Math.max(0, 1 - 1 / tt))
     }
 
-    function Sb(bb, wb, Mb, Hb) {
-      const pb = [];
-      bb.isBanned && pb.push({
+    function xt(tt, jt, bt, qt) {
+      const Kt = [];
+      tt.isBanned && Kt.push({
         tone: "warning",
-        text: Hb("shaderPackListing:ownerBanned"),
+        text: qt("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: Vb
-      } = bb;
-      if (null === bb.brokenError || Vb && !Vb.error || pb.push({
+        pending: Wt
+      } = tt;
+      if (null === tt.brokenError || Wt && !Wt.error || Kt.push({
           tone: "warning",
-          text: Hb("shaderPackListing:ownerBroken"),
-          detail: bb.brokenError
-        }), null !== Vb && void 0 !== Vb && Vb.error) pb.push({
+          text: qt("shaderPackListing:ownerBroken"),
+          detail: tt.brokenError
+        }), null !== Wt && void 0 !== Wt && Wt.error) Kt.push({
         tone: "warning",
-        text: Hb(wb ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, eb.q)(Vb.error) ? null : Vb.error
+        text: qt(jt ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, dt.p)(Wt.error) ? null : Wt.error
       });
-      else if (Vb) {
-        const bb = null === Vb.renderNotBefore ? 0 : Vb.renderNotBefore - Mb,
-          eb = String(Math.ceil(bb / 6e4)),
-          gb = Hb(wb ? bb > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : bb > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: eb
+      else if (Wt) {
+        const tt = null === Wt.renderNotBefore ? 0 : Wt.renderNotBefore - bt,
+          dt = String(Math.ceil(tt / 6e4)),
+          Dt = qt(jt ? tt > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : tt > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: dt
           });
-        pb.push({
+        Kt.push({
           tone: "info",
-          text: gb,
+          text: Dt,
           detail: null
         })
       }
-      return bb.listed || pb.push({
+      return tt.listed || Kt.push({
         tone: "info",
-        text: Hb("shaderPackListing:ownerUnlisted"),
+        text: qt("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), pb
+      }), Kt
     }
 
-    function Nb(bb) {
-      return Math.max(1, Math.round(bb / 1024))
+    function ht(tt) {
+      return Math.max(1, Math.round(tt / 1024))
     }
 
-    function vb(bb, wb, Mb) {
-      return bb instanceof Hb.b && bb.errorMessageForUser ? bb.errorMessageForUser : wb(Mb)
+    function Zt(tt, jt, bt) {
+      return tt instanceof qt.e && tt.errorMessageForUser ? tt.errorMessageForUser : jt(bt)
     }
   },
-  7760: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      B: () => zb,
-      C: () => pb,
-      G: () => gb,
-      H: () => Vb,
-      I: () => eb,
-      J: () => Ub,
-      M: () => Ib,
-      O: () => hb,
-      S: () => Ob,
-      T: () => Lb,
-      e: () => Cb,
-      i: () => Fb,
-      j: () => Eb,
-      m: () => tb,
-      q: () => mb,
-      u: () => Xb,
-      y: () => lb,
-      z: () => Hb
+  7528: (tt, jt, bt) => {
+    bt.d(jt, {
+      A: () => Dt,
+      E: () => Wt,
+      G: () => dt,
+      I: () => pt,
+      M: () => Jt,
+      P: () => zt,
+      T: () => Vt,
+      U: () => Ct,
+      c: () => Tt,
+      f: () => ot,
+      h: () => nt,
+      l: () => It,
+      p: () => Rt,
+      s: () => Bt,
+      w: () => Qt,
+      x: () => qt,
+      y: () => lt,
+      z: () => Kt
     });
-    const eb = ["forest", "desert", "water", "night", "cave"];
-    const Hb = {
+    const dt = ["forest", "desert", "water", "night", "cave"];
+    const qt = {
         full: {
           width: 3840,
           height: 2160
@@ -473,49 +473,49 @@ export const modules = {
           height: 360
         }
       },
-      pb = ["popular", "updated", "newest"],
-      Vb = 3,
-      gb = 32,
-      lb = 300;
+      Kt = ["popular", "updated", "newest"],
+      Wt = 3,
+      Dt = 32,
+      Qt = 300;
 
-    function Lb(bb, wb) {
-      return bb.slice(0, wb).replace(/[\uD800-\uDBFF]$/, "")
+    function Ct(tt, jt) {
+      return tt.slice(0, jt).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const Ib = 64,
-      Ob = 512,
-      Ub = 18e5;
+    const Jt = 64,
+      Vt = 512,
+      pt = 18e5;
 
-    function tb(bb) {
-      const wb = bb,
-        Mb = null === wb || void 0 === wb ? void 0 : wb.files;
-      return "number" === typeof(null === wb || void 0 === wb ? void 0 : wb.apiVersion) && "string" === typeof wb.name && (null === wb.author || "string" === typeof wb.author) && (void 0 === wb.keepCircleShadows || "boolean" === typeof wb.keepCircleShadows) && "object" === typeof Mb && null !== Mb && Object.values(Mb).every((bb => "string" === typeof bb))
+    function It(tt) {
+      const jt = tt,
+        bt = null === jt || void 0 === jt ? void 0 : jt.files;
+      return "number" === typeof(null === jt || void 0 === jt ? void 0 : jt.apiVersion) && "string" === typeof jt.name && (null === jt.author || "string" === typeof jt.author) && (void 0 === jt.keepCircleShadows || "boolean" === typeof jt.keepCircleShadows) && "object" === typeof bt && null !== bt && Object.values(bt).every((tt => "string" === typeof tt))
     }
-    const Cb = "Bloxdhub",
-      Eb = "https://bloxdhub.com/shaders";
+    const Tt = "Bloxdhub",
+      nt = "https://bloxdhub.com/shaders";
 
-    function Fb(bb) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(bb)}`
+    function ot(tt) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(tt)}`
     }
-    const Bb = "Screenshot generation failed.",
-      sb = "Its screenshots couldn't be generated:";
+    const rt = "Screenshot generation failed.",
+      it = "Its screenshots couldn't be generated:";
 
-    function mb(bb) {
-      var wb;
-      return bb === Bb || null !== (wb = null === bb || void 0 === bb ? void 0 : bb.startsWith(sb)) && void 0 !== wb && wb
-    }
-
-    function hb(bb, wb) {
-      return `shaderPacks/${bb}/${wb}.json`
+    function Rt(tt) {
+      var jt;
+      return tt === rt || null !== (jt = null === tt || void 0 === tt ? void 0 : tt.startsWith(it)) && void 0 !== jt && jt
     }
 
-    function zb(bb, wb, Mb, eb) {
-      return null === wb.renderId ? Xb(bb, wb.baselineVersion, Mb, eb) : `${bb}/${function(bb,wb,Mb,eb){return`shaderPacks/${bb}/${wb}/${Mb}-${eb}.webp`}(wb.packId,wb.renderId,Mb,eb)}`
+    function zt(tt, jt) {
+      return `shaderPacks/${tt}/${jt}.json`
     }
 
-    function Xb(bb, wb, Mb, eb) {
-      return `${bb}/${function(bb,wb,Mb){return`shaderPacks/baseline/${bb}/${wb}-${Mb}.webp`}(wb,Mb,eb)}`
+    function lt(tt, jt, bt, dt) {
+      return null === jt.renderId ? Bt(tt, jt.baselineVersion, bt, dt) : `${tt}/${function(tt,jt,bt,dt){return`shaderPacks/${tt}/${jt}/${bt}-${dt}.webp`}(jt.packId,jt.renderId,bt,dt)}`
+    }
+
+    function Bt(tt, jt, bt, dt) {
+      return `${tt}/${function(tt,jt,bt){return`shaderPacks/baseline/${tt}/${jt}-${bt}.webp`}(jt,bt,dt)}`
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

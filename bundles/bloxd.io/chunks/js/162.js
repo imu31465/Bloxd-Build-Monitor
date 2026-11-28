@@ -1,132 +1,132 @@
 export const id = 162;
 export const ids = [162];
 export const modules = {
-  7821: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => hb,
-      i: () => zb,
-      l: () => sb,
-      n: () => Bb
+  7597: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => zt,
+      h: () => lt,
+      k: () => it,
+      m: () => rt
     });
-    var eb = Mb(7825);
-    const Hb = 6,
-      pb = 3,
-      Vb = 1,
-      gb = 2,
-      lb = 4,
-      Lb = 8,
-      Ib = 16,
-      Ob = 32,
-      Ub = 64,
-      tb = 128,
-      Cb = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight"];
+    var dt = bt(7605);
+    const qt = 6,
+      Kt = 3,
+      Wt = 1,
+      Dt = 2,
+      Qt = 4,
+      Ct = 8,
+      Jt = 16,
+      Vt = 32,
+      pt = 64,
+      It = 128,
+      Tt = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight"];
 
-    function Eb(bb) {
-      if (!bb) return 0;
-      const wb = Cb.indexOf(bb);
-      if (wb <= 0) throw new Error(`"${bb}" is not a shader pack hook function`);
-      return wb
+    function nt(tt) {
+      if (!tt) return 0;
+      const jt = Tt.indexOf(tt);
+      if (jt <= 0) throw new Error(`"${tt}" is not a shader pack hook function`);
+      return jt
     }
 
-    function Fb(bb) {
-      if (0 === bb) return null;
-      const wb = Cb[bb];
-      if (void 0 === wb) throw new Error(`${bb} is not a shader pack hook function id`);
-      return wb
+    function ot(tt) {
+      if (0 === tt) return null;
+      const jt = Tt[tt];
+      if (void 0 === jt) throw new Error(`${tt} is not a shader pack hook function id`);
+      return jt
     }
 
-    function Bb(bb) {
-      const wb = eb.d.length;
+    function rt(tt) {
+      const jt = dt.e.length;
       return {
-        strict: bb >= wb,
-        program: eb.d[bb % wb]
+        strict: tt >= jt,
+        program: dt.e[tt % jt]
       }
     }
 
-    function sb(bb) {
-      return Number(bb.strict) * eb.d.length + eb.d.indexOf(bb.program)
+    function it(tt) {
+      return Number(tt.strict) * dt.e.length + dt.e.indexOf(tt.program)
     }
 
-    function mb(bb) {
-      return "" === bb ? [] : bb.split(" ")
+    function Rt(tt) {
+      return "" === tt ? [] : tt.split(" ")
     }
 
-    function hb(bb) {
-      const wb = {
-        variantFlags: new Uint8Array(Hb),
-        hooks: new Uint8Array(Hb * pb),
-        moduleCodes: Array(Hb).fill(""),
-        reads: Array(2 * Hb).fill("")
+    function zt(tt) {
+      const jt = {
+        variantFlags: new Uint8Array(qt),
+        hooks: new Uint8Array(qt * Kt),
+        moduleCodes: Array(qt).fill(""),
+        reads: Array(2 * qt).fill("")
       };
-      for (const Mb of bb) {
-        const bb = sb(Mb.key),
-          eb = (bb, wb) => null === Mb.hooks.surface || Mb.reads.fragment.includes(bb) ? 0 : wb;
-        wb.variantFlags[bb] = (Mb.sceneDepth ? Vb : 0) | (Mb.movesVertices ? gb : 0) | (Mb.sunShadow ? lb : 0) | (Mb.airShadow ? Lb : 0) | (Mb.discards ? Ib : 0) | eb("localPosition", Ob) | eb("enchantSpeed", Ub) | eb("enchantTier", tb), wb.hooks[bb * pb] = Eb(Mb.hooks.vertex), wb.hooks[bb * pb + 1] = Eb(Mb.hooks.surface), wb.hooks[bb * pb + 2] = Eb(Mb.hooks.light), wb.moduleCodes[bb] = Mb.moduleCode, wb.reads[2 * bb] = Mb.reads.vertex.join(" "), wb.reads[2 * bb + 1] = Mb.reads.fragment.join(" ")
+      for (const bt of tt) {
+        const tt = it(bt.key),
+          dt = (tt, jt) => null === bt.hooks.surface || bt.reads.fragment.includes(tt) ? 0 : jt;
+        jt.variantFlags[tt] = (bt.sceneDepth ? Wt : 0) | (bt.movesVertices ? Dt : 0) | (bt.sunShadow ? Qt : 0) | (bt.airShadow ? Ct : 0) | (bt.discards ? Jt : 0) | dt("localPosition", Vt) | dt("enchantSpeed", pt) | dt("enchantTier", It), jt.hooks[tt * Kt] = nt(bt.hooks.vertex), jt.hooks[tt * Kt + 1] = nt(bt.hooks.surface), jt.hooks[tt * Kt + 2] = nt(bt.hooks.light), jt.moduleCodes[tt] = bt.moduleCode, jt.reads[2 * tt] = bt.reads.vertex.join(" "), jt.reads[2 * tt + 1] = bt.reads.fragment.join(" ")
       }
-      return wb
+      return jt
     }
 
-    function zb(bb) {
+    function lt(tt) {
       const {
-        hooks: wb,
-        moduleCodes: Mb,
-        reads: eb
-      } = bb;
-      return Array.from(bb.variantFlags, ((bb, Hb) => {
-        const Ob = Hb * pb;
+        hooks: jt,
+        moduleCodes: bt,
+        reads: dt
+      } = tt;
+      return Array.from(tt.variantFlags, ((tt, qt) => {
+        const Vt = qt * Kt;
         return {
-          key: Bb(Hb),
+          key: rt(qt),
           hooks: {
-            vertex: Fb(wb[Ob]),
-            surface: Fb(wb[Ob + 1]),
-            light: Fb(wb[Ob + 2])
+            vertex: ot(jt[Vt]),
+            surface: ot(jt[Vt + 1]),
+            light: ot(jt[Vt + 2])
           },
-          moduleCode: Mb[Hb],
-          sceneDepth: 0 !== (bb & Vb),
-          sunShadow: 0 !== (bb & lb),
-          airShadow: 0 !== (bb & Lb),
-          movesVertices: 0 !== (bb & gb),
-          discards: 0 !== (bb & Ib),
+          moduleCode: bt[qt],
+          sceneDepth: 0 !== (tt & Wt),
+          sunShadow: 0 !== (tt & Qt),
+          airShadow: 0 !== (tt & Ct),
+          movesVertices: 0 !== (tt & Dt),
+          discards: 0 !== (tt & Jt),
           reads: {
-            vertex: mb(eb[2 * Hb]),
-            fragment: mb(eb[2 * Hb + 1])
+            vertex: Rt(dt[2 * qt]),
+            fragment: Rt(dt[2 * qt + 1])
           }
         }
       }))
     }
   },
-  42488: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      B: () => Eb,
-      C: () => tb,
-      E: () => Cb,
-      c: () => Hb,
-      g: () => eb,
-      j: () => Ub,
-      l: () => Ib,
-      p: () => Fb,
-      r: () => pb,
-      u: () => gb,
-      v: () => lb,
-      x: () => Vb
+  42657: (tt, jt, bt) => {
+    bt.d(jt, {
+      A: () => Tt,
+      e: () => qt,
+      f: () => dt,
+      j: () => pt,
+      m: () => Jt,
+      n: () => ot,
+      o: () => Kt,
+      p: () => Dt,
+      r: () => Qt,
+      u: () => Wt,
+      w: () => nt,
+      y: () => It
     });
-    const eb = 3,
-      Hb = 0,
-      pb = 1,
-      Vb = 2,
-      gb = {
+    const dt = 3,
+      qt = 0,
+      Kt = 1,
+      Wt = 2,
+      Dt = {
         uniform: 3,
-        GU: 4,
+        XV: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      lb = 10,
-      Lb = "BloxdPackInputs",
-      Ib = "bloxdPackInputs",
-      Ob = [{
+      Qt = 10,
+      Ct = "BloxdPackInputs",
+      Jt = "bloxdPackInputs",
+      Vt = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -151,99 +151,99 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      Ub = 80;
+      pt = 80;
 
-    function tb() {
-      const bb = Ob.map((bb => {
+    function It() {
+      const tt = Vt.map((tt => {
         let {
-          name: wb,
-          type: Mb
-        } = bb;
-        return `    ${wb}: ${Mb},\n`
+          name: jt,
+          type: bt
+        } = tt;
+        return `    ${jt}: ${bt},\n`
       })).join("");
-      return `struct ${Lb} {\n${bb}}\n@group(${eb}) @binding(${Hb}) var<uniform> ${Ib}: ${Lb};\n`
+      return `struct ${Ct} {\n${tt}}\n@group(${dt}) @binding(${qt}) var<uniform> ${Jt}: ${Ct};\n`
     }
 
-    function Cb(bb, wb) {
-      const Mb = new DataView(bb, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Ub),
-        [eb, Hb, pb, Vb, gb, lb] = Ob;
-      Mb.setFloat32(eb.offset, wb.seconds, !0), Mb.setUint32(Hb.offset, wb.lit ? 1 : 0, !0);
-      for (let Lb = 0; Lb < 3; Lb++) Mb.setInt32(pb.offset + 4 * Lb, wb.renderOffset[Lb], !0), Mb.setFloat32(Vb.offset + 4 * Lb, wb.jwb[Lb], !0), Mb.setFloat32(gb.offset + 4 * Lb, wb.eyePosition[Lb], !0), Mb.setFloat32(lb.offset + 4 * Lb, wb.shadowDirection[Lb], !0)
+    function Tt(tt, jt) {
+      const bt = new DataView(tt, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, pt),
+        [dt, qt, Kt, Wt, Dt, Qt] = Vt;
+      bt.setFloat32(dt.offset, jt.seconds, !0), bt.setUint32(qt.offset, jt.lit ? 1 : 0, !0);
+      for (let Ct = 0; Ct < 3; Ct++) bt.setInt32(Kt.offset + 4 * Ct, jt.renderOffset[Ct], !0), bt.setFloat32(Wt.offset + 4 * Ct, jt.sjt[Ct], !0), bt.setFloat32(Dt.offset + 4 * Ct, jt.eyePosition[Ct], !0), bt.setFloat32(Qt.offset + 4 * Ct, jt.shadowDirection[Ct], !0)
     }
 
-    function Eb(bb) {
-      const wb = new Uint32Array(Math.max(1, bb.length));
-      return bb.forEach(((bb, Mb) => {
+    function nt(tt) {
+      const jt = new Uint32Array(Math.max(1, tt.length));
+      return tt.forEach(((tt, bt) => {
         let {
-          id: eb,
-          rotation: Hb
-        } = bb;
-        wb[Mb] = 65535 & eb | (3 & Hb) << 16
-      })), wb
+          id: dt,
+          rotation: qt
+        } = tt;
+        jt[bt] = 65535 & dt | (3 & qt) << 16
+      })), jt
     }
-    const Fb = {
+    const ot = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  7825: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => eb,
-      f: () => Vb,
-      i: () => gb,
-      l: () => Hb,
-      o: () => pb
+  7605: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => dt,
+      i: () => Wt,
+      m: () => Dt,
+      n: () => qt,
+      p: () => Kt
     });
-    const eb = ["terrain", "liquid", "model"];
+    const dt = ["terrain", "liquid", "model"];
 
-    function Hb() {
-      const bb = [];
-      for (const wb of [!1, !0])
-        for (const Mb of eb) bb.push({
-          strict: wb,
-          program: Mb
+    function qt() {
+      const tt = [];
+      for (const jt of [!1, !0])
+        for (const bt of dt) tt.push({
+          strict: jt,
+          program: bt
         });
-      return bb
+      return tt
     }
 
-    function pb(bb) {
-      return `${bb.strict?"strict":"allow"}.${bb.program}`
+    function Kt(tt) {
+      return `${tt.strict?"strict":"allow"}.${tt.program}`
     }
 
-    function Vb(bb) {
-      return !bb.hooks.vertex && !bb.hooks.surface && !bb.hooks.light
+    function Wt(tt) {
+      return !tt.hooks.vertex && !tt.hooks.surface && !tt.hooks.light
     }
 
-    function gb(bb, wb) {
-      return "off" !== wb && (null === bb || bb.some((bb => bb.key.strict === ("strict" === wb) && !Vb(bb))))
+    function Dt(tt, jt) {
+      return "off" !== jt && (null === tt || tt.some((tt => tt.key.strict === ("strict" === jt) && !Wt(tt))))
     }
   },
-  45136: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      SHADER_PACK_INPUTS_BINDING: () => pb.c,
-      SHADER_PACK_INPUTS_GROUP: () => pb.g,
-      SHADER_PACK_INPUTS_SIZE: () => pb.j,
-      SHADER_PACK_INPUTS_VAR: () => pb.l,
-      SHADER_PACK_MODES: () => pb.p,
-      SHADER_PACK_PROGRAMS: () => eb.d,
-      SHADER_PACK_SCENE_DEPTH_BINDING: () => pb.r,
-      SHADER_PACK_SUN_SHADOW_BINDINGS: () => pb.u,
-      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => pb.v,
-      SHADER_PACK_TEXTURES_BINDING: () => pb.x,
-      encodeTextureLayers: () => pb.B,
-      flattenVariants: () => Hb.e,
-      isVariantOff: () => eb.f,
-      packRunsIn: () => eb.i,
-      shaderPackInputsWgsl: () => pb.C,
-      shaderPackVariantKeys: () => eb.l,
-      variantKeyId: () => eb.o,
-      writeShaderPackInputs: () => pb.E
+  45260: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      SHADER_PACK_INPUTS_BINDING: () => Kt.e,
+      SHADER_PACK_INPUTS_GROUP: () => Kt.f,
+      SHADER_PACK_INPUTS_SIZE: () => Kt.j,
+      SHADER_PACK_INPUTS_VAR: () => Kt.m,
+      SHADER_PACK_MODES: () => Kt.n,
+      SHADER_PACK_PROGRAMS: () => dt.e,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => Kt.o,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => Kt.p,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => Kt.r,
+      SHADER_PACK_TEXTURES_BINDING: () => Kt.u,
+      encodeTextureLayers: () => Kt.w,
+      flattenVariants: () => qt.e,
+      isVariantOff: () => dt.i,
+      packRunsIn: () => dt.m,
+      shaderPackInputsWgsl: () => Kt.y,
+      shaderPackVariantKeys: () => dt.n,
+      variantKeyId: () => dt.p,
+      writeShaderPackInputs: () => Kt.A
     });
-    var eb = Mb(7825),
-      Hb = Mb(7821),
-      pb = Mb(42488)
+    var dt = bt(7605),
+      qt = bt(7597),
+      Kt = bt(42657)
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

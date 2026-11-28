@@ -1,167 +1,167 @@
 export const id = 308;
 export const ids = [308];
 export const modules = {
-  53794: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Fb,
-      f: () => gb,
-      i: () => Vb,
-      m: () => Lb
+  53957: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => ot,
+      f: () => Dt,
+      j: () => Wt,
+      n: () => Ct
     });
-    var eb = Mb(38401),
-      Hb = Mb(40004),
-      pb = Mb(39998);
+    var dt = bt(38660),
+      qt = bt(40221),
+      Kt = bt(40213);
 
-    function Vb(bb, wb, Mb, eb) {
-      const Hb = pb.v;
-      wb.fill(0), bb.gravity.toArray(wb, Hb.gravity), bb.colorDead.toArray(wb, Hb.colorDead), Mb[Hb.ramp] = bb.useRampGradients ? 1 : 0;
-      const Vb = bb.getColorGradients(),
-        gb = Ub(bb, Vb, "colour", eb);
-      Mb[Hb.colorCount] = gb;
-      for (let pb = 0; pb < gb; pb++) {
-        var lb;
-        const bb = Vb[tb(Vb, pb)];
-        wb[Hb.colorPositions + pb] = bb.gradient, bb.color1.toArray(wb, Hb.color1 + 4 * pb), (null !== (lb = bb.color2) && void 0 !== lb ? lb : bb.color1).toArray(wb, Hb.color2 + 4 * pb)
+    function Wt(tt, jt, bt, dt) {
+      const qt = Kt.z;
+      jt.fill(0), tt.gravity.toArray(jt, qt.gravity), tt.colorDead.toArray(jt, qt.colorDead), bt[qt.ramp] = tt.useRampGradients ? 1 : 0;
+      const Wt = tt.getColorGradients(),
+        Dt = pt(tt, Wt, "colour", dt);
+      bt[qt.colorCount] = Dt;
+      for (let Kt = 0; Kt < Dt; Kt++) {
+        var Qt;
+        const tt = Wt[It(Wt, Kt)];
+        jt[qt.colorPositions + Kt] = tt.gradient, tt.color1.toArray(jt, qt.color1 + 4 * Kt), (null !== (Qt = tt.color2) && void 0 !== Qt ? Qt : tt.color1).toArray(jt, qt.color2 + 4 * Kt)
       }
-      const Lb = bb.getVelocityGradients(),
-        Ib = Ub(bb, Lb, "UF", eb);
-      Mb[Hb.velocityCount] = Ib;
-      for (let pb = 0; pb < Ib; pb++) sb(wb, Hb.UF + 4 * pb, Lb[tb(Lb, pb)]);
-      const Ob = bb.useRampGradients ? bb.getColorRemapGradients() : null,
-        Cb = Ub(bb, Ob, "colour remap", eb);
-      Mb[Hb.remapCount] = Cb;
-      for (let pb = 0; pb < Cb; pb++) sb(wb, Hb.remap + 4 * pb, Ob[tb(Ob, pb)])
+      const Ct = tt.getVelocityGradients(),
+        Jt = pt(tt, Ct, "Vn", dt);
+      bt[qt.velocityCount] = Jt;
+      for (let Kt = 0; Kt < Jt; Kt++) it(jt, qt.Vn + 4 * Kt, Ct[It(Ct, Kt)]);
+      const Vt = tt.useRampGradients ? tt.getColorRemapGradients() : null,
+        Tt = pt(tt, Vt, "colour remap", dt);
+      bt[qt.remapCount] = Tt;
+      for (let Kt = 0; Kt < Tt; Kt++) it(jt, qt.remap + 4 * Kt, Vt[It(Vt, Kt)])
     }
 
-    function gb() {
+    function Dt() {
       return {
         key: [],
-        texels: new Uint8Array(4 * pb.k)
+        texels: new Uint8Array(4 * Kt.m)
       }
     }
-    const lb = [];
+    const Qt = [];
 
-    function Lb(bb, wb) {
-      return Ib(bb, lb), !Bb(lb, wb.key) && (wb.key.length = 0, wb.key.push(...lb), wb.key.length > 0 && function(bb, wb) {
-        for (let Mb = 0; Mb < pb.k; Mb++) Hb.j.GetCurrentGradient(Mb / pb.k, bb, ((bb, wb, Mb) => {
-          eb.Color3.LerpToRef(bb.color, wb.color, Mb, Ob)
-        })), wb[4 * Mb] = 255 * Ob.r, wb[4 * Mb + 1] = 255 * Ob.g, wb[4 * Mb + 2] = 255 * Ob.b, wb[4 * Mb + 3] = 255
-      }(bb.getRampGradients(), wb.texels), !0)
+    function Ct(tt, jt) {
+      return Jt(tt, Qt), !rt(Qt, jt.key) && (jt.key.length = 0, jt.key.push(...Qt), jt.key.length > 0 && function(tt, jt) {
+        for (let bt = 0; bt < Kt.m; bt++) qt.k.GetCurrentGradient(bt / Kt.m, tt, ((tt, jt, bt) => {
+          dt.Color3.LerpToRef(tt.color, jt.color, bt, Vt)
+        })), jt[4 * bt] = 255 * Vt.r, jt[4 * bt + 1] = 255 * Vt.g, jt[4 * bt + 2] = 255 * Vt.b, jt[4 * bt + 3] = 255
+      }(tt.getRampGradients(), jt.texels), !0)
     }
 
-    function Ib(bb, wb) {
-      wb.length = 0;
-      const Mb = bb.useRampGradients ? bb.getRampGradients() : null;
-      if (null !== Mb && void 0 !== Mb && Mb.length) {
-        wb.push(Mb.length);
-        for (const bb of Mb) wb.push(bb.gradient, bb.color.r, bb.color.g, bb.color.b)
+    function Jt(tt, jt) {
+      jt.length = 0;
+      const bt = tt.useRampGradients ? tt.getRampGradients() : null;
+      if (null !== bt && void 0 !== bt && bt.length) {
+        jt.push(bt.length);
+        for (const tt of bt) jt.push(tt.gradient, tt.color.r, tt.color.g, tt.color.b)
       }
     }
-    const Ob = new eb.Color3;
+    const Vt = new dt.Color3;
 
-    function Ub(bb, wb, Mb, eb) {
-      return wb ? wb.length > pb.d ? (eb(`particleStops:${Mb}`, `GPU particles use the first 2 and last ${pb.d-2} of more than ${pb.d} ${Mb} gradient stops (${bb.name})`), pb.d) : wb.length : 0
+    function pt(tt, jt, bt, dt) {
+      return jt ? jt.length > Kt.d ? (dt(`particleStops:${bt}`, `GPU particles use the first 2 and last ${Kt.d-2} of more than ${Kt.d} ${bt} gradient stops (${tt.name})`), Kt.d) : jt.length : 0
     }
 
-    function tb(bb, wb) {
-      return wb < 2 || bb.length <= pb.d ? wb : bb.length - pb.d + wb
+    function It(tt, jt) {
+      return jt < 2 || tt.length <= Kt.d ? jt : tt.length - Kt.d + jt
     }
-    const Cb = new Float32Array(pb.r),
-      Eb = new Uint32Array(Cb.buffer);
+    const Tt = new Float32Array(Kt.s),
+      nt = new Uint32Array(Tt.buffer);
 
-    function Fb(bb, wb, Mb) {
-      return Vb(bb, Cb, Eb, Mb), wb && Bb(Eb, wb) ? null : Eb.slice()
+    function ot(tt, jt, bt) {
+      return Wt(tt, Tt, nt, bt), jt && rt(nt, jt) ? null : nt.slice()
     }
 
-    function Bb(bb, wb) {
-      if (bb.length !== wb.length) return !1;
-      for (let Mb = 0; Mb < bb.length; Mb++)
-        if (bb[Mb] !== wb[Mb]) return !1;
+    function rt(tt, jt) {
+      if (tt.length !== jt.length) return !1;
+      for (let bt = 0; bt < tt.length; bt++)
+        if (tt[bt] !== jt[bt]) return !1;
       return !0
     }
 
-    function sb(bb, wb, Mb) {
-      var eb;
-      bb[wb] = Mb.gradient, bb[wb + 1] = Mb.factor1, bb[wb + 2] = null !== (eb = Mb.factor2) && void 0 !== eb ? eb : Mb.factor1
+    function it(tt, jt, bt) {
+      var dt;
+      tt[jt] = bt.gradient, tt[jt + 1] = bt.factor1, tt[jt + 2] = null !== (dt = bt.factor2) && void 0 !== dt ? dt : bt.factor1
     }
   },
-  42829: (bb, wb, Mb) => {
-    function eb(bb, wb, Mb) {
-      const eb = wb * wb * 4,
-        Hb = bb[0].layers,
-        pb = Hb * (bb.length - 1) + bb[bb.length - 1].layers,
-        Vb = new Uint8Array(pb * eb);
-      bb.forEach(((wb, Mb) => {
-        const pb = Mb + 1 < bb.length ? Math.min(wb.layers, Hb) : wb.layers;
-        Vb.set(new Uint8Array(wb.pixels.buffer, wb.pixels.byteOffset, pb * eb), Mb * Hb * eb)
+  42987: (tt, jt, bt) => {
+    function dt(tt, jt, bt) {
+      const dt = jt * jt * 4,
+        qt = tt[0].layers,
+        Kt = qt * (tt.length - 1) + tt[tt.length - 1].layers,
+        Wt = new Uint8Array(Kt * dt);
+      tt.forEach(((jt, bt) => {
+        const Kt = bt + 1 < tt.length ? Math.min(jt.layers, qt) : jt.layers;
+        Wt.set(new Uint8Array(jt.pixels.buffer, jt.pixels.byteOffset, Kt * dt), bt * qt * dt)
       }));
-      const gb = Math.max(1, Math.min(pb, Mb || pb));
-      if (gb === pb) return [{
-        pixels: Vb,
-        layers: pb
+      const Dt = Math.max(1, Math.min(Kt, bt || Kt));
+      if (Dt === Kt) return [{
+        pixels: Wt,
+        layers: Kt
       }];
-      const lb = [];
-      for (let Lb = 0; Lb < pb; Lb += gb) {
-        const bb = Math.min(pb, Lb + gb);
-        lb.push({
-          pixels: Vb.slice(Lb * eb, bb * eb),
-          layers: bb - Lb
+      const Qt = [];
+      for (let Ct = 0; Ct < Kt; Ct += Dt) {
+        const tt = Math.min(Kt, Ct + Dt);
+        Qt.push({
+          pixels: Wt.slice(Ct * dt, tt * dt),
+          layers: tt - Ct
         })
       }
-      return lb
+      return Qt
     }
-    Mb.d(wb, {
-      b: () => eb,
-      e: () => pb
+    bt.d(jt, {
+      c: () => dt,
+      g: () => Kt
     });
-    const Hb = new WeakMap;
+    const qt = new WeakMap;
 
-    function pb(bb, wb, Mb) {
-      var eb, pb;
-      const Vb = null !== (eb = Hb.get(bb)) && void 0 !== eb ? eb : new Map;
-      Hb.set(bb, Vb);
-      const gb = null !== (pb = Vb.get(wb[0])) && void 0 !== pb ? pb : [];
-      Vb.set(wb[0], gb);
-      const lb = gb.find((bb => bb.urls.length === wb.length && bb.urls.every(((bb, Mb) => bb === wb[Mb]))));
-      if (lb) return lb.built;
-      const Lb = {
-        urls: [...wb],
-        built: Mb()
+    function Kt(tt, jt, bt) {
+      var dt, Kt;
+      const Wt = null !== (dt = qt.get(tt)) && void 0 !== dt ? dt : new Map;
+      qt.set(tt, Wt);
+      const Dt = null !== (Kt = Wt.get(jt[0])) && void 0 !== Kt ? Kt : [];
+      Wt.set(jt[0], Dt);
+      const Qt = Dt.find((tt => tt.urls.length === jt.length && tt.urls.every(((tt, bt) => tt === jt[bt]))));
+      if (Qt) return Qt.built;
+      const Ct = {
+        urls: [...jt],
+        built: bt()
       };
-      return gb.push(Lb), Lb.built.catch((() => {
-        gb.splice(gb.indexOf(Lb), 1)
-      })), Lb.built
+      return Dt.push(Ct), Ct.built.catch((() => {
+        Dt.splice(Dt.indexOf(Ct), 1)
+      })), Ct.built
     }
   },
-  53790: (bb, wb, Mb) => {
-    function eb() {
-      let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-      const wb = new Set;
-      return (Mb, eb) => {
-        wb.has(Mb) || (wb.add(Mb), console.warn(bb + eb))
+  53955: (tt, jt, bt) => {
+    function dt() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+      const jt = new Set;
+      return (bt, dt) => {
+        jt.has(bt) || (jt.add(bt), console.warn(tt + dt))
       }
     }
-    Mb.d(wb, {
-      d: () => eb
+    bt.d(jt, {
+      e: () => dt
     })
   },
-  53857: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      createLiteRendererAsync: () => Nl,
-      liteBabylonBackend: () => vb,
-      setPipelineFailureHook: () => gw
+  54e3: (tt, jt, bt) => {
+    bt.d(jt, {
+      createLiteRendererAsync: () => ha,
+      liteBabylonBackend: () => Zt,
+      setPipelineFailureHook: () => aj
     });
-    var eb = Mb(38401),
-      Hb = Mb(38743),
-      pb = Mb(39139),
-      Vb = Mb(38462),
-      gb = Mb(39153);
-    class lb extends gb.d {
+    var dt = bt(38660),
+      qt = bt(38989),
+      Kt = bt(39401),
+      Wt = bt(38729),
+      Dt = bt(39414);
+    class Qt extends Dt.b {
       constructor() {
-        for (var bb = arguments.length, wb = new Array(bb), Mb = 0; Mb < bb; Mb++) wb[Mb] = arguments[Mb];
-        super(...wb), this.color = new eb.Color3(1, 1, 1), this.alpha = 1, this.material = {
+        for (var tt = arguments.length, jt = new Array(tt), bt = 0; bt < tt; bt++) jt[bt] = arguments[bt];
+        super(...jt), this.color = new dt.Color3(1, 1, 1), this.alpha = 1, this.material = {
           name: "colorShader",
-          uniqueId: wb[0].RJ().getUniqueId(),
+          uniqueId: jt[0].Hx().getUniqueId(),
           shaderPath: "color",
           fillMode: 4,
           sideOrientation: null,
@@ -175,7 +175,7 @@ export const modules = {
           zOffsetUnits: 0,
           disableColorWrite: !1,
           getClassName: () => "ShaderMaterial",
-          needAlphaBlendingForMesh: bb => bb.visibility < 1 || bb.hasVertexAlpha,
+          needAlphaBlendingForMesh: tt => tt.visibility < 1 || tt.hasVertexAlpha,
           needAlphaTestingForMesh: () => !1,
           dispose: () => {}
         }
@@ -184,46 +184,46 @@ export const modules = {
         return "LinesMesh"
       }
     }
-    const Lb = ["VERTEXCOLOR", "VERTEXALPHA", "INSTANCES", "THIN_INSTANCES", "INSTANCESCOLOR", "FOG", "LITE_FRONT_LAYER"],
-      Ib = bb => 1 << Lb.indexOf(bb),
-      Ob = Ib("VERTEXCOLOR"),
-      Ub = Ib("INSTANCES"),
-      tb = Ib("THIN_INSTANCES"),
-      Cb = Ib("INSTANCESCOLOR"),
-      Eb = Ib("FOG"),
-      Fb = Ib("LITE_FRONT_LAYER");
+    const Ct = ["VERTEXCOLOR", "VERTEXALPHA", "INSTANCES", "THIN_INSTANCES", "INSTANCESCOLOR", "FOG", "LITE_FRONT_LAYER"],
+      Jt = tt => 1 << Ct.indexOf(tt),
+      Vt = Jt("VERTEXCOLOR"),
+      pt = Jt("INSTANCES"),
+      It = Jt("THIN_INSTANCES"),
+      Tt = Jt("INSTANCESCOLOR"),
+      nt = Jt("FOG"),
+      ot = Jt("LITE_FRONT_LAYER");
 
-    function Bb(bb, wb, Mb, eb) {
-      let Hb = 0;
-      return bb.isVerticesDataPresent("color") && (Hb |= Ob), "none" !== wb && (Hb |= Ub), "thin" === wb && (Hb |= tb, bb.isVerticesDataPresent("instanceColor") && (Hb |= Cb)), eb.fogEnabled && bb.applyFog && 0 !== eb.fogMode && (Hb |= Eb), Mb >= 1 && (Hb |= Fb), Hb
+    function rt(tt, jt, bt, dt) {
+      let qt = 0;
+      return tt.isVerticesDataPresent("color") && (qt |= Vt), "none" !== jt && (qt |= pt), "thin" === jt && (qt |= It, tt.isVerticesDataPresent("instanceColor") && (qt |= Tt)), dt.fogEnabled && tt.applyFog && 0 !== dt.fogMode && (qt |= nt), bt >= 1 && (qt |= ot), qt
     }
 
-    function sb(bb, wb) {
-      bb.updateColor4("color", wb.color, wb.alpha)
+    function it(tt, jt) {
+      tt.updateColor4("color", jt.color, jt.alpha)
     }
-    var mb = Mb(39072),
-      hb = Mb(38547),
-      zb = Mb(38473),
-      Xb = Mb(38419),
-      xb = Mb(39056),
-      jb = Mb(39068),
-      Kb = Mb(38449),
-      rb = Mb(38458),
-      Rb = Mb(38468);
-    const Db = Xb.b.GLSL;
-    class cb {
-      constructor(bb, wb) {
-        this.name = bb, this.JE = wb, this.uniqueId = void 0, this.checkReadyOnlyOnce = !1, this._blockDirtyMechanism = !1, this.disposers = [], this.vJ = {
-          addOnce: bb => {
-            this.disposers.push(bb)
+    var Rt = bt(39345),
+      zt = bt(38806),
+      lt = bt(38739),
+      Bt = bt(38681),
+      Yt = bt(39324),
+      Nt = bt(39336),
+      vt = bt(38715),
+      Ot = bt(38723),
+      St = bt(38736);
+    const Mt = Bt.e.GLSL;
+    class Ht {
+      constructor(tt, jt) {
+        this.name = tt, this.xT = jt, this.uniqueId = void 0, this.checkReadyOnlyOnce = !1, this._blockDirtyMechanism = !1, this.disposers = [], this.Zx = {
+          addOnce: tt => {
+            this.disposers.push(tt)
           }
-        }, this.uniqueId = wb.getUniqueId()
+        }, this.uniqueId = jt.getUniqueId()
       }
       get isFrozen() {
         return this.checkReadyOnlyOnce
       }
-      RJ() {
-        return this.JE
+      Hx() {
+        return this.xT
       }
       getClassName() {
         return "LiteMaterial"
@@ -238,89 +238,89 @@ export const modules = {
       get fillMode() {
         return this.model.fillMode
       }
-      needAlphaBlendingForMesh(bb) {
-        return (0, Kb.O)(this.model, bb.visibility, bb.hasVertexAlpha)
+      needAlphaBlendingForMesh(tt) {
+        return (0, vt.S)(this.model, tt.visibility, tt.hasVertexAlpha)
       }
-      needAlphaTestingForMesh(bb) {
-        return (0, Kb.R)(this.model, bb.visibility, bb.hasVertexAlpha)
+      needAlphaTestingForMesh(tt) {
+        return (0, vt.W)(this.model, tt.visibility, tt.hasVertexAlpha)
       }
       dispose() {
-        (0, hb.j)(this);
-        for (const bb of this.disposers.splice(0)) bb()
+        (0, zt.n)(this);
+        for (const tt of this.disposers.splice(0)) tt()
       }
       get model() {
-        return (0, Kb.ab)(this)
+        return (0, vt.ab)(this)
       }
     }
-    const Yb = new WeakSet;
+    const ct = new WeakSet;
 
-    function Zb(bb) {
-      return Yb.has(bb)
+    function st(tt) {
+      return ct.has(tt)
     }
 
-    function fb(bb) {
-      Yb.add(bb)
+    function mt(tt) {
+      ct.add(tt)
     }
-    const Ab = {
-      create: (bb, wb) => ((0, zb.o)(bb, new cb(bb.name, wb)), rb.e.defines()),
+    const et = {
+      create: (tt, jt) => ((0, lt.m)(tt, new Ht(tt.name, jt)), Ot.d.defines()),
       write: () => {},
-      addFeature: (bb, wb) => {
-        const Mb = bb.mirror;
-        wb.feature === jb.g && wb.state.dirLightCount > 0 && (bb.disableLighting = !0, (0, Kb.Z)(bb)), "BLOXD_LIGHTING" in wb.defines && (0, hb.g)(Mb), wb.feature === xb.i && ((0, mb.g)(wb.state, Db), function(bb, wb) {
-          const Mb = bb.RJ().DC();
+      addFeature: (tt, jt) => {
+        const bt = tt.mirror;
+        jt.feature === Nt.j && jt.state.dirLightCount > 0 && (tt.disableLighting = !0, (0, vt.$)(tt)), "BLOXD_LIGHTING" in jt.defines && (0, zt.k)(bt), jt.feature === Yt.g && ((0, Rt.k)(jt.state, Mt), function(tt, jt) {
+          const bt = tt.Hx().HI();
           setTimeout((() => {
-            Mb.atlasArrays(wb.sources).then((Mb => {
-              (0, mb.b)(bb, wb, Mb.map((bb => ({
-                atlas: bb,
-                layers: bb.layers
-              }))), Mb[0].layerWidth, Db)
-            })).catch((bb => {
-              console.error("Failed to build the atlas's texture arrays", bb)
+            bt.atlasArrays(jt.sources).then((bt => {
+              (0, Rt.e)(tt, jt, bt.map((tt => ({
+                atlas: tt,
+                layers: tt.layers
+              }))), bt[0].layerWidth, Mt)
+            })).catch((tt => {
+              console.error("Failed to build the atlas's texture arrays", tt)
             }))
           }))
-        }(Mb, wb.state))
+        }(bt, jt.state))
       },
-      texture: (bb, wb, Mb) => {
+      texture: (tt, jt, bt) => {
         let {
-          data: eb,
-          sets: Hb
-        } = Mb;
-        var pb;
-        (fb(bb), eb) && (bb.uvSet = null !== (pb = null === Hb || void 0 === Hb ? void 0 : Hb.coordinatesIndex) && void 0 !== pb ? pb : 0, (0, zb.fb)(bb.matrix, null !== Hb && void 0 !== Hb ? Hb : {}))
+          data: dt,
+          sets: qt
+        } = bt;
+        var Kt;
+        (mt(tt), dt) && (tt.uvSet = null !== (Kt = null === qt || void 0 === qt ? void 0 : qt.coordinatesIndex) && void 0 !== Kt ? Kt : 0, (0, lt.W)(tt.matrix, null !== qt && void 0 !== qt ? qt : {}))
       },
-      cube: fb,
-      canvas: (bb, wb, Mb) => {
+      cube: mt,
+      canvas: (tt, jt, bt) => {
         let {
-          width: eb,
-          height: Hb,
-          mipmaps: pb,
-          samplingMode: Vb = Rb.j.trilinear,
-          hasAlpha: gb = !1,
-          wrap: lb = Rb.c.clamp
-        } = Mb;
-        const Lb = bb.DC().createCanvas(eb, Hb),
-          Ib = new Rb.n("2d", {
+          width: dt,
+          height: qt,
+          mipmaps: Kt,
+          samplingMode: Wt = St.g.trilinear,
+          hasAlpha: Dt = !1,
+          wrap: Qt = St.c.clamp
+        } = bt;
+        const Ct = tt.HI().createCanvas(dt, qt),
+          Jt = new St.h("2d", {
             kind: "canvas",
-            width: eb,
-            height: Hb,
-            canvas: Lb
+            width: dt,
+            height: qt,
+            canvas: Ct
           }, {
-            samplingMode: Vb,
-            wrapU: lb,
-            wrapV: lb,
-            noMipmap: !pb,
+            samplingMode: Wt,
+            wrapU: Qt,
+            wrapV: Qt,
+            noMipmap: !Kt,
             invertY: !0
           });
-        return Ib.hasAlpha = gb, fb(Ib), Ib
+        return Jt.hasAlpha = Dt, mt(Jt), Jt
       }
     };
-    var Wb = Mb(38563),
-      Jb = Mb(38318);
-    class Sb {
-      constructor(bb, wb, Mb) {
-        this.engine = bb, this.clearColor = wb, this.ambientColor = Mb, this.onBeforeRenderObservable = new Jb.b, this.onBeforeCameraRenderObservable = new Jb.b, this.onAfterRenderObservable = new Jb.b, this.activeCamera = null, this.useRightHandedSystem = !1, this.iblIntensity = 1, this.particlesEnabled = !0, this.meshes = [], this.materials = [], this.textures = [], this.transformNodes = [], this.kR = [], this.frustumPlanes = void 0, this.draw = () => {}, this.frameId = 0, this.animationRatio = 1, this.lastId = 0, this.pending = []
+    var Ut = bt(38822),
+      Gt = bt(38578);
+    class xt {
+      constructor(tt, jt, bt) {
+        this.engine = tt, this.clearColor = jt, this.ambientColor = bt, this.onBeforeRenderObservable = new Gt.d, this.onBeforeCameraRenderObservable = new Gt.d, this.onAfterRenderObservable = new Gt.d, this.activeCamera = null, this.useRightHandedSystem = !1, this.iblIntensity = 1, this.particlesEnabled = !0, this.meshes = [], this.materials = [], this.textures = [], this.transformNodes = [], this.Dv = [], this.frustumPlanes = void 0, this.draw = () => {}, this.frameId = 0, this.animationRatio = 1, this.lastId = 0, this.pending = []
       }
-      DC() {
+      HI() {
         return this.engine
       }
       getUniqueId() {
@@ -332,11 +332,11 @@ export const modules = {
       getAnimationRatio() {
         return this.animationRatio
       }
-      addPendingData(bb) {
-        this.pending.push(bb)
+      addPendingData(tt) {
+        this.pending.push(tt)
       }
-      removePendingData(bb) {
-        const wb = this.pending.indexOf(bb); - 1 !== wb && this.pending.splice(wb, 1)
+      removePendingData(tt) {
+        const jt = this.pending.indexOf(tt); - 1 !== jt && this.pending.splice(jt, 1)
       }
       getWaitingItemsCount() {
         return this.pending.length
@@ -352,208 +352,208 @@ export const modules = {
       }
     }
 
-    function Nb() {
+    function ht() {
       throw new Error("Lite has no WebGL engine, Babylon particles or Babylon picks")
     }
-    const vb = {
-      ueb: Nb,
-      Jpb: (bb, wb) => {
-        const Mb = new Sb(bb.engine, eb.c.FromArray(wb.clearColor), eb.Color3.FromArray(wb.ambientColor));
-        (0, Vb.b)(Ab, Mb), bb.JE = Mb,
-          function(bb, wb) {
-            const Mb = Object.assign((0, Wb.f)(bb, "camera"), {
+    const Zt = {
+      Dqt: ht,
+      wKt: (tt, jt) => {
+        const bt = new xt(tt.engine, dt.d.FromArray(jt.clearColor), dt.Color3.FromArray(jt.ambientColor));
+        (0, Wt.c)(et, bt), tt.xT = bt,
+          function(tt, jt) {
+            const bt = Object.assign((0, Ut.j)(tt, "camera"), {
               layerMask: 268435455
             });
-            bb.model.nodes.setWorldSource(Mb.row, bb.model.view.worldMatrix), bb.camera = wb.activeCamera = Mb
-          }(bb, Mb), (0, Hb.i)(bb, ((bb, wb, Mb) => (0, pb.k)(bb, wb, Mb, gb.d)))
+            tt.model.nodes.setWorldSource(bt.row, tt.model.view.worldMatrix), tt.camera = jt.activeCamera = bt
+          }(tt, bt), (0, qt.f)(tt, ((tt, jt, bt) => (0, Kt.e)(tt, jt, bt, Dt.b)))
       },
-      Zpb: () => {},
+      yKt: () => {},
       setBabylonFog: () => {},
-      Npb: Nb,
-      qpb: () => {},
-      linesFromArrays: (bb, wb, Mb) => (0, pb.k)(bb, wb, Mb, lb),
-      SE: () => {},
-      Gpb: Nb
+      tWt: ht,
+      qWt: () => {},
+      linesFromArrays: (tt, jt, bt) => (0, Kt.e)(tt, jt, bt, Qt),
+      hT: () => {},
+      dWt: ht
     };
-    var Qb = Mb(53922),
-      Gb = Mb(53933),
-      qb = Mb(53941);
-    class ab {
-      constructor(bb) {
+    var Pt = bt(54065),
+      ut = bt(54078),
+      gt = bt(54091);
+    class Xt {
+      constructor(tt) {
         this.deviceLost = void 0, this.lost = !1, this.refusedFrames = 0, this.refused = void 0;
-        const wb = new Promise((bb => {
-          this.refused = bb
+        const jt = new Promise((tt => {
+          this.refused = tt
         }));
-        this.deviceLost = Promise.race([bb, wb]), this.deviceLost.then((() => {
+        this.deviceLost = Promise.race([tt, jt]), this.deviceLost.then((() => {
           this.lost = !0
         }))
       }
       frameDrawn() {
         this.refusedFrames = 0
       }
-      frameFailed(bb) {
-        (function(bb) {
+      frameFailed(tt) {
+        (function(tt) {
           const {
-            name: wb,
-            message: Mb
-          } = null !== bb && void 0 !== bb ? bb : {};
-          return "InvalidStateError" === wb && "string" === typeof Mb && Mb.startsWith("GPUDevice.")
-        })(bb) && (this.refusedFrames++, 3 === this.refusedFrames && this.refused({
+            name: jt,
+            message: bt
+          } = null !== tt && void 0 !== tt ? tt : {};
+          return "InvalidStateError" === jt && "string" === typeof bt && bt.startsWith("GPUDevice.")
+        })(tt) && (this.refusedFrames++, 3 === this.refusedFrames && this.refused({
           reason: "unknown",
-          message: bb.message,
+          message: tt.message,
           framesRefused: !0
         }))
       }
     }
-    var ib = Mb(42829),
-      ub = Mb(40009);
+    var Et = bt(42987),
+      Ft = bt(40229);
 
-    function db(bb) {
-      return Math.max(4, 4 * Math.ceil(bb / 4))
+    function yt(tt) {
+      return Math.max(4, 4 * Math.ceil(tt / 4))
     }
 
-    function Pb(bb, wb, Mb, eb) {
-      const Hb = bb.createBuffer({
-        label: eb,
-        size: db(wb.byteLength),
-        usage: Mb,
+    function Lt(tt, jt, bt, dt) {
+      const qt = tt.createBuffer({
+        label: dt,
+        size: yt(jt.byteLength),
+        usage: bt,
         mappedAtCreation: !0
       });
-      return new Uint8Array(Hb.getMappedRange(), 0, wb.byteLength).set(new Uint8Array(wb.buffer, wb.byteOffset, wb.byteLength)), Hb.unmap(), Hb
+      return new Uint8Array(qt.getMappedRange(), 0, jt.byteLength).set(new Uint8Array(jt.buffer, jt.byteOffset, jt.byteLength)), qt.unmap(), qt
     }
 
-    function nb(bb, wb) {
-      return Math.floor(Math.log2(Math.max(bb, wb))) + 1
+    function kt(tt, jt) {
+      return Math.floor(Math.log2(Math.max(tt, jt))) + 1
     }
 
-    function yb(bb, wb, Mb, eb, Hb, pb) {
-      const Vb = bb.createTexture({
-          label: pb,
+    function ft(tt, jt, bt, dt, qt, Kt) {
+      const Wt = tt.createTexture({
+          label: Kt,
           size: {
-            width: Mb,
-            height: eb,
-            depthOrArrayLayers: Hb
+            width: bt,
+            height: dt,
+            depthOrArrayLayers: qt
           },
           format: "rgba8unorm",
-          mipLevelCount: nb(Mb, eb),
+          mipLevelCount: kt(bt, dt),
           usage: GPUTextureUsage.TEXTURE_BINDING | GPUTextureUsage.COPY_DST
         }),
-        gb = (wb, Mb, eb, pb) => {
-          bb.queue.writeTexture({
-            texture: Vb,
-            mipLevel: Mb
-          }, wb, {
-            bytesPerRow: 4 * eb,
-            rowsPerImage: pb
+        Dt = (jt, bt, dt, Kt) => {
+          tt.queue.writeTexture({
+            texture: Wt,
+            mipLevel: bt
+          }, jt, {
+            bytesPerRow: 4 * dt,
+            rowsPerImage: Kt
           }, {
-            width: eb,
-            height: pb,
-            depthOrArrayLayers: Hb
+            width: dt,
+            height: Kt,
+            depthOrArrayLayers: qt
           })
         };
-      gb(wb, 0, Mb, eb);
-      let lb = 1;
-      for (const Lb of function*(bb, wb, Mb, eb) {
-          let Hb = bb,
-            pb = wb,
-            Vb = Mb;
-          for (; pb > 1 || Vb > 1;) {
-            const bb = Math.max(1, pb >> 1),
-              wb = Math.max(1, Vb >> 1),
-              Mb = new Uint8Array(bb * wb * eb * 4),
-              gb = 4 * pb;
-            let lb = 0;
-            for (let Lb = 0; Lb < eb; Lb++) {
-              const eb = Lb * gb * Vb;
-              for (let Lb = 0; Lb < wb; Lb++) {
-                const wb = eb + Math.min(2 * Lb, Vb - 1) * gb,
-                  Ib = eb + Math.min(2 * Lb + 1, Vb - 1) * gb;
-                for (let eb = 0; eb < bb; eb++) {
-                  const bb = 4 * Math.min(2 * eb, pb - 1),
-                    Vb = 4 * Math.min(2 * eb + 1, pb - 1);
-                  for (let eb = 0; eb < 4; eb++) Mb[lb++] = Hb[wb + bb + eb] + Hb[wb + Vb + eb] + Hb[Ib + bb + eb] + Hb[Ib + Vb + eb] + 2 >> 2
+      Dt(jt, 0, bt, dt);
+      let Qt = 1;
+      for (const Ct of function*(tt, jt, bt, dt) {
+          let qt = tt,
+            Kt = jt,
+            Wt = bt;
+          for (; Kt > 1 || Wt > 1;) {
+            const tt = Math.max(1, Kt >> 1),
+              jt = Math.max(1, Wt >> 1),
+              bt = new Uint8Array(tt * jt * dt * 4),
+              Dt = 4 * Kt;
+            let Qt = 0;
+            for (let Ct = 0; Ct < dt; Ct++) {
+              const dt = Ct * Dt * Wt;
+              for (let Ct = 0; Ct < jt; Ct++) {
+                const jt = dt + Math.min(2 * Ct, Wt - 1) * Dt,
+                  Jt = dt + Math.min(2 * Ct + 1, Wt - 1) * Dt;
+                for (let dt = 0; dt < tt; dt++) {
+                  const tt = 4 * Math.min(2 * dt, Kt - 1),
+                    Wt = 4 * Math.min(2 * dt + 1, Kt - 1);
+                  for (let dt = 0; dt < 4; dt++) bt[Qt++] = qt[jt + tt + dt] + qt[jt + Wt + dt] + qt[Jt + tt + dt] + qt[Jt + Wt + dt] + 2 >> 2
                 }
               }
             }
             yield {
-              data: Mb,
-              width: bb,
-              height: wb
-            }, Hb = Mb, pb = bb, Vb = wb
+              data: bt,
+              width: tt,
+              height: jt
+            }, qt = bt, Kt = tt, Wt = jt
           }
-        }(wb, Mb, eb, Hb)) gb(Lb.data, lb++, Lb.width, Lb.height);
-      return Vb
+        }(jt, bt, dt, qt)) Dt(Ct.data, Qt++, Ct.width, Ct.height);
+      return Wt
     }
-    const ob = {
+    const wt = {
       premultiplyAlpha: "none",
       colorSpaceConversion: "none"
     };
 
-    function Tb(bb) {
-      if (bb.startsWith("data:")) {
-        const wb = bb.search(/[;,]/);
-        return `data:${wb>5?bb.slice(5,wb):""} URL of ${bb.length} characters`
+    function At(tt) {
+      if (tt.startsWith("data:")) {
+        const jt = tt.search(/[;,]/);
+        return `data:${jt>5?tt.slice(5,jt):""} URL of ${tt.length} characters`
       }
-      return bb.length > 80 ? `${bb.slice(0,80)}...` : bb
+      return tt.length > 80 ? `${tt.slice(0,80)}...` : tt
     }
-    async function kb(bb) {
-      const wb = await fetch(bb);
-      if (!wb.ok) throw new Error(`${Tb(bb)}: ${wb.status} ${wb.statusText}`);
-      return createImageBitmap(await wb.blob(), ob)
+    async function tj(tt) {
+      const jt = await fetch(tt);
+      if (!jt.ok) throw new Error(`${At(tt)}: ${jt.status} ${jt.statusText}`);
+      return createImageBitmap(await jt.blob(), wt)
     }
-    async function bw(bb) {
-      const wb = await kb(bb),
-        Mb = new OffscreenCanvas(wb.width, wb.height),
-        eb = Mb.getContext("2d", {
+    async function jj(tt) {
+      const jt = await tj(tt),
+        bt = new OffscreenCanvas(jt.width, jt.height),
+        dt = bt.getContext("2d", {
           willReadFrequently: !0
         });
-      if (!eb) throw new Error("No 2D context to decode an image");
-      eb.drawImage(wb, 0, 0);
+      if (!dt) throw new Error("No 2D context to decode an image");
+      dt.drawImage(jt, 0, 0);
       const {
-        data: Hb
-      } = eb.getImageData(0, 0, wb.width, wb.height);
-      return wb.close(), {
-        pixels: new Uint8Array(Hb.buffer, Hb.byteOffset, Hb.byteLength),
-        width: Mb.width,
-        height: Mb.height
+        data: qt
+      } = dt.getImageData(0, 0, jt.width, jt.height);
+      return jt.close(), {
+        pixels: new Uint8Array(qt.buffer, qt.byteOffset, qt.byteLength),
+        width: bt.width,
+        height: bt.height
       }
     }
 
-    function ww(bb, wb) {
-      return (0, ib.e)(bb, wb.urls, (async () => {
-        const Mb = await Promise.all(wb.urls.map((async (bb, Mb) => {
-            var eb, Hb, pb, Vb, gb;
-            return null !== (Vb = null !== (Hb = null === (pb = wb.pixels) || void 0 === pb ? void 0 : pb[Mb]) && void 0 !== Hb ? Hb : null, gb = wb.layerWidth, eb = null !== Vb && void 0 !== Vb && Vb.byteLength && gb && Vb.byteLength % (gb * gb * 4) === 0 ? {
-              pixels: Vb,
-              layerWidth: gb,
-              layers: Vb.byteLength / (gb * gb * 4)
-            } : null) && void 0 !== eb ? eb : await async function(bb) {
+    function bj(tt, jt) {
+      return (0, Et.g)(tt, jt.urls, (async () => {
+        const bt = await Promise.all(jt.urls.map((async (tt, bt) => {
+            var dt, qt, Kt, Wt, Dt;
+            return null !== (Wt = null !== (qt = null === (Kt = jt.pixels) || void 0 === Kt ? void 0 : Kt[bt]) && void 0 !== qt ? qt : null, Dt = jt.layerWidth, dt = null !== Wt && void 0 !== Wt && Wt.byteLength && Dt && Wt.byteLength % (Dt * Dt * 4) === 0 ? {
+              pixels: Wt,
+              layerWidth: Dt,
+              layers: Wt.byteLength / (Dt * Dt * 4)
+            } : null) && void 0 !== dt ? dt : await async function(tt) {
               const {
-                pixels: wb,
-                width: Mb
-              } = await bw(bb);
+                pixels: jt,
+                width: bt
+              } = await jj(tt);
               return {
-                pixels: wb,
-                layerWidth: Mb,
-                layers: wb.byteLength / (Mb * Mb * 4)
+                pixels: jt,
+                layerWidth: bt,
+                layers: jt.byteLength / (bt * bt * 4)
               }
-            }(bb)
+            }(tt)
           }))),
-          eb = Mb[0].layerWidth;
-        return (0, ib.b)(Mb, eb, bb.limits.maxTextureArrayLayers).map(((Mb, Hb) => {
+          dt = bt[0].layerWidth;
+        return (0, Et.c)(bt, dt, tt.limits.maxTextureArrayLayers).map(((bt, qt) => {
           let {
-            pixels: pb,
-            layers: Vb
-          } = Mb;
+            pixels: Kt,
+            layers: Wt
+          } = bt;
           return {
-            texture: yb(bb, pb, eb, eb, Vb, `atlas-${Hb}-${Tb(wb.urls[0])}`),
-            layerWidth: eb,
-            layers: Vb
+            texture: ft(tt, Kt, dt, dt, Wt, `atlas-${qt}-${At(jt.urls[0])}`),
+            layerWidth: dt,
+            layers: Wt
           }
         }))
       }))
     }
-    const Mw = new Map([
+    const dj = new Map([
         [0, "zero"],
         [1, "one"],
         [768, "src"],
@@ -566,7 +566,7 @@ export const modules = {
         [775, "one-minus-dst"],
         [776, "src-alpha-saturated"]
       ]),
-      ew = new Map([
+      qj = new Map([
         [1, [770, 1, "add"]],
         [2, [770, 771, "add"]],
         [3, [0, 769, "add"]],
@@ -584,106 +584,106 @@ export const modules = {
         [19, [1, 1, "max"]]
       ]);
 
-    function Hw(bb) {
-      for (const wb of (0, ub.l)(bb))
-        if (!ew.has((0, ub.i)(wb))) return !1;
+    function Kj(tt) {
+      for (const jt of (0, Ft.k)(tt))
+        if (!qj.has((0, Ft.i)(jt))) return !1;
       return !0
     }
 
-    function pw(bb) {
-      const wb = ew.get(bb);
-      if (!wb) return null;
-      const [Mb, eb, Hb] = wb;
+    function Wj(tt) {
+      const jt = qj.get(tt);
+      if (!jt) return null;
+      const [bt, dt, qt] = jt;
       return {
-        srcFactor: Mw.get(Mb),
-        dstFactor: Mw.get(eb),
-        operation: Hb
+        srcFactor: dj.get(bt),
+        dstFactor: dj.get(dt),
+        operation: qt
       }
     }
-    let Vw = null;
+    let Dj = null;
 
-    function gw(bb) {
-      Vw = bb
+    function aj(tt) {
+      Dj = tt
     }
-    const lw = new WeakSet;
+    const Qj = new WeakSet;
 
-    function Lw(bb) {
-      return lw.has(bb)
+    function Cj(tt) {
+      return Qj.has(tt)
     }
 
-    function Iw(bb, wb, Mb, eb) {
-      let Hb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-      var pb;
-      Lw(bb) || (null === (pb = Vw) || void 0 === pb || pb(wb, Mb, eb, Hb))
+    function Jj(tt, jt, bt, dt) {
+      let qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+      var Kt;
+      Cj(tt) || (null === (Kt = Dj) || void 0 === Kt || Kt(jt, bt, dt, qt))
     }
-    class Ow {
-      constructor(bb) {
-        this.resources = bb, this.matrixKey = {
-          qO: 0
+    class Vj {
+      constructor(tt) {
+        this.resources = tt, this.matrixKey = {
+          EJ: 0
         }, this.attributesKey = {
-          qO: 0
+          EJ: 0
         }, this.inputs = Object.create(null);
-        for (let wb = 0; wb < 4; wb++) this.inputs[`world${wb}`] = new Cw(this.matrixKey, 16 * wb, 64, 4)
+        for (let jt = 0; jt < 4; jt++) this.inputs[`world${jt}`] = new Tj(this.matrixKey, 16 * jt, 64, 4)
       }
       release() {
         this.resources.liveUploads.delete(this), this.resources.bufferDeleted(this.matrixKey), this.resources.bufferDeleted(this.attributesKey)
       }
-      bind(bb, wb) {
-        this.resources.liveUploads.add(this), this.resources.vertexBufferCreated(this.matrixKey, bb, !0), wb && this.resources.vertexBufferCreated(this.attributesKey, wb, !0)
+      bind(tt, jt) {
+        this.resources.liveUploads.add(this), this.resources.vertexBufferCreated(this.matrixKey, tt, !0), jt && this.resources.vertexBufferCreated(this.attributesKey, jt, !0)
       }
     }
-    class Uw extends Ow {
-      constructor(bb, wb, Mb) {
-        super(bb), this.mesh = wb, this.rowStride = void 0, this.matrices = null, this.attributes = null;
-        const eb = this.inputs;
-        let Hb = 0;
+    class pj extends Vj {
+      constructor(tt, jt, bt) {
+        super(tt), this.mesh = jt, this.rowStride = void 0, this.matrices = null, this.attributes = null;
+        const dt = this.inputs;
+        let qt = 0;
         for (const {
-            size: Vb
+            size: Wt
           }
-          of Mb) Hb += Vb;
+          of bt) qt += Wt;
         for (const {
-            name: Vb,
-            offset: gb,
-            size: lb,
-            type: Lb
+            name: Wt,
+            offset: Dt,
+            size: Qt,
+            type: Ct
           }
-          of Mb) eb[Vb] = new Cw(this.attributesKey, 4 * gb, 4 * Hb, lb, !0, Lb);
-        this.rowStride = Hb, bb.Cbb.set(wb, this);
-        const pb = wb.isVerticesDataPresent;
-        wb.isVerticesDataPresent = (bb, Mb) => bb in eb || pb.call(wb, bb, Mb)
+          of bt) dt[Wt] = new Tj(this.attributesKey, 4 * Dt, 4 * qt, Qt, !0, Ct);
+        this.rowStride = qt, tt.Stt.set(jt, this);
+        const Kt = jt.isVerticesDataPresent;
+        jt.isVerticesDataPresent = (tt, bt) => tt in dt || Kt.call(jt, tt, bt)
       }
-      attach(bb, wb) {
-        this.matrices = bb, this.attributes = wb, this.bind(bb, wb), this.mirror(bb, bb.length, bb.length / 16)
+      attach(tt, jt) {
+        this.matrices = tt, this.attributes = jt, this.bind(tt, jt), this.mirror(tt, tt.length, tt.length / 16)
       }
       rebind() {
         this.bind(this.matrices, this.attributes)
       }
-      bwb(bb) {
-        this.matrices && this.resources.vertexBufferUpdated(this.matrixKey, this.matrices, 0, bb ? 64 * bb : void 0)
+      Qjt(tt) {
+        this.matrices && this.resources.vertexBufferUpdated(this.matrixKey, this.matrices, 0, tt ? 64 * tt : void 0)
       }
-      wwb() {
+      Cjt() {
         this.attributes && this.resources.vertexBufferUpdated(this.attributesKey, this.attributes)
       }
-      matrixRows(bb, wb) {
-        this.resources.vertexBufferFloatsUpdated(this.matrixKey, this.matrices, 16 * bb, 16 * wb)
+      matrixRows(tt, jt) {
+        this.resources.vertexBufferFloatsUpdated(this.matrixKey, this.matrices, 16 * tt, 16 * jt)
       }
-      attributeRows(bb, wb) {
-        this.resources.vertexBufferFloatsUpdated(this.attributesKey, this.attributes, bb * this.rowStride, wb * this.rowStride)
+      attributeRows(tt, jt) {
+        this.resources.vertexBufferFloatsUpdated(this.attributesKey, this.attributes, tt * this.rowStride, jt * this.rowStride)
       }
       release() {
         super.release(), this.matrices = null, this.attributes = null, this.mirror(null, 512, 0)
       }
-      mirror(bb, wb, Mb) {
-        const eb = this.mesh._thinInstanceDataStorage;
-        eb.matrixData = bb, eb.matrixBufferSize = wb, eb.worldMatrices = null, eb.instancesCount = Mb
+      mirror(tt, jt, bt) {
+        const dt = this.mesh._thinInstanceDataStorage;
+        dt.matrixData = tt, dt.matrixBufferSize = jt, dt.worldMatrices = null, dt.instancesCount = bt
       }
     }
-    class tw extends Ow {
-      constructor(bb, wb, Mb) {
-        var eb, Hb, pb, Vb;
-        super(bb), this.layout = void 0, this.offsets = void 0, this.rowStride = void 0, this.matrices = new Float32Array(512), this.attributes = void 0, this.frame = -1, this.count = 0, this.packedSource = null, this.packedBatch = null, this.layout = null !== (eb = null === Mb || void 0 === Mb ? void 0 : Mb.interleavedKinds) && void 0 !== eb ? eb : null, this.offsets = null !== (Hb = null === Mb || void 0 === Mb ? void 0 : Mb.interleavedOffsets) && void 0 !== Hb ? Hb : [], this.rowStride = null !== (pb = null === Mb || void 0 === Mb ? void 0 : Mb.interleavedRowStride) && void 0 !== pb ? pb : 0, null === (Vb = this.layout) || void 0 === Vb || Vb.forEach(((bb, wb) => {
-          this.inputs[bb] = new Cw(this.attributesKey, 4 * this.offsets[wb], 4 * this.rowStride, Mb.strides[bb])
-        })), this.attributes = this.rowStride > 0 ? new Float32Array(32 * this.rowStride) : null, this.bind(this.matrices, this.attributes), bb.batchUploads.set(wb, this), wb.vJ.addOnce((() => {
+    class Ij extends Vj {
+      constructor(tt, jt, bt) {
+        var dt, qt, Kt, Wt;
+        super(tt), this.layout = void 0, this.offsets = void 0, this.rowStride = void 0, this.matrices = new Float32Array(512), this.attributes = void 0, this.frame = -1, this.count = 0, this.packedSource = null, this.packedBatch = null, this.layout = null !== (dt = null === bt || void 0 === bt ? void 0 : bt.interleavedKinds) && void 0 !== dt ? dt : null, this.offsets = null !== (qt = null === bt || void 0 === bt ? void 0 : bt.interleavedOffsets) && void 0 !== qt ? qt : [], this.rowStride = null !== (Kt = null === bt || void 0 === bt ? void 0 : bt.interleavedRowStride) && void 0 !== Kt ? Kt : 0, null === (Wt = this.layout) || void 0 === Wt || Wt.forEach(((tt, jt) => {
+          this.inputs[tt] = new Tj(this.attributesKey, 4 * this.offsets[jt], 4 * this.rowStride, bt.strides[tt])
+        })), this.attributes = this.rowStride > 0 ? new Float32Array(32 * this.rowStride) : null, this.bind(this.matrices, this.attributes), tt.batchUploads.set(jt, this), jt.Zx.addOnce((() => {
           this.release()
         }))
       }
@@ -693,49 +693,49 @@ export const modules = {
       get packedMatrices() {
         return this.matrices
       }
-      packedRowMesh(bb) {
-        const wb = this.packedBatch;
-        return wb.renderSelf ? 0 === bb ? this.packedSource : wb.instances[bb - 1] : wb.instances[bb]
+      packedRowMesh(tt) {
+        const jt = this.packedBatch;
+        return jt.renderSelf ? 0 === tt ? this.packedSource : jt.instances[tt - 1] : jt.instances[tt]
       }
       get packedAttributes() {
         return this.attributes
       }
-      pack(bb, wb, Mb, eb) {
-        const Hb = (wb.renderSelf ? 1 : 0) + wb.rows.length;
-        if (this.frame = eb, this.count = Hb, this.packedSource = bb, this.packedBatch = wb, 0 === Hb) return;
-        if (bb.getWorldMatrix(), 16 * Hb > this.matrices.length) {
-          let bb = this.matrices.length / 16;
-          for (; bb < Hb;) bb *= 2;
-          this.matrices = new Float32Array(16 * bb), this.attributes &&= new Float32Array(bb * this.rowStride), this.bind(this.matrices, this.attributes)
+      pack(tt, jt, bt, dt) {
+        const qt = (jt.renderSelf ? 1 : 0) + jt.rows.length;
+        if (this.frame = dt, this.count = qt, this.packedSource = tt, this.packedBatch = jt, 0 === qt) return;
+        if (tt.getWorldMatrix(), 16 * qt > this.matrices.length) {
+          let tt = this.matrices.length / 16;
+          for (; tt < qt;) tt *= 2;
+          this.matrices = new Float32Array(16 * tt), this.attributes &&= new Float32Array(tt * this.rowStride), this.bind(this.matrices, this.attributes)
         }
-        let pb = 0;
-        wb.renderSelf && this.packRow(pb++, bb, wb.row, Mb);
-        for (let Vb = 0; Vb < wb.rows.length; Vb++) this.packRow(pb++, wb.instances[Vb], wb.rows[Vb], Mb);
-        this.resources.vertexBufferFloatsUpdated(this.matrixKey, this.matrices, 0, 16 * Hb), this.attributes && this.resources.vertexBufferFloatsUpdated(this.attributesKey, this.attributes, 0, Hb * this.rowStride)
+        let Kt = 0;
+        jt.renderSelf && this.packRow(Kt++, tt, jt.row, bt);
+        for (let Wt = 0; Wt < jt.rows.length; Wt++) this.packRow(Kt++, jt.instances[Wt], jt.rows[Wt], bt);
+        this.resources.vertexBufferFloatsUpdated(this.matrixKey, this.matrices, 0, 16 * qt), this.attributes && this.resources.vertexBufferFloatsUpdated(this.attributesKey, this.attributes, 0, qt * this.rowStride)
       }
-      packRow(bb, wb, Mb, eb) {
-        const Hb = this.matrices;
-        if (Mb < 0) Hb.set(wb.getWorldMatrix().m, 16 * bb);
+      packRow(tt, jt, bt, dt) {
+        const qt = this.matrices;
+        if (bt < 0) qt.set(jt.getWorldMatrix().m, 16 * tt);
         else
-          for (let Lb = 0; Lb < 16; Lb++) Hb[16 * bb + Lb] = eb[16 * Mb + Lb];
-        const pb = this.attributes;
-        if (!pb) return;
-        const Vb = wb.hN,
-          gb = this.layout;
-        for (let Lb = 0; Lb < gb.length; Lb++) {
-          var lb;
-          const wb = null !== (lb = Vb[gb[Lb]]) && void 0 !== lb ? lb : 0,
-            Mb = bb * this.rowStride + this.offsets[Lb];
-          wb.toArray ? wb.toArray(pb, Mb) : wb.copyToArray ? wb.copyToArray(pb, Mb) : pb[Mb] = wb
+          for (let Ct = 0; Ct < 16; Ct++) qt[16 * tt + Ct] = dt[16 * bt + Ct];
+        const Kt = this.attributes;
+        if (!Kt) return;
+        const Wt = jt.qE,
+          Dt = this.layout;
+        for (let Ct = 0; Ct < Dt.length; Ct++) {
+          var Qt;
+          const jt = null !== (Qt = Wt[Dt[Ct]]) && void 0 !== Qt ? Qt : 0,
+            bt = tt * this.rowStride + this.offsets[Ct];
+          jt.toArray ? jt.toArray(Kt, bt) : jt.copyToArray ? jt.copyToArray(Kt, bt) : Kt[bt] = jt
         }
       }
     }
-    class Cw {
-      constructor(bb, wb, Mb, eb) {
-        let Hb = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          pb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5126,
-          Vb = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        this.key = bb, this.byteOffset = wb, this.byteStride = Mb, this.size = eb, this.instanced = Hb, this.type = pb, this.normalized = Vb
+    class Tj {
+      constructor(tt, jt, bt, dt) {
+        let qt = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          Kt = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5126,
+          Wt = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        this.key = tt, this.byteOffset = jt, this.byteStride = bt, this.size = dt, this.instanced = qt, this.type = Kt, this.normalized = Wt
       }
       getBuffer() {
         return this.key
@@ -747,61 +747,61 @@ export const modules = {
         return this.instanced
       }
     }
-    const Ew = "CANVAS_ALPHA_ONE",
-      Fw = `override ${Ew}: bool = false;`,
-      Bw = {
+    const nj = "CANVAS_ALPHA_ONE",
+      oj = `override ${nj}: bool = false;`,
+      rj = {
         srcFactor: "zero",
         dstFactor: "one",
         operation: "add"
       };
 
-    function sw(bb, wb, Mb) {
-      var eb;
-      let Hb = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-      const pb = null !== (eb = wb._colorFormat) && void 0 !== eb ? eb : "bgra8unorm",
-        Vb = Hb ? 15 : 0;
-      return Mb ? {
-        ...bb,
+    function ij(tt, jt, bt) {
+      var dt;
+      let qt = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      const Kt = null !== (dt = jt._colorFormat) && void 0 !== dt ? dt : "bgra8unorm",
+        Wt = qt ? 15 : 0;
+      return bt ? {
+        ...tt,
         targets: [{
-          format: pb,
+          format: Kt,
           blend: {
-            color: Mb,
-            alpha: Bw
+            color: bt,
+            alpha: rj
           },
-          writeMask: Vb
+          writeMask: Wt
         }]
       } : {
-        ...bb,
+        ...tt,
         constants: {
-          ...bb.constants,
-          [Ew]: 1
+          ...tt.constants,
+          [nj]: 1
         },
         targets: [{
-          format: pb,
-          writeMask: Vb
+          format: Kt,
+          writeMask: Wt
         }]
       }
     }
 
-    function mw(bb, wb) {
-      bb._renderables.push(wb)
+    function Rj(tt, jt) {
+      tt._renderables.push(jt)
     }
 
-    function hw(bb) {
-      return bb._device
+    function zj(tt) {
+      return tt._device
     }
 
-    function zw(bb) {
-      var wb, Mb;
-      return null !== (wb = null === (Mb = bb._frameGraph) || void 0 === Mb ? void 0 : Mb._tasks) && void 0 !== wb ? wb : []
+    function lj(tt) {
+      var jt, bt;
+      return null !== (jt = null === (bt = tt._frameGraph) || void 0 === bt ? void 0 : bt._tasks) && void 0 !== jt ? jt : []
     }
 
-    function Xw(bb) {
-      return bb._currentEncoder
+    function Bj(tt) {
+      return tt._currentEncoder
     }
 
-    function xw(bb) {
-      return bb.createBindGroupLayout({
+    function Yj(tt) {
+      return tt.createBindGroupLayout({
         label: "lite-scene-equivalent",
         entries: [{
           binding: 0,
@@ -818,98 +818,98 @@ export const modules = {
         }]
       })
     }
-    const jw = "greater-equal",
-      Kw = 2e5,
-      rw = 1e5,
-      Rw = new WeakMap;
+    const Nj = "greater-equal",
+      vj = 2e5,
+      Oj = 1e5,
+      Sj = new WeakMap;
 
-    function Dw(bb, wb) {
-      let Mb = Rw.get(bb);
-      if (!Mb) {
-        Mb = {
-          module: bb.createShaderModule({
+    function Mj(tt, jt) {
+      let bt = Sj.get(tt);
+      if (!bt) {
+        bt = {
+          module: tt.createShaderModule({
             label: "placeholder",
             code: "@vertex fn v() -> @builtin(position) vec4f { return vec4f(0.0, 0.0, 0.0, 1.0); }\n@fragment fn f() -> @location(0) vec4f { return vec4f(0.0); }"
           }),
           pipelines: new Map
-        }, Rw.set(bb, Mb)
+        }, Sj.set(tt, bt)
       }
-      const eb = `${wb._colorFormat}|${wb._depthStencilFormat}|${wb._sampleCount}`;
-      let Hb = Mb.pipelines.get(eb);
-      if (!Hb) {
-        var pb;
+      const dt = `${jt._colorFormat}|${jt._depthStencilFormat}|${jt._sampleCount}`;
+      let qt = bt.pipelines.get(dt);
+      if (!qt) {
+        var Kt;
         const {
-          module: Vb
-        } = Mb;
-        Hb = bb.createRenderPipeline({
-          label: `placeholder ${eb}`,
-          layout: bb.createPipelineLayout({
+          module: Wt
+        } = bt;
+        qt = tt.createRenderPipeline({
+          label: `placeholder ${dt}`,
+          layout: tt.createPipelineLayout({
             bindGroupLayouts: []
           }),
           vertex: {
-            module: Vb,
+            module: Wt,
             entryPoint: "v"
           },
           fragment: {
-            module: Vb,
+            module: Wt,
             entryPoint: "f",
             targets: [{
-              format: null !== (pb = wb._colorFormat) && void 0 !== pb ? pb : "bgra8unorm",
+              format: null !== (Kt = jt._colorFormat) && void 0 !== Kt ? Kt : "bgra8unorm",
               writeMask: 0
             }]
           },
-          depthStencil: wb._depthStencilFormat ? {
-            format: wb._depthStencilFormat,
+          depthStencil: jt._depthStencilFormat ? {
+            format: jt._depthStencilFormat,
             depthCompare: "always",
             depthWriteEnabled: !1
           } : void 0,
           multisample: {
-            count: wb._sampleCount
+            count: jt._sampleCount
           }
-        }), Mb.pipelines.set(eb, Hb)
+        }), bt.pipelines.set(dt, qt)
       }
-      return Hb
+      return qt
     }
 
-    function Yw(bb, wb, Mb) {
-      const eb = wb.eye,
-        Hb = wb.viewMatrix;
-      bb[0] = eb[0] + Hb[2] * Mb, bb[1] = eb[1] + Hb[6] * Mb, bb[2] = eb[2] + Hb[10] * Mb
+    function Hj(tt, jt, bt) {
+      const dt = jt.eye,
+        qt = jt.viewMatrix;
+      tt[0] = dt[0] + qt[2] * bt, tt[1] = dt[1] + qt[6] * bt, tt[2] = dt[2] + qt[10] * bt
     }
-    var Zw = Mb(39207),
-      fw = Mb(53790),
-      Aw = Mb(38432);
-    const Ww = Math.PI,
-      Jw = Ww / 1.95,
-      Sw = [5e-4 / 94, 125e-7, 5e-4 / 18],
-      Nw = [
+    var cj = bt(39460),
+      sj = bt(53955),
+      mj = bt(38694);
+    const ej = Math.PI,
+      Uj = ej / 1.95,
+      Gj = [5e-4 / 94, 125e-7, 5e-4 / 18],
+      xj = [
         [68e-8, .686],
         [55e-8, .678],
         [45e-8, .666]
-      ].map((bb => {
-        let [wb, Mb] = bb;
-        return .434 * Ww * Math.pow(2 * Ww / wb, 2) * Mb
+      ].map((tt => {
+        let [jt, bt] = tt;
+        return .434 * ej * Math.pow(2 * ej / jt, 2) * bt
       }));
 
-    function vw(bb, wb, Mb) {
+    function hj(tt, jt, bt) {
       const {
-        up: eb,
-        mieDirectionalG: Hb
-      } = bb, pb = 1 - qw(1 - Math.exp(wb[1] / 45e4), 0, 1), Vb = bb.rayleigh - (1 - pb), gb = Math.hypot(wb[0], wb[1], wb[2]), lb = gb > 0 ? 1 / gb : 0, Lb = Mb.sunDir;
-      for (let tb = 0; tb < 3; tb++) Lb[tb] = wb[tb] * lb;
-      const Ib = Lb[0] * eb[0] + Lb[1] * eb[1] + Lb[2] * eb[2],
-        Ob = 1e3 * Math.max(0, 1 - Math.exp(-(Jw - Math.acos(qw(Ib, -1, 1))) / 1.5));
-      Mb.sunE = Ob;
-      const Ub = .2 * bb.turbidity * 1e-17 * bb.mieCoefficient;
-      for (let tb = 0; tb < 3; tb++) {
-        const bb = Sw[tb] * Vb,
-          wb = Nw[tb] * Ub,
-          eb = Ob / (bb + wb);
-        Mb.inScatterR[tb] = bb * eb, Mb.inScatterM[tb] = wb * eb, Mb.extinctionBeta[tb] = 8400 * bb + 1250 * wb
+        up: dt,
+        mieDirectionalG: qt
+      } = tt, Kt = 1 - uj(1 - Math.exp(jt[1] / 45e4), 0, 1), Wt = tt.rayleigh - (1 - Kt), Dt = Math.hypot(jt[0], jt[1], jt[2]), Qt = Dt > 0 ? 1 / Dt : 0, Ct = bt.sunDir;
+      for (let It = 0; It < 3; It++) Ct[It] = jt[It] * Qt;
+      const Jt = Ct[0] * dt[0] + Ct[1] * dt[1] + Ct[2] * dt[2],
+        Vt = 1e3 * Math.max(0, 1 - Math.exp(-(Uj - Math.acos(uj(Jt, -1, 1))) / 1.5));
+      bt.sunE = Vt;
+      const pt = .2 * tt.turbidity * 1e-17 * tt.mieCoefficient;
+      for (let It = 0; It < 3; It++) {
+        const tt = Gj[It] * Wt,
+          jt = xj[It] * pt,
+          dt = Vt / (tt + jt);
+        bt.inScatterR[It] = tt * dt, bt.inScatterM[It] = jt * dt, bt.extinctionBeta[It] = 8400 * tt + 1250 * jt
       }
-      return Mb.sunsetMix = qw(Math.pow(1 - Ib, 5), 0, 1), Mb.sunDiscE = 19e3 * Ob, Mb.mieScale = (1 - Hb * Hb) / (4 * Ww), Mb.mieBase = 1 + Hb * Hb, Mb.mieSlope = 2 * Hb, Mb
+      return bt.sunsetMix = uj(Math.pow(1 - Jt, 5), 0, 1), bt.sunDiscE = 19e3 * Vt, bt.mieScale = (1 - qt * qt) / (4 * ej), bt.mieBase = 1 + qt * qt, bt.mieSlope = 2 * qt, bt
     }
-    const Qw = {
+    const Zj = {
       A: .15,
       B: .5,
       C: .1,
@@ -917,605 +917,605 @@ export const modules = {
       E: .02,
       F: .3
     };
-    const Gw = 1 / function(bb) {
+    const Pj = 1 / function(tt) {
       const {
-        A: wb,
-        B: Mb,
-        C: eb,
-        D: Hb,
-        E: pb,
-        F: Vb
-      } = Qw;
-      return (bb * (wb * bb + eb * Mb) + Hb * pb) / (bb * (wb * bb + Mb) + Hb * Vb) - pb / Vb
+        A: jt,
+        B: bt,
+        C: dt,
+        D: qt,
+        E: Kt,
+        F: Wt
+      } = Zj;
+      return (tt * (jt * tt + dt * bt) + qt * Kt) / (tt * (jt * tt + bt) + qt * Wt) - Kt / Wt
     }(1e3);
 
-    function qw(bb, wb, Mb) {
-      return Math.min(Math.max(bb, wb), Mb)
+    function uj(tt, jt, bt) {
+      return Math.min(Math.max(tt, jt), bt)
     }
-    const aw = /^\s*#(ifdef|ifndef|if|elif|else|endif|define|undef)\b(.*)$/;
+    const gj = /^\s*#(ifdef|ifndef|if|elif|else|endif|define|undef)\b(.*)$/;
 
-    function iw(bb, wb) {
-      const Mb = new Map(wb),
-        eb = [],
-        Hb = [],
-        pb = () => 0 === Hb.length || Hb[Hb.length - 1].active;
-      let Vb = null;
-      const gb = () => {
-        const bb = [...Mb].filter((bb => {
-            let [, wb] = bb;
-            return !0 !== wb
+    function Xj(tt, jt) {
+      const bt = new Map(jt),
+        dt = [],
+        qt = [],
+        Kt = () => 0 === qt.length || qt[qt.length - 1].active;
+      let Wt = null;
+      const Dt = () => {
+        const tt = [...bt].filter((tt => {
+            let [, jt] = tt;
+            return !0 !== jt
           })),
-          wb = bb.map((bb => {
-            let [wb] = bb;
-            return wb
+          jt = tt.map((tt => {
+            let [jt] = tt;
+            return jt
           })).join("|");
-        Vb = bb.length ? new RegExp(`\\b(${wb})\\b`, "g") : null
+        Wt = tt.length ? new RegExp(`\\b(${jt})\\b`, "g") : null
       };
-      gb();
-      for (const lb of bb.split("\n")) {
-        const bb = aw.exec(lb);
-        if (!bb) {
-          pb() && eb.push(Vb ? uw(lb, Vb, Mb) : lb);
+      Dt();
+      for (const Qt of tt.split("\n")) {
+        const tt = gj.exec(Qt);
+        if (!tt) {
+          Kt() && dt.push(Wt ? Ej(Qt, Wt, bt) : Qt);
           continue
         }
-        const wb = bb[1],
-          Lb = bb[2].trim();
-        if ("ifdef" === wb || "ifndef" === wb || "if" === wb) {
-          const bb = pb(),
-            eb = "if" === wb ? dw(Lb, Mb) : Mb.has(Lb) === ("ifdef" === wb);
-          Hb.push({
-            active: bb && eb,
-            parentActive: bb,
-            taken: eb
+        const jt = tt[1],
+          Ct = tt[2].trim();
+        if ("ifdef" === jt || "ifndef" === jt || "if" === jt) {
+          const tt = Kt(),
+            dt = "if" === jt ? Fj(Ct, bt) : bt.has(Ct) === ("ifdef" === jt);
+          qt.push({
+            active: tt && dt,
+            parentActive: tt,
+            taken: dt
           })
-        } else if ("elif" === wb || "else" === wb) {
-          const bb = Hb[Hb.length - 1];
-          if (!bb) throw new Error(`#${wb} without #if`);
-          const eb = !bb.taken && ("else" === wb || dw(Lb, Mb));
-          bb.active = bb.parentActive && eb, bb.taken = bb.taken || eb
-        } else if ("endif" === wb) {
-          if (!Hb.pop()) throw new Error("#endif without #if")
-        } else if (pb()) {
-          const [bb, ...eb] = Lb.split(/\s+/);
-          "undef" === wb ? Mb.delete(bb) : Mb.set(bb, !eb.length || eb.join(" ")), gb()
+        } else if ("elif" === jt || "else" === jt) {
+          const tt = qt[qt.length - 1];
+          if (!tt) throw new Error(`#${jt} without #if`);
+          const dt = !tt.taken && ("else" === jt || Fj(Ct, bt));
+          tt.active = tt.parentActive && dt, tt.taken = tt.taken || dt
+        } else if ("endif" === jt) {
+          if (!qt.pop()) throw new Error("#endif without #if")
+        } else if (Kt()) {
+          const [tt, ...dt] = Ct.split(/\s+/);
+          "undef" === jt ? bt.delete(tt) : bt.set(tt, !dt.length || dt.join(" ")), Dt()
         }
       }
-      if (Hb.length) throw new Error("Unterminated #if");
-      return eb.join("\n")
+      if (qt.length) throw new Error("Unterminated #if");
+      return dt.join("\n")
     }
 
-    function uw(bb, wb, Mb) {
-      return bb.replace(wb, (bb => {
-        const wb = Mb.get(bb);
-        return "string" === typeof wb ? wb : bb
+    function Ej(tt, jt, bt) {
+      return tt.replace(jt, (tt => {
+        const jt = bt.get(tt);
+        return "string" === typeof jt ? jt : tt
       }))
     }
 
-    function dw(bb, wb) {
-      var Mb;
-      const eb = null !== (Mb = bb.match(/defined|\d+(\.\d+)?|\w+|&&|\|\||==|!=|>=|<=|[()!<>]/g)) && void 0 !== Mb ? Mb : [];
-      let Hb = 0;
-      const pb = () => eb[Hb],
-        Vb = () => eb[Hb++],
-        gb = bb => {
-          const Mb = /^\d/.test(bb) ? bb : wb.get(bb);
-          return "string" === typeof Mb ? parseInt(Mb) : Number.NaN
+    function Fj(tt, jt) {
+      var bt;
+      const dt = null !== (bt = tt.match(/defined|\d+(\.\d+)?|\w+|&&|\|\||==|!=|>=|<=|[()!<>]/g)) && void 0 !== bt ? bt : [];
+      let qt = 0;
+      const Kt = () => dt[qt],
+        Wt = () => dt[qt++],
+        Dt = tt => {
+          const bt = /^\d/.test(tt) ? tt : jt.get(tt);
+          return "string" === typeof bt ? parseInt(bt) : Number.NaN
         },
-        lb = () => {
-          const bb = Vb();
-          if ("!" === bb) return !lb();
-          if ("(" === bb) {
-            const bb = Ib();
-            return Vb(), bb
+        Qt = () => {
+          const tt = Wt();
+          if ("!" === tt) return !Qt();
+          if ("(" === tt) {
+            const tt = Jt();
+            return Wt(), tt
           }
-          if ("defined" === bb) {
-            const bb = "(" === pb();
-            bb && Vb();
-            const Mb = Vb();
-            return bb && Vb(), wb.has(Mb)
+          if ("defined" === tt) {
+            const tt = "(" === Kt();
+            tt && Wt();
+            const bt = Wt();
+            return tt && Wt(), jt.has(bt)
           }
-          const Mb = pb();
-          if ("==" === Mb || "!=" === Mb || ">" === Mb || "<" === Mb || ">=" === Mb || "<=" === Mb) {
-            Vb();
-            const wb = gb(bb),
-              eb = gb(Vb());
-            if (Number.isNaN(wb) || Number.isNaN(eb)) return !1;
-            switch (Mb) {
+          const bt = Kt();
+          if ("==" === bt || "!=" === bt || ">" === bt || "<" === bt || ">=" === bt || "<=" === bt) {
+            Wt();
+            const jt = Dt(tt),
+              dt = Dt(Wt());
+            if (Number.isNaN(jt) || Number.isNaN(dt)) return !1;
+            switch (bt) {
               case "==":
-                return wb === eb;
+                return jt === dt;
               case "!=":
-                return wb !== eb;
+                return jt !== dt;
               case ">":
-                return wb > eb;
+                return jt > dt;
               case "<":
-                return wb < eb;
+                return jt < dt;
               case ">=":
-                return wb >= eb;
+                return jt >= dt;
               default:
-                return wb <= eb
+                return jt <= dt
             }
           }
-          return wb.has(bb)
+          return jt.has(tt)
         },
-        Lb = () => {
-          let bb = lb();
+        Ct = () => {
+          let tt = Qt();
           for (;
-            "&&" === pb();) {
-            Vb();
-            const wb = lb();
-            bb = bb && wb
+            "&&" === Kt();) {
+            Wt();
+            const jt = Qt();
+            tt = tt && jt
           }
-          return bb
+          return tt
         },
-        Ib = () => {
-          let bb = Lb();
+        Jt = () => {
+          let tt = Ct();
           for (;
-            "||" === pb();) {
-            Vb();
-            const wb = Lb();
-            bb = bb || wb
+            "||" === Kt();) {
+            Wt();
+            const jt = Ct();
+            tt = tt || jt
           }
-          return bb
+          return tt
         },
-        Ob = Ib();
-      if (Hb !== eb.length) throw new Error(`Cannot evaluate #if ${bb}`);
-      return Ob
+        Vt = Jt();
+      if (qt !== dt.length) throw new Error(`Cannot evaluate #if ${tt}`);
+      return Vt
     }
-    var Pw = Mb(38526),
-      nw = Mb(38637),
-      yw = Mb(38643),
-      ow = Mb(42488),
-      Tw = Mb(40056);
-    const kw = 32,
-      bM = [10, 3, 10],
-      wM = [21, 7, 21],
-      MM = wM[0] * wM[1] * wM[2],
-      eM = 0,
-      HM = 1,
-      pM = 2,
-      VM = 3,
-      gM = 64,
-      lM = 512,
-      LM = 4 * MM,
-      IM = 1536,
-      OM = LM + MM * IM,
-      UM = 1073741824,
-      tM = OM + 1;
+    var yj = bt(38791),
+      Lj = bt(38892),
+      kj = bt(38898),
+      fj = bt(42657),
+      wj = bt(40255);
+    const Aj = 32,
+      tb = [10, 3, 10],
+      jb = [21, 7, 21],
+      bb = jb[0] * jb[1] * jb[2],
+      db = 0,
+      qb = 1,
+      Kb = 2,
+      Wb = 3,
+      Db = 64,
+      ab = 512,
+      Qb = 4 * bb,
+      Cb = 1536,
+      Jb = Qb + bb * Cb,
+      Vb = 1073741824,
+      pb = Jb + 1;
 
-    function CM(bb, wb) {
-      const Mb = bb % wb;
-      return Mb < 0 ? Mb + wb : Mb
-    }
-
-    function EM(bb, wb, Mb) {
-      return eb = CM(bb, wM[0]), Hb = CM(wb, wM[1]), pb = CM(Mb, wM[2]), eb + wM[0] * (Hb + wM[1] * pb);
-      var eb, Hb, pb
+    function Ib(tt, jt) {
+      const bt = tt % jt;
+      return bt < 0 ? bt + jt : bt
     }
 
-    function FM(bb, wb, Mb) {
-      return bb + 8 * (wb + 8 * Mb)
+    function Tb(tt, jt, bt) {
+      return dt = Ib(tt, jb[0]), qt = Ib(jt, jb[1]), Kt = Ib(bt, jb[2]), dt + jb[0] * (qt + jb[1] * Kt);
+      var dt, qt, Kt
     }
 
-    function BM(bb, wb, Mb) {
-      return bb + 4 * (wb + 4 * Mb)
+    function nb(tt, jt, bt) {
+      return tt + 8 * (jt + 8 * bt)
     }
-    const sM = 65535,
-      mM = 0,
-      hM = 1,
-      zM = 2,
-      XM = 3;
 
-    function xM(bb) {
-      return Math.ceil(bb * bb / 32)
+    function ob(tt, jt, bt) {
+      return tt + 4 * (jt + 4 * bt)
     }
-    const jM = 8192,
-      KM = 1 << 18,
-      rM = 65536,
-      RM = 294912,
-      DM = 128,
-      cM = 4096,
-      YM = 16,
-      ZM = 16385,
-      fM = 81921,
-      AM = 147457,
-      WM = 4194304;
-    const JM = [0, 0, 0],
-      SM = [0, 0, 0];
+    const rb = 65535,
+      ib = 0,
+      Rb = 1,
+      zb = 2,
+      lb = 3;
 
-    function NM(bb, wb, Mb, eb) {
-      ! function(bb, wb, Mb) {
-        const [eb, Hb, pb] = [bb[0], bb[1], bb[2]];
-        let Vb, gb, lb;
-        Math.abs(Hb) < .99 ? (Vb = pb, gb = 0, lb = -eb) : (Vb = -Hb, gb = eb, lb = 0);
-        const Lb = Math.hypot(Vb, gb, lb);
-        wb[0] = Vb / Lb, wb[1] = gb / Lb, wb[2] = lb / Lb, Mb[0] = Hb * wb[2] - pb * wb[1], Mb[1] = pb * wb[0] - eb * wb[2], Mb[2] = eb * wb[1] - Hb * wb[0]
-      }(eb, JM, SM);
-      const Hb = 1 / 32;
-      for (const [pb, Vb] of [
-          [0, JM],
-          [4, SM]
+    function Bb(tt) {
+      return Math.ceil(tt * tt / 32)
+    }
+    const Yb = 8192,
+      Nb = 1 << 18,
+      vb = 65536,
+      Ob = 294912,
+      Sb = 128,
+      Mb = 4096,
+      Hb = 16,
+      cb = 16385,
+      sb = 81921,
+      mb = 147457,
+      eb = 4194304;
+    const Ub = [0, 0, 0],
+      Gb = [0, 0, 0];
+
+    function xb(tt, jt, bt, dt) {
+      ! function(tt, jt, bt) {
+        const [dt, qt, Kt] = [tt[0], tt[1], tt[2]];
+        let Wt, Dt, Qt;
+        Math.abs(qt) < .99 ? (Wt = Kt, Dt = 0, Qt = -dt) : (Wt = -qt, Dt = dt, Qt = 0);
+        const Ct = Math.hypot(Wt, Dt, Qt);
+        jt[0] = Wt / Ct, jt[1] = Dt / Ct, jt[2] = Qt / Ct, bt[0] = qt * jt[2] - Kt * jt[1], bt[1] = Kt * jt[0] - dt * jt[2], bt[2] = dt * jt[1] - qt * jt[0]
+      }(dt, Ub, Gb);
+      const qt = 1 / 32;
+      for (const [Kt, Wt] of [
+          [0, Ub],
+          [4, Gb]
         ]) {
-        for (let Mb = 0; Mb < 3; Mb++) bb[wb + pb + Mb] = Vb[Mb] * Hb;
-        bb[wb + pb + 3] = -(Vb[0] * Mb[0] + Vb[1] * Mb[1] + Vb[2] * Mb[2]) * Hb
+        for (let bt = 0; bt < 3; bt++) tt[jt + Kt + bt] = Wt[bt] * qt;
+        tt[jt + Kt + 3] = -(Wt[0] * bt[0] + Wt[1] * bt[1] + Wt[2] * bt[2]) * qt
       }
     }
-    class vM {
+    class hb {
       constructor() {
-        this.words = new Uint32Array(AM), this.parts = 0, this.refs = 0, this.floats = new Float32Array(this.words.buffer), this.rects = new Int32Array(16384), this.counts = new Uint32Array(16384), this.inverse = new Float64Array(16), this.view = new Float32Array(8), this.viewAt = 0, this.light = [0, 1, 0]
+        this.words = new Uint32Array(mb), this.parts = 0, this.refs = 0, this.floats = new Float32Array(this.words.buffer), this.rects = new Int32Array(16384), this.counts = new Uint32Array(16384), this.inverse = new Float64Array(16), this.view = new Float32Array(8), this.viewAt = 0, this.light = [0, 1, 0]
       }
-      LO(bb, wb) {
-        this.parts = 0, this.refs = 0, this.view = bb, this.viewAt = wb;
-        const Mb = bb[wb + 1] * bb[wb + 6] - bb[wb + 2] * bb[wb + 5],
-          eb = bb[wb + 2] * bb[wb + 4] - bb[wb] * bb[wb + 6],
-          Hb = bb[wb] * bb[wb + 5] - bb[wb + 1] * bb[wb + 4],
-          pb = Math.hypot(Mb, eb, Hb) || 1;
-        this.light[0] = Mb / pb, this.light[1] = eb / pb, this.light[2] = Hb / pb
+      IJ(tt, jt) {
+        this.parts = 0, this.refs = 0, this.view = tt, this.viewAt = jt;
+        const bt = tt[jt + 1] * tt[jt + 6] - tt[jt + 2] * tt[jt + 5],
+          dt = tt[jt + 2] * tt[jt + 4] - tt[jt] * tt[jt + 6],
+          qt = tt[jt] * tt[jt + 5] - tt[jt + 1] * tt[jt + 4],
+          Kt = Math.hypot(bt, dt, qt) || 1;
+        this.light[0] = bt / Kt, this.light[1] = dt / Kt, this.light[2] = qt / Kt
       }
-      add(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (this.parts >= cM || ! function(bb, wb, Mb) {
-            const eb = bb[wb],
-              Hb = bb[wb + 1],
-              pb = bb[wb + 2],
-              Vb = bb[wb + 3],
-              gb = bb[wb + 4],
-              lb = bb[wb + 5],
-              Lb = bb[wb + 6],
-              Ib = bb[wb + 7],
-              Ob = bb[wb + 8],
-              Ub = bb[wb + 9],
-              tb = bb[wb + 10],
-              Cb = bb[wb + 11],
-              Eb = bb[wb + 12],
-              Fb = bb[wb + 13],
-              Bb = bb[wb + 14],
-              sb = bb[wb + 15],
-              mb = eb * lb - Hb * gb,
-              hb = eb * Lb - pb * gb,
-              zb = eb * Ib - Vb * gb,
-              Xb = Hb * Lb - pb * lb,
-              xb = Hb * Ib - Vb * lb,
-              jb = pb * Ib - Vb * Lb,
-              Kb = Ob * Fb - Ub * Eb,
-              rb = Ob * Bb - tb * Eb,
-              Rb = Ob * sb - Cb * Eb,
-              Db = Ub * Bb - tb * Fb,
-              cb = Ub * sb - Cb * Fb,
-              Yb = tb * sb - Cb * Bb,
-              Zb = mb * Yb - hb * cb + zb * Db + Xb * Rb - xb * rb + jb * Kb;
-            if (!(Math.abs(Zb) > 1e-12)) return !1;
-            const fb = 1 / Zb;
-            return Mb[0] = (lb * Yb - Lb * cb + Ib * Db) * fb, Mb[1] = (pb * cb - Hb * Yb - Vb * Db) * fb, Mb[2] = (Fb * jb - Bb * xb + sb * Xb) * fb, Mb[3] = (tb * xb - Ub * jb - Cb * Xb) * fb, Mb[4] = (Lb * Rb - gb * Yb - Ib * rb) * fb, Mb[5] = (eb * Yb - pb * Rb + Vb * rb) * fb, Mb[6] = (Bb * zb - Eb * jb - sb * hb) * fb, Mb[7] = (Ob * jb - tb * zb + Cb * hb) * fb, Mb[8] = (gb * cb - lb * Rb + Ib * Kb) * fb, Mb[9] = (Hb * Rb - eb * cb - Vb * Kb) * fb, Mb[10] = (Eb * xb - Fb * zb + sb * mb) * fb, Mb[11] = (Ub * zb - Ob * xb - Cb * mb) * fb, Mb[12] = (lb * rb - gb * Db - Lb * Kb) * fb, Mb[13] = (eb * Db - Hb * rb + pb * Kb) * fb, Mb[14] = (Fb * hb - Eb * Xb - Bb * mb) * fb, Mb[15] = (Ob * Xb - Ub * hb + tb * mb) * fb, !0
-          }(wb, Mb, this.inverse)) return;
+      add(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (this.parts >= Mb || ! function(tt, jt, bt) {
+            const dt = tt[jt],
+              qt = tt[jt + 1],
+              Kt = tt[jt + 2],
+              Wt = tt[jt + 3],
+              Dt = tt[jt + 4],
+              Qt = tt[jt + 5],
+              Ct = tt[jt + 6],
+              Jt = tt[jt + 7],
+              Vt = tt[jt + 8],
+              pt = tt[jt + 9],
+              It = tt[jt + 10],
+              Tt = tt[jt + 11],
+              nt = tt[jt + 12],
+              ot = tt[jt + 13],
+              rt = tt[jt + 14],
+              it = tt[jt + 15],
+              Rt = dt * Qt - qt * Dt,
+              zt = dt * Ct - Kt * Dt,
+              lt = dt * Jt - Wt * Dt,
+              Bt = qt * Ct - Kt * Qt,
+              Yt = qt * Jt - Wt * Qt,
+              Nt = Kt * Jt - Wt * Ct,
+              vt = Vt * ot - pt * nt,
+              Ot = Vt * rt - It * nt,
+              St = Vt * it - Tt * nt,
+              Mt = pt * rt - It * ot,
+              Ht = pt * it - Tt * ot,
+              ct = It * it - Tt * rt,
+              st = Rt * ct - zt * Ht + lt * Mt + Bt * St - Yt * Ot + Nt * vt;
+            if (!(Math.abs(st) > 1e-12)) return !1;
+            const mt = 1 / st;
+            return bt[0] = (Qt * ct - Ct * Ht + Jt * Mt) * mt, bt[1] = (Kt * Ht - qt * ct - Wt * Mt) * mt, bt[2] = (ot * Nt - rt * Yt + it * Bt) * mt, bt[3] = (It * Yt - pt * Nt - Tt * Bt) * mt, bt[4] = (Ct * St - Dt * ct - Jt * Ot) * mt, bt[5] = (dt * ct - Kt * St + Wt * Ot) * mt, bt[6] = (rt * lt - nt * Nt - it * zt) * mt, bt[7] = (Vt * Nt - It * lt + Tt * zt) * mt, bt[8] = (Dt * Ht - Qt * St + Jt * vt) * mt, bt[9] = (qt * St - dt * Ht - Wt * vt) * mt, bt[10] = (nt * Yt - ot * lt + it * Rt) * mt, bt[11] = (pt * lt - Vt * Yt - Tt * Rt) * mt, bt[12] = (Qt * Ot - Dt * Mt - Ct * vt) * mt, bt[13] = (dt * Mt - qt * Ot + Kt * vt) * mt, bt[14] = (ot * zt - nt * Bt - rt * Rt) * mt, bt[15] = (Vt * Bt - pt * zt + It * Rt) * mt, !0
+          }(jt, bt, this.inverse)) return;
         const {
-          view: eb,
-          viewAt: Hb
-        } = this, pb = Mb;
-        let Vb = 1 / 0,
-          gb = 1 / 0,
-          lb = -1 / 0,
-          Lb = -1 / 0,
-          Ib = -1 / 0;
-        const [Ob, Ub, tb] = this.light;
-        for (let zb = 0; zb < 8; zb++) {
-          const Mb = 1 & zb ? bb.hi[0] : bb.lo[0],
-            Cb = 2 & zb ? bb.hi[1] : bb.lo[1],
-            Eb = 4 & zb ? bb.hi[2] : bb.lo[2],
-            Fb = Mb * wb[pb] + Cb * wb[pb + 4] + Eb * wb[pb + 8] + wb[pb + 12],
-            Bb = Mb * wb[pb + 1] + Cb * wb[pb + 5] + Eb * wb[pb + 9] + wb[pb + 13],
-            sb = Mb * wb[pb + 2] + Cb * wb[pb + 6] + Eb * wb[pb + 10] + wb[pb + 14],
-            mb = eb[Hb] * Fb + eb[Hb + 1] * Bb + eb[Hb + 2] * sb + eb[Hb + 3],
-            hb = eb[Hb + 4] * Fb + eb[Hb + 5] * Bb + eb[Hb + 6] * sb + eb[Hb + 7];
-          Vb = Math.min(Vb, mb), gb = Math.min(gb, hb), lb = Math.max(lb, mb), Lb = Math.max(Lb, hb), Ib = Math.max(Ib, Ob * Fb + Ub * Bb + tb * sb)
+          view: dt,
+          viewAt: qt
+        } = this, Kt = bt;
+        let Wt = 1 / 0,
+          Dt = 1 / 0,
+          Qt = -1 / 0,
+          Ct = -1 / 0,
+          Jt = -1 / 0;
+        const [Vt, pt, It] = this.light;
+        for (let lt = 0; lt < 8; lt++) {
+          const bt = 1 & lt ? tt.hi[0] : tt.lo[0],
+            Tt = 2 & lt ? tt.hi[1] : tt.lo[1],
+            nt = 4 & lt ? tt.hi[2] : tt.lo[2],
+            ot = bt * jt[Kt] + Tt * jt[Kt + 4] + nt * jt[Kt + 8] + jt[Kt + 12],
+            rt = bt * jt[Kt + 1] + Tt * jt[Kt + 5] + nt * jt[Kt + 9] + jt[Kt + 13],
+            it = bt * jt[Kt + 2] + Tt * jt[Kt + 6] + nt * jt[Kt + 10] + jt[Kt + 14],
+            Rt = dt[qt] * ot + dt[qt + 1] * rt + dt[qt + 2] * it + dt[qt + 3],
+            zt = dt[qt + 4] * ot + dt[qt + 5] * rt + dt[qt + 6] * it + dt[qt + 7];
+          Wt = Math.min(Wt, Rt), Dt = Math.min(Dt, zt), Qt = Math.max(Qt, Rt), Ct = Math.max(Ct, zt), Jt = Math.max(Jt, Vt * ot + pt * rt + It * it)
         }
-        if (lb < -1 || Lb < -1 || Vb >= 1 || gb >= 1) return;
-        const Cb = this.parts++,
-          Eb = this.rects;
-        Eb[4 * Cb] = QM(Vb), Eb[4 * Cb + 1] = QM(gb), Eb[4 * Cb + 2] = QM(lb), Eb[4 * Cb + 3] = QM(Lb);
-        const Fb = this.inverse,
+        if (Qt < -1 || Ct < -1 || Wt >= 1 || Dt >= 1) return;
+        const Tt = this.parts++,
+          nt = this.rects;
+        nt[4 * Tt] = Zb(Wt), nt[4 * Tt + 1] = Zb(Dt), nt[4 * Tt + 2] = Zb(Qt), nt[4 * Tt + 3] = Zb(Ct);
+        const ot = this.inverse,
           {
-            cell: Bb,
-            dims: sb,
-            lo: mb
-          } = bb,
-          hb = fM + Cb * YM;
-        for (let zb = 0; zb < 3; zb++) this.floats[hb + 4 * zb] = Fb[zb] / Bb, this.floats[hb + 4 * zb + 1] = Fb[4 + zb] / Bb, this.floats[hb + 4 * zb + 2] = Fb[8 + zb] / Bb, this.floats[hb + 4 * zb + 3] = (Fb[12 + zb] - mb[zb]) / Bb;
-        this.words[hb + 12] = bb.at, this.floats[hb + 13] = Ib + .001 * (1 + Math.abs(Ib)), this.words[hb + 14] = sb[0] | sb[1] << 8 | sb[2] << 16
+            cell: rt,
+            dims: it,
+            lo: Rt
+          } = tt,
+          zt = sb + Tt * Hb;
+        for (let lt = 0; lt < 3; lt++) this.floats[zt + 4 * lt] = ot[lt] / rt, this.floats[zt + 4 * lt + 1] = ot[4 + lt] / rt, this.floats[zt + 4 * lt + 2] = ot[8 + lt] / rt, this.floats[zt + 4 * lt + 3] = (ot[12 + lt] - Rt[lt]) / rt;
+        this.words[zt + 12] = tt.at, this.floats[zt + 13] = Jt + .001 * (1 + Math.abs(Jt)), this.words[zt + 14] = it[0] | it[1] << 8 | it[2] << 16
       }
       finish() {
-        const bb = DM,
+        const tt = Sb,
           {
-            counts: wb,
-            rects: Mb,
-            words: eb
+            counts: jt,
+            rects: bt,
+            words: dt
           } = this;
-        wb.fill(0);
-        let Hb = 0,
-          pb = 0;
-        for (; pb < this.parts; pb++) {
-          const eb = 4 * pb,
-            Vb = (Mb[eb + 2] - Mb[eb] + 1) * (Mb[eb + 3] - Mb[eb + 1] + 1);
-          if (Hb + Vb > 65536) break;
-          Hb += Vb;
-          for (let Hb = Mb[eb + 1]; Hb <= Mb[eb + 3]; Hb++)
-            for (let pb = Mb[eb]; pb <= Mb[eb + 2]; pb++) wb[Hb * bb + pb]++
+        jt.fill(0);
+        let qt = 0,
+          Kt = 0;
+        for (; Kt < this.parts; Kt++) {
+          const dt = 4 * Kt,
+            Wt = (bt[dt + 2] - bt[dt] + 1) * (bt[dt + 3] - bt[dt + 1] + 1);
+          if (qt + Wt > 65536) break;
+          qt += Wt;
+          for (let qt = bt[dt + 1]; qt <= bt[dt + 3]; qt++)
+            for (let Kt = bt[dt]; Kt <= bt[dt + 2]; Kt++) jt[qt * tt + Kt]++
         }
-        let Vb = 0;
-        for (let lb = 0; lb < 16384; lb++) eb[lb] = Vb, Vb += wb[lb], wb[lb] = eb[lb];
-        eb[16384] = Vb;
-        for (let lb = 0; lb < pb; lb++) {
-          const Hb = 4 * lb;
-          for (let pb = Mb[Hb + 1]; pb <= Mb[Hb + 3]; pb++)
-            for (let Vb = Mb[Hb]; Vb <= Mb[Hb + 2]; Vb++) eb[ZM + wb[pb * bb + Vb]++] = lb
+        let Wt = 0;
+        for (let Qt = 0; Qt < 16384; Qt++) dt[Qt] = Wt, Wt += jt[Qt], jt[Qt] = dt[Qt];
+        dt[16384] = Wt;
+        for (let Qt = 0; Qt < Kt; Qt++) {
+          const qt = 4 * Qt;
+          for (let Kt = bt[qt + 1]; Kt <= bt[qt + 3]; Kt++)
+            for (let Wt = bt[qt]; Wt <= bt[qt + 2]; Wt++) dt[cb + jt[Kt * tt + Wt]++] = Qt
         }
-        const gb = this.floats;
-        for (let lb = 0; lb < 16384; lb++) {
-          const bb = ZM + eb[lb],
-            wb = bb + Math.min(eb[lb + 1] - eb[lb], 64);
-          for (let Mb = bb + 1; Mb < wb; Mb++) {
-            const wb = eb[Mb],
-              Hb = gb[81934 + wb * YM];
-            let pb = Mb - 1;
-            for (; pb >= bb && gb[81934 + eb[pb] * YM] < Hb; pb--) eb[pb + 1] = eb[pb];
-            eb[pb + 1] = wb
+        const Dt = this.floats;
+        for (let Qt = 0; Qt < 16384; Qt++) {
+          const tt = cb + dt[Qt],
+            jt = tt + Math.min(dt[Qt + 1] - dt[Qt], 64);
+          for (let bt = tt + 1; bt < jt; bt++) {
+            const jt = dt[bt],
+              qt = Dt[81934 + jt * Hb];
+            let Kt = bt - 1;
+            for (; Kt >= tt && Dt[81934 + dt[Kt] * Hb] < qt; Kt--) dt[Kt + 1] = dt[Kt];
+            dt[Kt + 1] = jt
           }
         }
-        this.refs = Hb
+        this.refs = qt
       }
     }
 
-    function QM(bb) {
-      return Math.min(127, Math.max(0, Math.floor((.5 * bb + .5) * DM)))
+    function Zb(tt) {
+      return Math.min(127, Math.max(0, Math.floor((.5 * tt + .5) * Sb)))
     }
 
-    function GM(bb, wb, Mb, eb, Hb) {
-      for (let pb = 0; pb < 4; pb++)
-        for (let Vb = 0; Vb < 4; Vb++) Hb[4 * pb + Vb] = bb[wb + 4 * pb] * Mb[eb + Vb] + bb[wb + 4 * pb + 1] * Mb[eb + 4 + Vb] + bb[wb + 4 * pb + 2] * Mb[eb + 8 + Vb] + bb[wb + 4 * pb + 3] * Mb[eb + 12 + Vb]
+    function Pb(tt, jt, bt, dt, qt) {
+      for (let Kt = 0; Kt < 4; Kt++)
+        for (let Wt = 0; Wt < 4; Wt++) qt[4 * Kt + Wt] = tt[jt + 4 * Kt] * bt[dt + Wt] + tt[jt + 4 * Kt + 1] * bt[dt + 4 + Wt] + tt[jt + 4 * Kt + 2] * bt[dt + 8 + Wt] + tt[jt + 4 * Kt + 3] * bt[dt + 12 + Wt]
     }
 
-    function qM(bb, wb, Mb, eb, Hb) {
-      const pb = bb[0] - wb,
-        Vb = bb[1] - Mb,
-        gb = bb[2] - eb,
-        lb = bb[3] - wb,
-        Lb = bb[4] - Mb,
-        Ib = bb[5] - eb,
-        Ob = bb[6] - wb,
-        Ub = bb[7] - Mb,
-        tb = bb[8] - eb;
-      if (Math.min(pb, lb, Ob) > Hb || Math.max(pb, lb, Ob) < -Hb) return !1;
-      if (Math.min(Vb, Lb, Ub) > Hb || Math.max(Vb, Lb, Ub) < -Hb) return !1;
-      if (Math.min(gb, Ib, tb) > Hb || Math.max(gb, Ib, tb) < -Hb) return !1;
-      const Cb = lb - pb,
-        Eb = Lb - Vb,
-        Fb = Ib - gb,
-        Bb = Ob - lb,
-        sb = Ub - Lb,
-        mb = tb - Ib,
-        hb = Eb * mb - Fb * sb,
-        zb = Fb * Bb - Cb * mb,
-        Xb = Cb * sb - Eb * Bb;
-      if (Math.abs(hb * pb + zb * Vb + Xb * gb) > Hb * (Math.abs(hb) + Math.abs(zb) + Math.abs(Xb))) return !1;
-      const xb = [Cb, Eb, Fb, Bb, sb, mb, pb - Ob, Vb - Ub, gb - tb];
-      for (let jb = 0; jb < 3; jb++) {
-        const bb = xb[3 * jb],
-          wb = xb[3 * jb + 1],
-          Mb = xb[3 * jb + 2];
-        for (let eb = 0; eb < 3; eb++) {
-          const Cb = 0 === eb ? 0 : 1 === eb ? Mb : -wb,
-            Eb = 0 === eb ? -Mb : 1 === eb ? 0 : bb,
-            Fb = 0 === eb ? wb : 1 === eb ? -bb : 0,
-            Bb = Cb * pb + Eb * Vb + Fb * gb,
-            sb = Cb * lb + Eb * Lb + Fb * Ib,
-            mb = Cb * Ob + Eb * Ub + Fb * tb,
-            hb = Hb * (Math.abs(Cb) + Math.abs(Eb) + Math.abs(Fb));
-          if (Math.min(Bb, sb, mb) > hb || Math.max(Bb, sb, mb) < -hb) return !1
+    function ub(tt, jt, bt, dt, qt) {
+      const Kt = tt[0] - jt,
+        Wt = tt[1] - bt,
+        Dt = tt[2] - dt,
+        Qt = tt[3] - jt,
+        Ct = tt[4] - bt,
+        Jt = tt[5] - dt,
+        Vt = tt[6] - jt,
+        pt = tt[7] - bt,
+        It = tt[8] - dt;
+      if (Math.min(Kt, Qt, Vt) > qt || Math.max(Kt, Qt, Vt) < -qt) return !1;
+      if (Math.min(Wt, Ct, pt) > qt || Math.max(Wt, Ct, pt) < -qt) return !1;
+      if (Math.min(Dt, Jt, It) > qt || Math.max(Dt, Jt, It) < -qt) return !1;
+      const Tt = Qt - Kt,
+        nt = Ct - Wt,
+        ot = Jt - Dt,
+        rt = Vt - Qt,
+        it = pt - Ct,
+        Rt = It - Jt,
+        zt = nt * Rt - ot * it,
+        lt = ot * rt - Tt * Rt,
+        Bt = Tt * it - nt * rt;
+      if (Math.abs(zt * Kt + lt * Wt + Bt * Dt) > qt * (Math.abs(zt) + Math.abs(lt) + Math.abs(Bt))) return !1;
+      const Yt = [Tt, nt, ot, rt, it, Rt, Kt - Vt, Wt - pt, Dt - It];
+      for (let Nt = 0; Nt < 3; Nt++) {
+        const tt = Yt[3 * Nt],
+          jt = Yt[3 * Nt + 1],
+          bt = Yt[3 * Nt + 2];
+        for (let dt = 0; dt < 3; dt++) {
+          const Tt = 0 === dt ? 0 : 1 === dt ? bt : -jt,
+            nt = 0 === dt ? -bt : 1 === dt ? 0 : tt,
+            ot = 0 === dt ? jt : 1 === dt ? -tt : 0,
+            rt = Tt * Kt + nt * Wt + ot * Dt,
+            it = Tt * Qt + nt * Ct + ot * Jt,
+            Rt = Tt * Vt + nt * pt + ot * It,
+            zt = qt * (Math.abs(Tt) + Math.abs(nt) + Math.abs(ot));
+          if (Math.min(rt, it, Rt) > zt || Math.max(rt, it, Rt) < -zt) return !1
         }
       }
       return !0
     }
-    const aM = new Float32Array(1);
-    new Uint32Array(aM.buffer);
-    var iM = Mb(40061);
+    const gb = new Float32Array(1);
+    new Uint32Array(gb.buffer);
+    var Xb = bt(40257);
 
-    function uM(bb) {
-      const [wb, Mb, eb] = iM.p;
-      return `struct BloxdSpSunShadow {\n\teyeChunk: vec3i,\n\tstaleCount: u32,\n\tvolumeLo: vec3i,\n\tentityX: vec4f,\n\tentityY: vec4f,\n\tstale: array<vec4i, 4>,\n}\n@group(${bb.group}) @binding(${bb.uniform}) var<uniform> bloxdSpSunShadow: BloxdSpSunShadow;\nfn bloxdSpVolumeTexel(cell: vec3i) -> vec3i {\n\treturn cell & vec3i(${wb-1}, ${Mb-1}, ${eb-1});\n}\n`
+    function Eb(tt) {
+      const [jt, bt, dt] = Xb.r;
+      return `struct BloxdSpSunShadow {\n\teyeChunk: vec3i,\n\tstaleCount: u32,\n\tvolumeLo: vec3i,\n\tentityX: vec4f,\n\tentityY: vec4f,\n\tstale: array<vec4i, 4>,\n}\n@group(${tt.group}) @binding(${tt.uniform}) var<uniform> bloxdSpSunShadow: BloxdSpSunShadow;\nfn bloxdSpVolumeTexel(cell: vec3i) -> vec3i {\n\treturn cell & vec3i(${jt-1}, ${bt-1}, ${dt-1});\n}\n`
     }
 
-    function dM(bb) {
-      let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-        Mb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        eb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [Hb, pb, Vb] = wM, [gb, lb, Lb] = bM, Ib = Math.log2(kw), Ob = eb ? "var<private> bloxdSpCrossed: bool;\n" : "", Ub = eb ? "\t\t\tbloxdSpCrossed = true;\n" : "";
-      return `@group(${bb.group}) @binding(${bb.GU}) var<storage, read> bloxdSpShadowVoxels: array<u32>;\n@group(${bb.group}) @binding(${bb.special}) var<storage, read> bloxdSpShadowSpecial: array<u32>;\n${Mb?"var<private> bloxdSpPlaneTolerance: f32;\n":""}${Ob}struct BloxdSpBoxExit {\n\tt: f32,\n\taxis: i32,\n\tcell: vec3i,\n}\n// inv: 1 / d, 0 where d is, taken once per ray rather than divided per exit\nfn bloxdSpExitBox(o: vec3f, d: vec3f, inv: vec3f, lo: vec3i, offset: vec3i, size: i32) -> BloxdSpBoxExit {\n\tlet low = vec3f(lo - offset);\n\tlet far = select(low, low + f32(size), d > vec3f(0.0));\n\tlet ta = select(vec3f(1e30), (far - o) * inv, d != vec3f(0.0));\n\tvar axis = 0;\n\tvar t = ta.x;\n\tif (ta.y < t) {\n\t\tt = ta.y;\n\t\taxis = 1;\n\t}\n\tif (ta.z < t) {\n\t\tt = ta.z;\n\t\taxis = 2;\n\t}\n\tlet inside = clamp(vec3i(floor(o + t * d)) + offset, lo, lo + vec3i(size - 1));\n\tlet beyond = select(lo - vec3i(1), lo + vec3i(size), d > vec3f(0.0));\n\t// select, not cell[axis] = beyond[axis]: dynamic indexing spills the vector to memory on some drivers (~9% of the frame on Mali)\n\tlet cell = select(inside, beyond, vec3<bool>(axis == 0, axis == 1, axis == 2));\n\treturn BloxdSpBoxExit(t, axis, cell);\n}\nfn bloxdSpMaskBit(word: u32, bit: u32) -> bool {\n\treturn ((bloxdSpShadowSpecial[word + (bit >> 5u)] >> (bit & 31u)) & 1u) == 1u;\n}\nfn bloxdSpCasterBlocks(caster: u32, o: vec3f, d: vec3f, cell: vec3i, offset: vec3i, t0: f32, t1: f32, axis: i32) -> bool {\n\tlet base = 0u + caster * 4u;\n\tlet kind = bloxdSpShadowSpecial[base];\n\tlet data = bloxdSpShadowSpecial[base + 1u];\n\t// Every loop here has a fixed bound, whatever the buffers hold: a GPU stuck in one loses the device\n\tlet count = min(bloxdSpShadowSpecial[base + 2u], 4u);\n\tlet size = bloxdSpShadowSpecial[base + 3u];\n\tlet q = o - vec3f(cell - offset);\n\tif (kind == ${hM}u) {\n\t\tlet qs = q * 8.0;\n\t\tlet ds = d * 8.0;\n\t\tlet invs = select(vec3f(0.0), 1.0 / ds, ds != vec3f(0.0));\n\t\tvar sub = clamp(vec3i(floor(qs + t0 * ds)), vec3i(0), vec3i(7));\n\t\tfor (var step = 0; step < 24; step++) {\n\t\t\tif (bloxdSpMaskBit(data, u32(sub.x + 8 * (sub.y + 8 * sub.z)))) {\n\t\t\t\treturn true;\n\t\t\t}\n\t\t\tlet exit = bloxdSpExitBox(qs, ds, invs, sub, vec3i(0), 1);\n\t\t\t// Only the axis it left by can be out of the shape\n\t\t\tif (exit.t >= t1 || any(exit.cell < vec3i(0)) || any(exit.cell >= vec3i(8))) {\n\t\t\t\treturn false;\n\t\t\t}\n\t\t\tsub = exit.cell;\n\t\t}\n\t\treturn false;\n\t}\n\tlet fs = f32(size);\n\tif (kind == ${zM}u) {\n\t\tfor (var p = 0u; p < count; p++) {\n\t\t\tlet plane = data + p * 4u;\n\t\t\tlet tx = bitcast<f32>(bloxdSpShadowSpecial[plane]);\n\t\t\tlet tz = bitcast<f32>(bloxdSpShadowSpecial[plane + 1u]);\n\t\t\tlet along = bitcast<f32>(bloxdSpShadowSpecial[plane + 2u]);\n\t\t\tlet dn = d.x * tz - d.z * tx;\n\t\t\tif (abs(dn) < 1e-6) {\n\t\t\t\tcontinue;\n\t\t\t}\n\t\t\tlet t = (along - ((q.x - 0.5) * tz - (q.z - 0.5) * tx)) / dn;\n\t\t\t// Not a plane the trace starts on (SUN_SHADOW_PLANE_START), nor in its first cell one within depth's error of it\n\t\t\tif (t < select(t0, t0 + 0.0009765625, axis < 0) || t > t1${Mb?" || (axis < 0 && abs(t * dn) < bloxdSpPlaneTolerance)":""}) {\n\t\t\t\tcontinue;\n\t\t\t}\n\t\t\tlet h = q + t * d;\n\t\t\tlet u = (h.x - 0.5) * tx + (h.z - 0.5) * tz + 0.5;\n\t\t\tlet v = 1.0 - h.y;\n\t\t\tif (u < 0.0 || u >= 1.0 || v < 0.0 || v >= 1.0) {\n\t\t\t\tcontinue;\n\t\t\t}\n\t\t\tif (bloxdSpMaskBit(bloxdSpShadowSpecial[plane + 3u], u32(floor(u * fs)) + size * u32(floor(v * fs)))) {\n\t\t\t\treturn true;\n\t\t\t}\n\t\t}\n\t\treturn false;\n\t}\n\tif (kind == ${XM}u && axis >= 0) {\n\t\t// In through the +axis face going down the axis, else the -axis face; faces go +x, -x, +y, -y, +z, -z\n\t\tlet plusFace = d[axis] < 0.0;\n\t\tlet face = u32(2 * axis) + select(1u, 0u, plusFace);\n\t\tlet h = clamp(q + t0 * d, vec3f(0.0), vec3f(1.0));\n\t\t// As terrain samples faces (terrainShader.ts packedUv)\n\t\tvar uv = vec2f(select(h.x, 1.0 - h.x, plusFace), 1.0 - h.y);\n\t\tif (axis == 0) {\n\t\t\tuv = vec2f(select(1.0 - h.z, h.z, plusFace), 1.0 - h.y);\n\t\t} else if (axis == 1) {\n\t\t\tuv = vec2f(select(1.0 - h.x, h.x, plusFace), 1.0 - h.z);\n\t\t}\n\t\tlet texel = min(vec2u(floor(uv * fs)), vec2u(size - 1u));\n\t\treturn bloxdSpMaskBit(data + face * ((size * size + 31u) / 32u), texel.x + size * texel.y);\n\t}\n\treturn false;\n}\nfn bloxdSpWindowSlot(chunk: vec3i) -> u32 {\n\tlet window = vec3i(${Hb}, ${pb}, ${Vb});\n\tlet r = chunk % window;\n\tlet s = select(r, r + window, r < vec3i(0));\n\treturn u32(s.x + ${Hb} * (s.y + ${pb} * s.z));\n}\nfn bloxdSpWindowHas(chunk: vec3i) -> bool {\n\treturn all(abs(chunk - bloxdSpSunShadow.eyeChunk) <= vec3i(${gb}, ${lb}, ${Lb}));\n}\nfn bloxdSpCellFull(cell: vec3i) -> bool {\n\tlet chunk = cell >> vec3u(${Ib}u);\n\tif (!bloxdSpWindowHas(chunk)) {\n\t\treturn false;\n\t}\n\tlet slot = bloxdSpWindowSlot(chunk);\n\tlet record = slot * 4u;\n\tlet named = all(bitcast<vec3i>(vec3u(bloxdSpShadowVoxels[record], bloxdSpShadowVoxels[record + 1u], bloxdSpShadowVoxels[record + 2u])) == chunk);\n\tlet state = bloxdSpShadowVoxels[record + 3u] & 255u;\n\tif (!named || state != ${VM}u) {\n\t\treturn named && state == ${pM}u;\n\t}\n\tlet local = cell - chunk * 32;\n\tlet brick = u32((local.x >> 2u) + 8 * ((local.y >> 2u) + 8 * (local.z >> 2u)));\n\tlet brickBase = ${LM}u + slot * 1536u + brick * 3u;\n\tlet bit = u32((local.x & 3) + 4 * ((local.y & 3) + 4 * (local.z & 3)));\n\tif (((bloxdSpShadowVoxels[brickBase + (bit >> 5u)] >> (bit & 31u)) & 1u) == 0u) {\n\t\treturn false;\n\t}\n\tlet pool = bloxdSpShadowVoxels[brickBase + 2u];\n\tif (pool == 0u) {\n\t\treturn true;\n\t}\n\tlet entry = bloxdSpShadowSpecial[294912u + (pool - 1u) * 32u + (bit >> 1u)];\n\treturn ((entry >> ((bit & 1u) * 16u)) & 0xffffu) == 65535u;\n}\n// ownCell: whether the caster in the cell it starts in can block it (sunShadowTrace.ts traceSunShadow)\nfn bloxdSpShadowMarch(o: vec3f, d: vec3f, offset: vec3i, maxSteps: i32, ownCell: bool) -> vec4f {\n\tvar cell = vec3i(floor(o)) + offset;\n\tvar t = 0.0;\n\tvar axis = -1;\n\tlet inv = select(vec3f(0.0), 1.0 / d, d != vec3f(0.0));\n\t// The chunk the slot and record were read for: they change only with it\n\tvar cached = vec3i(-2147483647);\n\tvar slot = 0u;\n\tvar named = false;\n\tvar state = 0u;\n\t// Rising above the window's highest cell that may block, it crosses nothing more (0: never written)\n\tlet windowWord = bloxdSpShadowVoxels[${OM}u];\n\tlet windowTop = select(2147483647, bitcast<i32>(windowWord) - 1073741824, d.y > 0.0 && windowWord != 0u);\n${wb?"\tlet exits = bloxdSpRayFresh(o, d, offset);\n":""}\tfor (var step = 0; step < maxSteps; step++) {\n${wb?`\t\tif (exits && step > 0 && step % ${yM} == 0 && bloxdSpVolumeOpenLit(o + t * d, offset)) {\n\t\t\treturn vec4f(o + t * d, -1.0);\n\t\t}\n`:""}\t\tif (cell.y > windowTop) {\n\t\t\treturn vec4f(o + t * d, 1.0);\n\t\t}\n\t\tlet chunk = cell >> vec3u(${Ib}u);\n\t\tif (any(chunk != cached)) {\n\t\t\tif (!bloxdSpWindowHas(chunk)) {\n\t\t\t\treturn vec4f(o + t * d, 1.0);\n\t\t\t}\n\t\t\tcached = chunk;\n\t\t\tslot = bloxdSpWindowSlot(chunk);\n\t\t\tlet record = slot * 4u;\n\t\t\tnamed = all(bitcast<vec3i>(vec3u(bloxdSpShadowVoxels[record], bloxdSpShadowVoxels[record + 1u], bloxdSpShadowVoxels[record + 2u])) == chunk);\n\t\t\tstate = bloxdSpShadowVoxels[record + 3u];\n\t\t}\n\t\tlet chunkLo = chunk * 32;\n\t\tlet kind = state & 255u;\n\t\t// Rising above its highest cell that may block, it crosses nothing more in the chunk\n\t\tif (!named || kind == ${eM}u || kind == ${HM}u || (d.y > 0.0 && cell.y - chunkLo.y > i32(state >> 8u))) {\n\t\t\tlet exit = bloxdSpExitBox(o, d, inv, chunkLo, offset, 32);\n\t\t\tt = max(t, exit.t);\n\t\t\taxis = exit.axis;\n\t\t\tcell = exit.cell;\n\t\t\tcontinue;\n\t\t}\n\t\tif (kind == ${pM}u) {\n\t\t\treturn vec4f(o + t * d, 0.0);\n\t\t}\n\t\tlet local = cell - chunkLo;\n\t\tlet brick = u32((local.x >> 2u) + 8 * ((local.y >> 2u) + 8 * (local.z >> 2u)));\n\t\tlet brickBase = ${LM}u + slot * 1536u + brick * 3u;\n\t\tlet low = bloxdSpShadowVoxels[brickBase];\n\t\tlet high = bloxdSpShadowVoxels[brickBase + 1u];\n\t\tif (low == 0u && high == 0u) {\n\t\t\tlet exit = bloxdSpExitBox(o, d, inv, chunkLo + (local & vec3i(~3)), offset, 4);\n\t\t\tt = max(t, exit.t);\n\t\t\taxis = exit.axis;\n\t\t\tcell = exit.cell;\n\t\t\tcontinue;\n\t\t}\n\t\tlet bit = u32((local.x & 3) + 4 * ((local.y & 3) + 4 * (local.z & 3)));\n\t\tlet exit = bloxdSpExitBox(o, d, inv, cell, offset, 1);\n\t\tif (((select(high, low, bit < 32u) >> (bit & 31u)) & 1u) == 1u) {\n\t\t\tlet pool = bloxdSpShadowVoxels[brickBase + 2u];\n\t\t\tif (pool == 0u) {\n\t\t\t\treturn vec4f(o + t * d, 0.0);\n\t\t\t}\n\t\t\tlet entry = bloxdSpShadowSpecial[294912u + (pool - 1u) * 32u + (bit >> 1u)];\n\t\t\tlet caster = (entry >> ((bit & 1u) * 16u)) & 0xffffu;\n\t\t\tif (caster == 65535u || ((ownCell || axis >= 0) && bloxdSpCasterBlocks(caster, o, d, cell, offset, t, exit.t, axis))) {\n\t\t\t\treturn vec4f(o + t * d, 0.0);\n\t\t\t}\n${Ub}\t\t}\n\t\tt = max(t, exit.t);\n\t\taxis = exit.axis;\n\t\tcell = exit.cell;\n\t}\n\treturn vec4f(o + t * d, -1.0);\n}\n`
+    function Fb(tt) {
+      let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+        bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        dt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [qt, Kt, Wt] = jb, [Dt, Qt, Ct] = tb, Jt = Math.log2(Aj), Vt = dt ? "var<private> bloxdSpCrossed: bool;\n" : "", pt = dt ? "\t\t\tbloxdSpCrossed = true;\n" : "";
+      return `@group(${tt.group}) @binding(${tt.XV}) var<storage, read> bloxdSpShadowVoxels: array<u32>;\n@group(${tt.group}) @binding(${tt.special}) var<storage, read> bloxdSpShadowSpecial: array<u32>;\n${bt?"var<private> bloxdSpPlaneTolerance: f32;\n":""}${Vt}struct BloxdSpBoxExit {\n\tt: f32,\n\taxis: i32,\n\tcell: vec3i,\n}\n// inv: 1 / d, 0 where d is, taken once per ray rather than divided per exit\nfn bloxdSpExitBox(o: vec3f, d: vec3f, inv: vec3f, lo: vec3i, offset: vec3i, size: i32) -> BloxdSpBoxExit {\n\tlet low = vec3f(lo - offset);\n\tlet far = select(low, low + f32(size), d > vec3f(0.0));\n\tlet ta = select(vec3f(1e30), (far - o) * inv, d != vec3f(0.0));\n\tvar axis = 0;\n\tvar t = ta.x;\n\tif (ta.y < t) {\n\t\tt = ta.y;\n\t\taxis = 1;\n\t}\n\tif (ta.z < t) {\n\t\tt = ta.z;\n\t\taxis = 2;\n\t}\n\tlet inside = clamp(vec3i(floor(o + t * d)) + offset, lo, lo + vec3i(size - 1));\n\tlet beyond = select(lo - vec3i(1), lo + vec3i(size), d > vec3f(0.0));\n\t// select, not cell[axis] = beyond[axis]: dynamic indexing spills the vector to memory on some drivers (~9% of the frame on Mali)\n\tlet cell = select(inside, beyond, vec3<bool>(axis == 0, axis == 1, axis == 2));\n\treturn BloxdSpBoxExit(t, axis, cell);\n}\nfn bloxdSpMaskBit(word: u32, bit: u32) -> bool {\n\treturn ((bloxdSpShadowSpecial[word + (bit >> 5u)] >> (bit & 31u)) & 1u) == 1u;\n}\nfn bloxdSpCasterBlocks(caster: u32, o: vec3f, d: vec3f, cell: vec3i, offset: vec3i, t0: f32, t1: f32, axis: i32) -> bool {\n\tlet base = 0u + caster * 4u;\n\tlet kind = bloxdSpShadowSpecial[base];\n\tlet data = bloxdSpShadowSpecial[base + 1u];\n\t// Every loop here has a fixed bound, whatever the buffers hold: a GPU stuck in one loses the device\n\tlet count = min(bloxdSpShadowSpecial[base + 2u], 4u);\n\tlet size = bloxdSpShadowSpecial[base + 3u];\n\tlet q = o - vec3f(cell - offset);\n\tif (kind == ${Rb}u) {\n\t\tlet qs = q * 8.0;\n\t\tlet ds = d * 8.0;\n\t\tlet invs = select(vec3f(0.0), 1.0 / ds, ds != vec3f(0.0));\n\t\tvar sub = clamp(vec3i(floor(qs + t0 * ds)), vec3i(0), vec3i(7));\n\t\tfor (var step = 0; step < 24; step++) {\n\t\t\tif (bloxdSpMaskBit(data, u32(sub.x + 8 * (sub.y + 8 * sub.z)))) {\n\t\t\t\treturn true;\n\t\t\t}\n\t\t\tlet exit = bloxdSpExitBox(qs, ds, invs, sub, vec3i(0), 1);\n\t\t\t// Only the axis it left by can be out of the shape\n\t\t\tif (exit.t >= t1 || any(exit.cell < vec3i(0)) || any(exit.cell >= vec3i(8))) {\n\t\t\t\treturn false;\n\t\t\t}\n\t\t\tsub = exit.cell;\n\t\t}\n\t\treturn false;\n\t}\n\tlet fs = f32(size);\n\tif (kind == ${zb}u) {\n\t\tfor (var p = 0u; p < count; p++) {\n\t\t\tlet plane = data + p * 4u;\n\t\t\tlet tx = bitcast<f32>(bloxdSpShadowSpecial[plane]);\n\t\t\tlet tz = bitcast<f32>(bloxdSpShadowSpecial[plane + 1u]);\n\t\t\tlet along = bitcast<f32>(bloxdSpShadowSpecial[plane + 2u]);\n\t\t\tlet dn = d.x * tz - d.z * tx;\n\t\t\tif (abs(dn) < 1e-6) {\n\t\t\t\tcontinue;\n\t\t\t}\n\t\t\tlet t = (along - ((q.x - 0.5) * tz - (q.z - 0.5) * tx)) / dn;\n\t\t\t// Not a plane the trace starts on (SUN_SHADOW_PLANE_START), nor in its first cell one within depth's error of it\n\t\t\tif (t < select(t0, t0 + 0.0009765625, axis < 0) || t > t1${bt?" || (axis < 0 && abs(t * dn) < bloxdSpPlaneTolerance)":""}) {\n\t\t\t\tcontinue;\n\t\t\t}\n\t\t\tlet h = q + t * d;\n\t\t\tlet u = (h.x - 0.5) * tx + (h.z - 0.5) * tz + 0.5;\n\t\t\tlet v = 1.0 - h.y;\n\t\t\tif (u < 0.0 || u >= 1.0 || v < 0.0 || v >= 1.0) {\n\t\t\t\tcontinue;\n\t\t\t}\n\t\t\tif (bloxdSpMaskBit(bloxdSpShadowSpecial[plane + 3u], u32(floor(u * fs)) + size * u32(floor(v * fs)))) {\n\t\t\t\treturn true;\n\t\t\t}\n\t\t}\n\t\treturn false;\n\t}\n\tif (kind == ${lb}u && axis >= 0) {\n\t\t// In through the +axis face going down the axis, else the -axis face; faces go +x, -x, +y, -y, +z, -z\n\t\tlet plusFace = d[axis] < 0.0;\n\t\tlet face = u32(2 * axis) + select(1u, 0u, plusFace);\n\t\tlet h = clamp(q + t0 * d, vec3f(0.0), vec3f(1.0));\n\t\t// As terrain samples faces (terrainShader.ts packedUv)\n\t\tvar uv = vec2f(select(h.x, 1.0 - h.x, plusFace), 1.0 - h.y);\n\t\tif (axis == 0) {\n\t\t\tuv = vec2f(select(1.0 - h.z, h.z, plusFace), 1.0 - h.y);\n\t\t} else if (axis == 1) {\n\t\t\tuv = vec2f(select(1.0 - h.x, h.x, plusFace), 1.0 - h.z);\n\t\t}\n\t\tlet texel = min(vec2u(floor(uv * fs)), vec2u(size - 1u));\n\t\treturn bloxdSpMaskBit(data + face * ((size * size + 31u) / 32u), texel.x + size * texel.y);\n\t}\n\treturn false;\n}\nfn bloxdSpWindowSlot(chunk: vec3i) -> u32 {\n\tlet window = vec3i(${qt}, ${Kt}, ${Wt});\n\tlet r = chunk % window;\n\tlet s = select(r, r + window, r < vec3i(0));\n\treturn u32(s.x + ${qt} * (s.y + ${Kt} * s.z));\n}\nfn bloxdSpWindowHas(chunk: vec3i) -> bool {\n\treturn all(abs(chunk - bloxdSpSunShadow.eyeChunk) <= vec3i(${Dt}, ${Qt}, ${Ct}));\n}\nfn bloxdSpCellFull(cell: vec3i) -> bool {\n\tlet chunk = cell >> vec3u(${Jt}u);\n\tif (!bloxdSpWindowHas(chunk)) {\n\t\treturn false;\n\t}\n\tlet slot = bloxdSpWindowSlot(chunk);\n\tlet record = slot * 4u;\n\tlet named = all(bitcast<vec3i>(vec3u(bloxdSpShadowVoxels[record], bloxdSpShadowVoxels[record + 1u], bloxdSpShadowVoxels[record + 2u])) == chunk);\n\tlet state = bloxdSpShadowVoxels[record + 3u] & 255u;\n\tif (!named || state != ${Wb}u) {\n\t\treturn named && state == ${Kb}u;\n\t}\n\tlet local = cell - chunk * 32;\n\tlet brick = u32((local.x >> 2u) + 8 * ((local.y >> 2u) + 8 * (local.z >> 2u)));\n\tlet brickBase = ${Qb}u + slot * 1536u + brick * 3u;\n\tlet bit = u32((local.x & 3) + 4 * ((local.y & 3) + 4 * (local.z & 3)));\n\tif (((bloxdSpShadowVoxels[brickBase + (bit >> 5u)] >> (bit & 31u)) & 1u) == 0u) {\n\t\treturn false;\n\t}\n\tlet pool = bloxdSpShadowVoxels[brickBase + 2u];\n\tif (pool == 0u) {\n\t\treturn true;\n\t}\n\tlet entry = bloxdSpShadowSpecial[294912u + (pool - 1u) * 32u + (bit >> 1u)];\n\treturn ((entry >> ((bit & 1u) * 16u)) & 0xffffu) == 65535u;\n}\n// ownCell: whether the caster in the cell it starts in can block it (sunShadowTrace.ts traceSunShadow)\nfn bloxdSpShadowMarch(o: vec3f, d: vec3f, offset: vec3i, maxSteps: i32, ownCell: bool) -> vec4f {\n\tvar cell = vec3i(floor(o)) + offset;\n\tvar t = 0.0;\n\tvar axis = -1;\n\tlet inv = select(vec3f(0.0), 1.0 / d, d != vec3f(0.0));\n\t// The chunk the slot and record were read for: they change only with it\n\tvar cached = vec3i(-2147483647);\n\tvar slot = 0u;\n\tvar named = false;\n\tvar state = 0u;\n\t// Rising above the window's highest cell that may block, it crosses nothing more (0: never written)\n\tlet windowWord = bloxdSpShadowVoxels[${Jb}u];\n\tlet windowTop = select(2147483647, bitcast<i32>(windowWord) - 1073741824, d.y > 0.0 && windowWord != 0u);\n${jt?"\tlet exits = bloxdSpRayFresh(o, d, offset);\n":""}\tfor (var step = 0; step < maxSteps; step++) {\n${jt?`\t\tif (exits && step > 0 && step % ${kb} == 0 && bloxdSpVolumeOpenLit(o + t * d, offset)) {\n\t\t\treturn vec4f(o + t * d, -1.0);\n\t\t}\n`:""}\t\tif (cell.y > windowTop) {\n\t\t\treturn vec4f(o + t * d, 1.0);\n\t\t}\n\t\tlet chunk = cell >> vec3u(${Jt}u);\n\t\tif (any(chunk != cached)) {\n\t\t\tif (!bloxdSpWindowHas(chunk)) {\n\t\t\t\treturn vec4f(o + t * d, 1.0);\n\t\t\t}\n\t\t\tcached = chunk;\n\t\t\tslot = bloxdSpWindowSlot(chunk);\n\t\t\tlet record = slot * 4u;\n\t\t\tnamed = all(bitcast<vec3i>(vec3u(bloxdSpShadowVoxels[record], bloxdSpShadowVoxels[record + 1u], bloxdSpShadowVoxels[record + 2u])) == chunk);\n\t\t\tstate = bloxdSpShadowVoxels[record + 3u];\n\t\t}\n\t\tlet chunkLo = chunk * 32;\n\t\tlet kind = state & 255u;\n\t\t// Rising above its highest cell that may block, it crosses nothing more in the chunk\n\t\tif (!named || kind == ${db}u || kind == ${qb}u || (d.y > 0.0 && cell.y - chunkLo.y > i32(state >> 8u))) {\n\t\t\tlet exit = bloxdSpExitBox(o, d, inv, chunkLo, offset, 32);\n\t\t\tt = max(t, exit.t);\n\t\t\taxis = exit.axis;\n\t\t\tcell = exit.cell;\n\t\t\tcontinue;\n\t\t}\n\t\tif (kind == ${Kb}u) {\n\t\t\treturn vec4f(o + t * d, 0.0);\n\t\t}\n\t\tlet local = cell - chunkLo;\n\t\tlet brick = u32((local.x >> 2u) + 8 * ((local.y >> 2u) + 8 * (local.z >> 2u)));\n\t\tlet brickBase = ${Qb}u + slot * 1536u + brick * 3u;\n\t\tlet low = bloxdSpShadowVoxels[brickBase];\n\t\tlet high = bloxdSpShadowVoxels[brickBase + 1u];\n\t\tif (low == 0u && high == 0u) {\n\t\t\tlet exit = bloxdSpExitBox(o, d, inv, chunkLo + (local & vec3i(~3)), offset, 4);\n\t\t\tt = max(t, exit.t);\n\t\t\taxis = exit.axis;\n\t\t\tcell = exit.cell;\n\t\t\tcontinue;\n\t\t}\n\t\tlet bit = u32((local.x & 3) + 4 * ((local.y & 3) + 4 * (local.z & 3)));\n\t\tlet exit = bloxdSpExitBox(o, d, inv, cell, offset, 1);\n\t\tif (((select(high, low, bit < 32u) >> (bit & 31u)) & 1u) == 1u) {\n\t\t\tlet pool = bloxdSpShadowVoxels[brickBase + 2u];\n\t\t\tif (pool == 0u) {\n\t\t\t\treturn vec4f(o + t * d, 0.0);\n\t\t\t}\n\t\t\tlet entry = bloxdSpShadowSpecial[294912u + (pool - 1u) * 32u + (bit >> 1u)];\n\t\t\tlet caster = (entry >> ((bit & 1u) * 16u)) & 0xffffu;\n\t\t\tif (caster == 65535u || ((ownCell || axis >= 0) && bloxdSpCasterBlocks(caster, o, d, cell, offset, t, exit.t, axis))) {\n\t\t\t\treturn vec4f(o + t * d, 0.0);\n\t\t\t}\n${pt}\t\t}\n\t\tt = max(t, exit.t);\n\t\taxis = exit.axis;\n\t\tcell = exit.cell;\n\t}\n\treturn vec4f(o + t * d, -1.0);\n}\n`
     }
-    const PM = {
+    const yb = {
       group: 0,
       uniform: 0,
-      GU: 1,
+      XV: 1,
       special: 2,
       work: 3,
       volume: 4
     };
 
-    function nM() {
-      const bb = PM;
-      return `${uM(bb)}${dM(bb,!1,!1,!0)}struct BloxdSpVolumeBox {\n\tlo: vec3i,\n\tfirst: u32,\n\tsize: vec3u,\n}\nstruct BloxdSpVolumeWork {\n\tlight: vec3f,\n\tboxes: u32,\n\tbox: array<BloxdSpVolumeBox, ${iM.b}>,\n}\n@group(${bb.group}) @binding(${bb.work}) var<uniform> bloxdSpVolumeWork: BloxdSpVolumeWork;\n@group(${bb.group}) @binding(${bb.volume}) var bloxdSpVolumeOut: texture_storage_3d<rgba8unorm, write>;\n@compute @workgroup_size(${iM.j})\nfn main(@builtin(global_invocation_id) id: vec3u) {\n\tvar at = 0u;\n\tlet boxes = min(bloxdSpVolumeWork.boxes, ${iM.b}u);\n\tfor (var b = 1u; b < boxes; b++) {\n\t\tif (id.x >= bloxdSpVolumeWork.box[b].first) {\n\t\t\tat = b;\n\t\t}\n\t}\n\tlet box = bloxdSpVolumeWork.box[at];\n\tlet index = id.x - box.first;\n\tif (index >= box.size.x * box.size.y * box.size.z) {\n\t\treturn;\n\t}\n\tlet r = box.lo + vec3i(vec3u(index % box.size.x, (index / box.size.x) % box.size.y, index / (box.size.x * box.size.y)));\n\t// From the cell's centre, relative to the volume's corner: exact in f32\n\tlet lo = bloxdSpSunShadow.volumeLo;\n\tlet cell = lo + r;\n\tlet open = !bloxdSpCellFull(cell);\n\tvar lit = 0.0;\n\tbloxdSpCrossed = false;\n\tif (open) {\n\t\t// Past its own caster: a cell's light is what reaches it (sunShadowVolume.ts sunShadowVolumeCell)\n\t\tlet march = bloxdSpShadowMarch(vec3f(r) + vec3f(0.5), bloxdSpVolumeWork.light, lo, ${iM.e}, false);\n\t\tlit = select(march.w, 1.0, march.w < 0.0);\n\t}\n\ttextureStore(bloxdSpVolumeOut, bloxdSpVolumeTexel(cell), vec4f(lit, select(0.0, 1.0, open), select(0.0, 1.0, lit == 1.0 && !bloxdSpCrossed), 1.0));\n}\n`
+    function Lb() {
+      const tt = yb;
+      return `${Eb(tt)}${Fb(tt,!1,!1,!0)}struct BloxdSpVolumeBox {\n\tlo: vec3i,\n\tfirst: u32,\n\tsize: vec3u,\n}\nstruct BloxdSpVolumeWork {\n\tlight: vec3f,\n\tboxes: u32,\n\tbox: array<BloxdSpVolumeBox, ${Xb.d}>,\n}\n@group(${tt.group}) @binding(${tt.work}) var<uniform> bloxdSpVolumeWork: BloxdSpVolumeWork;\n@group(${tt.group}) @binding(${tt.volume}) var bloxdSpVolumeOut: texture_storage_3d<rgba8unorm, write>;\n@compute @workgroup_size(${Xb.m})\nfn main(@builtin(global_invocation_id) id: vec3u) {\n\tvar at = 0u;\n\tlet boxes = min(bloxdSpVolumeWork.boxes, ${Xb.d}u);\n\tfor (var b = 1u; b < boxes; b++) {\n\t\tif (id.x >= bloxdSpVolumeWork.box[b].first) {\n\t\t\tat = b;\n\t\t}\n\t}\n\tlet box = bloxdSpVolumeWork.box[at];\n\tlet index = id.x - box.first;\n\tif (index >= box.size.x * box.size.y * box.size.z) {\n\t\treturn;\n\t}\n\tlet r = box.lo + vec3i(vec3u(index % box.size.x, (index / box.size.x) % box.size.y, index / (box.size.x * box.size.y)));\n\t// From the cell's centre, relative to the volume's corner: exact in f32\n\tlet lo = bloxdSpSunShadow.volumeLo;\n\tlet cell = lo + r;\n\tlet open = !bloxdSpCellFull(cell);\n\tvar lit = 0.0;\n\tbloxdSpCrossed = false;\n\tif (open) {\n\t\t// Past its own caster: a cell's light is what reaches it (sunShadowVolume.ts sunShadowVolumeCell)\n\t\tlet march = bloxdSpShadowMarch(vec3f(r) + vec3f(0.5), bloxdSpVolumeWork.light, lo, ${Xb.f}, false);\n\t\tlit = select(march.w, 1.0, march.w < 0.0);\n\t}\n\ttextureStore(bloxdSpVolumeOut, bloxdSpVolumeTexel(cell), vec4f(lit, select(0.0, 1.0, open), select(0.0, 1.0, lit == 1.0 && !bloxdSpCrossed), 1.0));\n}\n`
     }
-    const yM = 2;
-    const oM = "fn bloxdSpNormalCode(n: vec3f) -> f32 {\n\tlet a = abs(n);\n\tif (a.x >= a.y && a.x >= a.z) {\n\t\treturn select(1.0, 0.0, n.x > 0.0);\n\t}\n\tif (a.y >= a.z) {\n\t\treturn select(3.0, 2.0, n.y > 0.0);\n\t}\n\treturn select(5.0, 4.0, n.z > 0.0);\n}\n";
+    const kb = 2;
+    const fb = "fn bloxdSpNormalCode(n: vec3f) -> f32 {\n\tlet a = abs(n);\n\tif (a.x >= a.y && a.x >= a.z) {\n\t\treturn select(1.0, 0.0, n.x > 0.0);\n\t}\n\tif (a.y >= a.z) {\n\t\treturn select(3.0, 2.0, n.y > 0.0);\n\t}\n\treturn select(5.0, 4.0, n.z > 0.0);\n}\n";
 
-    function TM(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "trace";
-      const eb = `var<private> bloxdSpShadowPosition: vec3f;\nfn bloxdSpShadowLight() -> vec4f {\n\t// Towards the sun or moon, as the CPU works it out (sunShadowLight)\n\tlet bloxdSpLight = -${wb.shadowDirection};\n\treturn vec4f(bloxdSpLight, smoothstep(0.0, 0.1, bloxdSpLight.y));\n}\n`,
-        Hb = "trace" === Mb || "lit" === Mb,
-        pb = "maskEdge" === Mb ? "bloxdSpMaskEdge()" : "textureLoad(bloxdSpShadowMask, bloxdSpShadowPixel, 0).r",
-        Vb = Hb ? `\tlet bloxdSpOrigin = bloxdSpShadowPosition + bloxdSpShadowNormal * 0.25;\n\tlet bloxdSpMarch = bloxdSpShadowMarch(bloxdSpOrigin, bloxdSpLight.xyz, ${wb.renderOffset}, 64, true);\n\tvar bloxdSpLit = bloxdSpMarch.w;\n\tif (bloxdSpLit < 0.0) {\n\t\t// Out of steps, or open and lit from here: on from the volume, from where it got to\n\t\tbloxdSpLit = bloxdSpVolumeAt(bloxdSpMarch.xyz, ${wb.renderOffset});\n\t}\n\tif (bloxdSpLit > 0.0 && !bloxdSpShadowFirstPerson) {\n\t\t// Lifeforms and items, but not on the first-person held item, which the body you're in would shade as you turn\n\t\tbloxdSpLit *= bloxdSpEntityLight(bloxdSpShadowPosition, bloxdSpLight.xyz, bloxdSpFacingDot);\n\t}\n\treturn ${"lit"===Mb?"bloxdSpLit":"bloxdSpLight.w * bloxdSpFacing * bloxdSpLit"};\n` : `\treturn bloxdSpLight.w * bloxdSpFacing * ${pb};\n`;
-      return `${eb}${bb.sunShadow?`var<private> bloxdSpShadowNormal: vec3f;\nvar<private> bloxdSpShadowEmissive: bool;\nvar<private> bloxdSpShadowFirstPerson: bool;\n${Hb?function(){const[bb,wb,Mb]=iM.p;return`fn bloxdSpRayFresh(o: vec3f, d: vec3f, offset: vec3i) -> bool {\n\tif (bloxdSpSunShadow.staleCount > 4u) {\n\t\treturn false;\n\t}\n\tlet inv = select(vec3f(1e30), 1.0 / d, d != vec3f(0.0));\n\tlet count = bloxdSpSunShadow.staleCount;\n\tfor (var b = 0u; b < count; b++) {\n\t\tlet lo = vec3f(bloxdSpSunShadow.stale[b].xyz - offset) - 1.0;\n\t\tlet a = (lo - o) * inv;\n\t\tlet z = (lo + 34.0 - o) * inv;\n\t\tlet near = max(max(min(a.x, z.x), min(a.y, z.y)), min(a.z, z.z));\n\t\tlet far = min(min(max(a.x, z.x), max(a.y, z.y)), max(a.z, z.z));\n\t\tif (far >= max(near, 0.0)) {\n\t\t\treturn false;\n\t\t}\n\t}\n\treturn true;\n}\nfn bloxdSpVolumeOpenLit(p: vec3f, offset: vec3i) -> bool {\n\tlet lo = bloxdSpSunShadow.volumeLo;\n\tlet size = vec3f(${bb}.0, ${wb}.0, ${Mb}.0);\n\tlet r = p - vec3f(lo - offset);\n\tif (any(r < vec3f(0.5)) || any(r > size - vec3f(0.5))) {\n\t\treturn false;\n\t}\n\tlet sample = textureSampleLevel(bloxdSpShadowVolume, bloxdSpShadowVolumeSampler, (r + vec3f(bloxdSpVolumeTexel(lo))) / size, 0.0);\n\treturn sample.b >= 0.999;\n}\n`}():""}fn bloxdShadow() -> f32 {\n\tlet bloxdSpLight = bloxdSpShadowLight();\n\t// A face lit by its own light\n\tif (bloxdSpShadowEmissive) {\n\t\treturn 1.0;\n\t}\n\tlet bloxdSpFacingDot = dot(bloxdSpShadowNormal, bloxdSpLight.xyz);\n\tlet bloxdSpFacing = smoothstep(0.0, 0.5, bloxdSpFacingDot);\n\tif (bloxdSpLight.w <= 0.0 || bloxdSpFacing <= 0.0) {\n\t\treturn 0.0;\n\t}\n${Vb}}\n`:""}${bb.airShadow?`fn bloxdAirShadow(bloxdSpT: f32) -> f32 {\n\tlet bloxdSpLight = bloxdSpShadowLight();\n\tlet bloxdSpAt = mix(${wb.eyePosition}, bloxdSpShadowPosition, clamp(bloxdSpT, 0.0, 1.0));\n\treturn bloxdSpLight.w * bloxdSpVolumeAt(bloxdSpAt, ${wb.renderOffset});\n}\n`:""}`
+    function wb(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "trace";
+      const dt = `var<private> bloxdSpShadowPosition: vec3f;\nfn bloxdSpShadowLight() -> vec4f {\n\t// Towards the sun or moon, as the CPU works it out (sunShadowLight)\n\tlet bloxdSpLight = -${jt.shadowDirection};\n\treturn vec4f(bloxdSpLight, smoothstep(0.0, 0.1, bloxdSpLight.y));\n}\n`,
+        qt = "trace" === bt || "lit" === bt,
+        Kt = "maskEdge" === bt ? "bloxdSpMaskEdge()" : "textureLoad(bloxdSpShadowMask, bloxdSpShadowPixel, 0).r",
+        Wt = qt ? `\tlet bloxdSpOrigin = bloxdSpShadowPosition + bloxdSpShadowNormal * 0.25;\n\tlet bloxdSpMarch = bloxdSpShadowMarch(bloxdSpOrigin, bloxdSpLight.xyz, ${jt.renderOffset}, 64, true);\n\tvar bloxdSpLit = bloxdSpMarch.w;\n\tif (bloxdSpLit < 0.0) {\n\t\t// Out of steps, or open and lit from here: on from the volume, from where it got to\n\t\tbloxdSpLit = bloxdSpVolumeAt(bloxdSpMarch.xyz, ${jt.renderOffset});\n\t}\n\tif (bloxdSpLit > 0.0 && !bloxdSpShadowFirstPerson) {\n\t\t// Lifeforms and items, but not on the first-person held item, which the body you're in would shade as you turn\n\t\tbloxdSpLit *= bloxdSpEntityLight(bloxdSpShadowPosition, bloxdSpLight.xyz, bloxdSpFacingDot);\n\t}\n\treturn ${"lit"===bt?"bloxdSpLit":"bloxdSpLight.w * bloxdSpFacing * bloxdSpLit"};\n` : `\treturn bloxdSpLight.w * bloxdSpFacing * ${Kt};\n`;
+      return `${dt}${tt.sunShadow?`var<private> bloxdSpShadowNormal: vec3f;\nvar<private> bloxdSpShadowEmissive: bool;\nvar<private> bloxdSpShadowFirstPerson: bool;\n${qt?function(){const[tt,jt,bt]=Xb.r;return`fn bloxdSpRayFresh(o: vec3f, d: vec3f, offset: vec3i) -> bool {\n\tif (bloxdSpSunShadow.staleCount > 4u) {\n\t\treturn false;\n\t}\n\tlet inv = select(vec3f(1e30), 1.0 / d, d != vec3f(0.0));\n\tlet count = bloxdSpSunShadow.staleCount;\n\tfor (var b = 0u; b < count; b++) {\n\t\tlet lo = vec3f(bloxdSpSunShadow.stale[b].xyz - offset) - 1.0;\n\t\tlet a = (lo - o) * inv;\n\t\tlet z = (lo + 34.0 - o) * inv;\n\t\tlet near = max(max(min(a.x, z.x), min(a.y, z.y)), min(a.z, z.z));\n\t\tlet far = min(min(max(a.x, z.x), max(a.y, z.y)), max(a.z, z.z));\n\t\tif (far >= max(near, 0.0)) {\n\t\t\treturn false;\n\t\t}\n\t}\n\treturn true;\n}\nfn bloxdSpVolumeOpenLit(p: vec3f, offset: vec3i) -> bool {\n\tlet lo = bloxdSpSunShadow.volumeLo;\n\tlet size = vec3f(${tt}.0, ${jt}.0, ${bt}.0);\n\tlet r = p - vec3f(lo - offset);\n\tif (any(r < vec3f(0.5)) || any(r > size - vec3f(0.5))) {\n\t\treturn false;\n\t}\n\tlet sample = textureSampleLevel(bloxdSpShadowVolume, bloxdSpShadowVolumeSampler, (r + vec3f(bloxdSpVolumeTexel(lo))) / size, 0.0);\n\treturn sample.b >= 0.999;\n}\n`}():""}fn bloxdShadow() -> f32 {\n\tlet bloxdSpLight = bloxdSpShadowLight();\n\t// A face lit by its own light\n\tif (bloxdSpShadowEmissive) {\n\t\treturn 1.0;\n\t}\n\tlet bloxdSpFacingDot = dot(bloxdSpShadowNormal, bloxdSpLight.xyz);\n\tlet bloxdSpFacing = smoothstep(0.0, 0.5, bloxdSpFacingDot);\n\tif (bloxdSpLight.w <= 0.0 || bloxdSpFacing <= 0.0) {\n\t\treturn 0.0;\n\t}\n${Wt}}\n`:""}${tt.airShadow?`fn bloxdAirShadow(bloxdSpT: f32) -> f32 {\n\tlet bloxdSpLight = bloxdSpShadowLight();\n\tlet bloxdSpAt = mix(${jt.eyePosition}, bloxdSpShadowPosition, clamp(bloxdSpT, 0.0, 1.0));\n\treturn bloxdSpLight.w * bloxdSpVolumeAt(bloxdSpAt, ${jt.renderOffset});\n}\n`:""}`
     }
-    const kM = "bloxdSpOwnTexture";
+    const Ab = "bloxdSpOwnTexture";
 
-    function be(bb) {
-      return `u32(clamp(round(bloxdSpMipLevel), 0.0, f32(textureNumLevels(${bb.texture}) - 1u)))`
+    function td(tt) {
+      return `u32(clamp(round(bloxdSpMipLevel), 0.0, f32(textureNumLevels(${tt.texture}) - 1u)))`
     }
-    const we = `fn bloxdSpFlags(bloxdSpWord: u32) -> BloxdFlags {\n\tvar bloxdSpOut: BloxdFlags;\n${Zw.i.map((bb=>{let[wb,Mb]=bb;return`\tbloxdSpOut.${wb} = (bloxdSpWord & ${Mb}u) != 0u;\n`})).join("")}\treturn bloxdSpOut;\n}\n`;
+    const jd = `fn bloxdSpFlags(bloxdSpWord: u32) -> BloxdFlags {\n\tvar bloxdSpOut: BloxdFlags;\n${cj.d.map((tt=>{let[jt,bt]=tt;return`\tbloxdSpOut.${jt} = (bloxdSpWord & ${bt}u) != 0u;\n`})).join("")}\treturn bloxdSpOut;\n}\n`;
 
-    function Me(bb) {
-      return `bloxdSpFlags(${bb})`
+    function bd(tt) {
+      return `bloxdSpFlags(${tt})`
     }
-    const ee = `${ow.l}.eyePosition`;
+    const dd = `${fj.m}.eyePosition`;
 
-    function He(bb, wb, Mb, eb, Hb) {
-      const pb = bb.indexOf(wb);
-      if (pb < 0 || bb.indexOf(wb, pb + 1) >= 0) throw new Error(`Lite's ${Hb} program changed at the shader pack ${eb} hook: ${pb<0?"no":"more than one"} anchor (lite/${Hb}ShaderPack.ts)`);
-      return bb.slice(0, pb) + Mb + bb.slice(pb + wb.length)
-    }
-
-    function pe(bb) {
-      return bb.sunShadow || bb.airShadow
+    function qd(tt, jt, bt, dt, qt) {
+      const Kt = tt.indexOf(jt);
+      if (Kt < 0 || tt.indexOf(jt, Kt + 1) >= 0) throw new Error(`Lite's ${qt} program changed at the shader pack ${dt} hook: ${Kt<0?"no":"more than one"} anchor (lite/${qt}ShaderPack.ts)`);
+      return tt.slice(0, Kt) + bt + tt.slice(Kt + jt.length)
     }
 
-    function Ve(bb, wb) {
-      return wb && pe(bb)
+    function Kd(tt) {
+      return tt.sunShadow || tt.airShadow
     }
-    const ge = {
-      group: ow.g,
-      ...ow.u
+
+    function Wd(tt, jt) {
+      return jt && Kd(tt)
+    }
+    const Dd = {
+      group: fj.f,
+      ...fj.p
     };
 
-    function le(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "trace";
-      if (!pe(bb)) return "";
-      if (wb) {
-        const wb = ge,
-          Hb = "trace" === Mb || "lit" === Mb;
-        let pb = "";
-        bb.sunShadow && (pb = Hb ? `${dM(wb,!0,"lit"===Mb)}${eb=wb,`@group(${eb.group}) @binding(${eb.entities}) var<storage, read> bloxdSpShadowEntities: array<u32>;\n@group(${eb.group}) @binding(${eb.entityGrids}) var<storage, read> bloxdSpShadowEntityGrids: array<u32>;\nfn bloxdSpEntityRow(i: u32) -> vec4f {\n\treturn bitcast<vec4f>(vec4u(bloxdSpShadowEntities[i], bloxdSpShadowEntities[i + 1u], bloxdSpShadowEntities[i + 2u], bloxdSpShadowEntities[i + 3u]));\n}\nfn bloxdSpEntityLight(p: vec3f, light: vec3f, facing: f32) -> f32 {\n\tlet p4 = vec4f(p, 1.0);\n\tlet across = vec2f(dot(bloxdSpSunShadow.entityX, p4), dot(bloxdSpSunShadow.entityY, p4));\n\tif (any(abs(across) >= vec2f(1.0))) {\n\t\treturn 1.0;\n\t}\n\tlet bin = vec2u(clamp(vec2i(floor((across * 0.5 + 0.5) * 128.0)), vec2i(0), vec2i(127)));\n\tlet b = bin.y * 128u + bin.x;\n\tlet start = bloxdSpShadowEntities[b];\n\tlet count = min(bloxdSpShadowEntities[b + 1u] - start, 64u);\n\tlet along = dot(p, light);\n\tfor (var k = 0u; k < count; k++) {\n\t\tlet base = 81921u + bloxdSpShadowEntities[16385u + start + k] * 16u;\n\t\t// Ending before the fragment along the light, as do those after it: their rays can't meet them\n\t\tif (bitcast<f32>(bloxdSpShadowEntities[base + 13u]) < along) {\n\t\t\tbreak;\n\t\t}\n\t\tlet r0 = bloxdSpEntityRow(base);\n\t\tlet r1 = bloxdSpEntityRow(base + 4u);\n\t\tlet r2 = bloxdSpEntityRow(base + 8u);\n\t\tlet packed = bloxdSpShadowEntities[base + 14u];\n\t\tlet dims = vec3u(packed & 0xffu, (packed >> 8u) & 0xffu, packed >> 16u);\n\t\t// In cells from the grid's low corner, and per unit along the light\n\t\tlet q = vec3f(dot(r0, p4), dot(r1, p4), dot(r2, p4));\n\t\t// Its rows' least squared length: the square of 1 over its largest scale, in cells\n\t\tlet shortest = min(min(dot(r0.xyz, r0.xyz), dot(r1.xyz, r1.xyz)), dot(r2.xyz, r2.xyz));\n\t\tvar dq = vec3f(dot(r0.xyz, light), dot(r1.xyz, light), dot(r2.xyz, light));\n\t\tdq = select(dq, vec3f(1e-9), abs(dq) < vec3f(1e-9));\n\t\tlet inv = 1.0 / dq;\n\t\tlet size = vec3f(dims);\n\t\tlet ta = -q * inv;\n\t\tlet tb = (size - q) * inv;\n\t\tlet tlo = min(ta, tb);\n\t\tlet thi = max(ta, tb);\n\t\t// Off the face's plane, past the cells around its own surface: its largest cells, over how fast the light leaves the\n\t\t// plane (finite as the face turns away)\n\t\tlet t0 = max(max(tlo.x, tlo.y), max(tlo.z, 2.0 * inverseSqrt(shortest) / max(facing, 1e-3)));\n\t\tlet t1 = min(min(thi.x, thi.y), thi.z);\n\t\tif (t0 >= t1) {\n\t\t\tcontinue;\n\t\t}\n\t\tlet up = dq > vec3f(0.0);\n\t\tvar at = vec3i(clamp(floor(q + dq * t0), vec3f(0.0), size - 1.0));\n\t\tlet step = select(vec3i(-1), vec3i(1), up);\n\t\tlet delta = abs(inv);\n\t\tvar next = (vec3f(at) + select(vec3f(0.0), vec3f(1.0), up) - q) * inv;\n\t\tlet data = bloxdSpShadowEntities[base + 12u];\n\t\tfor (var s = 0; s < 198; s++) {\n\t\t\tlet index = u32(at.x) + dims.x * (u32(at.y) + dims.y * u32(at.z));\n\t\t\tif ((bloxdSpShadowEntityGrids[data + (index >> 5u)] & (1u << (index & 31u))) != 0u) {\n\t\t\t\treturn 0.0;\n\t\t\t}\n\t\t\tif (next.x <= next.y && next.x <= next.z) {\n\t\t\t\tat.x += step.x;\n\t\t\t\tnext.x += delta.x;\n\t\t\t} else if (next.y <= next.z) {\n\t\t\t\tat.y += step.y;\n\t\t\t\tnext.y += delta.y;\n\t\t\t} else {\n\t\t\t\tat.z += step.z;\n\t\t\t\tnext.z += delta.z;\n\t\t\t}\n\t\t\tif (any(at < vec3i(0)) || any(at >= vec3i(dims))) {\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\treturn 1.0;\n}\n`}` : function(bb, wb, Mb) {
-          const eb = `@group(${bb}) @binding(${wb}) var bloxdSpShadowMask: texture_2d<f32>;\nvar<private> bloxdSpShadowPixel: vec2i;\n`;
-          return Mb ? `${eb}var<private> bloxdSpShadowZ: f32;\nvar<private> bloxdSpShadowDz: vec2f;\n${oM}fn bloxdSpMaskEdge() -> f32 {\n\tlet code = bloxdSpNormalCode(bloxdSpShadowNormal);\n\tlet tolerance = abs(bloxdSpShadowDz.x) + abs(bloxdSpShadowDz.y) + 1e-7;\n\tlet m = textureLoad(bloxdSpShadowMask, bloxdSpShadowPixel, 0);\n\tlet mCode = floor(m.r * 0.5);\n\tlet mError = select(1e30, abs(m.g - bloxdSpShadowZ), mCode == code);\n\tif (mError <= tolerance) {\n\t\treturn m.r - mCode * 2.0;\n\t}\n\tlet last = vec2i(textureDimensions(bloxdSpShadowMask)) - 1;\n\tvar lit = m.r - mCode * 2.0;\n\tvar error = mError;\n${["-1, 0","1, 0","0, -1","0, 1"].map((bb=>`\t{\n\t\tlet o = vec2i(${bb});\n\t\tlet q = textureLoad(bloxdSpShadowMask, clamp(bloxdSpShadowPixel + o, vec2i(0), last), 0);\n\t\tlet qCode = floor(q.r * 0.5);\n\t\tlet e = abs(q.g - (bloxdSpShadowZ + dot(vec2f(o), bloxdSpShadowDz)));\n\t\tif (qCode == code && e < error) {\n\t\t\terror = e;\n\t\t\tlit = q.r - qCode * 2.0;\n\t\t}\n\t}\n`)).join("")}\treturn lit;\n}\n` : eb
-        }(wb.group, ow.v, "maskEdge" === Mb));
-        const Vb = {
-          shadowDirection: `${ow.l}.shadowDirection`,
-          renderOffset: `${ow.l}.renderOffset`,
-          eyePosition: `${ow.l}.eyePosition`
+    function Qd(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "trace";
+      if (!Kd(tt)) return "";
+      if (jt) {
+        const jt = Dd,
+          qt = "trace" === bt || "lit" === bt;
+        let Kt = "";
+        tt.sunShadow && (Kt = qt ? `${Fb(jt,!0,"lit"===bt)}${dt=jt,`@group(${dt.group}) @binding(${dt.entities}) var<storage, read> bloxdSpShadowEntities: array<u32>;\n@group(${dt.group}) @binding(${dt.entityGrids}) var<storage, read> bloxdSpShadowEntityGrids: array<u32>;\nfn bloxdSpEntityRow(i: u32) -> vec4f {\n\treturn bitcast<vec4f>(vec4u(bloxdSpShadowEntities[i], bloxdSpShadowEntities[i + 1u], bloxdSpShadowEntities[i + 2u], bloxdSpShadowEntities[i + 3u]));\n}\nfn bloxdSpEntityLight(p: vec3f, light: vec3f, facing: f32) -> f32 {\n\tlet p4 = vec4f(p, 1.0);\n\tlet across = vec2f(dot(bloxdSpSunShadow.entityX, p4), dot(bloxdSpSunShadow.entityY, p4));\n\tif (any(abs(across) >= vec2f(1.0))) {\n\t\treturn 1.0;\n\t}\n\tlet bin = vec2u(clamp(vec2i(floor((across * 0.5 + 0.5) * 128.0)), vec2i(0), vec2i(127)));\n\tlet b = bin.y * 128u + bin.x;\n\tlet start = bloxdSpShadowEntities[b];\n\tlet count = min(bloxdSpShadowEntities[b + 1u] - start, 64u);\n\tlet along = dot(p, light);\n\tfor (var k = 0u; k < count; k++) {\n\t\tlet base = 81921u + bloxdSpShadowEntities[16385u + start + k] * 16u;\n\t\t// Ending before the fragment along the light, as do those after it: their rays can't meet them\n\t\tif (bitcast<f32>(bloxdSpShadowEntities[base + 13u]) < along) {\n\t\t\tbreak;\n\t\t}\n\t\tlet r0 = bloxdSpEntityRow(base);\n\t\tlet r1 = bloxdSpEntityRow(base + 4u);\n\t\tlet r2 = bloxdSpEntityRow(base + 8u);\n\t\tlet packed = bloxdSpShadowEntities[base + 14u];\n\t\tlet dims = vec3u(packed & 0xffu, (packed >> 8u) & 0xffu, packed >> 16u);\n\t\t// In cells from the grid's low corner, and per unit along the light\n\t\tlet q = vec3f(dot(r0, p4), dot(r1, p4), dot(r2, p4));\n\t\t// Its rows' least squared length: the square of 1 over its largest scale, in cells\n\t\tlet shortest = min(min(dot(r0.xyz, r0.xyz), dot(r1.xyz, r1.xyz)), dot(r2.xyz, r2.xyz));\n\t\tvar dq = vec3f(dot(r0.xyz, light), dot(r1.xyz, light), dot(r2.xyz, light));\n\t\tdq = select(dq, vec3f(1e-9), abs(dq) < vec3f(1e-9));\n\t\tlet inv = 1.0 / dq;\n\t\tlet size = vec3f(dims);\n\t\tlet ta = -q * inv;\n\t\tlet tb = (size - q) * inv;\n\t\tlet tlo = min(ta, tb);\n\t\tlet thi = max(ta, tb);\n\t\t// Off the face's plane, past the cells around its own surface: its largest cells, over how fast the light leaves the\n\t\t// plane (finite as the face turns away)\n\t\tlet t0 = max(max(tlo.x, tlo.y), max(tlo.z, 2.0 * inverseSqrt(shortest) / max(facing, 1e-3)));\n\t\tlet t1 = min(min(thi.x, thi.y), thi.z);\n\t\tif (t0 >= t1) {\n\t\t\tcontinue;\n\t\t}\n\t\tlet up = dq > vec3f(0.0);\n\t\tvar at = vec3i(clamp(floor(q + dq * t0), vec3f(0.0), size - 1.0));\n\t\tlet step = select(vec3i(-1), vec3i(1), up);\n\t\tlet delta = abs(inv);\n\t\tvar next = (vec3f(at) + select(vec3f(0.0), vec3f(1.0), up) - q) * inv;\n\t\tlet data = bloxdSpShadowEntities[base + 12u];\n\t\tfor (var s = 0; s < 198; s++) {\n\t\t\tlet index = u32(at.x) + dims.x * (u32(at.y) + dims.y * u32(at.z));\n\t\t\tif ((bloxdSpShadowEntityGrids[data + (index >> 5u)] & (1u << (index & 31u))) != 0u) {\n\t\t\t\treturn 0.0;\n\t\t\t}\n\t\t\tif (next.x <= next.y && next.x <= next.z) {\n\t\t\t\tat.x += step.x;\n\t\t\t\tnext.x += delta.x;\n\t\t\t} else if (next.y <= next.z) {\n\t\t\t\tat.y += step.y;\n\t\t\t\tnext.y += delta.y;\n\t\t\t} else {\n\t\t\t\tat.z += step.z;\n\t\t\t\tnext.z += delta.z;\n\t\t\t}\n\t\t\tif (any(at < vec3i(0)) || any(at >= vec3i(dims))) {\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\treturn 1.0;\n}\n`}` : function(tt, jt, bt) {
+          const dt = `@group(${tt}) @binding(${jt}) var bloxdSpShadowMask: texture_2d<f32>;\nvar<private> bloxdSpShadowPixel: vec2i;\n`;
+          return bt ? `${dt}var<private> bloxdSpShadowZ: f32;\nvar<private> bloxdSpShadowDz: vec2f;\n${fb}fn bloxdSpMaskEdge() -> f32 {\n\tlet code = bloxdSpNormalCode(bloxdSpShadowNormal);\n\tlet tolerance = abs(bloxdSpShadowDz.x) + abs(bloxdSpShadowDz.y) + 1e-7;\n\tlet m = textureLoad(bloxdSpShadowMask, bloxdSpShadowPixel, 0);\n\tlet mCode = floor(m.r * 0.5);\n\tlet mError = select(1e30, abs(m.g - bloxdSpShadowZ), mCode == code);\n\tif (mError <= tolerance) {\n\t\treturn m.r - mCode * 2.0;\n\t}\n\tlet last = vec2i(textureDimensions(bloxdSpShadowMask)) - 1;\n\tvar lit = m.r - mCode * 2.0;\n\tvar error = mError;\n${["-1, 0","1, 0","0, -1","0, 1"].map((tt=>`\t{\n\t\tlet o = vec2i(${tt});\n\t\tlet q = textureLoad(bloxdSpShadowMask, clamp(bloxdSpShadowPixel + o, vec2i(0), last), 0);\n\t\tlet qCode = floor(q.r * 0.5);\n\t\tlet e = abs(q.g - (bloxdSpShadowZ + dot(vec2f(o), bloxdSpShadowDz)));\n\t\tif (qCode == code && e < error) {\n\t\t\terror = e;\n\t\t\tlit = q.r - qCode * 2.0;\n\t\t}\n\t}\n`)).join("")}\treturn lit;\n}\n` : dt
+        }(jt.group, fj.r, "maskEdge" === bt));
+        const Wt = {
+          shadowDirection: `${fj.m}.shadowDirection`,
+          renderOffset: `${fj.m}.renderOffset`,
+          eyePosition: `${fj.m}.eyePosition`
         };
-        return `${uM(wb)}${pb}${function(bb){const[wb,Mb,eb]=iM.p;return`@group(${bb.group}) @binding(${bb.volume}) var bloxdSpShadowVolume: texture_3d<f32>;\n@group(${bb.group}) @binding(${bb.sampler}) var bloxdSpShadowVolumeSampler: sampler;\nfn bloxdSpVolumeAt(p: vec3f, offset: vec3i) -> f32 {\n\tlet lo = bloxdSpSunShadow.volumeLo;\n\tlet size = vec3f(${wb}.0, ${Mb}.0, ${eb}.0);\n\t// From the volume's low corner, in whole blocks either side, so f32 keeps it exact\n\tlet r = p - vec3f(lo - offset);\n\tif (any(r < vec3f(0.0)) || any(r > size)) {\n\t\treturn 1.0;\n\t}\n\t// Clear of the edges, where filtering would wrap onto the far side\n\tlet uvw = (clamp(r, vec3f(0.5), size - vec3f(0.5)) + vec3f(bloxdSpVolumeTexel(lo))) / size;\n\tlet sample = textureSampleLevel(bloxdSpShadowVolume, bloxdSpShadowVolumeSampler, uvw, 0.0);\n\tif (sample.g < 0.03125) {\n\t\treturn 1.0;\n\t}\n\treturn min(sample.r / sample.g, 1.0);\n}\n`}(wb)}${TM(bb,Vb,Mb)}`
+        return `${Eb(jt)}${Kt}${function(tt){const[jt,bt,dt]=Xb.r;return`@group(${tt.group}) @binding(${tt.volume}) var bloxdSpShadowVolume: texture_3d<f32>;\n@group(${tt.group}) @binding(${tt.sampler}) var bloxdSpShadowVolumeSampler: sampler;\nfn bloxdSpVolumeAt(p: vec3f, offset: vec3i) -> f32 {\n\tlet lo = bloxdSpSunShadow.volumeLo;\n\tlet size = vec3f(${jt}.0, ${bt}.0, ${dt}.0);\n\t// From the volume's low corner, in whole blocks either side, so f32 keeps it exact\n\tlet r = p - vec3f(lo - offset);\n\tif (any(r < vec3f(0.0)) || any(r > size)) {\n\t\treturn 1.0;\n\t}\n\t// Clear of the edges, where filtering would wrap onto the far side\n\tlet uvw = (clamp(r, vec3f(0.5), size - vec3f(0.5)) + vec3f(bloxdSpVolumeTexel(lo))) / size;\n\tlet sample = textureSampleLevel(bloxdSpShadowVolume, bloxdSpShadowVolumeSampler, uvw, 0.0);\n\tif (sample.g < 0.03125) {\n\t\treturn 1.0;\n\t}\n\treturn min(sample.r / sample.g, 1.0);\n}\n`}(jt)}${wb(tt,Wt,bt)}`
       }
-      var eb;
-      return `${bb.sunShadow?"fn bloxdShadow() -> f32 {\n\treturn 1.0;\n}\n":""}${bb.airShadow?"fn bloxdAirShadow(bloxdSpT: f32) -> f32 {\n\treturn 1.0;\n}\n":""}`
+      var dt;
+      return `${tt.sunShadow?"fn bloxdShadow() -> f32 {\n\treturn 1.0;\n}\n":""}${tt.airShadow?"fn bloxdAirShadow(bloxdSpT: f32) -> f32 {\n\treturn 1.0;\n}\n":""}`
     }
 
-    function Le(bb, wb, Mb, eb) {
-      let Hb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "trace";
-      if (!wb) return "";
-      const pb = (Vb = "fragmentInputs.vPositionW", gb = bb.sunShadow ? {
-        normal: Mb,
-        flags: eb
-      } : null, `\n\tbloxdSpShadowPosition = ${Vb};\n${gb?`\tbloxdSpShadowNormal = normalize(${gb.normal});\n\tbloxdSpShadowEmissive = (${gb.flags} & ${Zw.e.emissive}u) != 0u;\n\tbloxdSpShadowFirstPerson = (${gb.flags} & ${Zw.l}u) != 0u;\n`:""}`);
-      var Vb, gb;
-      return bb.sunShadow && ("mask" === Hb || "maskEdge" === Hb) ? `${pb}${lb="fragmentInputs.position",Lb="maskEdge"===Hb,`\n\tbloxdSpShadowPixel = vec2i(${lb}.xy);\n${Lb?`\tbloxdSpShadowZ = ${lb}.z;\n\tbloxdSpShadowDz = vec2f(dpdx(${lb}.z), dpdy(${lb}.z));\n`:""}`}` : pb;
-      var lb, Lb
+    function Cd(tt, jt, bt, dt) {
+      let qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "trace";
+      if (!jt) return "";
+      const Kt = (Wt = "fragmentInputs.vPositionW", Dt = tt.sunShadow ? {
+        normal: bt,
+        flags: dt
+      } : null, `\n\tbloxdSpShadowPosition = ${Wt};\n${Dt?`\tbloxdSpShadowNormal = normalize(${Dt.normal});\n\tbloxdSpShadowEmissive = (${Dt.flags} & ${cj.b.emissive}u) != 0u;\n\tbloxdSpShadowFirstPerson = (${Dt.flags} & ${cj.e}u) != 0u;\n`:""}`);
+      var Wt, Dt;
+      return tt.sunShadow && ("mask" === qt || "maskEdge" === qt) ? `${Kt}${Qt="fragmentInputs.position",Ct="maskEdge"===qt,`\n\tbloxdSpShadowPixel = vec2i(${Qt}.xy);\n${Ct?`\tbloxdSpShadowZ = ${Qt}.z;\n\tbloxdSpShadowDz = vec2f(dpdx(${Qt}.z), dpdy(${Qt}.z));\n`:""}`}` : Kt;
+      var Qt, Ct
     }
-    const Ie = "bloxdSpTextureRotation",
-      Oe = "bloxdSpTextureLayers",
-      Ue = `@group(${ow.g}) @binding(${ow.x}) var<storage, read> ${Oe}: array<u32>;\n`;
+    const Jd = "bloxdSpTextureRotation",
+      Vd = "bloxdSpTextureLayers",
+      pd = `@group(${fj.f}) @binding(${fj.u}) var<storage, read> ${Vd}: array<u32>;\n`;
 
-    function te(bb) {
-      return `\tvertexOutputs.vPackTexture = ${Oe}[min(u32(${bb}), arrayLength(&${Oe}) - 1u)];\n`
-    }
-
-    function Ce(bb) {
-      return void 0 !== bb.uv
+    function Id(tt) {
+      return `\tvertexOutputs.vPackTexture = ${Vd}[min(u32(${tt}), arrayLength(&${Vd}) - 1u)];\n`
     }
 
-    function Ee(bb) {
-      if (!bb) return "fn bloxdTextureSize(bloxdSpMipLevel: f32) -> vec2u {\n\treturn vec2u(1u);\n}\nfn bloxdTexel(bloxdSpTextureId: u32, bloxdSpUv: vec2f, bloxdSpMipLevel: f32) -> vec4f {\n\treturn vec4f(1.0);\n}\n";
-      if (Ce(bb)) return function(bb) {
+    function Td(tt) {
+      return void 0 !== tt.uv
+    }
+
+    function nd(tt) {
+      if (!tt) return "fn bloxdTextureSize(bloxdSpMipLevel: f32) -> vec2u {\n\treturn vec2u(1u);\n}\nfn bloxdTexel(bloxdSpTextureId: u32, bloxdSpUv: vec2f, bloxdSpMipLevel: f32) -> vec4f {\n\treturn vec4f(1.0);\n}\n";
+      if (Td(tt)) return function(tt) {
         const {
-          texture: wb,
-          cells: Mb,
-          layers: eb
-        } = bb, Hb = `textureDimensions(${wb}, bloxdSpLevel)`, pb = Mb ? `max(vec2u(vec2f(${Hb}) / ${Mb}), vec2u(1u))` : Hb, Vb = Mb ? `fn bloxdSpOwnTexel(bloxdSpCellIndex: f32, bloxdSpUv: vec2f, bloxdSpLevel: u32) -> vec4f {\n\tlet bloxdSpSize = ${pb};\n\tlet bloxdSpIndex = u32(round(bloxdSpCellIndex));\n\tlet bloxdSpAcross = max(u32(round(${Mb}.x)), 1u);\n\tlet bloxdSpDown = max(u32(round(${Mb}.y)), 1u);\n\tlet bloxdSpAt = min(vec2u(fract(bloxdSpUv) * vec2f(bloxdSpSize)), bloxdSpSize - 1u);\n\tlet bloxdSpCellAt = vec2u(bloxdSpIndex % bloxdSpAcross, bloxdSpIndex / bloxdSpAcross % bloxdSpDown);\n\treturn textureLoad(${wb}, min(bloxdSpCellAt * bloxdSpSize + bloxdSpAt, ${Hb} - 1u), bloxdSpLevel);\n}\n` : `fn bloxdSpOwnTexel(bloxdSpUv: vec2f, bloxdSpLevel: u32) -> vec4f {\n\tlet bloxdSpSize = ${pb};\n\tlet bloxdSpAt = min(vec2u(fract(bloxdSpUv) * vec2f(bloxdSpSize)), bloxdSpSize - 1u);\n\treturn textureLoad(${wb}, bloxdSpAt, bloxdSpLevel);\n}\n`;
-        let gb;
-        if (Mb)
-          if (1 === eb.length) gb = `\treturn bloxdSpOwnTexel(${eb[0]}, bloxdSpUv, bloxdSpLevel);\n`;
+          texture: jt,
+          cells: bt,
+          layers: dt
+        } = tt, qt = `textureDimensions(${jt}, bloxdSpLevel)`, Kt = bt ? `max(vec2u(vec2f(${qt}) / ${bt}), vec2u(1u))` : qt, Wt = bt ? `fn bloxdSpOwnTexel(bloxdSpCellIndex: f32, bloxdSpUv: vec2f, bloxdSpLevel: u32) -> vec4f {\n\tlet bloxdSpSize = ${Kt};\n\tlet bloxdSpIndex = u32(round(bloxdSpCellIndex));\n\tlet bloxdSpAcross = max(u32(round(${bt}.x)), 1u);\n\tlet bloxdSpDown = max(u32(round(${bt}.y)), 1u);\n\tlet bloxdSpAt = min(vec2u(fract(bloxdSpUv) * vec2f(bloxdSpSize)), bloxdSpSize - 1u);\n\tlet bloxdSpCellAt = vec2u(bloxdSpIndex % bloxdSpAcross, bloxdSpIndex / bloxdSpAcross % bloxdSpDown);\n\treturn textureLoad(${jt}, min(bloxdSpCellAt * bloxdSpSize + bloxdSpAt, ${qt} - 1u), bloxdSpLevel);\n}\n` : `fn bloxdSpOwnTexel(bloxdSpUv: vec2f, bloxdSpLevel: u32) -> vec4f {\n\tlet bloxdSpSize = ${Kt};\n\tlet bloxdSpAt = min(vec2u(fract(bloxdSpUv) * vec2f(bloxdSpSize)), bloxdSpSize - 1u);\n\treturn textureLoad(${jt}, bloxdSpAt, bloxdSpLevel);\n}\n`;
+        let Dt;
+        if (bt)
+          if (1 === dt.length) Dt = `\treturn bloxdSpOwnTexel(${dt[0]}, bloxdSpUv, bloxdSpLevel);\n`;
           else {
-            const bb = eb.length - 1;
-            gb = `\tvar bloxdSpColour = bloxdSpOwnTexel(${eb[bb]}, bloxdSpUv, bloxdSpLevel);\n\tbloxdSpColour = vec4f(bloxdSpColour.rgb * bloxdSpColour.a, bloxdSpColour.a);\n`;
-            for (let wb = bb - 1; wb >= 0; wb--) gb += `\t{\n\t\tlet bloxdSpLayer = bloxdSpOwnTexel(${eb[wb]}, bloxdSpUv, bloxdSpLevel);\n\t\tbloxdSpColour = vec4f(mix(bloxdSpColour.rgb, bloxdSpLayer.rgb, bloxdSpLayer.a), bloxdSpLayer.a + bloxdSpColour.a * (1.0 - bloxdSpLayer.a));\n\t}\n`;
-            gb += "\treturn vec4f(bloxdSpColour.rgb / max(bloxdSpColour.a, 0.001), bloxdSpColour.a);\n"
+            const tt = dt.length - 1;
+            Dt = `\tvar bloxdSpColour = bloxdSpOwnTexel(${dt[tt]}, bloxdSpUv, bloxdSpLevel);\n\tbloxdSpColour = vec4f(bloxdSpColour.rgb * bloxdSpColour.a, bloxdSpColour.a);\n`;
+            for (let jt = tt - 1; jt >= 0; jt--) Dt += `\t{\n\t\tlet bloxdSpLayer = bloxdSpOwnTexel(${dt[jt]}, bloxdSpUv, bloxdSpLevel);\n\t\tbloxdSpColour = vec4f(mix(bloxdSpColour.rgb, bloxdSpLayer.rgb, bloxdSpLayer.a), bloxdSpLayer.a + bloxdSpColour.a * (1.0 - bloxdSpLayer.a));\n\t}\n`;
+            Dt += "\treturn vec4f(bloxdSpColour.rgb / max(bloxdSpColour.a, 0.001), bloxdSpColour.a);\n"
           }
-        else gb = "\treturn bloxdSpOwnTexel(bloxdSpUv, bloxdSpLevel);\n";
-        return `${bb.id?`var<private> ${kM}: u32;\n`:""}${Vb}fn bloxdTextureSize(bloxdSpMipLevel: f32) -> vec2u {\n\tlet bloxdSpLevel = ${be(bb)};\n\treturn ${pb};\n}\nfn bloxdTexel(bloxdSpTextureId: u32, bloxdSpUv: vec2f, bloxdSpMipLevel: f32) -> vec4f {\n\tif (bloxdSpTextureId != ${bb.id?kM:"0u"}) {\n\t\treturn vec4f(1.0);\n\t}\n\tlet bloxdSpLevel = ${be(bb)};\n${gb}}\n`
-      }(bb);
-      const wb = bb,
-        Mb = bb => {
-          const Mb = bb > 0 ? `bloxdSpLayer - ${wb.layers*bb}u` : "bloxdSpLayer";
-          return `return textureSampleLevel(textureAtlas${bb}, ${wb.sampler}, bloxdSpTurned, ${Mb}, round(bloxdSpMipLevel));`
+        else Dt = "\treturn bloxdSpOwnTexel(bloxdSpUv, bloxdSpLevel);\n";
+        return `${tt.id?`var<private> ${Ab}: u32;\n`:""}${Wt}fn bloxdTextureSize(bloxdSpMipLevel: f32) -> vec2u {\n\tlet bloxdSpLevel = ${td(tt)};\n\treturn ${Kt};\n}\nfn bloxdTexel(bloxdSpTextureId: u32, bloxdSpUv: vec2f, bloxdSpMipLevel: f32) -> vec4f {\n\tif (bloxdSpTextureId != ${tt.id?Ab:"0u"}) {\n\t\treturn vec4f(1.0);\n\t}\n\tlet bloxdSpLevel = ${td(tt)};\n${Dt}}\n`
+      }(tt);
+      const jt = tt,
+        bt = tt => {
+          const bt = tt > 0 ? `bloxdSpLayer - ${jt.layers*tt}u` : "bloxdSpLayer";
+          return `return textureSampleLevel(textureAtlas${tt}, ${jt.sampler}, bloxdSpTurned, ${bt}, round(bloxdSpMipLevel));`
         };
-      let eb = "";
-      for (let pb = 0; pb < wb.count - 1; pb++) eb += `\tif (bloxdSpLayer < ${wb.layers*(pb+1)}u) {\n\t\t${Mb(pb)}\n\t}\n`;
-      const Hb = wb.frame ? `${wb.frame("f32(bloxdSpTextureId - 1u)","let bloxdSpFrame = ")}\tlet bloxdSpLayer = u32(round(bloxdSpFrame));\n` : "\tlet bloxdSpLayer = bloxdSpTextureId - 1u;\n";
-      return `var<private> ${Ie}: u32;\n${Ue}fn bloxdTextureSize(bloxdSpMipLevel: f32) -> vec2u {\n\treturn textureDimensions(textureAtlas0, u32(clamp(round(bloxdSpMipLevel), 0.0, f32(textureNumLevels(textureAtlas0) - 1u))));\n}\nfn bloxdTexel(bloxdSpTextureId: u32, bloxdSpUv: vec2f, bloxdSpMipLevel: f32) -> vec4f {\n\tif (bloxdSpTextureId == 0u) {\n\t\treturn vec4f(1.0);\n\t}\n\t// Each quarter turn clockwise the face shows its texture at reads the unturned texture at (v, 1 - u)\n\tvar bloxdSpTurned = bloxdSpUv;\n\tif (${Ie} == 1u) {\n\t\tbloxdSpTurned = vec2f(bloxdSpUv.y, 1.0 - bloxdSpUv.x);\n\t} else if (${Ie} == 2u) {\n\t\tbloxdSpTurned = 1.0 - bloxdSpUv;\n\t} else if (${Ie} == 3u) {\n\t\tbloxdSpTurned = vec2f(1.0 - bloxdSpUv.y, bloxdSpUv.x);\n\t}\n${Hb}${eb}\t${Mb(wb.count-1)}\n}\n`
+      let dt = "";
+      for (let Kt = 0; Kt < jt.count - 1; Kt++) dt += `\tif (bloxdSpLayer < ${jt.layers*(Kt+1)}u) {\n\t\t${bt(Kt)}\n\t}\n`;
+      const qt = jt.frame ? `${jt.frame("f32(bloxdSpTextureId - 1u)","let bloxdSpFrame = ")}\tlet bloxdSpLayer = u32(round(bloxdSpFrame));\n` : "\tlet bloxdSpLayer = bloxdSpTextureId - 1u;\n";
+      return `var<private> ${Jd}: u32;\n${pd}fn bloxdTextureSize(bloxdSpMipLevel: f32) -> vec2u {\n\treturn textureDimensions(textureAtlas0, u32(clamp(round(bloxdSpMipLevel), 0.0, f32(textureNumLevels(textureAtlas0) - 1u))));\n}\nfn bloxdTexel(bloxdSpTextureId: u32, bloxdSpUv: vec2f, bloxdSpMipLevel: f32) -> vec4f {\n\tif (bloxdSpTextureId == 0u) {\n\t\treturn vec4f(1.0);\n\t}\n\t// Each quarter turn clockwise the face shows its texture at reads the unturned texture at (v, 1 - u)\n\tvar bloxdSpTurned = bloxdSpUv;\n\tif (${Jd} == 1u) {\n\t\tbloxdSpTurned = vec2f(bloxdSpUv.y, 1.0 - bloxdSpUv.x);\n\t} else if (${Jd} == 2u) {\n\t\tbloxdSpTurned = 1.0 - bloxdSpUv;\n\t} else if (${Jd} == 3u) {\n\t\tbloxdSpTurned = vec2f(1.0 - bloxdSpUv.y, bloxdSpUv.x);\n\t}\n${qt}${dt}\t${bt(jt.count-1)}\n}\n`
     }
 
-    function Fe(bb, wb, Mb) {
-      return !!bb.surface && "bloxdDefaultSurface" !== bb.surface && function(bb, wb) {
-        return "liquid" === wb || !bb
-      }(wb, Mb)
+    function od(tt, jt, bt) {
+      return !!tt.surface && "bloxdDefaultSurface" !== tt.surface && function(tt, jt) {
+        return "liquid" === jt || !tt
+      }(jt, bt)
     }
 
-    function Be(bb, wb) {
-      return bb.vertex ? `\n\t{\n\t\tlet bloxdSpVertexIn = BloxdVertexIn(worldPos.xyz, vertexOutputs.vNormalW, ${wb.vertexLocalPosition}, ${Me(wb.vertexFlags)});\n\t\tlet bloxdSpVertex = ${bb.vertex}(bloxdSpVertexIn);\n\t\tworldPos = vec4f(bloxdSpVertex.position, worldPos.w);\n\t}\n` : ""
+    function rd(tt, jt) {
+      return tt.vertex ? `\n\t{\n\t\tlet bloxdSpVertexIn = BloxdVertexIn(worldPos.xyz, vertexOutputs.vNormalW, ${jt.vertexLocalPosition}, ${bd(jt.vertexFlags)});\n\t\tlet bloxdSpVertex = ${tt.vertex}(bloxdSpVertexIn);\n\t\tworldPos = vec4f(bloxdSpVertex.position, worldPos.w);\n\t}\n` : ""
     }
 
-    function se(bb, wb, Mb, eb, Hb) {
-      if (!bb.surface) return "";
-      const pb = (bb, wb) => `\n\tlet bloxdSpTexelUV = ${bb};\n\tlet bloxdSpDdx = dpdx(bloxdSpTexelUV);\n\tlet bloxdSpDdy = dpdy(bloxdSpTexelUV);\n\tlet bloxdSpLod = 0.5 * log2(max(max(dot(bloxdSpDdx, bloxdSpDdx), dot(bloxdSpDdy, bloxdSpDdy)), 1e-10));\n\tlet bloxdSpMipLevel = clamp(bloxdSpLod, 0.0, f32(textureNumLevels(${wb}) - 1u));`;
-      let Vb = "",
-        gb = "0u, 0u, vec2f(0.0), 0.0";
-      const lb = eb && Ce(eb) ? eb : null,
-        Lb = eb && !Ce(eb) ? eb : null;
-      if (lb) {
-        Vb = `${lb.id?`\n\tlet bloxdSpTexture = ${lb.id};\n\t${kM} = bloxdSpTexture & 0xffffu;`:""}\n\tlet bloxdSpUv = ${lb.uv};${pb(function(bb,wb){var Mb;return`${null!==(Mb=bb.levelUv)&&void 0!==Mb?Mb:bb.cells?`${wb} / ${bb.cells}`:wb} * vec2f(textureDimensions(${bb.texture}))`}(lb,"bloxdSpUv"),lb.texture)}`, gb = (lb.id ? `${kM}, bloxdSpTexture >> 16u` : "0u, 0u") + ", bloxdSpUv, bloxdSpMipLevel"
-      } else Lb && (Vb = `\n\tlet bloxdSpTexture = fragmentInputs.vPackTexture;\n\t${Ie} = bloxdSpTexture >> 16u;${pb(`fragmentInputs.vMainUV1 * ${(0,Pw.mb)(Lb.width)}`,"textureAtlas0")}`, gb = `bloxdSpTexture & 0xffffu, ${Ie}, fragmentInputs.vMainUV1, bloxdSpMipLevel`);
-      const Ib = Hb.overlayColour,
-        Ob = Ib ? "mix(bloxdSpSurface.colour, bloxdSpSurface.overlayColour.rgb, bloxdSpSurface.overlayColour.a)" : "bloxdSpSurface.colour",
-        Ub = "bloxdDefaultSurface" !== bb.surface || Ib ? `\n\tbaseColor = vec4f(${Ob}, baseColor.a);` : "",
-        tb = Fe(bb, wb, Mb) ? `\n\t${Hb.alphaOut} = bloxdSpSurface.alpha;` : "";
-      return `${Vb}\n\tlet bloxdSpSurfaceIn = BloxdSurfaceIn(baseColor.rgb, ${Hb.alpha}, ${Hb.enchantTier}, ${Hb.enchantColour}, ${Hb.enchantSpeed}, ${null!==Ib&&void 0!==Ib?Ib:"vec4f(0.0)"}, fragmentInputs.vPositionW, ${Hb.normal}, ${Hb.localPosition}, ${Me(Hb.flags)}, ${gb});\n\tlet bloxdSpSurface = ${bb.surface}(bloxdSpSurfaceIn);${Ub}${tb}\n`
+    function Rd(tt, jt, bt, dt, qt) {
+      if (!tt.surface) return "";
+      const Kt = (tt, jt) => `\n\tlet bloxdSpTexelUV = ${tt};\n\tlet bloxdSpDdx = dpdx(bloxdSpTexelUV);\n\tlet bloxdSpDdy = dpdy(bloxdSpTexelUV);\n\tlet bloxdSpLod = 0.5 * log2(max(max(dot(bloxdSpDdx, bloxdSpDdx), dot(bloxdSpDdy, bloxdSpDdy)), 1e-10));\n\tlet bloxdSpMipLevel = clamp(bloxdSpLod, 0.0, f32(textureNumLevels(${jt}) - 1u));`;
+      let Wt = "",
+        Dt = "0u, 0u, vec2f(0.0), 0.0";
+      const Qt = dt && Td(dt) ? dt : null,
+        Ct = dt && !Td(dt) ? dt : null;
+      if (Qt) {
+        Wt = `${Qt.id?`\n\tlet bloxdSpTexture = ${Qt.id};\n\t${Ab} = bloxdSpTexture & 0xffffu;`:""}\n\tlet bloxdSpUv = ${Qt.uv};${Kt(function(tt,jt){var bt;return`${null!==(bt=tt.levelUv)&&void 0!==bt?bt:tt.cells?`${jt} / ${tt.cells}`:jt} * vec2f(textureDimensions(${tt.texture}))`}(Qt,"bloxdSpUv"),Qt.texture)}`, Dt = (Qt.id ? `${Ab}, bloxdSpTexture >> 16u` : "0u, 0u") + ", bloxdSpUv, bloxdSpMipLevel"
+      } else Ct && (Wt = `\n\tlet bloxdSpTexture = fragmentInputs.vPackTexture;\n\t${Jd} = bloxdSpTexture >> 16u;${Kt(`fragmentInputs.vMainUV1 * ${(0,yj.ob)(Ct.width)}`,"textureAtlas0")}`, Dt = `bloxdSpTexture & 0xffffu, ${Jd}, fragmentInputs.vMainUV1, bloxdSpMipLevel`);
+      const Jt = qt.overlayColour,
+        Vt = Jt ? "mix(bloxdSpSurface.colour, bloxdSpSurface.overlayColour.rgb, bloxdSpSurface.overlayColour.a)" : "bloxdSpSurface.colour",
+        pt = "bloxdDefaultSurface" !== tt.surface || Jt ? `\n\tbaseColor = vec4f(${Vt}, baseColor.a);` : "",
+        It = od(tt, jt, bt) ? `\n\t${qt.alphaOut} = bloxdSpSurface.alpha;` : "";
+      return `${Wt}\n\tlet bloxdSpSurfaceIn = BloxdSurfaceIn(baseColor.rgb, ${qt.alpha}, ${qt.enchantTier}, ${qt.enchantColour}, ${qt.enchantSpeed}, ${null!==Jt&&void 0!==Jt?Jt:"vec4f(0.0)"}, fragmentInputs.vPositionW, ${qt.normal}, ${qt.localPosition}, ${bd(qt.flags)}, ${Dt});\n\tlet bloxdSpSurface = ${tt.surface}(bloxdSpSurfaceIn);${pt}${It}\n`
     }
-    const me = "bloxdSpLightIn";
+    const zd = "bloxdSpLightIn";
 
-    function he(bb, wb, Mb, eb) {
-      if (!bb.light) return "";
+    function ld(tt, jt, bt, dt) {
+      if (!tt.light) return "";
       const {
-        lambert: Hb,
-        diffuse: pb,
-        emissive: Vb,
-        ambient: gb,
-        fogColour: lb,
-        fogAlpha: Lb,
-        normal: Ib,
-        glow: Ob
-      } = eb, Ub = [`${Pw.m}.rgb`, `${Pw.m}.w`, "uniforms.uAmbientLightColour", "uniforms.uSkyLightColour", Pw.j], tb = ["vec3f(0.0)", "1.0", "vec3f(1.0)", "vec3f(1.0)", "vec3f(0.0)"];
+        lambert: qt,
+        diffuse: Kt,
+        emissive: Wt,
+        ambient: Dt,
+        fogColour: Qt,
+        fogAlpha: Ct,
+        normal: Jt,
+        glow: Vt
+      } = dt, pt = [`${yj.m}.rgb`, `${yj.m}.w`, "uniforms.uAmbientLightColour", "uniforms.uSkyLightColour", yj.i], It = ["vec3f(0.0)", "1.0", "vec3f(1.0)", "vec3f(1.0)", "vec3f(0.0)"];
 
-      function Cb(bb, wb) {
-        return null === Ob ? bb : `mix(${bb}, ${wb}, ${Ob})`
+      function Tt(tt, jt) {
+        return null === Vt ? tt : `mix(${tt}, ${jt}, ${Vt})`
       }
-      const Eb = (wb ? Ub.map(((bb, wb) => Cb(bb, tb[wb]))) : tb).join(", "),
-        Fb = Mb ? Cb(Hb, "0.0") : "0.0";
-      return `\tvar ${me} = BloxdLightIn(vec3f(0.0), ${Fb}, ${pb}, ${Cb(Vb,"vec3f(1.0)")}, ${gb}, ${Eb}, ${lb}, ${Lb}, fragmentInputs.vPositionW, ${Ib}, bloxdSpSurfaceIn.localPosition, bloxdSpSurfaceIn.flags, bloxdSpSurfaceIn.textureId, bloxdSpSurfaceIn.textureRotation, bloxdSpSurfaceIn.uv, bloxdSpSurfaceIn.mipLevel);\n\t${me}.litColour = bloxdLitColour(bloxdSpSurface, ${me});\n`
+      const nt = (jt ? pt.map(((tt, jt) => Tt(tt, It[jt]))) : It).join(", "),
+        ot = bt ? Tt(qt, "0.0") : "0.0";
+      return `\tvar ${zd} = BloxdLightIn(vec3f(0.0), ${ot}, ${Kt}, ${Tt(Wt,"vec3f(1.0)")}, ${Dt}, ${nt}, ${Qt}, ${Ct}, fragmentInputs.vPositionW, ${Jt}, bloxdSpSurfaceIn.localPosition, bloxdSpSurfaceIn.flags, bloxdSpSurfaceIn.textureId, bloxdSpSurfaceIn.textureRotation, bloxdSpSurfaceIn.uv, bloxdSpSurfaceIn.mipLevel);\n\t${zd}.litColour = bloxdLitColour(bloxdSpSurface, ${zd});\n`
     }
 
-    function ze(bb) {
-      return bb.light ? `\n\t{\n\t\tlet bloxdSpLight = ${bb.light}(bloxdSpSurface, ${me});\n\t\tcolor = vec4f(bloxdSpLight.colour, color.a);\n\t}\n` : ""
+    function Bd(tt) {
+      return tt.light ? `\n\t{\n\t\tlet bloxdSpLight = ${tt.light}(bloxdSpSurface, ${zd});\n\t\tcolor = vec4f(bloxdSpLight.colour, color.a);\n\t}\n` : ""
     }
-    const Xe = "\tbaseColor = vec4f(baseColor.rgb * fragmentInputs.vColor, baseColor.a);\n",
-      xe = "\tcolor = vec4f(mix(uniforms.vFogColor, color.rgb, fog), color.a);\n",
-      je = "\treturn color;\n}",
-      Ke = {
+    const Yd = "\tbaseColor = vec4f(baseColor.rgb * fragmentInputs.vColor, baseColor.a);\n",
+      Nd = "\tcolor = vec4f(mix(uniforms.vFogColor, color.rgb, fog), color.a);\n",
+      vd = "\treturn color;\n}",
+      Od = {
         vertexFlags: "vertexOutputs.vBlockFlags",
         vertexLocalPosition: "vec3f(0.0)",
         flags: "fragmentInputs.vBlockFlags",
@@ -1535,57 +1535,57 @@ export const modules = {
         overlayColour: null,
         glow: null
       };
-    const re = Object.freeze({});
+    const Sd = Object.freeze({});
 
-    function Re(bb) {
-      var wb;
-      return !(null === (wb = (0, Tw.i)(bb)) || void 0 === wb || !wb.sceneDepth)
+    function Md(tt) {
+      var jt;
+      return !(null === (jt = (0, wj.f)(tt)) || void 0 === jt || !jt.sceneDepth)
     }
 
-    function De(bb) {
-      const wb = (0, Tw.i)(bb);
-      return !!wb && Fe(wb.hooks, wb.strict, wb.program)
+    function Hd(tt) {
+      const jt = (0, wj.f)(tt);
+      return !!jt && od(jt.hooks, jt.strict, jt.program)
     }
 
-    function ce(bb, wb, Mb, eb) {
-      return He(bb, wb, Mb, eb, "terrain")
+    function cd(tt, jt, bt, dt) {
+      return qd(tt, jt, bt, dt, "terrain")
     }
 
-    function Ye(bb, wb, Mb) {
-      let eb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-        Hb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "none";
-      const pb = function(bb) {
-          return (0, Tw.e)(bb.packVariant, bb.liquid ? "liquid" : "terrain")
-        }(bb),
+    function sd(tt, jt, bt) {
+      let dt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+        qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "none";
+      const Kt = function(tt) {
+          return (0, wj.e)(tt.packVariant, tt.liquid ? "liquid" : "terrain")
+        }(tt),
         {
-          hooks: Vb
-        } = pb,
-        gb = Ve(pb, eb),
-        lb = "edge" === Hb ? "maskEdge" : "plain" === Hb ? "mask" : "trace",
-        Lb = Be(Vb, Ke);
-      Lb && (wb = ce(wb, "\tlet worldPos = vec4f(vertexInputs.position + chunk.translation, 1.0);\n\tvertexOutputs.position = liteWorldLayer(scene.viewProjection * worldPos);\n\tvertexOutputs.vPositionW = worldPos.xyz;\n\tvertexOutputs.vNormalW = normalize(vertexInputs.normal.xyz);\n", `\tvar worldPos = vec4f(vertexInputs.position + chunk.translation, 1.0);\n\tvertexOutputs.vNormalW = normalize(vertexInputs.normal.xyz);${Lb}\tvertexOutputs.position = liteWorldLayer(scene.viewProjection * worldPos);\n\tvertexOutputs.vPositionW = worldPos.xyz;\n`, "vertex"));
-      const Ib = "atlas" === bb.texture ? {
-          count: bb.atlasCount,
-          layers: bb.atlasLayers,
-          width: bb.W4,
+          hooks: Wt
+        } = Kt,
+        Dt = Wd(Kt, dt),
+        Qt = "edge" === qt ? "maskEdge" : "plain" === qt ? "mask" : "trace",
+        Ct = rd(Wt, Od);
+      Ct && (jt = cd(jt, "\tlet worldPos = vec4f(vertexInputs.position + chunk.translation, 1.0);\n\tvertexOutputs.position = liteWorldLayer(scene.viewProjection * worldPos);\n\tvertexOutputs.vPositionW = worldPos.xyz;\n\tvertexOutputs.vNormalW = normalize(vertexInputs.normal.xyz);\n", `\tvar worldPos = vec4f(vertexInputs.position + chunk.translation, 1.0);\n\tvertexOutputs.vNormalW = normalize(vertexInputs.normal.xyz);${Ct}\tvertexOutputs.position = liteWorldLayer(scene.viewProjection * worldPos);\n\tvertexOutputs.vPositionW = worldPos.xyz;\n`, "vertex"));
+      const Jt = "atlas" === tt.texture ? {
+          count: tt.atlasCount,
+          layers: tt.atlasLayers,
+          width: tt.qtt,
           sampler: "atlasSampler",
-          frame: bb.animated ? Mb : null
+          frame: tt.animated ? bt : null
         } : null,
-        Ob = `${pb.sceneDepth?"\n\tbloxdSpPixel = vec2i(fragmentInputs.position.xy);\n\tbloxdSpPositionW = fragmentInputs.vPositionW;\n":""}${Le(pb,gb,Ke.normal,Ke.flags,lb)}${se(Vb,pb.strict,pb.program,Ib,Ke)}`;
-      Ob && (wb = ce(wb, Xe, `${Xe.slice(0,-1)}${Ob}`, "surface"));
-      const Ub = ze(Vb);
-      return Ub && (wb = ce(wb, xe, `${he(Vb,bb.lighting,bb.dirLightCount>0,Ke)}${xe}`, "light input"), wb = ce(wb, je, `${Ub.slice(1)}${je}`, "light")), `${(0,ow.C)()}${pb.sceneDepth?`@group(${ow.g}) @binding(${ow.r}) var bloxdSpSceneDepth: texture_2d<f32>;\nvar<private> bloxdSpPixel: vec2i;\nvar<private> bloxdSpPositionW: vec3f;\nfn bloxdOpaqueBehind() -> BloxdOpaqueBehind {\n\tlet bloxdSpZ = textureLoad(bloxdSpSceneDepth, bloxdSpPixel, 0).r;\n\tif (bloxdSpZ <= 0.0) {\n\t\treturn BloxdOpaqueBehind(false, vec3f(0.0), 0.0);\n\t}\n\tlet bloxdSpEye = ${ee};\n\tlet bloxdSpScale = max(bloxdSpZ / (scene.view * vec4f(bloxdSpPositionW, 1.0)).z, 1.0);\n\tlet bloxdSpBehind = bloxdSpEye + (bloxdSpPositionW - bloxdSpEye) * bloxdSpScale;\n\treturn BloxdOpaqueBehind(true, bloxdSpBehind, distance(bloxdSpBehind, bloxdSpEye));\n}\n`:""}${le(pb,gb,lb)}${Ee(Ib)}${we}fn bloxdFragmentBlockPosition(bloxdSpPosition: vec3f, bloxdSpNormal: vec3f) -> vec3i {\n\treturn vec3i(floor(bloxdSpPosition - bloxdSpNormal * 0.5)) + bloxdRenderOffset();\n}\n${pb.code}${wb}`
+        Vt = `${Kt.sceneDepth?"\n\tbloxdSpPixel = vec2i(fragmentInputs.position.xy);\n\tbloxdSpPositionW = fragmentInputs.vPositionW;\n":""}${Cd(Kt,Dt,Od.normal,Od.flags,Qt)}${Rd(Wt,Kt.strict,Kt.program,Jt,Od)}`;
+      Vt && (jt = cd(jt, Yd, `${Yd.slice(0,-1)}${Vt}`, "surface"));
+      const pt = Bd(Wt);
+      return pt && (jt = cd(jt, Nd, `${ld(Wt,tt.lighting,tt.dirLightCount>0,Od)}${Nd}`, "light input"), jt = cd(jt, vd, `${pt.slice(1)}${vd}`, "light")), `${(0,fj.y)()}${Kt.sceneDepth?`@group(${fj.f}) @binding(${fj.o}) var bloxdSpSceneDepth: texture_2d<f32>;\nvar<private> bloxdSpPixel: vec2i;\nvar<private> bloxdSpPositionW: vec3f;\nfn bloxdOpaqueBehind() -> BloxdOpaqueBehind {\n\tlet bloxdSpZ = textureLoad(bloxdSpSceneDepth, bloxdSpPixel, 0).r;\n\tif (bloxdSpZ <= 0.0) {\n\t\treturn BloxdOpaqueBehind(false, vec3f(0.0), 0.0);\n\t}\n\tlet bloxdSpEye = ${dd};\n\tlet bloxdSpScale = max(bloxdSpZ / (scene.view * vec4f(bloxdSpPositionW, 1.0)).z, 1.0);\n\tlet bloxdSpBehind = bloxdSpEye + (bloxdSpPositionW - bloxdSpEye) * bloxdSpScale;\n\treturn BloxdOpaqueBehind(true, bloxdSpBehind, distance(bloxdSpBehind, bloxdSpEye));\n}\n`:""}${Qd(Kt,Dt,Qt)}${nd(Jt)}${jd}fn bloxdFragmentBlockPosition(bloxdSpPosition: vec3f, bloxdSpNormal: vec3f) -> vec3i {\n\treturn vec3i(floor(bloxdSpPosition - bloxdSpNormal * 0.5)) + bloxdRenderOffset();\n}\n${Kt.code}${jt}`
     }
-    const Ze = Xb.b.WGSL;
+    const md = Bt.e.WGSL;
 
-    function fe(bb) {
-      return void 0 !== bb.packVariant
+    function ed(tt) {
+      return void 0 !== tt.packVariant
     }
-    const Ae = {
-        upb: 0,
-        dpb: 4,
-        Ppb: 8,
-        npb: 12,
+    const Ud = {
+        DWt: 0,
+        aWt: 4,
+        QWt: 8,
+        CWt: 12,
         fogInfos: 16,
         fogColour: 20,
         outputHeight: 23,
@@ -1593,19 +1593,19 @@ export const modules = {
         dirLights: 28,
         aoLevels: 44
       },
-      We = Ae.aoLevels + 4,
-      Je = {
+      Gd = Ud.aoLevels + 4,
+      xd = {
         diffuse: 0,
         ambientAndCutoff: 4,
         emissiveAndLevel: 8,
         anim: 12
       },
-      Se = "\nstruct TerrainFrameUniforms {\n\tuHeldLightColour: vec4f,\n\tuHeldLightPos: vec4f,\n\tuSkyLightColour: vec3f,\n\tuAmbientLightColour: vec3f,\n\tvFogInfos: vec4f,\n\tvFogColor: vec3f,\n\toutputHeight: f32,\n\tsceneAmbient: vec3f,\n\tuDirLights: array<vec4f, 4>,\n\taoLevels: vec4f,\n}\n",
-      Ne = "\nstruct TerrainMaterialUniforms {\n\tvDiffuseColor: vec4f,\n\tambientAndCutoff: vec4f,\n\temissiveAndLevel: vec4f,\n\tanim: vec4f,\n}\n",
-      ve = "\nstruct LiteSceneUniforms {\n\tviewProjection: mat4x4f,\n\tview: mat4x4f,\n\tvEyePosition: vec4f,\n}\n@group(0) @binding(0) var<uniform> scene: LiteSceneUniforms;\nfn liteWorldLayer(clip: vec4f) -> vec4f {\n\treturn vec4f(clip.xy, clip.z * 0.5, clip.w);\n}\nfn liteFrontLayer(clip: vec4f) -> vec4f {\n\treturn vec4f(clip.xy, (clip.z + clip.w) * 0.5, clip.w);\n}\n",
-      Qe = "\n\tlet fading = fragmentInputs.vVisibility < 255.0 / 256.0;\n\tif (fading && fragmentInputs.vVisibility < bayerDither(vec2f(fragmentInputs.position.x, uniforms.outputHeight - fragmentInputs.position.y))) {\n\t\tdiscard;\n\t}\n",
-      Ge = "\nfn calcFogFactor(fogDistance: vec3f) -> f32 {\n\tvar fogCoeff: f32 = 1.0;\n\tlet fogStart = uniforms.vFogInfos.y;\n\tlet fogEnd = uniforms.vFogInfos.z;\n\tlet fogDensity = uniforms.vFogInfos.w;\n\tlet dist = length(fogDistance);\n\tif (uniforms.vFogInfos.x == 3.0) {\n\t\tfogCoeff = (fogEnd - dist) / (fogEnd - fogStart);\n\t} else if (uniforms.vFogInfos.x == 1.0) {\n\t\tfogCoeff = 1.0 / pow(2.71828, dist * fogDensity);\n\t} else if (uniforms.vFogInfos.x == 2.0) {\n\t\tfogCoeff = 1.0 / pow(2.71828, dist * dist * fogDensity * fogDensity);\n\t}\n\treturn clamp(fogCoeff, 0.0, 1.0);\n}\n",
-      qe = {
+      hd = "\nstruct TerrainFrameUniforms {\n\tuHeldLightColour: vec4f,\n\tuHeldLightPos: vec4f,\n\tuSkyLightColour: vec3f,\n\tuAmbientLightColour: vec3f,\n\tvFogInfos: vec4f,\n\tvFogColor: vec3f,\n\toutputHeight: f32,\n\tsceneAmbient: vec3f,\n\tuDirLights: array<vec4f, 4>,\n\taoLevels: vec4f,\n}\n",
+      Zd = "\nstruct TerrainMaterialUniforms {\n\tvDiffuseColor: vec4f,\n\tambientAndCutoff: vec4f,\n\temissiveAndLevel: vec4f,\n\tanim: vec4f,\n}\n",
+      Pd = "\nstruct LiteSceneUniforms {\n\tviewProjection: mat4x4f,\n\tview: mat4x4f,\n\tvEyePosition: vec4f,\n}\n@group(0) @binding(0) var<uniform> scene: LiteSceneUniforms;\nfn liteWorldLayer(clip: vec4f) -> vec4f {\n\treturn vec4f(clip.xy, clip.z * 0.5, clip.w);\n}\nfn liteFrontLayer(clip: vec4f) -> vec4f {\n\treturn vec4f(clip.xy, (clip.z + clip.w) * 0.5, clip.w);\n}\n",
+      ud = "\n\tlet fading = fragmentInputs.vVisibility < 255.0 / 256.0;\n\tif (fading && fragmentInputs.vVisibility < bayerDither(vec2f(fragmentInputs.position.x, uniforms.outputHeight - fragmentInputs.position.y))) {\n\t\tdiscard;\n\t}\n",
+      gd = "\nfn calcFogFactor(fogDistance: vec3f) -> f32 {\n\tvar fogCoeff: f32 = 1.0;\n\tlet fogStart = uniforms.vFogInfos.y;\n\tlet fogEnd = uniforms.vFogInfos.z;\n\tlet fogDensity = uniforms.vFogInfos.w;\n\tlet dist = length(fogDistance);\n\tif (uniforms.vFogInfos.x == 3.0) {\n\t\tfogCoeff = (fogEnd - dist) / (fogEnd - fogStart);\n\t} else if (uniforms.vFogInfos.x == 1.0) {\n\t\tfogCoeff = 1.0 / pow(2.71828, dist * fogDensity);\n\t} else if (uniforms.vFogInfos.x == 2.0) {\n\t\tfogCoeff = 1.0 / pow(2.71828, dist * dist * fogDensity * fogDensity);\n\t}\n\treturn clamp(fogCoeff, 0.0, 1.0);\n}\n",
+      Xd = {
         position: 0,
         normal: 1,
         color: 2,
@@ -1613,84 +1613,84 @@ export const modules = {
         packedLight: 5,
         blockFlagWords: 7
       },
-      ae = 0,
-      ie = 3,
-      ue = 4,
-      de = 5,
-      Pe = `\nfn packedNormal(dir: u32) -> vec4f {\n\tlet axis = dir >> 1u;\n\tlet s = 1.0 - 2.0 * f32(dir & 1u);\n\treturn vec4f(select(0.0, s, axis == 0u), select(0.0, s, axis == 1u), select(0.0, s, axis == 2u), 0.0);\n}\nfn packedUv(p: vec3f, dir: u32, corner: u32) -> vec2f {\n\tlet axis = dir >> 1u;\n\tlet s = 1.0 - 2.0 * f32(dir & 1u);\n\tlet du = select(-${nw.e}, ${nw.e}, corner == 0u || corner == 3u);\n\tlet dv = select(-${nw.e}, ${nw.e}, corner < 2u);\n\tif (axis == 0u) {\n\t\treturn vec2f(s * (p.z + du), -(p.y + dv));\n\t}\n\tif (axis == 1u) {\n\t\treturn vec2f(s * (p.x + dv), -(p.z + du));\n\t}\n\treturn vec2f(-s * (p.x + du), -(p.y + dv));\n}\n`,
-      ne = `\n@group(1) @binding(2) var<storage, read> quads: array<u32>;\n// A quad's light: its four slots' packed values as u16, two a word, the lower slot in the low half (liteTerrainArena.ts)\n@group(1) @binding(3) var<storage, read> quadLight: array<u32>;\nfn quadSlotLight(quad: u32, slot: u32) -> f32 {\n\tlet pair = quadLight[quad * 2u + (slot >> 1u)];\n\treturn f32(select(pair, pair >> 16u, (slot & 1u) == 1u) & 0xffffu);\n}\nfn slotCorner(dir: u32, diagonal: u32, slot: u32) -> u32 {\n\tlet reversed = any(vec3u(dir) == vec3u(${[0,1,2,3,4,5].filter((bb=>yw.c>>bb&1)).join("u, ")}u));\n\treturn (diagonal + select(slot, 4u - slot, reversed)) & 3u;\n}\nfn quadCorner(r0: u32, axis: u32, corner: u32) -> vec3f {\n\tlet w = f32(((r0 >> 18u) & 63u) + 1u) * select(0.0, 1.0, corner == 1u || corner == 2u);\n\tlet h = f32(((r0 >> 24u) & 63u) + 1u) * select(0.0, 1.0, corner >= 2u);\n\tlet du = select(vec3f(0.0, 0.0, w), vec3f(w, 0.0, 0.0), axis == 2u);\n\tlet dv = select(vec3f(0.0, h, 0.0), vec3f(h, 0.0, 0.0), axis == 1u);\n\treturn vec3f(f32(r0 & 63u), f32((r0 >> 6u) & 63u), f32((r0 >> 12u) & 63u)) + du + dv;\n}\n`;
-    const ye = {
-      sO: "material.anim.x",
+      Ed = 0,
+      Fd = 3,
+      yd = 4,
+      Ld = 5,
+      kd = `\nfn packedNormal(dir: u32) -> vec4f {\n\tlet axis = dir >> 1u;\n\tlet s = 1.0 - 2.0 * f32(dir & 1u);\n\treturn vec4f(select(0.0, s, axis == 0u), select(0.0, s, axis == 1u), select(0.0, s, axis == 2u), 0.0);\n}\nfn packedUv(p: vec3f, dir: u32, corner: u32) -> vec2f {\n\tlet axis = dir >> 1u;\n\tlet s = 1.0 - 2.0 * f32(dir & 1u);\n\tlet du = select(-${Lj.c}, ${Lj.c}, corner == 0u || corner == 3u);\n\tlet dv = select(-${Lj.c}, ${Lj.c}, corner < 2u);\n\tif (axis == 0u) {\n\t\treturn vec2f(s * (p.z + du), -(p.y + dv));\n\t}\n\tif (axis == 1u) {\n\t\treturn vec2f(s * (p.x + dv), -(p.z + du));\n\t}\n\treturn vec2f(-s * (p.x + du), -(p.y + dv));\n}\n`,
+      fd = `\n@group(1) @binding(2) var<storage, read> quads: array<u32>;\n// A quad's light: its four slots' packed values as u16, two a word, the lower slot in the low half (liteTerrainArena.ts)\n@group(1) @binding(3) var<storage, read> quadLight: array<u32>;\nfn quadSlotLight(quad: u32, slot: u32) -> f32 {\n\tlet pair = quadLight[quad * 2u + (slot >> 1u)];\n\treturn f32(select(pair, pair >> 16u, (slot & 1u) == 1u) & 0xffffu);\n}\nfn slotCorner(dir: u32, diagonal: u32, slot: u32) -> u32 {\n\tlet reversed = any(vec3u(dir) == vec3u(${[0,1,2,3,4,5].filter((tt=>kj.d>>tt&1)).join("u, ")}u));\n\treturn (diagonal + select(slot, 4u - slot, reversed)) & 3u;\n}\nfn quadCorner(r0: u32, axis: u32, corner: u32) -> vec3f {\n\tlet w = f32(((r0 >> 18u) & 63u) + 1u) * select(0.0, 1.0, corner == 1u || corner == 2u);\n\tlet h = f32(((r0 >> 24u) & 63u) + 1u) * select(0.0, 1.0, corner >= 2u);\n\tlet du = select(vec3f(0.0, 0.0, w), vec3f(w, 0.0, 0.0), axis == 2u);\n\tlet dv = select(vec3f(0.0, h, 0.0), vec3f(h, 0.0, 0.0), axis == 1u);\n\treturn vec3f(f32(r0 & 63u), f32((r0 >> 6u) & 63u), f32((r0 >> 12u) & 63u)) + du + dv;\n}\n`;
+    const wd = {
+      BJ: "material.anim.x",
       stride: "material.anim.y",
       count: "material.anim.z",
-      perTexture: bb => `animDataPerTex[${bb}]`
+      perTexture: tt => `animDataPerTex[${tt}]`
     };
 
-    function oe(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ye;
-      return `\n\tlet atlasIdxIn = ${bb};\n\tlet animTick = ${Mb.sO};\n\tlet animTickStride = ${Mb.stride};\n\tlet numAnimTextures = ${Mb.count};\n\t${(0,xb.g)(Xb.b.WGSL,Mb.perTexture)}\n\t${wb}animLayer;\n`
+    function Ad(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : wd;
+      return `\n\tlet atlasIdxIn = ${tt};\n\tlet animTick = ${bt.BJ};\n\tlet animTickStride = ${bt.stride};\n\tlet numAnimTextures = ${bt.count};\n\t${(0,Yt.c)(Bt.e.WGSL,bt.perTexture)}\n\t${jt}animLayer;\n`
     }
 
-    function Te(bb) {
-      const wb = (wb, Mb) => {
-        const eb = wb > 0 ? `fragmentInputs.texAtlasIndex - ${bb.atlasLayers.toFixed(1)} * ${wb.toFixed(1)}` : "fragmentInputs.texAtlasIndex";
-        return `${Mb?"textureSampleLevel":"textureSample"}(textureAtlas${wb}, atlasSampler, fragmentInputs.vMainUV1, i32(round(${eb}))${Mb?", atlasLod":""})`
+    function tq(tt) {
+      const jt = (jt, bt) => {
+        const dt = jt > 0 ? `fragmentInputs.texAtlasIndex - ${tt.atlasLayers.toFixed(1)} * ${jt.toFixed(1)}` : "fragmentInputs.texAtlasIndex";
+        return `${bt?"textureSampleLevel":"textureSample"}(textureAtlas${jt}, atlasSampler, fragmentInputs.vMainUV1, i32(round(${dt}))${bt?", atlasLod":""})`
       };
-      if (1 === bb.atlasCount) return `baseColor = ${wb(0,!1)};`;
-      let Mb = `\n\tlet atlasTexelUV = fragmentInputs.vMainUV1 * ${(0,Pw.mb)(bb.W4)};\n\tlet atlasDdx = dpdx(atlasTexelUV);\n\tlet atlasDdy = dpdy(atlasTexelUV);\n\tlet atlasLod = 0.5 * log2(max(max(dot(atlasDdx, atlasDdx), dot(atlasDdy, atlasDdy)), 1e-10));\n`;
-      for (let eb = 0; eb < bb.atlasCount; eb++) {
-        const Hb = bb.atlasLayers * (eb + 1) - .5;
-        Mb += `${eb>0?" else ":"\n\t"}if (fragmentInputs.texAtlasIndex < ${(0,Pw.mb)(Hb)}) {\n\t\tbaseColor = ${wb(eb,!0)};\n\t}`
+      if (1 === tt.atlasCount) return `baseColor = ${jt(0,!1)};`;
+      let bt = `\n\tlet atlasTexelUV = fragmentInputs.vMainUV1 * ${(0,yj.ob)(tt.qtt)};\n\tlet atlasDdx = dpdx(atlasTexelUV);\n\tlet atlasDdy = dpdy(atlasTexelUV);\n\tlet atlasLod = 0.5 * log2(max(max(dot(atlasDdx, atlasDdx), dot(atlasDdy, atlasDdy)), 1e-10));\n`;
+      for (let dt = 0; dt < tt.atlasCount; dt++) {
+        const qt = tt.atlasLayers * (dt + 1) - .5;
+        bt += `${dt>0?" else ":"\n\t"}if (fragmentInputs.texAtlasIndex < ${(0,yj.ob)(qt)}) {\n\t\tbaseColor = ${jt(dt,!0)};\n\t}`
       }
-      return Mb
+      return bt
     }
 
-    function ke(bb) {
-      return `terrain-${bb.texture}${"atlas"===bb.texture?bb.atlasCount:""}${bb.animated?"-anim":""}${bb.alphaTest?"-test":""}${bb.lighting?"-lit":""}-dir${bb.dirLightCount}${bb.packed?"-packed":""}${fe(bb)?`-sp${bb.packVariant}`:""}${bb.liquid?"-liquid":""}${bb.resting?"-rest":""}`
+    function jq(tt) {
+      return `terrain-${tt.texture}${"atlas"===tt.texture?tt.atlasCount:""}${tt.animated?"-anim":""}${tt.alphaTest?"-test":""}${tt.lighting?"-lit":""}-dir${tt.dirLightCount}${tt.packed?"-packed":""}${ed(tt)?`-sp${tt.packVariant}`:""}${tt.liquid?"-liquid":""}${tt.resting?"-rest":""}`
     }
 
-    function bH(bb) {
-      let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-        Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      const eb = function(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "none";
-        const Mb = "none" !== bb.texture,
-          eb = "atlas" === bb.texture,
-          Hb = bb.dirLightCount > 0,
-          pb = fe(bb);
-        if (bb.dirLightCount > 4) throw new Error(`Terrain supports 4 directional lights, not ${bb.dirLightCount}`);
-        let Vb = 1,
-          gb = "@group(2) @binding(0) var<uniform> material: TerrainMaterialUniforms;\n";
-        if (eb) {
-          bb.animated && (gb += `@group(2) @binding(${Vb++}) var<storage, read> animDataPerTex: array<f32>;\n`), gb += `@group(2) @binding(${Vb++}) var atlasSampler: sampler;\n`;
-          for (let wb = 0; wb < bb.atlasCount; wb++) gb += `@group(2) @binding(${Vb++}) var textureAtlas${wb}: texture_2d_array<f32>;\n`
-        } else "single" === bb.texture && (gb += `@group(2) @binding(${Vb++}) var diffuseSamplerSampler: sampler;\n`, gb += `@group(2) @binding(${Vb++}) var diffuseSampler: texture_2d<f32>;\n`);
-        const lb = function(bb) {
-            const wb = qe,
-              Mb = "none" !== bb.texture,
-              eb = "atlas" === bb.texture,
-              Hb = fe(bb);
-            return bb.packed ? {
-              declarations: `\nstruct PackedVertexInputs {\n\t@builtin(instance_index) chunkSlot: u32,\n\t@builtin(vertex_index) vertexIndex: u32,\n}\nstruct VertexInputs {\n\tchunkSlot: u32,\n\tposition: vec3f,\n\tnormal: vec4f,\n\tcolor: vec4f,\n\t${Mb?"uv: vec2f,":""}\n\t${eb?"texAtlasIndices: f32,":""}\n\t${bb.lighting?"aPackedLightLevels: f32,":""}\n\t${Hb?"blockFlagWords: vec2u,":""}\n}\n${Pe}\n${ne}\n${"single"===bb.texture?"\nfn packedFaceUvOffset(r0: u32, dir: u32) -> vec2f {\n\tlet axis = dir >> 1u;\n\tlet s = 1.0 - 2.0 * f32(dir & 1u);\n\tlet x = f32(r0 & 63u);\n\tlet y = f32((r0 >> 6u) & 63u);\n\tlet z = f32((r0 >> 12u) & 63u);\n\tif (axis == 0u) {\n\t\treturn vec2f(-s * z, y + f32(((r0 >> 24u) & 63u) + 1u));\n\t}\n\tif (axis == 1u) {\n\t\treturn vec2f(-s * x, z + f32(((r0 >> 18u) & 63u) + 1u));\n\t}\n\treturn vec2f(s * x, y + f32(((r0 >> 24u) & 63u) + 1u));\n}\n":""}\n`,
+    function bq(tt) {
+      let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+        bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      const dt = function(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "none";
+        const bt = "none" !== tt.texture,
+          dt = "atlas" === tt.texture,
+          qt = tt.dirLightCount > 0,
+          Kt = ed(tt);
+        if (tt.dirLightCount > 4) throw new Error(`Terrain supports 4 directional lights, not ${tt.dirLightCount}`);
+        let Wt = 1,
+          Dt = "@group(2) @binding(0) var<uniform> material: TerrainMaterialUniforms;\n";
+        if (dt) {
+          tt.animated && (Dt += `@group(2) @binding(${Wt++}) var<storage, read> animDataPerTex: array<f32>;\n`), Dt += `@group(2) @binding(${Wt++}) var atlasSampler: sampler;\n`;
+          for (let jt = 0; jt < tt.atlasCount; jt++) Dt += `@group(2) @binding(${Wt++}) var textureAtlas${jt}: texture_2d_array<f32>;\n`
+        } else "single" === tt.texture && (Dt += `@group(2) @binding(${Wt++}) var diffuseSamplerSampler: sampler;\n`, Dt += `@group(2) @binding(${Wt++}) var diffuseSampler: texture_2d<f32>;\n`);
+        const Qt = function(tt) {
+            const jt = Xd,
+              bt = "none" !== tt.texture,
+              dt = "atlas" === tt.texture,
+              qt = ed(tt);
+            return tt.packed ? {
+              declarations: `\nstruct PackedVertexInputs {\n\t@builtin(instance_index) chunkSlot: u32,\n\t@builtin(vertex_index) vertexIndex: u32,\n}\nstruct VertexInputs {\n\tchunkSlot: u32,\n\tposition: vec3f,\n\tnormal: vec4f,\n\tcolor: vec4f,\n\t${bt?"uv: vec2f,":""}\n\t${dt?"texAtlasIndices: f32,":""}\n\t${tt.lighting?"aPackedLightLevels: f32,":""}\n\t${qt?"blockFlagWords: vec2u,":""}\n}\n${kd}\n${fd}\n${"single"===tt.texture?"\nfn packedFaceUvOffset(r0: u32, dir: u32) -> vec2f {\n\tlet axis = dir >> 1u;\n\tlet s = 1.0 - 2.0 * f32(dir & 1u);\n\tlet x = f32(r0 & 63u);\n\tlet y = f32((r0 >> 6u) & 63u);\n\tlet z = f32((r0 >> 12u) & 63u);\n\tif (axis == 0u) {\n\t\treturn vec2f(-s * z, y + f32(((r0 >> 24u) & 63u) + 1u));\n\t}\n\tif (axis == 1u) {\n\t\treturn vec2f(-s * x, z + f32(((r0 >> 18u) & 63u) + 1u));\n\t}\n\treturn vec2f(s * x, y + f32(((r0 >> 24u) & 63u) + 1u));\n}\n":""}\n`,
               parameter: "packedInputs: PackedVertexInputs",
-              decode: `\n\tvar vertexInputs: VertexInputs;\n\tlet part = chunks[packedInputs.chunkSlot];\n\tlet drawn = packedInputs.vertexIndex >> 2u;\n\tlet quad = select(drawn, drawn - part.faceCount, drawn >= part.faceEnd);\n\tlet slot = packedInputs.vertexIndex & 3u;\n\tlet r2 = quads[quad * 3u + 2u];\n\tlet dir = r2 & 7u;\n\tlet corner = slotCorner(dir, (r2 >> 11u) & 1u, slot);\n\tlet position = quadCorner(quads[quad * 3u], dir >> 1u, corner);\n\tlet face = quads[quad * 3u + 1u];\n\t// A constant shift a slot, as render-shaders' terrain.wgsl decodes it\n\tlet aoBits = r2 >> 3u;\n\tlet ao = select(select(aoBits, aoBits >> 2u, slot == 1u), select(aoBits >> 4u, aoBits >> 6u, slot == 3u), slot >= 2u) & 3u;\n\tvertexInputs.chunkSlot = packedInputs.chunkSlot;\n\tvertexInputs.position = position;\n\tvertexInputs.normal = packedNormal(dir);\n\t// Packed parts are untinted, so the colour is the AO level's, as unorm8 decodes it; its alpha no program reads\n\tvertexInputs.color = vec4f(vec3f(uniforms.aoLevels[ao]), 1.0);\n\t${Mb?"vertexInputs.uv = packedUv(position, dir, corner);":""}\n\t${"single"===bb.texture?"vertexInputs.uv += packedFaceUvOffset(quads[quad * 3u], dir);":""}\n\t${eb?"vertexInputs.texAtlasIndices = f32(face & 0xffffu);":""}\n\t${bb.lighting?"vertexInputs.aPackedLightLevels = quadSlotLight(quad, slot);":""}\n\t${Hb?"vertexInputs.blockFlagWords = vec2u(face, face << 8u);":""}\n`
+              decode: `\n\tvar vertexInputs: VertexInputs;\n\tlet part = chunks[packedInputs.chunkSlot];\n\tlet drawn = packedInputs.vertexIndex >> 2u;\n\tlet quad = select(drawn, drawn - part.faceCount, drawn >= part.faceEnd);\n\tlet slot = packedInputs.vertexIndex & 3u;\n\tlet r2 = quads[quad * 3u + 2u];\n\tlet dir = r2 & 7u;\n\tlet corner = slotCorner(dir, (r2 >> 11u) & 1u, slot);\n\tlet position = quadCorner(quads[quad * 3u], dir >> 1u, corner);\n\tlet face = quads[quad * 3u + 1u];\n\t// A constant shift a slot, as render-shaders' terrain.wgsl decodes it\n\tlet aoBits = r2 >> 3u;\n\tlet ao = select(select(aoBits, aoBits >> 2u, slot == 1u), select(aoBits >> 4u, aoBits >> 6u, slot == 3u), slot >= 2u) & 3u;\n\tvertexInputs.chunkSlot = packedInputs.chunkSlot;\n\tvertexInputs.position = position;\n\tvertexInputs.normal = packedNormal(dir);\n\t// Packed parts are untinted, so the colour is the AO level's, as unorm8 decodes it; its alpha no program reads\n\tvertexInputs.color = vec4f(vec3f(uniforms.aoLevels[ao]), 1.0);\n\t${bt?"vertexInputs.uv = packedUv(position, dir, corner);":""}\n\t${"single"===tt.texture?"vertexInputs.uv += packedFaceUvOffset(quads[quad * 3u], dir);":""}\n\t${dt?"vertexInputs.texAtlasIndices = f32(face & 0xffffu);":""}\n\t${tt.lighting?"vertexInputs.aPackedLightLevels = quadSlotLight(quad, slot);":""}\n\t${qt?"vertexInputs.blockFlagWords = vec2u(face, face << 8u);":""}\n`
             } : {
-              declarations: `\nstruct VertexInputs {\n\t@builtin(instance_index) chunkSlot: u32,\n\t@location(${wb.position}) position: vec3f,\n\t@location(${wb.normal}) normal: vec4f,\n\t@location(${wb.color}) color: vec4f,\n\t${Mb?`@location(${wb.uv}) uv: vec2f,`:""}\n\t${bb.lighting?`@location(${wb.packedLight}) aPackedLightLevels: f32,`:""}\n\t${Hb?`@location(${wb.blockFlagWords}) blockFlagWords: vec2u,`:""}\n}\n`,
+              declarations: `\nstruct VertexInputs {\n\t@builtin(instance_index) chunkSlot: u32,\n\t@location(${jt.position}) position: vec3f,\n\t@location(${jt.normal}) normal: vec4f,\n\t@location(${jt.color}) color: vec4f,\n\t${bt?`@location(${jt.uv}) uv: vec2f,`:""}\n\t${tt.lighting?`@location(${jt.packedLight}) aPackedLightLevels: f32,`:""}\n\t${qt?`@location(${jt.blockFlagWords}) blockFlagWords: vec2u,`:""}\n}\n`,
               parameter: "vertexInputs: VertexInputs",
               decode: ""
             }
-          }(bb),
-          Lb = `\n${ve}\n${Se}\n${Ne}\n@group(1) @binding(0) var<uniform> uniforms: TerrainFrameUniforms;\n/** Per chunk part, indexed by the draw's first instance (TERRAIN_CHUNK_SLOT_WORDS words). */\nstruct TerrainChunk {\n\t/** Into the render frame. */\n\ttranslation: vec3f,\n\t/** The fade-in. */\n\tvisibility: f32,\n\t/** Quad records only: where the part's faces end in its page, in records, and how many it has. */\n\tfaceEnd: u32,\n\tfaceCount: u32,\n}\n@group(1) @binding(1) var<storage, read> chunks: array<TerrainChunk>;\n${gb}\n${Fw}\n${lb.declarations}\nstruct Varyings {\n\t${"none"===wb?"":"// Invariant: at 1x the scene's pass draws over the pre-pass's depth with an equal test\n\t@invariant "}@builtin(position) position: vec4f,\n\t// Centroid, as an edge pixel's centre can lie past its face and packs floor this to find the block\n\t@location(0) @interpolate(perspective, centroid) vPositionW: vec3f,\n\t@location(1) vNormalW: vec3f,\n\t@location(2) vColor: vec3f,\n\t@location(3) vFogDistance: vec3f,\n\t${bb.resting?"":"@location(4) @interpolate(flat) vVisibility: f32,"}\n\t${Hb?"@location(5) vTerrainLambert: f32,":""}\n\t${Mb?"@location(6) @interpolate(perspective, centroid) vMainUV1: vec2f,":""}\n\t${eb?"@location(7) texAtlasIndex: f32,":""}\n\t${bb.lighting?"@location(8) vLightLevels: vec4f,":""}\n\t${pb?"@location(9) @interpolate(flat) vBlockFlags: u32,":""}\n\t${pb&&eb?"@location(10) @interpolate(flat) vPackTexture: u32,":""}\n}\n\n${bb.resting?"":(0,Pw.s)(Ze)}\n${Ge}\n\n@vertex\nfn mainVertex(${lb.parameter}) -> Varyings {\n\t${lb.decode}\n\tvar vertexOutputs: Varyings;\n\tlet chunk = chunks[vertexInputs.chunkSlot];\n\t${pb?`vertexOutputs.vBlockFlags = ((vertexInputs.blockFlagWords.x >> 24u) << 8u) | (vertexInputs.blockFlagWords.y >> 24u) | ${Zw.e.placed}u;`:""}\n\t${pb&&eb?te("vertexInputs.texAtlasIndices").trim():""}\n\tlet worldPos = vec4f(vertexInputs.position + chunk.translation, 1.0);\n\tvertexOutputs.position = liteWorldLayer(scene.viewProjection * worldPos);\n\tvertexOutputs.vPositionW = worldPos.xyz;\n\tvertexOutputs.vNormalW = normalize(vertexInputs.normal.xyz);\n\tvertexOutputs.vColor = vertexInputs.color.rgb;\n\tvertexOutputs.vFogDistance = (scene.view * worldPos).xyz;\n\t${bb.resting?"":"vertexOutputs.vVisibility = chunk.visibility;"}\n\t${Mb?"vertexOutputs.vMainUV1 = vertexInputs.uv;":""}\n\t${eb?function(bb){return bb?oe("vertexInputs.texAtlasIndices","vertexOutputs.texAtlasIndex = "):"vertexOutputs.texAtlasIndex = vertexInputs.texAtlasIndices;"}(bb.animated):""}\n\t${"single"===bb.texture&&bb.animated?"\n\tlet frameTick = floor(material.anim.x / material.anim.z);\n\tlet animTexIndex = frameTick - material.anim.y * floor(frameTick / material.anim.y);\n\tvertexOutputs.vMainUV1.y = (vertexOutputs.vMainUV1.y + animTexIndex) / material.anim.y;\n":""}\n\t${(0,Pw._)(Ze)}\n\t${(0,Pw.E)(Ze,bb.dirLightCount)}\n\treturn vertexOutputs;\n}\n\n@fragment\nfn mainFragment(fragmentInputs: Varyings) -> @location(0) vec4f {\n\t${bb.resting?"":Qe}\n\tvar baseColor = vec4f(1.0);\n\tvar alpha = material.vDiffuseColor.a;\n\t${eb?Te(bb):""}\n\t${"single"===bb.texture?"baseColor = textureSample(diffuseSampler, diffuseSamplerSampler, fragmentInputs.vMainUV1);":""}\n\t${Mb?"alpha *= baseColor.a;\n\tbaseColor = vec4f(baseColor.rgb * material.emissiveAndLevel.w, baseColor.a);":""}\n\tbaseColor = vec4f(baseColor.rgb * fragmentInputs.vColor, baseColor.a);\n\t${bb.alphaTest?"if (alpha < material.ambientAndCutoff.w) {\n\t\tdiscard;\n\t}\n\talpha = 1.0;":""}\n\tvar diffuseBase = vec3f(0.0);\n\t${Hb?"diffuseBase += vec3f(fragmentInputs.vTerrainLambert);":""}\n\tlet ambient = material.ambientAndCutoff.xyz * uniforms.sceneAmbient;\n\tlet finalDiffuse = clamp(diffuseBase * material.vDiffuseColor.rgb + material.emissiveAndLevel.xyz + ambient, vec3f(0.0), vec3f(1.0)) * baseColor.rgb;\n\t// Nothing past here changes alpha: light, fog and a pack's light hook keep it\n\tvar color = vec4f(finalDiffuse, select(alpha, 1.0, ${Ew}));\n\t${fe(bb)?(0,Pw.eb)(Xb.b.WGSL):(0,Pw.Q)(Ze)}\n\tcolor = vec4f(max(color.rgb, vec3f(0.0)), color.a);\n\tlet fog = calcFogFactor(fragmentInputs.vFogDistance);\n\tcolor = vec4f(mix(uniforms.vFogColor, color.rgb, fog), color.a);\n\treturn color;\n}\n`,
-          Ib = new Set;
-        bb.lighting && Ib.add("BLOXD_LIGHTING");
-        Hb && Ib.add("BLOXD_TERRAIN_DIRECTIONAL");
-        return iw(Lb, new Map([...Ib].map((bb => [bb, !0]))))
-      }(bb, Mb);
-      if (!fe(bb)) return eb;
-      const Hb = Ye(bb, eb, oe, wb, Mb);
-      return "none" === Mb ? Hb : `${Hb}${function(bb){const wb="none"!==bb.texture&&bb.alphaTest;return`\n@fragment\nfn prepassFragment(fragmentInputs: Varyings) -> @location(0) vec4f {\n\t${bb.resting?"":Qe}\n\t${bb.alphaTest?`var baseColor = vec4f(1.0);\n\tvar alpha = material.vDiffuseColor.a;\n\t${wb&&"atlas"===bb.texture?Te(bb):""}\n\t${wb&&"single"===bb.texture?"baseColor = textureSample(diffuseSampler, diffuseSamplerSampler, fragmentInputs.vMainUV1);":""}\n\t${wb?"alpha *= baseColor.a;":""}\n\tif (alpha < material.ambientAndCutoff.w) {\n\t\tdiscard;\n\t}`:""}\n\tlet emissive = (fragmentInputs.vBlockFlags & ${Zw.e.emissive}u) != 0u;\n\treturn vec4f(normalize(fragmentInputs.vNormalW) * 0.5 + 0.5, select(0.0, 1.0, emissive));\n}\n`}(bb)}`
+          }(tt),
+          Ct = `\n${Pd}\n${hd}\n${Zd}\n@group(1) @binding(0) var<uniform> uniforms: TerrainFrameUniforms;\n/** Per chunk part, indexed by the draw's first instance (TERRAIN_CHUNK_SLOT_WORDS words). */\nstruct TerrainChunk {\n\t/** Into the render frame. */\n\ttranslation: vec3f,\n\t/** The fade-in. */\n\tvisibility: f32,\n\t/** Quad records only: where the part's faces end in its page, in records, and how many it has. */\n\tfaceEnd: u32,\n\tfaceCount: u32,\n}\n@group(1) @binding(1) var<storage, read> chunks: array<TerrainChunk>;\n${Dt}\n${oj}\n${Qt.declarations}\nstruct Varyings {\n\t${"none"===jt?"":"// Invariant: at 1x the scene's pass draws over the pre-pass's depth with an equal test\n\t@invariant "}@builtin(position) position: vec4f,\n\t// Centroid, as an edge pixel's centre can lie past its face and packs floor this to find the block\n\t@location(0) @interpolate(perspective, centroid) vPositionW: vec3f,\n\t@location(1) vNormalW: vec3f,\n\t@location(2) vColor: vec3f,\n\t@location(3) vFogDistance: vec3f,\n\t${tt.resting?"":"@location(4) @interpolate(flat) vVisibility: f32,"}\n\t${qt?"@location(5) vTerrainLambert: f32,":""}\n\t${bt?"@location(6) @interpolate(perspective, centroid) vMainUV1: vec2f,":""}\n\t${dt?"@location(7) texAtlasIndex: f32,":""}\n\t${tt.lighting?"@location(8) vLightLevels: vec4f,":""}\n\t${Kt?"@location(9) @interpolate(flat) vBlockFlags: u32,":""}\n\t${Kt&&dt?"@location(10) @interpolate(flat) vPackTexture: u32,":""}\n}\n\n${tt.resting?"":(0,yj.t)(md)}\n${gd}\n\n@vertex\nfn mainVertex(${Qt.parameter}) -> Varyings {\n\t${Qt.decode}\n\tvar vertexOutputs: Varyings;\n\tlet chunk = chunks[vertexInputs.chunkSlot];\n\t${Kt?`vertexOutputs.vBlockFlags = ((vertexInputs.blockFlagWords.x >> 24u) << 8u) | (vertexInputs.blockFlagWords.y >> 24u) | ${cj.b.placed}u;`:""}\n\t${Kt&&dt?Id("vertexInputs.texAtlasIndices").trim():""}\n\tlet worldPos = vec4f(vertexInputs.position + chunk.translation, 1.0);\n\tvertexOutputs.position = liteWorldLayer(scene.viewProjection * worldPos);\n\tvertexOutputs.vPositionW = worldPos.xyz;\n\tvertexOutputs.vNormalW = normalize(vertexInputs.normal.xyz);\n\tvertexOutputs.vColor = vertexInputs.color.rgb;\n\tvertexOutputs.vFogDistance = (scene.view * worldPos).xyz;\n\t${tt.resting?"":"vertexOutputs.vVisibility = chunk.visibility;"}\n\t${bt?"vertexOutputs.vMainUV1 = vertexInputs.uv;":""}\n\t${dt?function(tt){return tt?Ad("vertexInputs.texAtlasIndices","vertexOutputs.texAtlasIndex = "):"vertexOutputs.texAtlasIndex = vertexInputs.texAtlasIndices;"}(tt.animated):""}\n\t${"single"===tt.texture&&tt.animated?"\n\tlet frameTick = floor(material.anim.x / material.anim.z);\n\tlet animTexIndex = frameTick - material.anim.y * floor(frameTick / material.anim.y);\n\tvertexOutputs.vMainUV1.y = (vertexOutputs.vMainUV1.y + animTexIndex) / material.anim.y;\n":""}\n\t${(0,yj.bb)(md)}\n\t${(0,yj.K)(md,tt.dirLightCount)}\n\treturn vertexOutputs;\n}\n\n@fragment\nfn mainFragment(fragmentInputs: Varyings) -> @location(0) vec4f {\n\t${tt.resting?"":ud}\n\tvar baseColor = vec4f(1.0);\n\tvar alpha = material.vDiffuseColor.a;\n\t${dt?tq(tt):""}\n\t${"single"===tt.texture?"baseColor = textureSample(diffuseSampler, diffuseSamplerSampler, fragmentInputs.vMainUV1);":""}\n\t${bt?"alpha *= baseColor.a;\n\tbaseColor = vec4f(baseColor.rgb * material.emissiveAndLevel.w, baseColor.a);":""}\n\tbaseColor = vec4f(baseColor.rgb * fragmentInputs.vColor, baseColor.a);\n\t${tt.alphaTest?"if (alpha < material.ambientAndCutoff.w) {\n\t\tdiscard;\n\t}\n\talpha = 1.0;":""}\n\tvar diffuseBase = vec3f(0.0);\n\t${qt?"diffuseBase += vec3f(fragmentInputs.vTerrainLambert);":""}\n\tlet ambient = material.ambientAndCutoff.xyz * uniforms.sceneAmbient;\n\tlet finalDiffuse = clamp(diffuseBase * material.vDiffuseColor.rgb + material.emissiveAndLevel.xyz + ambient, vec3f(0.0), vec3f(1.0)) * baseColor.rgb;\n\t// Nothing past here changes alpha: light, fog and a pack's light hook keep it\n\tvar color = vec4f(finalDiffuse, select(alpha, 1.0, ${nj}));\n\t${ed(tt)?(0,yj.lb)(Bt.e.WGSL):(0,yj.T)(md)}\n\tcolor = vec4f(max(color.rgb, vec3f(0.0)), color.a);\n\tlet fog = calcFogFactor(fragmentInputs.vFogDistance);\n\tcolor = vec4f(mix(uniforms.vFogColor, color.rgb, fog), color.a);\n\treturn color;\n}\n`,
+          Jt = new Set;
+        tt.lighting && Jt.add("BLOXD_LIGHTING");
+        qt && Jt.add("BLOXD_TERRAIN_DIRECTIONAL");
+        return Xj(Ct, new Map([...Jt].map((tt => [tt, !0]))))
+      }(tt, bt);
+      if (!ed(tt)) return dt;
+      const qt = sd(tt, dt, Ad, jt, bt);
+      return "none" === bt ? qt : `${qt}${function(tt){const jt="none"!==tt.texture&&tt.alphaTest;return`\n@fragment\nfn prepassFragment(fragmentInputs: Varyings) -> @location(0) vec4f {\n\t${tt.resting?"":ud}\n\t${tt.alphaTest?`var baseColor = vec4f(1.0);\n\tvar alpha = material.vDiffuseColor.a;\n\t${jt&&"atlas"===tt.texture?tq(tt):""}\n\t${jt&&"single"===tt.texture?"baseColor = textureSample(diffuseSampler, diffuseSamplerSampler, fragmentInputs.vMainUV1);":""}\n\t${jt?"alpha *= baseColor.a;":""}\n\tif (alpha < material.ambientAndCutoff.w) {\n\t\tdiscard;\n\t}`:""}\n\tlet emissive = (fragmentInputs.vBlockFlags & ${cj.b.emissive}u) != 0u;\n\treturn vec4f(normalize(fragmentInputs.vNormalW) * 0.5 + 0.5, select(0.0, 1.0, emissive));\n}\n`}(tt)}`
     }
-    const wH = new Map([
+    const dq = new Map([
       ["float", {
         wgsl: "f32",
         align: 1,
@@ -1718,40 +1718,40 @@ export const modules = {
       }]
     ]);
 
-    function MH(bb, wb) {
-      const Mb = new Map;
-      let eb = 0;
-      const Hb = [],
-        pb = [],
-        Vb = [];
-      for (const Lb of wb) {
-        var gb, lb;
-        const wb = null !== (gb = Lb.type.trim().split(/\s+/).pop()) && void 0 !== gb ? gb : Lb.type,
-          Ib = wH.get(wb);
-        if (!Ib) throw new Error(`Lite: no uniform layout for ${Lb.name}: ${Lb.type}`);
-        const Ob = null !== (lb = Lb.arraySize) && void 0 !== lb ? lb : 0,
-          Ub = Ob ? 4 : Ib.align;
-        eb = Math.ceil(eb / Ub) * Ub;
-        const tb = Ob ? 4 * Math.ceil(Ib.floats / 4) : Ib.floats;
-        if (Mb.set(Lb.name, {
-            offset: eb,
-            floats: Ib.floats,
-            arraySize: Ob,
-            stride: tb
-          }), Ob && Ib.floats <= 2) {
-          const wb = `${bb}_${Vb.length}_strided`;
-          pb.push(`struct ${wb} {\n\t@size(16) el: ${Ib.wgsl},\n}`), Vb.push(Lb.name), Hb.push(`\t@align(16) ${Lb.name}: array<${wb}, ${Ob}>,`)
-        } else Ob ? Hb.push(`\t@align(16) ${Lb.name}: array<${Ib.wgsl}, ${Ob}>,`) : Hb.push(`\t${Lb.name}: ${Ib.wgsl},`);
-        eb += Ob ? tb * Ob : Ib.floats
+    function qq(tt, jt) {
+      const bt = new Map;
+      let dt = 0;
+      const qt = [],
+        Kt = [],
+        Wt = [];
+      for (const Ct of jt) {
+        var Dt, Qt;
+        const jt = null !== (Dt = Ct.type.trim().split(/\s+/).pop()) && void 0 !== Dt ? Dt : Ct.type,
+          Jt = dq.get(jt);
+        if (!Jt) throw new Error(`Lite: no uniform layout for ${Ct.name}: ${Ct.type}`);
+        const Vt = null !== (Qt = Ct.arraySize) && void 0 !== Qt ? Qt : 0,
+          pt = Vt ? 4 : Jt.align;
+        dt = Math.ceil(dt / pt) * pt;
+        const It = Vt ? 4 * Math.ceil(Jt.floats / 4) : Jt.floats;
+        if (bt.set(Ct.name, {
+            offset: dt,
+            floats: Jt.floats,
+            arraySize: Vt,
+            stride: It
+          }), Vt && Jt.floats <= 2) {
+          const jt = `${tt}_${Wt.length}_strided`;
+          Kt.push(`struct ${jt} {\n\t@size(16) el: ${Jt.wgsl},\n}`), Wt.push(Ct.name), qt.push(`\t@align(16) ${Ct.name}: array<${jt}, ${Vt}>,`)
+        } else Vt ? qt.push(`\t@align(16) ${Ct.name}: array<${Jt.wgsl}, ${Vt}>,`) : qt.push(`\t${Ct.name}: ${Jt.wgsl},`);
+        dt += Vt ? It * Vt : Jt.floats
       }
       return {
-        slots: Mb,
-        floats: Math.max(4, 4 * Math.ceil(eb / 4)),
-        wgsl: `${pb.join("\n")}\nstruct ${bb} {\n${Hb.join("\n")}\n}\n`,
-        stridedArrays: Vb
+        slots: bt,
+        floats: Math.max(4, 4 * Math.ceil(dt / 4)),
+        wgsl: `${Kt.join("\n")}\nstruct ${tt} {\n${qt.join("\n")}\n}\n`,
+        stridedArrays: Wt
       }
     }
-    const eH = [{
+    const Kq = [{
         name: "vDiffuseColor",
         type: "vec4"
       }, {
@@ -1779,14 +1779,14 @@ export const modules = {
         name: "reflectionMatrix",
         type: "mat4"
       }],
-      HH = [{
+      Wq = [{
         name: "vOpacityInfos",
         type: "vec2"
       }, {
         name: "opacityMatrix",
         type: "mat4"
       }],
-      pH = [{
+      Dq = [{
         name: "vEmissiveInfos",
         type: "vec2"
       }, {
@@ -1794,18 +1794,18 @@ export const modules = {
         type: "mat4"
       }];
 
-    function VH(bb, wb) {
-      return `#if defined(${bb}) && ${bb}DIRECTUV == 0\nvarying v${wb}UV: vec2f;\n#endif`
+    function aq(tt, jt) {
+      return `#if defined(${tt}) && ${tt}DIRECTUV == 0\nvarying v${jt}UV: vec2f;\n#endif`
     }
 
-    function gH(bb, wb, Mb) {
-      return `#if defined(${bb}) && ${bb}DIRECTUV == 0\nif (uniforms.v${wb}Infos.x==0.)\n{vertexOutputs.v${wb}UV= (uniforms.${Mb}Matrix* vec4f(uvUpdated,1.0,0.0)).xy;}\nelse\n{vertexOutputs.v${wb}UV= (uniforms.${Mb}Matrix* vec4f(uv2Updated,1.0,0.0)).xy;}\n#endif`
+    function Qq(tt, jt, bt) {
+      return `#if defined(${tt}) && ${tt}DIRECTUV == 0\nif (uniforms.v${jt}Infos.x==0.)\n{vertexOutputs.v${jt}UV= (uniforms.${bt}Matrix* vec4f(uvUpdated,1.0,0.0)).xy;}\nelse\n{vertexOutputs.v${jt}UV= (uniforms.${bt}Matrix* vec4f(uv2Updated,1.0,0.0)).xy;}\n#endif`
     }
 
-    function lH(bb, wb, Mb) {
-      return `#ifdef ${bb}\n#if ${bb}DIRECTUV == 1\n#define v${wb}UV vMainUV1\n#elif ${bb}DIRECTUV == 2\n#define v${wb}UV vMainUV2\n#else\nvarying v${wb}UV: vec2f;\n#endif\nvar ${Mb}SamplerSampler: sampler;\nvar ${Mb}Sampler: texture_2d<f32>;\n#endif`
+    function Cq(tt, jt, bt) {
+      return `#ifdef ${tt}\n#if ${tt}DIRECTUV == 1\n#define v${jt}UV vMainUV1\n#elif ${tt}DIRECTUV == 2\n#define v${jt}UV vMainUV2\n#else\nvarying v${jt}UV: vec2f;\n#endif\nvar ${bt}SamplerSampler: sampler;\nvar ${bt}Sampler: texture_2d<f32>;\n#endif`
     }
-    const LH = {
+    const Jq = {
         lights: 0,
         lightStride: 12,
         fogInfos: 96,
@@ -1814,90 +1814,90 @@ export const modules = {
         animTick: 104,
         timeMs: 105
       },
-      IH = 256,
-      OH = "\nstruct LiteLight {\n\tvLightData: vec4f,\n\tvLightDiffuse: vec4f,\n\tvLightSpecular: vec4f,\n}\nstruct LiteFrameUniforms {\n\tlights: array<LiteLight, 8>,\n\tvFogInfos: vec4f,\n\tvFogColor: vec3f,\n\toutputHeight: f32,\n\tanimTick: f32,\n\ttimeMs: f32,\n}\n@group(1) @binding(0) var<uniform> frame: LiteFrameUniforms;\nstruct Mesh {\n\tworld: mat4x4f,\n\tvisibility: f32,\n}\n@group(1) @binding(1) var<uniform> mesh: Mesh;\nstruct Internals {\n\tyFactor_: f32,\n\ttextureOutputHeight_: f32,\n}\nconst internals = Internals(1.0, 0.0);\n",
-      UH = "#ifdef INSTANCES\nattribute world0: vec4f;\nattribute world1: vec4f;\nattribute world2: vec4f;\nattribute world3: vec4f;\n#ifdef INSTANCESCOLOR\nattribute instanceColor: vec4f;\n#endif\n#endif",
-      tH = "#ifdef INSTANCES\nvar finalWorld=mat4x4<f32>(vertexInputs.world0,vertexInputs.world1,vertexInputs.world2,vertexInputs.world3);\n#ifdef THIN_INSTANCES\nfinalWorld=mesh.world*finalWorld;\n#endif\n#else\nvar finalWorld=mesh.world;\n#endif",
-      CH = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvertexOutputs.vColor=vec4f(1.0);\n#ifdef VERTEXCOLOR\n#ifdef VERTEXALPHA\nvertexOutputs.vColor*=colorUpdated;\n#else\nvertexOutputs.vColor=vec4f(vertexOutputs.vColor.rgb*colorUpdated.rgb,vertexOutputs.vColor.a);\n#endif\n#endif\n#ifdef INSTANCESCOLOR\nvertexOutputs.vColor*=vertexInputs.instanceColor;\n#endif\n#endif",
-      EH = "#ifdef LITE_FRONT_LAYER\nvertexOutputs.position=liteFrontLayer(vertexOutputs.position);\n#else\nvertexOutputs.position=liteWorldLayer(vertexOutputs.position);\n#endif\nreturn vertexOutputs;",
-      FH = "#ifdef FOG\nfn CalcFogFactor()->f32\n{var fogCoeff: f32=1.0;\nvar fogStart: f32=frame.vFogInfos.y;\nvar fogEnd: f32=frame.vFogInfos.z;\nvar fogDensity: f32=frame.vFogInfos.w;\nvar fogDistance: f32=length(fragmentInputs.vFogDistance);\nif (3.==frame.vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);\n}\nelse if (1.==frame.vFogInfos.x)\n{fogCoeff=1.0/pow(2.71828,fogDistance*fogDensity);\n}\nelse if (2.==frame.vFogInfos.x)\n{fogCoeff=1.0/pow(2.71828,fogDistance*fogDistance*fogDensity*fogDensity);\n}\nreturn clamp(fogCoeff,0.0,1.0);\n}\n#endif",
-      BH = "const LinearEncodePowerApprox: f32=2.2;\nconst GammaEncodePowerApprox: f32=1.0/LinearEncodePowerApprox;\nfn inverseMat3(inMatrix: mat3x3f)->mat3x3f {let a00: f32=inMatrix[0][0];let a01: f32=inMatrix[0][1];let a02: f32=inMatrix[0][2];let a10: f32=inMatrix[1][0];let a11: f32=inMatrix[1][1];let a12: f32=inMatrix[1][2];let a20: f32=inMatrix[2][0];let a21: f32=inMatrix[2][1];let a22: f32=inMatrix[2][2];let b01: f32=a22*a11-a12*a21;let b11: f32=-a22*a10+a12*a20;let b21: f32=a21*a10-a11*a20;let det: f32=a00*b01+a01*b11+a02*b21;return mat3x3f(b01/det,(-a22*a01+a02*a21)/det,(a12*a01-a02*a11)/det,\nb11/det,(a22*a00-a02*a20)/det,(-a12*a00+a02*a10)/det,\nb21/det,(-a21*a00+a01*a20)/det,(a11*a00-a01*a10)/det);}\nfn toLinearSpaceVec3(color: vec3f)->vec3f {return pow(color,vec3f(LinearEncodePowerApprox));}\nfn toGammaSpaceVec3(color: vec3f)->vec3f {return pow(color,vec3f(GammaEncodePowerApprox));}\nfn fromRGBD(rgbd: vec4<f32>)->vec3f {let rgb=toLinearSpaceVec3(rgbd.rgb);return rgb/rgbd.a;}",
-      sH = `\nattribute position: vec3f;\n#ifdef NORMAL\nattribute normal: vec3f;\n#endif\n#ifdef UV1\nattribute uv: vec2f;\n#endif\n#ifdef UV2\nattribute uv2: vec2f;\n#endif\n#ifdef VERTEXCOLOR\nattribute color: vec4f;\n#endif\n${UH}\n#ifdef MAINUV1\nvarying vMainUV1: vec2f;\n#endif\n#ifdef MAINUV2\nvarying vMainUV2: vec2f;\n#endif\n#if defined(DIFFUSE) && DIFFUSEDIRECTUV == 0\nvarying vDiffuseUV: vec2f;\n#endif\n${VH("OPACITY","Opacity")}\n${VH("EMISSIVE","Emissive")}\nvarying vPositionW: vec3f;\n#ifdef NORMAL\nvarying vNormalW: vec3f;\n#endif\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vColor: vec4f;\n#endif\n#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n#ifdef REFLECTIONMAP_SKYBOX\nvarying vPositionUVW: vec3f;\n#endif\n${BH}\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\nvertexInputs = input;\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvar positionUpdated: vec3f=vertexInputs.position;\n#ifdef NORMAL\nvar normalUpdated: vec3f=vertexInputs.normal;\n#endif\n#ifdef UV1\nvar uvUpdated: vec2f=vertexInputs.uv;\n#endif\n#ifdef UV2\nvar uv2Updated: vec2f=vertexInputs.uv2;\n#endif\n#ifdef VERTEXCOLOR\nvar colorUpdated: vec4f=vertexInputs.color;\n#endif\n#ifdef REFLECTIONMAP_SKYBOX\nvertexOutputs.vPositionUVW=positionUpdated;\n#endif\n#define CUSTOM_VERTEX_UPDATE_POSITION\n#define CUSTOM_VERTEX_UPDATE_NORMAL\n${tH}\nvar worldPos: vec4f=finalWorld*vec4f(positionUpdated,1.0);\n#ifdef NORMAL\nvar normalWorld: mat3x3f= mat3x3f(finalWorld[0].xyz,finalWorld[1].xyz,finalWorld[2].xyz);\n#if defined(INSTANCES) && defined(THIN_INSTANCES)\nvertexOutputs.vNormalW=normalUpdated/ vec3f(dot(normalWorld[0],normalWorld[0]),dot(normalWorld[1],normalWorld[1]),dot(normalWorld[2],normalWorld[2]));vertexOutputs.vNormalW=normalize(normalWorld*vertexOutputs.vNormalW);\n#else\n#ifdef NONUNIFORMSCALING\nnormalWorld=transpose(inverseMat3(normalWorld));\n#endif\nvertexOutputs.vNormalW=normalize(normalWorld*normalUpdated);\n#endif\n#endif\n#define CUSTOM_VERTEX_UPDATE_WORLDPOS\nvertexOutputs.position=scene.viewProjection*worldPos;\nvertexOutputs.vPositionW= worldPos.xyz;\n#ifndef UV1\nvar uvUpdated: vec2f=vec2f(0.,0.);\n#endif\n#ifdef MAINUV1\nvertexOutputs.vMainUV1=uvUpdated;\n#endif\n#ifndef UV2\nvar uv2Updated: vec2f=vec2f(0.,0.);\n#endif\n#ifdef MAINUV2\nvertexOutputs.vMainUV2=uv2Updated;\n#endif\n#if defined(DIFFUSE) && DIFFUSEDIRECTUV == 0\nif (uniforms.vDiffuseInfos.x==0.)\n{vertexOutputs.vDiffuseUV= (uniforms.diffuseMatrix* vec4f(uvUpdated,1.0,0.0)).xy;}\nelse\n{vertexOutputs.vDiffuseUV= (uniforms.diffuseMatrix* vec4f(uv2Updated,1.0,0.0)).xy;}\n#endif\n${gH("OPACITY","Opacity","opacity")}\n${gH("EMISSIVE","Emissive","emissive")}\n#ifdef FOG\nvertexOutputs.vFogDistance=(scene.view*worldPos).xyz;\n#endif\n${CH}\n#define CUSTOM_VERTEX_MAIN_END\n${EH}\n}\n`;
-    const mH = `\n#ifdef MAINUV1\nvarying vMainUV1: vec2f;\n#endif\n#ifdef MAINUV2\nvarying vMainUV2: vec2f;\n#endif\nvarying vPositionW: vec3f;\n#ifdef NORMAL\nvarying vNormalW: vec3f;\n#endif\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vColor: vec4f;\n#endif\n#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n#ifdef DIFFUSE\n#if DIFFUSEDIRECTUV == 1\n#define vDiffuseUV vMainUV1\n#elif DIFFUSEDIRECTUV == 2\n#define vDiffuseUV vMainUV2\n#else\nvarying vDiffuseUV: vec2f;\n#endif\nvar diffuseSamplerSampler: sampler;\nvar diffuseSampler: texture_2d<f32>;\n#endif\n${lH("OPACITY","Opacity","opacity")}\n${lH("EMISSIVE","Emissive","emissive")}\nstruct lightingInfo\n{diffuse: vec3f,\n};\nfn computeLighting(viewDirectionW: vec3f,vNormal: vec3f,lightData: vec4f,diffuseColor: vec3f,specularColor: vec3f,range: f32,glossiness: f32)->lightingInfo {var result: lightingInfo;\nvar lightVectorW: vec3f;\nvar attenuation: f32=1.0;\nif (lightData.w==0.)\n{var direction: vec3f=lightData.xyz-fragmentInputs.vPositionW;\nattenuation=max(0.,1.0-length(direction)/range);\nlightVectorW=normalize(direction);\n}\nelse\n{lightVectorW=normalize(-lightData.xyz);\n}\nvar ndl: f32=max(0.,dot(vNormal,lightVectorW));\nresult.diffuse=ndl*diffuseColor*attenuation;\nreturn result;\n}\nfn TEXRD(t: texture_2d<f32>,ts: sampler,uv: vec2f)->vec4f {return textureSample(t,ts,uv);\n}\n#ifdef REFLECTION\nvar reflectionCubeSamplerSampler: sampler;var reflectionCubeSampler: texture_cube<f32>;\n#ifdef REFLECTIONMAP_SKYBOX\nvarying vPositionUVW: vec3f;\n#endif\nfn computeSkyBoxCoords(positionW: vec3f,reflectionMatrix: mat4x4f)->vec3f\n{return (reflectionMatrix* vec4f(positionW,1.)).xyz;}\nfn computeReflectionCoords(worldPos: vec4f,worldNormal: vec3f)->vec3f\n{\n#ifdef REFLECTIONMAP_SKYBOX\nreturn computeSkyBoxCoords(fragmentInputs.vPositionUVW,uniforms.reflectionMatrix);\n#else\nreturn vec3f(0.);\n#endif\n}\n#endif\n${BH}\n${FH}\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {\nfragmentInputs = input;\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\nvar viewDirectionW: vec3f=normalize(scene.vEyePosition.xyz-fragmentInputs.vPositionW);var baseColor: vec4f= vec4f(1.,1.,1.,1.);var diffuseColor: vec3f=uniforms.vDiffuseColor.rgb;var alpha: f32=uniforms.vDiffuseColor.a;\n#ifdef NORMAL\nvar normalW: vec3f=normalize(fragmentInputs.vNormalW);\n#else\nvar normalW: vec3f=normalize(cross(dpdx(fragmentInputs.vPositionW),dpdy(fragmentInputs.vPositionW)));\nnormalW=select(-normalW,normalW,dot(normalW,viewDirectionW)>=0.0);\n#endif\n#ifdef TWOSIDEDLIGHTING\nnormalW=select(-normalW,normalW,fragmentInputs.frontFacing);\n#endif\nvar uvOffset: vec2f= vec2f(0.0,0.0);\n#ifdef DIFFUSE\nbaseColor=TEXRD(diffuseSampler,diffuseSamplerSampler,fragmentInputs.vDiffuseUV+uvOffset);\n#if defined(ALPHATEST) && !defined(ALPHATEST_AFTERALLALPHACOMPUTATIONS)\nif (baseColor.a<uniforms.alphaCutOff) {discard;}\n#endif\n#ifdef ALPHAFROMDIFFUSE\nalpha*=baseColor.a;\n#endif\n#define CUSTOM_FRAGMENT_UPDATE_ALPHA\nbaseColor=vec4f(baseColor.rgb*uniforms.vDiffuseInfos.y,baseColor.a);\n#endif\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nbaseColor=vec4f(baseColor.rgb*fragmentInputs.vColor.rgb,baseColor.a);\n#endif\n#define CUSTOM_FRAGMENT_UPDATE_DIFFUSE\nvar baseAmbientColor: vec3f= vec3f(1.,1.,1.);\n#define CUSTOM_FRAGMENT_BEFORE_LIGHTS\nvar glossiness: f32=uniforms.vSpecularColor.a;var specularColor: vec3f=uniforms.vSpecularColor.rgb;\nvar diffuseBase: vec3f= vec3f(0.,0.,0.);var info: lightingInfo;\nvar shadow: f32=1.;var aggShadow: f32=0.;var numLights: f32=0.;\n${Array.from({length:4},((bb,wb)=>function(bb){const wb=`
+      Vq = 256,
+      pq = "\nstruct LiteLight {\n\tvLightData: vec4f,\n\tvLightDiffuse: vec4f,\n\tvLightSpecular: vec4f,\n}\nstruct LiteFrameUniforms {\n\tlights: array<LiteLight, 8>,\n\tvFogInfos: vec4f,\n\tvFogColor: vec3f,\n\toutputHeight: f32,\n\tanimTick: f32,\n\ttimeMs: f32,\n}\n@group(1) @binding(0) var<uniform> frame: LiteFrameUniforms;\nstruct Mesh {\n\tworld: mat4x4f,\n\tvisibility: f32,\n}\n@group(1) @binding(1) var<uniform> mesh: Mesh;\nstruct Internals {\n\tyFactor_: f32,\n\ttextureOutputHeight_: f32,\n}\nconst internals = Internals(1.0, 0.0);\n",
+      Iq = "#ifdef INSTANCES\nattribute world0: vec4f;\nattribute world1: vec4f;\nattribute world2: vec4f;\nattribute world3: vec4f;\n#ifdef INSTANCESCOLOR\nattribute instanceColor: vec4f;\n#endif\n#endif",
+      Tq = "#ifdef INSTANCES\nvar finalWorld=mat4x4<f32>(vertexInputs.world0,vertexInputs.world1,vertexInputs.world2,vertexInputs.world3);\n#ifdef THIN_INSTANCES\nfinalWorld=mesh.world*finalWorld;\n#endif\n#else\nvar finalWorld=mesh.world;\n#endif",
+      nq = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvertexOutputs.vColor=vec4f(1.0);\n#ifdef VERTEXCOLOR\n#ifdef VERTEXALPHA\nvertexOutputs.vColor*=colorUpdated;\n#else\nvertexOutputs.vColor=vec4f(vertexOutputs.vColor.rgb*colorUpdated.rgb,vertexOutputs.vColor.a);\n#endif\n#endif\n#ifdef INSTANCESCOLOR\nvertexOutputs.vColor*=vertexInputs.instanceColor;\n#endif\n#endif",
+      oq = "#ifdef LITE_FRONT_LAYER\nvertexOutputs.position=liteFrontLayer(vertexOutputs.position);\n#else\nvertexOutputs.position=liteWorldLayer(vertexOutputs.position);\n#endif\nreturn vertexOutputs;",
+      rq = "#ifdef FOG\nfn CalcFogFactor()->f32\n{var fogCoeff: f32=1.0;\nvar fogStart: f32=frame.vFogInfos.y;\nvar fogEnd: f32=frame.vFogInfos.z;\nvar fogDensity: f32=frame.vFogInfos.w;\nvar fogDistance: f32=length(fragmentInputs.vFogDistance);\nif (3.==frame.vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);\n}\nelse if (1.==frame.vFogInfos.x)\n{fogCoeff=1.0/pow(2.71828,fogDistance*fogDensity);\n}\nelse if (2.==frame.vFogInfos.x)\n{fogCoeff=1.0/pow(2.71828,fogDistance*fogDistance*fogDensity*fogDensity);\n}\nreturn clamp(fogCoeff,0.0,1.0);\n}\n#endif",
+      iq = "const LinearEncodePowerApprox: f32=2.2;\nconst GammaEncodePowerApprox: f32=1.0/LinearEncodePowerApprox;\nfn inverseMat3(inMatrix: mat3x3f)->mat3x3f {let a00: f32=inMatrix[0][0];let a01: f32=inMatrix[0][1];let a02: f32=inMatrix[0][2];let a10: f32=inMatrix[1][0];let a11: f32=inMatrix[1][1];let a12: f32=inMatrix[1][2];let a20: f32=inMatrix[2][0];let a21: f32=inMatrix[2][1];let a22: f32=inMatrix[2][2];let b01: f32=a22*a11-a12*a21;let b11: f32=-a22*a10+a12*a20;let b21: f32=a21*a10-a11*a20;let det: f32=a00*b01+a01*b11+a02*b21;return mat3x3f(b01/det,(-a22*a01+a02*a21)/det,(a12*a01-a02*a11)/det,\nb11/det,(a22*a00-a02*a20)/det,(-a12*a00+a02*a10)/det,\nb21/det,(-a21*a00+a01*a20)/det,(a11*a00-a01*a10)/det);}\nfn toLinearSpaceVec3(color: vec3f)->vec3f {return pow(color,vec3f(LinearEncodePowerApprox));}\nfn toGammaSpaceVec3(color: vec3f)->vec3f {return pow(color,vec3f(GammaEncodePowerApprox));}\nfn fromRGBD(rgbd: vec4<f32>)->vec3f {let rgb=toLinearSpaceVec3(rgbd.rgb);return rgb/rgbd.a;}",
+      Rq = `\nattribute position: vec3f;\n#ifdef NORMAL\nattribute normal: vec3f;\n#endif\n#ifdef UV1\nattribute uv: vec2f;\n#endif\n#ifdef UV2\nattribute uv2: vec2f;\n#endif\n#ifdef VERTEXCOLOR\nattribute color: vec4f;\n#endif\n${Iq}\n#ifdef MAINUV1\nvarying vMainUV1: vec2f;\n#endif\n#ifdef MAINUV2\nvarying vMainUV2: vec2f;\n#endif\n#if defined(DIFFUSE) && DIFFUSEDIRECTUV == 0\nvarying vDiffuseUV: vec2f;\n#endif\n${aq("OPACITY","Opacity")}\n${aq("EMISSIVE","Emissive")}\nvarying vPositionW: vec3f;\n#ifdef NORMAL\nvarying vNormalW: vec3f;\n#endif\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vColor: vec4f;\n#endif\n#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n#ifdef REFLECTIONMAP_SKYBOX\nvarying vPositionUVW: vec3f;\n#endif\n${iq}\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\nvertexInputs = input;\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvar positionUpdated: vec3f=vertexInputs.position;\n#ifdef NORMAL\nvar normalUpdated: vec3f=vertexInputs.normal;\n#endif\n#ifdef UV1\nvar uvUpdated: vec2f=vertexInputs.uv;\n#endif\n#ifdef UV2\nvar uv2Updated: vec2f=vertexInputs.uv2;\n#endif\n#ifdef VERTEXCOLOR\nvar colorUpdated: vec4f=vertexInputs.color;\n#endif\n#ifdef REFLECTIONMAP_SKYBOX\nvertexOutputs.vPositionUVW=positionUpdated;\n#endif\n#define CUSTOM_VERTEX_UPDATE_POSITION\n#define CUSTOM_VERTEX_UPDATE_NORMAL\n${Tq}\nvar worldPos: vec4f=finalWorld*vec4f(positionUpdated,1.0);\n#ifdef NORMAL\nvar normalWorld: mat3x3f= mat3x3f(finalWorld[0].xyz,finalWorld[1].xyz,finalWorld[2].xyz);\n#if defined(INSTANCES) && defined(THIN_INSTANCES)\nvertexOutputs.vNormalW=normalUpdated/ vec3f(dot(normalWorld[0],normalWorld[0]),dot(normalWorld[1],normalWorld[1]),dot(normalWorld[2],normalWorld[2]));vertexOutputs.vNormalW=normalize(normalWorld*vertexOutputs.vNormalW);\n#else\n#ifdef NONUNIFORMSCALING\nnormalWorld=transpose(inverseMat3(normalWorld));\n#endif\nvertexOutputs.vNormalW=normalize(normalWorld*normalUpdated);\n#endif\n#endif\n#define CUSTOM_VERTEX_UPDATE_WORLDPOS\nvertexOutputs.position=scene.viewProjection*worldPos;\nvertexOutputs.vPositionW= worldPos.xyz;\n#ifndef UV1\nvar uvUpdated: vec2f=vec2f(0.,0.);\n#endif\n#ifdef MAINUV1\nvertexOutputs.vMainUV1=uvUpdated;\n#endif\n#ifndef UV2\nvar uv2Updated: vec2f=vec2f(0.,0.);\n#endif\n#ifdef MAINUV2\nvertexOutputs.vMainUV2=uv2Updated;\n#endif\n#if defined(DIFFUSE) && DIFFUSEDIRECTUV == 0\nif (uniforms.vDiffuseInfos.x==0.)\n{vertexOutputs.vDiffuseUV= (uniforms.diffuseMatrix* vec4f(uvUpdated,1.0,0.0)).xy;}\nelse\n{vertexOutputs.vDiffuseUV= (uniforms.diffuseMatrix* vec4f(uv2Updated,1.0,0.0)).xy;}\n#endif\n${Qq("OPACITY","Opacity","opacity")}\n${Qq("EMISSIVE","Emissive","emissive")}\n#ifdef FOG\nvertexOutputs.vFogDistance=(scene.view*worldPos).xyz;\n#endif\n${nq}\n#define CUSTOM_VERTEX_MAIN_END\n${oq}\n}\n`;
+    const zq = `\n#ifdef MAINUV1\nvarying vMainUV1: vec2f;\n#endif\n#ifdef MAINUV2\nvarying vMainUV2: vec2f;\n#endif\nvarying vPositionW: vec3f;\n#ifdef NORMAL\nvarying vNormalW: vec3f;\n#endif\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vColor: vec4f;\n#endif\n#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n#ifdef DIFFUSE\n#if DIFFUSEDIRECTUV == 1\n#define vDiffuseUV vMainUV1\n#elif DIFFUSEDIRECTUV == 2\n#define vDiffuseUV vMainUV2\n#else\nvarying vDiffuseUV: vec2f;\n#endif\nvar diffuseSamplerSampler: sampler;\nvar diffuseSampler: texture_2d<f32>;\n#endif\n${Cq("OPACITY","Opacity","opacity")}\n${Cq("EMISSIVE","Emissive","emissive")}\nstruct lightingInfo\n{diffuse: vec3f,\n};\nfn computeLighting(viewDirectionW: vec3f,vNormal: vec3f,lightData: vec4f,diffuseColor: vec3f,specularColor: vec3f,range: f32,glossiness: f32)->lightingInfo {var result: lightingInfo;\nvar lightVectorW: vec3f;\nvar attenuation: f32=1.0;\nif (lightData.w==0.)\n{var direction: vec3f=lightData.xyz-fragmentInputs.vPositionW;\nattenuation=max(0.,1.0-length(direction)/range);\nlightVectorW=normalize(direction);\n}\nelse\n{lightVectorW=normalize(-lightData.xyz);\n}\nvar ndl: f32=max(0.,dot(vNormal,lightVectorW));\nresult.diffuse=ndl*diffuseColor*attenuation;\nreturn result;\n}\nfn TEXRD(t: texture_2d<f32>,ts: sampler,uv: vec2f)->vec4f {return textureSample(t,ts,uv);\n}\n#ifdef REFLECTION\nvar reflectionCubeSamplerSampler: sampler;var reflectionCubeSampler: texture_cube<f32>;\n#ifdef REFLECTIONMAP_SKYBOX\nvarying vPositionUVW: vec3f;\n#endif\nfn computeSkyBoxCoords(positionW: vec3f,reflectionMatrix: mat4x4f)->vec3f\n{return (reflectionMatrix* vec4f(positionW,1.)).xyz;}\nfn computeReflectionCoords(worldPos: vec4f,worldNormal: vec3f)->vec3f\n{\n#ifdef REFLECTIONMAP_SKYBOX\nreturn computeSkyBoxCoords(fragmentInputs.vPositionUVW,uniforms.reflectionMatrix);\n#else\nreturn vec3f(0.);\n#endif\n}\n#endif\n${iq}\n${rq}\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {\nfragmentInputs = input;\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\nvar viewDirectionW: vec3f=normalize(scene.vEyePosition.xyz-fragmentInputs.vPositionW);var baseColor: vec4f= vec4f(1.,1.,1.,1.);var diffuseColor: vec3f=uniforms.vDiffuseColor.rgb;var alpha: f32=uniforms.vDiffuseColor.a;\n#ifdef NORMAL\nvar normalW: vec3f=normalize(fragmentInputs.vNormalW);\n#else\nvar normalW: vec3f=normalize(cross(dpdx(fragmentInputs.vPositionW),dpdy(fragmentInputs.vPositionW)));\nnormalW=select(-normalW,normalW,dot(normalW,viewDirectionW)>=0.0);\n#endif\n#ifdef TWOSIDEDLIGHTING\nnormalW=select(-normalW,normalW,fragmentInputs.frontFacing);\n#endif\nvar uvOffset: vec2f= vec2f(0.0,0.0);\n#ifdef DIFFUSE\nbaseColor=TEXRD(diffuseSampler,diffuseSamplerSampler,fragmentInputs.vDiffuseUV+uvOffset);\n#if defined(ALPHATEST) && !defined(ALPHATEST_AFTERALLALPHACOMPUTATIONS)\nif (baseColor.a<uniforms.alphaCutOff) {discard;}\n#endif\n#ifdef ALPHAFROMDIFFUSE\nalpha*=baseColor.a;\n#endif\n#define CUSTOM_FRAGMENT_UPDATE_ALPHA\nbaseColor=vec4f(baseColor.rgb*uniforms.vDiffuseInfos.y,baseColor.a);\n#endif\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nbaseColor=vec4f(baseColor.rgb*fragmentInputs.vColor.rgb,baseColor.a);\n#endif\n#define CUSTOM_FRAGMENT_UPDATE_DIFFUSE\nvar baseAmbientColor: vec3f= vec3f(1.,1.,1.);\n#define CUSTOM_FRAGMENT_BEFORE_LIGHTS\nvar glossiness: f32=uniforms.vSpecularColor.a;var specularColor: vec3f=uniforms.vSpecularColor.rgb;\nvar diffuseBase: vec3f= vec3f(0.,0.,0.);var info: lightingInfo;\nvar shadow: f32=1.;var aggShadow: f32=0.;var numLights: f32=0.;\n${Array.from({length:4},((tt,jt)=>function(tt){const jt=`
     frame.lights[LITE_LIGHT$ {
-        bb
+        tt
       }
       _SLOT] `;return`
     #ifdef LIGHT$ {
-      bb
+      tt
     }\
     nvar diffuse$ {
-      bb
+      tt
     }: vec4f = $ {
-      wb
+      jt
     }.vLightDiffuse;\
     n #define CUSTOM_LIGHT$ {
-      bb
+      tt
     }
     _COLOR\ ninfo = computeLighting(viewDirectionW, normalW, $ {
-      wb
+      jt
     }.vLightData, diffuse$ {
-      bb
+      tt
     }.rgb, $ {
-      wb
+      jt
     }.vLightSpecular.rgb, diffuse$ {
-      bb
+      tt
     }.a, glossiness);\
     nshadow = 1.;\
     naggShadow += shadow;\
     nnumLights += 1.0;\
     ndiffuseBase += info.diffuse * shadow;\
-    n #endif`}(wb))).join("\n")}\naggShadow=aggShadow/numLights;var refractionColor: vec4f= vec4f(0.,0.,0.,1.);\nvar reflectionColor: vec4f= vec4f(0.,0.,0.,1.);\n#ifdef REFLECTION\nvar vReflectionUVW: vec3f=computeReflectionCoords( vec4f(fragmentInputs.vPositionW,1.0),normalW);\n#ifdef REFLECTIONMAP_OPPOSITEZ\nvReflectionUVW=vec3f(vReflectionUVW.x,vReflectionUVW.y,vReflectionUVW.z*-1.0);\n#endif\n#ifdef ROUGHNESS\nvar bias: f32=uniforms.vReflectionInfos.y;\nreflectionColor=textureSampleLevel(reflectionCubeSampler,reflectionCubeSamplerSampler,vReflectionUVW,bias);\n#else\nreflectionColor=textureSample(reflectionCubeSampler,reflectionCubeSamplerSampler,vReflectionUVW);\n#endif\n#ifdef LITE_REFLECTION_LUMINANCE\nreflectionColor=vec4f(reflectionColor.rrr,1.0);\n#endif\n#ifdef RGBDREFLECTION\nreflectionColor=vec4f(fromRGBD(reflectionColor),reflectionColor.a);\n#endif\n#ifdef IS_REFLECTION_LINEAR\nreflectionColor=vec4f(toGammaSpaceVec3(reflectionColor.rgb),reflectionColor.a);\n#endif\nreflectionColor=vec4f(reflectionColor.rgb*uniforms.vReflectionInfos.x,reflectionColor.a);\n#endif\n#ifdef OPACITY\nvar opacityMap: vec4f=TEXRD(opacitySampler,opacitySamplerSampler,fragmentInputs.vOpacityUV+uvOffset);\n#ifdef OPACITYRGB\nopacityMap=vec4f(opacityMap.rgb* vec3f(0.3,0.59,0.11),opacityMap.a);alpha*=(opacityMap.x+opacityMap.y+opacityMap.z)* uniforms.vOpacityInfos.y;\n#else\nalpha*=opacityMap.a*uniforms.vOpacityInfos.y;\n#endif\n#endif\n#if defined(VERTEXALPHA) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nalpha*=fragmentInputs.vColor.a;\n#endif\n#ifdef ALPHATEST\n#ifdef ALPHATEST_AFTERALLALPHACOMPUTATIONS\nif (alpha<uniforms.alphaCutOff) {discard;}\n#endif\n#ifndef ALPHABLEND\nalpha=1.0;\n#endif\n#endif\nvar emissiveColor: vec3f=uniforms.vEmissiveColor;\n#ifdef EMISSIVE\nemissiveColor+=TEXRD(emissiveSampler,emissiveSamplerSampler,fragmentInputs.vEmissiveUV+uvOffset).rgb*uniforms.vEmissiveInfos.y;\n#endif\n#ifdef EMISSIVEASILLUMINATION\nvar finalDiffuse: vec3f=clamp(diffuseBase*diffuseColor+uniforms.vAmbientColor,vec3f(0.0),vec3f(1.0))*baseColor.rgb;\n#else\n#ifdef LINKEMISSIVEWITHDIFFUSE\nvar finalDiffuse: vec3f=clamp((diffuseBase+emissiveColor)*diffuseColor+uniforms.vAmbientColor,vec3f(0.0),vec3f(1.0))*baseColor.rgb;\n#else\nvar finalDiffuse: vec3f=clamp(diffuseBase*diffuseColor+emissiveColor+uniforms.vAmbientColor,vec3f(0.0),vec3f(1.0))*baseColor.rgb;\n#endif\n#endif\nvar finalSpecular: vec3f= vec3f(0.0);\n#ifdef REFLECTIONOVERALPHA\nalpha=clamp(alpha+dot(reflectionColor.rgb, vec3f(0.3,0.59,0.11)),0.0,1.0);\n#endif\n#ifdef EMISSIVEASILLUMINATION\nvar color: vec4f= vec4f(clamp(finalDiffuse*baseAmbientColor+finalSpecular+reflectionColor.rgb+emissiveColor+refractionColor.rgb,vec3f(0.0),vec3f(1.0)),alpha);\n#else\nvar color: vec4f= vec4f(finalDiffuse*baseAmbientColor+finalSpecular+reflectionColor.rgb+refractionColor.rgb,alpha);\n#endif\n#define CUSTOM_FRAGMENT_BEFORE_FOG\ncolor=vec4f(max(color.rgb,vec3f(0.)),color.a);\n#ifdef FOG\nvar fog: f32=CalcFogFactor();\ncolor= vec4f(mix(frame.vFogColor,color.rgb,fog),color.a);\n#endif\ncolor=vec4f(color.rgb,color.a*mesh.visibility);\n#ifdef PREMULTIPLYALPHA\ncolor=vec4f(color.rgb*color.a, color.a);\n#endif\n#define CUSTOM_FRAGMENT_BEFORE_FRAGCOLOR\nfragmentOutputs.color=color;\n#define CUSTOM_FRAGMENT_MAIN_END\nreturn fragmentOutputs;\n}\n`, hH = /^([gimus]+)!/, zH = new Set;
+    n #endif`}(jt))).join("\n")}\naggShadow=aggShadow/numLights;var refractionColor: vec4f= vec4f(0.,0.,0.,1.);\nvar reflectionColor: vec4f= vec4f(0.,0.,0.,1.);\n#ifdef REFLECTION\nvar vReflectionUVW: vec3f=computeReflectionCoords( vec4f(fragmentInputs.vPositionW,1.0),normalW);\n#ifdef REFLECTIONMAP_OPPOSITEZ\nvReflectionUVW=vec3f(vReflectionUVW.x,vReflectionUVW.y,vReflectionUVW.z*-1.0);\n#endif\n#ifdef ROUGHNESS\nvar bias: f32=uniforms.vReflectionInfos.y;\nreflectionColor=textureSampleLevel(reflectionCubeSampler,reflectionCubeSamplerSampler,vReflectionUVW,bias);\n#else\nreflectionColor=textureSample(reflectionCubeSampler,reflectionCubeSamplerSampler,vReflectionUVW);\n#endif\n#ifdef LITE_REFLECTION_LUMINANCE\nreflectionColor=vec4f(reflectionColor.rrr,1.0);\n#endif\n#ifdef RGBDREFLECTION\nreflectionColor=vec4f(fromRGBD(reflectionColor),reflectionColor.a);\n#endif\n#ifdef IS_REFLECTION_LINEAR\nreflectionColor=vec4f(toGammaSpaceVec3(reflectionColor.rgb),reflectionColor.a);\n#endif\nreflectionColor=vec4f(reflectionColor.rgb*uniforms.vReflectionInfos.x,reflectionColor.a);\n#endif\n#ifdef OPACITY\nvar opacityMap: vec4f=TEXRD(opacitySampler,opacitySamplerSampler,fragmentInputs.vOpacityUV+uvOffset);\n#ifdef OPACITYRGB\nopacityMap=vec4f(opacityMap.rgb* vec3f(0.3,0.59,0.11),opacityMap.a);alpha*=(opacityMap.x+opacityMap.y+opacityMap.z)* uniforms.vOpacityInfos.y;\n#else\nalpha*=opacityMap.a*uniforms.vOpacityInfos.y;\n#endif\n#endif\n#if defined(VERTEXALPHA) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nalpha*=fragmentInputs.vColor.a;\n#endif\n#ifdef ALPHATEST\n#ifdef ALPHATEST_AFTERALLALPHACOMPUTATIONS\nif (alpha<uniforms.alphaCutOff) {discard;}\n#endif\n#ifndef ALPHABLEND\nalpha=1.0;\n#endif\n#endif\nvar emissiveColor: vec3f=uniforms.vEmissiveColor;\n#ifdef EMISSIVE\nemissiveColor+=TEXRD(emissiveSampler,emissiveSamplerSampler,fragmentInputs.vEmissiveUV+uvOffset).rgb*uniforms.vEmissiveInfos.y;\n#endif\n#ifdef EMISSIVEASILLUMINATION\nvar finalDiffuse: vec3f=clamp(diffuseBase*diffuseColor+uniforms.vAmbientColor,vec3f(0.0),vec3f(1.0))*baseColor.rgb;\n#else\n#ifdef LINKEMISSIVEWITHDIFFUSE\nvar finalDiffuse: vec3f=clamp((diffuseBase+emissiveColor)*diffuseColor+uniforms.vAmbientColor,vec3f(0.0),vec3f(1.0))*baseColor.rgb;\n#else\nvar finalDiffuse: vec3f=clamp(diffuseBase*diffuseColor+emissiveColor+uniforms.vAmbientColor,vec3f(0.0),vec3f(1.0))*baseColor.rgb;\n#endif\n#endif\nvar finalSpecular: vec3f= vec3f(0.0);\n#ifdef REFLECTIONOVERALPHA\nalpha=clamp(alpha+dot(reflectionColor.rgb, vec3f(0.3,0.59,0.11)),0.0,1.0);\n#endif\n#ifdef EMISSIVEASILLUMINATION\nvar color: vec4f= vec4f(clamp(finalDiffuse*baseAmbientColor+finalSpecular+reflectionColor.rgb+emissiveColor+refractionColor.rgb,vec3f(0.0),vec3f(1.0)),alpha);\n#else\nvar color: vec4f= vec4f(finalDiffuse*baseAmbientColor+finalSpecular+reflectionColor.rgb+refractionColor.rgb,alpha);\n#endif\n#define CUSTOM_FRAGMENT_BEFORE_FOG\ncolor=vec4f(max(color.rgb,vec3f(0.)),color.a);\n#ifdef FOG\nvar fog: f32=CalcFogFactor();\ncolor= vec4f(mix(frame.vFogColor,color.rgb,fog),color.a);\n#endif\ncolor=vec4f(color.rgb,color.a*mesh.visibility);\n#ifdef PREMULTIPLYALPHA\ncolor=vec4f(color.rgb*color.a, color.a);\n#endif\n#define CUSTOM_FRAGMENT_BEFORE_FRAGCOLOR\nfragmentOutputs.color=color;\n#define CUSTOM_FRAGMENT_MAIN_END\nreturn fragmentOutputs;\n}\n`, lq = /^([gimus]+)!/, Bq = new Set;
 
-    function XH(bb) {
-      zH.has(bb) || (zH.add(bb), console.warn(`Lite: no place for plugin code at ${bb} in the standard shader: it is left out`))
+    function Yq(tt) {
+      Bq.has(tt) || (Bq.add(tt), console.warn(`Lite: no place for plugin code at ${tt} in the standard shader: it is left out`))
     }
 
-    function xH(bb, wb) {
-      let Mb = bb;
-      const eb = new Map;
-      for (const [pb, Vb] of wb) {
-        var Hb;
-        eb.set(pb, `${null!==(Hb=eb.get(pb))&&void 0!==Hb?Hb:""}${Vb}\n`)
+    function Nq(tt, jt) {
+      let bt = tt;
+      const dt = new Map;
+      for (const [Kt, Wt] of jt) {
+        var qt;
+        dt.set(Kt, `${null!==(qt=dt.get(Kt))&&void 0!==qt?qt:""}${Wt}\n`)
       }
-      for (const [pb, Vb] of eb) {
-        if (!pb.startsWith("!")) {
-          const bb = `#define ${pb}`;
-          if (!Mb.includes(bb)) {
-            XH(pb);
+      for (const [Kt, Wt] of dt) {
+        if (!Kt.startsWith("!")) {
+          const tt = `#define ${Kt}`;
+          if (!bt.includes(tt)) {
+            Yq(Kt);
             continue
           }
-          Mb = Mb.replace(bb, (() => `\n${Vb}\n${bb}`));
+          bt = bt.replace(tt, (() => `\n${Wt}\n${tt}`));
           continue
         }
-        let bb = pb.substring(1),
-          wb = "g";
-        if (bb.startsWith("!")) wb = "", bb = bb.substring(1);
+        let tt = Kt.substring(1),
+          jt = "g";
+        if (tt.startsWith("!")) jt = "", tt = tt.substring(1);
         else {
-          const Mb = hH.exec(bb);
-          Mb && (wb = Mb[1], bb = bb.substring(wb.length + 1))
+          const bt = lq.exec(tt);
+          bt && (jt = bt[1], tt = tt.substring(jt.length + 1))
         }
-        const eb = new RegExp(bb, wb.includes("g") ? wb : `${wb}g`);
-        let Hb = eb.exec(Mb);
-        for (Hb || XH(pb); Hb;) {
-          const bb = Hb,
-            wb = Vb.replace(/\$(\d+)/g, ((wb, Mb) => Number(Mb) < bb.length ? bb[Number(Mb)] : ""));
-          Mb = Mb.substring(0, bb.index) + wb + Mb.substring(bb.index + bb[0].length), eb.lastIndex = bb.index + wb.length, Hb = eb.exec(Mb)
+        const dt = new RegExp(tt, jt.includes("g") ? jt : `${jt}g`);
+        let qt = dt.exec(bt);
+        for (qt || Yq(Kt); qt;) {
+          const tt = qt,
+            jt = Wt.replace(/\$(\d+)/g, ((jt, bt) => Number(bt) < tt.length ? tt[Number(bt)] : ""));
+          bt = bt.substring(0, tt.index) + jt + bt.substring(tt.index + tt[0].length), dt.lastIndex = tt.index + jt.length, qt = dt.exec(bt)
         }
       }
-      return Mb
+      return bt
     }
-    const jH = /\b(?:(attribute|uniform)|(?:(flat|linear|perspective)\s+)?(?:(center|centroid|sample)\s+)?varying)\s+(\w+)\s*:\s*([\w<>, ]+?)\s*;/g,
-      KH = /\bvar\s+(\w+)\s*:\s*sampler\s*;/g,
-      rH = /\bvar\s+(\w+)\s*:\s*(texture_\w+(?:<\s*f32\s*>)?)\s*;/g;
+    const vq = /\b(?:(attribute|uniform)|(?:(flat|linear|perspective)\s+)?(?:(center|centroid|sample)\s+)?varying)\s+(\w+)\s*:\s*([\w<>, ]+?)\s*;/g,
+      Oq = /\bvar\s+(\w+)\s*:\s*sampler\s*;/g,
+      Sq = /\bvar\s+(\w+)\s*:\s*(texture_\w+(?:<\s*f32\s*>)?)\s*;/g;
 
-    function RH(bb) {
-      const wb = {
+    function Mq(tt) {
+      const jt = {
         attributes: [],
         varyings: [],
         uniforms: [],
@@ -1905,421 +1905,421 @@ export const modules = {
         samplers: new Set,
         body: ""
       };
-      let Mb = bb.replace(jH, ((bb, Mb, eb, Hb, pb, Vb) => ("attribute" === Mb ? wb.attributes.push({
-        name: pb,
-        type: Vb
-      }) : void 0 === Mb ? wb.varyings.push({
-        name: pb,
-        type: Vb,
-        interpolation: cH(Vb, eb, Hb)
-      }) : wb.uniforms.push({
-        name: pb,
-        type: DH(Vb)
+      let bt = tt.replace(vq, ((tt, bt, dt, qt, Kt, Wt) => ("attribute" === bt ? jt.attributes.push({
+        name: Kt,
+        type: Wt
+      }) : void 0 === bt ? jt.varyings.push({
+        name: Kt,
+        type: Wt,
+        interpolation: cq(Wt, dt, qt)
+      }) : jt.uniforms.push({
+        name: Kt,
+        type: Hq(Wt)
       }), "")));
-      return Mb = Mb.replace(KH, ((bb, Mb) => (wb.samplers.add(Mb), ""))), Mb = Mb.replace(rH, ((bb, Mb, eb) => (wb.textures.push({
-        name: Mb,
-        type: eb
-      }), ""))), wb.body = Mb, wb
+      return bt = bt.replace(Oq, ((tt, bt) => (jt.samplers.add(bt), ""))), bt = bt.replace(Sq, ((tt, bt, dt) => (jt.textures.push({
+        name: bt,
+        type: dt
+      }), ""))), jt.body = bt, jt
     }
 
-    function DH(bb) {
-      const wb = bb.replace(/\s+/g, "").replace("vec2<f32>", "vec2f").replace("vec3<f32>", "vec3f").replace("vec4<f32>", "vec4f").replace("mat4x4<f32>", "mat4x4f"),
-        Mb = new Map([
+    function Hq(tt) {
+      const jt = tt.replace(/\s+/g, "").replace("vec2<f32>", "vec2f").replace("vec3<f32>", "vec3f").replace("vec4<f32>", "vec4f").replace("mat4x4<f32>", "mat4x4f"),
+        bt = new Map([
           ["f32", "float"],
           ["vec2f", "vec2"],
           ["vec3f", "vec3"],
           ["vec4f", "vec4"],
           ["mat4x4f", "mat4"]
-        ]).get(wb);
-      if (!Mb) throw new Error(`Lite: unsupported uniform type ${bb}`);
-      return Mb
+        ]).get(jt);
+      if (!bt) throw new Error(`Lite: unsupported uniform type ${tt}`);
+      return bt
     }
 
-    function cH(bb, wb, Mb) {
-      return void 0 === wb && void 0 === Mb ? /^(u32|i32|vec\du|vec\di|vec\d<[ui]32>)$/.test(bb.replace(/\s+/g, "")) ? "@interpolate(flat) " : "" : "flat" === wb ? "@interpolate(flat) " : `@interpolate(${null!==wb&&void 0!==wb?wb:"perspective"}, ${null!==Mb&&void 0!==Mb?Mb:"center"}) `
+    function cq(tt, jt, bt) {
+      return void 0 === jt && void 0 === bt ? /^(u32|i32|vec\du|vec\di|vec\d<[ui]32>)$/.test(tt.replace(/\s+/g, "")) ? "@interpolate(flat) " : "" : "flat" === jt ? "@interpolate(flat) " : `@interpolate(${null!==jt&&void 0!==jt?jt:"perspective"}, ${null!==bt&&void 0!==bt?bt:"center"}) `
     }
 
-    function YH(bb) {
-      return WH({
-        defines: bb.defines,
-        vertex: xH(sH, bb.vertexCode),
-        fragment: xH(mH, bb.fragmentCode),
-        members: [...eH, ...bb.defines.has("OPACITY") ? HH : [], ...bb.defines.has("EMISSIVE") ? pH : [], ...bb.pluginUniforms],
+    function sq(tt) {
+      return Gq({
+        defines: tt.defines,
+        vertex: Nq(Rq, tt.vertexCode),
+        fragment: Nq(zq, tt.fragmentCode),
+        members: [...Kq, ...tt.defines.has("OPACITY") ? Wq : [], ...tt.defines.has("EMISSIVE") ? Dq : [], ...tt.pluginUniforms],
         structName: "StandardUniforms"
       })
     }
 
-    function ZH(bb) {
-      const wb = bb.replace(/\breturn\s+fragmentOutputs\s*;/g, "return canvasOutputs();");
-      if (wb === bb) throw new Error("Lite: fragment main has no return");
-      return wb
+    function mq(tt) {
+      const jt = tt.replace(/\breturn\s+fragmentOutputs\s*;/g, "return canvasOutputs();");
+      if (jt === tt) throw new Error("Lite: fragment main has no return");
+      return jt
     }
-    const fH = `\nattribute position: vec3f;\n#ifdef VERTEXCOLOR\nattribute color: vec4f;\n#endif\n${UH}\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vColor: vec4f;\n#endif\n#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\nvertexInputs = input;\n#ifdef VERTEXCOLOR\nvar colorUpdated: vec4f=vertexInputs.color;\n#endif\n${tH}\nvar worldPos: vec4f=finalWorld*vec4f(vertexInputs.position,1.0);\nvertexOutputs.position=scene.viewProjection*worldPos;\n#ifdef FOG\nvertexOutputs.vFogDistance=(scene.view*worldPos).xyz;\n#endif\n${CH}\n${EH}\n}\n`,
-      AH = `\nuniform color: vec4f;\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vColor: vec4f;\n#endif\n#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n${FH}\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {\nfragmentInputs = input;\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvar color: vec4f=fragmentInputs.vColor;\n#else\nvar color: vec4f=uniforms.color;\n#endif\n#ifdef FOG\ncolor=vec4f(mix(frame.vFogColor,color.rgb,CalcFogFactor()),color.a);\n#endif\nfragmentOutputs.color=color;\nreturn fragmentOutputs;\n}\n`;
+    const eq = `\nattribute position: vec3f;\n#ifdef VERTEXCOLOR\nattribute color: vec4f;\n#endif\n${Iq}\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vColor: vec4f;\n#endif\n#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\nvertexInputs = input;\n#ifdef VERTEXCOLOR\nvar colorUpdated: vec4f=vertexInputs.color;\n#endif\n${Tq}\nvar worldPos: vec4f=finalWorld*vec4f(vertexInputs.position,1.0);\nvertexOutputs.position=scene.viewProjection*worldPos;\n#ifdef FOG\nvertexOutputs.vFogDistance=(scene.view*worldPos).xyz;\n#endif\n${nq}\n${oq}\n}\n`,
+      Uq = `\nuniform color: vec4f;\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vColor: vec4f;\n#endif\n#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n${rq}\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {\nfragmentInputs = input;\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvar color: vec4f=fragmentInputs.vColor;\n#else\nvar color: vec4f=uniforms.color;\n#endif\n#ifdef FOG\ncolor=vec4f(mix(frame.vFogColor,color.rgb,CalcFogFactor()),color.a);\n#endif\nfragmentOutputs.color=color;\nreturn fragmentOutputs;\n}\n`;
 
-    function WH(bb) {
-      const wb = bb.defines,
-        Mb = RH(iw(bb.vertex, wb)),
-        eb = RH(iw(bb.fragment, wb)),
-        Hb = new Map;
-      for (const mb of [...Mb.varyings, ...eb.varyings]) Hb.has(mb.name) || Hb.set(mb.name, mb);
-      const pb = [...Hb.values()].map(((bb, wb) => `\t@location(${wb}) ${bb.interpolation}${bb.name}: ${bb.type},`)),
-        Vb = [...bb.members];
-      for (const mb of [...Mb.uniforms, ...eb.uniforms]) Vb.some((bb => bb.name === mb.name)) || Vb.push(mb);
-      const gb = MH(bb.structName, Vb),
-        lb = [],
-        Lb = [];
-      let Ib = 1;
-      const Ob = new Set;
-      for (const mb of [...Mb.textures, ...eb.textures]) {
-        if (Ob.has(mb.name)) continue;
-        Ob.add(mb.name);
-        const bb = `${mb.name}Sampler`,
-          wb = Ib++,
-          Mb = Ib++,
-          eb = mb.type.startsWith("texture_2d_array") ? "2d-array" : mb.type.startsWith("texture_cube") ? "cube" : "2d";
-        lb.push({
-          name: mb.name,
-          binding: wb,
-          samplerBinding: Mb,
-          dimension: eb
-        }), Lb.push(`@group(2) @binding(${wb}) var ${mb.name}: ${mb.type};`), Lb.push(`@group(2) @binding(${Mb}) var ${bb}: sampler;`)
+    function Gq(tt) {
+      const jt = tt.defines,
+        bt = Mq(Xj(tt.vertex, jt)),
+        dt = Mq(Xj(tt.fragment, jt)),
+        qt = new Map;
+      for (const Rt of [...bt.varyings, ...dt.varyings]) qt.has(Rt.name) || qt.set(Rt.name, Rt);
+      const Kt = [...qt.values()].map(((tt, jt) => `\t@location(${jt}) ${tt.interpolation}${tt.name}: ${tt.type},`)),
+        Wt = [...tt.members];
+      for (const Rt of [...bt.uniforms, ...dt.uniforms]) Wt.some((tt => tt.name === Rt.name)) || Wt.push(Rt);
+      const Dt = qq(tt.structName, Wt),
+        Qt = [],
+        Ct = [];
+      let Jt = 1;
+      const Vt = new Set;
+      for (const Rt of [...bt.textures, ...dt.textures]) {
+        if (Vt.has(Rt.name)) continue;
+        Vt.add(Rt.name);
+        const tt = `${Rt.name}Sampler`,
+          jt = Jt++,
+          bt = Jt++,
+          dt = Rt.type.startsWith("texture_2d_array") ? "2d-array" : Rt.type.startsWith("texture_cube") ? "cube" : "2d";
+        Qt.push({
+          name: Rt.name,
+          binding: jt,
+          samplerBinding: bt,
+          dimension: dt
+        }), Ct.push(`@group(2) @binding(${jt}) var ${Rt.name}: ${Rt.type};`), Ct.push(`@group(2) @binding(${bt}) var ${tt}: sampler;`)
       }
-      for (const mb of [...Mb.samplers, ...eb.samplers])
-        if (!Ob.has(mb.replace(/Sampler$/, ""))) throw new Error(`Lite: sampler ${mb} has no texture`);
-      const Ub = [ve, OH, gb.wgsl, `@group(2) @binding(0) var<uniform> uniforms: ${bb.structName};`, ...Lb].join("\n"),
-        tb = Mb.attributes,
-        Cb = ["struct VertexInputs {", "\t@builtin(vertex_index) vertexIndex: u32,", "\t@builtin(instance_index) instanceIndex: u32,", ...Mb.attributes.map(((bb, wb) => `\t@location(${wb}) ${bb.name}: ${bb.type},`)), "}", "var<private> vertexInputs: VertexInputs;"].join("\n"),
-        Eb = ["struct FragmentInputs {", "\t@builtin(position) position: vec4f,", ...pb, "}", "var<private> vertexOutputs: FragmentInputs;"].join("\n"),
-        Fb = ["struct FragmentInputs {", "\t@builtin(position) position: vec4f,", ...eb.body.includes("fragmentInputs.frontFacing") ? ["\t@builtin(front_facing) frontFacing: bool,"] : [], ...pb, "}", "var<private> fragmentInputs: FragmentInputs;", "struct FragmentOutputs {", "\t@location(0) color: vec4f,", "}", "var<private> fragmentOutputs: FragmentOutputs;", Fw, "fn canvasOutputs() -> FragmentOutputs {", `\tif (${Ew}) {`, "\t\tfragmentOutputs.color.a = 1.0;", "\t}", "\treturn fragmentOutputs;", "}"].join("\n"),
-        Bb = bb => {
-          for (const wb of gb.stridedArrays) bb = bb.replace(new RegExp(`\\b${wb}\\s*\\[(.*?)\\]`, "g"), `${wb}[$1].el`);
-          return bb
+      for (const Rt of [...bt.samplers, ...dt.samplers])
+        if (!Vt.has(Rt.replace(/Sampler$/, ""))) throw new Error(`Lite: sampler ${Rt} has no texture`);
+      const pt = [Pd, pq, Dt.wgsl, `@group(2) @binding(0) var<uniform> uniforms: ${tt.structName};`, ...Ct].join("\n"),
+        It = bt.attributes,
+        Tt = ["struct VertexInputs {", "\t@builtin(vertex_index) vertexIndex: u32,", "\t@builtin(instance_index) instanceIndex: u32,", ...bt.attributes.map(((tt, jt) => `\t@location(${jt}) ${tt.name}: ${tt.type},`)), "}", "var<private> vertexInputs: VertexInputs;"].join("\n"),
+        nt = ["struct FragmentInputs {", "\t@builtin(position) position: vec4f,", ...Kt, "}", "var<private> vertexOutputs: FragmentInputs;"].join("\n"),
+        ot = ["struct FragmentInputs {", "\t@builtin(position) position: vec4f,", ...dt.body.includes("fragmentInputs.frontFacing") ? ["\t@builtin(front_facing) frontFacing: bool,"] : [], ...Kt, "}", "var<private> fragmentInputs: FragmentInputs;", "struct FragmentOutputs {", "\t@location(0) color: vec4f,", "}", "var<private> fragmentOutputs: FragmentOutputs;", oj, "fn canvasOutputs() -> FragmentOutputs {", `\tif (${nj}) {`, "\t\tfragmentOutputs.color.a = 1.0;", "\t}", "\treturn fragmentOutputs;", "}"].join("\n"),
+        rt = tt => {
+          for (const jt of Dt.stridedArrays) tt = tt.replace(new RegExp(`\\b${jt}\\s*\\[(.*?)\\]`, "g"), `${jt}[$1].el`);
+          return tt
         };
       return {
-        vertex: `${Ub}\n${Cb}\n${Eb}\n${Bb(Mb.body)}`,
-        fragment: `diagnostic(off, derivative_uniformity);\n${Ub}\n${Fb}\n${ZH((sb=Bb(eb.body),sb.includes("fragmentInputs.position")?sb.replace("fragmentInputs = input;","fragmentInputs = input;\nfragmentInputs.position.y = frame.outputHeight - fragmentInputs.position.y;"):sb))}`,
-        attributes: tb,
-        material: gb,
-        textures: lb
+        vertex: `${pt}\n${Tt}\n${nt}\n${rt(bt.body)}`,
+        fragment: `diagnostic(off, derivative_uniformity);\n${pt}\n${ot}\n${mq((it=rt(dt.body),it.includes("fragmentInputs.position")?it.replace("fragmentInputs = input;","fragmentInputs = input;\nfragmentInputs.position.y = frame.outputHeight - fragmentInputs.position.y;"):it))}`,
+        attributes: It,
+        material: Dt,
+        textures: Qt
       };
-      var sb
+      var it
     }
-    const JH = [6, 4, 5, 7, 6, 5, 0, 2, 3, 1, 0, 3, 5, 1, 3, 7, 5, 3, 0, 4, 6, 2, 0, 6, 3, 2, 6, 7, 3, 6, 0, 1, 5, 4, 0, 5],
-      SH = bb => ({
-        name: bb,
+    const xq = [6, 4, 5, 7, 6, 5, 0, 2, 3, 1, 0, 3, 5, 1, 3, 7, 5, 3, 0, 4, 6, 2, 0, 6, 3, 2, 6, 7, 3, 6, 0, 1, 5, 4, 0, 5],
+      hq = tt => ({
+        name: tt,
         type: "vec3"
       }),
-      NH = bb => ({
-        name: bb,
+      Zq = tt => ({
+        name: tt,
         type: "float"
       }),
-      vH = MH("EarthSkyUniforms", [SH("viewFrom"), NH("exposureScale"), SH("zenithOffset"), NH("fogOn"), SH("up"), NH("ditherOn"), SH("sun"), NH("turbidity"), SH("tint"), NH("rayleigh"), SH("sunDir"), NH("mieStrength"), SH("inScatterR"), NH("mieFocus"), SH("inScatterM"), NH("sunE"), SH("extinctionBeta"), NH("sunsetMix"), NH("mieScale"), NH("mieBase"), NH("mieSlope"), NH("sunDiscE"), NH("exposure")]),
-      QH = `${ve}\n${OH}\n${vH.wgsl}\n@group(2) @binding(0) var<uniform> sky: EarthSkyUniforms;\nstruct EarthSkyVarying {\n\t@builtin(position) position: vec4f,\n\t@location(0) worldPosition: vec3f,\n\t@location(1) fogDistance: vec3f,\n\t@location(2) tint: vec3f,\n}\n`,
-      GH = `\n@vertex\nfn main(@builtin(vertex_index) index: u32) -> EarthSkyVarying {\n\tlet corners = array<u32, 36>(${JH.join(", ")});\n\tlet corner = corners[index];\n\tlet position = vec3f(f32(corner & 1u), f32((corner >> 1u) & 1u), f32(corner >> 2u)) - 0.5;\n\tvar out: EarthSkyVarying;\n\tout.position = liteWorldLayer(scene.viewProjection * mesh.world * vec4f(position, 1.0));\n\tlet worldPosition = mesh.world * vec4f(position, 1.0);\n\tout.worldPosition = worldPosition.xyz;\n\tout.fogDistance = (scene.view * worldPosition).xyz;\n\tout.tint = sky.tint;\n\treturn out;\n}\n`,
-      qH = `\n${Fw}\nconst PI: f32 = 3.141592653589793238462643383279502884197169;\nconst SUN_DISC_COS: f32 = 0.999956676946448443553574619906976478926848692873900859324;\n${Object.entries(Qw).map((bb=>{let[wb,Mb]=bb;return`const TONE_${wb}: f32 = ${Mb};`})).join(" ")}\n\n// The rest of main's prelude, as it was, for sky pack overrides that use it; the default calls none of it\nconst WAVELENGTHS: vec3f = vec3f(680E-9, 550E-9, 450E-9);\nconst MIE_K: vec3f = vec3f(0.686, 0.678, 0.666);\nconst MIE_V: f32 = 4.0;\nconst RAYLEIGH_ZENITH_LENGTH: f32 = 8.4E3;\nconst MIE_ZENITH_LENGTH: f32 = 1.25E3;\nconst SUN_INTENSITY: f32 = 1000.0;\nconst SUN_CUTOFF: f32 = PI / 1.95;\nconst SUN_STEEPNESS: f32 = 1.5;\nconst TONE_WHITE: f32 = 1000.0;\n\nfn rayleighBeta() -> vec3f { return vec3f(0.0005) / vec3f(94, 40, 18); }\n\nfn rayleighPhase(cosTheta: f32) -> f32 { return (3.0 / (16.0 * PI)) * (1.0 + pow(cosTheta, 2.0)); }\n\nfn mieBeta(wavelengths: vec3f, k: vec3f, turbidity: f32) -> vec3f {\n\tvar c: f32 = (0.2 * turbidity) * 10E-18;\n\treturn 0.434 * c * PI * pow((2.0 * PI) / wavelengths, vec3f(MIE_V - 2.0)) * k;\n}\n\nfn henyeyGreenstein(cosTheta: f32, g: f32) -> f32 {\n\treturn (1.0 / (4.0 * PI)) * ((1.0 - pow(g, 2.0)) / pow(1.0 - 2.0 * g * cosTheta + pow(g, 2.0), 1.5));\n}\n\nfn sunIntensity(zenithAngleCos: f32) -> f32 {\n\treturn SUN_INTENSITY * max(0.0, 1.0 - exp((-(SUN_CUTOFF - acos(zenithAngleCos)) / SUN_STEEPNESS)));\n}\n\n// A sky shader pack can replace earthSkyRadiance (the scattering, over EarthSkyInput) or earthSkyColour (the tonemap) by\n// name. The prelude, EarthSkyInput and both signatures are main's, so a pack written against main compiles unchanged.\nstruct EarthSkyInput {\n\tview: vec3f, zenithView: vec3f, sun: vec3f, up: vec3f,\n\tturbidity: f32, rayleigh: f32, mieStrength: f32, mieFocus: f32,\n}\n\nfn filmic(x: vec3f) -> vec3f {\n\treturn ((x * (TONE_A * x + TONE_C * TONE_B) + TONE_D * TONE_E) / (x * (TONE_A * x + TONE_B) + TONE_D * TONE_F)) - TONE_E / TONE_F;\n}\n\n// The default reads input's view, zenithView and up, and the terms the CPU precomputes from the frame's uniforms\n// (earthSkyDerived.ts) straight from sky: they already include input's sun, turbidity, rayleigh, mieStrength and mieFocus.\nfn earthSkyRadiance(input: EarthSkyInput) -> vec3f {\n\t// cos(acos(x)) is x: the Rayleigh and Mie optical lengths share this denominator\n\tlet cosZenith = max(0.0, dot(input.up, input.zenithView));\n\tlet zenithAngle = acos(cosZenith);\n\tlet opticalLength = 1.0 / (cosZenith + 0.15 * pow(93.885 - ((zenithAngle * 180.0) / PI), -1.253));\n\tlet extinction = exp(-sky.extinctionBeta * opticalLength);\n\tlet cosTheta = dot(input.view, sky.sunDir);\n\tlet rCos = cosTheta * 0.5 + 0.5;\n\tlet rPhase = (3.0 / (16.0 * PI)) * (1.0 + rCos * rCos);\n\tlet mBase = sky.mieBase - sky.mieSlope * cosTheta;\n\tlet mPhase = sky.mieScale * inverseSqrt(mBase) / mBase;\n\tlet scattered = sky.inScatterR * rPhase + sky.inScatterM * mPhase;\n\tlet lit = scattered * (1.0 - extinction);\n\tlet inScattered = lit * sqrt(lit) * mix(vec3f(1.0), sqrt(scattered * extinction), vec3f(sky.sunsetMix));\n\tlet sunDisc = smoothstep(SUN_DISC_COS, SUN_DISC_COS + 0.00002, cosTheta);\n\tlet night = (0.1 + sky.sunDiscE * sunDisc) * extinction;\n\treturn (inScattered + night) * 0.04 + vec3f(0.0, 0.001, 0.0025) * 0.3;\n}\n\n// The contract for overrides: exposure is SkyMaterial's luminance (main passes sky.exposure), as Babylon's tonemap reads it.\n// The default tonemaps with the frame's precomputed sky.exposureScale, its log2(2 / exposure^4), written together with it.\nfn earthSkyColour(radiance: vec3f, exposure: f32) -> vec3f {\n\treturn filmic(sky.exposureScale * radiance) * ${Gw};\n}\n\nfn ditherOffset(seed: vec2f, variance: f32) -> f32 {\n\tlet rand: f32 = fract(sin(dot(seed.xy, vec2f(12.9898, 78.233))) * 43758.5453);\n\tlet normVariance: f32 = variance / 255.0;\n\treturn mix(-normVariance, normVariance, rand);\n}\n\nfn fogFactor(fromEye: vec3f) -> f32 {\n\tvar fogCoeff: f32 = 1.0;\n\tlet fogStart = frame.vFogInfos.y;\n\tlet fogEnd = frame.vFogInfos.z;\n\tlet fogDensity = frame.vFogInfos.w;\n\tlet dist = length(fromEye);\n\tif (3.0 == frame.vFogInfos.x) {\n\t\tfogCoeff = (fogEnd - dist) / (fogEnd - fogStart);\n\t} else if (1.0 == frame.vFogInfos.x) {\n\t\tfogCoeff = 1.0 / pow(2.71828, dist * fogDensity);\n\t} else if (2.0 == frame.vFogInfos.x) {\n\t\tfogCoeff = 1.0 / pow(2.71828, dist * dist * fogDensity * fogDensity);\n\t}\n\treturn clamp(fogCoeff, 0.0, 1.0);\n}\n\n@fragment\nfn main(input: EarthSkyVarying) -> @location(0) vec4f {\n\tlet toSky = input.worldPosition - sky.viewFrom;\n\tlet radiance = earthSkyRadiance(EarthSkyInput(normalize(toSky), normalize(toSky + sky.zenithOffset), sky.sun, sky.up, sky.turbidity, sky.rayleigh, sky.mieStrength, sky.mieFocus));\n\t// Parity: off, the dither and fog branches are skipped, as Babylon leaves them out with its defines; the dither reads the WebGL frag coord, as in Babylon\n\tvar dither = 0.0;\n\tif (sky.ditherOn != 0.0) { dither = ditherOffset(vec2f(input.position.x, frame.outputHeight - input.position.y), 0.5); }\n\tvar colour = clamp(vec4f(earthSkyColour(radiance, sky.exposure) * input.tint + dither, 1.0), vec4f(0.0), vec4f(1.0));\n\tif (sky.fogOn != 0.0) { colour = vec4f(mix(frame.vFogColor, colour.rgb, fogFactor(input.fogDistance)), colour.a); }\n\t// The canvas's alpha on the unblended pipeline it draws in (canvasFragment)\n\tif (${Ew}) { colour.a = 1.0; }\n\treturn colour;\n}\n`;
-    var aH = Mb(38281);
-    const iH = new aH.YC,
-      uH = new aH.YC,
-      dH = new aH.Quaternion,
-      PH = new Float64Array(3),
-      nH = new class {
+      Pq = qq("EarthSkyUniforms", [hq("viewFrom"), Zq("exposureScale"), hq("zenithOffset"), Zq("fogOn"), hq("up"), Zq("ditherOn"), hq("sun"), Zq("turbidity"), hq("tint"), Zq("rayleigh"), hq("sunDir"), Zq("mieStrength"), hq("inScatterR"), Zq("mieFocus"), hq("inScatterM"), Zq("sunE"), hq("extinctionBeta"), Zq("sunsetMix"), Zq("mieScale"), Zq("mieBase"), Zq("mieSlope"), Zq("sunDiscE"), Zq("exposure")]),
+      uq = `${Pd}\n${pq}\n${Pq.wgsl}\n@group(2) @binding(0) var<uniform> sky: EarthSkyUniforms;\nstruct EarthSkyVarying {\n\t@builtin(position) position: vec4f,\n\t@location(0) worldPosition: vec3f,\n\t@location(1) fogDistance: vec3f,\n\t@location(2) tint: vec3f,\n}\n`,
+      gq = `\n@vertex\nfn main(@builtin(vertex_index) index: u32) -> EarthSkyVarying {\n\tlet corners = array<u32, 36>(${xq.join(", ")});\n\tlet corner = corners[index];\n\tlet position = vec3f(f32(corner & 1u), f32((corner >> 1u) & 1u), f32(corner >> 2u)) - 0.5;\n\tvar out: EarthSkyVarying;\n\tout.position = liteWorldLayer(scene.viewProjection * mesh.world * vec4f(position, 1.0));\n\tlet worldPosition = mesh.world * vec4f(position, 1.0);\n\tout.worldPosition = worldPosition.xyz;\n\tout.fogDistance = (scene.view * worldPosition).xyz;\n\tout.tint = sky.tint;\n\treturn out;\n}\n`,
+      Xq = `\n${oj}\nconst PI: f32 = 3.141592653589793238462643383279502884197169;\nconst SUN_DISC_COS: f32 = 0.999956676946448443553574619906976478926848692873900859324;\n${Object.entries(Zj).map((tt=>{let[jt,bt]=tt;return`const TONE_${jt}: f32 = ${bt};`})).join(" ")}\n\n// The rest of main's prelude, as it was, for sky pack overrides that use it; the default calls none of it\nconst WAVELENGTHS: vec3f = vec3f(680E-9, 550E-9, 450E-9);\nconst MIE_K: vec3f = vec3f(0.686, 0.678, 0.666);\nconst MIE_V: f32 = 4.0;\nconst RAYLEIGH_ZENITH_LENGTH: f32 = 8.4E3;\nconst MIE_ZENITH_LENGTH: f32 = 1.25E3;\nconst SUN_INTENSITY: f32 = 1000.0;\nconst SUN_CUTOFF: f32 = PI / 1.95;\nconst SUN_STEEPNESS: f32 = 1.5;\nconst TONE_WHITE: f32 = 1000.0;\n\nfn rayleighBeta() -> vec3f { return vec3f(0.0005) / vec3f(94, 40, 18); }\n\nfn rayleighPhase(cosTheta: f32) -> f32 { return (3.0 / (16.0 * PI)) * (1.0 + pow(cosTheta, 2.0)); }\n\nfn mieBeta(wavelengths: vec3f, k: vec3f, turbidity: f32) -> vec3f {\n\tvar c: f32 = (0.2 * turbidity) * 10E-18;\n\treturn 0.434 * c * PI * pow((2.0 * PI) / wavelengths, vec3f(MIE_V - 2.0)) * k;\n}\n\nfn henyeyGreenstein(cosTheta: f32, g: f32) -> f32 {\n\treturn (1.0 / (4.0 * PI)) * ((1.0 - pow(g, 2.0)) / pow(1.0 - 2.0 * g * cosTheta + pow(g, 2.0), 1.5));\n}\n\nfn sunIntensity(zenithAngleCos: f32) -> f32 {\n\treturn SUN_INTENSITY * max(0.0, 1.0 - exp((-(SUN_CUTOFF - acos(zenithAngleCos)) / SUN_STEEPNESS)));\n}\n\n// A sky shader pack can replace earthSkyRadiance (the scattering, over EarthSkyInput) or earthSkyColour (the tonemap) by\n// name. The prelude, EarthSkyInput and both signatures are main's, so a pack written against main compiles unchanged.\nstruct EarthSkyInput {\n\tview: vec3f, zenithView: vec3f, sun: vec3f, up: vec3f,\n\tturbidity: f32, rayleigh: f32, mieStrength: f32, mieFocus: f32,\n}\n\nfn filmic(x: vec3f) -> vec3f {\n\treturn ((x * (TONE_A * x + TONE_C * TONE_B) + TONE_D * TONE_E) / (x * (TONE_A * x + TONE_B) + TONE_D * TONE_F)) - TONE_E / TONE_F;\n}\n\n// The default reads input's view, zenithView and up, and the terms the CPU precomputes from the frame's uniforms\n// (earthSkyDerived.ts) straight from sky: they already include input's sun, turbidity, rayleigh, mieStrength and mieFocus.\nfn earthSkyRadiance(input: EarthSkyInput) -> vec3f {\n\t// cos(acos(x)) is x: the Rayleigh and Mie optical lengths share this denominator\n\tlet cosZenith = max(0.0, dot(input.up, input.zenithView));\n\tlet zenithAngle = acos(cosZenith);\n\tlet opticalLength = 1.0 / (cosZenith + 0.15 * pow(93.885 - ((zenithAngle * 180.0) / PI), -1.253));\n\tlet extinction = exp(-sky.extinctionBeta * opticalLength);\n\tlet cosTheta = dot(input.view, sky.sunDir);\n\tlet rCos = cosTheta * 0.5 + 0.5;\n\tlet rPhase = (3.0 / (16.0 * PI)) * (1.0 + rCos * rCos);\n\tlet mBase = sky.mieBase - sky.mieSlope * cosTheta;\n\tlet mPhase = sky.mieScale * inverseSqrt(mBase) / mBase;\n\tlet scattered = sky.inScatterR * rPhase + sky.inScatterM * mPhase;\n\tlet lit = scattered * (1.0 - extinction);\n\tlet inScattered = lit * sqrt(lit) * mix(vec3f(1.0), sqrt(scattered * extinction), vec3f(sky.sunsetMix));\n\tlet sunDisc = smoothstep(SUN_DISC_COS, SUN_DISC_COS + 0.00002, cosTheta);\n\tlet night = (0.1 + sky.sunDiscE * sunDisc) * extinction;\n\treturn (inScattered + night) * 0.04 + vec3f(0.0, 0.001, 0.0025) * 0.3;\n}\n\n// The contract for overrides: exposure is SkyMaterial's luminance (main passes sky.exposure), as Babylon's tonemap reads it.\n// The default tonemaps with the frame's precomputed sky.exposureScale, its log2(2 / exposure^4), written together with it.\nfn earthSkyColour(radiance: vec3f, exposure: f32) -> vec3f {\n\treturn filmic(sky.exposureScale * radiance) * ${Pj};\n}\n\nfn ditherOffset(seed: vec2f, variance: f32) -> f32 {\n\tlet rand: f32 = fract(sin(dot(seed.xy, vec2f(12.9898, 78.233))) * 43758.5453);\n\tlet normVariance: f32 = variance / 255.0;\n\treturn mix(-normVariance, normVariance, rand);\n}\n\nfn fogFactor(fromEye: vec3f) -> f32 {\n\tvar fogCoeff: f32 = 1.0;\n\tlet fogStart = frame.vFogInfos.y;\n\tlet fogEnd = frame.vFogInfos.z;\n\tlet fogDensity = frame.vFogInfos.w;\n\tlet dist = length(fromEye);\n\tif (3.0 == frame.vFogInfos.x) {\n\t\tfogCoeff = (fogEnd - dist) / (fogEnd - fogStart);\n\t} else if (1.0 == frame.vFogInfos.x) {\n\t\tfogCoeff = 1.0 / pow(2.71828, dist * fogDensity);\n\t} else if (2.0 == frame.vFogInfos.x) {\n\t\tfogCoeff = 1.0 / pow(2.71828, dist * dist * fogDensity * fogDensity);\n\t}\n\treturn clamp(fogCoeff, 0.0, 1.0);\n}\n\n@fragment\nfn main(input: EarthSkyVarying) -> @location(0) vec4f {\n\tlet toSky = input.worldPosition - sky.viewFrom;\n\tlet radiance = earthSkyRadiance(EarthSkyInput(normalize(toSky), normalize(toSky + sky.zenithOffset), sky.sun, sky.up, sky.turbidity, sky.rayleigh, sky.mieStrength, sky.mieFocus));\n\t// Parity: off, the dither and fog branches are skipped, as Babylon leaves them out with its defines; the dither reads the WebGL frag coord, as in Babylon\n\tvar dither = 0.0;\n\tif (sky.ditherOn != 0.0) { dither = ditherOffset(vec2f(input.position.x, frame.outputHeight - input.position.y), 0.5); }\n\tvar colour = clamp(vec4f(earthSkyColour(radiance, sky.exposure) * input.tint + dither, 1.0), vec4f(0.0), vec4f(1.0));\n\tif (sky.fogOn != 0.0) { colour = vec4f(mix(frame.vFogColor, colour.rgb, fogFactor(input.fogDistance)), colour.a); }\n\t// The canvas's alpha on the unblended pipeline it draws in (canvasFragment)\n\tif (${nj}) { colour.a = 1.0; }\n\treturn colour;\n}\n`;
+    var Eq = bt(38543);
+    const Fq = new Eq.sI,
+      yq = new Eq.sI,
+      Lq = new Eq.Quaternion,
+      kq = new Float64Array(3),
+      fq = new class {
         constructor() {
           this.sunDir = new Float64Array(3), this.sunE = 0, this.inScatterR = new Float64Array(3), this.inScatterM = new Float64Array(3), this.extinctionBeta = new Float64Array(3), this.sunsetMix = 0, this.sunDiscE = 0, this.mieScale = 0, this.mieBase = 0, this.mieSlope = 0
         }
       },
-      yH = new Float64Array(16);
+      wq = new Float64Array(16);
 
-    function oH(bb, wb, Mb) {
-      const eb = Mb.worldMatrix;
-      var Hb;
-      bb.updateFloat3("viewFrom", eb[12], eb[13], eb[14]), bb.updateFloatsFrom("zenithOffset", wb.cameraOffset, 0, 3), bb.updateFloatsFrom("up", wb.up, 0, 3), wb.luminance > 0 && (bb.updateFloat("exposure", wb.luminance), bb.updateFloat("exposureScale", (Hb = wb.luminance, Math.log2(2 / Math.pow(Hb, 4))))), bb.updateFloat("turbidity", wb.turbidity), bb.updateFloat("rayleigh", wb.rayleigh), bb.updateFloat("mieStrength", wb.mieCoefficient), bb.updateFloat("mieFocus", wb.mieDirectionalG), bb.updateFloatsFrom("tint", wb.tint, 0, 3), bb.updateFloat("fogOn", wb.fog && Mb.fogEnabled && 0 !== Mb.fogMode ? 1 : 0), bb.updateFloat("ditherOn", wb.dithering ? 1 : 0);
-      const pb = wb.sunPosition;
-      if (iH.set(pb[0], pb[1], pb[2]), !wb.useSunPosition) {
-        const bb = Math.PI * (wb.inclination - .5),
-          Mb = 2 * Math.PI * (wb.azimuth - .5);
-        iH.set(wb.distance * Math.cos(Mb) * Math.cos(bb), wb.distance * Math.sin(-bb), wb.distance * Math.sin(Mb) * Math.cos(bb)), aH.Quaternion.FromUnitVectorsToRef(aH.YC.UpReadOnly, uH.set(wb.up[0], wb.up[1], wb.up[2]), dH), iH.rotateByQuaternionToRef(dH, iH)
+    function Aq(tt, jt, bt) {
+      const dt = bt.worldMatrix;
+      var qt;
+      tt.updateFloat3("viewFrom", dt[12], dt[13], dt[14]), tt.updateFloatsFrom("zenithOffset", jt.cameraOffset, 0, 3), tt.updateFloatsFrom("up", jt.up, 0, 3), jt.luminance > 0 && (tt.updateFloat("exposure", jt.luminance), tt.updateFloat("exposureScale", (qt = jt.luminance, Math.log2(2 / Math.pow(qt, 4))))), tt.updateFloat("turbidity", jt.turbidity), tt.updateFloat("rayleigh", jt.rayleigh), tt.updateFloat("mieStrength", jt.mieCoefficient), tt.updateFloat("mieFocus", jt.mieDirectionalG), tt.updateFloatsFrom("tint", jt.tint, 0, 3), tt.updateFloat("fogOn", jt.fog && bt.fogEnabled && 0 !== bt.fogMode ? 1 : 0), tt.updateFloat("ditherOn", jt.dithering ? 1 : 0);
+      const Kt = jt.sunPosition;
+      if (Fq.set(Kt[0], Kt[1], Kt[2]), !jt.useSunPosition) {
+        const tt = Math.PI * (jt.inclination - .5),
+          bt = 2 * Math.PI * (jt.azimuth - .5);
+        Fq.set(jt.distance * Math.cos(bt) * Math.cos(tt), jt.distance * Math.sin(-tt), jt.distance * Math.sin(bt) * Math.cos(tt)), Eq.Quaternion.FromUnitVectorsToRef(Eq.sI.UpReadOnly, yq.set(jt.up[0], jt.up[1], jt.up[2]), Lq), Fq.rotateByQuaternionToRef(Lq, Fq)
       }
-      bb.updateVector3("sun", iH), PH[0] = iH.x, PH[1] = iH.y, PH[2] = iH.z;
-      const Vb = vw(wb, PH, nH);
-      bb.updateFloatsFrom("sunDir", Vb.sunDir, 0, 3), bb.updateFloat("sunE", Vb.sunE), bb.updateFloatsFrom("inScatterR", Vb.inScatterR, 0, 3), bb.updateFloatsFrom("inScatterM", Vb.inScatterM, 0, 3), bb.updateFloatsFrom("extinctionBeta", Vb.extinctionBeta, 0, 3), bb.updateFloat("sunsetMix", Vb.sunsetMix), bb.updateFloat("sunDiscE", Vb.sunDiscE), bb.updateFloat("mieScale", Vb.mieScale), bb.updateFloat("mieBase", Vb.mieBase), bb.updateFloat("mieSlope", Vb.mieSlope)
+      tt.updateVector3("sun", Fq), kq[0] = Fq.x, kq[1] = Fq.y, kq[2] = Fq.z;
+      const Wt = hj(jt, kq, fq);
+      tt.updateFloatsFrom("sunDir", Wt.sunDir, 0, 3), tt.updateFloat("sunE", Wt.sunE), tt.updateFloatsFrom("inScatterR", Wt.inScatterR, 0, 3), tt.updateFloatsFrom("inScatterM", Wt.inScatterM, 0, 3), tt.updateFloatsFrom("extinctionBeta", Wt.extinctionBeta, 0, 3), tt.updateFloat("sunsetMix", Wt.sunsetMix), tt.updateFloat("sunDiscE", Wt.sunDiscE), tt.updateFloat("mieScale", Wt.mieScale), tt.updateFloat("mieBase", Wt.mieBase), tt.updateFloat("mieSlope", Wt.mieSlope)
     }
 
-    function TH(bb, wb) {
-      const Mb = yH;
-      Mb[0] = wb.far, Mb[5] = wb.far, Mb[10] = wb.far, Mb[15] = 1;
-      const eb = bb.infiniteDistance;
-      for (let Hb = 0; Hb < 3; Hb++) Mb[12 + Hb] = bb.position[Hb] + (eb ? wb.worldMatrix[12 + Hb] : 0);
-      return yH
+    function tK(tt, jt) {
+      const bt = wq;
+      bt[0] = jt.far, bt[5] = jt.far, bt[10] = jt.far, bt[15] = 1;
+      const dt = tt.infiniteDistance;
+      for (let qt = 0; qt < 3; qt++) bt[12 + qt] = tt.position[qt] + (dt ? jt.worldMatrix[12 + qt] : 0);
+      return wq
     }
-    class kH {
+    class jK {
       constructor() {
         this.pipeline = null, this.materialGroup = null, this.packGroup = null, this.vertexBuffers = [], this.vertexOffsets = [], this.indexBuffer = null
       }
       reset() {
         this.pipeline = null, this.materialGroup = null, this.packGroup = null, this.vertexBuffers.length = 0, this.vertexOffsets.length = 0, this.indexBuffer = null
       }
-      bind(bb, wb, Mb, eb, Hb) {
-        Mb !== this.pipeline && (bb.setPipeline(Mb), this.pipeline = Mb), bb.setBindGroup(1, eb, [Hb]);
-        const pb = wb.material.bindGroup;
-        pb !== this.materialGroup && (bb.setBindGroup(2, pb), this.materialGroup = pb);
-        const Vb = wb.program.packGroup;
-        Vb && Vb !== this.packGroup && (bb.setBindGroup(ow.g, Vb), this.packGroup = Vb);
+      bind(tt, jt, bt, dt, qt) {
+        bt !== this.pipeline && (tt.setPipeline(bt), this.pipeline = bt), tt.setBindGroup(1, dt, [qt]);
+        const Kt = jt.material.bindGroup;
+        Kt !== this.materialGroup && (tt.setBindGroup(2, Kt), this.materialGroup = Kt);
+        const Wt = jt.program.packGroup;
+        Wt && Wt !== this.packGroup && (tt.setBindGroup(fj.f, Wt), this.packGroup = Wt);
         const {
-          vertexBuffers: gb,
-          vertexOffsets: lb
+          vertexBuffers: Dt,
+          vertexOffsets: Qt
         } = this;
-        for (let Lb = 0; Lb < wb.vertexBuffers.length; Lb++) gb[Lb] === wb.vertexBuffers[Lb] && lb[Lb] === wb.vertexOffsets[Lb] || (bb.setVertexBuffer(Lb, wb.vertexBuffers[Lb], wb.vertexOffsets[Lb]), gb[Lb] = wb.vertexBuffers[Lb], lb[Lb] = wb.vertexOffsets[Lb]);
-        wb.indexBuffer && wb.indexBuffer !== this.indexBuffer && (bb.setIndexBuffer(wb.indexBuffer, wb.indexFormat), this.indexBuffer = wb.indexBuffer)
+        for (let Ct = 0; Ct < jt.vertexBuffers.length; Ct++) Dt[Ct] === jt.vertexBuffers[Ct] && Qt[Ct] === jt.vertexOffsets[Ct] || (tt.setVertexBuffer(Ct, jt.vertexBuffers[Ct], jt.vertexOffsets[Ct]), Dt[Ct] = jt.vertexBuffers[Ct], Qt[Ct] = jt.vertexOffsets[Ct]);
+        jt.indexBuffer && jt.indexBuffer !== this.indexBuffer && (tt.setIndexBuffer(jt.indexBuffer, jt.indexFormat), this.indexBuffer = jt.indexBuffer)
       }
     }
-    class bp {
-      constructor(bb, wb, Mb, eb) {
-        this.modelMeshes = bb, this.Sbb = wb, this.maker = Mb, this.warnOnce = eb, this.skyDraws = [], this.opaqueDraws = [], this.transparentDraws = [], this.frontDraws = [], this.warnIfNotDrawn = (bb, wb) => {
-          (wb < -1 || wb > 1) && this.warnOnce(`group:${wb}`, `rendering group ${wb} is not drawn`)
+    class bK {
+      constructor(tt, jt, bt, dt) {
+        this.modelMeshes = tt, this.Ftt = jt, this.maker = bt, this.warnOnce = dt, this.skyDraws = [], this.opaqueDraws = [], this.transparentDraws = [], this.frontDraws = [], this.warnIfNotDrawn = (tt, jt) => {
+          (jt < -1 || jt > 1) && this.warnOnce(`group:${jt}`, `rendering group ${jt} is not drawn`)
         }
       }
       clear() {
         this.skyDraws.length = 0, this.opaqueDraws.length = 0, this.transparentDraws.length = 0, this.frontDraws.length = 0
       }
-      collect(bb) {
-        this.collectGroup(bb, -1, this.skyDraws, this.skyDraws, !0), this.collectGroup(bb, 0, this.opaqueDraws, this.transparentDraws, !1), this.collectGroup(bb, 1, this.frontDraws, this.frontDraws, !0), this.modelMeshes.forEachGroup(this.warnIfNotDrawn), this.Sbb.forEachGroup(this.warnIfNotDrawn), this.opaqueDraws.sort(wp), this.transparentDraws.sort(Mp)
+      collect(tt) {
+        this.collectGroup(tt, -1, this.skyDraws, this.skyDraws, !0), this.collectGroup(tt, 0, this.opaqueDraws, this.transparentDraws, !1), this.collectGroup(tt, 1, this.frontDraws, this.frontDraws, !0), this.modelMeshes.forEachGroup(this.warnIfNotDrawn), this.Ftt.forEachGroup(this.warnIfNotDrawn), this.opaqueDraws.sort(dK), this.transparentDraws.sort(qK)
       }
-      collectGroup(bb, wb, Mb, eb, Hb) {
-        const pb = this.modelMeshes.group(wb),
-          Vb = this.Sbb.group(wb),
-          gb = 0 === wb ? null === Vb || void 0 === Vb ? void 0 : Vb.opaque : void 0;
-        this.collectList(bb, null === pb || void 0 === pb ? void 0 : pb.opaque, gb || null === Vb || void 0 === Vb ? void 0 : Vb.opaque, wb, !1, Mb, Hb), gb && (this.Sbb.drawn += this.maker.bundleDraws(bb, gb, wb)), this.collectList(bb, null === pb || void 0 === pb ? void 0 : pb.alphaTest, void 0, wb, !1, Mb, Hb), this.collectList(bb, null === pb || void 0 === pb ? void 0 : pb.transparent, null === Vb || void 0 === Vb ? void 0 : Vb.transparent, wb, !0, eb, Hb)
+      collectGroup(tt, jt, bt, dt, qt) {
+        const Kt = this.modelMeshes.group(jt),
+          Wt = this.Ftt.group(jt),
+          Dt = 0 === jt ? null === Wt || void 0 === Wt ? void 0 : Wt.opaque : void 0;
+        this.collectList(tt, null === Kt || void 0 === Kt ? void 0 : Kt.opaque, Dt || null === Wt || void 0 === Wt ? void 0 : Wt.opaque, jt, !1, bt, qt), Dt && (this.Ftt.drawn += this.maker.bundleDraws(tt, Dt, jt)), this.collectList(tt, null === Kt || void 0 === Kt ? void 0 : Kt.alphaTest, void 0, jt, !1, bt, qt), this.collectList(tt, null === Kt || void 0 === Kt ? void 0 : Kt.transparent, null === Wt || void 0 === Wt ? void 0 : Wt.transparent, jt, !0, dt, qt)
       }
-      collectList(bb, wb, Mb, eb, Hb, pb, Vb) {
-        var gb;
-        const lb = pb.length;
-        wb && this.maker.pushDraws(bb, wb.units, wb.units.length, eb, Hb, pb, wb.rows), Mb && (this.Sbb.drawn += this.maker.pushDraws(bb, Mb, Mb.length, eb, Hb, pb));
-        const Lb = Hb ? null === (gb = this.modelMeshes.group(eb)) || void 0 === gb ? void 0 : gb.text : void 0;
-        Lb && this.maker.pushDraws(bb, Lb.units, Lb.units.length, eb, !0, pb, Lb.rows), Vb && ep(pb, lb)
-      }
-    }
-
-    function wp(bb, wb) {
-      return bb.program.id - wb.program.id || bb.material.owner.uniqueId - wb.material.owner.uniqueId
-    }
-
-    function Mp(bb, wb) {
-      return bb.material.owner.uniqueId - wb.material.owner.uniqueId
-    }
-
-    function ep(bb, wb) {
-      for (let Mb = wb + 1; Mb < bb.length; Mb++) {
-        const eb = bb[Mb];
-        let Hb = Mb - 1;
-        for (; Hb >= wb && Mp(bb[Hb], eb) > 0; Hb--) bb[Hb + 1] = bb[Hb];
-        bb[Hb + 1] = eb
+      collectList(tt, jt, bt, dt, qt, Kt, Wt) {
+        var Dt;
+        const Qt = Kt.length;
+        jt && this.maker.pushDraws(tt, jt.units, jt.units.length, dt, qt, Kt, jt.rows), bt && (this.Ftt.drawn += this.maker.pushDraws(tt, bt, bt.length, dt, qt, Kt));
+        const Ct = qt ? null === (Dt = this.modelMeshes.group(dt)) || void 0 === Dt ? void 0 : Dt.text : void 0;
+        Ct && this.maker.pushDraws(tt, Ct.units, Ct.units.length, dt, !0, Kt, Ct.rows), Wt && KK(Kt, Qt)
       }
     }
-    const Hp = {};
 
-    function pp(bb) {
-      return bb.hasThinInstances ? "thin" : bb.ypb || bb._userInstancedBuffersStorage ? "instanced" : "none"
+    function dK(tt, jt) {
+      return tt.program.id - jt.program.id || tt.material.owner.uniqueId - jt.material.owner.uniqueId
     }
 
-    function Vp(bb, wb, Mb) {
-      return bb ? (Mb._needUVs = !0, bb.optimizeUVAllocation && (0, Rb.D)(bb.matrix) ? (Mb[`${wb}DIRECTUV`] = bb.uvSet + 1, Mb[`MAINUV${bb.uvSet+1}`] = !0) : Mb[`${wb}DIRECTUV`] = 0, !0) : (Mb[`${wb}DIRECTUV`] = 0, !1)
+    function qK(tt, jt) {
+      return tt.material.owner.uniqueId - jt.material.owner.uniqueId
     }
 
-    function gp(bb) {
-      const wb = new Map;
-      for (const Mb in bb) {
-        if (95 === Mb.charCodeAt(0)) continue;
-        const eb = bb[Mb],
-          Hb = typeof eb;
-        "number" === Hb || "string" === Hb ? wb.set(Mb, String(eb)) : eb && "function" !== Hb && wb.set(Mb, !0)
+    function KK(tt, jt) {
+      for (let bt = jt + 1; bt < tt.length; bt++) {
+        const dt = tt[bt];
+        let qt = bt - 1;
+        for (; qt >= jt && qK(tt[qt], dt) > 0; qt--) tt[qt + 1] = tt[qt];
+        tt[qt + 1] = dt
       }
-      return wb
+    }
+    const WK = {};
+
+    function DK(tt) {
+      return tt.hasThinInstances ? "thin" : tt.JWt || tt._userInstancedBuffersStorage ? "instanced" : "none"
     }
 
-    function lp(bb) {
-      const wb = {
+    function aK(tt, jt, bt) {
+      return tt ? (bt._needUVs = !0, tt.optimizeUVAllocation && (0, St.I)(tt.matrix) ? (bt[`${jt}DIRECTUV`] = tt.uvSet + 1, bt[`MAINUV${tt.uvSet+1}`] = !0) : bt[`${jt}DIRECTUV`] = 0, !0) : (bt[`${jt}DIRECTUV`] = 0, !1)
+    }
+
+    function QK(tt) {
+      const jt = new Map;
+      for (const bt in tt) {
+        if (95 === bt.charCodeAt(0)) continue;
+        const dt = tt[bt],
+          qt = typeof dt;
+        "number" === qt || "string" === qt ? jt.set(bt, String(dt)) : dt && "function" !== qt && jt.set(bt, !0)
+      }
+      return jt
+    }
+
+    function CK(tt) {
+      const jt = {
         markAllAsDirty: () => {}
       };
       for (const {
-          defines: Mb
+          defines: bt
         }
-        of bb.features)
-        for (const bb in Mb) wb[bb] = Mb[bb];
-      return wb
+        of tt.features)
+        for (const tt in bt) jt[tt] = bt[tt];
+      return jt
     }
 
-    function Lp(bb) {
-      const wb = bb.parts.geometry;
-      return null !== wb && void 0 !== wb && wb.live ? wb : null
+    function JK(tt) {
+      const jt = tt.parts.geometry;
+      return null !== jt && void 0 !== jt && jt.live ? jt : null
     }
 
-    function Ip(bb) {
-      var wb;
-      return null !== (wb = Lp(bb)) && void 0 !== wb ? wb : Hp
+    function VK(tt) {
+      var jt;
+      return null !== (jt = JK(tt)) && void 0 !== jt ? jt : WK
     }
-    class Op {
-      constructor(bb, wb, Mb) {
-        let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-        this.resources = bb, this.warnOnce = wb, this.programWithModel = Mb, this.packFailed = eb, this.drawStates = new WeakMap, this.view = void 0, this.modelPackVariant = 0
+    class pK {
+      constructor(tt, jt, bt) {
+        let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+        this.resources = tt, this.warnOnce = jt, this.programWithModel = bt, this.packFailed = dt, this.drawStates = new WeakMap, this.view = void 0, this.modelPackVariant = 0
       }
-      programFor(bb, wb, Mb, eb, Hb) {
-        const pb = wb.owner;
-        let Vb = this.drawStates.get(wb);
-        if (!Vb) {
-          const bb = wb.parts.materials[wb.range];
-          if (!bb) return this.warnOnce("model", `${Mb.name} on ${pb.name} is not a model material, so it is not drawn on WebGPU (adoptModelMaterial); further ones are not reported`), null;
-          Vb = {
-            defines: lp(bb),
-            model: bb,
+      programFor(tt, jt, bt, dt, qt) {
+        const Kt = jt.owner;
+        let Wt = this.drawStates.get(jt);
+        if (!Wt) {
+          const tt = jt.parts.materials[jt.range];
+          if (!tt) return this.warnOnce("model", `${bt.name} on ${Kt.name} is not a model material, so it is not drawn on WebGPU (adoptModelMaterial); further ones are not reported`), null;
+          Wt = {
+            defines: CK(tt),
+            model: tt,
             modelVersion: -1,
             definesKey: "",
             program: null,
-            instancing: Hb,
-            groupId: eb,
+            instancing: qt,
+            groupId: dt,
             geometry: null,
             instanceLayout: null,
             definesBits: 0,
             packVariant: 0
-          }, this.drawStates.set(wb, Vb)
+          }, this.drawStates.set(jt, Wt)
         }
-        if (this.programCurrent(Vb, wb, Hb, eb)) return Vb.program;
+        if (this.programCurrent(Wt, jt, qt, dt)) return Wt.program;
         const {
-          model: gb
-        } = Vb, lb = Ip(wb), Lb = this.instanceLayout(pb, Hb), Ib = this.definesBits(pb);
-        if (!this.prepareModelDefines(bb, pb, gb, Vb.defines, eb, Hb)) return null;
-        Vb.instancing = Hb, Vb.groupId = eb, Vb.modelVersion = gb.version, Vb.geometry = lb, Vb.instanceLayout = Lb, Vb.definesBits = Ib;
-        const Ob = function(bb) {
-          let wb = "";
-          for (const [Mb, eb] of bb) wb += !0 === eb ? `${Mb};` : `${Mb}=${eb};`;
-          return wb
-        }(gp(Vb.defines));
-        return Ob === Vb.definesKey && Vb.packVariant === this.modelPackVariant && Vb.program && !this.packFailed(Vb.program) || (Vb.definesKey = Ob, Vb.packVariant = this.modelPackVariant, Vb.program = this.programWithModel(gb, Vb.defines, Ob)), Vb.program
+          model: Dt
+        } = Wt, Qt = VK(jt), Ct = this.instanceLayout(Kt, qt), Jt = this.definesBits(Kt);
+        if (!this.prepareModelDefines(tt, Kt, Dt, Wt.defines, dt, qt)) return null;
+        Wt.instancing = qt, Wt.groupId = dt, Wt.modelVersion = Dt.version, Wt.geometry = Qt, Wt.instanceLayout = Ct, Wt.definesBits = Jt;
+        const Vt = function(tt) {
+          let jt = "";
+          for (const [bt, dt] of tt) jt += !0 === dt ? `${bt};` : `${bt}=${dt};`;
+          return jt
+        }(QK(Wt.defines));
+        return Vt === Wt.definesKey && Wt.packVariant === this.modelPackVariant && Wt.program && !this.packFailed(Wt.program) || (Wt.definesKey = Vt, Wt.packVariant = this.modelPackVariant, Wt.program = this.programWithModel(Dt, Wt.defines, Vt)), Wt.program
       }
-      programCurrent(bb, wb, Mb, eb) {
-        return null !== bb.program && !this.packFailed(bb.program) && bb.instancing === Mb && bb.groupId === eb && this.definesHold(bb, wb, Mb)
+      programCurrent(tt, jt, bt, dt) {
+        return null !== tt.program && !this.packFailed(tt.program) && tt.instancing === bt && tt.groupId === dt && this.definesHold(tt, jt, bt)
       }
-      definesHold(bb, wb, Mb) {
-        return bb.modelVersion === bb.model.version && bb.geometry === Ip(wb) && bb.instanceLayout === this.instanceLayout(wb.owner, Mb) && bb.definesBits === this.definesBits(wb.owner) && bb.packVariant === this.modelPackVariant
+      definesHold(tt, jt, bt) {
+        return tt.modelVersion === tt.model.version && tt.geometry === VK(jt) && tt.instanceLayout === this.instanceLayout(jt.owner, bt) && tt.definesBits === this.definesBits(jt.owner) && tt.packVariant === this.modelPackVariant
       }
-      modelPackKind(bb) {
-        var wb;
-        return 0 === this.modelPackVariant ? null : null !== (wb = (0, Kb.w)(bb, jb.g.name)) && void 0 !== wb && wb.active ? "placed" : bb.item ? "item" : bb.lifeform ? "lifeform" : bb.box ? "box" : null
+      modelPackKind(tt) {
+        var jt;
+        return 0 === this.modelPackVariant ? null : null !== (jt = (0, vt.A)(tt, Nt.j.name)) && void 0 !== jt && jt.active ? "placed" : tt.item ? "item" : tt.lifeform ? "lifeform" : tt.box ? "box" : null
       }
-      instanceLayout(bb, wb) {
-        var Mb, eb, Hb;
-        return "thin" === wb ? null !== (Hb = this.resources.Cbb.get(bb)) && void 0 !== Hb ? Hb : null : "instanced" === wb && null !== (Mb = null === (eb = bb._userInstancedBuffersStorage) || void 0 === eb ? void 0 : eb.interleavedKinds) && void 0 !== Mb ? Mb : null
+      instanceLayout(tt, jt) {
+        var bt, dt, qt;
+        return "thin" === jt ? null !== (qt = this.resources.Stt.get(tt)) && void 0 !== qt ? qt : null : "instanced" === jt && null !== (bt = null === (dt = tt._userInstancedBuffersStorage) || void 0 === dt ? void 0 : dt.interleavedKinds) && void 0 !== bt ? bt : null
       }
-      definesBits(bb) {
-        const wb = this.view;
-        return (bb.visibility < 1 ? 1 : 0) | (bb.hasVertexAlpha ? 2 : 0) | (bb.applyFog ? 4 : 0) | (bb.useVertexColors ? 8 : 0) | (bb.nonUniformScaling ? 16 : 0) | (wb.fogEnabled && 0 !== wb.fogMode ? 32 : 0) | (wb.lightsEnabled ? 64 : 0) | wb.lightCount << 7
+      definesBits(tt) {
+        const jt = this.view;
+        return (tt.visibility < 1 ? 1 : 0) | (tt.hasVertexAlpha ? 2 : 0) | (tt.applyFog ? 4 : 0) | (tt.useVertexColors ? 8 : 0) | (tt.nonUniformScaling ? 16 : 0) | (jt.fogEnabled && 0 !== jt.fogMode ? 32 : 0) | (jt.lightsEnabled ? 64 : 0) | jt.lightCount << 7
       }
-      prepareLightDefines(bb, wb, Mb) {
-        let eb = 0;
-        if (this.view.lightsEnabled && !wb) {
-          const wb = Math.min(Mb, 4);
-          for (; eb < this.view.lightCount && (bb[`LIGHT${eb}`] = !0, bb[`LITE_LIGHT${eb}_SLOT`] = eb, eb++, bb._needNormals = !0, eb !== wb););
+      prepareLightDefines(tt, jt, bt) {
+        let dt = 0;
+        if (this.view.lightsEnabled && !jt) {
+          const jt = Math.min(bt, 4);
+          for (; dt < this.view.lightCount && (tt[`LIGHT${dt}`] = !0, tt[`LITE_LIGHT${dt}_SLOT`] = dt, dt++, tt._needNormals = !0, dt !== jt););
         }
-        for (let Hb = eb; Hb < 4; Hb++) bb[`LIGHT${Hb}`] = !1, bb[`LITE_LIGHT${Hb}_SLOT`] = void 0
+        for (let qt = dt; qt < 4; qt++) tt[`LIGHT${qt}`] = !1, tt[`LITE_LIGHT${qt}_SLOT`] = void 0
       }
-      prepareModelDefines(bb, wb, Mb, eb, Hb, pb) {
+      prepareModelDefines(tt, jt, bt, dt, qt, Kt) {
         const {
-          features: Vb
-        } = Mb;
-        eb._needNormals = !1, eb._needUVs = !1;
-        const gb = this.view;
-        this.prepareLightDefines(eb, Mb.disableLighting, Mb.maxSimultaneousLights), eb.MAINUV1 = !1, eb.MAINUV2 = !1;
-        const lb = Mb.diffuseTexture;
-        lb ? (eb._needUVs = !0, eb.DIFFUSE = !0, lb.optimizeUVAllocation && (0, Rb.D)(lb.matrix) ? (eb.DIFFUSEDIRECTUV = lb.uvSet + 1, eb[`MAINUV${lb.uvSet+1}`] = !0) : eb.DIFFUSEDIRECTUV = 0, lb.uvSet > 1 && this.warnOnce(`uvset:${Mb.name}`, `${Mb.name} samples UV set ${lb.uvSet+1}, which is not supported`)) : (eb.DIFFUSE = !1, eb.DIFFUSEDIRECTUV = 0);
-        const Lb = Mb.opacityTexture,
-          Ib = Mb.emissiveTexture;
-        eb.OPACITY = Vp(Lb, "OPACITY", eb), eb.OPACITYRGB = null !== Lb && Lb.getAlphaFromRGB, eb.EMISSIVE = Vp(Ib, "EMISSIVE", eb), (Lb && Lb.uvSet > 1 || Ib && Ib.uvSet > 1) && this.warnOnce(`uvset:${Mb.name}`, `${Mb.name} samples a UV set past 2, which is not supported`);
-        const Ob = Mb.reflectionTexture,
-          Ub = null !== Ob;
-        if (Ub) {
-          if (!this.resources.boundTexture(Ob)) return !1;
-          eb._needNormals = !0
+          features: Wt
+        } = bt;
+        dt._needNormals = !1, dt._needUVs = !1;
+        const Dt = this.view;
+        this.prepareLightDefines(dt, bt.disableLighting, bt.maxSimultaneousLights), dt.MAINUV1 = !1, dt.MAINUV2 = !1;
+        const Qt = bt.diffuseTexture;
+        Qt ? (dt._needUVs = !0, dt.DIFFUSE = !0, Qt.optimizeUVAllocation && (0, St.I)(Qt.matrix) ? (dt.DIFFUSEDIRECTUV = Qt.uvSet + 1, dt[`MAINUV${Qt.uvSet+1}`] = !0) : dt.DIFFUSEDIRECTUV = 0, Qt.uvSet > 1 && this.warnOnce(`uvset:${bt.name}`, `${bt.name} samples UV set ${Qt.uvSet+1}, which is not supported`)) : (dt.DIFFUSE = !1, dt.DIFFUSEDIRECTUV = 0);
+        const Ct = bt.opacityTexture,
+          Jt = bt.emissiveTexture;
+        dt.OPACITY = aK(Ct, "OPACITY", dt), dt.OPACITYRGB = null !== Ct && Ct.getAlphaFromRGB, dt.EMISSIVE = aK(Jt, "EMISSIVE", dt), (Ct && Ct.uvSet > 1 || Jt && Jt.uvSet > 1) && this.warnOnce(`uvset:${bt.name}`, `${bt.name} samples a UV set past 2, which is not supported`);
+        const Vt = bt.reflectionTexture,
+          pt = null !== Vt;
+        if (pt) {
+          if (!this.resources.boundTexture(Vt)) return !1;
+          dt._needNormals = !0
         }
-        eb.REFLECTION = Ub, eb.REFLECTIONMAP_3D = Ub, eb.REFLECTIONMAP_SKYBOX = Ub, eb.REFLECTIONMAP_OPPOSITEZ = Ub && (bb.useRightHandedSystem ? !Ob.invertZ : Ob.invertZ), eb.ROUGHNESS = Ub && Mb.roughness > 0, eb.REFLECTIONOVERALPHA = Ub && Mb.useReflectionOverAlpha, eb.LITE_REFLECTION_LUMINANCE = Ub && "cube" === Ob.source.kind && Ob.source.luminance, (wb.skeleton || wb.morphTargetManager) && this.warnOnce(`skin:${wb.name}`, `${wb.name} has bones or morph targets, which are not supported`), eb.FOG = Mb.fogEnabled && wb.applyFog && gb.fogEnabled && 0 !== gb.fogMode, eb.NONUNIFORMSCALING = wb.nonUniformScaling;
+        dt.REFLECTION = pt, dt.REFLECTIONMAP_3D = pt, dt.REFLECTIONMAP_SKYBOX = pt, dt.REFLECTIONMAP_OPPOSITEZ = pt && (tt.useRightHandedSystem ? !Vt.invertZ : Vt.invertZ), dt.ROUGHNESS = pt && bt.roughness > 0, dt.REFLECTIONOVERALPHA = pt && bt.useReflectionOverAlpha, dt.LITE_REFLECTION_LUMINANCE = pt && "cube" === Vt.source.kind && Vt.source.luminance, (jt.skeleton || jt.morphTargetManager) && this.warnOnce(`skin:${jt.name}`, `${jt.name} has bones or morph targets, which are not supported`), dt.FOG = bt.fogEnabled && jt.applyFog && Dt.fogEnabled && 0 !== Dt.fogMode, dt.NONUNIFORMSCALING = jt.nonUniformScaling;
         const {
-          visibility: tb,
-          hasVertexAlpha: Cb
-        } = wb;
-        eb.ALPHATEST = (0, Kb.R)(Mb, tb, Cb), eb.ALPHAFROMDIFFUSE = (0, Kb.gb)(Mb), eb.ALPHATEST_AFTERALLALPHACOMPUTATIONS = null !== Mb.transparencyMode, eb.ALPHABLEND = null === Mb.transparencyMode || (0, Kb.O)(Mb, tb, Cb), eb.PREMULTIPLYALPHA = 7 === Mb.alphaMode || 8 === Mb.alphaMode, eb.EMISSIVEASILLUMINATION = Mb.useEmissiveAsIllumination, eb.LINKEMISSIVEWITHDIFFUSE = Mb.linkEmissiveWithDiffuse, eb.TWOSIDEDLIGHTING = !Mb.backFaceCulling && Mb.twoSidedLighting, eb.INSTANCES = "none" !== pb, eb.THIN_INSTANCES = "thin" === pb, eb.LITE_FRONT_LAYER = Hb >= 1;
+          visibility: It,
+          hasVertexAlpha: Tt
+        } = jt;
+        dt.ALPHATEST = (0, vt.W)(bt, It, Tt), dt.ALPHAFROMDIFFUSE = (0, vt.gb)(bt), dt.ALPHATEST_AFTERALLALPHACOMPUTATIONS = null !== bt.transparencyMode, dt.ALPHABLEND = null === bt.transparencyMode || (0, vt.S)(bt, It, Tt), dt.PREMULTIPLYALPHA = 7 === bt.alphaMode || 8 === bt.alphaMode, dt.EMISSIVEASILLUMINATION = bt.useEmissiveAsIllumination, dt.LINKEMISSIVEWITHDIFFUSE = bt.linkEmissiveWithDiffuse, dt.TWOSIDEDLIGHTING = !bt.backFaceCulling && bt.twoSidedLighting, dt.INSTANCES = "none" !== Kt, dt.THIN_INSTANCES = "thin" === Kt, dt.LITE_FRONT_LAYER = qt >= 1;
         for (const {
-            feature: xb,
-            state: jb,
-            active: Kb
+            feature: Yt,
+            state: Nt,
+            active: vt
           }
-          of Vb) {
-          var Eb, Fb;
-          if (Kb) null === (Eb = (Fb = (0, Aw.e)(xb)).prepareDefinesBeforeAttributes) || void 0 === Eb || Eb.call(Fb, jb, eb, bb, wb)
+          of Wt) {
+          var nt, ot;
+          if (vt) null === (nt = (ot = (0, mj.i)(Yt)).prepareDefinesBeforeAttributes) || void 0 === nt || nt.call(ot, Nt, dt, tt, jt)
         }
-        this.modelPackKind(Mb) && (eb._needNormals = !0), eb.NORMAL = eb._needNormals && wb.isVerticesDataPresent("normal"), eb.UV1 = eb._needUVs && wb.isVerticesDataPresent("uv"), eb.UV2 = eb._needUVs && wb.isVerticesDataPresent("uv2");
-        const Bb = wb.useVertexColors && wb.isVerticesDataPresent("color");
-        eb.VERTEXCOLOR = Bb, eb.VERTEXALPHA = wb.hasVertexAlpha && Bb, eb.INSTANCESCOLOR = "none" !== pb && wb.isVerticesDataPresent("instanceColor");
+        this.modelPackKind(bt) && (dt._needNormals = !0), dt.NORMAL = dt._needNormals && jt.isVerticesDataPresent("normal"), dt.UV1 = dt._needUVs && jt.isVerticesDataPresent("uv"), dt.UV2 = dt._needUVs && jt.isVerticesDataPresent("uv2");
+        const rt = jt.useVertexColors && jt.isVerticesDataPresent("color");
+        dt.VERTEXCOLOR = rt, dt.VERTEXALPHA = jt.hasVertexAlpha && rt, dt.INSTANCESCOLOR = "none" !== Kt && jt.isVerticesDataPresent("instanceColor");
         for (const {
-            feature: xb,
-            state: jb,
-            active: Kb
+            feature: Yt,
+            state: Nt,
+            active: vt
           }
-          of Vb) {
-          var sb, mb;
-          if (Kb) null === (sb = (mb = (0, Aw.e)(xb)).prepareDefines) || void 0 === sb || sb.call(mb, jb, eb, bb, wb, Mb)
+          of Wt) {
+          var it, Rt;
+          if (vt) null === (it = (Rt = (0, mj.i)(Yt)).prepareDefines) || void 0 === it || it.call(Rt, Nt, dt, tt, jt, bt)
         }
-        const hb = bb.DC();
+        const zt = tt.HI();
         for (const {
-            feature: xb,
-            state: jb,
-            active: Kb
+            feature: Yt,
+            state: Nt,
+            active: vt
           }
-          of Vb) {
-          var zb, Xb;
-          if (Kb && !1 === (null === (zb = (Xb = (0, Aw.e)(xb)).isReadyForSubMesh) || void 0 === zb ? void 0 : zb.call(Xb, jb, eb, bb, hb))) return !1
+          of Wt) {
+          var lt, Bt;
+          if (vt && !1 === (null === (lt = (Bt = (0, mj.i)(Yt)).isReadyForSubMesh) || void 0 === lt ? void 0 : lt.call(Bt, Nt, dt, tt, zt))) return !1
         }
         return !0
       }
     }
 
-    function Up(bb, wb, Mb) {
-      return bb.codeVersion !== wb.version && function(bb, wb) {
-        const Mb = [],
-          eb = [];
+    function IK(tt, jt, bt) {
+      return tt.codeVersion !== jt.version && function(tt, jt) {
+        const bt = [],
+          dt = [];
         for (const {
-            feature: Ub,
-            state: tb,
-            active: Cb
+            feature: pt,
+            state: It,
+            active: Tt
           }
-          of wb.features) {
-          var Hb, pb, Vb, gb;
-          if (Cb) tp(null === (Hb = (pb = (0, Aw.e)(Ub)).getCustomCode) || void 0 === Hb ? void 0 : Hb.call(pb, tb, "vertex", Xb.b.WGSL), Mb), tp(null === (Vb = (gb = (0, Aw.e)(Ub)).getCustomCode) || void 0 === Vb ? void 0 : Vb.call(gb, tb, "fragment", Xb.b.WGSL), eb)
+          of jt.features) {
+          var qt, Kt, Wt, Dt;
+          if (Tt) TK(null === (qt = (Kt = (0, mj.i)(pt)).getCustomCode) || void 0 === qt ? void 0 : qt.call(Kt, It, "vertex", Bt.e.WGSL), bt), TK(null === (Wt = (Dt = (0, mj.i)(pt)).getCustomCode) || void 0 === Wt ? void 0 : Wt.call(Dt, It, "fragment", Bt.e.WGSL), dt)
         }
-        const lb = [];
+        const Qt = [];
         for (const {
-            feature: Ub,
-            state: tb
+            feature: pt,
+            state: It
           }
-          of wb.features) {
-          var Lb, Ib;
-          const bb = null === (Lb = (Ib = (0, Aw.e)(Ub)).getUniforms) || void 0 === Lb ? void 0 : Lb.call(Ib, tb, Xb.b.WGSL);
-          for (const wb of null !== (Ob = null === bb || void 0 === bb ? void 0 : bb.ubo) && void 0 !== Ob ? Ob : []) {
-            var Ob;
-            wb.size && wb.type && lb.push({
-              name: wb.name,
-              type: wb.type,
-              arraySize: wb.arraySize
+          of jt.features) {
+          var Ct, Jt;
+          const tt = null === (Ct = (Jt = (0, mj.i)(pt)).getUniforms) || void 0 === Ct ? void 0 : Ct.call(Jt, It, Bt.e.WGSL);
+          for (const jt of null !== (Vt = null === tt || void 0 === tt ? void 0 : tt.ubo) && void 0 !== Vt ? Vt : []) {
+            var Vt;
+            jt.size && jt.type && Qt.push({
+              name: jt.name,
+              type: jt.type,
+              arraySize: jt.arraySize
             })
           }
         }
-        bb.vertexCode = Mb, bb.fragmentCode = eb, bb.pluginUniforms = lb, bb.codeKey = JSON.stringify([Mb, eb, lb]), bb.codeVersion = wb.version
-      }(bb, wb), `${Mb}#${bb.codeKey}`
+        tt.vertexCode = bt, tt.fragmentCode = dt, tt.pluginUniforms = Qt, tt.codeKey = JSON.stringify([bt, dt, Qt]), tt.codeVersion = jt.version
+      }(tt, jt), `${bt}#${tt.codeKey}`
     }
 
-    function tp(bb, wb) {
-      if (bb)
-        for (const Mb in bb) bb[Mb] && wb.push([Mb, bb[Mb]])
+    function TK(tt, jt) {
+      if (tt)
+        for (const bt in tt) tt[bt] && jt.push([bt, tt[bt]])
     }
-    const Cp = new Map([
+    const nK = new Map([
       [512, "never"],
       [513, "greater"],
       [514, "equal"],
@@ -2329,326 +2329,326 @@ export const modules = {
       [518, "less-equal"],
       [519, "always"]
     ]);
-    class Ep {
-      constructor(bb) {
-        this.warnOnce = bb, this.states = new Map
+    class oK {
+      constructor(tt) {
+        this.warnOnce = tt, this.states = new Map
       }
-      renderState(bb, wb, Mb, eb) {
-        var Hb;
-        let pb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "triangle-list",
-          Vb = null !== (Hb = bb.sideOrientation) && void 0 !== Hb ? Hb : wb.sideOrientation;
-        wb._getWorldMatrixDeterminant() < 0 && (Vb = 0 === Vb ? 1 : 0);
-        const gb = "triangle-list" === pb,
-          lb = Mb ? bb.alphaMode : 0,
-          Lb = (!Mb || (0 === lb || bb.forceDepthWrite)) && !bb.disableDepthWrite,
-          Ib = gb && bb.backFaceCulling ? bb.cullBackFaces ? "back" : "front" : "none",
-          Ob = gb && 0 !== Vb ? "ccw" : "cw",
-          Ub = bb.depthFunction,
-          tb = gb ? bb.zOffset : 0,
-          Cb = gb ? bb.zOffsetUnits : 0,
-          Eb = !bb.disableColorWrite;
-        return eb && eb.alphaMode === lb && eb.depthWrite === Lb && eb.depthFunction === Ub && eb.cullMode === Ib && eb.frontFace === Ob && eb.zOffset === tb && eb.zOffsetUnits === Cb && eb.colourWrite === Eb && eb.topology === pb ? eb : this.stateFor(lb, Lb, Ub, Ib, Ob, tb, Cb, Eb, pb)
+      renderState(tt, jt, bt, dt) {
+        var qt;
+        let Kt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "triangle-list",
+          Wt = null !== (qt = tt.sideOrientation) && void 0 !== qt ? qt : jt.sideOrientation;
+        jt._getWorldMatrixDeterminant() < 0 && (Wt = 0 === Wt ? 1 : 0);
+        const Dt = "triangle-list" === Kt,
+          Qt = bt ? tt.alphaMode : 0,
+          Ct = (!bt || (0 === Qt || tt.forceDepthWrite)) && !tt.disableDepthWrite,
+          Jt = Dt && tt.backFaceCulling ? tt.cullBackFaces ? "back" : "front" : "none",
+          Vt = Dt && 0 !== Wt ? "ccw" : "cw",
+          pt = tt.depthFunction,
+          It = Dt ? tt.zOffset : 0,
+          Tt = Dt ? tt.zOffsetUnits : 0,
+          nt = !tt.disableColorWrite;
+        return dt && dt.alphaMode === Qt && dt.depthWrite === Ct && dt.depthFunction === pt && dt.cullMode === Jt && dt.frontFace === Vt && dt.zOffset === It && dt.zOffsetUnits === Tt && dt.colourWrite === nt && dt.topology === Kt ? dt : this.stateFor(Qt, Ct, pt, Jt, Vt, It, Tt, nt, Kt)
       }
-      stateFor(bb, wb, Mb, eb, Hb, pb, Vb, gb, lb) {
-        const Lb = `${bb}|${wb}|${Mb}|${eb}|${Hb}|${pb}|${Vb}|${gb}|${lb}`;
-        let Ib = this.states.get(Lb);
-        if (!Ib) {
-          var Ob;
-          const Ub = bb ? pw(bb) : null;
-          bb && !Ub && this.warnOnce(`alpha:${bb}`, `alpha mode ${bb} is not supported`), Ib = {
-            key: Lb,
-            alphaMode: bb,
-            depthFunction: Mb,
-            zOffset: pb,
-            zOffsetUnits: Vb,
-            topology: lb,
-            blend: Ub,
-            depthWrite: wb,
-            depthCompare: Mb && null !== (Ob = Cp.get(Mb)) && void 0 !== Ob ? Ob : null,
-            cullMode: eb,
-            frontFace: Hb,
-            depthBias: -Vb,
-            depthBiasSlopeScale: -pb,
-            colourWrite: gb
-          }, this.states.set(Lb, Ib)
+      stateFor(tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt) {
+        const Ct = `${tt}|${jt}|${bt}|${dt}|${qt}|${Kt}|${Wt}|${Dt}|${Qt}`;
+        let Jt = this.states.get(Ct);
+        if (!Jt) {
+          var Vt;
+          const pt = tt ? Wj(tt) : null;
+          tt && !pt && this.warnOnce(`alpha:${tt}`, `alpha mode ${tt} is not supported`), Jt = {
+            key: Ct,
+            alphaMode: tt,
+            depthFunction: bt,
+            zOffset: Kt,
+            zOffsetUnits: Wt,
+            topology: Qt,
+            blend: pt,
+            depthWrite: jt,
+            depthCompare: bt && null !== (Vt = nK.get(bt)) && void 0 !== Vt ? Vt : null,
+            cullMode: dt,
+            frontFace: qt,
+            depthBias: -Wt,
+            depthBiasSlopeScale: -Kt,
+            colourWrite: Dt
+          }, this.states.set(Ct, Jt)
         }
-        return Ib
+        return Jt
       }
     }
-    var Fp = Mb(38560);
+    var rK = bt(38816);
 
-    function Bp(bb) {
-      if (!bb.frozen) return -1;
-      let wb = bb.version;
+    function iK(tt) {
+      if (!tt.frozen) return -1;
+      let jt = tt.version;
       for (const {
-          feature: Mb,
-          state: eb,
-          active: Hb
+          feature: bt,
+          state: dt,
+          active: qt
         }
-        of bb.features) {
-        if (!Hb || !Mb.bind) continue;
-        const bb = (0, Aw.e)(Mb).uniformsVersion;
-        if (!bb) return -1;
-        wb += bb(eb)
+        of tt.features) {
+        if (!qt || !bt.bind) continue;
+        const tt = (0, mj.i)(bt).uniformsVersion;
+        if (!tt) return -1;
+        jt += tt(dt)
       }
-      return wb
+      return jt
     }
-    class sp {
-      constructor(bb, wb, Mb) {
-        this.slots = bb, this.data = wb, this.textures = Mb, this.useUbo = !0, this.currentEffect = null, this.expected = new Set
+    class RK {
+      constructor(tt, jt, bt) {
+        this.slots = tt, this.data = jt, this.textures = bt, this.useUbo = !0, this.currentEffect = null, this.expected = new Set
       }
-      updateFloat(bb, wb) {
-        this.write4(bb, wb, 0, 0, 0, 1)
+      updateFloat(tt, jt) {
+        this.write4(tt, jt, 0, 0, 0, 1)
       }
-      updateFloat2(bb, wb, Mb) {
-        this.write4(bb, wb, Mb, 0, 0, 2)
+      updateFloat2(tt, jt, bt) {
+        this.write4(tt, jt, bt, 0, 0, 2)
       }
-      updateFloat3(bb, wb, Mb, eb) {
-        this.write4(bb, wb, Mb, eb, 0, 3)
+      updateFloat3(tt, jt, bt, dt) {
+        this.write4(tt, jt, bt, dt, 0, 3)
       }
-      updateFloat4(bb, wb, Mb, eb, Hb) {
-        this.write4(bb, wb, Mb, eb, Hb, 4)
+      updateFloat4(tt, jt, bt, dt, qt) {
+        this.write4(tt, jt, bt, dt, qt, 4)
       }
-      updateVector3(bb, wb) {
-        this.write4(bb, wb.x, wb.y, wb.z, 0, 3)
+      updateVector3(tt, jt) {
+        this.write4(tt, jt.x, jt.y, jt.z, 0, 3)
       }
-      updateVector4(bb, wb) {
-        this.write4(bb, wb.x, wb.y, wb.z, wb.w, 4)
+      updateVector4(tt, jt) {
+        this.write4(tt, jt.x, jt.y, jt.z, jt.w, 4)
       }
-      updateColor3(bb, wb) {
-        this.write4(bb, wb.r, wb.g, wb.b, 0, 3)
+      updateColor3(tt, jt) {
+        this.write4(tt, jt.r, jt.g, jt.b, 0, 3)
       }
-      updateColor4(bb, wb, Mb) {
-        this.write4(bb, wb.r, wb.g, wb.b, Mb, 4)
+      updateColor4(tt, jt, bt) {
+        this.write4(tt, jt.r, jt.g, jt.b, bt, 4)
       }
-      updateFloatsFrom(bb, wb, Mb, eb) {
-        const Hb = this.slots.get(bb);
-        if (!Hb) return;
-        const pb = this.data,
-          Vb = Hb.offset;
-        for (let gb = 0; gb < eb; gb++) pb[Vb + gb] = wb[Mb + gb]
+      updateFloatsFrom(tt, jt, bt, dt) {
+        const qt = this.slots.get(tt);
+        if (!qt) return;
+        const Kt = this.data,
+          Wt = qt.offset;
+        for (let Dt = 0; Dt < dt; Dt++) Kt[Wt + Dt] = jt[bt + Dt]
       }
-      updateFloat3TimesFloats(bb, wb, Mb, eb) {
-        const Hb = this.slots.get(bb);
-        if (!Hb) return;
-        const pb = this.data,
-          Vb = Hb.offset;
-        pb[Vb] = wb[Mb] * eb[0], pb[Vb + 1] = wb[Mb + 1] * eb[1], pb[Vb + 2] = wb[Mb + 2] * eb[2]
+      updateFloat3TimesFloats(tt, jt, bt, dt) {
+        const qt = this.slots.get(tt);
+        if (!qt) return;
+        const Kt = this.data,
+          Wt = qt.offset;
+        Kt[Wt] = jt[bt] * dt[0], Kt[Wt + 1] = jt[bt + 1] * dt[1], Kt[Wt + 2] = jt[bt + 2] * dt[2]
       }
-      kbb(bb, wb) {
-        const Mb = this.slots.get(bb);
-        Mb && this.data.set(wb.m, Mb.offset)
+      ajt(tt, jt) {
+        const bt = this.slots.get(tt);
+        bt && this.data.set(jt.m, bt.offset)
       }
-      updateMatrixFloats(bb, wb) {
-        const Mb = this.slots.get(bb);
-        Mb && this.data.set(wb, Mb.offset)
+      updateMatrixFloats(tt, jt) {
+        const bt = this.slots.get(tt);
+        bt && this.data.set(jt, bt.offset)
       }
-      updateFloatArray(bb, wb) {
-        const Mb = this.slots.get(bb);
-        if (!Mb) return;
-        if (!Mb.arraySize || Mb.stride === Mb.floats) return void this.data.set(wb, Mb.offset);
-        const eb = Math.min(wb.length, Mb.floats * Mb.arraySize);
-        for (let Hb = 0; Hb < eb; Hb++) this.data[Mb.offset + Math.floor(Hb / Mb.floats) * Mb.stride + Hb % Mb.floats] = wb[Hb]
+      updateFloatArray(tt, jt) {
+        const bt = this.slots.get(tt);
+        if (!bt) return;
+        if (!bt.arraySize || bt.stride === bt.floats) return void this.data.set(jt, bt.offset);
+        const dt = Math.min(jt.length, bt.floats * bt.arraySize);
+        for (let qt = 0; qt < dt; qt++) this.data[bt.offset + Math.floor(qt / bt.floats) * bt.stride + qt % bt.floats] = jt[qt]
       }
-      updateArray(bb, wb) {
-        this.updateFloatArray(bb, wb)
+      updateArray(tt, jt) {
+        this.updateFloatArray(tt, jt)
       }
-      setTexture(bb, wb) {
-        this.textures.set(bb, wb), this.expected.delete(bb)
+      setTexture(tt, jt) {
+        this.textures.set(tt, jt), this.expected.delete(tt)
       }
-      expectTexture(bb) {
-        this.textures.set(bb, null), this.expected.add(bb)
+      expectTexture(tt) {
+        this.textures.set(tt, null), this.expected.add(tt)
       }
-      write4(bb, wb, Mb, eb, Hb, pb) {
-        const Vb = this.slots.get(bb);
-        if (!Vb) return;
-        const gb = this.data,
-          lb = Vb.offset;
-        gb[lb] = wb, pb > 1 && (gb[lb + 1] = Mb), pb > 2 && (gb[lb + 2] = eb), pb > 3 && (gb[lb + 3] = Hb)
+      write4(tt, jt, bt, dt, qt, Kt) {
+        const Wt = this.slots.get(tt);
+        if (!Wt) return;
+        const Dt = this.data,
+          Qt = Wt.offset;
+        Dt[Qt] = jt, Kt > 1 && (Dt[Qt + 1] = bt), Kt > 2 && (Dt[Qt + 2] = dt), Kt > 3 && (Dt[Qt + 3] = qt)
       }
     }
 
-    function mp(bb, wb) {
-      const Mb = LH,
-        eb = Fp.h,
-        Hb = bb.lights,
-        pb = Math.min(bb.lightCount, 8);
-      for (let Vb = 0; Vb < pb; Vb++) {
-        const bb = Mb.lights + Vb * Mb.lightStride,
-          pb = Vb * Fp.c;
-        wb[bb] = Hb[pb + eb.vector], wb[bb + 1] = Hb[pb + eb.vector + 1], wb[bb + 2] = Hb[pb + eb.vector + 2], wb[bb + 3] = Hb[pb + eb.kind] === Fp.f.directional ? 1 : 0, wb[bb + 4] = Hb[pb + eb.diffuse], wb[bb + 5] = Hb[pb + eb.diffuse + 1], wb[bb + 6] = Hb[pb + eb.diffuse + 2], wb[bb + 7] = Hb[pb + eb.range], wb[bb + 8] = Hb[pb + eb.specular], wb[bb + 9] = Hb[pb + eb.specular + 1], wb[bb + 10] = Hb[pb + eb.specular + 2], wb[bb + 11] = Hb[pb + eb.range]
+    function zK(tt, jt) {
+      const bt = Jq,
+        dt = rK.e,
+        qt = tt.lights,
+        Kt = Math.min(tt.lightCount, 8);
+      for (let Wt = 0; Wt < Kt; Wt++) {
+        const tt = bt.lights + Wt * bt.lightStride,
+          Kt = Wt * rK.b;
+        jt[tt] = qt[Kt + dt.vector], jt[tt + 1] = qt[Kt + dt.vector + 1], jt[tt + 2] = qt[Kt + dt.vector + 2], jt[tt + 3] = qt[Kt + dt.kind] === rK.d.directional ? 1 : 0, jt[tt + 4] = qt[Kt + dt.diffuse], jt[tt + 5] = qt[Kt + dt.diffuse + 1], jt[tt + 6] = qt[Kt + dt.diffuse + 2], jt[tt + 7] = qt[Kt + dt.range], jt[tt + 8] = qt[Kt + dt.specular], jt[tt + 9] = qt[Kt + dt.specular + 1], jt[tt + 10] = qt[Kt + dt.specular + 2], jt[tt + 11] = qt[Kt + dt.range]
       }
-      wb[Mb.fogInfos] = bb.fogMode, wb[Mb.fogInfos + 1] = bb.fogStart, wb[Mb.fogInfos + 2] = bb.fogEnd, wb[Mb.fogInfos + 3] = bb.fogDensity, wb[Mb.fogColour] = bb.fogColour[0], wb[Mb.fogColour + 1] = bb.fogColour[1], wb[Mb.fogColour + 2] = bb.fogColour[2], wb[Mb.outputHeight] = bb.renderHeight, wb[Mb.animTick] = bb.animTick, wb[Mb.timeMs] = bb.timeMs
+      jt[bt.fogInfos] = tt.fogMode, jt[bt.fogInfos + 1] = tt.fogStart, jt[bt.fogInfos + 2] = tt.fogEnd, jt[bt.fogInfos + 3] = tt.fogDensity, jt[bt.fogColour] = tt.fogColour[0], jt[bt.fogColour + 1] = tt.fogColour[1], jt[bt.fogColour + 2] = tt.fogColour[2], jt[bt.outputHeight] = tt.renderHeight, jt[bt.animTick] = tt.animTick, jt[bt.timeMs] = tt.timeMs
     }
-    class hp {
-      constructor(bb) {
-        this.instancesOf = bb
+    class lK {
+      constructor(tt) {
+        this.instancesOf = tt
       }
-      refreshModelUniforms(bb, wb, Mb, eb) {
-        const Hb = Bp(Mb);
-        if (Hb >= 0 && Hb === wb.heldVersion && wb.textures.get("diffuseSampler") === Mb.diffuseTexture && wb.textures.get("reflectionCubeSampler") === Mb.reflectionTexture && wb.textures.get("opacitySampler") === Mb.opacityTexture && wb.textures.get("emissiveSampler") === Mb.emissiveTexture) return !0;
-        if (Hb < 0)
-          for (const pb of this.instancesOf(Mb)) pb.heldVersion = -1;
-        return this.writeModelUniforms(bb, wb, Mb, eb), wb.heldVersion = Hb, !1
+      refreshModelUniforms(tt, jt, bt, dt) {
+        const qt = iK(bt);
+        if (qt >= 0 && qt === jt.heldVersion && jt.textures.get("diffuseSampler") === bt.diffuseTexture && jt.textures.get("reflectionCubeSampler") === bt.reflectionTexture && jt.textures.get("opacitySampler") === bt.opacityTexture && jt.textures.get("emissiveSampler") === bt.emissiveTexture) return !0;
+        if (qt < 0)
+          for (const Kt of this.instancesOf(bt)) Kt.heldVersion = -1;
+        return this.writeModelUniforms(tt, jt, bt, dt), jt.heldVersion = qt, !1
       }
-      writeModelUniforms(bb, wb, Mb, eb) {
+      writeModelUniforms(tt, jt, bt, dt) {
         const {
-          ubo: Hb
-        } = wb, pb = Mb.diffuseTexture, Vb = Mb.diffuseColor;
-        Hb.updateFloat4("vDiffuseColor", Vb[0], Vb[1], Vb[2], Mb.alpha), pb && (Hb.updateFloat2("vDiffuseInfos", pb.uvSet, pb.level), Hb.updateMatrixFloats("diffuseMatrix", pb.matrix)), Hb.updateFloat("alphaCutOff", Mb.alphaCutOff), Hb.updateFloatsFrom("vEmissiveColor", Mb.emissiveColor, 0, 3), Hb.updateFloat3TimesFloats("vAmbientColor", eb.ambientColour, 0, Mb.ambientColor);
-        const gb = Mb.specularColor;
-        Hb.updateFloat4("vSpecularColor", gb[0], gb[1], gb[2], Mb.specularPower), Hb.setTexture("diffuseSampler", pb);
-        const lb = Mb.opacityTexture;
-        lb && (Hb.updateFloat2("vOpacityInfos", lb.uvSet, lb.level), Hb.updateMatrixFloats("opacityMatrix", lb.matrix)), Hb.setTexture("opacitySampler", lb);
-        const Lb = Mb.emissiveTexture;
-        Lb && (Hb.updateFloat2("vEmissiveInfos", Lb.uvSet, Lb.level), Hb.updateMatrixFloats("emissiveMatrix", Lb.matrix)), Hb.setTexture("emissiveSampler", Lb);
-        const Ib = Mb.reflectionTexture;
-        Ib && Hb.updateMatrixFloats("reflectionMatrix", Ib.matrix), Hb.updateFloat2("vReflectionInfos", Ib ? Ib.level * bb.iblIntensity : 0, Mb.roughness), Hb.setTexture("reflectionCubeSampler", Ib);
-        const Ob = bb.DC();
+          ubo: qt
+        } = jt, Kt = bt.diffuseTexture, Wt = bt.diffuseColor;
+        qt.updateFloat4("vDiffuseColor", Wt[0], Wt[1], Wt[2], bt.alpha), Kt && (qt.updateFloat2("vDiffuseInfos", Kt.uvSet, Kt.level), qt.updateMatrixFloats("diffuseMatrix", Kt.matrix)), qt.updateFloat("alphaCutOff", bt.alphaCutOff), qt.updateFloatsFrom("vEmissiveColor", bt.emissiveColor, 0, 3), qt.updateFloat3TimesFloats("vAmbientColor", dt.ambientColour, 0, bt.ambientColor);
+        const Dt = bt.specularColor;
+        qt.updateFloat4("vSpecularColor", Dt[0], Dt[1], Dt[2], bt.specularPower), qt.setTexture("diffuseSampler", Kt);
+        const Qt = bt.opacityTexture;
+        Qt && (qt.updateFloat2("vOpacityInfos", Qt.uvSet, Qt.level), qt.updateMatrixFloats("opacityMatrix", Qt.matrix)), qt.setTexture("opacitySampler", Qt);
+        const Ct = bt.emissiveTexture;
+        Ct && (qt.updateFloat2("vEmissiveInfos", Ct.uvSet, Ct.level), qt.updateMatrixFloats("emissiveMatrix", Ct.matrix)), qt.setTexture("emissiveSampler", Ct);
+        const Jt = bt.reflectionTexture;
+        Jt && qt.updateMatrixFloats("reflectionMatrix", Jt.matrix), qt.updateFloat2("vReflectionInfos", Jt ? Jt.level * tt.iblIntensity : 0, bt.roughness), qt.setTexture("reflectionCubeSampler", Jt);
+        const Vt = tt.HI();
         for (const {
-            feature: Cb,
-            state: Eb,
-            active: Fb
+            feature: Tt,
+            state: nt,
+            active: ot
           }
-          of Mb.features) {
-          var Ub, tb;
-          if (Fb) null === (Ub = (tb = (0, Aw.e)(Cb)).bind) || void 0 === Ub || Ub.call(tb, Eb, Hb, bb, Ob)
+          of bt.features) {
+          var pt, It;
+          if (ot) null === (pt = (It = (0, mj.i)(Tt)).bind) || void 0 === pt || pt.call(It, nt, qt, tt, Vt)
         }
       }
     }
 
-    function zp(bb) {
-      const wb = bb.replace(/\s+/g, "");
-      return /u32|^vec\du$/.test(wb) ? "u32" : /i32|^vec\di$/.test(wb) ? "i32" : "f32"
+    function BK(tt) {
+      const jt = tt.replace(/\s+/g, "");
+      return /u32|^vec\du$/.test(jt) ? "u32" : /i32|^vec\di$/.test(jt) ? "i32" : "f32"
     }
 
-    function Xp(bb, wb) {
-      const Mb = bb.getSize(),
-        eb = zp(wb),
-        Hb = bb => 4 === Mb ? `${bb}x4` : 2 === Mb ? `${bb}x2` : null;
-      if ("f32" === eb) {
-        if (5126 === bb.type) return 1 === Mb ? "float32" : Mb >= 2 && Mb <= 4 ? `float32x${Mb}` : null;
-        if (!bb.normalized) return null;
-        switch (bb.type) {
+    function YK(tt, jt) {
+      const bt = tt.getSize(),
+        dt = BK(jt),
+        qt = tt => 4 === bt ? `${tt}x4` : 2 === bt ? `${tt}x2` : null;
+      if ("f32" === dt) {
+        if (5126 === tt.type) return 1 === bt ? "float32" : bt >= 2 && bt <= 4 ? `float32x${bt}` : null;
+        if (!tt.normalized) return null;
+        switch (tt.type) {
           case 5121:
-            return Hb("unorm8");
+            return qt("unorm8");
           case 5120:
-            return Hb("snorm8");
+            return qt("snorm8");
           case 5123:
-            return Hb("unorm16");
+            return qt("unorm16");
           case 5122:
-            return Hb("snorm16")
+            return qt("snorm16")
         }
         return null
       }
-      const pb = "u32" === eb ? "uint" : "sint";
-      switch (bb.type) {
+      const Kt = "u32" === dt ? "uint" : "sint";
+      switch (tt.type) {
         case 5125:
         case 5124:
-          return 1 === Mb ? `${pb}32` : Mb <= 4 ? `${pb}32x${Mb}` : null;
+          return 1 === bt ? `${Kt}32` : bt <= 4 ? `${Kt}32x${bt}` : null;
         case 5121:
         case 5120:
-          return Hb(`${pb}8`);
+          return qt(`${Kt}8`);
         case 5123:
         case 5122:
-          return Hb(`${pb}16`)
+          return qt(`${Kt}16`)
       }
       return null
     }
 
-    function xp(bb) {
-      var wb;
-      const Mb = /(8|16|32)(?:x(\d))?$/.exec(bb);
-      return Mb ? Number(Mb[1]) / 8 * Number(null !== (wb = Mb[2]) && void 0 !== wb ? wb : 1) : 4
+    function NK(tt) {
+      var jt;
+      const bt = /(8|16|32)(?:x(\d))?$/.exec(tt);
+      return bt ? Number(bt[1]) / 8 * Number(null !== (jt = bt[2]) && void 0 !== jt ? jt : 1) : 4
     }
-    class jp {
-      constructor(bb, wb, Mb) {
-        this.resources = bb, this.limits = wb, this.warnOnce = Mb, this.layouts = new Map
+    class vK {
+      constructor(tt, jt, bt) {
+        this.resources = tt, this.limits = jt, this.warnOnce = bt, this.layouts = new Map
       }
-      resolveInputs(bb, wb, Mb, eb) {
-        const Hb = [],
-          pb = Mb.program.attributes,
-          Vb = [];
-        for (let Ib = 0; Ib < pb.length; Ib++) {
-          const Mb = pb[Ib],
-            gb = Mb.optional ? null : this.resources.vertexInput(bb, Mb.name, eb);
-          if (!gb) {
-            const bb = zp(Mb.type),
-              wb = "u32" === bb ? "uint32x4" : "i32" === bb ? "sint32x4" : "float32x4";
-            Vb.push(null);
-            const eb = Hb.find((bb => null === bb.data));
-            eb ? eb.attributes.push({
-              shaderLocation: Ib,
+      resolveInputs(tt, jt, bt, dt) {
+        const qt = [],
+          Kt = bt.program.attributes,
+          Wt = [];
+        for (let Jt = 0; Jt < Kt.length; Jt++) {
+          const bt = Kt[Jt],
+            Dt = bt.optional ? null : this.resources.vertexInput(tt, bt.name, dt);
+          if (!Dt) {
+            const tt = BK(bt.type),
+              jt = "u32" === tt ? "uint32x4" : "i32" === tt ? "sint32x4" : "float32x4";
+            Wt.push(null);
+            const dt = qt.find((tt => null === tt.data));
+            dt ? dt.attributes.push({
+              shaderLocation: Jt,
               offset: 0,
-              format: wb
-            }) : Hb.push({
+              format: jt
+            }) : qt.push({
               data: null,
               base: 0,
               stride: 0,
               step: "vertex",
               attributes: [{
-                shaderLocation: Ib,
+                shaderLocation: Jt,
                 offset: 0,
-                format: wb
+                format: jt
               }]
             });
             continue
           }
-          const lb = gb.getBuffer();
-          Vb.push(gb);
-          const Lb = Xp(gb, Mb.type);
-          if (!Lb) return this.warnOnce(`format:${wb}:${Mb.name}`, `${wb}'s ${Mb.name} (type ${gb.type}, size ${gb.getSize()}) has no WebGPU vertex format`), null;
-          const Ob = gb.getIsInstanced() ? "instance" : "vertex",
-            Ub = gb.byteStride,
-            tb = xp(Lb),
-            Cb = Hb.find((bb => bb.data === lb && bb.stride === Ub && bb.step === Ob && gb.byteOffset >= bb.base && gb.byteOffset - bb.base + tb <= Ub));
-          Cb ? Cb.attributes.push({
-            shaderLocation: Ib,
-            offset: gb.byteOffset - Cb.base,
-            format: Lb
-          }) : Hb.push({
-            data: lb,
-            base: gb.byteOffset,
-            stride: Ub,
-            step: Ob,
+          const Qt = Dt.getBuffer();
+          Wt.push(Dt);
+          const Ct = YK(Dt, bt.type);
+          if (!Ct) return this.warnOnce(`format:${jt}:${bt.name}`, `${jt}'s ${bt.name} (type ${Dt.type}, size ${Dt.getSize()}) has no WebGPU vertex format`), null;
+          const Vt = Dt.getIsInstanced() ? "instance" : "vertex",
+            pt = Dt.byteStride,
+            It = NK(Ct),
+            Tt = qt.find((tt => tt.data === Qt && tt.stride === pt && tt.step === Vt && Dt.byteOffset >= tt.base && Dt.byteOffset - tt.base + It <= pt));
+          Tt ? Tt.attributes.push({
+            shaderLocation: Jt,
+            offset: Dt.byteOffset - Tt.base,
+            format: Ct
+          }) : qt.push({
+            data: Qt,
+            base: Dt.byteOffset,
+            stride: pt,
+            step: Vt,
             attributes: [{
-              shaderLocation: Ib,
+              shaderLocation: Jt,
               offset: 0,
-              format: Lb
+              format: Ct
             }]
           })
         }
-        if (Hb.length > this.limits.maxVertexBuffers) return this.warnOnce(`slots:${wb}`, `${wb} needs ${Hb.length} vertex buffers`), null;
-        let gb = "";
-        for (const Ib of Hb) {
-          gb += `${Ib.stride}${"instance"===Ib.step?"i":"v"}`;
-          for (const bb of Ib.attributes) gb += `,${bb.shaderLocation}:${bb.offset}:${bb.format}`;
-          gb += ";"
+        if (qt.length > this.limits.maxVertexBuffers) return this.warnOnce(`slots:${jt}`, `${jt} needs ${qt.length} vertex buffers`), null;
+        let Dt = "";
+        for (const Jt of qt) {
+          Dt += `${Jt.stride}${"instance"===Jt.step?"i":"v"}`;
+          for (const tt of Jt.attributes) Dt += `,${tt.shaderLocation}:${tt.offset}:${tt.format}`;
+          Dt += ";"
         }
-        let lb = this.layouts.get(gb);
-        lb || (lb = {
-          key: gb,
-          buffers: Hb.map((bb => ({
-            arrayStride: bb.stride,
-            stepMode: bb.step,
-            attributes: bb.attributes
+        let Qt = this.layouts.get(Dt);
+        Qt || (Qt = {
+          key: Dt,
+          buffers: qt.map((tt => ({
+            arrayStride: tt.stride,
+            stepMode: tt.step,
+            attributes: tt.attributes
           }))),
-          instanceEnds: Hb.map((bb => {
-            let wb = -1;
-            if ("instance" === bb.step)
-              for (const Mb of bb.attributes) wb = Math.max(wb, Mb.offset + xp(Mb.format));
-            return wb
+          instanceEnds: qt.map((tt => {
+            let jt = -1;
+            if ("instance" === tt.step)
+              for (const bt of tt.attributes) jt = Math.max(jt, bt.offset + NK(bt.format));
+            return jt
           }))
-        }, this.layouts.set(gb, lb));
-        const Lb = Hb.map((bb => bb.base));
+        }, this.layouts.set(Dt, Qt));
+        const Ct = qt.map((tt => tt.base));
         return {
-          program: Mb,
-          sources: Vb,
-          layout: lb,
-          slotData: Hb.map((bb => bb.data)),
-          Qbb: Lb,
+          program: bt,
+          sources: Wt,
+          layout: Qt,
+          slotData: qt.map((tt => tt.data)),
+          ftt: Ct,
           buffers: [],
-          offsets: Lb,
+          offsets: Ct,
           ends: [],
           state: null,
           pipelineKey: "",
@@ -2664,39 +2664,39 @@ export const modules = {
       }
     }
 
-    function Kp(bb, wb, Mb, eb) {
-      const Hb = wb.program.program.attributes;
-      for (let pb = 0; pb < Hb.length; pb++) {
-        if ((Hb[pb].optional ? null : Mb.vertexInput(bb, Hb[pb].name, eb)) !== wb.sources[pb]) return !1
+    function OK(tt, jt, bt, dt) {
+      const qt = jt.program.program.attributes;
+      for (let Kt = 0; Kt < qt.length; Kt++) {
+        if ((qt[Kt].optional ? null : bt.vertexInput(tt, qt[Kt].name, dt)) !== jt.sources[Kt]) return !1
       }
       return !0
     }
-    const rp = 64;
-    class Rp {
-      constructor(bb, wb, Mb, eb) {
-        this.device = bb, this.layout = wb, this.frameBuffer = Mb, this.label = eb, this.data = new Float32Array(4096), this.buffer = void 0, this.bindGroup = void 0, this.buffer = this.createBuffer(), this.bindGroup = this.createBindGroup()
+    const SK = 64;
+    class MK {
+      constructor(tt, jt, bt, dt) {
+        this.device = tt, this.layout = jt, this.frameBuffer = bt, this.label = dt, this.data = new Float32Array(4096), this.buffer = void 0, this.bindGroup = void 0, this.buffer = this.createBuffer(), this.bindGroup = this.createBindGroup()
       }
-      ensure(bb) {
-        if (bb * rp <= this.data.length) return !1;
-        let wb = 2 * this.data.length;
-        for (; bb * rp > wb;) wb *= 2;
-        const Mb = new Float32Array(wb);
-        return Mb.set(this.data), this.data = Mb, this.buffer.destroy(), this.buffer = this.createBuffer(), this.bindGroup = this.createBindGroup(), !0
+      ensure(tt) {
+        if (tt * SK <= this.data.length) return !1;
+        let jt = 2 * this.data.length;
+        for (; tt * SK > jt;) jt *= 2;
+        const bt = new Float32Array(jt);
+        return bt.set(this.data), this.data = bt, this.buffer.destroy(), this.buffer = this.createBuffer(), this.bindGroup = this.createBindGroup(), !0
       }
-      write(bb, wb, Mb) {
-        let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        const Hb = this.data,
-          pb = bb * rp;
-        let Vb = Hb[pb + 16] !== Mb;
-        for (let gb = 0; gb < 16 && !Vb; gb++) Vb = Hb[pb + gb] !== wb[eb + gb];
-        if (Vb) {
-          for (let bb = 0; bb < 16; bb++) Hb[pb + bb] = wb[eb + bb];
-          Hb[pb + 16] = Mb
+      write(tt, jt, bt) {
+        let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        const qt = this.data,
+          Kt = tt * SK;
+        let Wt = qt[Kt + 16] !== bt;
+        for (let Dt = 0; Dt < 16 && !Wt; Dt++) Wt = qt[Kt + Dt] !== jt[dt + Dt];
+        if (Wt) {
+          for (let tt = 0; tt < 16; tt++) qt[Kt + tt] = jt[dt + tt];
+          qt[Kt + 16] = bt
         }
-        return Vb
+        return Wt
       }
-      upload(bb, wb) {
-        this.device.queue.writeBuffer(this.buffer, bb * IH, this.data, bb * rp, (wb - bb) * rp)
+      upload(tt, jt) {
+        this.device.queue.writeBuffer(this.buffer, tt * Vq, this.data, tt * SK, (jt - tt) * SK)
       }
       createBuffer() {
         return this.device.createBuffer({
@@ -2725,124 +2725,124 @@ export const modules = {
       }
     }
 
-    function Dp(bb) {
-      return bb.gpu[Rb.g.lite] ??= bb.materials.map(((wb, Mb) => ({
-        parts: bb,
-        range: Mb,
-        owner: bb.owner
+    function HK(tt) {
+      return tt.gpu[St.f.lite] ??= tt.materials.map(((jt, bt) => ({
+        parts: tt,
+        range: bt,
+        owner: tt.owner
       })))
     }
 
-    function cp(bb) {
-      var wb, Mb, eb;
-      return null !== (wb = null !== (Mb = null === (eb = bb.parts.materials[bb.range]) || void 0 === eb ? void 0 : eb.mirror) && void 0 !== Mb ? Mb : bb.owner.material) && void 0 !== wb ? wb : null
+    function cK(tt) {
+      var jt, bt, dt;
+      return null !== (jt = null !== (bt = null === (dt = tt.parts.materials[tt.range]) || void 0 === dt ? void 0 : dt.mirror) && void 0 !== bt ? bt : tt.owner.material) && void 0 !== jt ? jt : null
     }
-    const Yp = ["opaque", "alphaTest", "transparent", "text"];
+    const sK = ["opaque", "alphaTest", "transparent", "text"];
 
-    function Zp(bb) {
-      for (const wb of Yp) bb[wb].units.length = 0, bb[wb].rows.length = 0
+    function mK(tt) {
+      for (const jt of sK) tt[jt].units.length = 0, tt[jt].rows.length = 0
     }
-    class fp {
+    class eK {
       constructor() {
-        this.selectedCount = 0, this.model = null, this.mirror = null, this.groups = new Map, this.batches = new WeakMap, this.rows = new Int32Array(0), this.frame = 0, this.warnOnce = (0, fw.d)("Lite: ")
+        this.selectedCount = 0, this.model = null, this.mirror = null, this.groups = new Map, this.batches = new WeakMap, this.rows = new Int32Array(0), this.frame = 0, this.warnOnce = (0, sj.e)("Lite: ")
       }
-      attach(bb, wb) {
-        this.model = bb, this.mirror = wb
+      attach(tt, jt) {
+        this.model = tt, this.mirror = jt
       }
       get worlds() {
-        return this.model.nodes.XO
+        return this.model.nodes.OJ
       }
       get visibility() {
         return this.model.meshes.visibility
       }
-      group(bb) {
-        return this.groups.get(bb)
+      group(tt) {
+        return this.groups.get(tt)
       }
-      forEachGroup(bb) {
-        this.groups.forEach(bb)
+      forEachGroup(tt) {
+        this.groups.forEach(tt)
       }
-      forEachSelected(bb) {
-        for (const [wb, Mb] of this.groups)
-          for (const eb of Yp)
-            for (const Hb of Mb[eb].units) bb(Hb.owner, "text" === eb ? "transparent" : eb, wb)
+      forEachSelected(tt) {
+        for (const [jt, bt] of this.groups)
+          for (const dt of sK)
+            for (const qt of bt[dt].units) tt(qt.owner, "text" === dt ? "transparent" : dt, jt)
       }
-      select(bb, wb) {
-        this.frame++, this.selectedCount = 0, this.groups.forEach(Zp);
+      select(tt, jt) {
+        this.frame++, this.selectedCount = 0, this.groups.forEach(mK);
         const {
-          model: Mb,
-          mirror: eb
+          model: bt,
+          mirror: dt
         } = this;
-        if (!Mb || !eb || !bb) return;
-        this.rows.length < Mb.nodes.qO && (this.rows = new Int32Array(Mb.nodes.qO));
-        const Hb = this.rows,
-          pb = Mb.meshes;
-        for (let gb = 0; gb < pb.looseCount; gb++) {
-          const bb = pb.loose[gb],
-            Mb = eb.nodes[bb];
-          Mb && !Mb.isBlocked && Mb.isEnabled() && !Mb.CO.hasAZeroComponent && pb.selects(bb, wb.frustum) && (this.activate(Mb, bb), this.selectedCount++)
+        if (!bt || !dt || !tt) return;
+        this.rows.length < bt.nodes.EJ && (this.rows = new Int32Array(bt.nodes.EJ));
+        const qt = this.rows,
+          Kt = bt.meshes;
+        for (let Dt = 0; Dt < Kt.looseCount; Dt++) {
+          const tt = Kt.loose[Dt],
+            bt = dt.nodes[tt];
+          bt && !bt.isBlocked && bt.isEnabled() && !bt.iJ.hasAZeroComponent && Kt.selects(tt, jt.frustum) && (this.activate(bt, tt), this.selectedCount++)
         }
-        const Vb = pb.selectTextPlanes(wb.frustum, Hb);
-        for (let gb = 0; gb < Vb; gb++) {
-          const wb = Hb[gb],
-            pb = eb.nodes[wb],
-            Vb = Mb.meshes.parts[wb];
-          if (!pb.isVisible || !(pb.visibility > 0) || 0 === (pb.layerMask & bb.layerMask) || !Vb) continue;
-          const lb = this.groupOf(Mb.meshes.layer[wb]).text;
-          for (const bb of Dp(Vb)) lb.units.push(bb), lb.rows.push(wb);
+        const Wt = Kt.selectTextPlanes(jt.frustum, qt);
+        for (let Dt = 0; Dt < Wt; Dt++) {
+          const jt = qt[Dt],
+            Kt = dt.nodes[jt],
+            Wt = bt.meshes.parts[jt];
+          if (!Kt.isVisible || !(Kt.visibility > 0) || 0 === (Kt.layerMask & tt.layerMask) || !Wt) continue;
+          const Qt = this.groupOf(bt.meshes.layer[jt]).text;
+          for (const tt of HK(Wt)) Qt.units.push(tt), Qt.rows.push(jt);
           this.selectedCount++
         }
       }
-      instanceBatch(bb) {
-        const wb = this.batchOf(bb);
-        return wb.dispatched || (wb.dispatched = wb.renderSelf = !0, wb.row = this.rowOf(bb)), wb
+      instanceBatch(tt) {
+        const jt = this.batchOf(tt);
+        return jt.dispatched || (jt.dispatched = jt.renderSelf = !0, jt.row = this.rowOf(tt)), jt
       }
-      rowOf(bb) {
-        return bb.row
+      rowOf(tt) {
+        return tt.row
       }
-      activate(bb, wb) {
-        if (!bb.QJ) {
-          const Mb = bb;
-          if (Mb.ypb) {
-            const bb = this.batchOf(Mb);
-            bb.dispatched = !0, bb.renderSelf = !0, bb.row = wb
+      activate(tt, jt) {
+        if (!tt.Xx) {
+          const bt = tt;
+          if (bt.JWt) {
+            const tt = this.batchOf(bt);
+            tt.dispatched = !0, tt.renderSelf = !0, tt.row = jt
           }
-          return void this.dispatch(Mb, wb, wb)
+          return void this.dispatch(bt, jt, jt)
         }
-        const Mb = bb,
-          eb = Mb.opb;
-        if (eb._getWorldMatrixDeterminant() >= 0 !== Mb._getWorldMatrixDeterminant() >= 0) return void this.warnOnce(`mirrored:${eb.name}`, `A mirrored InstancedMesh of ${eb.name} is not drawn yet`);
-        const Hb = this.batchOf(eb);
-        Hb.instances.push(Mb), Hb.rows.push(wb), Hb.dispatched || (Hb.dispatched = !0, this.dispatch(eb, wb, this.rowOf(eb)))
+        const bt = tt,
+          dt = bt.VWt;
+        if (dt._getWorldMatrixDeterminant() >= 0 !== bt._getWorldMatrixDeterminant() >= 0) return void this.warnOnce(`mirrored:${dt.name}`, `A mirrored InstancedMesh of ${dt.name} is not drawn yet`);
+        const qt = this.batchOf(dt);
+        qt.instances.push(bt), qt.rows.push(jt), qt.dispatched || (qt.dispatched = !0, this.dispatch(dt, jt, this.rowOf(dt)))
       }
-      batchOf(bb) {
-        let wb = this.batches.get(bb);
-        return wb || (wb = {
+      batchOf(tt) {
+        let jt = this.batches.get(tt);
+        return jt || (jt = {
           frame: 0,
           dispatched: !1,
           renderSelf: !1,
           row: -1,
           instances: [],
           rows: []
-        }, this.batches.set(bb, wb)), wb.frame !== this.frame && (wb.frame = this.frame, wb.dispatched = !1, wb.renderSelf = !1, wb.instances.length = 0, wb.rows.length = 0), wb
+        }, this.batches.set(tt, jt)), jt.frame !== this.frame && (jt.frame = this.frame, jt.dispatched = !1, jt.renderSelf = !1, jt.instances.length = 0, jt.rows.length = 0), jt
       }
-      dispatch(bb, wb, Mb) {
+      dispatch(tt, jt, bt) {
         const {
-          layer: eb,
-          parts: Hb
+          layer: dt,
+          parts: qt
         } = this.model.meshes;
-        if (!Hb[wb]) return;
-        const pb = this.groupOf(eb[wb]),
-          Vb = bb;
-        for (const gb of Dp(Hb[wb])) {
-          const bb = cp(gb);
-          if (!bb) continue;
-          const wb = bb.needAlphaBlendingForMesh(Vb) ? pb.transparent : bb.needAlphaTestingForMesh(Vb) ? pb.alphaTest : pb.opaque;
-          wb.units.push(gb), wb.rows.push(Mb)
+        if (!qt[jt]) return;
+        const Kt = this.groupOf(dt[jt]),
+          Wt = tt;
+        for (const Dt of HK(qt[jt])) {
+          const tt = cK(Dt);
+          if (!tt) continue;
+          const jt = tt.needAlphaBlendingForMesh(Wt) ? Kt.transparent : tt.needAlphaTestingForMesh(Wt) ? Kt.alphaTest : Kt.opaque;
+          jt.units.push(Dt), jt.rows.push(bt)
         }
       }
-      groupOf(bb) {
-        let wb = this.groups.get(bb);
-        return wb || (wb = {
+      groupOf(tt) {
+        let jt = this.groups.get(tt);
+        return jt || (jt = {
           opaque: {
             units: [],
             rows: []
@@ -2859,225 +2859,225 @@ export const modules = {
             units: [],
             rows: []
           }
-        }, this.groups.set(bb, wb)), wb
+        }, this.groups.set(tt, jt)), jt
       }
     }
 
-    function Ap(bb) {
-      bb.opaque.length = 0, bb.transparent.length = 0
+    function UK(tt) {
+      tt.opaque.length = 0, tt.transparent.length = 0
     }
-    class Wp {
+    class GK {
       constructor() {
-        this.dg = new Map, this.enabled = [], this.groups = new Map, this.nI = [], this.warned = new Set, this.selected = 0, this.drawn = 0
+        this.ED = new Map, this.enabled = [], this.groups = new Map, this.tJ = [], this.warned = new Set, this.selected = 0, this.drawn = 0
       }
-      add(bb) {
-        if (this.dg.has(bb)) return;
-        const wb = {
-          mesh: bb,
-          observer: bb.onEffectiveEnabledStateChangedObservable.add((bb => {
-            this.Bx(wb, bb)
+      add(tt) {
+        if (this.ED.has(tt)) return;
+        const jt = {
+          mesh: tt,
+          observer: tt.onEffectiveEnabledStateChangedObservable.add((tt => {
+            this.TY(jt, tt)
           })),
           index: -1,
           steady: null
         };
-        this.dg.set(bb, wb), this.Bx(wb, bb.isEnabled())
+        this.ED.set(tt, jt), this.TY(jt, tt.isEnabled())
       }
-      remove(bb) {
-        const wb = this.dg.get(bb);
-        wb && (wb.observer.remove(!0), this.Bx(wb, !1), this.dg.delete(bb))
+      remove(tt) {
+        const jt = this.ED.get(tt);
+        jt && (jt.observer.remove(!0), this.TY(jt, !1), this.ED.delete(tt))
       }
       dropSteady() {
-        for (const bb of this.dg.values()) bb.steady = null
+        for (const tt of this.ED.values()) tt.steady = null
       }
-      base(bb) {
-        return this.dg.get(bb)
+      base(tt) {
+        return this.ED.get(tt)
       }
       drawStats() {
         return {
           drawn: this.drawn,
           selected: this.selected,
-          dg: this.dg.size
+          ED: this.ED.size
         }
       }
-      forEachSelected(bb) {
-        for (const [wb, Mb] of this.groups) {
-          for (const eb of Mb.opaque) bb(eb.owner, "opaque", wb);
-          for (const eb of Mb.transparent) bb(eb.owner, "transparent", wb)
+      forEachSelected(tt) {
+        for (const [jt, bt] of this.groups) {
+          for (const dt of bt.opaque) tt(dt.owner, "opaque", jt);
+          for (const dt of bt.transparent) tt(dt.owner, "transparent", jt)
         }
-        for (const wb of this.nI) bb(wb.mesh, "opaque", 0)
+        for (const jt of this.tJ) tt(jt.mesh, "opaque", 0)
       }
-      group(bb) {
-        return this.groups.get(bb)
+      group(tt) {
+        return this.groups.get(tt)
       }
-      forEachGroup(bb) {
-        this.groups.forEach(bb)
+      forEachGroup(tt) {
+        this.groups.forEach(tt)
       }
-      select(bb, wb) {
-        if (this.drawn = 0, this.selected = 0, this.nI.length = 0, this.groups.forEach(Ap), !bb) return;
-        const Mb = this.enabled;
-        for (let eb = 0; eb < Mb.length; eb++) {
-          const Hb = Mb[eb];
-          if (Hb.steady && wb(Hb, bb)) {
-            this.selected++, this.nI.push(Hb);
+      select(tt, jt) {
+        if (this.drawn = 0, this.selected = 0, this.tJ.length = 0, this.groups.forEach(UK), !tt) return;
+        const bt = this.enabled;
+        for (let dt = 0; dt < bt.length; dt++) {
+          const qt = bt[dt];
+          if (qt.steady && jt(qt, tt)) {
+            this.selected++, this.tJ.push(qt);
             continue
           }
-          const pb = Hb.mesh;
-          if (pb.isBlocked || pb.CO.hasAZeroComponent) continue;
-          if (!pb.isVisible || pb.visibility <= 0 || 0 === (pb.layerMask & bb.layerMask)) continue;
-          if (pb.ypb) {
-            this.warned.has(pb.name) || (this.warned.add(pb.name), console.warn(`Lite: thin instance base ${pb.name} has InstancedMeshes and is not drawn`));
+          const Kt = qt.mesh;
+          if (Kt.isBlocked || Kt.iJ.hasAZeroComponent) continue;
+          if (!Kt.isVisible || Kt.visibility <= 0 || 0 === (Kt.layerMask & tt.layerMask)) continue;
+          if (Kt.JWt) {
+            this.warned.has(Kt.name) || (this.warned.add(Kt.name), console.warn(`Lite: thin instance base ${Kt.name} has InstancedMeshes and is not drawn`));
             continue
           }
           const {
-            parts: Vb
-          } = pb;
-          if (!Vb) continue;
-          pb.computeWorldMatrix(), this.selected++;
-          const gb = this.listsFor(pb.renderingGroupId);
-          for (const bb of Dp(Vb)) {
-            const wb = cp(bb);
-            wb && (wb.needAlphaBlendingForMesh(pb) ? gb.transparent.push(bb) : gb.opaque.push(bb))
+            parts: Wt
+          } = Kt;
+          if (!Wt) continue;
+          Kt.computeWorldMatrix(), this.selected++;
+          const Dt = this.listsFor(Kt.renderingGroupId);
+          for (const tt of HK(Wt)) {
+            const jt = cK(tt);
+            jt && (jt.needAlphaBlendingForMesh(Kt) ? Dt.transparent.push(tt) : Dt.opaque.push(tt))
           }
         }
       }
-      Bx(bb, wb) {
-        if (wb === bb.index >= 0) return;
-        bb.steady = null;
-        const Mb = this.enabled;
-        if (wb) bb.index = Mb.length, Mb.push(bb);
+      TY(tt, jt) {
+        if (jt === tt.index >= 0) return;
+        tt.steady = null;
+        const bt = this.enabled;
+        if (jt) tt.index = bt.length, bt.push(tt);
         else {
-          const wb = Mb.pop();
-          wb !== bb && (Mb[bb.index] = wb, wb.index = bb.index), bb.index = -1
+          const jt = bt.pop();
+          jt !== tt && (bt[tt.index] = jt, jt.index = tt.index), tt.index = -1
         }
       }
-      listsFor(bb) {
-        let wb = this.groups.get(bb);
-        return wb || (wb = {
+      listsFor(tt) {
+        let jt = this.groups.get(tt);
+        return jt || (jt = {
           opaque: [],
           transparent: []
-        }, this.groups.set(bb, wb)), wb
+        }, this.groups.set(tt, jt)), jt
       }
     }
-    var Jp = Mb(41057);
-    class Sp {
+    var xK = bt(41163);
+    class hK {
       constructor() {
-        this.bundle = null, this.stale = !0, this.dg = new Set
+        this.bundle = null, this.stale = !0, this.ED = new Set
       }
     }
-    class Np {
-      constructor(bb, wb, Mb) {
-        this.device = bb, this.slots = wb, this.host = Mb, this.records = new Map, this.freeSlots = [], this.slotCount = 0, this.slotsFrom = Number.POSITIVE_INFINITY, this.slotsTo = -1, this.args = new Uint32Array(320), this.argsBuffer = void 0, this.argsDirty = !1, this.main = new Sp, this.zW = new Sp, this.rangedEpoch = -1, this.bundles = [], this.recordedTarget = "", this.recordedSceneGroup = null, this.binder = new kH, this.frame = 0, this.drawn = 0, this.direct = void 0, this.directThisFrame = !1, this.endRecordFrame = bb => {
-          bb.seen !== this.frame && (bb.draw && (bb.draw = null, this.args[5 * bb.slot + 1] = 0, this.argsDirty = !0, this.zW.stale ||= bb.zW), this.frame - bb.seen > 120 && (this.records.delete(bb.unit), this.freeSlots.push(bb.slot), bb.recorded && (this.bundleOf(bb).stale = !0)))
-        }, this.argsBuffer = this.createArgsBuffer(), this.direct = function(bb) {
-          var wb, Mb;
-          let eb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null !== (wb = null === (Mb = globalThis.navigator) || void 0 === Mb ? void 0 : Mb.userAgent) && void 0 !== wb ? wb : "";
-          const Hb = bb.adapterInfo;
-          return "intel" === (null === Hb || void 0 === Hb ? void 0 : Hb.vendor) && "gen-12lp" === Hb.architecture && eb.includes("Windows")
-        }(bb), (0, Jp.N)(this.direct)
+    class ZK {
+      constructor(tt, jt, bt) {
+        this.device = tt, this.slots = jt, this.host = bt, this.records = new Map, this.freeSlots = [], this.slotCount = 0, this.slotsFrom = Number.POSITIVE_INFINITY, this.slotsTo = -1, this.args = new Uint32Array(320), this.argsBuffer = void 0, this.argsDirty = !1, this.main = new hK, this.kU = new hK, this.rangedEpoch = -1, this.bundles = [], this.recordedTarget = "", this.recordedSceneGroup = null, this.binder = new jK, this.frame = 0, this.drawn = 0, this.direct = void 0, this.directThisFrame = !1, this.endRecordFrame = tt => {
+          tt.seen !== this.frame && (tt.draw && (tt.draw = null, this.args[5 * tt.slot + 1] = 0, this.argsDirty = !0, this.kU.stale ||= tt.kU), this.frame - tt.seen > 120 && (this.records.delete(tt.unit), this.freeSlots.push(tt.slot), tt.recorded && (this.bundleOf(tt).stale = !0)))
+        }, this.argsBuffer = this.createArgsBuffer(), this.direct = function(tt) {
+          var jt, bt;
+          let dt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null !== (jt = null === (bt = globalThis.navigator) || void 0 === bt ? void 0 : bt.userAgent) && void 0 !== jt ? jt : "";
+          const qt = tt.adapterInfo;
+          return "intel" === (null === qt || void 0 === qt ? void 0 : qt.vendor) && "gen-12lp" === qt.architecture && dt.includes("Windows")
+        }(tt), (0, xK.L)(this.direct)
       }
-      jR() {
-        this.frame++, this.drawn = 0, this.directThisFrame = this.direct, (0, Jp.N)(this.directThisFrame)
+      hN() {
+        this.frame++, this.drawn = 0, this.directThisFrame = this.direct, (0, xK.L)(this.directThisFrame)
       }
-      add(bb, wb, Mb, eb) {
-        let Hb = this.records.get(bb);
-        return Hb || (Hb = this.createRecord(bb), this.records.set(bb, Hb)), Hb.recorded && Qp(Hb, wb) || (this.bundleOf(Hb).stale = !0), this.place(Hb, wb, Mb, eb), Hb
+      add(tt, jt, bt, dt) {
+        let qt = this.records.get(tt);
+        return qt || (qt = this.createRecord(tt), this.records.set(tt, qt)), qt.recorded && uK(qt, jt) || (this.bundleOf(qt).stale = !0), this.place(qt, jt, bt, dt), qt
       }
-      bundleOf(bb) {
-        return bb.zW ? this.zW : this.main
+      bundleOf(tt) {
+        return tt.kU ? this.kU : this.main
       }
-      addAgain(bb, wb, Mb, eb) {
-        bb.recorded || (this.bundleOf(bb).stale = !0), this.place(bb, wb, Mb, eb)
+      addAgain(tt, jt, bt, dt) {
+        tt.recorded || (this.bundleOf(tt).stale = !0), this.place(tt, jt, bt, dt)
       }
-      place(bb, wb, Mb, eb) {
-        bb.seen = this.frame, bb.zW && null === bb.draw && (this.zW.stale = !0), bb.draw = wb, this.drawn++, Mb && this.slots.write(bb.slot, Mb, eb) && (this.slotsFrom = Math.min(this.slotsFrom, bb.slot), this.slotsTo = Math.max(this.slotsTo, bb.slot));
-        const Hb = this.args,
-          pb = 5 * bb.slot;
-        Hb[pb] === wb.count && Hb[pb + 1] === wb.instances && Hb[pb + 2] === wb.first || (Hb[pb] = wb.count, Hb[pb + 1] = wb.instances, Hb[pb + 2] = wb.first, this.argsDirty = !0, this.zW.stale ||= bb.zW)
+      place(tt, jt, bt, dt) {
+        tt.seen = this.frame, tt.kU && null === tt.draw && (this.kU.stale = !0), tt.draw = jt, this.drawn++, bt && this.slots.write(tt.slot, bt, dt) && (this.slotsFrom = Math.min(this.slotsFrom, tt.slot), this.slotsTo = Math.max(this.slotsTo, tt.slot));
+        const qt = this.args,
+          Kt = 5 * tt.slot;
+        qt[Kt] === jt.count && qt[Kt + 1] === jt.instances && qt[Kt + 2] === jt.first || (qt[Kt] = jt.count, qt[Kt + 1] = jt.instances, qt[Kt + 2] = jt.first, this.argsDirty = !0, this.kU.stale ||= tt.kU)
       }
-      tO() {
+      rJ() {
         this.records.forEach(this.endRecordFrame), this.argsDirty && !this.directThisFrame && (this.device.queue.writeBuffer(this.argsBuffer, 0, this.args, 0, 5 * this.slotCount), this.argsDirty = !1), this.slotsTo >= 0 && (this.slots.upload(this.slotsFrom, this.slotsTo + 1), this.slotsFrom = Number.POSITIVE_INFINITY, this.slotsTo = -1)
       }
-      forEachDrawn(bb) {
-        for (const wb of this.records.values()) wb.draw && wb.seen === this.frame && !wb.zW && bb(wb.draw, this.slots.data, wb.slot * IH / 4)
+      forEachDrawn(tt) {
+        for (const jt of this.records.values()) jt.draw && jt.seen === this.frame && !jt.kU && tt(jt.draw, this.slots.data, jt.slot * Vq / 4)
       }
-      resourceDestroyed(bb) {
-        this.main.stale ||= this.main.dg.has(bb), this.zW.stale ||= this.zW.dg.has(bb)
+      resourceDestroyed(tt) {
+        this.main.stale ||= this.main.ED.has(tt), this.kU.stale ||= this.kU.ED.has(tt)
       }
-      execute(bb, wb, Mb) {
+      execute(tt, jt, bt) {
         if (0 === this.drawn) return 0;
-        if (this.directThisFrame) return this.encode(bb, wb, Mb, "direct"), this.drawn;
-        const eb = this.host.sceneGroup(wb);
-        if (!eb) return this.main.bundle = null, this.zW.bundle = null, this.recordedSceneGroup = null, this.encode(bb, wb, Mb, "direct"), this.drawn;
-        this.recordedTarget === Mb && this.recordedSceneGroup === eb || (this.recordedTarget = Mb, this.recordedSceneGroup = eb, this.main.stale = !0, this.zW.stale = !0);
-        const Hb = this.main,
-          pb = this.zW;
-        let Vb = !1;
-        !Hb.stale && Hb.bundle || (Hb.bundle = this.record(wb, Mb, eb, "indirect"), Vb = !0);
-        const gb = (0, Jp.m)();
-        return (pb.stale || this.rangedEpoch !== gb) && (this.rangedEpoch = gb, pb.bundle = this.drawsRanged() ? this.record(wb, Mb, eb, "zW") : this.noRangedBundle(), Vb = !0), Vb && (this.bundles = pb.bundle ? [Hb.bundle, pb.bundle] : [Hb.bundle]), bb.executeBundles(this.bundles), bb.setBindGroup(0, eb), this.drawn
+        if (this.directThisFrame) return this.encode(tt, jt, bt, "direct"), this.drawn;
+        const dt = this.host.sceneGroup(jt);
+        if (!dt) return this.main.bundle = null, this.kU.bundle = null, this.recordedSceneGroup = null, this.encode(tt, jt, bt, "direct"), this.drawn;
+        this.recordedTarget === bt && this.recordedSceneGroup === dt || (this.recordedTarget = bt, this.recordedSceneGroup = dt, this.main.stale = !0, this.kU.stale = !0);
+        const qt = this.main,
+          Kt = this.kU;
+        let Wt = !1;
+        !qt.stale && qt.bundle || (qt.bundle = this.record(jt, bt, dt, "indirect"), Wt = !0);
+        const Dt = (0, xK.p)();
+        return (Kt.stale || this.rangedEpoch !== Dt) && (this.rangedEpoch = Dt, Kt.bundle = this.drawsRanged() ? this.record(jt, bt, dt, "kU") : this.noRangedBundle(), Wt = !0), Wt && (this.bundles = Kt.bundle ? [qt.bundle, Kt.bundle] : [qt.bundle]), tt.executeBundles(this.bundles), tt.setBindGroup(0, dt), this.drawn
       }
-      record(bb, wb, Mb, eb) {
-        const Hb = this.device.createRenderBundleEncoder({
-          label: "zW" === eb ? "thin-bases-ranged" : "thin-bases",
-          colorFormats: bb._colorFormat ? [bb._colorFormat] : [],
-          depthStencilFormat: bb._depthStencilFormat,
-          sampleCount: bb._sampleCount
+      record(tt, jt, bt, dt) {
+        const qt = this.device.createRenderBundleEncoder({
+          label: "kU" === dt ? "thin-bases-ranged" : "thin-bases",
+          colorFormats: tt._colorFormat ? [tt._colorFormat] : [],
+          depthStencilFormat: tt._depthStencilFormat,
+          sampleCount: tt._sampleCount
         });
-        return Hb.setBindGroup(0, Mb), this.encode(Hb, bb, wb, eb), Hb.finish()
+        return qt.setBindGroup(0, bt), this.encode(qt, tt, jt, dt), qt.finish()
       }
       noRangedBundle() {
-        for (const bb of this.records.values()) bb.zW && (bb.recorded = !1);
-        return this.zW.dg.clear(), this.zW.stale = !1, null
+        for (const tt of this.records.values()) tt.kU && (tt.recorded = !1);
+        return this.kU.ED.clear(), this.kU.stale = !1, null
       }
       drawsRanged() {
-        for (const bb of this.records.values())
-          if (bb.zW && bb.draw) return !0;
+        for (const tt of this.records.values())
+          if (tt.kU && tt.draw) return !0;
         return !1
       }
-      encode(bb, wb, Mb, eb) {
-        const Hb = [];
-        for (const lb of this.records.values()) "direct" !== eb && lb.zW !== ("zW" === eb) || (lb.recorded = !1, lb.draw && Hb.push(lb));
-        Hb.sort(Gp);
-        const pb = "direct" === eb ? null : "zW" === eb ? this.zW : this.main;
-        null === pb || void 0 === pb || pb.dg.clear(), this.binder.reset();
-        let Vb = !1;
-        for (const lb of Hb) {
-          var gb;
-          const Hb = lb.draw,
-            Lb = this.host.pipelineFor(Hb, wb, Mb);
-          if (!Lb) {
-            this.host.pipelineCompiling(Hb, Mb) ? Vb = !0 : pb && this.keep(lb, Hb, pb.dg);
+      encode(tt, jt, bt, dt) {
+        const qt = [];
+        for (const Qt of this.records.values()) "direct" !== dt && Qt.kU !== ("kU" === dt) || (Qt.recorded = !1, Qt.draw && qt.push(Qt));
+        qt.sort(gK);
+        const Kt = "direct" === dt ? null : "kU" === dt ? this.kU : this.main;
+        null === Kt || void 0 === Kt || Kt.ED.clear(), this.binder.reset();
+        let Wt = !1;
+        for (const Qt of qt) {
+          var Dt;
+          const qt = Qt.draw,
+            Ct = this.host.pipelineFor(qt, jt, bt);
+          if (!Ct) {
+            this.host.pipelineCompiling(qt, bt) ? Wt = !0 : Kt && this.keep(Qt, qt, Kt.ED);
             continue
           }
-          let Ib;
-          if (lb.zW && "indirect" !== eb) {
-            const bb = lb.unit.owner;
-            Ib = "direct" === eb && (0, Jp.y)(bb) || (0, Jp.p)(bb) || void 0
+          let Jt;
+          if (Qt.kU && "indirect" !== dt) {
+            const tt = Qt.unit.owner;
+            Jt = "direct" === dt && (0, xK.A)(tt) || (0, xK.s)(tt) || void 0
           }
-          if (pb && this.keep(lb, Hb, pb.dg), 0 === (null === (gb = Ib) || void 0 === gb ? void 0 : gb.count)) continue;
-          this.binder.bind(bb, Hb, Lb, this.slots.bindGroup, lb.slot * IH);
-          const Ob = 5 * lb.slot;
-          if ("indirect" === eb) {
-            Hb.indexBuffer ? bb.drawIndexedIndirect(this.argsBuffer, 4 * Ob) : bb.drawIndirect(this.argsBuffer, 4 * Ob);
+          if (Kt && this.keep(Qt, qt, Kt.ED), 0 === (null === (Dt = Jt) || void 0 === Dt ? void 0 : Dt.count)) continue;
+          this.binder.bind(tt, qt, Ct, this.slots.bindGroup, Qt.slot * Vq);
+          const Vt = 5 * Qt.slot;
+          if ("indirect" === dt) {
+            qt.indexBuffer ? tt.drawIndexedIndirect(this.argsBuffer, 4 * Vt) : tt.drawIndirect(this.argsBuffer, 4 * Vt);
             continue
           }
-          const Ub = this.args;
-          Ib ? vp(bb, null !== Hb.indexBuffer, Ub, Ob, Ib) : Hb.indexBuffer ? bb.drawIndexed(Ub[Ob], Ub[Ob + 1], Ub[Ob + 2], 0, 0) : bb.draw(Ub[Ob], Ub[Ob + 1], Ub[Ob + 2], 0)
+          const pt = this.args;
+          Jt ? PK(tt, null !== qt.indexBuffer, pt, Vt, Jt) : qt.indexBuffer ? tt.drawIndexed(pt[Vt], pt[Vt + 1], pt[Vt + 2], 0, 0) : tt.draw(pt[Vt], pt[Vt + 1], pt[Vt + 2], 0)
         }
-        pb && (pb.stale = Vb)
+        Kt && (Kt.stale = Wt)
       }
-      keep(bb, wb, Mb) {
-        bb.recorded = !0, bb.pipelineKey = wb.pipelineKey, bb.materialGroup = wb.material.bindGroup, bb.vertexBuffers.length = 0, bb.vertexBuffers.push(...wb.vertexBuffers), bb.vertexOffsets = wb.vertexOffsets, bb.indexBuffer = wb.indexBuffer, bb.indexFormat = wb.indexFormat;
-        for (const eb of wb.vertexBuffers) Mb.add(eb);
-        wb.indexBuffer && Mb.add(wb.indexBuffer), Mb.add(wb.material.buffer);
-        for (const eb of wb.material.bound) eb && Mb.add(eb)
+      keep(tt, jt, bt) {
+        tt.recorded = !0, tt.pipelineKey = jt.pipelineKey, tt.materialGroup = jt.material.bindGroup, tt.vertexBuffers.length = 0, tt.vertexBuffers.push(...jt.vertexBuffers), tt.vertexOffsets = jt.vertexOffsets, tt.indexBuffer = jt.indexBuffer, tt.indexFormat = jt.indexFormat;
+        for (const dt of jt.vertexBuffers) bt.add(dt);
+        jt.indexBuffer && bt.add(jt.indexBuffer), bt.add(jt.material.buffer);
+        for (const dt of jt.material.bound) dt && bt.add(dt)
       }
-      createRecord(bb) {
-        let wb = this.freeSlots.pop();
-        return void 0 === wb && (wb = this.slotCount++, this.grow()), {
-          unit: bb,
-          slot: wb,
-          zW: void 0 !== (0, Jp.p)(bb.owner),
+      createRecord(tt) {
+        let jt = this.freeSlots.pop();
+        return void 0 === jt && (jt = this.slotCount++, this.grow()), {
+          unit: tt,
+          slot: jt,
+          kU: void 0 !== (0, xK.s)(tt.owner),
           seen: -1,
           draw: null,
           recorded: !1,
@@ -3090,9 +3090,9 @@ export const modules = {
         }
       }
       grow() {
-        if (this.slots.ensure(this.slotCount) && (this.slotsFrom = 0, this.slotsTo = this.slotCount - 1, this.main.stale = !0, this.zW.stale = !0), 5 * this.slotCount > this.args.length) {
-          const bb = new Uint32Array(2 * this.args.length);
-          bb.set(this.args), this.args = bb, this.argsBuffer.destroy(), this.argsBuffer = this.createArgsBuffer(), this.argsDirty = !0, this.main.stale = !0
+        if (this.slots.ensure(this.slotCount) && (this.slotsFrom = 0, this.slotsTo = this.slotCount - 1, this.main.stale = !0, this.kU.stale = !0), 5 * this.slotCount > this.args.length) {
+          const tt = new Uint32Array(2 * this.args.length);
+          tt.set(this.args), this.args = tt, this.argsBuffer.destroy(), this.argsBuffer = this.createArgsBuffer(), this.argsDirty = !0, this.main.stale = !0
         }
       }
       createArgsBuffer() {
@@ -3104,564 +3104,564 @@ export const modules = {
       }
     }
 
-    function vp(bb, wb, Mb, eb, Hb) {
-      const pb = Mb[eb + 1],
-        Vb = Hb.data;
-      for (let gb = 0; gb < Hb.count; gb++) {
-        const Hb = Math.min(Vb[2 * gb], pb),
-          lb = Math.min(Vb[2 * gb + 1], pb - Hb);
-        0 !== lb && (wb ? bb.drawIndexed(Mb[eb], lb, Mb[eb + 2], 0, Hb) : bb.draw(Mb[eb], lb, Mb[eb + 2], Hb))
+    function PK(tt, jt, bt, dt, qt) {
+      const Kt = bt[dt + 1],
+        Wt = qt.data;
+      for (let Dt = 0; Dt < qt.count; Dt++) {
+        const qt = Math.min(Wt[2 * Dt], Kt),
+          Qt = Math.min(Wt[2 * Dt + 1], Kt - qt);
+        0 !== Qt && (jt ? tt.drawIndexed(bt[dt], Qt, bt[dt + 2], 0, qt) : tt.draw(bt[dt], Qt, bt[dt + 2], qt))
       }
     }
 
-    function Qp(bb, wb) {
-      if (bb.pipelineKey !== wb.pipelineKey || bb.materialGroup !== wb.material.bindGroup || bb.indexBuffer !== wb.indexBuffer || bb.indexFormat !== wb.indexFormat || bb.vertexOffsets !== wb.vertexOffsets || bb.vertexBuffers.length !== wb.vertexBuffers.length) return !1;
-      for (let Mb = 0; Mb < bb.vertexBuffers.length; Mb++)
-        if (bb.vertexBuffers[Mb] !== wb.vertexBuffers[Mb]) return !1;
+    function uK(tt, jt) {
+      if (tt.pipelineKey !== jt.pipelineKey || tt.materialGroup !== jt.material.bindGroup || tt.indexBuffer !== jt.indexBuffer || tt.indexFormat !== jt.indexFormat || tt.vertexOffsets !== jt.vertexOffsets || tt.vertexBuffers.length !== jt.vertexBuffers.length) return !1;
+      for (let bt = 0; bt < tt.vertexBuffers.length; bt++)
+        if (tt.vertexBuffers[bt] !== jt.vertexBuffers[bt]) return !1;
       return !0
     }
 
-    function Gp(bb, wb) {
-      return wp(bb.draw, wb.draw)
+    function gK(tt, jt) {
+      return dK(tt.draw, jt.draw)
     }
-    const qp = new WeakMap,
-      ap = {
+    const XK = new WeakMap,
+      EK = {
         depth: !1,
         sunShadow: !1
       };
 
-    function ip(bb, wb) {
-      let Mb = qp.get(bb);
-      Mb || (Mb = new Map, qp.set(bb, Mb));
-      const eb = `${wb.depth?"-depth":""}${wb.sunShadow?"-shadow":""}${wb.shadowMask?"-mask":""}`;
-      let Hb = Mb.get(eb);
-      if (!Hb) {
-        const pb = [{
-          binding: ow.c,
+    function FK(tt, jt) {
+      let bt = XK.get(tt);
+      bt || (bt = new Map, XK.set(tt, bt));
+      const dt = `${jt.depth?"-depth":""}${jt.sunShadow?"-shadow":""}${jt.shadowMask?"-mask":""}`;
+      let qt = bt.get(dt);
+      if (!qt) {
+        const Kt = [{
+          binding: fj.e,
           visibility: GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
           buffer: {
             type: "uniform",
-            minBindingSize: ow.j
+            minBindingSize: fj.j
           }
         }, {
-          binding: ow.x,
+          binding: fj.u,
           visibility: GPUShaderStage.VERTEX,
           buffer: {
             type: "read-only-storage"
           }
         }];
-        wb.depth && pb.push({
-          binding: ow.r,
+        jt.depth && Kt.push({
+          binding: fj.o,
           visibility: GPUShaderStage.FRAGMENT,
           texture: {
             sampleType: "unfilterable-float"
           }
-        }), wb.sunShadow && pb.push(... function() {
-          const bb = GPUShaderStage.FRAGMENT,
-            wb = ow.u;
+        }), jt.sunShadow && Kt.push(... function() {
+          const tt = GPUShaderStage.FRAGMENT,
+            jt = fj.p;
           return [{
-            binding: wb.uniform,
-            visibility: bb,
+            binding: jt.uniform,
+            visibility: tt,
             buffer: {
               type: "uniform"
             }
           }, {
-            binding: wb.GU,
-            visibility: bb,
+            binding: jt.XV,
+            visibility: tt,
             buffer: {
               type: "read-only-storage"
             }
           }, {
-            binding: wb.special,
-            visibility: bb,
+            binding: jt.special,
+            visibility: tt,
             buffer: {
               type: "read-only-storage"
             }
           }, {
-            binding: wb.volume,
-            visibility: bb,
+            binding: jt.volume,
+            visibility: tt,
             texture: {
               sampleType: "float",
               viewDimension: "3d"
             }
           }, {
-            binding: wb.sampler,
-            visibility: bb,
+            binding: jt.sampler,
+            visibility: tt,
             sampler: {
               type: "filtering"
             }
           }, {
-            binding: wb.entities,
-            visibility: bb,
+            binding: jt.entities,
+            visibility: tt,
             buffer: {
               type: "read-only-storage"
             }
           }, {
-            binding: wb.entityGrids,
-            visibility: bb,
+            binding: jt.entityGrids,
+            visibility: tt,
             buffer: {
               type: "read-only-storage"
             }
           }]
-        }()), wb.shadowMask && pb.push({
-          binding: ow.v,
+        }()), jt.shadowMask && Kt.push({
+          binding: fj.r,
           visibility: GPUShaderStage.FRAGMENT,
           texture: {
             sampleType: "unfilterable-float"
           }
-        }), Hb = bb.createBindGroupLayout({
-          label: `${wb.depth?"terrain-":""}shader-pack-inputs${eb}`,
-          entries: pb
-        }), Mb.set(eb, Hb)
+        }), qt = tt.createBindGroupLayout({
+          label: `${jt.depth?"terrain-":""}shader-pack-inputs${dt}`,
+          entries: Kt
+        }), bt.set(dt, qt)
       }
-      return Hb
+      return qt
     }
 
-    function dp(bb) {
-      return ip(bb, ap)
+    function yK(tt) {
+      return FK(tt, EK)
     }
 
-    function Pp(bb, wb) {
-      if (!wb) return !1;
-      const Mb = (0, Tw.i)(bb);
-      return !!Mb && Ve(Mb, wb)
+    function LK(tt, jt) {
+      if (!jt) return !1;
+      const bt = (0, wj.f)(tt);
+      return !!bt && Wd(bt, jt)
     }
 
-    function np(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        eb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (!fe(wb)) return [];
-      return [ip(bb, {
-        depth: Re(wb.packVariant),
-        sunShadow: Pp(wb.packVariant, Mb),
-        shadowMask: eb
+    function kK(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        dt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (!ed(jt)) return [];
+      return [FK(tt, {
+        depth: Md(jt.packVariant),
+        sunShadow: LK(jt.packVariant, bt),
+        shadowMask: dt
       })]
     }
-    class yp {
-      constructor(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.device = bb, this.sunShadow = Mb, this.bindGroup = void 0, this.buffer = void 0, this.textures = void 0, this.data = new ArrayBuffer(ow.j), this.groups = new Map, this.depthView = null, this.maskView = null, this.buffer = bb.createBuffer({
+    class fK {
+      constructor(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        this.device = tt, this.sunShadow = bt, this.bindGroup = void 0, this.buffer = void 0, this.textures = void 0, this.data = new ArrayBuffer(fj.j), this.groups = new Map, this.depthView = null, this.maskView = null, this.buffer = tt.createBuffer({
           label: "shader-pack-inputs",
-          size: ow.j,
+          size: fj.j,
           usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST
         });
-        const eb = (0, ow.B)(wb);
-        this.textures = bb.createBuffer({
+        const dt = (0, fj.w)(jt);
+        this.textures = tt.createBuffer({
           label: "shader-pack-textures",
-          size: eb.byteLength,
+          size: dt.byteLength,
           usage: GPUBufferUsage.STORAGE | GPUBufferUsage.COPY_DST
-        }), bb.queue.writeBuffer(this.textures, 0, eb), this.bindGroup = bb.createBindGroup({
+        }), tt.queue.writeBuffer(this.textures, 0, dt), this.bindGroup = tt.createBindGroup({
           label: "shader-pack-inputs",
-          layout: dp(bb),
+          layout: yK(tt),
           entries: this.entries()
         })
       }
       entries() {
         return [{
-          binding: ow.c,
+          binding: fj.e,
           resource: {
             buffer: this.buffer
           }
         }, {
-          binding: ow.x,
+          binding: fj.u,
           resource: {
             buffer: this.textures
           }
         }]
       }
-      write(bb, wb, Mb) {
-        (0, ow.E)(this.data, {
-          seconds: bb.seconds(),
-          lit: Mb,
-          renderOffset: bb.renderOffset(),
-          jwb: bb.jwb(),
-          eyePosition: wb,
-          shadowDirection: bb.shadowDirection()
+      write(tt, jt, bt) {
+        (0, fj.A)(this.data, {
+          seconds: tt.seconds(),
+          lit: bt,
+          renderOffset: tt.renderOffset(),
+          sjt: tt.sjt(),
+          eyePosition: jt,
+          shadowDirection: tt.shadowDirection()
         }), this.device.queue.writeBuffer(this.buffer, 0, this.data)
       }
-      bindGroupFor(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const eb = wb ? this.sunShadow : null;
-        if ((wb || Mb) && !eb) throw new Error("A shader pack program binds sun shadows on a page without them");
-        if (!bb && !eb) return this.bindGroup;
-        (bb && bb !== this.depthView || Mb && Mb !== this.maskView) && (this.depthView = null !== bb && void 0 !== bb ? bb : this.depthView, this.maskView = null !== Mb && void 0 !== Mb ? Mb : this.maskView, this.groups.clear());
-        const Hb = (bb ? 1 : 0) | (eb ? 2 : 0) | (Mb ? 4 : 0);
-        let pb = this.groups.get(Hb);
-        if (!pb) {
-          const wb = this.entries();
-          bb && wb.push({
-            binding: ow.r,
-            resource: bb
-          }), eb && wb.push(...eb.entries()), Mb && wb.push({
-            binding: ow.v,
-            resource: Mb
-          }), pb = this.device.createBindGroup({
-            label: `${bb||Mb?"terrain-":""}shader-pack-inputs${bb?"-depth":""}${eb?"-shadow":""}${Mb?"-mask":""}`,
-            layout: ip(this.device, {
-              depth: !!bb,
-              sunShadow: !!eb,
-              shadowMask: !!Mb
+      bindGroupFor(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const dt = jt ? this.sunShadow : null;
+        if ((jt || bt) && !dt) throw new Error("A shader pack program binds sun shadows on a page without them");
+        if (!tt && !dt) return this.bindGroup;
+        (tt && tt !== this.depthView || bt && bt !== this.maskView) && (this.depthView = null !== tt && void 0 !== tt ? tt : this.depthView, this.maskView = null !== bt && void 0 !== bt ? bt : this.maskView, this.groups.clear());
+        const qt = (tt ? 1 : 0) | (dt ? 2 : 0) | (bt ? 4 : 0);
+        let Kt = this.groups.get(qt);
+        if (!Kt) {
+          const jt = this.entries();
+          tt && jt.push({
+            binding: fj.o,
+            resource: tt
+          }), dt && jt.push(...dt.entries()), bt && jt.push({
+            binding: fj.r,
+            resource: bt
+          }), Kt = this.device.createBindGroup({
+            label: `${tt||bt?"terrain-":""}shader-pack-inputs${tt?"-depth":""}${dt?"-shadow":""}${bt?"-mask":""}`,
+            layout: FK(this.device, {
+              depth: !!tt,
+              sunShadow: !!dt,
+              shadowMask: !!bt
             }),
-            entries: wb
-          }), this.groups.set(Hb, pb)
+            entries: jt
+          }), this.groups.set(qt, Kt)
         }
-        return pb
+        return Kt
       }
-      bind(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        bb.setBindGroup(ow.g, this.bindGroupFor(wb, Mb, eb))
+      bind(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        tt.setBindGroup(fj.f, this.bindGroupFor(jt, bt, dt))
       }
     }
 
-    function op(bb, wb, Mb) {
-      if (bb.gpuVersion === wb.gpuBuffersVersion) return !0;
-      let eb;
+    function wK(tt, jt, bt) {
+      if (tt.gpuVersion === jt.gpuBuffersVersion) return !0;
+      let dt;
       do {
-        if (eb = wb.gpuBuffersVersion, !Tp(bb, wb, Mb)) return !1
-      } while (wb.gpuBuffersVersion !== eb);
-      return bb.gpuVersion = eb, bb.fitInstances = 0, !0
+        if (dt = jt.gpuBuffersVersion, !AK(tt, jt, bt)) return !1
+      } while (jt.gpuBuffersVersion !== dt);
+      return tt.gpuVersion = dt, tt.fitInstances = 0, !0
     }
 
-    function Tp(bb, wb, Mb) {
-      let eb = null;
-      for (let pb = 0; pb < bb.slotData.length; pb++) {
-        var Hb;
-        const Vb = bb.slotData[pb],
-          gb = Vb ? wb.gpuBuffer(Vb) : Mb;
-        if (!gb) return !1;
-        Vb && bb.layout.instanceEnds[pb] < 0 && wb.cover(Vb, Number.POSITIVE_INFINITY), bb.buffers[pb] = gb;
-        const lb = bb.Qbb[pb] + (Vb ? wb.gpuOffset(Vb) : 0);
-        lb !== (null !== (Hb = eb) && void 0 !== Hb ? Hb : bb.offsets)[pb] && (eb ??= bb.offsets.slice(), eb[pb] = lb), bb.ends[pb] = Vb ? wb.gpuEnd(Vb) : gb.size
+    function AK(tt, jt, bt) {
+      let dt = null;
+      for (let Kt = 0; Kt < tt.slotData.length; Kt++) {
+        var qt;
+        const Wt = tt.slotData[Kt],
+          Dt = Wt ? jt.gpuBuffer(Wt) : bt;
+        if (!Dt) return !1;
+        Wt && tt.layout.instanceEnds[Kt] < 0 && jt.cover(Wt, Number.POSITIVE_INFINITY), tt.buffers[Kt] = Dt;
+        const Qt = tt.ftt[Kt] + (Wt ? jt.gpuOffset(Wt) : 0);
+        Qt !== (null !== (qt = dt) && void 0 !== qt ? qt : tt.offsets)[Kt] && (dt ??= tt.offsets.slice(), dt[Kt] = Qt), tt.ends[Kt] = Wt ? jt.gpuEnd(Wt) : Dt.size
       }
-      return eb && (bb.offsets = eb), !0
+      return dt && (tt.offsets = dt), !0
     }
 
-    function kp(bb, wb, Mb, eb) {
-      if (wb <= bb.fitInstances) return null;
+    function tW(tt, jt, bt, dt) {
+      if (jt <= tt.fitInstances) return null;
       const {
-        layout: Hb,
-        ends: pb,
-        offsets: Vb,
-        slotData: gb,
-        Qbb: lb
-      } = bb;
-      let Lb = !1;
-      for (let Ib = 0; Ib < Hb.buffers.length; Ib++) {
-        const bb = Hb.instanceEnds[Ib];
-        if (bb < 0) continue;
-        const eb = (wb - 1) * Hb.buffers[Ib].arrayStride + bb;
-        if (pb[Ib] - Vb[Ib] < eb) return {
-          index: Ib,
-          needed: eb
+        layout: qt,
+        ends: Kt,
+        offsets: Wt,
+        slotData: Dt,
+        ftt: Qt
+      } = tt;
+      let Ct = !1;
+      for (let Jt = 0; Jt < qt.buffers.length; Jt++) {
+        const tt = qt.instanceEnds[Jt];
+        if (tt < 0) continue;
+        const dt = (jt - 1) * qt.buffers[Jt].arrayStride + tt;
+        if (Kt[Jt] - Wt[Jt] < dt) return {
+          index: Jt,
+          needed: dt
         };
-        const Ob = gb[Ib];
-        Ob && Mb.cover(Ob, lb[Ib] + eb) && (Lb = !0)
+        const Vt = Dt[Jt];
+        Vt && bt.cover(Vt, Qt[Jt] + dt) && (Ct = !0)
       }
-      return Lb && op(bb, Mb, eb), bb.fitInstances = wb, null
+      return Ct && wK(tt, bt, dt), tt.fitInstances = jt, null
     }
-    var bV = Mb(39054),
-      wV = Mb(39079);
-    const MV = "vertexOutputs.position=scene.viewProjection*worldPos;\n",
-      eV = "var baseAmbientColor: vec3f= vec3f(1.,1.,1.);\n",
-      HV = "color=vec4f(color.rgb,color.a*mesh.visibility);\n",
-      pV = `((vertexInputs.aPackedLightLevels >> 16u) | ${Zw.e.placed}u)`,
-      VV = "u32(vertexInputs.aShaderPackItem.x)",
-      gV = `${Zw.e.lifeform}u`;
+    var jW = bt(39315),
+      bW = bt(39354);
+    const dW = "vertexOutputs.position=scene.viewProjection*worldPos;\n",
+      qW = "var baseAmbientColor: vec3f= vec3f(1.,1.,1.);\n",
+      KW = "color=vec4f(color.rgb,color.a*mesh.visibility);\n",
+      WW = `((vertexInputs.aPackedLightLevels >> 16u) | ${cj.b.placed}u)`,
+      DW = "u32(vertexInputs.aShaderPackItem.x)",
+      aW = `${cj.b.lifeform}u`;
 
-    function lV(bb) {
-      return "item" === bb.kind ? "bloxdSpItemLocalPosition(positionUpdated, vertexInputs.aShaderPackItem)" : "positionUpdated"
+    function QW(tt) {
+      return "item" === tt.kind ? "bloxdSpItemLocalPosition(positionUpdated, vertexInputs.aShaderPackItem)" : "positionUpdated"
     }
-    const LV = "bloxdSpEnchant",
-      IV = "floor(finalWorld[3].xyz)";
+    const CW = "bloxdSpEnchant",
+      JW = "floor(finalWorld[3].xyz)";
 
-    function OV(bb, wb, Mb) {
-      return "placed" === wb.kind && bb.reads[Mb].includes("bloxdFragmentBlockPosition")
-    }
-
-    function UV(bb, wb) {
-      let [Mb, eb] = bb;
-      return Mb === wb.point && eb === wb.code
+    function VW(tt, jt, bt) {
+      return "placed" === jt.kind && tt.reads[bt].includes("bloxdFragmentBlockPosition")
     }
 
-    function tV(bb, wb) {
-      var Mb;
-      return null === (Mb = bb.find((bb => bb[wb]))) || void 0 === Mb ? void 0 : Mb[wb]
+    function pW(tt, jt) {
+      let [bt, dt] = tt;
+      return bt === jt.point && dt === jt.code
     }
 
-    function CV(bb, wb) {
-      const Mb = tV(bb, "texture"),
-        eb = tV(bb, "enchantTier"),
-        Hb = tV(bb, "glow"),
-        pb = tV(bb, "overlay"),
-        Vb = pb ? wb.filter((bb => UV(bb, pb))).length : 0;
-      return pb && 1 === Vb ? {
-        texture: Mb,
-        overlay: pb,
-        enchantTier: eb,
-        glow: Hb
+    function IW(tt, jt) {
+      var bt;
+      return null === (bt = tt.find((tt => tt[jt]))) || void 0 === bt ? void 0 : bt[jt]
+    }
+
+    function TW(tt, jt) {
+      const bt = IW(tt, "texture"),
+        dt = IW(tt, "enchantTier"),
+        qt = IW(tt, "glow"),
+        Kt = IW(tt, "overlay"),
+        Wt = Kt ? jt.filter((tt => pW(tt, Kt))).length : 0;
+      return Kt && 1 === Wt ? {
+        texture: bt,
+        overlay: Kt,
+        enchantTier: dt,
+        glow: qt
       } : {
-        texture: Mb,
-        enchantTier: eb,
-        glow: Hb
+        texture: bt,
+        enchantTier: dt,
+        glow: qt
       }
     }
 
-    function EV(bb) {
-      if ("item" === bb.kind) {
+    function nW(tt) {
+      if ("item" === tt.kind) {
         return {
-          vertexFlags: `(${VV} & 0xffffu)`,
+          vertexFlags: `(${DW} & 0xffffu)`,
           varying: "vPackItem",
-          value: VV,
+          value: DW,
           flags: "(fragmentInputs.vPackItem & 0xffffu)",
           enchantTier: "(fragmentInputs.vPackItem >> 16u)"
         }
       }
-      return bb.defines.BLOXD_LIGHT_WORD ? {
-        vertexFlags: pV,
+      return tt.defines.BLOXD_LIGHT_WORD ? {
+        vertexFlags: WW,
         varying: "vPackFlags",
-        value: pV,
+        value: WW,
         flags: "fragmentInputs.vPackFlags",
         enchantTier: "0u"
       } : null
     }
 
-    function FV(bb) {
-      return "lifeform" === bb.kind ? gV : "0u"
+    function oW(tt) {
+      return "lifeform" === tt.kind ? aW : "0u"
     }
 
-    function BV(bb) {
-      return !!bb.BLOXD_PLUGIN_ENCHANTMENT
+    function rW(tt) {
+      return !!tt.BLOXD_PLUGIN_ENCHANTMENT
     }
 
-    function sV(bb, wb) {
+    function iW(tt, jt) {
       const {
-        enchantTier: Mb
-      } = wb;
-      return Mb && BV(wb.defines) && "lifeform" === wb.kind && jV(bb, "enchantTier") ? Mb : null
+        enchantTier: bt
+      } = jt;
+      return bt && rW(jt.defines) && "lifeform" === jt.kind && NW(tt, "enchantTier") ? bt : null
     }
 
-    function mV(bb, wb) {
-      return BV(wb.defines) && jV(bb, "enchantSpeed")
+    function RW(tt, jt) {
+      return rW(jt.defines) && NW(tt, "enchantSpeed")
     }
 
-    function hV(bb) {
+    function zW(tt) {
       const {
-        overlay: wb,
-        defines: Mb
-      } = bb;
-      if (!wb || !Mb.DIFFUSE) return null;
-      const eb = Mb.VERTEXCOLOR || Mb.INSTANCESCOLOR && Mb.INSTANCES;
-      return `vec4f(${wb.colour}.rgb * uniforms.vDiffuseInfos.y${eb?" * fragmentInputs.vColor.rgb":""}, ${wb.colour}.a)`
+        overlay: jt,
+        defines: bt
+      } = tt;
+      if (!jt || !bt.DIFFUSE) return null;
+      const dt = bt.VERTEXCOLOR || bt.INSTANCESCOLOR && bt.INSTANCES;
+      return `vec4f(${jt.colour}.rgb * uniforms.vDiffuseInfos.y${dt?" * fragmentInputs.vColor.rgb":""}, ${jt.colour}.a)`
     }
-    const zV = "fragmentInputs.vPackTexture";
+    const lW = "fragmentInputs.vPackTexture";
 
-    function XV(bb) {
+    function BW(tt) {
       const {
-        atlas: wb,
-        defines: Mb,
-        texture: eb
-      } = bb;
-      if (wb || !Mb.DIFFUSE) return null;
-      if (eb) return {
+        atlas: jt,
+        defines: bt,
+        texture: dt
+      } = tt;
+      if (jt || !bt.DIFFUSE) return null;
+      if (dt) return {
         texture: "diffuseSampler",
-        ...eb
+        ...dt
       };
-      const Hb = {
+      const qt = {
         texture: "diffuseSampler",
         cells: null,
         layers: [],
-        uv: `fragmentInputs.${1===Mb.DIFFUSEDIRECTUV?"vMainUV1":2===Mb.DIFFUSEDIRECTUV?"vMainUV2":"vDiffuseUV"}`
+        uv: `fragmentInputs.${1===bt.DIFFUSEDIRECTUV?"vMainUV1":2===bt.DIFFUSEDIRECTUV?"vMainUV2":"vDiffuseUV"}`
       };
-      if ("box" !== bb.kind) return Hb;
-      if (!Mb.BLOXD_PLUGIN_ANIMATED) return {
-        ...Hb,
-        id: zV
+      if ("box" !== tt.kind) return qt;
+      if (!bt.BLOXD_PLUGIN_ANIMATED) return {
+        ...qt,
+        id: lW
       };
-      const pb = Xb.b.WGSL,
-        Vb = (0, Xb.sb)(pb, "uAnimStatesNum"),
-        gb = (0, Xb._)(pb, (0, bV.g)(pb), Vb),
-        lb = "fragmentInputs.vMainUV1";
+      const Kt = Bt.e.WGSL,
+        Wt = (0, Bt.Cb)(Kt, "uAnimStatesNum"),
+        Dt = (0, Bt.cb)(Kt, (0, jW.e)(Kt), Wt),
+        Qt = "fragmentInputs.vMainUV1";
       return {
         texture: "diffuseSampler",
-        cells: `vec2f(1.0, ${Vb})`,
-        layers: [gb],
-        uv: `vec2f(${lb}.x, ${lb}.y * ${Vb} - ${gb})`,
-        levelUv: lb,
-        id: zV
+        cells: `vec2f(1.0, ${Wt})`,
+        layers: [Dt],
+        uv: `vec2f(${Qt}.x, ${Qt}.y * ${Wt} - ${Dt})`,
+        levelUv: Qt,
+        id: lW
       }
     }
 
-    function xV(bb, wb) {
-      return "box" === wb.kind && !!bb.hooks.surface && null !== XV(wb)
+    function YW(tt, jt) {
+      return "box" === jt.kind && !!tt.hooks.surface && null !== BW(jt)
     }
 
-    function jV(bb, wb) {
-      return bb.reads.fragment.includes(wb)
+    function NW(tt, jt) {
+      return tt.reads.fragment.includes(jt)
     }
 
-    function KV(bb) {
-      return !!bb.BLOXD_LIGHTING && !bb.BLOXD_UNLIT
+    function vW(tt) {
+      return !!tt.BLOXD_LIGHTING && !tt.BLOXD_UNLIT
     }
 
-    function rV(bb, wb, Mb, eb) {
-      const Hb = bb.filter((bb => {
-        let [Mb, eb] = bb;
-        return "CUSTOM_FRAGMENT_BEFORE_FOG" === Mb && eb === wb
+    function OW(tt, jt, bt, dt) {
+      const qt = tt.filter((tt => {
+        let [bt, dt] = tt;
+        return "CUSTOM_FRAGMENT_BEFORE_FOG" === bt && dt === jt
       }));
-      if (1 !== Hb.length) throw new Error(`A model program for shader packs has ${0===Hb.length?"no":"more than one"} ${eb} code before fog (lite/modelShaderPack.ts)`);
-      return bb.map((bb => bb === Hb[0] ? [bb[0], Mb] : bb))
+      if (1 !== qt.length) throw new Error(`A model program for shader packs has ${0===qt.length?"no":"more than one"} ${dt} code before fog (lite/modelShaderPack.ts)`);
+      return tt.map((tt => tt === qt[0] ? [tt[0], bt] : tt))
     }
 
-    function RV(bb, wb, Mb, eb) {
+    function SW(tt, jt, bt, dt) {
       const {
-        hooks: Hb
-      } = bb, {
-        kind: pb,
-        defines: Vb
-      } = wb, gb = [...Mb];
-      var lb;
-      wb.atlas && Hb.surface && gb.push(["CUSTOM_VERTEX_DEFINITIONS", "varying vPackTexture: u32;"], ["CUSTOM_VERTEX_MAIN_END", te("atlasIdxIn")]), "item" === pb && gb.push(["CUSTOM_VERTEX_DEFINITIONS", (0, Xb.d)(Xb.b.WGSL, "aShaderPackItem", "vec4")], ["CUSTOM_VERTEX_DEFINITIONS", "\nfn bloxdSpQuarterTurns(v: vec2f, quarters: u32) -> vec2f {\n    let c = select(select(0.0, -1.0, quarters == 2u), 1.0, quarters == 0u);\n    let s = select(select(0.0, -1.0, quarters == 3u), 1.0, quarters == 1u);\n    return vec2f(v.x * c - v.y * s, v.x * s + v.y * c);\n}\nfn bloxdSpItemLocalPosition(position: vec3f, item: vec4f) -> vec3f {\n    let p = position * item.y + vec3f(0.0, item.z, 0.0);\n    let turn = u32(item.w);\n    let yz = bloxdSpQuarterTurns(p.yz, turn >> 2u);\n    let zx = bloxdSpQuarterTurns(vec2f(yz.y, p.x), turn & 3u);\n    return vec3f(zx.y, yz.x, zx.x);\n}\n"]), xV(bb, wb) && gb.push(["CUSTOM_VERTEX_DEFINITIONS", (0, Xb.d)(Xb.b.WGSL, "aShaderPackItem", "vec4")], ["CUSTOM_VERTEX_DEFINITIONS", "varying vPackTexture: u32;"], ["CUSTOM_VERTEX_MAIN_END", (lb = "vertexInputs.aShaderPackItem.x", `\tvertexOutputs.vPackTexture = select(0u, ${Oe}[min(u32(${lb}) - 1u, arrayLength(&${Oe}) - 1u)], ${lb} > 0.5);\n`)]);
-      const Lb = EV(wb);
-      Lb && (Hb.surface || Hb.light) && gb.push(["CUSTOM_VERTEX_DEFINITIONS", `varying ${Lb.varying}: u32;`], ["CUSTOM_VERTEX_MAIN_END", `vertexOutputs.${Lb.varying} = ${Lb.value};`]);
-      let Ib = eb;
-      if (OV(bb, wb, "fragment") && (gb.push(["CUSTOM_VERTEX_DEFINITIONS", "varying vPackCell: vec3i;"], ["CUSTOM_VERTEX_MAIN_END", `vertexOutputs.vPackCell = vec3i(${IV});`]), Ib = [...Ib, ["CUSTOM_FRAGMENT_MAIN_BEGIN", "bloxdSpCell = vec3f(fragmentInputs.vPackCell);"]]), jV(bb, "localPosition") && gb.push(["CUSTOM_VERTEX_DEFINITIONS", "varying vPackLocalPosition: vec3f;"], ["CUSTOM_VERTEX_MAIN_END", `vertexOutputs.vPackLocalPosition = ${lV(wb)};`]), BV(Vb) && Hb.surface) {
-        mV(bb, wb) && gb.push(["CUSTOM_VERTEX_DEFINITIONS", "flat varying vPackEnchantSpeed: f32;"], ["CUSTOM_VERTEX_MAIN_END", "vertexOutputs.vPackEnchantSpeed = vertexInputs.aEnchantmentSpeed;"]);
-        const Mb = sV(bb, wb);
-        Mb && gb.push(["CUSTOM_VERTEX_DEFINITIONS", "varying vPackEnchantTier: u32;"], ["CUSTOM_VERTEX_MAIN_END", `vertexOutputs.vPackEnchantTier = u32(${Mb});`]);
-        const eb = (0, Xb.gb)(Xb.b.WGSL, "color", "mix(color.xyz, bloxdSpSurface.enchantColour.rgb, bloxdSpSurface.enchantColour.a)");
-        Ib = [...rV(Ib, (0, wV.i)(Xb.b.WGSL), eb, "enchantment"), ["CUSTOM_FRAGMENT_DEFINITIONS", (0, wV.d)(LV)]]
+        hooks: qt
+      } = tt, {
+        kind: Kt,
+        defines: Wt
+      } = jt, Dt = [...bt];
+      var Qt;
+      jt.atlas && qt.surface && Dt.push(["CUSTOM_VERTEX_DEFINITIONS", "varying vPackTexture: u32;"], ["CUSTOM_VERTEX_MAIN_END", Id("atlasIdxIn")]), "item" === Kt && Dt.push(["CUSTOM_VERTEX_DEFINITIONS", (0, Bt.h)(Bt.e.WGSL, "aShaderPackItem", "vec4")], ["CUSTOM_VERTEX_DEFINITIONS", "\nfn bloxdSpQuarterTurns(v: vec2f, quarters: u32) -> vec2f {\n    let c = select(select(0.0, -1.0, quarters == 2u), 1.0, quarters == 0u);\n    let s = select(select(0.0, -1.0, quarters == 3u), 1.0, quarters == 1u);\n    return vec2f(v.x * c - v.y * s, v.x * s + v.y * c);\n}\nfn bloxdSpItemLocalPosition(position: vec3f, item: vec4f) -> vec3f {\n    let p = position * item.y + vec3f(0.0, item.z, 0.0);\n    let turn = u32(item.w);\n    let yz = bloxdSpQuarterTurns(p.yz, turn >> 2u);\n    let zx = bloxdSpQuarterTurns(vec2f(yz.y, p.x), turn & 3u);\n    return vec3f(zx.y, yz.x, zx.x);\n}\n"]), YW(tt, jt) && Dt.push(["CUSTOM_VERTEX_DEFINITIONS", (0, Bt.h)(Bt.e.WGSL, "aShaderPackItem", "vec4")], ["CUSTOM_VERTEX_DEFINITIONS", "varying vPackTexture: u32;"], ["CUSTOM_VERTEX_MAIN_END", (Qt = "vertexInputs.aShaderPackItem.x", `\tvertexOutputs.vPackTexture = select(0u, ${Vd}[min(u32(${Qt}) - 1u, arrayLength(&${Vd}) - 1u)], ${Qt} > 0.5);\n`)]);
+      const Ct = nW(jt);
+      Ct && (qt.surface || qt.light) && Dt.push(["CUSTOM_VERTEX_DEFINITIONS", `varying ${Ct.varying}: u32;`], ["CUSTOM_VERTEX_MAIN_END", `vertexOutputs.${Ct.varying} = ${Ct.value};`]);
+      let Jt = dt;
+      if (VW(tt, jt, "fragment") && (Dt.push(["CUSTOM_VERTEX_DEFINITIONS", "varying vPackCell: vec3i;"], ["CUSTOM_VERTEX_MAIN_END", `vertexOutputs.vPackCell = vec3i(${JW});`]), Jt = [...Jt, ["CUSTOM_FRAGMENT_MAIN_BEGIN", "bloxdSpCell = vec3f(fragmentInputs.vPackCell);"]]), NW(tt, "localPosition") && Dt.push(["CUSTOM_VERTEX_DEFINITIONS", "varying vPackLocalPosition: vec3f;"], ["CUSTOM_VERTEX_MAIN_END", `vertexOutputs.vPackLocalPosition = ${QW(jt)};`]), rW(Wt) && qt.surface) {
+        RW(tt, jt) && Dt.push(["CUSTOM_VERTEX_DEFINITIONS", "flat varying vPackEnchantSpeed: f32;"], ["CUSTOM_VERTEX_MAIN_END", "vertexOutputs.vPackEnchantSpeed = vertexInputs.aEnchantmentSpeed;"]);
+        const bt = iW(tt, jt);
+        bt && Dt.push(["CUSTOM_VERTEX_DEFINITIONS", "varying vPackEnchantTier: u32;"], ["CUSTOM_VERTEX_MAIN_END", `vertexOutputs.vPackEnchantTier = u32(${bt});`]);
+        const dt = (0, Bt.rb)(Bt.e.WGSL, "color", "mix(color.xyz, bloxdSpSurface.enchantColour.rgb, bloxdSpSurface.enchantColour.a)");
+        Jt = [...OW(Jt, (0, bW.i)(Bt.e.WGSL), dt, "enchantment"), ["CUSTOM_FRAGMENT_DEFINITIONS", (0, bW.c)(CW)]]
       }
       const {
-        overlay: Ob
-      } = wb;
-      Ob && hV(wb) && Hb.surface && (Ib = Ib.filter((bb => !UV(bb, Ob))));
-      const Ub = Hb.light ? function(bb) {
-        return "placed" === bb.kind ? {
+        overlay: Vt
+      } = jt;
+      Vt && zW(jt) && qt.surface && (Jt = Jt.filter((tt => !pW(tt, Vt))));
+      const pt = qt.light ? function(tt) {
+        return "placed" === tt.kind ? {
           name: "terrain",
-          engine: (0, Pw.Q)(Xb.b.WGSL),
-          pack: (0, Pw.eb)(Xb.b.WGSL)
-        } : bb.defines.BLOXD_PLUGIN_ENTITY_LIGHT ? {
+          engine: (0, yj.T)(Bt.e.WGSL),
+          pack: (0, yj.lb)(Bt.e.WGSL)
+        } : tt.defines.BLOXD_PLUGIN_ENTITY_LIGHT ? {
           name: "entity",
-          engine: (0, Pw.I)(Xb.b.WGSL),
-          pack: (0, Pw.bb)(Xb.b.WGSL)
+          engine: (0, yj.L)(Bt.e.WGSL),
+          pack: (0, yj.eb)(Bt.e.WGSL)
         } : null
-      }(wb) : null;
-      if (Ub && (Ib = rV(Ib, Ub.engine, Ub.pack, `${Ub.name} light`), "placed" !== pb && KV(Vb))) {
-        const bb = Vb.BLOXD_UNIFORM_ENTITY_LIGHT ? (0, Xb.sb)(Xb.b.WGSL, "uEntityLightLevels") : (0, Xb.zb)(Xb.b.WGSL, "aLightLevels");
-        gb.push(["CUSTOM_VERTEX_DEFINITIONS", `varying ${Pw.d}: vec4f;`], ["CUSTOM_VERTEX_MAIN_END", (0, Pw.cb)(Xb.b.WGSL, bb)])
+      }(jt) : null;
+      if (pt && (Jt = OW(Jt, pt.engine, pt.pack, `${pt.name} light`), "placed" !== Kt && vW(Wt))) {
+        const tt = Wt.BLOXD_UNIFORM_ENTITY_LIGHT ? (0, Bt.Cb)(Bt.e.WGSL, "uEntityLightLevels") : (0, Bt.Lb)(Bt.e.WGSL, "aLightLevels");
+        Dt.push(["CUSTOM_VERTEX_DEFINITIONS", `varying ${yj.d}: vec4f;`], ["CUSTOM_VERTEX_MAIN_END", (0, yj.hb)(Bt.e.WGSL, tt)])
       }
       return {
-        vertexCode: gb,
-        fragmentCode: Ib
+        vertexCode: Dt,
+        fragmentCode: Jt
       }
     }
 
-    function DV(bb, wb, Mb, eb) {
-      return He(bb, wb, Mb, eb, "model")
+    function MW(tt, jt, bt, dt) {
+      return qd(tt, jt, bt, dt, "model")
     }
-    const cV = "\t@builtin(position) position: vec4f,\n";
+    const HW = "\t@builtin(position) position: vec4f,\n";
 
-    function YV(bb, wb) {
-      const Mb = /^(?:(?:diagnostic|enable|requires)\b[^;]*;\n)*/.exec(bb)[0];
-      return `${Mb}${wb}${bb.slice(Mb.length)}`
+    function cW(tt, jt) {
+      const bt = /^(?:(?:diagnostic|enable|requires)\b[^;]*;\n)*/.exec(tt)[0];
+      return `${bt}${jt}${tt.slice(bt.length)}`
     }
 
-    function ZV(bb, wb, Mb) {
-      let eb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function sW(tt, jt, bt) {
+      let dt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
       const {
-        hooks: Hb
-      } = wb, pb = Ve(wb, eb), {
-        kind: Vb,
-        defines: gb
-      } = Mb, lb = function(bb, wb) {
-        var Mb, eb, Hb, pb;
+        hooks: qt
+      } = jt, Kt = Wd(jt, dt), {
+        kind: Wt,
+        defines: Dt
+      } = bt, Qt = function(tt, jt) {
+        var bt, dt, qt, Kt;
         const {
-          defines: Vb
-        } = wb, gb = EV(wb), lb = !!Vb.FOG, Lb = BV(Vb), Ib = null !== (Mb = null === gb || void 0 === gb ? void 0 : gb.enchantTier) && void 0 !== Mb ? Mb : sV(bb, wb) ? "fragmentInputs.vPackEnchantTier" : "0u", Ob = "lifeform" === wb.kind && !Vb.ALPHAFROMDIFFUSE;
+          defines: Wt
+        } = jt, Dt = nW(jt), Qt = !!Wt.FOG, Ct = rW(Wt), Jt = null !== (bt = null === Dt || void 0 === Dt ? void 0 : Dt.enchantTier) && void 0 !== bt ? bt : iW(tt, jt) ? "fragmentInputs.vPackEnchantTier" : "0u", Vt = "lifeform" === jt.kind && !Wt.ALPHAFROMDIFFUSE;
         return {
-          vertexFlags: null !== (eb = null === gb || void 0 === gb ? void 0 : gb.vertexFlags) && void 0 !== eb ? eb : FV(wb),
-          vertexLocalPosition: lV(wb),
-          flags: null !== (Hb = null === gb || void 0 === gb ? void 0 : gb.flags) && void 0 !== Hb ? Hb : FV(wb),
+          vertexFlags: null !== (dt = null === Dt || void 0 === Dt ? void 0 : Dt.vertexFlags) && void 0 !== dt ? dt : oW(jt),
+          vertexLocalPosition: QW(jt),
+          flags: null !== (qt = null === Dt || void 0 === Dt ? void 0 : Dt.flags) && void 0 !== qt ? qt : oW(jt),
           normal: "normalW",
-          alpha: Ob ? "alpha * baseColor.a" : "alpha",
-          alphaOut: Ob ? "baseColor.a" : "alpha",
+          alpha: Vt ? "alpha * baseColor.a" : "alpha",
+          alphaOut: Vt ? "baseColor.a" : "alpha",
           lambert: "diffuseBase.r",
           diffuse: "diffuseColor",
           emissive: "emissiveColor",
           ambient: "uniforms.vAmbientColor",
-          fogColour: lb ? "frame.vFogColor" : "vec3f(0.0)",
-          fogAlpha: lb ? "1.0 - fog" : "0.0",
-          enchantTier: Ib,
-          enchantColour: Lb ? `${LV}(fragmentInputs.vEnchantRgbAndRotY, fragmentInputs.vPositionAndAnimTick, baseColor.rgb)` : "vec4f(0.0)",
-          enchantSpeed: mV(bb, wb) ? "fragmentInputs.vPackEnchantSpeed" : "0.0",
-          localPosition: jV(bb, "localPosition") ? "fragmentInputs.vPackLocalPosition" : "vec3f(0.0)",
-          overlayColour: hV(wb),
-          glow: null !== (pb = wb.glow) && void 0 !== pb ? pb : null
+          fogColour: Qt ? "frame.vFogColor" : "vec3f(0.0)",
+          fogAlpha: Qt ? "1.0 - fog" : "0.0",
+          enchantTier: Jt,
+          enchantColour: Ct ? `${CW}(fragmentInputs.vEnchantRgbAndRotY, fragmentInputs.vPositionAndAnimTick, baseColor.rgb)` : "vec4f(0.0)",
+          enchantSpeed: RW(tt, jt) ? "fragmentInputs.vPackEnchantSpeed" : "0.0",
+          localPosition: NW(tt, "localPosition") ? "fragmentInputs.vPackLocalPosition" : "vec3f(0.0)",
+          overlayColour: zW(jt),
+          glow: null !== (Kt = jt.glow) && void 0 !== Kt ? Kt : null
         }
-      }(wb, Mb), Lb = bb.textures.filter((bb => /^textureAtlas\d+$/.test(bb.name))).length, Ib = Mb.atlas && Lb > 0 ? {
-        count: Lb,
-        layers: Mb.atlas.layers,
-        width: Mb.atlas.width,
+      }(jt, bt), Ct = tt.textures.filter((tt => /^textureAtlas\d+$/.test(tt.name))).length, Jt = bt.atlas && Ct > 0 ? {
+        count: Ct,
+        layers: bt.atlas.layers,
+        width: bt.atlas.width,
         sampler: "textureAtlas0Sampler",
-        frame: bb.material.slots.has("uAnimDataPerTex") ? (wb, Mb) => oe(wb, Mb, function(bb) {
-          const wb = bb.material.stridedArrays.includes("uAnimDataPerTex") ? ".el" : "";
+        frame: tt.material.slots.has("uAnimDataPerTex") ? (jt, bt) => Ad(jt, bt, function(tt) {
+          const jt = tt.material.stridedArrays.includes("uAnimDataPerTex") ? ".el" : "";
           return {
-            sO: "frame.animTick",
+            BJ: "frame.animTick",
             stride: "uniforms.uAnimData.y",
             count: "uniforms.uAnimData.z",
-            perTexture: bb => `uniforms.uAnimDataPerTex[${bb}]${wb}`
+            perTexture: tt => `uniforms.uAnimDataPerTex[${tt}]${jt}`
           }
-        }(bb)) : null
-      } : null, Ob = "placed" === Vb ? "var<private> bloxdSpCell: vec3f;\nfn bloxdFragmentBlockPosition(bloxdSpPosition: vec3f, bloxdSpNormal: vec3f) -> vec3i {\n\tlet bloxdSpBehind = bloxdSpPosition - bloxdSpNormal * (1.0 / 64.0);\n\tlet bloxdSpInside = all(abs(bloxdSpBehind - bloxdSpCell - 0.5) <= vec3f(0.5 + 1.0 / 256.0));\n\treturn select(vec3i(floor(bloxdSpBehind)), vec3i(bloxdSpCell), bloxdSpInside) + bloxdRenderOffset();\n}\n" : "fn bloxdFragmentBlockPosition(bloxdSpPosition: vec3f, bloxdSpNormal: vec3f) -> vec3i {\n\treturn vec3i(floor(bloxdSpPosition - bloxdSpNormal * (1.0 / 64.0))) + bloxdRenderOffset();\n}\n", Ub = null !== Ib && void 0 !== Ib ? Ib : XV(Mb), tb = function(bb, Mb) {
-        let eb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-        return `${(0,ow.C)()}${le(wb,Mb)}${eb}${Ee(bb)}${we}${Ob}${wb.code}`
+        }(tt)) : null
+      } : null, Vt = "placed" === Wt ? "var<private> bloxdSpCell: vec3f;\nfn bloxdFragmentBlockPosition(bloxdSpPosition: vec3f, bloxdSpNormal: vec3f) -> vec3i {\n\tlet bloxdSpBehind = bloxdSpPosition - bloxdSpNormal * (1.0 / 64.0);\n\tlet bloxdSpInside = all(abs(bloxdSpBehind - bloxdSpCell - 0.5) <= vec3f(0.5 + 1.0 / 256.0));\n\treturn select(vec3i(floor(bloxdSpBehind)), vec3i(bloxdSpCell), bloxdSpInside) + bloxdRenderOffset();\n}\n" : "fn bloxdFragmentBlockPosition(bloxdSpPosition: vec3f, bloxdSpNormal: vec3f) -> vec3i {\n\treturn vec3i(floor(bloxdSpPosition - bloxdSpNormal * (1.0 / 64.0))) + bloxdRenderOffset();\n}\n", pt = null !== Jt && void 0 !== Jt ? Jt : BW(bt), It = function(tt, bt) {
+        let dt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+        return `${(0,fj.y)()}${Qd(jt,bt)}${dt}${nd(tt)}${jd}${Vt}${jt.code}`
       };
       let {
-        vertex: Cb,
-        fragment: Eb
-      } = bb;
-      const Fb = Be(Hb, lb);
-      if (Fb) {
-        const bb = OV(wb, Mb, "vertex") ? `\tbloxdSpCell = ${IV};\n` : "";
-        Cb = DV(Cb, MV, `${bb}${Fb.slice(1)}${MV}`, "vertex")
+        vertex: Tt,
+        fragment: nt
+      } = tt;
+      const ot = rd(qt, Qt);
+      if (ot) {
+        const tt = VW(jt, bt, "vertex") ? `\tbloxdSpCell = ${JW};\n` : "";
+        Tt = MW(Tt, dW, `${tt}${ot.slice(1)}${dW}`, "vertex")
       }
-      const Bb = `${Le(wb,pb,function(bb,wb){return wb.TWOSIDEDLIGHTING?bb:`select(-(${bb}), ${bb}, fragmentInputs.frontFacing)`}(lb.normal,gb),lb.flags)}${se(Hb,wb.strict,wb.program,Ub,lb)}`;
-      Bb && (Eb = DV(Eb, eV, `${Bb.slice(1)}${eV}`, "surface")), pb && wb.sunShadow && !gb.TWOSIDEDLIGHTING && (Eb = DV(Eb, cV, `${cV}\t@builtin(front_facing) frontFacing: bool,\n`, "front facing"));
-      const sb = ze(Hb);
-      if (sb) {
-        const bb = he(Hb, KV(gb), !0, lb);
-        Eb = DV(Eb, HV, `${bb}${sb.slice(1)}${HV}`, "light")
+      const rt = `${Cd(jt,Kt,function(tt,jt){return jt.TWOSIDEDLIGHTING?tt:`select(-(${tt}), ${tt}, fragmentInputs.frontFacing)`}(Qt.normal,Dt),Qt.flags)}${Rd(qt,jt.strict,jt.program,pt,Qt)}`;
+      rt && (nt = MW(nt, qW, `${rt.slice(1)}${qW}`, "surface")), Kt && jt.sunShadow && !Dt.TWOSIDEDLIGHTING && (nt = MW(nt, HW, `${HW}\t@builtin(front_facing) frontFacing: bool,\n`, "front facing"));
+      const it = Bd(qt);
+      if (it) {
+        const tt = ld(qt, vW(Dt), !0, Qt);
+        nt = MW(nt, KW, `${tt}${it.slice(1)}${KW}`, "light")
       }
-      const mb = xV(wb, Mb) ? Ue : "";
+      const Rt = YW(jt, bt) ? pd : "";
       return {
-        ...bb,
-        vertex: YV(Cb, tb(Ib, !1, mb)),
-        fragment: YV(Eb, tb(Ub, pb))
+        ...tt,
+        vertex: cW(Tt, It(Jt, !1, Rt)),
+        fragment: cW(nt, It(pt, Kt))
       }
     }
-    const fV = {
+    const mW = {
       name: "earthSky",
       uniqueId: -1
     };
-    class AV {
-      constructor(bb, wb) {
-        this.resources = bb, this.epoch = wb, this.instances = new Map, this.vertexCode = [], this.fragmentCode = [], this.pluginUniforms = [], this.codeKey = "", this.codeVersion = -1
+    class eW {
+      constructor(tt, jt) {
+        this.resources = tt, this.epoch = jt, this.instances = new Map, this.vertexCode = [], this.fragmentCode = [], this.pluginUniforms = [], this.codeKey = "", this.codeVersion = -1
       }
       release() {
-        for (const bb of this.instances.values()) bb.released = !0, this.resources.destroyBuffer(bb.buffer);
+        for (const tt of this.instances.values()) tt.released = !0, this.resources.destroyBuffer(tt.buffer);
         this.instances.clear()
       }
     }
 
-    function WV(bb) {
-      return bb.failed && null !== bb.packGroup
+    function UW(tt) {
+      return tt.failed && null !== tt.packGroup
     }
-    class JV {
-      constructor(bb, wb, Mb) {
-        let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Wp,
-          Hb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new fp;
-        this.device = bb, this.resources = wb, this.skyLastRenderable = void 0, this.opaqueRenderable = void 0, this.transparentRenderable = void 0, this.frontRenderable = void 0, this.Sbb = void 0, this.modelMeshes = void 0, this.thinBundle = void 0, this.binder = new kH, this.sceneLayout = void 0, this.frameLayout = void 0, this.frameUniforms = new Float32Array(108), this.frameBuffer = void 0, this.meshSlots = void 0, this.zeroBuffer = void 0, this.programs = new Map, this.earthSkyProgram = null, this.earthSkyUniforms = null, this.earthSkyFrom = null, this.drawDefines = void 0, this.modelUniforms = new hp((bb => this.modelSlot(bb).instances.values())), this.vertexLayouts = void 0, this.inputs = new WeakMap, this.unbuildable = new Set, this.linePrograms = new Map, this.materials = new WeakMap, this.pipelines = new Map, this.compiling = 0, this.warnOnce = (0, fw.d)("Lite: "), this.renderStates = new Ep(this.warnOnce), this.nextProgramId = 0, this.frame = 0, this.packInputs = null, this.sunShadow = null, this.caster = {}, this.casterWorlds = new Float32Array(0), this.view = void 0, this.steadyPhase = 0, this.keepSteadyBase = (bb, wb) => this.keepSteady(bb, wb), this.lists = void 0, this.slotCount = 0, this.Sbb = eb, this.modelMeshes = Hb, this.lists = new bp(Hb, eb, this, this.warnOnce), this.drawDefines = new Op(wb, this.warnOnce, ((bb, wb, Mb) => this.programWithModel(bb, wb, Mb)), WV), this.vertexLayouts = new jp(wb, bb.limits, this.warnOnce), this.sceneLayout = xw(bb), this.frameLayout = bb.createBindGroupLayout({
+    class GW {
+      constructor(tt, jt, bt) {
+        let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new GK,
+          qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new eK;
+        this.device = tt, this.resources = jt, this.skyLastRenderable = void 0, this.opaqueRenderable = void 0, this.transparentRenderable = void 0, this.frontRenderable = void 0, this.Ftt = void 0, this.modelMeshes = void 0, this.thinBundle = void 0, this.binder = new jK, this.sceneLayout = void 0, this.frameLayout = void 0, this.frameUniforms = new Float32Array(108), this.frameBuffer = void 0, this.meshSlots = void 0, this.zeroBuffer = void 0, this.programs = new Map, this.earthSkyProgram = null, this.earthSkyUniforms = null, this.earthSkyFrom = null, this.drawDefines = void 0, this.modelUniforms = new lK((tt => this.modelSlot(tt).instances.values())), this.vertexLayouts = void 0, this.inputs = new WeakMap, this.unbuildable = new Set, this.linePrograms = new Map, this.materials = new WeakMap, this.pipelines = new Map, this.compiling = 0, this.warnOnce = (0, sj.e)("Lite: "), this.renderStates = new oK(this.warnOnce), this.nextProgramId = 0, this.frame = 0, this.packInputs = null, this.sunShadow = null, this.caster = {}, this.casterWorlds = new Float32Array(0), this.view = void 0, this.steadyPhase = 0, this.keepSteadyBase = (tt, jt) => this.keepSteady(tt, jt), this.lists = void 0, this.slotCount = 0, this.Ftt = dt, this.modelMeshes = qt, this.lists = new bK(qt, dt, this, this.warnOnce), this.drawDefines = new pK(jt, this.warnOnce, ((tt, jt, bt) => this.programWithModel(tt, jt, bt)), UW), this.vertexLayouts = new vK(jt, tt.limits, this.warnOnce), this.sceneLayout = Yj(tt), this.frameLayout = tt.createBindGroupLayout({
           label: "meshes-frame",
           entries: [{
             binding: 0,
@@ -3678,91 +3678,91 @@ export const modules = {
               minBindingSize: 80
             }
           }]
-        }), this.frameBuffer = bb.createBuffer({
+        }), this.frameBuffer = tt.createBuffer({
           label: "meshes-frame",
           size: this.frameUniforms.byteLength,
           usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST
-        }), this.meshSlots = new Rp(bb, this.frameLayout, this.frameBuffer, "meshes-per-draw"), this.zeroBuffer = bb.createBuffer({
+        }), this.meshSlots = new MK(tt, this.frameLayout, this.frameBuffer, "meshes-per-draw"), this.zeroBuffer = tt.createBuffer({
           label: "meshes-zero-attribute",
           size: 16,
           usage: GPUBufferUsage.VERTEX
-        }), this.thinBundle = new Np(bb, new Rp(bb, this.frameLayout, this.frameBuffer, "thin-bases-slots"), {
-          pipelineFor: (bb, wb, Mb) => this.pipelineFor(bb, wb, Mb),
-          pipelineCompiling: (bb, wb) => !bb.program.failed && !1 !== this.pipelines.get(`${bb.pipelineKey}|${wb}`),
-          sceneGroup: bb => {
-            const wb = Mb(bb);
-            return wb || this.warnOnce("scene-group", "no render task draws to this target: thin bases are drawn without a bundle"), wb
+        }), this.thinBundle = new ZK(tt, new MK(tt, this.frameLayout, this.frameBuffer, "thin-bases-slots"), {
+          pipelineFor: (tt, jt, bt) => this.pipelineFor(tt, jt, bt),
+          pipelineCompiling: (tt, jt) => !tt.program.failed && !1 !== this.pipelines.get(`${tt.pipelineKey}|${jt}`),
+          sceneGroup: tt => {
+            const jt = bt(tt);
+            return jt || this.warnOnce("scene-group", "no render task draws to this target: thin bases are drawn without a bundle"), jt
           }
-        }), wb.onDestroy = bb => {
-          this.thinBundle.resourceDestroyed(bb)
+        }), jt.onDestroy = tt => {
+          this.thinBundle.resourceDestroyed(tt)
         }, this.skyLastRenderable = this.renderable(1e3, !1, this.lists.skyDraws), this.opaqueRenderable = this.renderable(150, !1, this.lists.opaqueDraws, this.thinBundle), this.transparentRenderable = this.renderable(300, !0, this.lists.transparentDraws), this.frontRenderable = this.renderable(400, !0, this.lists.frontDraws)
       }
-      renderable(bb, wb, Mb) {
-        let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        const Hb = {
-          order: bb,
-          isTransparent: wb,
-          _direct: !wb,
-          bind: (bb, wb) => this.createBinding(Hb, wb, Mb, eb)
+      renderable(tt, jt, bt) {
+        let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        const qt = {
+          order: tt,
+          isTransparent: jt,
+          _direct: !jt,
+          bind: (tt, jt) => this.createBinding(qt, jt, bt, dt)
         };
-        return Hb
+        return qt
       }
       get pipelinesCompiling() {
         return this.compiling
       }
-      prepare(bb, wb, Mb) {
-        var eb;
-        let Hb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        this.frame++, this.view = wb, this.drawDefines.view = wb, this.thinBundle.jR(), this.writeFrameUniforms();
-        const pb = null !== (eb = null === Hb || void 0 === Hb ? void 0 : Hb.defineFor("model")) && void 0 !== eb ? eb : 0;
-        this.drawDefines.modelPackVariant = pb, Hb && 0 !== pb && (this.packInputs ??= new yp(this.device, Hb.textureLayers(), this.sunShadow), this.packInputs.write(Hb, wb.eye, Hb.YE())), this.lists.clear(), this.slotCount = 0;
-        const Vb = bb.activeCamera;
-        this.Sbb.select(Vb, this.keepSteadyBase), this.modelMeshes.select(Vb, wb), Mb && this.pushEarthSky(Mb), this.lists.collect(bb), this.thinBundle.tO(), this.uploadMeshSlots()
+      prepare(tt, jt, bt) {
+        var dt;
+        let qt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        this.frame++, this.view = jt, this.drawDefines.view = jt, this.thinBundle.hN(), this.writeFrameUniforms();
+        const Kt = null !== (dt = null === qt || void 0 === qt ? void 0 : qt.defineFor("model")) && void 0 !== dt ? dt : 0;
+        this.drawDefines.modelPackVariant = Kt, qt && 0 !== Kt && (this.packInputs ??= new fK(this.device, qt.textureLayers(), this.sunShadow), this.packInputs.write(qt, jt.eye, qt.sT())), this.lists.clear(), this.slotCount = 0;
+        const Wt = tt.activeCamera;
+        this.Ftt.select(Wt, this.keepSteadyBase), this.modelMeshes.select(Wt, jt), bt && this.pushEarthSky(bt), this.lists.collect(tt), this.thinBundle.rJ(), this.uploadMeshSlots()
       }
-      pushDraws(bb, wb, Mb, eb, Hb, pb) {
-        let Vb = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null;
-        const gb = pb.length;
-        for (let lb = 0; lb < Mb; lb++) {
-          const Mb = wb[lb];
-          let gb = this.retainedDraw(bb, Mb, eb, Hb);
-          if (void 0 === gb && (gb = this.drawFor(bb, Mb, eb, Hb), this.retain(Mb, gb)), gb) {
-            const bb = Mb.owner,
-              wb = Vb ? Vb[lb] : -1;
-            gb.slotOffset = wb < 0 ? this.writeMeshSlot(bb.getWorldMatrix().m, bb.visibility) : this.writeMeshSlot(this.modelMeshes.worlds, this.modelMeshes.visibility[wb], 16 * wb), pb.push(gb)
+      pushDraws(tt, jt, bt, dt, qt, Kt) {
+        let Wt = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null;
+        const Dt = Kt.length;
+        for (let Qt = 0; Qt < bt; Qt++) {
+          const bt = jt[Qt];
+          let Dt = this.retainedDraw(tt, bt, dt, qt);
+          if (void 0 === Dt && (Dt = this.drawFor(tt, bt, dt, qt), this.retain(bt, Dt)), Dt) {
+            const tt = bt.owner,
+              jt = Wt ? Wt[Qt] : -1;
+            Dt.slotOffset = jt < 0 ? this.writeMeshSlot(tt.getWorldMatrix().m, tt.visibility) : this.writeMeshSlot(this.modelMeshes.worlds, this.modelMeshes.visibility[jt], 16 * jt), Kt.push(Dt)
           }
         }
-        return pb.length - gb
+        return Kt.length - Dt
       }
-      bundleDraws(bb, wb, Mb) {
-        let eb = 0;
-        for (const Hb of wb) {
-          let wb = this.retainedDraw(bb, Hb, Mb, !1);
-          const pb = void 0 !== wb;
-          if (void 0 === wb && (wb = this.drawFor(bb, Hb, Mb, !1), this.retain(Hb, wb)), wb) {
-            const bb = Hb.owner,
-              Mb = this.thinBundle.add(Hb, wb, bb.getWorldMatrix().m, bb.visibility);
-            pb && this.steadyFrom(Hb, wb, Mb), eb++
+      bundleDraws(tt, jt, bt) {
+        let dt = 0;
+        for (const qt of jt) {
+          let jt = this.retainedDraw(tt, qt, bt, !1);
+          const Kt = void 0 !== jt;
+          if (void 0 === jt && (jt = this.drawFor(tt, qt, bt, !1), this.retain(qt, jt)), jt) {
+            const tt = qt.owner,
+              bt = this.thinBundle.add(qt, jt, tt.getWorldMatrix().m, tt.visibility);
+            Kt && this.steadyFrom(qt, jt, bt), dt++
           }
         }
-        return eb
+        return dt
       }
-      steadyFrom(bb, wb, Mb) {
-        const eb = bb.owner,
-          Hb = this.Sbb.base(eb),
-          pb = eb.material,
+      steadyFrom(tt, jt, bt) {
+        const dt = tt.owner,
+          qt = this.Ftt.base(dt),
+          Kt = dt.material,
           {
-            drawState: Vb,
-            instance: gb
-          } = wb.inputs.retained;
-        if (!Hb || !pb || 1 !== bb.parts.materials.length || cp(bb) !== pb) return;
-        const lb = Hb.steady ??= {
-          unit: bb,
-          material: pb,
+            drawState: Wt,
+            instance: Dt
+          } = jt.inputs.retained;
+        if (!qt || !Kt || 1 !== tt.parts.materials.length || cK(tt) !== Kt) return;
+        const Qt = qt.steady ??= {
+          unit: tt,
+          material: Kt,
           visibility: 1,
-          draw: wb,
-          record: Mb,
-          drawState: Vb,
-          instance: gb,
+          draw: jt,
+          record: bt,
+          drawState: Wt,
+          instance: Dt,
           bindGroup: null,
           gpuVersion: -1,
           fitInstances: 0,
@@ -3770,1307 +3770,1307 @@ export const modules = {
           handedFrame: -1,
           phase: this.steadyPhase++ % 8
         };
-        lb.unit = bb, lb.material = pb, lb.visibility = eb.visibility, lb.draw = wb, lb.record = Mb, lb.drawState = Vb, lb.instance = gb, lb.bindGroup = gb.bindGroup, lb.gpuVersion = this.resources.gpuBuffersVersion, lb.fitInstances = wb.inputs.fitInstances, lb.worldFlag = eb.getWorldMatrix().updateFlag, lb.handedFrame = this.frame
+        Qt.unit = tt, Qt.material = Kt, Qt.visibility = dt.visibility, Qt.draw = jt, Qt.record = bt, Qt.drawState = Wt, Qt.instance = Dt, Qt.bindGroup = Dt.bindGroup, Qt.gpuVersion = this.resources.gpuBuffersVersion, Qt.fitInstances = jt.inputs.fitInstances, Qt.worldFlag = dt.getWorldMatrix().updateFlag, Qt.handedFrame = this.frame
       }
-      keepSteady(bb, wb) {
-        const Mb = bb.steady;
-        if (Mb.handedFrame !== this.frame - 1 || (this.frame + Mb.phase) % 8 === 0) return !1;
-        const eb = bb.mesh,
+      keepSteady(tt, jt) {
+        const bt = tt.steady;
+        if (bt.handedFrame !== this.frame - 1 || (this.frame + bt.phase) % 8 === 0) return !1;
+        const dt = tt.mesh,
           {
-            unit: Hb,
-            draw: pb,
-            instance: Vb,
-            drawState: gb
-          } = Mb,
-          lb = eb.forcedInstanceCount || eb.ibb;
-        if (!eb.isVisible || eb.ypb || eb.visibility !== Mb.visibility || 0 === (eb.layerMask & wb.layerMask) || eb.material !== Mb.material || 0 !== eb.renderingGroupId || eb.hasVertexAlpha || !this.drawDefines.definesHold(gb, Hb, gb.instancing) || Mb.gpuVersion !== this.resources.gpuBuffersVersion || !this.inputsStamped(pb.inputs, Hb, gb.instancing, pb.program) || pb.program.failed || Vb.released || lb <= 0 || lb > Mb.fitInstances) return !1;
-        if (Vb.frame !== this.frame && this.bindMaterial(Vb, this.modelUniforms.refreshModelUniforms(eb.RJ(), Vb, Vb.model, this.view)), !Vb.bindable || Vb.bindGroup !== Mb.bindGroup) return !1;
-        const Lb = eb.computeWorldMatrix(),
-          Ib = Lb.updateFlag !== Mb.worldFlag;
-        return Mb.worldFlag = Lb.updateFlag, pb.instances = lb, this.thinBundle.addAgain(Mb.record, pb, Ib ? Lb.m : null, Mb.visibility), Mb.handedFrame = this.frame, this.Sbb.drawn++, !0
+            unit: qt,
+            draw: Kt,
+            instance: Wt,
+            drawState: Dt
+          } = bt,
+          Qt = dt.forcedInstanceCount || dt.tjt;
+        if (!dt.isVisible || dt.JWt || dt.visibility !== bt.visibility || 0 === (dt.layerMask & jt.layerMask) || dt.material !== bt.material || 0 !== dt.renderingGroupId || dt.hasVertexAlpha || !this.drawDefines.definesHold(Dt, qt, Dt.instancing) || bt.gpuVersion !== this.resources.gpuBuffersVersion || !this.inputsStamped(Kt.inputs, qt, Dt.instancing, Kt.program) || Kt.program.failed || Wt.released || Qt <= 0 || Qt > bt.fitInstances) return !1;
+        if (Wt.frame !== this.frame && this.bindMaterial(Wt, this.modelUniforms.refreshModelUniforms(dt.Hx(), Wt, Wt.model, this.view)), !Wt.bindable || Wt.bindGroup !== bt.bindGroup) return !1;
+        const Ct = dt.computeWorldMatrix(),
+          Jt = Ct.updateFlag !== bt.worldFlag;
+        return bt.worldFlag = Ct.updateFlag, Kt.instances = Qt, this.thinBundle.addAgain(bt.record, Kt, Jt ? Ct.m : null, bt.visibility), bt.handedFrame = this.frame, this.Ftt.drawn++, !0
       }
-      retainedDraw(bb, wb, Mb, eb) {
-        const Hb = this.inputs.get(wb),
-          pb = null === Hb || void 0 === Hb ? void 0 : Hb.retained;
-        if (!Hb || !pb) return;
+      retainedDraw(tt, jt, bt, dt) {
+        const qt = this.inputs.get(jt),
+          Kt = null === qt || void 0 === qt ? void 0 : qt.retained;
+        if (!qt || !Kt) return;
         const {
-          drawState: Vb,
-          program: gb,
-          instance: lb,
-          instancing: Lb
-        } = pb, Ib = wb.owner;
-        if (pp(Ib) !== Lb) return;
-        const Ob = this.instanceCount(Ib, Lb);
-        if (Ob <= 0) return null;
-        if (lb.released || gb.failed || Vb.program !== gb || !this.drawDefines.programCurrent(Vb, wb, Lb, Mb) || !this.inputsStamped(Hb, wb, Lb, gb) || Ib.isUnIndexed !== pb.unIndexed || this.indexKey(wb) !== pb.indexData) return;
-        if (pb.indexBuffer && pb.gpuVersion !== this.resources.gpuBuffersVersion) {
-          const bb = this.resources.gpuBuffer(pb.indexData);
-          if (!bb) return;
-          pb.indexBuffer = bb, pb.gpuVersion = this.resources.gpuBuffersVersion
+          drawState: Wt,
+          program: Dt,
+          instance: Qt,
+          instancing: Ct
+        } = Kt, Jt = jt.owner;
+        if (DK(Jt) !== Ct) return;
+        const Vt = this.instanceCount(Jt, Ct);
+        if (Vt <= 0) return null;
+        if (Qt.released || Dt.failed || Wt.program !== Dt || !this.drawDefines.programCurrent(Wt, jt, Ct, bt) || !this.inputsStamped(qt, jt, Ct, Dt) || Jt.isUnIndexed !== Kt.unIndexed || this.indexKey(jt) !== Kt.indexData) return;
+        if (Kt.indexBuffer && Kt.gpuVersion !== this.resources.gpuBuffersVersion) {
+          const tt = this.resources.gpuBuffer(Kt.indexData);
+          if (!tt) return;
+          Kt.indexBuffer = tt, Kt.gpuVersion = this.resources.gpuBuffersVersion
         }
-        let Ub = !1;
-        if (lb.frame !== this.frame && (Ub = this.modelUniforms.refreshModelUniforms(bb, lb, lb.model, this.view)), !this.bindMaterial(lb, Ub) || !this.withGpuBuffers(Hb) || !this.instanceBuffersFit(Ib.name, Hb, Ob)) return null;
-        const tb = this.makeDraw(gb, Hb, this.renderStates.renderState(Vb.model, Ib, eb, Hb.state), lb, Ob);
-        return this.setRange(tb, wb, pb.indexBuffer, pb.indexData), tb
+        let pt = !1;
+        if (Qt.frame !== this.frame && (pt = this.modelUniforms.refreshModelUniforms(tt, Qt, Qt.model, this.view)), !this.bindMaterial(Qt, pt) || !this.withGpuBuffers(qt) || !this.instanceBuffersFit(Jt.name, qt, Vt)) return null;
+        const It = this.makeDraw(Dt, qt, this.renderStates.renderState(Wt.model, Jt, dt, qt.state), Qt, Vt);
+        return this.setRange(It, jt, Kt.indexBuffer, Kt.indexData), It
       }
-      retain(bb, wb) {
-        const Mb = this.drawDefines.drawStates.get(bb);
-        if (!wb || !Mb || Mb.program !== wb.program) {
-          const wb = this.inputs.get(bb);
-          return void(wb && (wb.retained = null))
+      retain(tt, jt) {
+        const bt = this.drawDefines.drawStates.get(tt);
+        if (!jt || !bt || bt.program !== jt.program) {
+          const jt = this.inputs.get(tt);
+          return void(jt && (jt.retained = null))
         }
-        const eb = bb.owner,
-          Hb = Mb.instancing,
-          pb = this.indexKey(bb),
-          Vb = wb.inputs.retained;
-        Vb ? (Vb.drawState = Mb, Vb.instancing = Hb, Vb.program = wb.program, Vb.instance = wb.material, Vb.indexData = pb, Vb.unIndexed = eb.isUnIndexed, Vb.indexBuffer = wb.indexBuffer, Vb.gpuVersion = this.resources.gpuBuffersVersion) : wb.inputs.retained = {
-          drawState: Mb,
-          instancing: Hb,
-          program: wb.program,
-          instance: wb.material,
-          indexData: pb,
-          unIndexed: eb.isUnIndexed,
-          indexBuffer: wb.indexBuffer,
+        const dt = tt.owner,
+          qt = bt.instancing,
+          Kt = this.indexKey(tt),
+          Wt = jt.inputs.retained;
+        Wt ? (Wt.drawState = bt, Wt.instancing = qt, Wt.program = jt.program, Wt.instance = jt.material, Wt.indexData = Kt, Wt.unIndexed = dt.isUnIndexed, Wt.indexBuffer = jt.indexBuffer, Wt.gpuVersion = this.resources.gpuBuffersVersion) : jt.inputs.retained = {
+          drawState: bt,
+          instancing: qt,
+          program: jt.program,
+          instance: jt.material,
+          indexData: Kt,
+          unIndexed: dt.isUnIndexed,
+          indexBuffer: jt.indexBuffer,
           gpuVersion: this.resources.gpuBuffersVersion
         }
       }
-      drawFor(bb, wb, Mb, eb) {
-        const Hb = wb.owner,
-          pb = cp(wb);
-        if (!pb) return null;
-        const Vb = pb.getClassName();
-        let gb = null;
-        if (function(bb) {
-            return "LinesMesh" === bb.getClassName()
-          }(Hb)) {
-          if (! function(bb) {
-              return "ShaderMaterial" === bb.getClassName() && "color" === bb.shaderPath
-            }(pb)) return this.warnOnce(`lines:${Vb}`, `A LinesMesh with a ${Vb} is not drawn yet (${pb.name})`), null;
-          gb = Hb
-        } else if ("StandardMaterial" !== Vb && "LiteMaterial" !== Vb) return this.warnOnce(`class:${Vb}`, `${Vb} is not drawn yet (${pb.name})`), null;
-        const lb = pp(Hb),
-          Lb = this.instanceCount(Hb, lb);
-        if (Lb <= 0) return null;
-        const Ib = gb ? this.lineProgramFor(Hb, Mb, lb) : this.drawDefines.programFor(bb, wb, pb, Mb, lb);
-        if (!Ib || Ib.failed) return null;
-        const Ob = gb ? null : this.drawDefines.drawStates.get(wb).model,
-          Ub = Ob ? this.modelInstance(Ob, Ib) : this.materialInstance(Hb, Ib);
-        let tb = !1;
-        if (Ub.frame !== this.frame && (gb ? sb(Ub.ubo, gb) : tb = this.modelUniforms.refreshModelUniforms(bb, Ub, Ub.model, this.view)), !this.bindMaterial(Ub, tb)) return null;
-        const Cb = this.meshInputs(wb, Ib, lb);
-        if (!Cb || !this.instanceBuffersFit(Hb.name, Cb, Lb)) return null;
-        const Eb = this.indexKey(wb);
-        let Fb = null;
-        if (Eb && !Hb.isUnIndexed && (Fb = this.resources.gpuBuffer(Eb), !Fb)) return null;
-        const Bb = this.renderStates.renderState(null !== Ob && void 0 !== Ob ? Ob : pb, Hb, eb, Cb.state, gb ? "line-list" : "triangle-list"),
-          mb = this.makeDraw(Ib, Cb, Bb, Ub, Lb);
-        return this.setRange(mb, wb, Fb, Eb), mb
+      drawFor(tt, jt, bt, dt) {
+        const qt = jt.owner,
+          Kt = cK(jt);
+        if (!Kt) return null;
+        const Wt = Kt.getClassName();
+        let Dt = null;
+        if (function(tt) {
+            return "LinesMesh" === tt.getClassName()
+          }(qt)) {
+          if (! function(tt) {
+              return "ShaderMaterial" === tt.getClassName() && "color" === tt.shaderPath
+            }(Kt)) return this.warnOnce(`lines:${Wt}`, `A LinesMesh with a ${Wt} is not drawn yet (${Kt.name})`), null;
+          Dt = qt
+        } else if ("StandardMaterial" !== Wt && "LiteMaterial" !== Wt) return this.warnOnce(`class:${Wt}`, `${Wt} is not drawn yet (${Kt.name})`), null;
+        const Qt = DK(qt),
+          Ct = this.instanceCount(qt, Qt);
+        if (Ct <= 0) return null;
+        const Jt = Dt ? this.lineProgramFor(qt, bt, Qt) : this.drawDefines.programFor(tt, jt, Kt, bt, Qt);
+        if (!Jt || Jt.failed) return null;
+        const Vt = Dt ? null : this.drawDefines.drawStates.get(jt).model,
+          pt = Vt ? this.modelInstance(Vt, Jt) : this.materialInstance(qt, Jt);
+        let It = !1;
+        if (pt.frame !== this.frame && (Dt ? it(pt.ubo, Dt) : It = this.modelUniforms.refreshModelUniforms(tt, pt, pt.model, this.view)), !this.bindMaterial(pt, It)) return null;
+        const Tt = this.meshInputs(jt, Jt, Qt);
+        if (!Tt || !this.instanceBuffersFit(qt.name, Tt, Ct)) return null;
+        const nt = this.indexKey(jt);
+        let ot = null;
+        if (nt && !qt.isUnIndexed && (ot = this.resources.gpuBuffer(nt), !ot)) return null;
+        const rt = this.renderStates.renderState(null !== Vt && void 0 !== Vt ? Vt : Kt, qt, dt, Tt.state, Dt ? "line-list" : "triangle-list"),
+          Rt = this.makeDraw(Jt, Tt, rt, pt, Ct);
+        return this.setRange(Rt, jt, ot, nt), Rt
       }
-      indexKey(bb) {
-        const wb = Lp(bb);
-        return wb ? this.resources.modelIndex(wb) : null
+      indexKey(tt) {
+        const jt = JK(tt);
+        return jt ? this.resources.modelIndex(jt) : null
       }
-      setRange(bb, wb, Mb, eb) {
-        Mb && (bb.indexBuffer = Mb, bb.indexFormat = this.resources.indexFormat(eb));
-        const Hb = 4 * wb.range + (Mb ? 0 : 2);
-        bb.unit = wb, bb.first = wb.parts.gF[Hb], bb.count = wb.parts.gF[Hb + 1]
+      setRange(tt, jt, bt, dt) {
+        bt && (tt.indexBuffer = bt, tt.indexFormat = this.resources.indexFormat(dt));
+        const qt = 4 * jt.range + (bt ? 0 : 2);
+        tt.unit = jt, tt.first = jt.parts.Dn[qt], tt.count = jt.parts.Dn[qt + 1]
       }
-      makeDraw(bb, wb, Mb, eb, Hb) {
-        wb.state !== Mb && (wb.state = Mb, wb.pipelineKey = `${bb.id}|${wb.layout.key}|${Mb.key}`, wb.pipeline = null);
-        const pb = wb.draw ??= {
-          program: bb,
-          inputs: wb,
+      makeDraw(tt, jt, bt, dt, qt) {
+        jt.state !== bt && (jt.state = bt, jt.pipelineKey = `${tt.id}|${jt.layout.key}|${bt.key}`, jt.pipeline = null);
+        const Kt = jt.draw ??= {
+          program: tt,
+          inputs: jt,
           pipelineKey: "",
-          layout: wb.layout,
-          state: Mb,
-          material: eb,
+          layout: jt.layout,
+          state: bt,
+          material: dt,
           slotOffset: 0,
-          vertexBuffers: wb.buffers,
-          vertexOffsets: wb.offsets,
+          vertexBuffers: jt.buffers,
+          vertexOffsets: jt.offsets,
           indexBuffer: null,
           indexFormat: "uint16",
           first: 0,
           count: 0,
-          instances: Hb,
+          instances: qt,
           unit: null
         };
-        return pb.program = bb, pb.pipelineKey = wb.pipelineKey, pb.state = Mb, pb.material = eb, pb.vertexOffsets = wb.offsets, pb.indexBuffer = null, pb.instances = Hb, pb
+        return Kt.program = tt, Kt.pipelineKey = jt.pipelineKey, Kt.state = bt, Kt.material = dt, Kt.vertexOffsets = jt.offsets, Kt.indexBuffer = null, Kt.instances = qt, Kt
       }
-      instanceCount(bb, wb) {
-        switch (wb) {
+      instanceCount(tt, jt) {
+        switch (jt) {
           case "thin":
-            return bb.forcedInstanceCount || bb.ibb;
+            return tt.forcedInstanceCount || tt.tjt;
           case "instanced":
-            return this.prepareInstances(bb);
+            return this.prepareInstances(tt);
           case "none":
             return 1
         }
       }
-      prepareInstances(bb) {
-        const wb = function(bb, wb) {
-          const Mb = wb._userInstancedBuffersStorage,
-            eb = bb.batchUploads.get(wb);
-          if (eb) {
-            var Hb;
-            if (eb.layout === (null !== (Hb = null === Mb || void 0 === Mb ? void 0 : Mb.interleavedKinds) && void 0 !== Hb ? Hb : null)) return eb;
-            eb.release()
+      prepareInstances(tt) {
+        const jt = function(tt, jt) {
+          const bt = jt._userInstancedBuffersStorage,
+            dt = tt.batchUploads.get(jt);
+          if (dt) {
+            var qt;
+            if (dt.layout === (null !== (qt = null === bt || void 0 === bt ? void 0 : bt.interleavedKinds) && void 0 !== qt ? qt : null)) return dt;
+            dt.release()
           }
-          return new tw(bb, wb, Mb)
-        }(this.resources, bb);
-        return wb.frame !== this.frame && wb.pack(bb, this.modelMeshes.instanceBatch(bb), this.modelMeshes.worlds, this.frame), wb.count
+          return new Ij(tt, jt, bt)
+        }(this.resources, tt);
+        return jt.frame !== this.frame && jt.pack(tt, this.modelMeshes.instanceBatch(tt), this.modelMeshes.worlds, this.frame), jt.count
       }
-      programWithModel(bb, wb, Mb) {
-        const eb = this.modelSlot(bb),
-          Hb = Up(eb, bb, Mb),
-          pb = this.drawDefines.modelPackKind(bb),
-          Vb = pb ? function(bb, wb, Mb, eb) {
-            const Hb = (0, Kb.w)(bb, xb.i.name),
-              pb = [];
+      programWithModel(tt, jt, bt) {
+        const dt = this.modelSlot(tt),
+          qt = IK(dt, tt, bt),
+          Kt = this.drawDefines.modelPackKind(tt),
+          Wt = Kt ? function(tt, jt, bt, dt) {
+            const qt = (0, vt.A)(tt, Yt.g.name),
+              Kt = [];
             for (const {
-                feature: lb,
-                state: Lb,
-                active: Ib
+                feature: Qt,
+                state: Ct,
+                active: Jt
               }
-              of bb.features) {
-              var Vb, gb;
-              const bb = Ib ? null === (Vb = (gb = (0, Aw.e)(lb)).LC) || void 0 === Vb ? void 0 : Vb.call(gb, Lb) : void 0;
-              bb && pb.push(bb)
+              of tt.features) {
+              var Wt, Dt;
+              const tt = Jt ? null === (Wt = (Dt = (0, mj.i)(Qt)).JI) || void 0 === Wt ? void 0 : Wt.call(Dt, Ct) : void 0;
+              tt && Kt.push(tt)
             }
             return {
-              kind: wb,
-              atlas: null !== Hb && void 0 !== Hb && Hb.active ? (0, xb.c)(Hb.state) : null,
-              defines: Mb,
-              ...CV(pb, eb)
+              kind: jt,
+              atlas: null !== qt && void 0 !== qt && qt.active ? (0, Yt.b)(qt.state) : null,
+              defines: bt,
+              ...TW(Kt, dt)
             }
-          }(bb, pb, wb, eb.fragmentCode) : null;
-        if (Vb && function(bb) {
-            const wb = bb.defines;
-            return (null === bb.atlas || !!wb.DIFFUSE && 1 === wb.DIFFUSEDIRECTUV) && !!wb.NORMAL && !wb.REFLECTION && !wb.EMISSIVEASILLUMINATION && !wb.LINKEMISSIVEWITHDIFFUSE
-          }(Vb)) {
-          const Mb = this.modelPackProgram(bb, wb, `${Hb}#${pb}#sp${this.drawDefines.modelPackVariant}`, eb, Vb);
-          if (Mb && !Mb.failed) return Mb
+          }(tt, Kt, jt, dt.fragmentCode) : null;
+        if (Wt && function(tt) {
+            const jt = tt.defines;
+            return (null === tt.atlas || !!jt.DIFFUSE && 1 === jt.DIFFUSEDIRECTUV) && !!jt.NORMAL && !jt.REFLECTION && !jt.EMISSIVEASILLUMINATION && !jt.LINKEMISSIVEWITHDIFFUSE
+          }(Wt)) {
+          const bt = this.modelPackProgram(tt, jt, `${qt}#${Kt}#sp${this.drawDefines.modelPackVariant}`, dt, Wt);
+          if (bt && !bt.failed) return bt
         }
-        const gb = this.programs.get(Hb);
-        if (gb || this.unbuildable.has(Hb)) return null !== gb && void 0 !== gb ? gb : null;
-        let lb;
+        const Dt = this.programs.get(qt);
+        if (Dt || this.unbuildable.has(qt)) return null !== Dt && void 0 !== Dt ? Dt : null;
+        let Qt;
         try {
-          lb = YH({
-            defines: gp(wb),
-            vertexCode: eb.vertexCode,
-            fragmentCode: eb.fragmentCode,
-            pluginUniforms: eb.pluginUniforms
+          Qt = sq({
+            defines: QK(jt),
+            vertexCode: dt.vertexCode,
+            fragmentCode: dt.fragmentCode,
+            pluginUniforms: dt.pluginUniforms
           })
-        } catch (Lb) {
-          return this.unbuildable.add(Hb), this.warnOnce(`build:${Hb}`, `could not build a program for ${bb.name}: ${String(Lb)}`), null
+        } catch (Ct) {
+          return this.unbuildable.add(qt), this.warnOnce(`build:${qt}`, `could not build a program for ${tt.name}: ${String(Ct)}`), null
         }
-        return this.createProgram(Hb, lb, "standard")
+        return this.createProgram(qt, Qt, "standard")
       }
-      modelPackProgram(bb, wb, Mb, eb, Hb) {
-        const pb = this.programs.get(Mb);
-        if (pb || this.unbuildable.has(Mb)) return null !== pb && void 0 !== pb ? pb : null;
-        const Vb = this.drawDefines.modelPackVariant;
-        let gb;
+      modelPackProgram(tt, jt, bt, dt, qt) {
+        const Kt = this.programs.get(bt);
+        if (Kt || this.unbuildable.has(bt)) return null !== Kt && void 0 !== Kt ? Kt : null;
+        const Wt = this.drawDefines.modelPackVariant;
+        let Dt;
         try {
-          const bb = function(bb) {
-              return (0, Tw.e)(bb, "model")
-            }(Vb),
-            Mb = RV(bb, Hb, eb.vertexCode, eb.fragmentCode);
-          gb = ZV(YH({
-            defines: gp(wb),
-            ...Mb,
-            pluginUniforms: eb.pluginUniforms
-          }), bb, Hb, !!this.sunShadow)
-        } catch (Ib) {
-          return this.unbuildable.add(Mb), this.warnOnce(`build:${Mb}`, `could not build a shader pack program for ${bb.name}, which draws without the pack: ${String(Ib)}`), null
+          const tt = function(tt) {
+              return (0, wj.e)(tt, "model")
+            }(Wt),
+            bt = SW(tt, qt, dt.vertexCode, dt.fragmentCode);
+          Dt = sW(sq({
+            defines: QK(jt),
+            ...bt,
+            pluginUniforms: dt.pluginUniforms
+          }), tt, qt, !!this.sunShadow)
+        } catch (Jt) {
+          return this.unbuildable.add(bt), this.warnOnce(`build:${bt}`, `could not build a shader pack program for ${tt.name}, which draws without the pack: ${String(Jt)}`), null
         }
-        const lb = Pp(Vb, !!this.sunShadow),
-          Lb = {
-            group: this.packInputs.bindGroupFor(null, lb),
-            layout: ip(this.device, {
+        const Qt = LK(Wt, !!this.sunShadow),
+          Ct = {
+            group: this.packInputs.bindGroupFor(null, Qt),
+            layout: FK(this.device, {
               depth: !1,
-              sunShadow: lb
+              sunShadow: Qt
             })
           };
-        return this.createProgram(Mb, gb, function(bb) {
-          return `standard-sp${bb}`
-        }(Vb), Lb)
+        return this.createProgram(bt, Dt, function(tt) {
+          return `standard-sp${tt}`
+        }(Wt), Ct)
       }
-      lineProgramFor(bb, wb, Mb) {
-        const eb = Bb(bb, Mb, wb, this.view);
-        let Hb = this.linePrograms.get(eb);
-        var pb;
-        return Hb || (Hb = this.createProgram(`lines#${eb}`, (pb = function(bb) {
-          const wb = new Map;
-          for (let Mb = 0; Mb < Lb.length; Mb++) bb & 1 << Mb && wb.set(Lb[Mb], !0);
-          return wb
-        }(eb), WH({
-          defines: pb,
-          vertex: fH,
-          fragment: AH,
+      lineProgramFor(tt, jt, bt) {
+        const dt = rt(tt, bt, jt, this.view);
+        let qt = this.linePrograms.get(dt);
+        var Kt;
+        return qt || (qt = this.createProgram(`lines#${dt}`, (Kt = function(tt) {
+          const jt = new Map;
+          for (let bt = 0; bt < Ct.length; bt++) tt & 1 << bt && jt.set(Ct[bt], !0);
+          return jt
+        }(dt), Gq({
+          defines: Kt,
+          vertex: eq,
+          fragment: Uq,
           members: [],
           structName: "MaterialUniforms"
-        })), "color"), this.linePrograms.set(eb, Hb)), Hb
+        })), "color"), this.linePrograms.set(dt, qt)), qt
       }
-      createProgram(bb, wb, Mb) {
-        var eb;
-        let Hb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        const pb = this.nextProgramId++,
-          Vb = `${Mb}-${pb}`,
-          gb = GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
-          lb = [{
+      createProgram(tt, jt, bt) {
+        var dt;
+        let qt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        const Kt = this.nextProgramId++,
+          Wt = `${bt}-${Kt}`,
+          Dt = GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
+          Qt = [{
             binding: 0,
-            visibility: gb,
+            visibility: Dt,
             buffer: {
               type: "uniform"
             }
           }];
-        for (const Ob of wb.textures) lb.push({
-          binding: Ob.binding,
-          visibility: gb,
+        for (const Vt of jt.textures) Qt.push({
+          binding: Vt.binding,
+          visibility: Dt,
           texture: {
-            viewDimension: Ob.dimension
+            viewDimension: Vt.dimension
           }
-        }), lb.push({
-          binding: Ob.samplerBinding,
-          visibility: gb,
+        }), Qt.push({
+          binding: Vt.samplerBinding,
+          visibility: Dt,
           sampler: {}
         });
-        const Lb = this.device.createBindGroupLayout({
-            label: Vb,
-            entries: lb
+        const Ct = this.device.createBindGroupLayout({
+            label: Wt,
+            entries: Qt
           }),
-          Ib = {
-            key: bb,
-            id: pb,
-            kind: Mb,
-            program: wb,
+          Jt = {
+            key: tt,
+            id: Kt,
+            kind: bt,
+            program: jt,
             vertex: this.device.createShaderModule({
-              label: `${Vb}-vertex`,
-              code: wb.vertex
+              label: `${Wt}-vertex`,
+              code: jt.vertex
             }),
             fragment: this.device.createShaderModule({
-              label: `${Vb}-fragment`,
-              code: wb.fragment
+              label: `${Wt}-fragment`,
+              code: jt.fragment
             }),
-            materialLayout: Lb,
+            materialLayout: Ct,
             pipelineLayout: this.device.createPipelineLayout({
-              label: Vb,
-              bindGroupLayouts: [this.sceneLayout, this.frameLayout, Lb, ...Hb ? [Hb.layout] : []]
+              label: Wt,
+              bindGroupLayouts: [this.sceneLayout, this.frameLayout, Ct, ...qt ? [qt.layout] : []]
             }),
-            packGroup: null !== (eb = null === Hb || void 0 === Hb ? void 0 : Hb.group) && void 0 !== eb ? eb : null,
+            packGroup: null !== (dt = null === qt || void 0 === qt ? void 0 : qt.group) && void 0 !== dt ? dt : null,
             failed: !1
           };
-        return this.programs.set(bb, Ib), Ib
+        return this.programs.set(tt, Jt), Jt
       }
       writeFrameUniforms() {
-        const bb = this.frameUniforms;
-        mp(this.view, bb), this.device.queue.writeBuffer(this.frameBuffer, 0, bb)
+        const tt = this.frameUniforms;
+        zK(this.view, tt), this.device.queue.writeBuffer(this.frameBuffer, 0, tt)
       }
-      materialInstance(bb, wb) {
-        let Mb = this.materials.get(bb);
-        if (!Mb) {
-          const wb = new Map;
-          this.materials.set(bb, wb);
+      materialInstance(tt, jt) {
+        let bt = this.materials.get(tt);
+        if (!bt) {
+          const jt = new Map;
+          this.materials.set(tt, jt);
           const {
-            resources: eb,
-            materials: Hb
+            resources: dt,
+            materials: qt
           } = this;
-          bb.vJ.addOnce((() => {
-            for (const bb of wb.values()) bb.released = !0, eb.destroyBuffer(bb.buffer);
-            Hb.delete(bb)
-          })), Mb = wb
+          tt.Zx.addOnce((() => {
+            for (const tt of jt.values()) tt.released = !0, dt.destroyBuffer(tt.buffer);
+            qt.delete(tt)
+          })), bt = jt
         }
-        let eb = Mb.get(wb.key);
-        return eb || (eb = this.newMaterialInstance(bb, null, wb), Mb.set(wb.key, eb)), eb
+        let dt = bt.get(jt.key);
+        return dt || (dt = this.newMaterialInstance(tt, null, jt), bt.set(jt.key, dt)), dt
       }
-      modelInstance(bb, wb) {
-        const Mb = this.modelSlot(bb);
-        let eb = Mb.instances.get(wb.key);
-        return eb || (eb = this.newMaterialInstance(bb, bb, wb), Mb.instances.set(wb.key, eb)), eb
+      modelInstance(tt, jt) {
+        const bt = this.modelSlot(tt);
+        let dt = bt.instances.get(jt.key);
+        return dt || (dt = this.newMaterialInstance(tt, tt, jt), bt.instances.set(jt.key, dt)), dt
       }
-      modelSlot(bb) {
-        var wb;
-        let Mb = bb.gpu[Rb.g.lite];
-        return (null === (wb = Mb) || void 0 === wb ? void 0 : wb.epoch) !== this.resources.epoch && (Mb = new AV(this.resources, this.resources.epoch), bb.gpu[Rb.g.lite] = Mb), Mb
+      modelSlot(tt) {
+        var jt;
+        let bt = tt.gpu[St.f.lite];
+        return (null === (jt = bt) || void 0 === jt ? void 0 : jt.epoch) !== this.resources.epoch && (bt = new eW(this.resources, this.resources.epoch), tt.gpu[St.f.lite] = bt), bt
       }
-      newMaterialInstance(bb, wb, Mb) {
-        const eb = Mb.program.material.floats,
-          Hb = new Float32Array(eb),
-          pb = new Map;
+      newMaterialInstance(tt, jt, bt) {
+        const dt = bt.program.material.floats,
+          qt = new Float32Array(dt),
+          Kt = new Map;
         return {
-          owner: bb,
-          model: wb,
-          program: Mb,
-          data: Hb,
-          uploaded: new Float32Array(eb).fill(Number.NaN),
+          owner: tt,
+          model: jt,
+          program: bt,
+          data: qt,
+          uploaded: new Float32Array(dt).fill(Number.NaN),
           buffer: this.device.createBuffer({
-            label: `${bb.name}-uniforms`,
-            size: Math.max(16, 4 * eb),
+            label: `${tt.name}-uniforms`,
+            size: Math.max(16, 4 * dt),
             usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST
           }),
-          textures: pb,
-          ubo: new sp(Mb.program.material.slots, Hb, pb),
+          textures: Kt,
+          ubo: new RK(bt.program.material.slots, qt, Kt),
           bindGroup: null,
-          bound: new Array(2 * Mb.program.textures.length).fill(null),
+          bound: new Array(2 * bt.program.textures.length).fill(null),
           frame: -1,
           bindable: !1,
           released: !1,
           heldVersion: -1
         }
       }
-      pushEarthSky(bb) {
-        var wb;
-        const Mb = this.earthSkyProgram ??= this.createProgram("earthSky", {
-            vertex: QH + GH,
-            fragment: QH + qH,
+      pushEarthSky(tt) {
+        var jt;
+        const bt = this.earthSkyProgram ??= this.createProgram("earthSky", {
+            vertex: uq + gq,
+            fragment: uq + Xq,
             attributes: [],
-            material: vH,
+            material: Pq,
             textures: []
           }, "earthSky"),
-          eb = this.earthSkyUniforms ??= this.newMaterialInstance(fV, null, Mb);
-        this.earthSkyFrom !== bb && (this.earthSkyFrom = bb, eb.data.fill(0)), oH(eb.ubo, bb, this.view);
-        const Hb = this.vertexInputs(Mb, fV, "earthSky", Mb, null);
-        if (Mb.failed || !Hb || !this.bindMaterial(eb, !1)) return;
-        const pb = null !== (wb = Hb.state) && void 0 !== wb ? wb : this.renderStates.stateFor(0, !1, 0, "none", "cw", 0, 0, !0, "triangle-list"),
-          Vb = this.makeDraw(Mb, Hb, pb, eb, 1);
-        Vb.count = JH.length;
-        const gb = TH(bb, this.view);
-        Vb.slotOffset = this.writeMeshSlot(gb, 1), this.lists.skyDraws.push(Vb)
+          dt = this.earthSkyUniforms ??= this.newMaterialInstance(mW, null, bt);
+        this.earthSkyFrom !== tt && (this.earthSkyFrom = tt, dt.data.fill(0)), Aq(dt.ubo, tt, this.view);
+        const qt = this.vertexInputs(bt, mW, "earthSky", bt, null);
+        if (bt.failed || !qt || !this.bindMaterial(dt, !1)) return;
+        const Kt = null !== (jt = qt.state) && void 0 !== jt ? jt : this.renderStates.stateFor(0, !1, 0, "none", "cw", 0, 0, !0, "triangle-list"),
+          Wt = this.makeDraw(bt, qt, Kt, dt, 1);
+        Wt.count = xq.length;
+        const Dt = tK(tt, this.view);
+        Wt.slotOffset = this.writeMeshSlot(Dt, 1), this.lists.skyDraws.push(Wt)
       }
-      uploadIfChanged(bb) {
+      uploadIfChanged(tt) {
         const {
-          data: wb,
-          uploaded: Mb
-        } = bb;
-        for (let eb = 0; eb < wb.length; eb++)
-          if (wb[eb] !== Mb[eb]) return Mb.set(wb), void this.device.queue.writeBuffer(bb.buffer, 0, wb)
+          data: jt,
+          uploaded: bt
+        } = tt;
+        for (let dt = 0; dt < jt.length; dt++)
+          if (jt[dt] !== bt[dt]) return bt.set(jt), void this.device.queue.writeBuffer(tt.buffer, 0, jt)
       }
-      bindMaterial(bb, wb) {
-        return bb.frame !== this.frame && (bb.frame = this.frame, wb || this.uploadIfChanged(bb), bb.bindable = this.bindTextures(bb)), bb.bindable
+      bindMaterial(tt, jt) {
+        return tt.frame !== this.frame && (tt.frame = this.frame, jt || this.uploadIfChanged(tt), tt.bindable = this.bindTextures(tt)), tt.bindable
       }
-      bindTextures(bb) {
+      bindTextures(tt) {
         const {
-          program: wb,
-          bound: Mb
-        } = bb, eb = wb.program.textures;
-        let Hb = !bb.bindGroup,
-          pb = !0;
-        for (let Vb = 0; Vb < eb.length; Vb++) {
-          const wb = bb.textures.get(eb[Vb].name),
-            gb = wb ? this.resources.boundTexture(wb) : null;
-          gb ? Mb[2 * Vb] === gb.view && Mb[2 * Vb + 1] === gb.sampler || (Mb[2 * Vb] = gb.view, Mb[2 * Vb + 1] = gb.sampler, Hb = !0) : (wb || bb.ubo.expected.has(eb[Vb].name) || this.warnOnce(`texture:${bb.owner.name}:${eb[Vb].name}`, `${bb.owner.name} has no ${eb[Vb].name}`), pb = !1)
+          program: jt,
+          bound: bt
+        } = tt, dt = jt.program.textures;
+        let qt = !tt.bindGroup,
+          Kt = !0;
+        for (let Wt = 0; Wt < dt.length; Wt++) {
+          const jt = tt.textures.get(dt[Wt].name),
+            Dt = jt ? this.resources.boundTexture(jt) : null;
+          Dt ? bt[2 * Wt] === Dt.view && bt[2 * Wt + 1] === Dt.sampler || (bt[2 * Wt] = Dt.view, bt[2 * Wt + 1] = Dt.sampler, qt = !0) : (jt || tt.ubo.expected.has(dt[Wt].name) || this.warnOnce(`texture:${tt.owner.name}:${dt[Wt].name}`, `${tt.owner.name} has no ${dt[Wt].name}`), Kt = !1)
         }
-        if (!pb) return Hb && (bb.bindGroup = null), !1;
-        if (Hb) {
-          const Hb = [{
+        if (!Kt) return qt && (tt.bindGroup = null), !1;
+        if (qt) {
+          const qt = [{
             binding: 0,
             resource: {
-              buffer: bb.buffer
+              buffer: tt.buffer
             }
           }];
-          for (let bb = 0; bb < eb.length; bb++) Hb.push({
-            binding: eb[bb].binding,
-            resource: Mb[2 * bb]
-          }), Hb.push({
-            binding: eb[bb].samplerBinding,
-            resource: Mb[2 * bb + 1]
+          for (let tt = 0; tt < dt.length; tt++) qt.push({
+            binding: dt[tt].binding,
+            resource: bt[2 * tt]
+          }), qt.push({
+            binding: dt[tt].samplerBinding,
+            resource: bt[2 * tt + 1]
           });
-          bb.bindGroup = this.device.createBindGroup({
-            label: `${bb.owner.name}-material`,
-            layout: wb.materialLayout,
-            entries: Hb
+          tt.bindGroup = this.device.createBindGroup({
+            label: `${tt.owner.name}-material`,
+            layout: jt.materialLayout,
+            entries: qt
           })
         }
         return !0
       }
-      writeMeshSlot(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        return this.meshSlots.ensure(this.slotCount + 1), this.meshSlots.write(this.slotCount, bb, wb, Mb), this.slotCount++ * IH
+      writeMeshSlot(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        return this.meshSlots.ensure(this.slotCount + 1), this.meshSlots.write(this.slotCount, tt, jt, bt), this.slotCount++ * Vq
       }
       uploadMeshSlots() {
         this.slotCount > 0 && this.meshSlots.upload(0, this.slotCount)
       }
-      vertexInputs(bb, wb, Mb, eb, Hb) {
-        let pb = this.inputs.get(bb);
-        if (!pb || pb.program !== eb || !Kp(wb, pb, this.resources, Hb)) {
-          var Vb;
-          if (pb = null !== (Vb = this.vertexLayouts.resolveInputs(wb, Mb, eb, Hb)) && void 0 !== Vb ? Vb : void 0, !pb) return null;
-          this.inputs.set(bb, pb)
+      vertexInputs(tt, jt, bt, dt, qt) {
+        let Kt = this.inputs.get(tt);
+        if (!Kt || Kt.program !== dt || !OK(jt, Kt, this.resources, qt)) {
+          var Wt;
+          if (Kt = null !== (Wt = this.vertexLayouts.resolveInputs(jt, bt, dt, qt)) && void 0 !== Wt ? Wt : void 0, !Kt) return null;
+          this.inputs.set(tt, Kt)
         }
-        return this.withGpuBuffers(pb)
+        return this.withGpuBuffers(Kt)
       }
-      meshInputs(bb, wb, Mb) {
-        const eb = this.inputs.get(bb);
-        if (eb && this.inputsStamped(eb, bb, Mb, wb)) return this.withGpuBuffers(eb);
-        const Hb = bb.owner,
-          pb = Lp(bb),
-          Vb = this.vertexInputs(bb, Hb, Hb.name, wb, pb);
-        return Vb && (Vb.geometry = Ip(bb), Vb.instanceLayout = this.drawDefines.instanceLayout(Hb, Mb)), Vb
+      meshInputs(tt, jt, bt) {
+        const dt = this.inputs.get(tt);
+        if (dt && this.inputsStamped(dt, tt, bt, jt)) return this.withGpuBuffers(dt);
+        const qt = tt.owner,
+          Kt = JK(tt),
+          Wt = this.vertexInputs(tt, qt, qt.name, jt, Kt);
+        return Wt && (Wt.geometry = VK(tt), Wt.instanceLayout = this.drawDefines.instanceLayout(qt, bt)), Wt
       }
-      inputsStamped(bb, wb, Mb, eb) {
-        return function(bb, wb, Mb, eb) {
-          return bb.program === Mb && bb.geometry === Ip(wb) && bb.instanceLayout === eb
-        }(bb, wb, eb, this.drawDefines.instanceLayout(wb.owner, Mb))
+      inputsStamped(tt, jt, bt, dt) {
+        return function(tt, jt, bt, dt) {
+          return tt.program === bt && tt.geometry === VK(jt) && tt.instanceLayout === dt
+        }(tt, jt, dt, this.drawDefines.instanceLayout(jt.owner, bt))
       }
-      withGpuBuffers(bb) {
-        return op(bb, this.resources, this.zeroBuffer) ? bb : null
+      withGpuBuffers(tt) {
+        return wK(tt, this.resources, this.zeroBuffer) ? tt : null
       }
-      instanceBuffersFit(bb, wb, Mb) {
-        const eb = kp(wb, Mb, this.resources, this.zeroBuffer);
-        if (eb) {
-          const Hb = wb.ends[eb.index] - wb.offsets[eb.index] + wb.Qbb[eb.index];
-          return this.warnOnce(`overrun:${bb}`, `${bb} draws ${Mb} instances from a ${Hb}-byte buffer (${eb.needed} needed)`), !1
+      instanceBuffersFit(tt, jt, bt) {
+        const dt = tW(jt, bt, this.resources, this.zeroBuffer);
+        if (dt) {
+          const qt = jt.ends[dt.index] - jt.offsets[dt.index] + jt.ftt[dt.index];
+          return this.warnOnce(`overrun:${tt}`, `${tt} draws ${bt} instances from a ${qt}-byte buffer (${dt.needed} needed)`), !1
         }
         return !0
       }
-      createBinding(bb, wb, Mb, eb) {
-        const Hb = `${wb._colorFormat}|${wb._depthStencilFormat}|${wb._depthCompare}|${wb._sampleCount}`,
-          pb = Dw(this.device, wb);
-        if (bb === this.skyLastRenderable) {
-          let Mb = null;
+      createBinding(tt, jt, bt, dt) {
+        const qt = `${jt._colorFormat}|${jt._depthStencilFormat}|${jt._depthCompare}|${jt._sampleCount}`,
+          Kt = Mj(this.device, jt);
+        if (tt === this.skyLastRenderable) {
+          let bt = null;
           return {
-            renderable: bb,
-            pipeline: pb,
-            draw: bb => Mb ? this.drawSky(bb, wb, Hb, Mb) : 0,
-            update: bb => {
-              Mb = bb
+            renderable: tt,
+            pipeline: Kt,
+            draw: tt => bt ? this.drawSky(tt, jt, qt, bt) : 0,
+            update: tt => {
+              bt = tt
             }
           }
         }
         return {
-          renderable: bb,
-          pipeline: pb,
-          draw: bb => (eb ? eb.execute(bb, wb, Hb) : 0) + this.drawList(bb, wb, Hb, Mb)
+          renderable: tt,
+          pipeline: Kt,
+          draw: tt => (dt ? dt.execute(tt, jt, qt) : 0) + this.drawList(tt, jt, qt, bt)
         }
       }
-      drawSky(bb, wb, Mb, eb) {
-        const Hb = this.lists.skyDraws,
-          pb = Hb.length > 0;
-        if (pb) {
-          var Vb;
-          const Mb = (null !== (Vb = wb._depthCompare) && void 0 !== Vb ? Vb : jw).startsWith("greater") ? 0 : 1;
-          bb.setViewport(0, 0, eb.targetWidth, eb.targetHeight, Mb, Mb)
+      drawSky(tt, jt, bt, dt) {
+        const qt = this.lists.skyDraws,
+          Kt = qt.length > 0;
+        if (Kt) {
+          var Wt;
+          const bt = (null !== (Wt = jt._depthCompare) && void 0 !== Wt ? Wt : Nj).startsWith("greater") ? 0 : 1;
+          tt.setViewport(0, 0, dt.targetWidth, dt.targetHeight, bt, bt)
         }
-        const gb = this.drawList(bb, wb, Mb, Hb);
-        return pb && bb.setViewport(0, 0, eb.targetWidth, eb.targetHeight, 0, 1), gb
+        const Dt = this.drawList(tt, jt, bt, qt);
+        return Kt && tt.setViewport(0, 0, dt.targetWidth, dt.targetHeight, 0, 1), Dt
       }
-      drawList(bb, wb, Mb, eb) {
-        let Hb = 0;
-        const pb = this.binder;
-        pb.reset();
-        for (const Vb of eb) {
-          const eb = this.pipelineFor(Vb, wb, Mb);
-          eb && (pb.bind(bb, Vb, eb, this.meshSlots.bindGroup, Vb.slotOffset), Vb.indexBuffer ? bb.drawIndexed(Vb.count, Vb.instances, Vb.first, 0, 0) : bb.draw(Vb.count, Vb.instances, Vb.first, 0), Hb++)
+      drawList(tt, jt, bt, dt) {
+        let qt = 0;
+        const Kt = this.binder;
+        Kt.reset();
+        for (const Wt of dt) {
+          const dt = this.pipelineFor(Wt, jt, bt);
+          dt && (Kt.bind(tt, Wt, dt, this.meshSlots.bindGroup, Wt.slotOffset), Wt.indexBuffer ? tt.drawIndexed(Wt.count, Wt.instances, Wt.first, 0, 0) : tt.draw(Wt.count, Wt.instances, Wt.first, 0), qt++)
         }
-        return Hb
+        return qt
       }
-      pipelineFor(bb, wb, Mb) {
-        var eb, Hb;
-        if (bb.program.failed) return null;
-        const pb = bb.inputs;
-        if (pb.pipeline && pb.pipelineTarget === Mb) return pb.pipeline;
-        const Vb = `${bb.pipelineKey}|${Mb}`,
-          gb = this.pipelines.get(Vb);
-        if (void 0 !== gb) return gb && (pb.pipeline = gb, pb.pipelineTarget = Mb), gb || null;
-        this.pipelines.set(Vb, null);
+      pipelineFor(tt, jt, bt) {
+        var dt, qt;
+        if (tt.program.failed) return null;
+        const Kt = tt.inputs;
+        if (Kt.pipeline && Kt.pipelineTarget === bt) return Kt.pipeline;
+        const Wt = `${tt.pipelineKey}|${bt}`,
+          Dt = this.pipelines.get(Wt);
+        if (void 0 !== Dt) return Dt && (Kt.pipeline = Dt, Kt.pipelineTarget = bt), Dt || null;
+        this.pipelines.set(Wt, null);
         const {
-          program: lb,
-          layout: Lb,
-          state: Ib
-        } = bb, Ob = {
-          label: `standard-${lb.id}`,
-          layout: lb.pipelineLayout,
+          program: Qt,
+          layout: Ct,
+          state: Jt
+        } = tt, Vt = {
+          label: `standard-${Qt.id}`,
+          layout: Qt.pipelineLayout,
           vertex: {
-            module: lb.vertex,
+            module: Qt.vertex,
             entryPoint: "main",
-            buffers: Lb.buffers
+            buffers: Ct.buffers
           },
-          fragment: sw({
-            module: lb.fragment,
+          fragment: ij({
+            module: Qt.fragment,
             entryPoint: "main"
-          }, wb, Ib.blend, Ib.colourWrite),
-          depthStencil: wb._depthStencilFormat ? {
-            format: wb._depthStencilFormat,
-            depthCompare: null !== (eb = null !== (Hb = Ib.depthCompare) && void 0 !== Hb ? Hb : wb._depthCompare) && void 0 !== eb ? eb : jw,
-            depthWriteEnabled: Ib.depthWrite,
-            depthBias: Ib.depthBias,
-            depthBiasSlopeScale: Ib.depthBiasSlopeScale
+          }, jt, Jt.blend, Jt.colourWrite),
+          depthStencil: jt._depthStencilFormat ? {
+            format: jt._depthStencilFormat,
+            depthCompare: null !== (dt = null !== (qt = Jt.depthCompare) && void 0 !== qt ? qt : jt._depthCompare) && void 0 !== dt ? dt : Nj,
+            depthWriteEnabled: Jt.depthWrite,
+            depthBias: Jt.depthBias,
+            depthBiasSlopeScale: Jt.depthBiasSlopeScale
           } : void 0,
           multisample: {
-            count: wb._sampleCount
+            count: jt._sampleCount
           },
           primitive: {
-            topology: Ib.topology,
-            frontFace: Ib.frontFace,
-            cullMode: Ib.cullMode
+            topology: Jt.topology,
+            frontFace: Jt.frontFace,
+            cullMode: Jt.cullMode
           }
         };
-        return this.compiling++, this.device.createRenderPipelineAsync(Ob).then((bb => {
-          this.compiling--, this.pipelines.set(Vb, bb)
-        }), (bb => {
-          this.compiling--, this.reportFailure(lb, Vb, bb)
+        return this.compiling++, this.device.createRenderPipelineAsync(Vt).then((tt => {
+          this.compiling--, this.pipelines.set(Wt, tt)
+        }), (tt => {
+          this.compiling--, this.reportFailure(Qt, Wt, tt)
         })), null
       }
-      forEachSunShadowCaster(bb) {
-        const wb = this.caster,
-          Mb = (Mb, eb, Hb) => {
-            const pb = Mb.unit && function(bb) {
-              const wb = bb.material.model;
-              return null !== wb && (wb.lifeform || wb.item) && wb.castsSunShadow && "triangle-list" === bb.state.topology
-            }(Mb) ? Lp(Mb.unit) : null;
-            if (!pb) return;
-            const Vb = Mb.unit.owner;
-            switch (wb.geometry = pb, wb.skip = Vb.noSunShadowVertices, wb.indexed = null !== Mb.indexBuffer, wb.first = Mb.first, wb.count = Mb.count, wb.XO = eb, wb.worldAt = Hb, wb.instances = null, wb.instanceCount = 1, wb.thin = !1, pp(Vb)) {
+      forEachSunShadowCaster(tt) {
+        const jt = this.caster,
+          bt = (bt, dt, qt) => {
+            const Kt = bt.unit && function(tt) {
+              const jt = tt.material.model;
+              return null !== jt && (jt.lifeform || jt.item) && jt.castsSunShadow && "triangle-list" === tt.state.topology
+            }(bt) ? JK(bt.unit) : null;
+            if (!Kt) return;
+            const Wt = bt.unit.owner;
+            switch (jt.geometry = Kt, jt.skip = Wt.noSunShadowVertices, jt.indexed = null !== bt.indexBuffer, jt.first = bt.first, jt.count = bt.count, jt.OJ = dt, jt.worldAt = qt, jt.instances = null, jt.instanceCount = 1, jt.thin = !1, DK(Wt)) {
               case "thin": {
-                const bb = Vb._thinInstanceDataStorage.matrixData;
-                if (!bb) return;
-                wb.instances = bb, wb.instanceCount = Math.min(Mb.instances, bb.length / 16), wb.thin = !0;
+                const tt = Wt._thinInstanceDataStorage.matrixData;
+                if (!tt) return;
+                jt.instances = tt, jt.instanceCount = Math.min(bt.instances, tt.length / 16), jt.thin = !0;
                 break
               }
               case "instanced": {
-                const bb = this.resources.batchUploads.get(Vb);
-                if (!bb || bb.frame !== this.frame || !this.writeBatchCasters(bb)) return;
+                const tt = this.resources.batchUploads.get(Wt);
+                if (!tt || tt.frame !== this.frame || !this.writeBatchCasters(tt)) return;
                 break
               }
             }
-            bb(wb)
+            tt(jt)
           };
-        for (const eb of this.lists.opaqueDraws) Mb(eb, this.meshSlots.data, eb.slotOffset / 4);
-        this.thinBundle.forEachDrawn(Mb)
+        for (const dt of this.lists.opaqueDraws) bt(dt, this.meshSlots.data, dt.slotOffset / 4);
+        this.thinBundle.forEachDrawn(bt)
       }
-      writeBatchCasters(bb) {
+      writeBatchCasters(tt) {
         const {
-          caster: wb
-        } = this, Mb = bb.packedMatrices, eb = bb.count;
-        wb.instances = Mb, wb.instanceCount = eb;
-        let Hb = -1;
-        for (let pb = 0; pb < eb; pb++) {
-          const wb = SV(bb.packedRowMesh(pb));
-          wb && Hb < 0 ? (this.casterWorlds.length < 16 * eb && (this.casterWorlds = new Float32Array(Mb.length)), this.casterWorlds.set(Mb.subarray(0, 16 * pb)), Hb = pb) : !wb && Hb >= 0 && (this.casterWorlds.set(Mb.subarray(16 * pb, 16 * pb + 16), 16 * Hb), Hb++)
+          caster: jt
+        } = this, bt = tt.packedMatrices, dt = tt.count;
+        jt.instances = bt, jt.instanceCount = dt;
+        let qt = -1;
+        for (let Kt = 0; Kt < dt; Kt++) {
+          const jt = xW(tt.packedRowMesh(Kt));
+          jt && qt < 0 ? (this.casterWorlds.length < 16 * dt && (this.casterWorlds = new Float32Array(bt.length)), this.casterWorlds.set(bt.subarray(0, 16 * Kt)), qt = Kt) : !jt && qt >= 0 && (this.casterWorlds.set(bt.subarray(16 * Kt, 16 * Kt + 16), 16 * qt), qt++)
         }
-        return Hb >= 0 && (wb.instances = this.casterWorlds, wb.instanceCount = Hb), wb.instanceCount > 0
+        return qt >= 0 && (jt.instances = this.casterWorlds, jt.instanceCount = qt), jt.instanceCount > 0
       }
-      async reportFailure(bb, wb, Mb) {
-        const eb = [];
-        let Hb = !0;
-        for (const [pb, Vb] of [
-            ["vertex", bb.vertex],
-            ["fragment", bb.fragment]
+      async reportFailure(tt, jt, bt) {
+        const dt = [];
+        let qt = !0;
+        for (const [Kt, Wt] of [
+            ["vertex", tt.vertex],
+            ["fragment", tt.fragment]
           ]) {
-          const bb = await Vb.getCompilationInfo();
-          for (const wb of bb.messages) Hb &&= "error" !== wb.type, eb.push(`${pb}:${wb.lineNum}:${wb.linePos} ${wb.type}: ${wb.message}`)
+          const tt = await Wt.getCompilationInfo();
+          for (const jt of tt.messages) qt &&= "error" !== jt.type, dt.push(`${Kt}:${jt.lineNum}:${jt.linePos} ${jt.type}: ${jt.message}`)
         }
-        if (Hb && !bb.packGroup) return this.pipelines.set(wb, !1), console.error(`Lite: pipeline ${wb} failed`, Mb), void Iw(this.device, "mesh", bb.kind, Mb);
-        bb.failed || (bb.failed = !0, console.error(`Lite: program ${bb.id} failed`, Mb, eb.join("\n"), {
-          program: bb.program,
-          key: bb.key
-        }), Iw(this.device, "mesh", bb.kind, Mb, Hb ? null : eb[0]))
+        if (qt && !tt.packGroup) return this.pipelines.set(jt, !1), console.error(`Lite: pipeline ${jt} failed`, bt), void Jj(this.device, "mesh", tt.kind, bt);
+        tt.failed || (tt.failed = !0, console.error(`Lite: program ${tt.id} failed`, bt, dt.join("\n"), {
+          program: tt.program,
+          key: tt.key
+        }), Jj(this.device, "mesh", tt.kind, bt, qt ? null : dt[0]))
       }
     }
 
-    function SV(bb) {
-      var wb, Mb;
-      const eb = null === (wb = bb.hN) || void 0 === wb || null === (Mb = wb.aShaderPackItem) || void 0 === Mb ? void 0 : Mb.x;
-      return void 0 !== eb && 0 !== (eb & Zw.l)
+    function xW(tt) {
+      var jt, bt;
+      const dt = null === (jt = tt.qE) || void 0 === jt || null === (bt = jt.aShaderPackItem) || void 0 === bt ? void 0 : bt.x;
+      return void 0 !== dt && 0 !== (dt & cj.e)
     }
-    var NV = Mb(53900),
-      vV = Mb(53909),
-      QV = Mb(53913),
-      GV = Mb(53865);
-    const qV = [0, 3, 1, 4, 2, 5];
+    var hW = bt(54052),
+      ZW = bt(54054),
+      PW = bt(54056),
+      uW = bt(54007);
+    const gW = [0, 3, 1, 4, 2, 5];
 
-    function aV(bb, wb, Mb, eb, Hb) {
-      const pb = Mb[0].width;
+    function XW(tt, jt, bt, dt, qt) {
+      const Kt = bt[0].width;
       try {
-        return Hb ? function(bb, wb, Mb) {
-          const eb = (0, GV.d)(bb, Mb, Mb, 6);
-          for (let Hb = 0; Hb < 6; Hb++)(0, GV.h)(bb, eb, Hb, wb[qV[Hb]], {
+        return qt ? function(tt, jt, bt) {
+          const dt = (0, uW.c)(tt, bt, bt, 6);
+          for (let qt = 0; qt < 6; qt++)(0, uW.f)(tt, dt, qt, jt[gW[qt]], {
             invertY: !1
           });
-          return eb.texture
-        }(bb, Mb, pb) : function(bb, wb, Mb, eb) {
-          const Hb = bb.createTexture({
+          return dt.texture
+        }(tt, bt, Kt) : function(tt, jt, bt, dt) {
+          const qt = tt.createTexture({
             label: "sink-cube",
             size: {
-              width: Mb,
-              height: Mb,
+              width: bt,
+              height: bt,
               depthOrArrayLayers: 6
             },
-            format: eb,
+            format: dt,
             usage: GPUTextureUsage.TEXTURE_BINDING | GPUTextureUsage.COPY_DST | GPUTextureUsage.RENDER_ATTACHMENT
           });
-          for (let pb = 0; pb < 6; pb++) bb.queue.copyExternalImageToTexture({
-            source: wb[qV[pb]]
+          for (let Kt = 0; Kt < 6; Kt++) tt.queue.copyExternalImageToTexture({
+            source: jt[gW[Kt]]
           }, {
-            texture: Hb,
+            texture: qt,
             origin: {
               x: 0,
               y: 0,
-              z: pb
+              z: Kt
             }
           }, {
-            width: Mb,
-            height: Mb
+            width: bt,
+            height: bt
           });
-          return Hb
-        }(wb, Mb, pb, 1 === eb ? "r8unorm" : "rgba8unorm")
+          return qt
+        }(jt, bt, Kt, 1 === dt ? "r8unorm" : "rgba8unorm")
       } finally {
-        iV(Mb)
+        EW(bt)
       }
     }
 
-    function iV(bb) {
-      for (const wb of null !== bb && void 0 !== bb ? bb : []) null === wb || void 0 === wb || wb.close()
+    function EW(tt) {
+      for (const jt of null !== tt && void 0 !== tt ? tt : []) null === jt || void 0 === jt || jt.close()
     }
-    async function uV(bb) {
-      const wb = [],
-        Mb = [];
-      if (await Promise.all(bb.map(((bb, eb) => (wb[eb] = null, bb.then((bb => {
-          wb[eb] = bb
-        }), (bb => {
-          Mb.push(bb)
-        })))))), Mb.length > 0) throw iV(wb), Mb[0];
-      return wb
+    async function FW(tt) {
+      const jt = [],
+        bt = [];
+      if (await Promise.all(tt.map(((tt, dt) => (jt[dt] = null, tt.then((tt => {
+          jt[dt] = tt
+        }), (tt => {
+          bt.push(tt)
+        })))))), bt.length > 0) throw EW(jt), bt[0];
+      return jt
     }
-    class dV {
-      constructor(bb) {
-        this.qO = bb, this.starts = [], this.lengths = [], this.used = 0, bb > 0 && (this.starts.push(0), this.lengths.push(bb))
+    class yW {
+      constructor(tt) {
+        this.EJ = tt, this.starts = [], this.lengths = [], this.used = 0, tt > 0 && (this.starts.push(0), this.lengths.push(tt))
       }
-      allocate(bb) {
+      allocate(tt) {
         const {
-          starts: wb,
-          lengths: Mb
+          starts: jt,
+          lengths: bt
         } = this;
-        for (let eb = 0; eb < wb.length; eb++) {
-          if (Mb[eb] < bb) continue;
-          const Hb = wb[eb];
-          return Mb[eb] === bb ? (wb.splice(eb, 1), Mb.splice(eb, 1)) : (wb[eb] += bb, Mb[eb] -= bb), this.used += bb, Hb
+        for (let dt = 0; dt < jt.length; dt++) {
+          if (bt[dt] < tt) continue;
+          const qt = jt[dt];
+          return bt[dt] === tt ? (jt.splice(dt, 1), bt.splice(dt, 1)) : (jt[dt] += tt, bt[dt] -= tt), this.used += tt, qt
         }
         return -1
       }
-      free(bb, wb) {
-        this.used -= wb;
-        const Mb = Math.min(bb + wb, this.qO);
-        Mb > bb && this.release(bb, Mb - bb)
+      free(tt, jt) {
+        this.used -= jt;
+        const bt = Math.min(tt + jt, this.EJ);
+        bt > tt && this.release(tt, bt - tt)
       }
-      grow(bb) {
-        const wb = this.qO;
-        this.qO = bb, this.release(wb, bb - wb)
+      grow(tt) {
+        const jt = this.EJ;
+        this.EJ = tt, this.release(jt, tt - jt)
       }
-      truncate(bb) {
+      truncate(tt) {
         const {
-          starts: wb,
-          lengths: Mb
+          starts: jt,
+          lengths: bt
         } = this;
-        for (let eb = wb.length - 1; eb >= 0 && wb[eb] + Mb[eb] > bb; eb--) wb[eb] >= bb ? (wb.splice(eb, 1), Mb.splice(eb, 1)) : Mb[eb] = bb - wb[eb];
-        this.qO = bb
+        for (let dt = jt.length - 1; dt >= 0 && jt[dt] + bt[dt] > tt; dt--) jt[dt] >= tt ? (jt.splice(dt, 1), bt.splice(dt, 1)) : bt[dt] = tt - jt[dt];
+        this.EJ = tt
       }
-      release(bb, wb) {
+      release(tt, jt) {
         const {
-          starts: Mb,
-          lengths: eb
+          starts: bt,
+          lengths: dt
         } = this;
-        let Hb = 0,
-          pb = Mb.length;
-        for (; Hb < pb;) {
-          const wb = Hb + pb >> 1;
-          Mb[wb] < bb ? Hb = wb + 1 : pb = wb
+        let qt = 0,
+          Kt = bt.length;
+        for (; qt < Kt;) {
+          const jt = qt + Kt >> 1;
+          bt[jt] < tt ? qt = jt + 1 : Kt = jt
         }
-        const Vb = Hb,
-          gb = Vb > 0 && Mb[Vb - 1] + eb[Vb - 1] === bb,
-          lb = Vb < Mb.length && bb + wb === Mb[Vb];
-        gb && lb ? (eb[Vb - 1] += wb + eb[Vb], Mb.splice(Vb, 1), eb.splice(Vb, 1)) : gb ? eb[Vb - 1] += wb : lb ? (Mb[Vb] = bb, eb[Vb] += wb) : (Mb.splice(Vb, 0, bb), eb.splice(Vb, 0, wb))
+        const Wt = qt,
+          Dt = Wt > 0 && bt[Wt - 1] + dt[Wt - 1] === tt,
+          Qt = Wt < bt.length && tt + jt === bt[Wt];
+        Dt && Qt ? (dt[Wt - 1] += jt + dt[Wt], bt.splice(Wt, 1), dt.splice(Wt, 1)) : Dt ? dt[Wt - 1] += jt : Qt ? (bt[Wt] = tt, dt[Wt] += jt) : (bt.splice(Wt, 0, tt), dt.splice(Wt, 0, jt))
       }
     }
-    const PV = 256;
-    class nV {
-      constructor(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 16384,
-          eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1048576;
-        this.device = bb, this.onReplaced = wb, this.mergeGap = Mb, this.gpu = null, this.bytes = void 0, this.words = void 0, this.sourceWords = new WeakMap, this.gF = void 0, this.dirtyStarts = [], this.dirtyEnds = [], this.order = [], this.replaced = [], this.retired = [], this.freed = [], this.holding = !0;
-        const Hb = Math.max(PV, Math.ceil(eb / PV) * PV);
-        this.bytes = new Uint8Array(Hb), this.words = new Uint32Array(this.bytes.buffer), this.gF = new dV(Hb / PV)
+    const LW = 256;
+    class kW {
+      constructor(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 16384,
+          dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1048576;
+        this.device = tt, this.onReplaced = jt, this.mergeGap = bt, this.gpu = null, this.bytes = void 0, this.words = void 0, this.sourceWords = new WeakMap, this.Dn = void 0, this.dirtyStarts = [], this.dirtyEnds = [], this.order = [], this.replaced = [], this.retired = [], this.freed = [], this.holding = !0;
+        const qt = Math.max(LW, Math.ceil(dt / LW) * LW);
+        this.bytes = new Uint8Array(qt), this.words = new Uint32Array(this.bytes.buffer), this.Dn = new yW(qt / LW)
       }
       get buffer() {
         return this.gpu ??= this.createGpu(this.bytes.byteLength)
       }
-      static slotBytes(bb) {
-        return Math.max(1, Math.ceil(bb / PV)) * PV
+      static slotBytes(tt) {
+        return Math.max(1, Math.ceil(tt / LW)) * LW
       }
-      allocate(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : bb;
-        const eb = nV.slotBytes(bb),
-          Hb = eb / PV;
-        let pb = this.gF.allocate(Hb);
-        pb < 0 && (this.grow(this.gF.qO + Hb), pb = this.gF.allocate(Hb));
-        const Vb = pb * PV;
-        return this.growTo(Vb + Math.max(Mb, eb)), this.gpu ??= this.createGpu(this.bytes.byteLength), this.bytes.fill(0, Vb, Vb + eb), wb && this.bytes.set(new Uint8Array(wb.buffer, wb.byteOffset, Math.min(wb.byteLength, eb)), Vb), this.markDirty(Vb, Vb + eb), Vb
+      allocate(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tt;
+        const dt = kW.slotBytes(tt),
+          qt = dt / LW;
+        let Kt = this.Dn.allocate(qt);
+        Kt < 0 && (this.grow(this.Dn.EJ + qt), Kt = this.Dn.allocate(qt));
+        const Wt = Kt * LW;
+        return this.growTo(Wt + Math.max(bt, dt)), this.gpu ??= this.createGpu(this.bytes.byteLength), this.bytes.fill(0, Wt, Wt + dt), jt && this.bytes.set(new Uint8Array(jt.buffer, jt.byteOffset, Math.min(jt.byteLength, dt)), Wt), this.markDirty(Wt, Wt + dt), Wt
       }
-      growTo(bb) {
-        const wb = Math.ceil(bb / PV);
-        wb > this.gF.qO && this.grow(wb)
+      growTo(tt) {
+        const jt = Math.ceil(tt / LW);
+        jt > this.Dn.EJ && this.grow(jt)
       }
-      free(bb, wb) {
-        this.freed.push(bb, wb)
+      free(tt, jt) {
+        this.freed.push(tt, jt)
       }
-      write(bb, wb, Mb, eb) {
-        let Hb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (eb <= 0) return;
-        eb <= 1024 && 0 === (3 & (bb | Mb | eb)) ? this.copyWords(bb >> 2, wb.buffer, Mb >> 2, eb >> 2) : this.bytes.set(new Uint8Array(wb.buffer, Mb, eb), bb);
-        let pb = bb + eb;
-        if (Hb) {
-          const wb = bb + 4 * Math.ceil(eb / 4);
-          this.bytes.fill(0, pb, wb), pb = wb
+      write(tt, jt, bt, dt) {
+        let qt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (dt <= 0) return;
+        dt <= 1024 && 0 === (3 & (tt | bt | dt)) ? this.copyWords(tt >> 2, jt.buffer, bt >> 2, dt >> 2) : this.bytes.set(new Uint8Array(jt.buffer, bt, dt), tt);
+        let Kt = tt + dt;
+        if (qt) {
+          const jt = tt + 4 * Math.ceil(dt / 4);
+          this.bytes.fill(0, Kt, jt), Kt = jt
         }
-        this.markDirty(bb, pb)
+        this.markDirty(tt, Kt)
       }
-      copyWords(bb, wb, Mb, eb) {
-        let Hb = this.sourceWords.get(wb);
-        Hb || (Hb = new Uint32Array(wb, 0, wb.byteLength >> 2), this.sourceWords.set(wb, Hb));
-        const pb = this.words;
-        for (let Vb = 0; Vb < eb; Vb++) pb[bb + Vb] = Hb[Mb + Vb]
+      copyWords(tt, jt, bt, dt) {
+        let qt = this.sourceWords.get(jt);
+        qt || (qt = new Uint32Array(jt, 0, jt.byteLength >> 2), this.sourceWords.set(jt, qt));
+        const Kt = this.words;
+        for (let Wt = 0; Wt < dt; Wt++) Kt[tt + Wt] = qt[bt + Wt]
       }
-      move(bb, wb, Mb) {
-        this.bytes.copyWithin(wb, bb, bb + Mb), this.markDirty(wb, wb + Mb)
+      move(tt, jt, bt) {
+        this.bytes.copyWithin(jt, tt, tt + bt), this.markDirty(jt, jt + bt)
       }
       flush() {
-        for (const wb of this.retired) this.onReplaced(wb), wb.destroy();
+        for (const jt of this.retired) this.onReplaced(jt), jt.destroy();
         this.retired.length = 0;
-        const bb = this.dirtyStarts.length;
-        if (bb > 0) {
+        const tt = this.dirtyStarts.length;
+        if (tt > 0) {
           const {
-            dirtyStarts: wb,
-            dirtyEnds: Mb,
-            order: eb
+            dirtyStarts: jt,
+            dirtyEnds: bt,
+            order: dt
           } = this;
-          eb.length = bb;
-          for (let gb = 0; gb < bb; gb++) eb[gb] = gb;
-          bb > 1 && eb.sort(((bb, Mb) => wb[bb] - wb[Mb]));
-          const Hb = this.mergeGap;
-          let pb = wb[eb[0]],
-            Vb = Mb[eb[0]];
-          for (let gb = 1; gb < bb; gb++) {
-            const bb = eb[gb];
-            wb[bb] - Vb <= Hb ? Vb = Math.max(Vb, Mb[bb]) : (this.send(pb, Vb), pb = wb[bb], Vb = Mb[bb])
+          dt.length = tt;
+          for (let Dt = 0; Dt < tt; Dt++) dt[Dt] = Dt;
+          tt > 1 && dt.sort(((tt, bt) => jt[tt] - jt[bt]));
+          const qt = this.mergeGap;
+          let Kt = jt[dt[0]],
+            Wt = bt[dt[0]];
+          for (let Dt = 1; Dt < tt; Dt++) {
+            const tt = dt[Dt];
+            jt[tt] - Wt <= qt ? Wt = Math.max(Wt, bt[tt]) : (this.send(Kt, Wt), Kt = jt[tt], Wt = bt[tt])
           }
-          this.send(pb, Vb), wb.length = 0, Mb.length = 0
+          this.send(Kt, Wt), jt.length = 0, bt.length = 0
         }
         this.holding = !1
       }
-      tO() {
+      rJ() {
         this.holding = !0, this.retired.push(...this.replaced), this.replaced.length = 0;
-        const bb = this.freed;
-        for (let wb = 0; wb < bb.length; wb += 2) this.gF.free(bb[wb] / PV, bb[wb + 1] / PV);
-        bb.length = 0
+        const tt = this.freed;
+        for (let jt = 0; jt < tt.length; jt += 2) this.Dn.free(tt[jt] / LW, tt[jt + 1] / LW);
+        tt.length = 0
       }
-      send(bb, wb) {
-        this.device.queue.writeBuffer(this.gpu, bb, this.bytes.buffer, bb, wb - bb);
-        for (const Mb of this.replaced) {
-          const eb = Math.min(wb, Mb.size);
-          eb > bb && this.device.queue.writeBuffer(Mb, bb, this.bytes.buffer, bb, eb - bb)
+      send(tt, jt) {
+        this.device.queue.writeBuffer(this.gpu, tt, this.bytes.buffer, tt, jt - tt);
+        for (const bt of this.replaced) {
+          const dt = Math.min(jt, bt.size);
+          dt > tt && this.device.queue.writeBuffer(bt, tt, this.bytes.buffer, tt, dt - tt)
         }
       }
-      markDirty(bb, wb) {
-        bb &= -4, wb = wb + 3 & -4, this.holding ? (this.dirtyStarts.push(bb), this.dirtyEnds.push(wb)) : this.send(bb, wb)
+      markDirty(tt, jt) {
+        tt &= -4, jt = jt + 3 & -4, this.holding ? (this.dirtyStarts.push(tt), this.dirtyEnds.push(jt)) : this.send(tt, jt)
       }
-      grow(bb) {
-        const wb = this.gF.qO,
-          Mb = Math.max(2 * wb, bb),
-          eb = new Uint8Array(Mb * PV);
-        eb.set(this.bytes);
-        const Hb = this.gpu;
-        this.gpu = this.createGpu(eb.byteLength), this.bytes = eb, this.words = new Uint32Array(eb.buffer), this.gF.grow(Mb), Hb && (this.replaced.push(Hb), this.onReplaced(Hb)), this.dirtyStarts.length = 0, this.dirtyEnds.length = 0, this.markDirty(0, wb * PV)
+      grow(tt) {
+        const jt = this.Dn.EJ,
+          bt = Math.max(2 * jt, tt),
+          dt = new Uint8Array(bt * LW);
+        dt.set(this.bytes);
+        const qt = this.gpu;
+        this.gpu = this.createGpu(dt.byteLength), this.bytes = dt, this.words = new Uint32Array(dt.buffer), this.Dn.grow(bt), qt && (this.replaced.push(qt), this.onReplaced(qt)), this.dirtyStarts.length = 0, this.dirtyEnds.length = 0, this.markDirty(0, jt * LW)
       }
-      createGpu(bb) {
+      createGpu(tt) {
         return this.device.createBuffer({
           label: "sink-dynamic-arena",
-          size: bb,
+          size: tt,
           usage: GPUBufferUsage.VERTEX | GPUBufferUsage.COPY_DST
         })
       }
     }
 
-    function yV(bb) {
-      return Array.isArray(bb) ? new Float32Array(bb) : bb
+    function fW(tt) {
+      return Array.isArray(tt) ? new Float32Array(tt) : tt
     }
 
-    function oV(bb, wb, Mb, eb, Hb) {
-      const pb = db(Hb),
-        Vb = Math.min(Hb, eb.byteLength);
-      if (pb === Vb && eb.byteOffset % 4 === 0) return void bb.queue.writeBuffer(wb, Mb, eb.buffer, eb.byteOffset, pb);
-      const gb = new Uint8Array(pb);
-      gb.set(new Uint8Array(eb.buffer, eb.byteOffset, Vb)), bb.queue.writeBuffer(wb, Mb, gb)
+    function wW(tt, jt, bt, dt, qt) {
+      const Kt = yt(qt),
+        Wt = Math.min(qt, dt.byteLength);
+      if (Kt === Wt && dt.byteOffset % 4 === 0) return void tt.queue.writeBuffer(jt, bt, dt.buffer, dt.byteOffset, Kt);
+      const Dt = new Uint8Array(Kt);
+      Dt.set(new Uint8Array(dt.buffer, dt.byteOffset, Wt)), tt.queue.writeBuffer(jt, bt, Dt)
     }
 
-    function TV(bb, wb, Mb) {
-      const eb = "linear",
-        Hb = "nearest";
-      let pb = Hb,
-        Vb = Hb,
-        gb = "nearest",
-        lb = !wb;
-      switch (bb) {
+    function AW(tt, jt, bt) {
+      const dt = "linear",
+        qt = "nearest";
+      let Kt = qt,
+        Wt = qt,
+        Dt = "nearest",
+        Qt = !jt;
+      switch (tt) {
         case 11:
-          pb = eb, Vb = eb;
+          Kt = dt, Wt = dt;
           break;
         case 3:
-          pb = eb, Vb = eb, gb = wb ? "linear" : "nearest";
+          Kt = dt, Wt = dt, Dt = jt ? "linear" : "nearest";
           break;
         case 8:
-          gb = wb ? "linear" : "nearest";
+          Dt = jt ? "linear" : "nearest";
           break;
         case 4:
           break;
         case 5:
-          Vb = eb;
+          Wt = dt;
           break;
         case 6:
-          Vb = eb, gb = wb ? "linear" : "nearest";
+          Wt = dt, Dt = jt ? "linear" : "nearest";
           break;
         case 7:
-          Vb = eb, lb = !0;
+          Wt = dt, Qt = !0;
           break;
         case 9:
-          pb = eb;
+          Kt = dt;
           break;
         case 10:
-          pb = eb, gb = wb ? "linear" : "nearest";
+          Kt = dt, Dt = jt ? "linear" : "nearest";
           break;
         case 2:
-          pb = eb, Vb = eb, Mb > 1 ? (gb = "linear", lb = !1) : lb = !0;
+          Kt = dt, Wt = dt, bt > 1 ? (Dt = "linear", Qt = !1) : Qt = !0;
           break;
         case 12:
-          pb = eb, lb = !0;
+          Kt = dt, Qt = !0;
           break;
         default:
-          lb = !0
+          Qt = !0
       }
-      return Mb > 1 && !lb ? {
-        magFilter: eb,
-        minFilter: eb,
+      return bt > 1 && !Qt ? {
+        magFilter: dt,
+        minFilter: dt,
         mipmapFilter: "linear",
-        maxAnisotropy: Mb
+        maxAnisotropy: bt
       } : {
-        magFilter: pb,
-        minFilter: Vb,
-        mipmapFilter: gb,
-        ...lb ? {
+        magFilter: Kt,
+        minFilter: Wt,
+        mipmapFilter: Dt,
+        ...Qt ? {
           lodMinClamp: 0,
           lodMaxClamp: 0
         } : {}
       }
     }
 
-    function kV(bb) {
-      return 0 === bb ? "clamp-to-edge" : 2 === bb ? "mirror-repeat" : "repeat"
+    function tD(tt) {
+      return 0 === tt ? "clamp-to-edge" : 2 === tt ? "mirror-repeat" : "repeat"
     }
-    class bg {
-      constructor(bb, wb) {
+    class jD {
+      constructor(tt, jt) {
         let {
-          vertexArena: Mb = !0
+          vertexArena: bt = !0
         } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.engine = bb, this.device = wb, this.buffers = new WeakMap, this.Cbb = new WeakMap, this.batchUploads = new WeakMap, this.textures = new Map, this.samplers = new Map, this.atlasBindings = new WeakMap, this.atlasSources = new WeakMap, this.atlasRebuilds = new WeakSet, this.rebindWaiters = [], this.epoch = 0, this.liveUploads = new Set, this.gpuBuffersVersion = 0, this.onDestroy = null, this.pending = 0, this.firstBindDecodes = 0, this.arena = void 0, this.arena = Mb ? this.createArena() : null
+        this.engine = tt, this.device = jt, this.buffers = new WeakMap, this.Stt = new WeakMap, this.batchUploads = new WeakMap, this.textures = new Map, this.samplers = new Map, this.atlasBindings = new WeakMap, this.atlasSources = new WeakMap, this.atlasRebuilds = new WeakSet, this.rebindWaiters = [], this.epoch = 0, this.liveUploads = new Set, this.gpuBuffersVersion = 0, this.onDestroy = null, this.pending = 0, this.firstBindDecodes = 0, this.arena = void 0, this.arena = bt ? this.createArena() : null
       }
       createArena() {
-        return new nV(this.device, (bb => {
-          var wb;
-          null === (wb = this.onDestroy) || void 0 === wb || wb.call(this, bb), this.gpuBuffersVersion++
+        return new kW(this.device, (tt => {
+          var jt;
+          null === (jt = this.onDestroy) || void 0 === jt || jt.call(this, tt), this.gpuBuffersVersion++
         }))
       }
-      rebind(bb, wb) {
-        this.engine = bb, this.device = wb, this.epoch++, this.buffers = new WeakMap, this.textures.clear(), this.samplers.clear(), this.atlasBindings = new WeakMap, this.atlasRebuilds = new WeakSet, this.arena &&= this.createArena(), this.pending = 0, this.gpuBuffersVersion++;
-        for (const Mb of this.liveUploads) Mb.rebind();
-        for (const Mb of this.rebindWaiters.splice(0)) Mb()
+      rebind(tt, jt) {
+        this.engine = tt, this.device = jt, this.epoch++, this.buffers = new WeakMap, this.textures.clear(), this.samplers.clear(), this.atlasBindings = new WeakMap, this.atlasRebuilds = new WeakSet, this.arena &&= this.createArena(), this.pending = 0, this.gpuBuffersVersion++;
+        for (const bt of this.liveUploads) bt.rebind();
+        for (const bt of this.rebindWaiters.splice(0)) bt()
       }
       flushUploads() {
-        var bb;
-        null === (bb = this.arena) || void 0 === bb || bb.flush()
+        var tt;
+        null === (tt = this.arena) || void 0 === tt || tt.flush()
       }
       endUploadFrame() {
-        var bb;
-        null === (bb = this.arena) || void 0 === bb || bb.tO()
+        var tt;
+        null === (tt = this.arena) || void 0 === tt || tt.rJ()
       }
-      vertexBufferCreated(bb, wb, Mb) {
-        let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Mb ? "sink-dynamic-vertices" : "sink-vertices";
-        this.bufferDeleted(bb);
-        const Hb = yV(wb);
-        bb.qO = Hb.byteLength, this.buffers.set(bb, {
+      vertexBufferCreated(tt, jt, bt) {
+        let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : bt ? "sink-dynamic-vertices" : "sink-vertices";
+        this.bufferDeleted(tt);
+        const qt = fW(jt);
+        tt.EJ = qt.byteLength, this.buffers.set(tt, {
           gpu: null,
           slot: -1,
           slotBytes: 0,
           size: 0,
-          arena: Mb && null !== this.arena,
-          pending: Hb,
+          arena: bt && null !== this.arena,
+          pending: qt,
           ownsPending: !1,
           usage: GPUBufferUsage.VERTEX | GPUBufferUsage.COPY_DST | GPUBufferUsage.COPY_SRC,
-          label: eb
+          label: dt
         })
       }
-      vertexBufferUpdated(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          eb = arguments.length > 3 ? arguments[3] : void 0;
-        const Hb = this.buffers.get(bb);
-        if (!Hb) return;
-        const pb = yV(wb),
-          Vb = void 0 === eb ? pb.byteLength : Math.min(eb, pb.byteLength);
-        this.update(Hb, pb, Mb, Vb)
+      vertexBufferUpdated(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          dt = arguments.length > 3 ? arguments[3] : void 0;
+        const qt = this.buffers.get(tt);
+        if (!qt) return;
+        const Kt = fW(jt),
+          Wt = void 0 === dt ? Kt.byteLength : Math.min(dt, Kt.byteLength);
+        this.update(qt, Kt, bt, Wt)
       }
-      vertexBufferFloatsUpdated(bb, wb, Mb, eb) {
-        const Hb = this.buffers.get(bb);
-        if (!Hb) return;
-        const pb = Mb * Float32Array.BYTES_PER_ELEMENT,
-          Vb = (eb - Mb) * Float32Array.BYTES_PER_ELEMENT;
-        Hb.slot >= 0 && Vb > 0 && pb + Vb <= Hb.size ? this.writeSlot(Hb, pb, wb, wb.byteOffset + pb, Vb, !1) : Hb.gpu && Vb > 0 && pb + Vb <= Hb.gpu.size ? this.device.queue.writeBuffer(Hb.gpu, pb, wb.buffer, wb.byteOffset + pb, Vb) : this.update(Hb, wb.subarray(Mb, eb), pb, Vb)
+      vertexBufferFloatsUpdated(tt, jt, bt, dt) {
+        const qt = this.buffers.get(tt);
+        if (!qt) return;
+        const Kt = bt * Float32Array.BYTES_PER_ELEMENT,
+          Wt = (dt - bt) * Float32Array.BYTES_PER_ELEMENT;
+        qt.slot >= 0 && Wt > 0 && Kt + Wt <= qt.size ? this.writeSlot(qt, Kt, jt, jt.byteOffset + Kt, Wt, !1) : qt.gpu && Wt > 0 && Kt + Wt <= qt.gpu.size ? this.device.queue.writeBuffer(qt.gpu, Kt, jt.buffer, jt.byteOffset + Kt, Wt) : this.update(qt, jt.subarray(bt, dt), Kt, Wt)
       }
-      indexBufferCreated(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "sink-indices";
-        this.bufferDeleted(bb);
-        const eb = function(bb) {
-          if (bb instanceof Uint16Array || bb instanceof Uint32Array) return bb;
-          for (let wb = 0; wb < bb.length; wb++)
-            if (bb[wb] >= 65535) return new Uint32Array(bb);
-          return new Uint16Array(bb)
-        }(wb);
-        bb.is32Bits = 4 === eb.BYTES_PER_ELEMENT, bb.qO = eb.byteLength, this.buffers.set(bb, {
+      indexBufferCreated(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "sink-indices";
+        this.bufferDeleted(tt);
+        const dt = function(tt) {
+          if (tt instanceof Uint16Array || tt instanceof Uint32Array) return tt;
+          for (let jt = 0; jt < tt.length; jt++)
+            if (tt[jt] >= 65535) return new Uint32Array(tt);
+          return new Uint16Array(tt)
+        }(jt);
+        tt.is32Bits = 4 === dt.BYTES_PER_ELEMENT, tt.EJ = dt.byteLength, this.buffers.set(tt, {
           gpu: null,
           slot: -1,
           slotBytes: 0,
           size: 0,
           arena: !1,
-          pending: eb,
-          ownsPending: eb !== wb,
+          pending: dt,
+          ownsPending: dt !== jt,
           usage: GPUBufferUsage.INDEX | GPUBufferUsage.COPY_DST | GPUBufferUsage.COPY_SRC,
-          label: Mb
+          label: bt
         })
       }
-      bufferDeleted(bb) {
-        const wb = this.buffers.get(bb);
-        null !== wb && void 0 !== wb && wb.gpu ? (this.destroyBuffer(wb.gpu), this.gpuBuffersVersion++) : wb && wb.slot >= 0 && (this.arena.free(wb.slot, wb.slotBytes), this.gpuBuffersVersion++), this.buffers.delete(bb)
+      bufferDeleted(tt) {
+        const jt = this.buffers.get(tt);
+        null !== jt && void 0 !== jt && jt.gpu ? (this.destroyBuffer(jt.gpu), this.gpuBuffersVersion++) : jt && jt.slot >= 0 && (this.arena.free(jt.slot, jt.slotBytes), this.gpuBuffersVersion++), this.buffers.delete(tt)
       }
-      update(bb, wb, Mb, eb) {
-        if (bb.slot >= 0) this.updateSlot(bb, wb, Mb, eb);
-        else if (bb.gpu) {
-          if (Mb + db(eb) > bb.gpu.size) {
-            const wb = this.device.createBuffer({
-                label: bb.label,
-                size: db(Math.max(2 * bb.gpu.size, Mb + eb)),
-                usage: bb.usage | GPUBufferUsage.COPY_SRC
+      update(tt, jt, bt, dt) {
+        if (tt.slot >= 0) this.updateSlot(tt, jt, bt, dt);
+        else if (tt.gpu) {
+          if (bt + yt(dt) > tt.gpu.size) {
+            const jt = this.device.createBuffer({
+                label: tt.label,
+                size: yt(Math.max(2 * tt.gpu.size, bt + dt)),
+                usage: tt.usage | GPUBufferUsage.COPY_SRC
               }),
-              Hb = this.device.createCommandEncoder();
-            Hb.copyBufferToBuffer(bb.gpu, 0, wb, 0, bb.gpu.size), this.device.queue.submit([Hb.finish()]), this.destroyBuffer(bb.gpu), this.gpuBuffersVersion++, bb.gpu = wb
+              qt = this.device.createCommandEncoder();
+            qt.copyBufferToBuffer(tt.gpu, 0, jt, 0, tt.gpu.size), this.device.queue.submit([qt.finish()]), this.destroyBuffer(tt.gpu), this.gpuBuffersVersion++, tt.gpu = jt
           }
-          oV(this.device, bb.gpu, Mb, wb, eb)
+          wW(this.device, tt.gpu, bt, jt, dt)
         } else {
-          const pb = new Uint8Array(wb.buffer, wb.byteOffset, eb),
-            Vb = bb.pending;
-          if (Vb && bb.ownsPending && Mb + eb <= Vb.byteLength) new Uint8Array(Vb.buffer, Vb.byteOffset, Vb.byteLength).set(pb, Mb);
-          else if (Vb && 0 === Mb && eb === Vb.byteLength && wb.byteLength === eb) bb.pending = wb, bb.ownsPending = !1;
+          const Kt = new Uint8Array(jt.buffer, jt.byteOffset, dt),
+            Wt = tt.pending;
+          if (Wt && tt.ownsPending && bt + dt <= Wt.byteLength) new Uint8Array(Wt.buffer, Wt.byteOffset, Wt.byteLength).set(Kt, bt);
+          else if (Wt && 0 === bt && dt === Wt.byteLength && jt.byteLength === dt) tt.pending = jt, tt.ownsPending = !1;
           else {
-            var Hb;
-            const wb = new Uint8Array(Math.max(null !== (Hb = null === Vb || void 0 === Vb ? void 0 : Vb.byteLength) && void 0 !== Hb ? Hb : 0, Mb + eb));
-            Vb && wb.set(new Uint8Array(Vb.buffer, Vb.byteOffset, Vb.byteLength)), wb.set(pb, Mb), bb.pending = wb, bb.ownsPending = !0
+            var qt;
+            const jt = new Uint8Array(Math.max(null !== (qt = null === Wt || void 0 === Wt ? void 0 : Wt.byteLength) && void 0 !== qt ? qt : 0, bt + dt));
+            Wt && jt.set(new Uint8Array(Wt.buffer, Wt.byteOffset, Wt.byteLength)), jt.set(Kt, bt), tt.pending = jt, tt.ownsPending = !0
           }
         }
       }
-      updateSlot(bb, wb, Mb, eb) {
-        const Hb = this.arena;
-        Mb + db(eb) > bb.size && (bb.size = db(Math.max(2 * bb.size, Mb + eb)), Hb.growTo(bb.slot + bb.size), this.gpuBuffersVersion++), 0 === eb ? this.writeSlot(bb, Mb, Mg, 0, 4, !1) : this.writeSlot(bb, Mb, wb, wb.byteOffset, eb, !0)
+      updateSlot(tt, jt, bt, dt) {
+        const qt = this.arena;
+        bt + yt(dt) > tt.size && (tt.size = yt(Math.max(2 * tt.size, bt + dt)), qt.growTo(tt.slot + tt.size), this.gpuBuffersVersion++), 0 === dt ? this.writeSlot(tt, bt, dD, 0, 4, !1) : this.writeSlot(tt, bt, jt, jt.byteOffset, dt, !0)
       }
-      writeSlot(bb, wb, Mb, eb, Hb, pb) {
-        const Vb = wb + (pb ? db(Hb) : Hb);
-        Vb > bb.slotBytes && this.moveSlot(bb, Vb), this.arena.write(bb.slot + wb, Mb, eb, Hb, pb)
+      writeSlot(tt, jt, bt, dt, qt, Kt) {
+        const Wt = jt + (Kt ? yt(qt) : qt);
+        Wt > tt.slotBytes && this.moveSlot(tt, Wt), this.arena.write(tt.slot + jt, bt, dt, qt, Kt)
       }
-      moveSlot(bb, wb) {
-        const Mb = this.arena,
-          eb = nV.slotBytes(Math.max(wb, Math.min(2 * bb.slotBytes, bb.size))),
-          Hb = Mb.allocate(eb, null, bb.size);
-        Mb.move(bb.slot, Hb, bb.slotBytes), Mb.free(bb.slot, bb.slotBytes), bb.slot = Hb, bb.slotBytes = eb, this.gpuBuffersVersion++
+      moveSlot(tt, jt) {
+        const bt = this.arena,
+          dt = kW.slotBytes(Math.max(jt, Math.min(2 * tt.slotBytes, tt.size))),
+          qt = bt.allocate(dt, null, tt.size);
+        bt.move(tt.slot, qt, tt.slotBytes), bt.free(tt.slot, tt.slotBytes), tt.slot = qt, tt.slotBytes = dt, this.gpuBuffersVersion++
       }
-      cover(bb, wb) {
-        const Mb = this.buffers.get(bb);
-        if (!Mb || Mb.slot < 0) return !1;
-        const eb = Math.min(wb, Mb.size);
-        return !(eb <= Mb.slotBytes) && (this.moveSlot(Mb, eb), !0)
+      cover(tt, jt) {
+        const bt = this.buffers.get(tt);
+        if (!bt || bt.slot < 0) return !1;
+        const dt = Math.min(jt, bt.size);
+        return !(dt <= bt.slotBytes) && (this.moveSlot(bt, dt), !0)
       }
-      destroyBuffer(bb) {
-        var wb;
-        null === (wb = this.onDestroy) || void 0 === wb || wb.call(this, bb), bb.destroy()
+      destroyBuffer(tt) {
+        var jt;
+        null === (jt = this.onDestroy) || void 0 === jt || jt.call(this, tt), tt.destroy()
       }
-      gpuBuffer(bb) {
-        const wb = this.buffers.get(bb);
-        if (!wb) return null;
-        if (wb.slot >= 0) return this.arena.buffer;
-        if (wb.arena && wb.pending) {
-          const bb = wb.pending,
-            Mb = this.arena;
-          return wb.size = db(bb.byteLength), wb.slotBytes = nV.slotBytes(function(bb) {
-            const wb = new Uint8Array(bb.buffer, bb.byteOffset, bb.byteLength);
-            let Mb = wb.length;
-            if (bb.byteOffset % 4 === 0) {
-              for (; Mb % 4 !== 0 && 0 === wb[Mb - 1];) Mb--;
-              if (Mb % 4 === 0) {
-                const wb = new Uint32Array(bb.buffer, bb.byteOffset, Mb / 4);
-                let eb = wb.length;
-                for (; eb > 0 && 0 === wb[eb - 1];) eb--;
-                Mb = 4 * eb
+      gpuBuffer(tt) {
+        const jt = this.buffers.get(tt);
+        if (!jt) return null;
+        if (jt.slot >= 0) return this.arena.buffer;
+        if (jt.arena && jt.pending) {
+          const tt = jt.pending,
+            bt = this.arena;
+          return jt.size = yt(tt.byteLength), jt.slotBytes = kW.slotBytes(function(tt) {
+            const jt = new Uint8Array(tt.buffer, tt.byteOffset, tt.byteLength);
+            let bt = jt.length;
+            if (tt.byteOffset % 4 === 0) {
+              for (; bt % 4 !== 0 && 0 === jt[bt - 1];) bt--;
+              if (bt % 4 === 0) {
+                const jt = new Uint32Array(tt.buffer, tt.byteOffset, bt / 4);
+                let dt = jt.length;
+                for (; dt > 0 && 0 === jt[dt - 1];) dt--;
+                bt = 4 * dt
               }
             }
-            for (; Mb > 0 && 0 === wb[Mb - 1];) Mb--;
-            return Mb
-          }(bb)), wb.slot = Mb.allocate(wb.slotBytes, bb, wb.size), wb.pending = null, Mb.buffer
+            for (; bt > 0 && 0 === jt[bt - 1];) bt--;
+            return bt
+          }(tt)), jt.slot = bt.allocate(jt.slotBytes, tt, jt.size), jt.pending = null, bt.buffer
         }
-        if (!wb.gpu && wb.pending) {
-          const bb = wb.pending;
-          wb.gpu = this.device.createBuffer({
-            label: wb.label,
-            size: db(bb.byteLength),
-            usage: wb.usage
-          }), oV(this.device, wb.gpu, 0, bb, bb.byteLength), wb.pending = null
+        if (!jt.gpu && jt.pending) {
+          const tt = jt.pending;
+          jt.gpu = this.device.createBuffer({
+            label: jt.label,
+            size: yt(tt.byteLength),
+            usage: jt.usage
+          }), wW(this.device, jt.gpu, 0, tt, tt.byteLength), jt.pending = null
         }
-        return wb.gpu
+        return jt.gpu
       }
-      gpuOffset(bb) {
-        var wb, Mb;
-        const eb = null !== (wb = null === (Mb = this.buffers.get(bb)) || void 0 === Mb ? void 0 : Mb.slot) && void 0 !== wb ? wb : -1;
-        return eb < 0 ? 0 : eb
+      gpuOffset(tt) {
+        var jt, bt;
+        const dt = null !== (jt = null === (bt = this.buffers.get(tt)) || void 0 === bt ? void 0 : bt.slot) && void 0 !== jt ? jt : -1;
+        return dt < 0 ? 0 : dt
       }
-      gpuEnd(bb) {
-        var wb, Mb;
-        const eb = this.buffers.get(bb);
-        return eb ? eb.slot >= 0 ? eb.slot + eb.size : null !== (wb = null === (Mb = eb.gpu) || void 0 === Mb ? void 0 : Mb.size) && void 0 !== wb ? wb : 0 : 0
+      gpuEnd(tt) {
+        var jt, bt;
+        const dt = this.buffers.get(tt);
+        return dt ? dt.slot >= 0 ? dt.slot + dt.size : null !== (jt = null === (bt = dt.gpu) || void 0 === bt ? void 0 : bt.size) && void 0 !== jt ? jt : 0 : 0
       }
-      vertexInput(bb, wb, Mb) {
-        var eb, Hb, pb, Vb;
-        return null !== (eb = null !== (Hb = Mb && this.modelInput(Mb, wb)) && void 0 !== Hb ? Hb : null === (pb = null !== (Vb = this.Cbb.get(bb)) && void 0 !== Vb ? Vb : this.batchUploads.get(bb)) || void 0 === pb ? void 0 : pb.inputs[wb]) && void 0 !== eb ? eb : null
+      vertexInput(tt, jt, bt) {
+        var dt, qt, Kt, Wt;
+        return null !== (dt = null !== (qt = bt && this.modelInput(bt, jt)) && void 0 !== qt ? qt : null === (Kt = null !== (Wt = this.Stt.get(tt)) && void 0 !== Wt ? Wt : this.batchUploads.get(tt)) || void 0 === Kt ? void 0 : Kt.inputs[jt]) && void 0 !== dt ? dt : null
       }
-      modelInput(bb, wb) {
-        const Mb = this.geometrySlot(bb);
-        let eb = Mb.inputs.get(wb);
-        if (void 0 === eb) {
-          const Hb = bb.vertexAttributes.find((bb => bb.kind === wb));
-          eb = Hb ? new Cw(this.modelKey(Mb, Hb.data, !1), Hb.offset, Hb.stride, Hb.components, !1, Hb.glType, Hb.isNormalized) : null, Mb.inputs.set(wb, eb)
+      modelInput(tt, jt) {
+        const bt = this.geometrySlot(tt);
+        let dt = bt.inputs.get(jt);
+        if (void 0 === dt) {
+          const qt = tt.vertexAttributes.find((tt => tt.kind === jt));
+          dt = qt ? new Tj(this.modelKey(bt, qt.data, !1), qt.offset, qt.stride, qt.components, !1, qt.glType, qt.isNormalized) : null, bt.inputs.set(jt, dt)
         }
-        return eb
+        return dt
       }
-      modelIndex(bb) {
-        return bb.indexData && this.modelKey(this.geometrySlot(bb), bb.indexData, !0)
+      modelIndex(tt) {
+        return tt.indexData && this.modelKey(this.geometrySlot(tt), tt.indexData, !0)
       }
-      geometrySlot(bb) {
-        var wb;
-        let Mb = bb.gpu[Rb.g.lite];
-        if ((null === (wb = Mb) || void 0 === wb ? void 0 : wb.epoch) !== this.epoch) {
-          const wb = new Map,
-            eb = () => {
-              for (const bb of wb.values()) this.bufferDeleted(bb)
+      geometrySlot(tt) {
+        var jt;
+        let bt = tt.gpu[St.f.lite];
+        if ((null === (jt = bt) || void 0 === jt ? void 0 : jt.epoch) !== this.epoch) {
+          const jt = new Map,
+            dt = () => {
+              for (const tt of jt.values()) this.bufferDeleted(tt)
             },
-            Hb = bb => {
-              const Mb = wb.get(bb);
-              Mb && this.vertexBufferUpdated(Mb, bb)
+            qt = tt => {
+              const bt = jt.get(tt);
+              bt && this.vertexBufferUpdated(bt, tt)
             };
-          Mb = {
-            keys: wb,
+          bt = {
+            keys: jt,
             inputs: new Map,
-            release: eb,
-            updated: Hb,
+            release: dt,
+            updated: qt,
             epoch: this.epoch
-          }, bb.gpu[Rb.g.lite] = Mb
+          }, tt.gpu[St.f.lite] = bt
         }
-        return Mb
+        return bt
       }
-      modelKey(bb, wb, Mb) {
-        let eb = bb.keys.get(wb);
-        if (!eb) {
-          if (Mb) {
-            const bb = {
-              qO: 0,
+      modelKey(tt, jt, bt) {
+        let dt = tt.keys.get(jt);
+        if (!dt) {
+          if (bt) {
+            const tt = {
+              EJ: 0,
               is32Bits: !1
             };
-            this.indexBufferCreated(bb, wb, "model-indices"), eb = bb
-          } else eb = {
-            qO: 0
-          }, this.vertexBufferCreated(eb, wb, !1, "model-vertices");
-          bb.keys.set(wb, eb)
+            this.indexBufferCreated(tt, jt, "model-indices"), dt = tt
+          } else dt = {
+            EJ: 0
+          }, this.vertexBufferCreated(dt, jt, !1, "model-vertices");
+          tt.keys.set(jt, dt)
         }
-        return eb
+        return dt
       }
-      indexFormat(bb) {
-        return bb.is32Bits ? "uint32" : "uint16"
+      indexFormat(tt) {
+        return tt.is32Bits ? "uint32" : "uint16"
       }
       get texturesLoading() {
         return this.pending
       }
-      releaseSlot(bb, wb) {
-        --bb.refs > 0 || (this.releaseTexture(bb), iV(bb.images), null !== wb && this.textures.delete(wb))
+      releaseSlot(tt, jt) {
+        --tt.refs > 0 || (this.releaseTexture(tt), EW(tt.images), null !== jt && this.textures.delete(jt))
       }
-      load(bb, wb) {
+      load(tt, jt) {
         const {
-          epoch: Mb
-        } = this, eb = wb.decoded = async function(bb) {
-          if ("cube" === bb.kind) return async function(bb) {
-            if (6 !== bb.length) throw new Error(`${bb.length} files where six faces were expected`);
-            const wb = await uV(bb.map((bb => kb(bb)))),
-              Mb = wb[0].width;
-            return uV(wb.map((async bb => {
-              if (bb.width === Mb && bb.height === Mb) return bb;
+          epoch: bt
+        } = this, dt = jt.decoded = async function(tt) {
+          if ("cube" === tt.kind) return async function(tt) {
+            if (6 !== tt.length) throw new Error(`${tt.length} files where six faces were expected`);
+            const jt = await FW(tt.map((tt => tj(tt)))),
+              bt = jt[0].width;
+            return FW(jt.map((async tt => {
+              if (tt.width === bt && tt.height === bt) return tt;
               try {
-                return await createImageBitmap(bb, {
-                  ...ob,
-                  resizeWidth: Mb,
-                  resizeHeight: Mb
+                return await createImageBitmap(tt, {
+                  ...wt,
+                  resizeWidth: bt,
+                  resizeHeight: bt
                 })
               } finally {
-                bb.close()
+                tt.close()
               }
             })))
-          }(bb.files);
-          if ("data" === bb.kind && bb.data) return [await createImageBitmap(new Blob([bb.data]), ob)];
-          return [await kb(wg(bb))]
-        }(bb.source).then((bb => {
-          0 === wb.refs || Mb !== this.epoch ? iV(bb) : wb.images = bb
+          }(tt.files);
+          if ("data" === tt.kind && tt.data) return [await createImageBitmap(new Blob([tt.data]), wt)];
+          return [await tj(bD(tt))]
+        }(tt.source).then((tt => {
+          0 === jt.refs || bt !== this.epoch ? EW(tt) : jt.images = tt
         }));
-        this.track(wb, wg(bb.source), eb, (() => {
-          wb.wanted && !wb.failed && wb.refs > 0 && this.upload(bb, wb)
+        this.track(jt, bD(tt.source), dt, (() => {
+          jt.wanted && !jt.failed && jt.refs > 0 && this.upload(tt, jt)
         }))
       }
-      canvasUpdated(bb, wb, Mb) {
+      canvasUpdated(tt, jt, bt) {
         const {
-          state: eb
-        } = this.textureSlot(bb);
-        eb.dynamicSource = {
-          invertY: wb,
-          premultiplied: Mb
-        }, eb.dynamic && this.pushDynamic(bb.source, eb)
+          state: dt
+        } = this.textureSlot(tt);
+        dt.dynamicSource = {
+          invertY: jt,
+          premultiplied: bt
+        }, dt.dynamic && this.pushDynamic(tt.source, dt)
       }
-      async atlasArrays(bb) {
+      async atlasArrays(tt) {
         const {
-          device: wb,
-          epoch: Mb
+          device: jt,
+          epoch: bt
         } = this;
-        let eb;
+        let dt;
         try {
-          eb = await ww(wb, bb)
-        } catch (pb) {
-          if (Mb === this.epoch) {
-            if (!Lw(wb)) throw pb;
-            await new Promise((bb => {
-              this.rebindWaiters.push(bb)
+          dt = await bj(jt, tt)
+        } catch (Kt) {
+          if (bt === this.epoch) {
+            if (!Cj(jt)) throw Kt;
+            await new Promise((tt => {
+              this.rebindWaiters.push(tt)
             }))
           }
-          return this.atlasArrays(bb)
+          return this.atlasArrays(tt)
         }
-        if (eb.forEach(((wb, Mb) => {
-            this.atlasSources.has(wb) || this.atlasSources.set(wb, {
-              sources: bb,
-              index: Mb,
-              stride: eb[0].layers
+        if (dt.forEach(((jt, bt) => {
+            this.atlasSources.has(jt) || this.atlasSources.set(jt, {
+              sources: tt,
+              index: bt,
+              stride: dt[0].layers
             })
-          })), Mb !== this.epoch) return eb;
-        const Hb = (0, NV.c)(this.engine, {
+          })), bt !== this.epoch) return dt;
+        const qt = (0, hW.c)(this.engine, {
           magFilter: "nearest",
           minFilter: "nearest",
           mipmapFilter: "linear",
           addressModeU: "repeat",
           addressModeV: "repeat"
         });
-        for (const Vb of eb) this.atlasBindings.has(Vb) || this.atlasBindings.set(Vb, {
-          view: Vb.texture.createView({
+        for (const Wt of dt) this.atlasBindings.has(Wt) || this.atlasBindings.set(Wt, {
+          view: Wt.texture.createView({
             dimension: "2d-array"
           }),
-          sampler: Hb
+          sampler: qt
         });
-        return eb
+        return dt
       }
-      boundTexture(bb) {
-        const wb = this.atlasBindings.get(bb);
-        if (wb) return wb;
-        const Mb = this.atlasSources.get(bb);
-        if (Mb) return this.rebuildAtlas(bb, Mb), null;
-        const eb = bb;
-        if (eb.released) return null;
-        const Hb = this.textureSlot(eb, !0),
+      boundTexture(tt) {
+        const jt = this.atlasBindings.get(tt);
+        if (jt) return jt;
+        const bt = this.atlasSources.get(tt);
+        if (bt) return this.rebuildAtlas(tt, bt), null;
+        const dt = tt;
+        if (dt.released) return null;
+        const qt = this.textureSlot(dt, !0),
           {
-            state: pb
-          } = Hb;
-        if (!pb.view && (pb.wanted = !0, pb.loading || pb.failed || this.upload(eb, pb), !pb.view)) return null;
-        const Vb = this.chosenSampler(eb, Hb),
-          gb = Hb.bound;
-        return gb && gb.view === pb.view && gb.sampler === Vb ? gb : (Hb.bound = {
-          view: pb.view,
-          sampler: Vb
-        }, Hb.bound)
+            state: Kt
+          } = qt;
+        if (!Kt.view && (Kt.wanted = !0, Kt.loading || Kt.failed || this.upload(dt, Kt), !Kt.view)) return null;
+        const Wt = this.chosenSampler(dt, qt),
+          Dt = qt.bound;
+        return Dt && Dt.view === Kt.view && Dt.sampler === Wt ? Dt : (qt.bound = {
+          view: Kt.view,
+          sampler: Wt
+        }, qt.bound)
       }
-      rebuildAtlas(bb, wb) {
+      rebuildAtlas(tt, jt) {
         let {
-          sources: Mb,
-          index: eb,
-          stride: Hb
-        } = wb;
-        if (this.atlasRebuilds.has(bb)) return;
-        this.atlasRebuilds.add(bb);
+          sources: bt,
+          index: dt,
+          stride: qt
+        } = jt;
+        if (this.atlasRebuilds.has(tt)) return;
+        this.atlasRebuilds.add(tt);
         const {
-          epoch: pb
+          epoch: Kt
         } = this;
-        this.atlasArrays(Mb).then((wb => {
-          wb[0].layers === Hb && wb[eb] ? pb === this.epoch && this.atlasBindings.set(bb, this.atlasBindings.get(wb[eb])) : console.error(`Lite: the new device splits the atlas ${Tb(Mb.urls[0])} into other arrays than its materials read`)
-        }), (bb => {
-          console.error(`Lite: could not build the atlas ${Tb(Mb.urls[0])} again on a new device`, bb)
+        this.atlasArrays(bt).then((jt => {
+          jt[0].layers === qt && jt[dt] ? Kt === this.epoch && this.atlasBindings.set(tt, this.atlasBindings.get(jt[dt])) : console.error(`Lite: the new device splits the atlas ${At(bt.urls[0])} into other arrays than its materials read`)
+        }), (tt => {
+          console.error(`Lite: could not build the atlas ${At(bt.urls[0])} again on a new device`, tt)
         }))
       }
-      textureLoaded(bb) {
-        var wb, Mb;
-        return null !== (wb = null === (Mb = this.heldSlot(bb)) || void 0 === Mb ? void 0 : Mb.state.decoded) && void 0 !== wb ? wb : null
+      textureLoaded(tt) {
+        var jt, bt;
+        return null !== (jt = null === (bt = this.heldSlot(tt)) || void 0 === bt ? void 0 : bt.state.decoded) && void 0 !== jt ? jt : null
       }
-      textureFailed(bb) {
-        var wb;
-        return !0 === (null === (wb = this.heldSlot(bb)) || void 0 === wb ? void 0 : wb.state.failed)
+      textureFailed(tt) {
+        var jt;
+        return !0 === (null === (jt = this.heldSlot(tt)) || void 0 === jt ? void 0 : jt.state.failed)
       }
-      heldSlot(bb) {
-        const wb = bb.gpu[Rb.g.lite];
-        return (null === wb || void 0 === wb ? void 0 : wb.epoch) === this.epoch ? wb : void 0
+      heldSlot(tt) {
+        const jt = tt.gpu[St.f.lite];
+        return (null === jt || void 0 === jt ? void 0 : jt.epoch) === this.epoch ? jt : void 0
       }
-      chosenSampler(bb, wb) {
+      chosenSampler(tt, jt) {
         const {
-          samplingMode: Mb,
-          wrapU: eb,
-          wrapV: Hb
-        } = bb.sampler, pb = wb.state.hasMips, Vb = function(bb, wb) {
+          samplingMode: bt,
+          wrapU: dt,
+          wrapV: qt
+        } = tt.sampler, Kt = jt.state.hasMips, Wt = function(tt, jt) {
           const {
-            bilinear: Mb,
-            trilinear: eb
-          } = Rb.j;
-          return !wb && bb !== Mb || 11 !== bb && bb !== eb && bb !== Mb ? 1 : 4
-        }(Mb, pb), gb = wb.sampler;
-        if (gb && gb.samplingMode === Mb && gb.hasMips === pb && gb.anisotropy === Vb && gb.wrapU === eb && gb.wrapV === Hb) return gb.sampler;
-        const lb = this.samplerFor(Mb, pb, Vb, eb, Hb);
-        return wb.sampler = {
-          samplingMode: Mb,
-          hasMips: pb,
-          anisotropy: Vb,
-          wrapU: eb,
-          wrapV: Hb,
-          sampler: lb
-        }, lb
+            bilinear: bt,
+            trilinear: dt
+          } = St.g;
+          return !jt && tt !== bt || 11 !== tt && tt !== dt && tt !== bt ? 1 : 4
+        }(bt, Kt), Dt = jt.sampler;
+        if (Dt && Dt.samplingMode === bt && Dt.hasMips === Kt && Dt.anisotropy === Wt && Dt.wrapU === dt && Dt.wrapV === qt) return Dt.sampler;
+        const Qt = this.samplerFor(bt, Kt, Wt, dt, qt);
+        return jt.sampler = {
+          samplingMode: bt,
+          hasMips: Kt,
+          anisotropy: Wt,
+          wrapU: dt,
+          wrapV: qt,
+          sampler: Qt
+        }, Qt
       }
-      releaseTexture(bb) {
-        var wb, Mb;
-        bb.view && (null === (Mb = this.onDestroy) || void 0 === Mb || Mb.call(this, bb.view));
-        null === (wb = bb.destroy) || void 0 === wb || wb.call(bb)
+      releaseTexture(tt) {
+        var jt, bt;
+        tt.view && (null === (bt = this.onDestroy) || void 0 === bt || bt.call(this, tt.view));
+        null === (jt = tt.destroy) || void 0 === jt || jt.call(tt)
       }
-      textureSlot(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Mb = bb.gpu[Rb.g.lite];
-        if ((null === Mb || void 0 === Mb ? void 0 : Mb.epoch) === this.epoch) return Mb;
-        const eb = function(bb) {
+      textureSlot(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const bt = tt.gpu[St.f.lite];
+        if ((null === bt || void 0 === bt ? void 0 : bt.epoch) === this.epoch) return bt;
+        const dt = function(tt) {
           let {
-            source: wb,
-            sampler: Mb
-          } = bb;
-          return "canvas" === wb.kind ? null : `${wb.kind}|${wg(wb)}|${Mb.noMipmap}|${Mb.samplingMode}|${Mb.invertY}`
-        }(bb);
-        let Hb = null === eb ? void 0 : this.textures.get(eb);
-        var pb;
-        Hb || (Hb = {
+            source: jt,
+            sampler: bt
+          } = tt;
+          return "canvas" === jt.kind ? null : `${jt.kind}|${bD(jt)}|${bt.noMipmap}|${bt.samplingMode}|${bt.invertY}`
+        }(tt);
+        let qt = null === dt ? void 0 : this.textures.get(dt);
+        var Kt;
+        qt || (qt = {
           refs: 0,
           view: null,
           destroy: null,
@@ -5081,212 +5081,212 @@ export const modules = {
           hasMips: !1,
           images: null,
           dynamic: null,
-          dynamicSource: null !== (pb = null === Mb || void 0 === Mb ? void 0 : Mb.state.dynamicSource) && void 0 !== pb ? pb : null
-        }, null !== eb && (this.textures.set(eb, Hb), this.load(bb, Hb), wb && !Mb && this.firstBindDecodes++));
-        Hb.refs++;
-        const Vb = Hb,
+          dynamicSource: null !== (Kt = null === bt || void 0 === bt ? void 0 : bt.state.dynamicSource) && void 0 !== Kt ? Kt : null
+        }, null !== dt && (this.textures.set(dt, qt), this.load(tt, qt), jt && !bt && this.firstBindDecodes++));
+        qt.refs++;
+        const Wt = qt,
           {
-            epoch: gb
+            epoch: Dt
           } = this,
-          lb = {
-            state: Hb,
+          Qt = {
+            state: qt,
             bound: null,
             sampler: null,
             release: () => {
-              gb === this.epoch && this.releaseSlot(Vb, eb)
+              Dt === this.epoch && this.releaseSlot(Wt, dt)
             },
-            epoch: gb
+            epoch: Dt
           };
-        return bb.gpu[Rb.g.lite] = lb, lb
+        return tt.gpu[St.f.lite] = Qt, Qt
       }
-      samplerFor(bb, wb, Mb, eb, Hb) {
-        const pb = `${bb}|${wb}|${Mb}|${eb}|${Hb}`;
-        let Vb = this.samplers.get(pb);
-        if (!Vb) {
-          const gb = {
-            ...TV(bb, wb, Mb),
-            addressModeU: kV(eb),
-            addressModeV: kV(Hb)
+      samplerFor(tt, jt, bt, dt, qt) {
+        const Kt = `${tt}|${jt}|${bt}|${dt}|${qt}`;
+        let Wt = this.samplers.get(Kt);
+        if (!Wt) {
+          const Dt = {
+            ...AW(tt, jt, bt),
+            addressModeU: tD(dt),
+            addressModeV: tD(qt)
           };
-          Vb = (0, NV.c)(this.engine, gb), this.samplers.set(pb, Vb)
+          Wt = (0, hW.c)(this.engine, Dt), this.samplers.set(Kt, Wt)
         }
-        return Vb
+        return Wt
       }
-      upload(bb, wb) {
+      upload(tt, jt) {
         const {
-          source: Mb,
-          sampler: eb
-        } = bb;
-        wb.hasMips = !eb.noMipmap, "canvas" === Mb.kind ? this.createDynamic(Mb, wb) : "cube" === Mb.kind ? this.uploadCube(wb, Mb.luminance) : this.uploadImage(wb, !0 === eb.invertY, Mb.url)
+          source: bt,
+          sampler: dt
+        } = tt;
+        jt.hasMips = !dt.noMipmap, "canvas" === bt.kind ? this.createDynamic(bt, jt) : "cube" === bt.kind ? this.uploadCube(jt, bt.luminance) : this.uploadImage(jt, !0 === dt.invertY, bt.url)
       }
-      uploadImage(bb, wb, Mb) {
-        const [eb] = bb.images;
-        bb.images = null;
+      uploadImage(tt, jt, bt) {
+        const [dt] = tt.images;
+        tt.images = null;
         const {
-          epoch: Hb
-        } = this, pb = (0, vV.b)(this.engine, eb, {
-          mipMaps: bb.hasMips,
-          invertY: wb,
+          epoch: qt
+        } = this, Kt = (0, ZW.e)(this.engine, dt, {
+          mipMaps: tt.hasMips,
+          invertY: jt,
           srgb: !1
-        }).then((wb => {
-          eb.close(), 0 !== bb.refs && Hb === this.epoch ? (bb.view = wb.view, bb.destroy = wb.texture.destroy.bind(wb.texture)) : wb.texture.destroy()
+        }).then((jt => {
+          dt.close(), 0 !== tt.refs && qt === this.epoch ? (tt.view = jt.view, tt.destroy = jt.texture.destroy.bind(jt.texture)) : jt.texture.destroy()
         }));
-        this.track(bb, Mb, pb)
+        this.track(tt, bt, Kt)
       }
-      track(bb, wb, Mb, eb) {
+      track(tt, jt, bt, dt) {
         const {
-          epoch: Hb
+          epoch: qt
         } = this;
-        bb.loading = !0, this.pending++, Mb.catch((Mb => {
-          Hb === this.epoch && (bb.failed = !0, console.warn(`Lite: could not load texture ${Tb(wb)}`, Mb))
+        tt.loading = !0, this.pending++, bt.catch((bt => {
+          qt === this.epoch && (tt.failed = !0, console.warn(`Lite: could not load texture ${At(jt)}`, bt))
         })).finally((() => {
-          Hb === this.epoch && (bb.loading = !1, this.pending--, null === eb || void 0 === eb || eb())
+          qt === this.epoch && (tt.loading = !1, this.pending--, null === dt || void 0 === dt || dt())
         }))
       }
-      uploadCube(bb, wb) {
-        const Mb = bb.images;
-        bb.images = null;
-        const eb = aV(this.engine, this.device, Mb, (0, Rb.w)(wb), bb.hasMips);
-        bb.view = eb.createView({
+      uploadCube(tt, jt) {
+        const bt = tt.images;
+        tt.images = null;
+        const dt = XW(this.engine, this.device, bt, (0, St.t)(jt), tt.hasMips);
+        tt.view = dt.createView({
           dimension: "cube"
-        }), bb.destroy = () => {
-          eb.destroy()
+        }), tt.destroy = () => {
+          dt.destroy()
         }
       }
-      createDynamic(bb, wb) {
+      createDynamic(tt, jt) {
         const {
-          canvas: Mb
-        } = bb, eb = (0, QV.b)(this.engine, Math.max(1, Mb.width), Math.max(1, Mb.height), {
-          mipMaps: wb.hasMips,
+          canvas: bt
+        } = tt, dt = (0, PW.c)(this.engine, Math.max(1, bt.width), Math.max(1, bt.height), {
+          mipMaps: jt.hasMips,
           srgb: !1
         });
-        wb.dynamic = eb, wb.view = eb.view, wb.destroy = () => {
-          eb.texture.destroy()
-        }, this.pushDynamic(bb, wb)
+        jt.dynamic = dt, jt.view = dt.view, jt.destroy = () => {
+          dt.texture.destroy()
+        }, this.pushDynamic(tt, jt)
       }
-      pushDynamic(bb, wb) {
-        const Mb = wb.dynamicSource,
-          eb = wb.dynamic,
+      pushDynamic(tt, jt) {
+        const bt = jt.dynamicSource,
+          dt = jt.dynamic,
           {
-            canvas: Hb
-          } = bb;
-        if (Mb && eb && 0 !== Hb.width && 0 !== Hb.height) return Hb.width !== eb.width || Hb.height !== eb.height ? (this.releaseTexture(wb), wb.dynamic = null, wb.view = null, void this.createDynamic(bb, wb)) : void(0, QV.e)(this.engine, eb, Hb, {
-          invertY: Mb.invertY,
-          premultiplyAlpha: Mb.premultiplied
+            canvas: qt
+          } = tt;
+        if (bt && dt && 0 !== qt.width && 0 !== qt.height) return qt.width !== dt.width || qt.height !== dt.height ? (this.releaseTexture(jt), jt.dynamic = null, jt.view = null, void this.createDynamic(tt, jt)) : void(0, PW.g)(this.engine, dt, qt, {
+          invertY: bt.invertY,
+          premultiplyAlpha: bt.premultiplied
         })
       }
     }
 
-    function wg(bb) {
-      return "cube" === bb.kind ? bb.rootUrl : "canvas" === bb.kind ? "canvas" : bb.url
+    function bD(tt) {
+      return "cube" === tt.kind ? tt.rootUrl : "canvas" === tt.kind ? "canvas" : tt.url
     }
-    const Mg = new Uint8Array(4);
-    var eg = Mb(40052);
+    const dD = new Uint8Array(4);
+    var qD = bt(40252);
 
-    function Hg(bb) {
-      const wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? "store" : "discard";
-      bb._colorAttachment.storeOp = bb._targetSignature._sampleCount > 1 ? wb : "store";
-      const Mb = bb._renderPassDescriptor.depthStencilAttachment;
-      Mb && (Mb.depthStoreOp = wb, Mb.stencilStoreOp && (Mb.stencilStoreOp = wb))
+    function KD(tt) {
+      const jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? "store" : "discard";
+      tt._colorAttachment.storeOp = tt._targetSignature._sampleCount > 1 ? jt : "store";
+      const bt = tt._renderPassDescriptor.depthStencilAttachment;
+      bt && (bt.depthStoreOp = jt, bt.stencilStoreOp && (bt.stencilStoreOp = jt))
     }
-    var pg = Mb(39001),
-      Vg = Mb(38514),
-      gg = Mb(38584),
-      lg = Mb(41065);
-    const Lg = new Float64Array([1, 1, 1]),
-      Ig = new Float64Array([0, 1, 0]),
-      Og = new Float64Array(4),
-      Ug = new Float32Array(16),
-      tg = new Float64Array(3),
-      Cg = new Float64Array(4);
+    var WD = bt(39243),
+      DD = bt(38773),
+      aD = bt(38844),
+      QD = bt(41168);
+    const CD = new Float64Array([1, 1, 1]),
+      JD = new Float64Array([0, 1, 0]),
+      VD = new Float64Array(4),
+      pD = new Float32Array(16),
+      ID = new Float64Array(3),
+      TD = new Float64Array(4);
 
-    function Eg(bb, wb, Mb) {
-      bb.fov = wb.fov, bb.near = wb.near, bb.far = wb.far, bb.renderWidth = Mb.renderWidth, bb.renderHeight = Mb.renderHeight, (0, gg.z)(wb.holderRotation, 0, Og, 0), (0, gg.e)(Lg, 0, Og, 0, wb.holderPosition, 0, Ug);
-      const eb = wb.k_;
-      tg[0] = eb[0], tg[1] = eb[1], tg[2] = eb[2] + 1;
-      const Hb = bb.viewMatrix;
-      (0, gg.p)(eb, tg, Ig, Hb), (0, gg.l)(Hb, 0, Hb), (0, gg.t)(Hb, Ug, 0, Hb), (0, gg.l)(Hb, 0, Hb);
-      const pb = bb.worldMatrix;
-      (0, gg.l)(Hb, 0, pb), bb.eye[0] = pb[12], bb.eye[1] = pb[13], bb.eye[2] = pb[14], Cg[0] = bb.fov, Cg[1] = bb.renderWidth / bb.renderHeight, Cg[2] = bb.near, Cg[3] = bb.far, (0, gg.w)(Cg, bb.projectionMatrix), (0, gg.t)(Hb, bb.projectionMatrix, 0, bb.viewProjectionMatrix), (0, lg.f)(bb.viewProjectionMatrix, bb.frustum)
+    function nD(tt, jt, bt) {
+      tt.fov = jt.fov, tt.near = jt.near, tt.far = jt.far, tt.renderWidth = bt.renderWidth, tt.renderHeight = bt.renderHeight, (0, aD.s)(jt.holderRotation, 0, VD, 0), (0, aD.d)(CD, 0, VD, 0, jt.holderPosition, 0, pD);
+      const dt = jt.J9;
+      ID[0] = dt[0], ID[1] = dt[1], ID[2] = dt[2] + 1;
+      const qt = tt.viewMatrix;
+      (0, aD.m)(dt, ID, JD, qt), (0, aD.i)(qt, 0, qt), (0, aD.n)(qt, pD, 0, qt), (0, aD.i)(qt, 0, qt);
+      const Kt = tt.worldMatrix;
+      (0, aD.i)(qt, 0, Kt), tt.eye[0] = Kt[12], tt.eye[1] = Kt[13], tt.eye[2] = Kt[14], TD[0] = tt.fov, TD[1] = tt.renderWidth / tt.renderHeight, TD[2] = tt.near, TD[3] = tt.far, (0, aD.r)(TD, tt.projectionMatrix), (0, aD.n)(qt, tt.projectionMatrix, 0, tt.viewProjectionMatrix), (0, QD.e)(tt.viewProjectionMatrix, tt.frustum)
     }
 
-    function Fg(bb, wb) {
-      let Mb = bb.frustumPlanes;
-      Mb || (Mb = bb.frustumPlanes = Array.from({
+    function oD(tt, jt) {
+      let bt = tt.frustumPlanes;
+      bt || (bt = tt.frustumPlanes = Array.from({
         length: 6
-      }, (() => new pg.d(0, 0, 0, 0))));
-      for (let eb = 0; eb < 6; eb++) {
-        const bb = Mb[eb].normal;
-        bb._x = wb[4 * eb], bb._y = wb[4 * eb + 1], bb._z = wb[4 * eb + 2], bb._isDirty = !0, Mb[eb].d = wb[4 * eb + 3]
+      }, (() => new WD.c(0, 0, 0, 0))));
+      for (let dt = 0; dt < 6; dt++) {
+        const tt = bt[dt].normal;
+        tt._x = jt[4 * dt], tt._y = jt[4 * dt + 1], tt._z = jt[4 * dt + 2], tt._isDirty = !0, bt[dt].d = jt[4 * dt + 3]
       }
     }
 
-    function Bg(bb, wb) {
-      const Mb = wb.clearColor;
-      bb.clearColour[0] = Mb.r, bb.clearColour[1] = Mb.g, bb.clearColour[2] = Mb.b, bb.clearColour[3] = Mb.a;
-      const eb = wb.ambientColor;
-      bb.ambientColour[0] = eb.r, bb.ambientColour[1] = eb.g, bb.ambientColour[2] = eb.b, bb.animationRatio = wb.animationRatio, bb.frameId = wb.frameId, bb.version++
+    function rD(tt, jt) {
+      const bt = jt.clearColor;
+      tt.clearColour[0] = bt.r, tt.clearColour[1] = bt.g, tt.clearColour[2] = bt.b, tt.clearColour[3] = bt.a;
+      const dt = jt.ambientColor;
+      tt.ambientColour[0] = dt.r, tt.ambientColour[1] = dt.g, tt.ambientColour[2] = dt.b, tt.animationRatio = jt.animationRatio, tt.frameId = jt.frameId, tt.version++
     }
 
-    function sg(bb) {
-      const wb = bb.model.view;
-      return wb.animTick = (0, Vg.f)(), wb.timeMs = performance.now(), Bg(wb, bb.JE), bb.model.update(wb.frameId), wb
+    function iD(tt) {
+      const jt = tt.model.view;
+      return jt.animTick = (0, DD.c)(), jt.timeMs = performance.now(), rD(jt, tt.xT), tt.model.update(jt.frameId), jt
     }
 
-    function mg(bb) {
-      const wb = bb.JE,
+    function RD(tt) {
+      const jt = tt.xT,
         {
-          view: Mb,
-          T_: eb
-        } = bb.model;
-      return Eg(Mb, eb, wb.DC()), wb.onBeforeRenderObservable.notifyObservers(wb), Fg(wb, Mb.frustum), wb.onBeforeCameraRenderObservable.notifyObservers(wb.activeCamera), sg(bb)
+          view: bt,
+          W9: dt
+        } = tt.model;
+      return nD(bt, dt, jt.HI()), jt.onBeforeRenderObservable.notifyObservers(jt), oD(jt, bt.frustum), jt.onBeforeCameraRenderObservable.notifyObservers(jt.activeCamera), iD(tt)
     }
-    var hg = Mb(38552),
-      zg = Mb(38663),
-      Xg = Mb(39052);
+    var zD = bt(38808),
+      lD = bt(38915),
+      BD = bt(39306);
 
-    function xg(bb) {
-      var wb, Mb;
-      const eb = (0, Kb.ab)(bb);
-      if (!eb || eb.diffuseTexture && (0, Xg.g)(bb)) return null;
-      const Hb = null === (wb = (0, Kb.w)(eb, xb.i.name)) || void 0 === wb ? void 0 : wb.state,
-        pb = null === (Mb = (0, Kb.w)(eb, bV.c.name)) || void 0 === Mb ? void 0 : Mb.state,
-        Vb = new Float32Array(16);
-      return function(bb, wb, Mb, eb) {
-        var Hb, pb;
-        const Vb = Je;
-        eb.set(bb.diffuseColor, Vb.diffuse), eb[Vb.diffuse + 3] = bb.alpha, eb.set(bb.ambientColor, Vb.ambientAndCutoff), eb[Vb.ambientAndCutoff + 3] = bb.alphaCutOff, eb.set(bb.emissiveColor, Vb.emissiveAndLevel), eb[Vb.emissiveAndLevel + 3] = null !== (Hb = null === (pb = bb.diffuseTexture) || void 0 === pb ? void 0 : pb.level) && void 0 !== Hb ? Hb : 1, null !== wb && void 0 !== wb && wb.animDataPerTex ? (eb[Vb.anim + 1] = Vg.b, eb[Vb.anim + 2] = wb.animDataPerTex.length / 3 - 1) : Mb && (eb[Vb.anim + 1] = Mb.numAnimStates, eb[Vb.anim + 2] = Mb.ticksPerAnimState)
-      }(eb, Hb, pb, Vb), {
-        model: eb,
-        atlas: Hb,
-        texture: Hb ? "atlas" : eb.diffuseTexture ? "single" : "none",
-        animated: Hb ? !!Hb.animDataPerTex : !!pb,
-        liquid: (0, Xg.h)(bb),
-        customRenderMat: (0, Xg.g)(bb),
-        uniformData: Vb
+    function YD(tt) {
+      var jt, bt;
+      const dt = (0, vt.ab)(tt);
+      if (!dt || dt.diffuseTexture && (0, BD.i)(tt)) return null;
+      const qt = null === (jt = (0, vt.A)(dt, Yt.g.name)) || void 0 === jt ? void 0 : jt.state,
+        Kt = null === (bt = (0, vt.A)(dt, jW.b.name)) || void 0 === bt ? void 0 : bt.state,
+        Wt = new Float32Array(16);
+      return function(tt, jt, bt, dt) {
+        var qt, Kt;
+        const Wt = xd;
+        dt.set(tt.diffuseColor, Wt.diffuse), dt[Wt.diffuse + 3] = tt.alpha, dt.set(tt.ambientColor, Wt.ambientAndCutoff), dt[Wt.ambientAndCutoff + 3] = tt.alphaCutOff, dt.set(tt.emissiveColor, Wt.emissiveAndLevel), dt[Wt.emissiveAndLevel + 3] = null !== (qt = null === (Kt = tt.diffuseTexture) || void 0 === Kt ? void 0 : Kt.level) && void 0 !== qt ? qt : 1, null !== jt && void 0 !== jt && jt.animDataPerTex ? (dt[Wt.anim + 1] = DD.b, dt[Wt.anim + 2] = jt.animDataPerTex.length / 3 - 1) : bt && (dt[Wt.anim + 1] = bt.numAnimStates, dt[Wt.anim + 2] = bt.ticksPerAnimState)
+      }(dt, qt, Kt, Wt), {
+        model: dt,
+        atlas: qt,
+        texture: qt ? "atlas" : dt.diffuseTexture ? "single" : "none",
+        animated: qt ? !!qt.animDataPerTex : !!Kt,
+        liquid: (0, BD.l)(tt),
+        customRenderMat: (0, BD.i)(tt),
+        uniformData: Wt
       }
     }
-    var jg = Mb(4120);
-    class Kg {
-      constructor(bb) {
-        this.units = bb, this.buffer = void 0, this.twin = null, this.bufferReady = !1, this.twinReady = !1
+    var ND = bt(3992);
+    class vD {
+      constructor(tt) {
+        this.units = tt, this.buffer = void 0, this.twin = null, this.bufferReady = !1, this.twinReady = !1
       }
       get ready() {
         return this.bufferReady && (!this.twin || this.twinReady)
       }
       destroy() {
-        var bb;
-        this.buffer.destroy(), null === (bb = this.twin) || void 0 === bb || bb.destroy()
+        var tt;
+        this.buffer.destroy(), null === (tt = this.twin) || void 0 === tt || tt.destroy()
       }
     }
-    class rg {
-      constructor(bb, wb) {
-        this.arena = bb, this.gF = void 0, this.buffer = void 0, this.twin = null, this.usable = 0, this.backings = [], this.growable = !0, this.dropped = !1, this.gF = new dV(wb);
-        const Mb = new Kg(wb);
-        Mb.buffer = this.createBuffer(Mb, !1), this.backings.push(Mb), this.refresh()
+    class OD {
+      constructor(tt, jt) {
+        this.arena = tt, this.Dn = void 0, this.buffer = void 0, this.twin = null, this.usable = 0, this.backings = [], this.growable = !0, this.dropped = !1, this.Dn = new yW(jt);
+        const bt = new vD(jt);
+        bt.buffer = this.createBuffer(bt, !1), this.backings.push(bt), this.refresh()
       }
-      get qO() {
-        return this.gF.qO
+      get EJ() {
+        return this.Dn.EJ
       }
       get canGrow() {
         return this.growable && !this.dropped
@@ -5298,51 +5298,51 @@ export const modules = {
         return null !== this.backings[this.backings.length - 1].twin
       }
       get allocatedBytes() {
-        let bb = 0;
-        for (const wb of this.backings) bb += wb.units * (this.arena.unitBytes + (wb.twin ? this.arena.twinUnitBytes : 0));
-        return bb
+        let tt = 0;
+        for (const jt of this.backings) tt += jt.units * (this.arena.unitBytes + (jt.twin ? this.arena.twinUnitBytes : 0));
+        return tt
       }
-      holds(bb) {
-        return bb.start + bb.length <= this.usable
+      holds(tt) {
+        return tt.start + tt.length <= this.usable
       }
-      lost(bb) {
-        return this.dropped || bb.start + bb.length > this.qO
+      lost(tt) {
+        return this.dropped || tt.start + tt.length > this.EJ
       }
-      write(bb, wb) {
+      write(tt, jt) {
         const {
-          device: Mb,
-          unitBytes: eb
+          device: bt,
+          unitBytes: dt
         } = this.arena;
-        for (const Hb of this.backings) {
-          const pb = (Hb.units - bb.start) * eb;
-          pb > 0 && Mb.queue.writeBuffer(Hb.buffer, bb.start * eb, wb, 0, Math.min(wb.byteLength, pb))
+        for (const qt of this.backings) {
+          const Kt = (qt.units - tt.start) * dt;
+          Kt > 0 && bt.queue.writeBuffer(qt.buffer, tt.start * dt, jt, 0, Math.min(jt.byteLength, Kt))
         }
       }
-      writeLight(bb, wb) {
+      writeLight(tt, jt) {
         const {
-          device: Mb,
-          twinUnitBytes: eb,
-          verticesPerUnit: Hb
+          device: bt,
+          twinUnitBytes: dt,
+          verticesPerUnit: qt
         } = this.arena, {
-          light: pb,
-          count: Vb
-        } = this.arena.twinLight(wb, Math.min(wb.length, bb.length * Hb));
-        for (const gb of this.backings) {
-          gb.twin || (gb.twin = this.createBuffer(gb, !0));
-          const wb = (gb.units - bb.start) * Hb;
-          wb > 0 && Mb.queue.writeBuffer(gb.twin, bb.start * eb, pb, 0, Math.min(Vb, wb))
+          light: Kt,
+          count: Wt
+        } = this.arena.twinLight(jt, Math.min(jt.length, tt.length * qt));
+        for (const Dt of this.backings) {
+          Dt.twin || (Dt.twin = this.createBuffer(Dt, !0));
+          const jt = (Dt.units - tt.start) * qt;
+          jt > 0 && bt.queue.writeBuffer(Dt.twin, tt.start * dt, Kt, 0, Math.min(Wt, jt))
         }
       }
-      grow(bb) {
+      grow(tt) {
         this.arena.assertNotDrawing();
         const {
-          device: wb,
-          unitBytes: Mb,
-          label: eb
-        } = this.arena, Hb = this.backings[this.backings.length - 1], pb = new Kg(bb), Vb = wb.createCommandEncoder({
-          label: `${eb}-grow`
+          device: jt,
+          unitBytes: bt,
+          label: dt
+        } = this.arena, qt = this.backings[this.backings.length - 1], Kt = new vD(tt), Wt = jt.createCommandEncoder({
+          label: `${dt}-grow`
         });
-        pb.buffer = this.createBuffer(pb, !1), Vb.copyBufferToBuffer(Hb.buffer, 0, pb.buffer, 0, Hb.units * Mb), Hb.twin && (pb.twin = this.createBuffer(pb, !0), Vb.copyBufferToBuffer(Hb.twin, 0, pb.twin, 0, Hb.units * this.arena.twinUnitBytes)), wb.queue.submit([Vb.finish()]), this.backings.push(pb), this.gF.grow(bb)
+        Kt.buffer = this.createBuffer(Kt, !1), Wt.copyBufferToBuffer(qt.buffer, 0, Kt.buffer, 0, qt.units * bt), qt.twin && (Kt.twin = this.createBuffer(Kt, !0), Wt.copyBufferToBuffer(qt.twin, 0, Kt.twin, 0, qt.units * this.arena.twinUnitBytes)), jt.queue.submit([Wt.finish()]), this.backings.push(Kt), this.Dn.grow(tt)
       }
       retire() {
         this.dropped = !0, this.refresh()
@@ -5350,243 +5350,243 @@ export const modules = {
       drop() {
         if (!this.dropped) {
           this.dropped = !0;
-          for (const bb of this.backings) bb.destroy();
+          for (const tt of this.backings) tt.destroy();
           this.refresh(), this.arena.remove(this)
         }
       }
-      createBuffer(bb, wb) {
+      createBuffer(tt, jt) {
         const {
-          device: Mb,
-          unitBytes: eb,
-          twinUnitBytes: Hb,
-          usage: pb,
-          label: Vb
+          device: bt,
+          unitBytes: dt,
+          twinUnitBytes: qt,
+          usage: Kt,
+          label: Wt
         } = this.arena;
-        Mb.pushErrorScope("out-of-memory");
-        const gb = Mb.createBuffer({
-          label: wb ? `${Vb}-light` : Vb,
-          size: bb.units * (wb ? Hb : eb),
-          usage: (wb ? this.arena.twinUsage : pb) | GPUBufferUsage.COPY_DST | GPUBufferUsage.COPY_SRC
+        bt.pushErrorScope("out-of-memory");
+        const Dt = bt.createBuffer({
+          label: jt ? `${Wt}-light` : Wt,
+          size: tt.units * (jt ? qt : dt),
+          usage: (jt ? this.arena.twinUsage : Kt) | GPUBufferUsage.COPY_DST | GPUBufferUsage.COPY_SRC
         });
-        return this.arena.awaitingVerdict++, Mb.popErrorScope().then((Mb => {
-          this.arena.awaitingVerdict--, this.settle(bb, wb, !Mb, !0)
-        }), (Mb => {
-          this.arena.awaitingVerdict--, this.arena.warnOnce("noVerdict", `no out-of-memory verdict for a ${Vb} buffer, taken as failed: ${String(Mb)}`), this.settle(bb, wb, !1, !1)
-        })), gb
+        return this.arena.awaitingVerdict++, bt.popErrorScope().then((bt => {
+          this.arena.awaitingVerdict--, this.settle(tt, jt, !bt, !0)
+        }), (bt => {
+          this.arena.awaitingVerdict--, this.arena.warnOnce("noVerdict", `no out-of-memory verdict for a ${Wt} buffer, taken as failed: ${String(bt)}`), this.settle(tt, jt, !1, !1)
+        })), Dt
       }
-      settle(bb, wb, Mb, eb) {
-        const Hb = this.backings.indexOf(bb);
-        if (!(this.dropped || Hb < 0)) {
-          if (!Mb) {
-            if (eb && this.arena.ranOutOfMemory(bb.units, bb.units * (wb ? this.arena.twinUnitBytes : this.arena.unitBytes)), 0 === Hb) return void this.drop();
-            for (const bb of this.backings.splice(Hb)) bb.destroy();
-            return this.gF.truncate(this.backings[Hb - 1].units), this.growable = !1, void this.promote()
+      settle(tt, jt, bt, dt) {
+        const qt = this.backings.indexOf(tt);
+        if (!(this.dropped || qt < 0)) {
+          if (!bt) {
+            if (dt && this.arena.ranOutOfMemory(tt.units, tt.units * (jt ? this.arena.twinUnitBytes : this.arena.unitBytes)), 0 === qt) return void this.drop();
+            for (const tt of this.backings.splice(qt)) tt.destroy();
+            return this.Dn.truncate(this.backings[qt - 1].units), this.growable = !1, void this.promote()
           }
-          wb ? bb.twinReady = !0 : (bb.bufferReady = !0, this.arena.allocatedBuffer(bb.units)), this.promote()
+          jt ? tt.twinReady = !0 : (tt.bufferReady = !0, this.arena.allocatedBuffer(tt.units)), this.promote()
         }
       }
       promote() {
         const {
-          backings: bb
+          backings: tt
         } = this;
-        let wb = 0;
-        for (; wb + 1 < bb.length && bb[wb].ready && bb[wb + 1].ready;) wb++;
-        for (const Mb of bb.splice(0, wb)) Mb.destroy();
+        let jt = 0;
+        for (; jt + 1 < tt.length && tt[jt].ready && tt[jt + 1].ready;) jt++;
+        for (const bt of tt.splice(0, jt)) bt.destroy();
         this.refresh()
       }
       refresh() {
-        const bb = this.backings[0];
-        this.buffer = bb.buffer, this.twin = bb.twinReady ? bb.twin : null, this.usable = !this.dropped && bb.bufferReady ? bb.units : 0
+        const tt = this.backings[0];
+        this.buffer = tt.buffer, this.twin = tt.twinReady ? tt.twin : null, this.usable = !this.dropped && tt.bufferReady ? tt.units : 0
       }
     }
-    class Rg {
-      constructor(bb, wb, Mb, eb) {
+    class SD {
+      constructor(tt, jt, bt, dt) {
         let {
-          verticesPerUnit: Hb = 1,
-          twinUsage: pb = GPUBufferUsage.VERTEX
+          verticesPerUnit: qt = 1,
+          twinUsage: Kt = GPUBufferUsage.VERTEX
         } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-        if (this.device = bb, this.unitBytes = wb, this.usage = Mb, this.label = eb, this.pages = [], this.UO = !1, this.awaitingVerdict = 0, this.verticesPerUnit = void 0, this.twinUsage = void 0, this.twinValueBytes = void 0, this.twinUnitBytes = void 0, this.limit = -1, this.ceiling = -1, this.failed = 1 / 0, this.shortages = 0, this.forgetFailedAt = 0, this.shortageUntil = -1 / 0, this.warnOnce = (0, fw.d)("Lite terrain: "), this.padded = new Uint16Array(0), this.widened = new Float32Array(0), wb % 4 !== 0) throw new Error(`${eb}: ${wb}-byte units cannot keep every range four-byte aligned`);
-        this.verticesPerUnit = Hb, this.twinUsage = pb, this.twinValueBytes = Hb > 1 ? 2 : 4, this.twinUnitBytes = this.twinValueBytes * Hb
+        if (this.device = tt, this.unitBytes = jt, this.usage = bt, this.label = dt, this.pages = [], this.oJ = !1, this.awaitingVerdict = 0, this.verticesPerUnit = void 0, this.twinUsage = void 0, this.twinValueBytes = void 0, this.twinUnitBytes = void 0, this.limit = -1, this.ceiling = -1, this.failed = 1 / 0, this.shortages = 0, this.forgetFailedAt = 0, this.shortageUntil = -1 / 0, this.warnOnce = (0, sj.e)("Lite terrain: "), this.padded = new Uint16Array(0), this.widened = new Float32Array(0), jt % 4 !== 0) throw new Error(`${dt}: ${jt}-byte units cannot keep every range four-byte aligned`);
+        this.verticesPerUnit = qt, this.twinUsage = Kt, this.twinValueBytes = qt > 1 ? 2 : 4, this.twinUnitBytes = this.twinValueBytes * qt
       }
-      twinLight(bb, wb) {
-        if (4 === this.twinValueBytes) return this.widened.length < wb && (this.widened = new Float32Array(Math.max(wb, 2 * this.widened.length))), this.widened.set(bb.subarray(0, wb)), {
+      twinLight(tt, jt) {
+        if (4 === this.twinValueBytes) return this.widened.length < jt && (this.widened = new Float32Array(Math.max(jt, 2 * this.widened.length))), this.widened.set(tt.subarray(0, jt)), {
           light: this.widened,
-          count: wb
+          count: jt
         };
-        const Mb = wb % this.verticesPerUnit;
-        if (0 === Mb) return {
-          light: bb,
-          count: wb
+        const bt = jt % this.verticesPerUnit;
+        if (0 === bt) return {
+          light: tt,
+          count: jt
         };
-        const eb = wb - Mb + this.verticesPerUnit;
-        return this.padded.length < eb && (this.padded = new Uint16Array(Math.max(eb, 2 * this.padded.length))), this.padded.set(bb.subarray(0, wb)), this.padded.fill(0, wb, eb), {
+        const dt = jt - bt + this.verticesPerUnit;
+        return this.padded.length < dt && (this.padded = new Uint16Array(Math.max(dt, 2 * this.padded.length))), this.padded.set(tt.subarray(0, jt)), this.padded.fill(0, jt, dt), {
           light: this.padded,
-          count: eb
+          count: dt
         }
       }
-      allocate(bb) {
-        if (this.assertNotDrawing(), this.limit < 0 && (this.limit = this.ceiling = this.pageLimit()), bb > this.limit) return null;
+      allocate(tt) {
+        if (this.assertNotDrawing(), this.limit < 0 && (this.limit = this.ceiling = this.pageLimit()), tt > this.limit) return null;
         this.failed !== 1 / 0 && performance.now() >= this.forgetFailedAt && (this.failed = 1 / 0, this.ceiling = this.limit);
-        for (const Hb of this.pages) {
-          const wb = Hb.gF.allocate(bb);
-          if (wb >= 0) return {
-            page: Hb,
-            start: wb,
-            length: bb
+        for (const qt of this.pages) {
+          const jt = qt.Dn.allocate(tt);
+          if (jt >= 0) return {
+            page: qt,
+            start: jt,
+            length: tt
           }
         }
-        const wb = this.pages[this.pages.length - 1];
-        if (null !== wb && void 0 !== wb && wb.canGrow) {
-          const Mb = Math.min(this.ceiling, Math.max(2 * wb.qO, wb.qO + bb));
-          if (Mb - wb.qO >= bb) return wb.grow(Mb), {
-            page: wb,
-            start: wb.gF.allocate(bb),
-            length: bb
+        const jt = this.pages[this.pages.length - 1];
+        if (null !== jt && void 0 !== jt && jt.canGrow) {
+          const bt = Math.min(this.ceiling, Math.max(2 * jt.EJ, jt.EJ + tt));
+          if (bt - jt.EJ >= tt) return jt.grow(bt), {
+            page: jt,
+            start: jt.Dn.allocate(tt),
+            length: tt
           }
         }
-        wb && wb !== this.pages[0] && 0 === wb.gF.used && wb.drop();
-        const Mb = Math.floor(1048576 / this.unitBytes),
-          eb = new rg(this, Math.max(bb, Math.min(this.ceiling, Mb)));
-        return this.pages.push(eb), {
-          page: eb,
-          start: eb.gF.allocate(bb),
-          length: bb
+        jt && jt !== this.pages[0] && 0 === jt.Dn.used && jt.drop();
+        const bt = Math.floor(1048576 / this.unitBytes),
+          dt = new OD(this, Math.max(tt, Math.min(this.ceiling, bt)));
+        return this.pages.push(dt), {
+          page: dt,
+          start: dt.Dn.allocate(tt),
+          length: tt
         }
       }
-      free(bb) {
+      free(tt) {
         this.assertNotDrawing();
         const {
-          page: wb
-        } = bb;
-        wb.gF.free(bb.start, bb.length), 0 === wb.gF.used && wb !== this.pages[0] && wb !== this.pages[this.pages.length - 1] && wb.drop()
+          page: jt
+        } = tt;
+        jt.Dn.free(tt.start, tt.length), 0 === jt.Dn.used && jt !== this.pages[0] && jt !== this.pages[this.pages.length - 1] && jt.drop()
       }
       retire() {
-        for (const bb of this.pages) bb.retire()
+        for (const tt of this.pages) tt.retire()
       }
-      remove(bb) {
-        const wb = this.pages.indexOf(bb);
-        wb >= 0 && this.pages.splice(wb, 1)
+      remove(tt) {
+        const jt = this.pages.indexOf(tt);
+        jt >= 0 && this.pages.splice(jt, 1)
       }
-      ranOutOfMemory(bb, wb) {
-        this.warnOnce("outOfMemory", `out of GPU memory for a ${wb}-byte ${this.label} buffer; its chunks are meshed again`), this.failed = Math.min(this.failed, bb), this.ceiling = Math.max(1, Math.floor(Math.min(this.ceiling, bb) / 2));
-        const Mb = performance.now();
-        Mb >= this.shortageUntil && (this.forgetFailedAt = Mb + Math.min(6e5, 3e4 * 2 ** this.shortages++), this.shortageUntil = Mb + 1e3)
+      ranOutOfMemory(tt, jt) {
+        this.warnOnce("outOfMemory", `out of GPU memory for a ${jt}-byte ${this.label} buffer; its chunks are meshed again`), this.failed = Math.min(this.failed, tt), this.ceiling = Math.max(1, Math.floor(Math.min(this.ceiling, tt) / 2));
+        const bt = performance.now();
+        bt >= this.shortageUntil && (this.forgetFailedAt = bt + Math.min(6e5, 3e4 * 2 ** this.shortages++), this.shortageUntil = bt + 1e3)
       }
-      allocatedBuffer(bb) {
-        bb >= this.failed && (this.failed = 1 / 0);
-        const wb = Math.min(2 * bb, Math.floor((bb + this.failed) / 2));
-        this.ceiling = Math.min(this.limit, Math.max(this.ceiling, wb))
+      allocatedBuffer(tt) {
+        tt >= this.failed && (this.failed = 1 / 0);
+        const jt = Math.min(2 * tt, Math.floor((tt + this.failed) / 2));
+        this.ceiling = Math.min(this.limit, Math.max(this.ceiling, jt))
       }
       stats() {
-        let bb = 0,
-          wb = 0,
-          Mb = 0,
-          eb = 0;
-        for (const Hb of this.pages) bb += Hb.qO, wb += Hb.gF.used, Mb += Hb.hasTwin ? Hb.qO * this.twinUnitBytes : 0, eb += Hb.allocatedBytes;
+        let tt = 0,
+          jt = 0,
+          bt = 0,
+          dt = 0;
+        for (const qt of this.pages) tt += qt.EJ, jt += qt.Dn.used, bt += qt.hasTwin ? qt.EJ * this.twinUnitBytes : 0, dt += qt.allocatedBytes;
         return {
           pages: this.pages.length,
-          capacityBytes: bb * this.unitBytes,
-          usedBytes: wb * this.unitBytes,
-          twinBytes: Mb,
-          allocatedBytes: eb
+          capacityBytes: tt * this.unitBytes,
+          usedBytes: jt * this.unitBytes,
+          twinBytes: bt,
+          allocatedBytes: dt
         }
       }
       assertNotDrawing() {}
       pageLimit() {
         const {
-          maxBufferSize: bb,
-          maxStorageBufferBindingSize: wb
+          maxBufferSize: tt,
+          maxStorageBufferBindingSize: jt
         } = this.device.limits;
-        let Mb = Math.floor(Math.min(67108864, bb) / this.unitBytes);
-        return this.usage & GPUBufferUsage.STORAGE && (Mb = Math.min(Mb, Math.floor(wb / this.unitBytes))), this.twinUsage & GPUBufferUsage.STORAGE && (Mb = Math.min(Mb, Math.floor(wb / this.twinUnitBytes))), Mb
+        let bt = Math.floor(Math.min(67108864, tt) / this.unitBytes);
+        return this.usage & GPUBufferUsage.STORAGE && (bt = Math.min(bt, Math.floor(jt / this.unitBytes))), this.twinUsage & GPUBufferUsage.STORAGE && (bt = Math.min(bt, Math.floor(jt / this.twinUnitBytes))), bt
       }
     }
-    const Dg = 16383;
+    const MD = 16383;
 
-    function cg(bb, wb, Mb, eb, Hb) {
-      let pb = 0;
-      for (let Vb = Mb; Vb < eb; Vb += Dg) bb.drawIndexed(6 * Math.min(Dg, eb - Vb), 1, 0, wb + 4 * Vb, Hb), pb++;
-      return pb
+    function HD(tt, jt, bt, dt, qt) {
+      let Kt = 0;
+      for (let Wt = bt; Wt < dt; Wt += MD) tt.drawIndexed(6 * Math.min(MD, dt - Wt), 1, 0, jt + 4 * Wt, qt), Kt++;
+      return Kt
     }
-    class Yg {
-      constructor(bb, wb) {
-        this.recordsGroup = wb, this.vertexArena = void 0, this.quadArena = void 0, this.quadPattern = void 0, this.fullSky = new Uint16Array(0), this.boundVertices = null, this.boundLight = null, this.boundRecords = null, this.boundRecordsLight = null, this.boundPattern = !1;
-        const Mb = nw.f.strideWithoutAtlas;
-        this.vertexArena = new Rg(bb, Mb, GPUBufferUsage.VERTEX, `terrain-vertices-${Mb}`), this.quadArena = new Rg(bb, zg.d, GPUBufferUsage.STORAGE, "terrain-quads", {
+    class cD {
+      constructor(tt, jt) {
+        this.recordsGroup = jt, this.vertexArena = void 0, this.quadArena = void 0, this.quadPattern = void 0, this.fullSky = new Uint16Array(0), this.boundVertices = null, this.boundLight = null, this.boundRecords = null, this.boundRecordsLight = null, this.boundPattern = !1;
+        const bt = Lj.d.strideWithoutAtlas;
+        this.vertexArena = new SD(tt, bt, GPUBufferUsage.VERTEX, `terrain-vertices-${bt}`), this.quadArena = new SD(tt, lD.c, GPUBufferUsage.STORAGE, "terrain-quads", {
           verticesPerUnit: 4,
           twinUsage: GPUBufferUsage.STORAGE
         });
-        const eb = (0, yw.e)(new Uint16Array(98298), Dg);
-        this.quadPattern = bb.createBuffer({
+        const dt = (0, kj.f)(new Uint16Array(98298), MD);
+        this.quadPattern = tt.createBuffer({
           label: "terrain-quad-pattern",
-          size: eb.byteLength,
+          size: dt.byteLength,
           usage: GPUBufferUsage.INDEX | GPUBufferUsage.COPY_DST
-        }), bb.queue.writeBuffer(this.quadPattern, 0, eb)
+        }), tt.queue.writeBuffer(this.quadPattern, 0, dt)
       }
       retire() {
         this.vertexArena.retire(), this.quadArena.retire()
       }
-      set(bb, wb) {
-        const Mb = wb.packedVertices,
-          eb = Mb ? this.quadArena.allocate(bb.faceCount) : this.vertexArena.allocate(bb.vertexCount);
-        if (!eb) return !1;
-        bb.vertices = eb;
-        const Hb = Mb ? new Uint8Array(Mb.buffer, Mb.byteOffset, Mb.byteLength) : new Uint8Array(wb.vertices);
-        return eb.page.write(eb, Hb), !0
+      set(tt, jt) {
+        const bt = jt.packedVertices,
+          dt = bt ? this.quadArena.allocate(tt.faceCount) : this.vertexArena.allocate(tt.vertexCount);
+        if (!dt) return !1;
+        tt.vertices = dt;
+        const qt = bt ? new Uint8Array(bt.buffer, bt.byteOffset, bt.byteLength) : new Uint8Array(jt.vertices);
+        return dt.page.write(dt, qt), !0
       }
-      setLight(bb, wb) {
+      setLight(tt, jt) {
         const {
-          vertices: Mb
-        } = bb;
-        Mb && 0 !== wb.length && Mb.page.live && (wb.length < bb.vertexCount ? Mb.page.arena.warnOnce("shortLight", `a part's ${wb.length} light values are fewer than its ${bb.vertexCount} vertices, so its light is left as it was`) : (Mb.page.writeLight(Mb, wb), bb.lit = !0))
+          vertices: bt
+        } = tt;
+        bt && 0 !== jt.length && bt.page.live && (jt.length < tt.vertexCount ? bt.page.arena.warnOnce("shortLight", `a part's ${jt.length} light values are fewer than its ${tt.vertexCount} vertices, so its light is left as it was`) : (bt.page.writeLight(bt, jt), tt.lit = !0))
       }
-      lightFullSky(bb, wb) {
-        this.fullSky.length < wb && (this.fullSky = new Uint16Array(Math.max(wb, 4096)).fill(jg.j));
-        for (const Mb of bb) {
-          const bb = Mb.vertices;
-          bb.page.live && (bb.page.writeLight(bb, this.fullSky), Mb.lit = !0)
+      lightFullSky(tt, jt) {
+        this.fullSky.length < jt && (this.fullSky = new Uint16Array(Math.max(jt, 4096)).fill(ND.e));
+        for (const bt of tt) {
+          const tt = bt.vertices;
+          tt.page.live && (tt.page.writeLight(tt, this.fullSky), bt.lit = !0)
         }
       }
-      backed(bb) {
+      backed(tt) {
         const {
-          vertices: wb
-        } = bb;
-        return !!wb && wb.page.holds(wb)
+          vertices: jt
+        } = tt;
+        return !!jt && jt.page.holds(jt)
       }
-      lost(bb) {
+      lost(tt) {
         const {
-          vertices: wb
-        } = bb;
-        return !!wb && wb.page.lost(wb)
+          vertices: jt
+        } = tt;
+        return !!jt && jt.page.lost(jt)
       }
-      release(bb) {
-        bb.vertices && bb.vertices.page.arena.free(bb.vertices), bb.vertices = null, bb.lit = !1
+      release(tt) {
+        tt.vertices && tt.vertices.page.arena.free(tt.vertices), tt.vertices = null, tt.lit = !1
       }
-      setDrawing(bb) {
+      setDrawing(tt) {
         this.forgetBound()
       }
-      draw(bb, wb, Mb) {
-        let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          Hb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : wb.faceCount;
-        const pb = wb.vertices,
-          Vb = pb.page,
-          gb = Mb ? Vb.twin : null;
-        if (!Vb.holds(pb) || Mb && !gb) return 0;
+      draw(tt, jt, bt) {
+        let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : jt.faceCount;
+        const Kt = jt.vertices,
+          Wt = Kt.page,
+          Dt = bt ? Wt.twin : null;
+        if (!Wt.holds(Kt) || bt && !Dt) return 0;
         const {
-          verticesPerUnit: lb
-        } = Vb.arena;
-        let Lb = pb.start * lb;
-        this.boundPattern || (bb.setIndexBuffer(this.quadPattern, "uint16"), this.boundPattern = !0);
-        const Ib = eb + Hb;
-        if (lb > 1) return Vb.buffer === this.boundRecords && gb === this.boundRecordsLight || (bb.setBindGroup(1, this.recordsGroup(Vb.buffer, gb)), this.boundRecords = Vb.buffer, this.boundRecordsLight = gb), cg(bb, Lb, eb, Ib, wb.slot);
-        Vb.buffer !== this.boundVertices && (bb.setVertexBuffer(0, Vb.buffer), this.boundVertices = Vb.buffer), gb && gb !== this.boundLight && (bb.setVertexBuffer(1, gb), this.boundLight = gb);
-        const Ob = wb.faceCount;
-        return Ib <= Ob ? cg(bb, Lb, eb, Ib, wb.slot) : cg(bb, Lb, eb, Ob, wb.slot) + cg(bb, Lb, Math.max(eb, Ob) - Ob, Ib - Ob, wb.slot)
+          verticesPerUnit: Qt
+        } = Wt.arena;
+        let Ct = Kt.start * Qt;
+        this.boundPattern || (tt.setIndexBuffer(this.quadPattern, "uint16"), this.boundPattern = !0);
+        const Jt = dt + qt;
+        if (Qt > 1) return Wt.buffer === this.boundRecords && Dt === this.boundRecordsLight || (tt.setBindGroup(1, this.recordsGroup(Wt.buffer, Dt)), this.boundRecords = Wt.buffer, this.boundRecordsLight = Dt), HD(tt, Ct, dt, Jt, jt.slot);
+        Wt.buffer !== this.boundVertices && (tt.setVertexBuffer(0, Wt.buffer), this.boundVertices = Wt.buffer), Dt && Dt !== this.boundLight && (tt.setVertexBuffer(1, Dt), this.boundLight = Dt);
+        const Vt = jt.faceCount;
+        return Jt <= Vt ? HD(tt, Ct, dt, Jt, jt.slot) : HD(tt, Ct, dt, Vt, jt.slot) + HD(tt, Ct, Math.max(dt, Vt) - Vt, Jt - Vt, jt.slot)
       }
       get buffersAwaitingVerdict() {
-        let bb = 0;
-        for (const wb of this.arenas()) bb += wb.awaitingVerdict;
-        return bb
+        let tt = 0;
+        for (const jt of this.arenas()) tt += jt.awaitingVerdict;
+        return tt
       }* arenas() {
         yield this.vertexArena, yield this.quadArena
       }
@@ -5594,117 +5594,117 @@ export const modules = {
         this.boundVertices = this.boundLight = this.boundRecords = this.boundRecordsLight = null, this.boundPattern = !1
       }
     }
-    class Zg {
-      constructor(bb, wb, Mb, eb) {
-        this.device = bb, this.splitBefore = wb, this.wanted = !1, this.pipeline = null, this.building = !0, this.unprojectBuffer = void 0, this.unproject = new Float32Array(2), this.near = 0, this.far = 0, this.copy = null, this.retired = null, this.unprojectBuffer = bb.createBuffer({
+    class sD {
+      constructor(tt, jt, bt, dt) {
+        this.device = tt, this.splitBefore = jt, this.wanted = !1, this.pipeline = null, this.building = !0, this.unprojectBuffer = void 0, this.unproject = new Float32Array(2), this.near = 0, this.far = 0, this.copy = null, this.retired = null, this.unprojectBuffer = tt.createBuffer({
           label: "scene-depth-unproject",
           size: 8,
           usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST
         });
-        const Hb = bb.createShaderModule({
+        const qt = tt.createShaderModule({
           label: "scene-depth-copy",
-          code: (pb = Mb._targetSignature._sampleCount > 1, `\n@group(0) @binding(0) var depth: ${pb?"texture_depth_multisampled_2d":"texture_depth_2d"};\n@group(0) @binding(1) var<uniform> unproject: vec2f;\n\n@vertex\nfn copyVertex(@builtin(vertex_index) i: u32) -> @builtin(position) vec4f {\n\tlet corner = array<vec2f, 3>(vec2f(-1.0, -1.0), vec2f(3.0, -1.0), vec2f(-1.0, 3.0))[i];\n\treturn vec4f(corner, 0.0, 1.0);\n}\n\n@fragment\nfn copyFragment(@builtin(position) pixel: vec4f) -> @location(0) f32 {\n\tlet d = textureLoad(depth, vec2i(pixel.xy), 0);\n\tif (d <= 0.0) {\n\t\treturn 0.0;\n\t}\n\treturn unproject.y / (2.0 * d + unproject.x);\n}\n`)
+          code: (Kt = bt._targetSignature._sampleCount > 1, `\n@group(0) @binding(0) var depth: ${Kt?"texture_depth_multisampled_2d":"texture_depth_2d"};\n@group(0) @binding(1) var<uniform> unproject: vec2f;\n\n@vertex\nfn copyVertex(@builtin(vertex_index) i: u32) -> @builtin(position) vec4f {\n\tlet corner = array<vec2f, 3>(vec2f(-1.0, -1.0), vec2f(3.0, -1.0), vec2f(-1.0, 3.0))[i];\n\treturn vec4f(corner, 0.0, 1.0);\n}\n\n@fragment\nfn copyFragment(@builtin(position) pixel: vec4f) -> @location(0) f32 {\n\tlet d = textureLoad(depth, vec2i(pixel.xy), 0);\n\tif (d <= 0.0) {\n\t\treturn 0.0;\n\t}\n\treturn unproject.y / (2.0 * d + unproject.x);\n}\n`)
         });
-        var pb;
-        bb.createRenderPipelineAsync({
+        var Kt;
+        tt.createRenderPipelineAsync({
           label: "scene-depth-copy",
           layout: "auto",
           vertex: {
-            module: Hb,
+            module: qt,
             entryPoint: "copyVertex"
           },
           fragment: {
-            module: Hb,
+            module: qt,
             entryPoint: "copyFragment",
             targets: [{
               format: "r32float"
             }]
           }
-        }).then((bb => {
-          this.pipeline = bb, this.building = !1
-        }), (bb => {
-          this.building = !1, console.error("Lite: the scene depth copy failed to build, so liquids find nothing behind them", bb)
-        })), Mb._executeWithTransmission = () => this.execute(Mb, eb)
+        }).then((tt => {
+          this.pipeline = tt, this.building = !1
+        }), (tt => {
+          this.building = !1, console.error("Lite: the scene depth copy failed to build, so liquids find nothing behind them", tt)
+        })), bt._executeWithTransmission = () => this.execute(bt, dt)
       }
       get compiling() {
         return this.building
       }
-      setWanted(bb) {
-        this.wanted = bb
+      setWanted(tt) {
+        this.wanted = tt
       }
-      setPlanes(bb, wb) {
-        bb === this.near && wb === this.far || (this.near = bb, this.far = wb, this.unproject[0] = bb / (wb - bb), this.unproject[1] = wb * bb / (wb - bb), this.device.queue.writeBuffer(this.unprojectBuffer, 0, this.unproject))
+      setPlanes(tt, jt) {
+        tt === this.near && jt === this.far || (this.near = tt, this.far = jt, this.unproject[0] = tt / (jt - tt), this.unproject[1] = jt * tt / (jt - tt), this.device.queue.writeBuffer(this.unprojectBuffer, 0, this.unproject))
       }
       get view() {
-        var bb, wb;
-        return null !== (bb = null === (wb = this.copy) || void 0 === wb ? void 0 : wb.view) && void 0 !== bb ? bb : null
+        var tt, jt;
+        return null !== (tt = null === (jt = this.copy) || void 0 === jt ? void 0 : jt.view) && void 0 !== tt ? tt : null
       }
-      execute(bb, wb) {
-        var Mb;
-        null === (Mb = this.retired) || void 0 === Mb || Mb.destroy(), this.retired = null;
-        const eb = Xw(wb),
-          Hb = bb._transparentBindings,
-          pb = this.wanted && this.pipeline ? this.splitIndex(Hb) : -1,
-          Vb = bb._colorAttachment,
-          gb = Vb.resolveTarget;
-        pb >= 0 && (Vb.resolveTarget = void 0, Hg(bb, !0));
-        let lb = eb.beginRenderPass(bb._renderPassDescriptor);
-        lb.setBindGroup(0, bb._sceneBG);
-        let Lb = this.drawList(lb, wb, bb._opaqueBindings, 0, bb._opaqueBindings.length);
-        if (Lb += this.drawList(lb, wb, bb._directBindings, 0, bb._directBindings.length), Lb += this.drawList(lb, wb, Hb, 0, pb >= 0 ? pb : Hb.length), lb.end(), pb < 0) return Lb;
-        Hg(bb);
-        const Ib = bb._renderPassDescriptor.depthStencilAttachment,
+      execute(tt, jt) {
+        var bt;
+        null === (bt = this.retired) || void 0 === bt || bt.destroy(), this.retired = null;
+        const dt = Bj(jt),
+          qt = tt._transparentBindings,
+          Kt = this.wanted && this.pipeline ? this.splitIndex(qt) : -1,
+          Wt = tt._colorAttachment,
+          Dt = Wt.resolveTarget;
+        Kt >= 0 && (Wt.resolveTarget = void 0, KD(tt, !0));
+        let Qt = dt.beginRenderPass(tt._renderPassDescriptor);
+        Qt.setBindGroup(0, tt._sceneBG);
+        let Ct = this.drawList(Qt, jt, tt._opaqueBindings, 0, tt._opaqueBindings.length);
+        if (Ct += this.drawList(Qt, jt, tt._directBindings, 0, tt._directBindings.length), Ct += this.drawList(Qt, jt, qt, 0, Kt >= 0 ? Kt : qt.length), Qt.end(), Kt < 0) return Ct;
+        KD(tt);
+        const Jt = tt._renderPassDescriptor.depthStencilAttachment,
           {
-            depthLoadOp: Ob,
-            stencilLoadOp: Ub
-          } = Ib,
-          tb = Vb.loadOp;
-        Vb.resolveTarget = gb;
+            depthLoadOp: Vt,
+            stencilLoadOp: pt
+          } = Jt,
+          It = Wt.loadOp;
+        Wt.resolveTarget = Dt;
         try {
-          this.copyDepth(eb, bb), Vb.loadOp = "load", Ib.depthLoadOp = "load", Ub && (Ib.stencilLoadOp = "load"), lb = eb.beginRenderPass(bb._renderPassDescriptor), lb.setBindGroup(0, bb._sceneBG), Lb += this.drawList(lb, wb, Hb, pb, Hb.length), lb.end()
+          this.copyDepth(dt, tt), Wt.loadOp = "load", Jt.depthLoadOp = "load", pt && (Jt.stencilLoadOp = "load"), Qt = dt.beginRenderPass(tt._renderPassDescriptor), Qt.setBindGroup(0, tt._sceneBG), Ct += this.drawList(Qt, jt, qt, Kt, qt.length), Qt.end()
         } finally {
-          Vb.loadOp = tb, Ib.depthLoadOp = Ob, Ib.stencilLoadOp = Ub
+          Wt.loadOp = It, Jt.depthLoadOp = Vt, Jt.stencilLoadOp = pt
         }
-        return Lb
+        return Ct
       }
-      splitIndex(bb) {
-        for (let wb = 0; wb < bb.length; wb++)
-          if (bb[wb].renderable === this.splitBefore) return wb;
+      splitIndex(tt) {
+        for (let jt = 0; jt < tt.length; jt++)
+          if (tt[jt].renderable === this.splitBefore) return jt;
         return -1
       }
-      drawList(bb, wb, Mb, eb, Hb) {
-        let pb = null,
-          Vb = 0;
-        for (let gb = eb; gb < Hb; gb++) {
-          const eb = Mb[gb],
-            Hb = eb.renderable.mesh;
-          Hb && !1 === Hb.visible || (eb.pipeline !== pb && (bb.setPipeline(eb.pipeline), pb = eb.pipeline), Vb += eb.draw(bb, wb))
+      drawList(tt, jt, bt, dt, qt) {
+        let Kt = null,
+          Wt = 0;
+        for (let Dt = dt; Dt < qt; Dt++) {
+          const dt = bt[Dt],
+            qt = dt.renderable.mesh;
+          qt && !1 === qt.visible || (dt.pipeline !== Kt && (tt.setPipeline(dt.pipeline), Kt = dt.pipeline), Wt += dt.draw(tt, jt))
         }
-        return Vb
+        return Wt
       }
-      copyDepth(bb, wb) {
-        var Mb, eb;
-        const Hb = (null !== (Mb = wb._config.depth) && void 0 !== Mb ? Mb : wb._config.rt)._depthTexture,
-          pb = (null === (eb = this.copy) || void 0 === eb ? void 0 : eb.source) === Hb ? this.copy : this.remakeCopy(Hb),
-          Vb = bb.beginRenderPass(pb.pass);
-        Vb.setPipeline(this.pipeline), Vb.setBindGroup(0, pb.bindGroup), Vb.draw(3), Vb.end()
+      copyDepth(tt, jt) {
+        var bt, dt;
+        const qt = (null !== (bt = jt._config.depth) && void 0 !== bt ? bt : jt._config.rt)._depthTexture,
+          Kt = (null === (dt = this.copy) || void 0 === dt ? void 0 : dt.source) === qt ? this.copy : this.remakeCopy(qt),
+          Wt = tt.beginRenderPass(Kt.pass);
+        Wt.setPipeline(this.pipeline), Wt.setBindGroup(0, Kt.bindGroup), Wt.draw(3), Wt.end()
       }
-      remakeCopy(bb) {
-        var wb, Mb;
-        this.retired = null !== (wb = null === (Mb = this.copy) || void 0 === Mb ? void 0 : Mb.texture) && void 0 !== wb ? wb : null;
-        const eb = this.device.createTexture({
+      remakeCopy(tt) {
+        var jt, bt;
+        this.retired = null !== (jt = null === (bt = this.copy) || void 0 === bt ? void 0 : bt.texture) && void 0 !== jt ? jt : null;
+        const dt = this.device.createTexture({
             label: "scene-depth",
-            size: [bb.width, bb.height],
+            size: [tt.width, tt.height],
             format: "r32float",
             usage: GPUTextureUsage.RENDER_ATTACHMENT | GPUTextureUsage.TEXTURE_BINDING
           }),
-          Hb = eb.createView(),
-          pb = this.device.createBindGroup({
+          qt = dt.createView(),
+          Kt = this.device.createBindGroup({
             label: "scene-depth-copy",
             layout: this.pipeline.getBindGroupLayout(0),
             entries: [{
               binding: 0,
-              resource: bb.createView({
+              resource: tt.createView({
                 aspect: "depth-only"
               })
             }, {
@@ -5714,36 +5714,36 @@ export const modules = {
               }
             }]
           }),
-          Vb = {
+          Wt = {
             label: "scene-depth-copy",
             colorAttachments: [{
-              view: Hb,
+              view: qt,
               loadOp: "clear",
               storeOp: "store",
               clearValue: [0, 0, 0, 0]
             }]
           };
         return this.copy = {
-          source: bb,
-          texture: eb,
-          view: Hb,
-          bindGroup: pb,
-          pass: Vb
+          source: tt,
+          texture: dt,
+          view: qt,
+          bindGroup: Kt,
+          pass: Wt
         }, this.copy
       }
     }
-    const fg = "rgba8unorm";
+    const mD = "rgba8unorm";
 
-    function Ag(bb) {
-      return bb ? 15 : 1
+    function eD(tt) {
+      return tt ? 15 : 1
     }
-    class Wg {
-      constructor(bb, wb, Mb, eb) {
-        this.device = bb, this.terrain = eb, this.pipeline = null, this.building = !0, this.edge = void 0, this.layout = void 0, this.empty = void 0, this.cameraBuffer = void 0, this.camera = new Float32Array(16), this.targets = null, this.retired = null, this.edge = wb._targetSignature._sampleCount > 1, this.cameraBuffer = bb.createBuffer({
+    class UD {
+      constructor(tt, jt, bt, dt) {
+        this.device = tt, this.terrain = dt, this.pipeline = null, this.building = !0, this.edge = void 0, this.layout = void 0, this.empty = void 0, this.cameraBuffer = void 0, this.camera = new Float32Array(16), this.targets = null, this.retired = null, this.edge = jt._targetSignature._sampleCount > 1, this.cameraBuffer = tt.createBuffer({
           label: "sun-shadow-mask-camera",
           size: 64,
           usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST
-        }), this.layout = bb.createBindGroupLayout({
+        }), this.layout = tt.createBindGroupLayout({
           label: "sun-shadow-mask",
           entries: [{
             binding: 0,
@@ -5765,158 +5765,158 @@ export const modules = {
             }
           }]
         });
-        const Hb = bb.createBindGroupLayout({
+        const qt = tt.createBindGroupLayout({
           label: "sun-shadow-mask-empty",
           entries: []
         });
-        this.empty = bb.createBindGroup({
+        this.empty = tt.createBindGroup({
           label: "sun-shadow-mask-empty",
-          layout: Hb,
+          layout: qt,
           entries: []
         });
-        const pb = bb.createShaderModule({
+        const Kt = tt.createShaderModule({
           label: "sun-shadow-mask",
-          code: (Vb = this.edge, `${(0,ow.C)()}${le({sunShadow:!0,airShadow:!1},!0,"lit")}\n@group(0) @binding(0) var bloxdSmDepth: texture_2d<f32>;\nstruct BloxdSmCamera {\n\teye: vec3f,\n\ttolerance: f32,\n\tright: vec3f,\n\tdepthScale: f32,\n\tup: vec3f,\n\tdepthBias: f32,\n\tforward: vec3f,\n}\n@group(0) @binding(1) var<uniform> bloxdSmCamera: BloxdSmCamera;\n@group(0) @binding(2) var bloxdSmNormal: texture_2d<f32>;\n${Vb?oM:""}\n@vertex\nfn maskVertex(@builtin(vertex_index) i: u32) -> @builtin(position) vec4f {\n\tlet corner = array<vec2f, 3>(vec2f(-1.0, -1.0), vec2f(3.0, -1.0), vec2f(-1.0, 3.0))[i];\n\treturn vec4f(corner, 0.0, 1.0);\n}\n\n@fragment\nfn maskFragment(@builtin(position) pixel: vec4f) -> @location(0) vec4f {\n\tlet at = vec2i(pixel.xy);\n\tlet d = textureLoad(bloxdSmDepth, at, 0).x;\n\tif (d <= 0.0) {\n\t\treturn vec4f(${Ag(Vb)}.0, 0.0, 0.0, 0.0);\n\t}\n\t// View z from the depth as it is, then along the pixel's ray: an inverse view-projection would round d against 1\n\tlet size = vec2f(textureDimensions(bloxdSmDepth));\n\tlet ndc = vec2f(pixel.x / size.x * 2.0 - 1.0, 1.0 - pixel.y / size.y * 2.0);\n\tlet z = bloxdSmCamera.depthScale / (2.0 * d + bloxdSmCamera.depthBias);\n\tlet packed = textureLoad(bloxdSmNormal, at, 0);\n\tbloxdSpShadowPosition = bloxdSmCamera.eye + z * (bloxdSmCamera.forward + ndc.x * bloxdSmCamera.right + ndc.y * bloxdSmCamera.up);\n\t// Capped well inside the quarter block origins start off their face: past it, a few pixels\n\tbloxdSpPlaneTolerance = min(z * z * bloxdSmCamera.tolerance, 0.125);\n\tbloxdSpShadowNormal = normalize(packed.xyz * 2.0 - 1.0);\n\tbloxdSpShadowEmissive = packed.w > 0.5;\n\treturn ${Vb?"vec4f(bloxdSpNormalCode(bloxdSpShadowNormal) * 2.0 + bloxdShadow(), d, 0.0, 0.0)":"vec4f(bloxdShadow())"};\n}\n`)
+          code: (Wt = this.edge, `${(0,fj.y)()}${Qd({sunShadow:!0,airShadow:!1},!0,"lit")}\n@group(0) @binding(0) var bloxdSmDepth: texture_2d<f32>;\nstruct BloxdSmCamera {\n\teye: vec3f,\n\ttolerance: f32,\n\tright: vec3f,\n\tdepthScale: f32,\n\tup: vec3f,\n\tdepthBias: f32,\n\tforward: vec3f,\n}\n@group(0) @binding(1) var<uniform> bloxdSmCamera: BloxdSmCamera;\n@group(0) @binding(2) var bloxdSmNormal: texture_2d<f32>;\n${Wt?fb:""}\n@vertex\nfn maskVertex(@builtin(vertex_index) i: u32) -> @builtin(position) vec4f {\n\tlet corner = array<vec2f, 3>(vec2f(-1.0, -1.0), vec2f(3.0, -1.0), vec2f(-1.0, 3.0))[i];\n\treturn vec4f(corner, 0.0, 1.0);\n}\n\n@fragment\nfn maskFragment(@builtin(position) pixel: vec4f) -> @location(0) vec4f {\n\tlet at = vec2i(pixel.xy);\n\tlet d = textureLoad(bloxdSmDepth, at, 0).x;\n\tif (d <= 0.0) {\n\t\treturn vec4f(${eD(Wt)}.0, 0.0, 0.0, 0.0);\n\t}\n\t// View z from the depth as it is, then along the pixel's ray: an inverse view-projection would round d against 1\n\tlet size = vec2f(textureDimensions(bloxdSmDepth));\n\tlet ndc = vec2f(pixel.x / size.x * 2.0 - 1.0, 1.0 - pixel.y / size.y * 2.0);\n\tlet z = bloxdSmCamera.depthScale / (2.0 * d + bloxdSmCamera.depthBias);\n\tlet packed = textureLoad(bloxdSmNormal, at, 0);\n\tbloxdSpShadowPosition = bloxdSmCamera.eye + z * (bloxdSmCamera.forward + ndc.x * bloxdSmCamera.right + ndc.y * bloxdSmCamera.up);\n\t// Capped well inside the quarter block origins start off their face: past it, a few pixels\n\tbloxdSpPlaneTolerance = min(z * z * bloxdSmCamera.tolerance, 0.125);\n\tbloxdSpShadowNormal = normalize(packed.xyz * 2.0 - 1.0);\n\tbloxdSpShadowEmissive = packed.w > 0.5;\n\treturn ${Wt?"vec4f(bloxdSpNormalCode(bloxdSpShadowNormal) * 2.0 + bloxdShadow(), d, 0.0, 0.0)":"vec4f(bloxdShadow())"};\n}\n`)
         });
-        var Vb;
-        bb.createRenderPipelineAsync({
+        var Wt;
+        tt.createRenderPipelineAsync({
           label: "sun-shadow-mask",
-          layout: bb.createPipelineLayout({
-            bindGroupLayouts: [this.layout, Hb, Hb, ip(bb, {
+          layout: tt.createPipelineLayout({
+            bindGroupLayouts: [this.layout, qt, qt, FK(tt, {
               depth: !1,
               sunShadow: !0
             })]
           }),
           vertex: {
-            module: pb,
+            module: Kt,
             entryPoint: "maskVertex"
           },
           fragment: {
-            module: pb,
+            module: Kt,
             entryPoint: "maskFragment",
             targets: [{
               format: this.maskFormat
             }]
           }
-        }).then((bb => {
-          this.pipeline = bb, this.building = !1
-        }), (bb => {
-          this.building = !1, console.error("Lite: the sun shadow mask's trace failed to build, so terrain reading it is lit", bb)
+        }).then((tt => {
+          this.pipeline = tt, this.building = !1
+        }), (tt => {
+          this.building = !1, console.error("Lite: the sun shadow mask's trace failed to build, so terrain reading it is lit", tt)
         }));
-        const gb = wb._executeWithTransmission;
-        wb._executeWithTransmission = bb => this.execute(wb, Mb, (() => gb ? gb(bb) : function(bb, wb) {
-          const Mb = Xw(wb).beginRenderPass(bb._renderPassDescriptor);
-          Mb.setBindGroup(0, bb._sceneBG);
-          let eb = Jg(Mb, wb, bb._opaqueBindings);
-          return eb += Jg(Mb, wb, bb._directBindings), eb += Jg(Mb, wb, bb._transparentBindings), Mb.end(), eb
-        }(wb, Mb)))
+        const Dt = jt._executeWithTransmission;
+        jt._executeWithTransmission = tt => this.execute(jt, bt, (() => Dt ? Dt(tt) : function(tt, jt) {
+          const bt = Bj(jt).beginRenderPass(tt._renderPassDescriptor);
+          bt.setBindGroup(0, tt._sceneBG);
+          let dt = GD(bt, jt, tt._opaqueBindings);
+          return dt += GD(bt, jt, tt._directBindings), dt += GD(bt, jt, tt._transparentBindings), bt.end(), dt
+        }(jt, bt)))
       }
       get compiling() {
         return this.building
       }
       get view() {
-        var bb, wb;
-        return null !== (bb = null === (wb = this.targets) || void 0 === wb ? void 0 : wb.maskView) && void 0 !== bb ? bb : null
+        var tt, jt;
+        return null !== (tt = null === (jt = this.targets) || void 0 === jt ? void 0 : jt.maskView) && void 0 !== tt ? tt : null
       }
       get maskFormat() {
         return this.edge ? "rg32float" : "r8unorm"
       }
-      prepare(bb) {
-        ! function(bb, wb) {
-          const Mb = bb.worldMatrix,
-            eb = bb.projectionMatrix,
-            Hb = 1 / eb[0],
-            pb = 1 / eb[5],
-            Vb = bb.far * bb.near / (bb.far - bb.near);
-          wb[0] = bb.eye[0], wb[1] = bb.eye[1], wb[2] = bb.eye[2], wb[3] = 2 ** -23 / Vb, wb[4] = Mb[0] * Hb, wb[5] = Mb[1] * Hb, wb[6] = Mb[2] * Hb, wb[7] = Vb, wb[8] = Mb[4] * pb, wb[9] = Mb[5] * pb, wb[10] = Mb[6] * pb, wb[11] = bb.near / (bb.far - bb.near), wb[12] = Mb[8], wb[13] = Mb[9], wb[14] = Mb[10], wb[15] = 0
-        }(bb, this.camera), this.device.queue.writeBuffer(this.cameraBuffer, 0, this.camera)
+      prepare(tt) {
+        ! function(tt, jt) {
+          const bt = tt.worldMatrix,
+            dt = tt.projectionMatrix,
+            qt = 1 / dt[0],
+            Kt = 1 / dt[5],
+            Wt = tt.far * tt.near / (tt.far - tt.near);
+          jt[0] = tt.eye[0], jt[1] = tt.eye[1], jt[2] = tt.eye[2], jt[3] = 2 ** -23 / Wt, jt[4] = bt[0] * qt, jt[5] = bt[1] * qt, jt[6] = bt[2] * qt, jt[7] = Wt, jt[8] = bt[4] * Kt, jt[9] = bt[5] * Kt, jt[10] = bt[6] * Kt, jt[11] = tt.near / (tt.far - tt.near), jt[12] = bt[8], jt[13] = bt[9], jt[14] = bt[10], jt[15] = 0
+        }(tt, this.camera), this.device.queue.writeBuffer(this.cameraBuffer, 0, this.camera)
       }
-      execute(bb, wb, Mb) {
-        if (this.retire(), !this.terrain.readsMask) return Mb();
-        const eb = this.targetsFor(bb),
-          Hb = Xw(wb),
-          pb = bb._renderPassDescriptor.depthStencilAttachment;
-        this.edge || (eb.prepass.depthStencilAttachment.view = pb.view);
-        const Vb = this.terrain.drawPrepass(Hb, eb.prepass, bb._sceneBG);
-        if (0 === Vb) return Mb();
-        if (this.trace(Hb, eb), this.edge) return Vb + 1 + Mb();
+      execute(tt, jt, bt) {
+        if (this.retire(), !this.terrain.readsMask) return bt();
+        const dt = this.targetsFor(tt),
+          qt = Bj(jt),
+          Kt = tt._renderPassDescriptor.depthStencilAttachment;
+        this.edge || (dt.prepass.depthStencilAttachment.view = Kt.view);
+        const Wt = this.terrain.drawPrepass(qt, dt.prepass, tt._sceneBG);
+        if (0 === Wt) return bt();
+        if (this.trace(qt, dt), this.edge) return Wt + 1 + bt();
         const {
-          depthLoadOp: gb,
-          stencilLoadOp: lb
-        } = pb;
-        pb.depthLoadOp = "load", lb && (pb.stencilLoadOp = "load");
+          depthLoadOp: Dt,
+          stencilLoadOp: Qt
+        } = Kt;
+        Kt.depthLoadOp = "load", Qt && (Kt.stencilLoadOp = "load");
         try {
-          return Vb + 1 + Mb()
+          return Wt + 1 + bt()
         } finally {
-          pb.depthLoadOp = gb, pb.stencilLoadOp = lb
+          Kt.depthLoadOp = Dt, Kt.stencilLoadOp = Qt
         }
       }
-      trace(bb, wb) {
-        const Mb = this.terrain.sunShadowGroup(),
-          eb = bb.beginRenderPass(wb.trace);
-        this.pipeline && Mb && (eb.setPipeline(this.pipeline), eb.setBindGroup(0, wb.bindGroup), eb.setBindGroup(1, this.empty), eb.setBindGroup(2, this.empty), eb.setBindGroup(3, Mb), eb.draw(3)), eb.end()
+      trace(tt, jt) {
+        const bt = this.terrain.sunShadowGroup(),
+          dt = tt.beginRenderPass(jt.trace);
+        this.pipeline && bt && (dt.setPipeline(this.pipeline), dt.setBindGroup(0, jt.bindGroup), dt.setBindGroup(1, this.empty), dt.setBindGroup(2, this.empty), dt.setBindGroup(3, bt), dt.draw(3)), dt.end()
       }
       retire() {
-        const bb = this.retired;
-        var wb;
-        bb && (bb.mask.destroy(), bb.normals.destroy(), null === (wb = bb.depth) || void 0 === wb || wb.destroy(), this.retired = null)
+        const tt = this.retired;
+        var jt;
+        tt && (tt.mask.destroy(), tt.normals.destroy(), null === (jt = tt.depth) || void 0 === jt || jt.destroy(), this.retired = null)
       }
-      targetsFor(bb) {
-        var wb, Mb;
-        const eb = (null !== (wb = bb._config.depth) && void 0 !== wb ? wb : bb._config.rt)._depthTexture;
-        return (null === (Mb = this.targets) || void 0 === Mb ? void 0 : Mb.source) === eb ? this.targets : this.remake(bb, eb)
+      targetsFor(tt) {
+        var jt, bt;
+        const dt = (null !== (jt = tt._config.depth) && void 0 !== jt ? jt : tt._config.rt)._depthTexture;
+        return (null === (bt = this.targets) || void 0 === bt ? void 0 : bt.source) === dt ? this.targets : this.remake(tt, dt)
       }
-      remake(bb, wb) {
-        var Mb;
+      remake(tt, jt) {
+        var bt;
         this.retired = this.targets;
-        const eb = [wb.width, wb.height],
-          Hb = this.device.createTexture({
+        const dt = [jt.width, jt.height],
+          qt = this.device.createTexture({
             label: "sun-shadow-mask",
-            size: eb,
+            size: dt,
             format: this.maskFormat,
             usage: GPUTextureUsage.RENDER_ATTACHMENT | GPUTextureUsage.TEXTURE_BINDING
           }),
-          pb = this.device.createTexture({
+          Kt = this.device.createTexture({
             label: "sun-shadow-prepass-normals",
-            size: eb,
-            format: fg,
+            size: dt,
+            format: mD,
             usage: GPUTextureUsage.RENDER_ATTACHMENT | GPUTextureUsage.TEXTURE_BINDING
           }),
-          Vb = null !== (Mb = bb._targetSignature._depthStencilFormat) && void 0 !== Mb ? Mb : wb.format,
-          gb = this.edge ? this.device.createTexture({
+          Wt = null !== (bt = tt._targetSignature._depthStencilFormat) && void 0 !== bt ? bt : jt.format,
+          Dt = this.edge ? this.device.createTexture({
             label: "sun-shadow-prepass-depth",
-            size: eb,
-            format: Vb,
+            size: dt,
+            format: Wt,
             usage: GPUTextureUsage.RENDER_ATTACHMENT | GPUTextureUsage.TEXTURE_BINDING
           }) : null,
-          lb = bb._renderPassDescriptor.depthStencilAttachment,
-          Lb = Vb.includes("stencil"),
-          Ib = {
+          Qt = tt._renderPassDescriptor.depthStencilAttachment,
+          Ct = Wt.includes("stencil"),
+          Jt = {
             label: "sun-shadow-prepass",
             colorAttachments: [{
-              view: pb.createView(),
+              view: Kt.createView(),
               loadOp: "clear",
               storeOp: "store",
               clearValue: [.5, 1, .5, 0]
             }],
             depthStencilAttachment: {
-              view: gb ? gb.createView() : lb.view,
-              depthClearValue: lb.depthClearValue,
+              view: Dt ? Dt.createView() : Qt.view,
+              depthClearValue: Qt.depthClearValue,
               depthLoadOp: "clear",
               depthStoreOp: "store",
-              ...Lb ? {
-                stencilClearValue: lb.stencilClearValue,
+              ...Ct ? {
+                stencilClearValue: Qt.stencilClearValue,
                 stencilLoadOp: "clear",
                 stencilStoreOp: "store"
               } : {}
             }
           },
-          Ob = this.device.createBindGroup({
+          Vt = this.device.createBindGroup({
             label: "sun-shadow-mask",
             layout: this.layout,
             entries: [{
               binding: 0,
-              resource: (null !== gb && void 0 !== gb ? gb : wb).createView({
+              resource: (null !== Dt && void 0 !== Dt ? Dt : jt).createView({
                 aspect: "depth-only"
               })
             }, {
@@ -5926,213 +5926,213 @@ export const modules = {
               }
             }, {
               binding: 2,
-              resource: pb.createView()
+              resource: Kt.createView()
             }]
           }),
-          Ub = {
+          pt = {
             label: "sun-shadow-mask",
             colorAttachments: [{
-              view: Hb.createView(),
+              view: qt.createView(),
               loadOp: "clear",
               storeOp: "store",
-              clearValue: [Ag(this.edge), 0, 0, 0]
+              clearValue: [eD(this.edge), 0, 0, 0]
             }]
           };
         return this.targets = {
-          source: wb,
-          mask: Hb,
-          maskView: Hb.createView(),
-          normals: pb,
-          depth: gb,
-          bindGroup: Ob,
-          prepass: Ib,
-          trace: Ub
+          source: jt,
+          mask: qt,
+          maskView: qt.createView(),
+          normals: Kt,
+          depth: Dt,
+          bindGroup: Vt,
+          prepass: Jt,
+          trace: pt
         }, this.targets
       }
     }
 
-    function Jg(bb, wb, Mb) {
-      let eb = null,
-        Hb = 0;
-      for (const pb of Mb) {
-        const Mb = pb.renderable.mesh;
-        Mb && !1 === Mb.visible || (pb.pipeline !== eb && (bb.setPipeline(pb.pipeline), eb = pb.pipeline), Hb += pb.draw(bb, wb))
+    function GD(tt, jt, bt) {
+      let dt = null,
+        qt = 0;
+      for (const Kt of bt) {
+        const bt = Kt.renderable.mesh;
+        bt && !1 === bt.visible || (Kt.pipeline !== dt && (tt.setPipeline(Kt.pipeline), dt = Kt.pipeline), qt += Kt.draw(tt, jt))
       }
-      return Hb
+      return qt
     }
-    const Sg = 6e4,
-      Ng = {
+    const xD = 6e4,
+      hD = {
         status: "ok"
       },
-      vg = {
+      ZD = {
         status: "skipped"
       };
-    async function Qg(bb, wb) {
+    async function PD(tt, jt) {
       const {
-        isCancelled: Mb
-      } = bb;
-      if (Mb()) return {
-        status: "Yb"
+        isCancelled: bt
+      } = tt;
+      if (bt()) return {
+        status: "Gt"
       };
       const {
-        target: eb
-      } = wb;
-      if (!eb) return console.warn("Shader pack: skipped the compile check, as Lite hasn't bound terrain yet"), {
+        target: dt
+      } = jt;
+      if (!dt) return console.warn("Shader pack: skipped the compile check, as Lite hasn't bound terrain yet"), {
         status: "skipped"
       };
-      const Hb = [],
-        pb = Promise.all(Array.from(new Set(bb.materials), (async Mb => {
-          Hb.push(await async function(bb, wb, Mb, eb) {
-            const Hb = {
-              lighting: bb.lighting,
-              dirLightCount: Math.min(bb.dirLightCount, 4),
-              LC: bb.runtime
+      const qt = [],
+        Kt = Promise.all(Array.from(new Set(tt.materials), (async bt => {
+          qt.push(await async function(tt, jt, bt, dt) {
+            const qt = {
+              lighting: tt.lighting,
+              dirLightCount: Math.min(tt.dirLightCount, 4),
+              JI: tt.runtime
             };
             try {
-              const pb = wb.material(eb);
-              return pb && fe(wb.programKey(pb, !1, Hb)) ? (await pb.ready, bb.isCancelled() ? Ng : pb.bindGroupLayout ? await async function(bb, wb, Mb, eb) {
+              const Kt = jt.material(dt);
+              return Kt && ed(jt.programKey(Kt, !1, qt)) ? (await Kt.ready, tt.isCancelled() ? hD : Kt.bindGroupLayout ? await async function(tt, jt, bt, dt) {
                 const {
-                  device: Hb
-                } = bb;
-                let pb, Vb;
-                Hb.pushErrorScope("validation");
+                  device: qt
+                } = tt;
+                let Kt, Wt;
+                qt.pushErrorScope("validation");
                 try {
-                  pb = bb.pipelineBuild(wb, Mb, eb)
+                  Kt = tt.pipelineBuild(jt, bt, dt)
                 } finally {
-                  Vb = Hb.popErrorScope().catch((() => null))
+                  Wt = qt.popErrorScope().catch((() => null))
                 }
-                const [gb, lb] = await Promise.all([Vb, pb.built.then((() => null), (bb => null !== bb && void 0 !== bb ? bb : new Error("pipeline failed")))]);
-                if (!gb && !lb) return Ng;
-                const Lb = await Gg(pb.module),
-                  Ib = Lb.length > 0 ? Lb.map((bb => `${pb.name} ${bb.lineNum}:${bb.linePos}: ${bb.message}`)).join("\n") : `${pb.name}: ${qg(null!==lb&&void 0!==lb?lb:gb)}`;
+                const [Dt, Qt] = await Promise.all([Wt, Kt.built.then((() => null), (tt => null !== tt && void 0 !== tt ? tt : new Error("pipeline failed")))]);
+                if (!Dt && !Qt) return hD;
+                const Ct = await uD(Kt.module),
+                  Jt = Ct.length > 0 ? Ct.map((tt => `${Kt.name} ${tt.lineNum}:${tt.linePos}: ${tt.message}`)).join("\n") : `${Kt.name}: ${gD(null!==Qt&&void 0!==Qt?Qt:Dt)}`;
                 return {
                   status: "failed",
-                  material: wb.model.name,
-                  message: Ib
+                  material: jt.model.name,
+                  message: Jt
                 }
-              }(wb, pb, wb.programKey(pb, "none" !== pb.texture, Hb), Mb): (console.warn(`Shader pack: skipped the compile check for "${eb.name}", whose textures failed to load`), vg)) : Ng
-            } catch (pb) {
+              }(jt, Kt, jt.programKey(Kt, "none" !== Kt.texture, qt), bt): (console.warn(`Shader pack: skipped the compile check for "${dt.name}", whose textures failed to load`), ZD)) : hD
+            } catch (Kt) {
               return {
                 status: "failed",
-                material: eb.name,
-                message: qg(pb)
+                material: dt.name,
+                message: gD(Kt)
               }
             }
-          }(bb, wb, eb, Mb))
+          }(tt, jt, dt, bt))
         }))),
-        Vb = function(bb, wb) {
-          let Mb, eb, Hb = !1;
-          const pb = new Promise((pb => {
-            var Vb;
-            Mb = setTimeout((() => {
-              pb("timeout")
-            }), null !== (Vb = wb.timeoutMs) && void 0 !== Vb ? Vb : Sg), eb = setInterval((() => {
-              wb.isCancelled() && pb("Yb")
-            }), 50), bb.lost.then((() => {
-              Hb = !0, pb("lost")
+        Wt = function(tt, jt) {
+          let bt, dt, qt = !1;
+          const Kt = new Promise((Kt => {
+            var Wt;
+            bt = setTimeout((() => {
+              Kt("timeout")
+            }), null !== (Wt = jt.timeoutMs) && void 0 !== Wt ? Wt : xD), dt = setInterval((() => {
+              jt.isCancelled() && Kt("Gt")
+            }), 50), tt.lost.then((() => {
+              qt = !0, Kt("lost")
             }))
           }));
           return {
-            signal: pb,
-            lost: () => Hb,
+            signal: Kt,
+            lost: () => qt,
             dispose: () => {
-              clearTimeout(Mb), clearInterval(eb)
+              clearTimeout(bt), clearInterval(dt)
             }
           }
-        }(wb.device, bb);
-      let gb;
+        }(jt.device, tt);
+      let Dt;
       try {
-        gb = await Promise.race([pb.then((() => "done")), Vb.signal])
+        Dt = await Promise.race([Kt.then((() => "done")), Wt.signal])
       } finally {
-        Vb.dispose()
+        Wt.dispose()
       }
-      if ("Yb" === gb || Mb()) return {
-        status: "Yb"
+      if ("Gt" === Dt || bt()) return {
+        status: "Gt"
       };
-      const lb = Hb.find((bb => "failed" === bb.status));
-      return lb && "lost" !== gb && !Vb.lost() && await new Promise((bb => {
-        setTimeout(bb, 0)
-      })), "lost" === gb || Vb.lost() ? (console.warn("Shader pack: skipped the compile check, as the GPU device was lost"), {
+      const Qt = qt.find((tt => "failed" === tt.status));
+      return Qt && "lost" !== Dt && !Wt.lost() && await new Promise((tt => {
+        setTimeout(tt, 0)
+      })), "lost" === Dt || Wt.lost() ? (console.warn("Shader pack: skipped the compile check, as the GPU device was lost"), {
         status: "skipped"
-      }) : lb ? {
+      }) : Qt ? {
         status: "failed",
         failure: {
-          material: lb.material,
-          message: lb.message
+          material: Qt.material,
+          message: Qt.message
         }
-      } : "timeout" === gb ? (console.warn(`Shader pack: skipped the compile check, which didn't finish in ${(null!==(Lb=bb.timeoutMs)&&void 0!==Lb?Lb:Sg)/1e3} s`), {
+      } : "timeout" === Dt ? (console.warn(`Shader pack: skipped the compile check, which didn't finish in ${(null!==(Ct=tt.timeoutMs)&&void 0!==Ct?Ct:xD)/1e3} s`), {
         status: "skipped"
-      }) : Hb.some((bb => "skipped" === bb.status)) ? {
+      }) : qt.some((tt => "skipped" === tt.status)) ? {
         status: "skipped"
       } : {
         status: "ok"
       };
-      var Lb
+      var Ct
     }
-    async function Gg(bb) {
-      if (!bb) return [];
+    async function uD(tt) {
+      if (!tt) return [];
       try {
-        return (await bb.getCompilationInfo()).messages.filter((bb => "error" === bb.type))
+        return (await tt.getCompilationInfo()).messages.filter((tt => "error" === tt.type))
       } catch {
         return []
       }
     }
 
-    function qg(bb) {
-      var wb;
-      return null !== (wb = null === bb || void 0 === bb ? void 0 : bb.message) && void 0 !== wb ? wb : String(bb)
+    function gD(tt) {
+      var jt;
+      return null !== (jt = null === tt || void 0 === tt ? void 0 : tt.message) && void 0 !== jt ? jt : String(tt)
     }
 
-    function ag(bb, wb, Mb, eb, Hb) {
-      fe(wb) ? Gg(eb).then((wb => {
-        const [eb] = wb;
-        Iw(bb, "terrain", Mb, Hb, eb ? `${eb.lineNum}:${eb.linePos} error: ${eb.message}` : null)
-      })) : Iw(bb, "terrain", Mb, Hb)
+    function XD(tt, jt, bt, dt, qt) {
+      ed(jt) ? uD(dt).then((jt => {
+        const [dt] = jt;
+        Jj(tt, "terrain", bt, qt, dt ? `${dt.lineNum}:${dt.linePos} error: ${dt.message}` : null)
+      })) : Jj(tt, "terrain", bt, qt)
     }
-    var ig = Mb(38668),
-      ug = Mb(38678),
-      dg = Mb(38690),
-      Pg = Mb(4111);
+    var ED = bt(38917),
+      FD = bt(38925),
+      yD = bt(38938),
+      LD = bt(3985);
 
-    function ng(bb, wb, Mb, eb, Hb) {
-      const pb = Math.hypot(Mb[0], Mb[1], Mb[2]);
-      if (!(pb > 0)) return;
-      const Vb = [Mb[0] / pb, Mb[1] / pb, Mb[2] / pb],
-        gb = [Math.floor(wb[0]), Math.floor(wb[1]), Math.floor(wb[2])],
-        lb = [0, 0, 0],
-        Lb = [1 / 0, 1 / 0, 1 / 0],
-        Ib = [1 / 0, 1 / 0, 1 / 0];
-      for (let tb = 0; tb < 3; tb++) Vb[tb] > 0 ? (lb[tb] = 1, Lb[tb] = (gb[tb] + 1 - wb[tb]) / Vb[tb], Ib[tb] = 1 / Vb[tb]) : Vb[tb] < 0 && (lb[tb] = -1, Lb[tb] = (gb[tb] - wb[tb]) / Vb[tb], Ib[tb] = -1 / Vb[tb]);
+    function kD(tt, jt, bt, dt, qt) {
+      const Kt = Math.hypot(bt[0], bt[1], bt[2]);
+      if (!(Kt > 0)) return;
+      const Wt = [bt[0] / Kt, bt[1] / Kt, bt[2] / Kt],
+        Dt = [Math.floor(jt[0]), Math.floor(jt[1]), Math.floor(jt[2])],
+        Qt = [0, 0, 0],
+        Ct = [1 / 0, 1 / 0, 1 / 0],
+        Jt = [1 / 0, 1 / 0, 1 / 0];
+      for (let It = 0; It < 3; It++) Wt[It] > 0 ? (Qt[It] = 1, Ct[It] = (Dt[It] + 1 - jt[It]) / Wt[It], Jt[It] = 1 / Wt[It]) : Wt[It] < 0 && (Qt[It] = -1, Ct[It] = (Dt[It] - jt[It]) / Wt[It], Jt[It] = -1 / Wt[It]);
       const {
-        gO: Ob
-      } = bb;
-      let Ub = bb.Vk(gb[0], gb[1], gb[2]);
+        VJ: Vt
+      } = tt;
+      let pt = tt.Y1(Dt[0], Dt[1], Dt[2]);
       for (;;) {
-        const wb = Lb[0] < Lb[1] ? Lb[0] < Lb[2] ? 0 : 2 : Lb[1] < Lb[2] ? 1 : 2;
-        if (Lb[wb] > eb) return;
-        const Mb = lb[wb] > 0 ? gb[wb] + 1 : gb[wb];
-        gb[wb] += lb[wb], Lb[wb] += Ib[wb];
-        const pb = bb.Vk(gb[0], gb[1], gb[2]),
-          Vb = pb !== Ub && !(bb.opaque[Ub] && bb.opaque[pb]);
-        if (Vb) {
-          const eb = [gb[0], gb[1], gb[2]];
-          eb[wb] = Mb;
-          const pb = Math.floor(eb[0] / Ob),
-            Vb = Math.floor(eb[1] / Ob),
-            lb = Math.floor(eb[2] / Ob);
-          !bb.isDrawn(pb, Vb, lb) && bb.hasParts(pb, Vb, lb) && Hb.add(`${pb},${Vb},${lb}`)
+        const jt = Ct[0] < Ct[1] ? Ct[0] < Ct[2] ? 0 : 2 : Ct[1] < Ct[2] ? 1 : 2;
+        if (Ct[jt] > dt) return;
+        const bt = Qt[jt] > 0 ? Dt[jt] + 1 : Dt[jt];
+        Dt[jt] += Qt[jt], Ct[jt] += Jt[jt];
+        const Kt = tt.Y1(Dt[0], Dt[1], Dt[2]),
+          Wt = Kt !== pt && !(tt.opaque[pt] && tt.opaque[Kt]);
+        if (Wt) {
+          const dt = [Dt[0], Dt[1], Dt[2]];
+          dt[jt] = bt;
+          const Kt = Math.floor(dt[0] / Vt),
+            Wt = Math.floor(dt[1] / Vt),
+            Qt = Math.floor(dt[2] / Vt);
+          !tt.isDrawn(Kt, Wt, Qt) && tt.hasParts(Kt, Wt, Qt) && qt.add(`${Kt},${Wt},${Qt}`)
         }
-        if (Vb && bb.occluders[pb]) return;
-        Ub = pb
+        if (Wt && tt.occluders[Kt]) return;
+        pt = Kt
       }
     }
 
-    function yg(bb, wb) {
-      return bb.group - wb.group || bb.nearest - wb.nearest
+    function fD(tt, jt) {
+      return tt.group - jt.group || tt.nearest - jt.nearest
     }
-    class og {
-      constructor(bb, wb) {
-        this.device = bb, this.Rm = wb, this.data = new Float32Array(2048), this.words = new Uint32Array(this.data.buffer), this.buffer = void 0, this.free = [], this.next = 0, this.dirtyMin = 1 / 0, this.dirtyMax = -1, this.buffer = this.createBuffer()
+    class wD {
+      constructor(tt, jt) {
+        this.device = tt, this.jB = jt, this.data = new Float32Array(2048), this.words = new Uint32Array(this.data.buffer), this.buffer = void 0, this.free = [], this.next = 0, this.dirtyMin = 1 / 0, this.dirtyMax = -1, this.buffer = this.createBuffer()
       }
       createBuffer() {
         return this.device.createBuffer({
@@ -6142,57 +6142,57 @@ export const modules = {
         })
       }
       allocate() {
-        var bb;
-        const wb = null !== (bb = this.free.pop()) && void 0 !== bb ? bb : this.next++;
-        if (8 * wb >= this.data.length) {
-          const bb = new Float32Array(2 * this.data.length);
-          bb.set(this.data), this.data = bb, this.words = new Uint32Array(bb.buffer), this.buffer.destroy(), this.buffer = this.createBuffer(), this.markDirty(0, this.next - 1), this.Rm()
+        var tt;
+        const jt = null !== (tt = this.free.pop()) && void 0 !== tt ? tt : this.next++;
+        if (8 * jt >= this.data.length) {
+          const tt = new Float32Array(2 * this.data.length);
+          tt.set(this.data), this.data = tt, this.words = new Uint32Array(tt.buffer), this.buffer.destroy(), this.buffer = this.createBuffer(), this.markDirty(0, this.next - 1), this.jB()
         }
-        return wb
+        return jt
       }
-      release(bb) {
-        this.free.push(bb)
+      release(tt) {
+        this.free.push(tt)
       }
-      set(bb, wb, Mb, eb, Hb) {
-        const pb = 8 * bb + ae;
-        this.data[pb] = wb, this.data[pb + 1] = Mb, this.data[pb + 2] = eb, this.setVisibility(bb, Hb)
+      set(tt, jt, bt, dt, qt) {
+        const Kt = 8 * tt + Ed;
+        this.data[Kt] = jt, this.data[Kt + 1] = bt, this.data[Kt + 2] = dt, this.setVisibility(tt, qt)
       }
-      setVisibility(bb, wb) {
-        this.data[8 * bb + ie] = wb, this.markDirty(bb, bb)
+      setVisibility(tt, jt) {
+        this.data[8 * tt + Fd] = jt, this.markDirty(tt, tt)
       }
-      setFaces(bb, wb, Mb) {
-        const eb = 8 * bb;
-        this.words[eb + ue] = wb, this.words[eb + de] = Mb, this.markDirty(bb, bb)
+      setFaces(tt, jt, bt) {
+        const dt = 8 * tt;
+        this.words[dt + yd] = jt, this.words[dt + Ld] = bt, this.markDirty(tt, tt)
       }
-      markDirty(bb, wb) {
-        this.dirtyMin = Math.min(this.dirtyMin, bb), this.dirtyMax = Math.max(this.dirtyMax, wb)
+      markDirty(tt, jt) {
+        this.dirtyMin = Math.min(this.dirtyMin, tt), this.dirtyMax = Math.max(this.dirtyMax, jt)
       }
       flush() {
         if (this.dirtyMax < this.dirtyMin) return;
         this.device.queue.writeBuffer(this.buffer, 8 * this.dirtyMin * 4, this.data, 8 * this.dirtyMin, 8 * (this.dirtyMax - this.dirtyMin + 1)), this.dirtyMin = 1 / 0, this.dirtyMax = -1
       }
     }
-    const Tg = qe,
-      kg = !0;
-    const bl = {
+    const AD = Xd,
+      ta = !0;
+    const ja = {
         arrayStride: 4,
         stepMode: "vertex",
         attributes: [{
-          shaderLocation: Tg.packedLight,
+          shaderLocation: AD.packedLight,
           offset: 0,
           format: "float32"
         }]
       },
-      wl = {
+      ba = {
         srcFactor: "src-alpha",
         dstFactor: "one-minus-src-alpha",
         operation: "add"
       };
-    class Ml {
-      constructor(bb) {
-        this.device = bb, this.opaqueRenderable = void 0, this.transparentRenderable = void 0, this.sceneDepth = null, this.sunShadow = null, this.shadowMask = null, this.chunks = new Map, this.materials = new Map, this.slots = void 0, this.sceneLayout = void 0, this.frameLayout = void 0, this.materialLayouts = new Map, this.frameUniforms = new Float32Array(We), this.dirLightUniforms = this.frameUniforms.subarray(Ae.dirLights, Ae.aoLevels), this.frameBuffer = void 0, this.frameBindGroup = void 0, this.recordsGroups = new WeakMap, this.modules = new Map, this.pipelines = new Map, this.prepassOf = new WeakMap, this.maskPipelines = 0, this.builds = new Map, this.target = null, this.compiling = 0, this.sampler = void 0, this.geometry = void 0, this.warnOnce = (0, fw.d)(), this.faceGroups = !0, this.visibilityGraph = kg, this.visCull = kg, this.visCheck = !1, this.visCullMinDistance = dg.e, this.visCheckFrame = 0, this.visCandidates = [], this.visCandidateBatches = [], this.visPassable = new Set, this.visBatchDraws = new Map, this.visDrawsMaterial = null, this.visDrawsBits = 0, this.visCulledParts = 0, this.visCulledTriangles = 0, this.visViolations = 0, this.visSweeps = 0, this.submittedTriangles = 0, this.chunkSorter = new Vl, this.opaqueBatches = [], this.transparent = [], this.unlit = [], this.lighting = !1, this.dirLightCount = 0, this.aoLevelsWritten = !1, this.originOffset = [0, 0, 0], this.eye = [0, 0, 0], this.faceRanges = new Int32Array(4), this.faceEpoch = 0, this.faceEye = [NaN, NaN, NaN], this.faceFocalPx = NaN, this.LC = null, this.shaderPackInputs = null, this.depthStandIn = null, this.geometry = new Yg(bb, ((bb, wb) => this.recordsGroup(bb, wb))), this.slots = new og(bb, (() => {
+    class da {
+      constructor(tt) {
+        this.device = tt, this.opaqueRenderable = void 0, this.transparentRenderable = void 0, this.sceneDepth = null, this.sunShadow = null, this.shadowMask = null, this.chunks = new Map, this.materials = new Map, this.slots = void 0, this.sceneLayout = void 0, this.frameLayout = void 0, this.materialLayouts = new Map, this.frameUniforms = new Float32Array(Gd), this.dirLightUniforms = this.frameUniforms.subarray(Ud.dirLights, Ud.aoLevels), this.frameBuffer = void 0, this.frameBindGroup = void 0, this.recordsGroups = new WeakMap, this.modules = new Map, this.pipelines = new Map, this.prepassOf = new WeakMap, this.maskPipelines = 0, this.builds = new Map, this.target = null, this.compiling = 0, this.sampler = void 0, this.geometry = void 0, this.warnOnce = (0, sj.e)(), this.faceGroups = !0, this.visibilityGraph = ta, this.visCull = ta, this.visCheck = !1, this.visCullMinDistance = yD.e, this.visCheckFrame = 0, this.visCandidates = [], this.visCandidateBatches = [], this.visPassable = new Set, this.visBatchDraws = new Map, this.visDrawsMaterial = null, this.visDrawsBits = 0, this.visCulledParts = 0, this.visCulledTriangles = 0, this.visViolations = 0, this.visSweeps = 0, this.submittedTriangles = 0, this.chunkSorter = new Da, this.opaqueBatches = [], this.transparent = [], this.unlit = [], this.lighting = !1, this.dirLightCount = 0, this.aoLevelsWritten = !1, this.originOffset = [0, 0, 0], this.eye = [0, 0, 0], this.faceRanges = new Int32Array(4), this.faceEpoch = 0, this.faceEye = [NaN, NaN, NaN], this.faceFocalPx = NaN, this.JI = null, this.shaderPackInputs = null, this.depthStandIn = null, this.geometry = new cD(tt, ((tt, jt) => this.recordsGroup(tt, jt))), this.slots = new wD(tt, (() => {
           this.frameBindGroup = this.createFrameBindGroup(), this.recordsGroups = new WeakMap
-        })), this.sceneLayout = xw(bb), this.frameLayout = bb.createBindGroupLayout({
+        })), this.sceneLayout = Yj(tt), this.frameLayout = tt.createBindGroupLayout({
           label: "terrain-frame",
           entries: [{
             binding: 0,
@@ -6219,11 +6219,11 @@ export const modules = {
               type: "read-only-storage"
             }
           }]
-        }), this.frameBuffer = bb.createBuffer({
+        }), this.frameBuffer = tt.createBuffer({
           label: "terrain-frame",
           size: this.frameUniforms.byteLength,
           usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST
-        }), this.frameBindGroup = this.createFrameBindGroup(), this.sampler = bb.createSampler({
+        }), this.frameBindGroup = this.createFrameBindGroup(), this.sampler = tt.createSampler({
           label: "terrain",
           magFilter: "nearest",
           minFilter: "nearest",
@@ -6234,23 +6234,23 @@ export const modules = {
           order: 100,
           isTransparent: !1,
           _direct: !0,
-          bind: (bb, wb) => this.createBinding(this.opaqueRenderable, wb, !1)
+          bind: (tt, jt) => this.createBinding(this.opaqueRenderable, jt, !1)
         }, this.transparentRenderable = {
           order: 200,
           isTransparent: !0,
           _worldCenter: [0, 0, 0],
-          bind: (bb, wb) => this.createBinding(this.transparentRenderable, wb, !0)
+          bind: (tt, jt) => this.createBinding(this.transparentRenderable, jt, !0)
         }
       }
       retire() {
         this.geometry.retire()
       }
-      installSceneDepth(bb, wb) {
-        this.sceneDepth = new Zg(this.device, this.transparentRenderable, bb, wb)
+      installSceneDepth(tt, jt) {
+        this.sceneDepth = new sD(this.device, this.transparentRenderable, tt, jt)
       }
       createFrameBindGroup() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
         return this.device.createBindGroup({
           label: "terrain-frame",
           layout: this.frameLayout,
@@ -6267,28 +6267,28 @@ export const modules = {
           }, {
             binding: 2,
             resource: {
-              buffer: null !== bb && void 0 !== bb ? bb : this.slots.buffer
+              buffer: null !== tt && void 0 !== tt ? tt : this.slots.buffer
             }
           }, {
             binding: 3,
             resource: {
-              buffer: null !== wb && void 0 !== wb ? wb : this.slots.buffer
+              buffer: null !== jt && void 0 !== jt ? jt : this.slots.buffer
             }
           }]
         })
       }
-      recordsGroup(bb, wb) {
-        const Mb = null !== wb && void 0 !== wb ? wb : bb;
-        let eb = this.recordsGroups.get(Mb);
-        return eb || (eb = this.createFrameBindGroup(bb, wb), this.recordsGroups.set(Mb, eb)), eb
+      recordsGroup(tt, jt) {
+        const bt = null !== jt && void 0 !== jt ? jt : tt;
+        let dt = this.recordsGroups.get(bt);
+        return dt || (dt = this.createFrameBindGroup(tt, jt), this.recordsGroups.set(bt, dt)), dt
       }
-      setChunkMesh(bb, wb, Mb) {
-        var eb;
-        let Hb = this.chunks.get(bb);
-        Hb ? this.geometry.release(Hb) : (Hb = {
-          mesh: bb,
+      setChunkMesh(tt, jt, bt) {
+        var dt;
+        let qt = this.chunks.get(tt);
+        qt ? this.geometry.release(qt) : (qt = {
+          mesh: tt,
           slot: this.slots.allocate(),
-          origin: [Mb[0], Mb[1], Mb[2]],
+          origin: [bt[0], bt[1], bt[2]],
           material: null,
           vertices: null,
           lit: !1,
@@ -6297,7 +6297,7 @@ export const modules = {
           packed: !1,
           lostRemeshes: 0,
           lostRetryAt: 0,
-          visibility: bb.visibility,
+          visibility: tt.visibility,
           distance: 0,
           faceGroups: null,
           planePX: 0,
@@ -6317,23 +6317,23 @@ export const modules = {
           cj: NaN,
           ck: NaN,
           key: NaN
-        }, this.chunks.set(bb, Hb), this.writeSlot(Hb)), Hb.material = bb.material ? this.materialFor(bb.material) : null, Hb.packed = !!wb.packedVertices, Hb.vertexCount = (0, zg.h)(wb), Hb.faceCount = Hb.vertexCount / 4;
-        const pb = null !== (eb = wb.faceGroups) && void 0 !== eb ? eb : null;
-        if (Hb.faceGroups = pb, pb) {
-          const bb = ig.l;
-          Hb.planePX = pb[bb], Hb.planeNX = pb[bb + 1], Hb.planePY = pb[bb + 2], Hb.planeNY = pb[bb + 3], Hb.planePZ = pb[bb + 4], Hb.planeNZ = pb[bb + 5]
+        }, this.chunks.set(tt, qt), this.writeSlot(qt)), qt.material = tt.material ? this.materialFor(tt.material) : null, qt.packed = !!jt.packedVertices, qt.vertexCount = (0, lD.e)(jt), qt.faceCount = qt.vertexCount / 4;
+        const Kt = null !== (dt = jt.faceGroups) && void 0 !== dt ? dt : null;
+        if (qt.faceGroups = Kt, Kt) {
+          const tt = ED.j;
+          qt.planePX = Kt[tt], qt.planeNX = Kt[tt + 1], qt.planePY = Kt[tt + 2], qt.planeNY = Kt[tt + 3], qt.planePZ = Kt[tt + 4], qt.planeNZ = Kt[tt + 5]
         }
-        this.drawWhole(Hb), 0 !== Hb.faceCount && (this.geometry.set(Hb, wb) ? (Hb.packed && this.slots.setFaces(Hb.slot, Hb.vertices.start + Hb.faceCount, Hb.faceCount), wb.UC && this.setChunkMeshLight(bb, wb.UC)) : this.warnOnce("tooBig", `Lite terrain: a chunk of ${Hb.vertexCount} vertices is more than a buffer may hold, and is left out.`))
+        this.drawWhole(qt), 0 !== qt.faceCount && (this.geometry.set(qt, jt) ? (qt.packed && this.slots.setFaces(qt.slot, qt.vertices.start + qt.faceCount, qt.faceCount), jt.II && this.setChunkMeshLight(tt, jt.II)) : this.warnOnce("tooBig", `Lite terrain: a chunk of ${qt.vertexCount} vertices is more than a buffer may hold, and is left out.`))
       }
-      setChunkMeshLight(bb, wb) {
-        const Mb = this.chunks.get(bb);
-        Mb && this.geometry.setLight(Mb, wb)
+      setChunkMeshLight(tt, jt) {
+        const bt = this.chunks.get(tt);
+        bt && this.geometry.setLight(bt, jt)
       }
       drawStats() {
-        let bb = this.transparent.length;
-        for (const wb of this.opaqueBatches) bb += wb.meshes.length;
+        let tt = this.transparent.length;
+        for (const jt of this.opaqueBatches) tt += jt.meshes.length;
         return {
-          drawn: bb,
+          drawn: tt,
           loaded: this.chunks.size,
           triangles: this.submittedTriangles,
           visCulled: this.visCulledParts,
@@ -6349,559 +6349,559 @@ export const modules = {
       get buffersAwaitingVerdict() {
         return this.geometry.buffersAwaitingVerdict
       }
-      removeChunkMesh(bb) {
-        const wb = this.chunks.get(bb);
-        wb && (this.geometry.release(wb), this.slots.release(wb.slot), this.chunks.delete(bb))
+      removeChunkMesh(tt) {
+        const jt = this.chunks.get(tt);
+        jt && (this.geometry.release(jt), this.slots.release(jt.slot), this.chunks.delete(tt))
       }
-      remeshLost(bb, wb) {
-        this.geometry.release(wb), wb.lostRetryAt = performance.now() + Math.min(6e4, 1e3 * 2 ** wb.lostRemeshes++);
-        const Mb = bb.XO,
-          [eb, Hb, pb] = Mb.sHb(wb.origin[0], wb.origin[1], wb.origin[2]),
-          Vb = Mb.CE.EE(eb, Hb, pb);
-        Vb && (Vb.UE = !0, Vb.BE = !0, Mb.tE(Vb, !1))
+      remeshLost(tt, jt) {
+        this.geometry.release(jt), jt.lostRetryAt = performance.now() + Math.min(6e4, 1e3 * 2 ** jt.lostRemeshes++);
+        const bt = tt.OJ,
+          [dt, qt, Kt] = bt.sqt(jt.origin[0], jt.origin[1], jt.origin[2]),
+          Wt = bt.nT.oT(dt, qt, Kt);
+        Wt && (Wt.IT = !0, Wt.iT = !0, bt.TT(Wt, !1))
       }
-      chooseFaceRanges(bb, wb, Mb) {
-        const eb = this.faceRanges;
-        bb.faceMask = Mb, bb.rangeCount = (0, ug.m)(wb, Mb, eb), bb.first0 = eb[0], bb.count0 = eb[1], bb.first1 = eb[2], bb.count1 = eb[3]
+      chooseFaceRanges(tt, jt, bt) {
+        const dt = this.faceRanges;
+        tt.faceMask = bt, tt.rangeCount = (0, FD.n)(jt, bt, dt), tt.first0 = dt[0], tt.count0 = dt[1], tt.first1 = dt[2], tt.count1 = dt[3]
       }
-      drawWhole(bb) {
-        bb.faceMask = -1, bb.faceEpoch = -1, bb.rangeCount = 1, bb.first0 = 0, bb.count0 = bb.faceCount
+      drawWhole(tt) {
+        tt.faceMask = -1, tt.faceEpoch = -1, tt.rangeCount = 1, tt.first0 = 0, tt.count0 = tt.faceCount
       }
-      writeSlot(bb) {
-        const [wb, Mb, eb] = this.originOffset;
-        this.slots.set(bb.slot, bb.origin[0] - wb, bb.origin[1] - Mb, bb.origin[2] - eb, bb.visibility)
+      writeSlot(tt) {
+        const [jt, bt, dt] = this.originOffset;
+        this.slots.set(tt.slot, tt.origin[0] - jt, tt.origin[1] - bt, tt.origin[2] - dt, tt.visibility)
       }
-      materialFor(bb) {
-        const wb = this.materials.get(bb);
-        if (wb) return wb;
-        const Mb = xg(bb);
-        if (!Mb) return this.warnOnce(`material:${bb.name}`, `Lite terrain cannot draw material "${bb.name}"; its chunks are skipped.`), null;
+      materialFor(tt) {
+        const jt = this.materials.get(tt);
+        if (jt) return jt;
+        const bt = YD(tt);
+        if (!bt) return this.warnOnce(`material:${tt.name}`, `Lite terrain cannot draw material "${tt.name}"; its chunks are skipped.`), null;
         const {
-          model: eb,
-          atlas: Hb,
-          texture: pb,
-          animated: Vb,
-          uniformData: gb
-        } = Mb, lb = {
+          model: dt,
+          atlas: qt,
+          texture: Kt,
+          animated: Wt,
+          uniformData: Dt
+        } = bt, Qt = {
           id: this.materials.size,
-          model: eb,
-          texture: pb,
-          animated: Vb,
-          uniformData: gb,
+          model: dt,
+          texture: Kt,
+          animated: Wt,
+          uniformData: Dt,
           uniformBuffer: this.device.createBuffer({
-            label: `terrain-material-${bb.name}`,
-            size: gb.byteLength,
+            label: `terrain-material-${tt.name}`,
+            size: Dt.byteLength,
             usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST
           }),
-          liquid: Mb.liquid,
-          customRenderMat: Mb.customRenderMat,
+          liquid: bt.liquid,
+          customRenderMat: bt.customRenderMat,
           atlasCount: 0,
-          W4: 0,
+          qtt: 0,
           atlasLayers: 0,
           bindGroup: null,
           bindGroupLayout: null,
           ready: Promise.resolve(),
           pipelineIds: [null, null, null, null]
         };
-        return this.materials.set(bb, lb), this.device.queue.writeBuffer(lb.uniformBuffer, 0, gb), lb.ready = this.createMaterialBindGroup(lb, Hb).catch((wb => {
-          console.error(`Lite terrain failed to load the textures of material "${bb.name}"`, wb)
-        })), lb
+        return this.materials.set(tt, Qt), this.device.queue.writeBuffer(Qt.uniformBuffer, 0, Dt), Qt.ready = this.createMaterialBindGroup(Qt, qt).catch((jt => {
+          console.error(`Lite terrain failed to load the textures of material "${tt.name}"`, jt)
+        })), Qt
       }
-      materialLayout(bb) {
-        const wb = function(bb) {
-            const wb = ["uniforms"];
-            if ("atlas" === bb.texture) {
-              bb.animated && wb.push("animData"), wb.push("sampler");
-              for (let Mb = 0; Mb < bb.atlasCount; Mb++) wb.push("textureArray")
-            } else "single" === bb.texture && wb.push("sampler", "texture");
-            return wb
-          }(bb),
-          Mb = wb.join(",");
-        let eb = this.materialLayouts.get(Mb);
-        if (!eb) {
-          const bb = GPUShaderStage.FRAGMENT;
-          eb = this.device.createBindGroupLayout({
-            label: `terrain-material-${Mb}`,
-            entries: wb.map(((wb, Mb) => {
-              switch (wb) {
+      materialLayout(tt) {
+        const jt = function(tt) {
+            const jt = ["uniforms"];
+            if ("atlas" === tt.texture) {
+              tt.animated && jt.push("animData"), jt.push("sampler");
+              for (let bt = 0; bt < tt.atlasCount; bt++) jt.push("textureArray")
+            } else "single" === tt.texture && jt.push("sampler", "texture");
+            return jt
+          }(tt),
+          bt = jt.join(",");
+        let dt = this.materialLayouts.get(bt);
+        if (!dt) {
+          const tt = GPUShaderStage.FRAGMENT;
+          dt = this.device.createBindGroupLayout({
+            label: `terrain-material-${bt}`,
+            entries: jt.map(((jt, bt) => {
+              switch (jt) {
                 case "uniforms":
                   return {
-                    binding: Mb, visibility: GPUShaderStage.VERTEX | bb, buffer: {
+                    binding: bt, visibility: GPUShaderStage.VERTEX | tt, buffer: {
                       type: "uniform"
                     }
                   };
                 case "animData":
                   return {
-                    binding: Mb, visibility: GPUShaderStage.VERTEX | bb, buffer: {
+                    binding: bt, visibility: GPUShaderStage.VERTEX | tt, buffer: {
                       type: "read-only-storage"
                     }
                   };
                 case "sampler":
                   return {
-                    binding: Mb, visibility: bb, sampler: {
+                    binding: bt, visibility: tt, sampler: {
                       type: "filtering"
                     }
                   };
                 case "texture":
                   return {
-                    binding: Mb, visibility: bb, texture: {
+                    binding: bt, visibility: tt, texture: {
                       sampleType: "float",
                       viewDimension: "2d"
                     }
                   };
                 case "textureArray":
                   return {
-                    binding: Mb, visibility: bb, texture: {
+                    binding: bt, visibility: tt, texture: {
                       sampleType: "float",
                       viewDimension: "2d-array"
                     }
                   }
               }
             }))
-          }), this.materialLayouts.set(Mb, eb)
+          }), this.materialLayouts.set(bt, dt)
         }
-        return eb
+        return dt
       }
-      async createMaterialBindGroup(bb, wb) {
-        const Mb = [{
-          buffer: bb.uniformBuffer
+      async createMaterialBindGroup(tt, jt) {
+        const bt = [{
+          buffer: tt.uniformBuffer
         }];
-        if (wb) {
-          const eb = await ww(this.device, wb.sources);
-          bb.atlasCount = eb.length, bb.W4 = eb[0].layerWidth, bb.atlasLayers = eb[0].layers, wb.animDataPerTex && Mb.push({
-            buffer: Pb(this.device, Float32Array.from(wb.animDataPerTex), GPUBufferUsage.STORAGE, "terrain-anim")
-          }), Mb.push(this.sampler);
-          for (const bb of eb) Mb.push(bb.texture.createView({
+        if (jt) {
+          const dt = await bj(this.device, jt.sources);
+          tt.atlasCount = dt.length, tt.qtt = dt[0].layerWidth, tt.atlasLayers = dt[0].layers, jt.animDataPerTex && bt.push({
+            buffer: Lt(this.device, Float32Array.from(jt.animDataPerTex), GPUBufferUsage.STORAGE, "terrain-anim")
+          }), bt.push(this.sampler);
+          for (const tt of dt) bt.push(tt.texture.createView({
             dimension: "2d-array"
           }))
-        } else if ("single" === bb.texture) {
+        } else if ("single" === tt.texture) {
           const {
-            url: wb
-          } = bb.model.diffuseTexture.source, {
-            pixels: eb,
-            width: Hb,
-            height: pb
-          } = await bw(wb);
-          Mb.push(this.sampler), Mb.push(yb(this.device, eb, Hb, pb, 1, `terrain-${wb}`).createView({
+            url: jt
+          } = tt.model.diffuseTexture.source, {
+            pixels: dt,
+            width: qt,
+            height: Kt
+          } = await jj(jt);
+          bt.push(this.sampler), bt.push(ft(this.device, dt, qt, Kt, 1, `terrain-${jt}`).createView({
             dimension: "2d"
           }))
         }
-        const eb = this.materialLayout(this.programKey(bb, !1));
-        bb.bindGroupLayout = eb, bb.bindGroup = this.device.createBindGroup({
-          label: `terrain-material-${bb.model.name}`,
-          layout: eb,
-          entries: Mb.map(((bb, wb) => ({
-            binding: wb,
-            resource: bb
+        const dt = this.materialLayout(this.programKey(tt, !1));
+        tt.bindGroupLayout = dt, tt.bindGroup = this.device.createBindGroup({
+          label: `terrain-material-${tt.model.name}`,
+          layout: dt,
+          entries: bt.map(((tt, jt) => ({
+            binding: jt,
+            resource: tt
           })))
         })
       }
-      programKey(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const eb = Mb ? Mb.lighting : this.lighting,
-          Hb = Mb ? Mb.LC : this.LC,
-          pb = {
-            texture: bb.texture,
-            atlasCount: bb.atlasCount,
-            W4: bb.W4,
-            atlasLayers: bb.atlasLayers,
-            animated: bb.animated,
-            alphaTest: bb.model.transparencyMode === Kb.s.alphaTest,
-            lighting: eb,
-            dirLightCount: Mb ? Mb.dirLightCount : this.dirLightCount,
-            packed: wb
+      programKey(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const dt = bt ? bt.lighting : this.lighting,
+          qt = bt ? bt.JI : this.JI,
+          Kt = {
+            texture: tt.texture,
+            atlasCount: tt.atlasCount,
+            qtt: tt.qtt,
+            atlasLayers: tt.atlasLayers,
+            animated: tt.animated,
+            alphaTest: tt.model.transparencyMode === vt.q.alphaTest,
+            lighting: dt,
+            dirLightCount: bt ? bt.dirLightCount : this.dirLightCount,
+            packed: jt
           };
-        if (!Hb) return pb;
-        const Vb = this.shaderPackFields(bb, Hb),
-          gb = "atlas" === bb.texture && bb.model.transparencyMode === Kb.s.opaque && De(Vb.packVariant);
+        if (!qt) return Kt;
+        const Wt = this.shaderPackFields(tt, qt),
+          Dt = "atlas" === tt.texture && tt.model.transparencyMode === vt.q.opaque && Hd(Wt.packVariant);
         return {
-          ...pb,
-          ...Vb,
-          alphaTest: pb.alphaTest || gb
+          ...Kt,
+          ...Wt,
+          alphaTest: Kt.alphaTest || Dt
         }
       }
-      shaderPackFields(bb, wb) {
-        const Mb = this.packVariant(bb, wb);
-        return void 0 === Mb ? re : {
-          packVariant: Mb,
-          liquid: bb.liquid
+      shaderPackFields(tt, jt) {
+        const bt = this.packVariant(tt, jt);
+        return void 0 === bt ? Sd : {
+          packVariant: bt,
+          liquid: tt.liquid
         }
       }
-      packVariant(bb, wb) {
-        return bb.customRenderMat ? void 0 : function(bb, wb) {
-          const Mb = bb ? bb.defineFor(wb ? "liquid" : "terrain") : 0;
-          return 0 === Mb ? void 0 : Mb
-        }(wb, bb.liquid)
+      packVariant(tt, jt) {
+        return tt.customRenderMat ? void 0 : function(tt, jt) {
+          const bt = tt ? tt.defineFor(jt ? "liquid" : "terrain") : 0;
+          return 0 === bt ? void 0 : bt
+        }(jt, tt.liquid)
       }
-      isBlended(bb) {
-        return bb.model.transparencyMode === Kb.s.alphaBlend
+      isBlended(tt) {
+        return tt.model.transparencyMode === vt.q.alphaBlend
       }
-      shaderModule(bb, wb) {
-        let Mb = this.modules.get(bb);
-        return Mb || (Mb = this.device.createShaderModule({
-          label: wb,
-          code: bb
-        }), this.modules.set(bb, Mb)), Mb
+      shaderModule(tt, jt) {
+        let bt = this.modules.get(tt);
+        return bt || (bt = this.device.createShaderModule({
+          label: jt,
+          code: tt
+        }), this.modules.set(tt, bt)), bt
       }
-      pipelineFor(bb, wb, Mb) {
-        let eb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (!bb.bindGroupLayout) return null;
-        if (!eb) return this.pipelineOf(bb, wb, Mb);
-        const Hb = this.pipelineIdNow(bb, wb, !0, Mb),
-          pb = this.pipelines.get(Hb);
-        if (pb) return pb;
-        const Vb = this.pipelineOf(bb, wb, Mb);
-        return Vb && void 0 === pb && this.startPipeline(Hb, bb, {
-          ...this.programKey(bb, wb),
-          resting: eb
-        }, Mb), Vb
+      pipelineFor(tt, jt, bt) {
+        let dt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (!tt.bindGroupLayout) return null;
+        if (!dt) return this.pipelineOf(tt, jt, bt);
+        const qt = this.pipelineIdNow(tt, jt, !0, bt),
+          Kt = this.pipelines.get(qt);
+        if (Kt) return Kt;
+        const Wt = this.pipelineOf(tt, jt, bt);
+        return Wt && void 0 === Kt && this.startPipeline(qt, tt, {
+          ...this.programKey(tt, jt),
+          resting: dt
+        }, bt), Wt
       }
-      pipelineOf(bb, wb, Mb) {
-        const eb = this.pipelineIdNow(bb, wb, !1, Mb),
-          Hb = this.pipelines.get(eb);
-        return void 0 !== Hb ? Hb : (this.startPipeline(eb, bb, this.programKey(bb, wb), Mb), null)
+      pipelineOf(tt, jt, bt) {
+        const dt = this.pipelineIdNow(tt, jt, !1, bt),
+          qt = this.pipelines.get(dt);
+        return void 0 !== qt ? qt : (this.startPipeline(dt, tt, this.programKey(tt, jt), bt), null)
       }
-      pipelineIdNow(bb, wb, Mb, eb) {
+      pipelineIdNow(tt, jt, bt, dt) {
         const {
-          lighting: Hb,
-          dirLightCount: pb
+          lighting: qt,
+          dirLightCount: Kt
         } = this, {
-          transparencyMode: Vb,
-          backFaceCulling: gb
-        } = bb.model, lb = this.packVariant(bb, this.LC), Lb = (wb ? 2 : 0) + (Mb ? 1 : 0), Ib = bb.pipelineIds[Lb];
-        if (null !== Ib && Ib.lighting === Hb && Ib.dirLightCount === pb && Ib.packVariant === lb && Ib.transparencyMode === Vb && Ib.cull === gb && Ib.atlasCount === bb.atlasCount && Ib.W4 === bb.W4 && Ib.atlasLayers === bb.atlasLayers && Ib.colorFormat === eb._colorFormat && Ib.depthStencilFormat === eb._depthStencilFormat && Ib.sampleCount === eb._sampleCount) return Ib.id;
-        const Ob = this.programKey(bb, wb),
-          Ub = this.pipelineId(bb, Mb ? {
-            ...Ob,
-            resting: Mb
-          } : Ob, eb);
-        return bb.pipelineIds[Lb] = {
-          id: Ub,
-          lighting: Hb,
-          dirLightCount: pb,
-          packVariant: lb,
-          transparencyMode: Vb,
-          cull: gb,
-          atlasCount: bb.atlasCount,
-          W4: bb.W4,
-          atlasLayers: bb.atlasLayers,
-          colorFormat: eb._colorFormat,
-          depthStencilFormat: eb._depthStencilFormat,
-          sampleCount: eb._sampleCount
-        }, Ub
+          transparencyMode: Wt,
+          backFaceCulling: Dt
+        } = tt.model, Qt = this.packVariant(tt, this.JI), Ct = (jt ? 2 : 0) + (bt ? 1 : 0), Jt = tt.pipelineIds[Ct];
+        if (null !== Jt && Jt.lighting === qt && Jt.dirLightCount === Kt && Jt.packVariant === Qt && Jt.transparencyMode === Wt && Jt.cull === Dt && Jt.atlasCount === tt.atlasCount && Jt.qtt === tt.qtt && Jt.atlasLayers === tt.atlasLayers && Jt.colorFormat === dt._colorFormat && Jt.depthStencilFormat === dt._depthStencilFormat && Jt.sampleCount === dt._sampleCount) return Jt.id;
+        const Vt = this.programKey(tt, jt),
+          pt = this.pipelineId(tt, bt ? {
+            ...Vt,
+            resting: bt
+          } : Vt, dt);
+        return tt.pipelineIds[Ct] = {
+          id: pt,
+          lighting: qt,
+          dirLightCount: Kt,
+          packVariant: Qt,
+          transparencyMode: Wt,
+          cull: Dt,
+          atlasCount: tt.atlasCount,
+          qtt: tt.qtt,
+          atlasLayers: tt.atlasLayers,
+          colorFormat: dt._colorFormat,
+          depthStencilFormat: dt._depthStencilFormat,
+          sampleCount: dt._sampleCount
+        }, pt
       }
-      pipelineId(bb, wb, Mb) {
-        return el(wb, this.isBlended(bb), bb.model.backFaceCulling, Mb)
+      pipelineId(tt, jt, bt) {
+        return qa(jt, this.isBlended(tt), tt.model.backFaceCulling, bt)
       }
-      pipelineBuild(bb, wb, Mb) {
-        var eb;
-        const Hb = this.pipelineId(bb, wb, Mb);
-        return null !== (eb = this.builds.get(Hb)) && void 0 !== eb ? eb : this.startPipeline(Hb, bb, wb, Mb)
+      pipelineBuild(tt, jt, bt) {
+        var dt;
+        const qt = this.pipelineId(tt, jt, bt);
+        return null !== (dt = this.builds.get(qt)) && void 0 !== dt ? dt : this.startPipeline(qt, tt, jt, bt)
       }
-      startPipeline(bb, wb, Mb, eb) {
-        var Hb;
-        this.pipelines.set(bb, null);
-        const pb = ke(Mb),
-          Vb = this.isBlended(wb),
-          gb = this.shadowMask && eb._depthStencilFormat ? function(bb, wb, Mb, eb) {
-            if (void 0 === bb.packVariant || bb.liquid || wb) return "none";
-            const Hb = (0, Tw.i)(bb.packVariant);
-            return null === Hb || void 0 === Hb || !Hb.sunShadow || !Ve(Hb, Mb) || Hb.discards || bb.alphaTest && De(bb.packVariant) ? "none" : eb ? "edge" : "plain"
-          }(Mb, Vb, !!this.sunShadow, eb._sampleCount > 1) : "none";
-        let lb;
+      startPipeline(tt, jt, bt, dt) {
+        var qt;
+        this.pipelines.set(tt, null);
+        const Kt = jq(bt),
+          Wt = this.isBlended(jt),
+          Dt = this.shadowMask && dt._depthStencilFormat ? function(tt, jt, bt, dt) {
+            if (void 0 === tt.packVariant || tt.liquid || jt) return "none";
+            const qt = (0, wj.f)(tt.packVariant);
+            return null === qt || void 0 === qt || !qt.sunShadow || !Wd(qt, bt) || qt.discards || tt.alphaTest && Hd(tt.packVariant) ? "none" : dt ? "edge" : "plain"
+          }(bt, Wt, !!this.sunShadow, dt._sampleCount > 1) : "none";
+        let Qt;
         try {
-          lb = bH(Mb, !!this.sunShadow, gb)
-        } catch (Fb) {
-          if (!fe(Mb)) throw Fb;
-          return this.failedPackBuild(bb, Mb, pb, Fb)
+          Qt = bq(bt, !!this.sunShadow, Dt)
+        } catch (ot) {
+          if (!ed(bt)) throw ot;
+          return this.failedPackBuild(tt, bt, Kt, ot)
         }
-        const Lb = this.shaderModule(lb, pb),
-          Ib = [];
-        Mb.packed || (Ib.push(function(bb, wb) {
-          const Mb = [{
-            shaderLocation: Tg.position,
-            offset: nw.f.pH,
+        const Ct = this.shaderModule(Qt, Kt),
+          Jt = [];
+        bt.packed || (Jt.push(function(tt, jt) {
+          const bt = [{
+            shaderLocation: AD.position,
+            offset: Lj.d.Wq,
             format: "float32x3"
           }, {
-            shaderLocation: Tg.normal,
-            offset: nw.f.normalOffset,
+            shaderLocation: AD.normal,
+            offset: Lj.d.normalOffset,
             format: "snorm8x4"
           }, {
-            shaderLocation: Tg.color,
-            offset: nw.f.colorOffset,
+            shaderLocation: AD.color,
+            offset: Lj.d.colorOffset,
             format: "unorm8x4"
           }];
-          return bb && Mb.push({
-            shaderLocation: Tg.uv,
-            offset: nw.f.uvOffset,
+          return tt && bt.push({
+            shaderLocation: AD.uv,
+            offset: Lj.d.uvOffset,
             format: "float32x2"
-          }), wb && Mb.push({
-            shaderLocation: Tg.blockFlagWords,
-            offset: nw.f.normalOffset,
+          }), jt && bt.push({
+            shaderLocation: AD.blockFlagWords,
+            offset: Lj.d.normalOffset,
             format: "uint32x2"
           }), {
-            arrayStride: nw.f.strideWithoutAtlas,
+            arrayStride: Lj.d.strideWithoutAtlas,
             stepMode: "vertex",
-            attributes: Mb
+            attributes: bt
           }
-        }("none" !== Mb.texture, fe(Mb))), Mb.lighting && Ib.push(bl));
-        const Ob = wb.model.backFaceCulling,
-          Ub = {
-            label: pb,
+        }("none" !== bt.texture, ed(bt))), bt.lighting && Jt.push(ja));
+        const Vt = jt.model.backFaceCulling,
+          pt = {
+            label: Kt,
             layout: this.device.createPipelineLayout({
-              bindGroupLayouts: [this.sceneLayout, this.frameLayout, wb.bindGroupLayout, ...np(this.device, Mb, !!this.sunShadow, "none" !== gb)]
+              bindGroupLayouts: [this.sceneLayout, this.frameLayout, jt.bindGroupLayout, ...kK(this.device, bt, !!this.sunShadow, "none" !== Dt)]
             }),
             vertex: {
-              module: Lb,
+              module: Ct,
               entryPoint: "mainVertex",
-              buffers: Ib
+              buffers: Jt
             },
-            fragment: sw({
-              module: Lb,
+            fragment: ij({
+              module: Ct,
               entryPoint: "mainFragment"
-            }, eb, Vb ? wl : null),
-            depthStencil: eb._depthStencilFormat ? {
-              format: eb._depthStencilFormat,
-              depthCompare: null !== (Hb = eb._depthCompare) && void 0 !== Hb ? Hb : jw,
+            }, dt, Wt ? ba : null),
+            depthStencil: dt._depthStencilFormat ? {
+              format: dt._depthStencilFormat,
+              depthCompare: null !== (qt = dt._depthCompare) && void 0 !== qt ? qt : Nj,
               depthWriteEnabled: !0
             } : void 0,
             multisample: {
-              count: eb._sampleCount
+              count: dt._sampleCount
             },
             primitive: {
               topology: "triangle-list",
               frontFace: "ccw",
-              cullMode: Ob ? "back" : "none"
+              cullMode: Vt ? "back" : "none"
             }
           },
-          tb = Mb.resting ? 0 : 1;
-        this.compiling += tb;
-        const Cb = "none" === gb ? this.device.createRenderPipelineAsync(Ub) : this.startMaskPipelines(Lb, Ub, "edge" === gb);
-        Cb.then((wb => {
-          this.compiling -= tb, this.pipelines.set(bb, wb)
-        }), (bb => {
-          this.compiling -= tb, console.error(`Lite terrain pipeline ${pb} failed`, bb), ag(this.device, Mb, pb, Lb, bb)
+          It = bt.resting ? 0 : 1;
+        this.compiling += It;
+        const Tt = "none" === Dt ? this.device.createRenderPipelineAsync(pt) : this.startMaskPipelines(Ct, pt, "edge" === Dt);
+        Tt.then((jt => {
+          this.compiling -= It, this.pipelines.set(tt, jt)
+        }), (tt => {
+          this.compiling -= It, console.error(`Lite terrain pipeline ${Kt} failed`, tt), XD(this.device, bt, Kt, Ct, tt)
         }));
-        const Eb = {
-          name: pb,
-          module: Lb,
-          built: Cb
+        const nt = {
+          name: Kt,
+          module: Ct,
+          built: Tt
         };
-        return this.builds.set(bb, Eb), Eb
+        return this.builds.set(tt, nt), nt
       }
-      startMaskPipelines(bb, wb, Mb) {
-        const eb = wb.depthStencil,
-          Hb = this.device.createRenderPipelineAsync(Mb ? wb : {
-            ...wb,
+      startMaskPipelines(tt, jt, bt) {
+        const dt = jt.depthStencil,
+          qt = this.device.createRenderPipelineAsync(bt ? jt : {
+            ...jt,
             depthStencil: {
-              ...eb,
+              ...dt,
               depthCompare: "equal",
               depthWriteEnabled: !1
             }
           }),
-          pb = this.device.createRenderPipelineAsync({
-            ...wb,
-            label: `${wb.label}-prepass`,
+          Kt = this.device.createRenderPipelineAsync({
+            ...jt,
+            label: `${jt.label}-prepass`,
             fragment: {
-              module: bb,
+              module: tt,
               entryPoint: "prepassFragment",
               targets: [{
-                format: fg
+                format: mD
               }]
             },
             multisample: {
               count: 1
             }
           });
-        return Promise.all([Hb, pb]).then((bb => {
-          let [wb, Mb] = bb;
-          return this.prepassOf.set(wb, Mb), this.maskPipelines++, wb
+        return Promise.all([qt, Kt]).then((tt => {
+          let [jt, bt] = tt;
+          return this.prepassOf.set(jt, bt), this.maskPipelines++, jt
         }))
       }
-      failedPackBuild(bb, wb, Mb, eb) {
-        console.error(`Lite terrain pipeline ${Mb} failed`, eb), ag(this.device, wb, Mb, null, eb);
-        const Hb = Promise.reject(eb);
-        Hb.catch((() => {}));
-        const pb = {
-          name: Mb,
+      failedPackBuild(tt, jt, bt, dt) {
+        console.error(`Lite terrain pipeline ${bt} failed`, dt), XD(this.device, jt, bt, null, dt);
+        const qt = Promise.reject(dt);
+        qt.catch((() => {}));
+        const Kt = {
+          name: bt,
           module: null,
-          built: Hb
+          built: qt
         };
-        return this.builds.set(bb, pb), pb
+        return this.builds.set(tt, Kt), Kt
       }
-      checkShaderPack(bb) {
-        return Qg(bb, {
+      checkShaderPack(tt) {
+        return PD(tt, {
           device: this.device,
           target: this.target,
-          material: bb => this.materialFor(bb),
-          programKey: (bb, wb, Mb) => this.programKey(bb, wb, Mb),
-          pipelineBuild: (bb, wb, Mb) => this.pipelineBuild(bb, wb, Mb)
+          material: tt => this.materialFor(tt),
+          programKey: (tt, jt, bt) => this.programKey(tt, jt, bt),
+          pipelineBuild: (tt, jt, bt) => this.pipelineBuild(tt, jt, bt)
         })
       }
-      createBinding(bb, wb, Mb) {
-        return this.target = wb, {
-          renderable: bb,
-          pipeline: Dw(this.device, wb),
-          draw: bb => {
+      createBinding(tt, jt, bt) {
+        return this.target = jt, {
+          renderable: tt,
+          pipeline: Mj(this.device, jt),
+          draw: tt => {
             this.geometry.setDrawing(!0);
             try {
-              return Mb ? this.drawTransparent(bb, wb) : this.drawOpaque(bb, wb)
+              return bt ? this.drawTransparent(tt, jt) : this.drawOpaque(tt, jt)
             } finally {
               this.geometry.setDrawing(!1)
             }
           }
         }
       }
-      prepare(bb, wb) {
-        var Mb, eb, Hb, pb;
+      prepare(tt, jt) {
+        var bt, dt, qt, Kt;
         const {
-          hU: Vb
-        } = bb;
-        this.lighting = bb.YE;
-        const gb = (0, hg.u)(wb);
-        this.dirLightCount = Math.min(gb, 4), this.LC = null !== (Mb = Vb.LC) && void 0 !== Mb ? Mb : null, gb > 4 && this.warnOnce("dirLights", "Lite terrain lights with the first 4 directional lights only."), this.writeFrameUniforms(bb, wb), this.animateMaterials(wb.animTick);
-        const lb = Vb.SU,
-          Lb = lb[0] !== this.originOffset[0] || lb[1] !== this.originOffset[1] || lb[2] !== this.originOffset[2];
-        Lb && (this.originOffset[0] = lb[0], this.originOffset[1] = lb[1], this.originOffset[2] = lb[2]);
-        const Ib = wb.eye;
-        this.eye[0] = Ib[0], this.eye[1] = Ib[1], this.eye[2] = Ib[2], this.writeShaderPackInputs();
-        const Ob = wb.projectionMatrix,
-          Ub = 0 === Ob[15];
-        let tb = 0;
-        (Lb || this.eye[0] !== this.faceEye[0] || this.eye[1] !== this.faceEye[1] || this.eye[2] !== this.faceEye[2]) && (this.faceEpoch++, this.faceEye[0] = this.eye[0], this.faceEye[1] = this.eye[1], this.faceEye[2] = this.eye[2]);
+          BV: Wt
+        } = tt;
+        this.lighting = tt.sT;
+        const Dt = (0, zD.q)(jt);
+        this.dirLightCount = Math.min(Dt, 4), this.JI = null !== (bt = Wt.JI) && void 0 !== bt ? bt : null, Dt > 4 && this.warnOnce("dirLights", "Lite terrain lights with the first 4 directional lights only."), this.writeFrameUniforms(tt, jt), this.animateMaterials(jt.animTick);
+        const Qt = Wt.ZV,
+          Ct = Qt[0] !== this.originOffset[0] || Qt[1] !== this.originOffset[1] || Qt[2] !== this.originOffset[2];
+        Ct && (this.originOffset[0] = Qt[0], this.originOffset[1] = Qt[1], this.originOffset[2] = Qt[2]);
+        const Jt = jt.eye;
+        this.eye[0] = Jt[0], this.eye[1] = Jt[1], this.eye[2] = Jt[2], this.writeShaderPackInputs();
+        const Vt = jt.projectionMatrix,
+          pt = 0 === Vt[15];
+        let It = 0;
+        (Ct || this.eye[0] !== this.faceEye[0] || this.eye[1] !== this.faceEye[1] || this.eye[2] !== this.faceEye[2]) && (this.faceEpoch++, this.faceEye[0] = this.eye[0], this.faceEye[1] = this.eye[1], this.faceEye[2] = this.eye[2]);
         let {
-          faceEpoch: Cb
+          faceEpoch: Tt
         } = this;
-        Yw(this.transparentRenderable._worldCenter, wb, rw), this.resetBatches(Ub), this.transparent.length = 0, this.unlit.length = 0;
-        const Eb = Vb.XO.lO,
-          Fb = Eb / 2 * Math.sqrt(3);
-        let Bb = 0;
-        const sb = !!this.LC && Re(this.LC.defineFor("liquid"));
-        let mb = !1;
-        const hb = null !== (eb = null === (Hb = Vb.fR) || void 0 === Hb ? void 0 : Hb.visibility) && void 0 !== eb ? eb : null,
-          zb = this.visCull && Ub && 0 === this.compiling && null !== hb && Vb.XO.Lpb[0] >= this.visCullMinDistance ? this.target : null,
-          Xb = this.visPassable,
-          xb = this.visCandidates,
-          jb = this.visCandidateBatches;
-        Xb.clear(), this.visBatchDraws.clear(), this.visDrawsMaterial = null;
-        let Kb = 0;
+        Hj(this.transparentRenderable._worldCenter, jt, Oj), this.resetBatches(pt), this.transparent.length = 0, this.unlit.length = 0;
+        const nt = Wt.OJ.pJ,
+          ot = nt / 2 * Math.sqrt(3);
+        let rt = 0;
+        const it = !!this.JI && Md(this.JI.defineFor("liquid"));
+        let Rt = !1;
+        const zt = null !== (dt = null === (qt = Wt.ZN) || void 0 === qt ? void 0 : qt.visibility) && void 0 !== dt ? dt : null,
+          lt = this.visCull && pt && 0 === this.compiling && null !== zt && Wt.OJ.NKt[0] >= this.visCullMinDistance ? this.target : null,
+          Bt = this.visPassable,
+          Yt = this.visCandidates,
+          Nt = this.visCandidateBatches;
+        Bt.clear(), this.visBatchDraws.clear(), this.visDrawsMaterial = null;
+        let vt = 0;
         this.visCulledParts = 0, this.visCulledTriangles = 0;
-        let rb = 0;
-        const Rb = (bb, Mb) => {
-          if (!Mb) return this.transparent.push(bb), void(rb += 2 * bb.faceCount);
-          if (null !== bb.faceGroups && Mb.faceCull) {
-            if (0 === tb && (tb = (0, ug.c)(Ob, wb.renderWidth, wb.renderHeight), tb !== this.faceFocalPx && (this.faceFocalPx = tb, Cb = ++this.faceEpoch)), bb.faceEpoch !== Cb) {
-              bb.faceEpoch = Cb;
-              const wb = Math.sqrt(bb.distance) + Fb,
-                Mb = (0, ug.j)(bb.planePX, bb.planeNX, bb.planePY, bb.planeNY, bb.planePZ, bb.planeNZ, this.eye[0] - (bb.origin[0] - this.originOffset[0]), this.eye[1] - (bb.origin[1] - this.originOffset[1]), this.eye[2] - (bb.origin[2] - this.originOffset[2]), (0, ug.g)(wb, tb));
-              Mb !== bb.faceMask && this.chooseFaceRanges(bb, bb.faceGroups, Mb)
+        let Ot = 0;
+        const St = (tt, bt) => {
+          if (!bt) return this.transparent.push(tt), void(Ot += 2 * tt.faceCount);
+          if (null !== tt.faceGroups && bt.faceCull) {
+            if (0 === It && (It = (0, FD.d)(Vt, jt.renderWidth, jt.renderHeight), It !== this.faceFocalPx && (this.faceFocalPx = It, Tt = ++this.faceEpoch)), tt.faceEpoch !== Tt) {
+              tt.faceEpoch = Tt;
+              const jt = Math.sqrt(tt.distance) + ot,
+                bt = (0, FD.k)(tt.planePX, tt.planeNX, tt.planePY, tt.planeNY, tt.planePZ, tt.planeNZ, this.eye[0] - (tt.origin[0] - this.originOffset[0]), this.eye[1] - (tt.origin[1] - this.originOffset[1]), this.eye[2] - (tt.origin[2] - this.originOffset[2]), (0, FD.g)(jt, It));
+              bt !== tt.faceMask && this.chooseFaceRanges(tt, tt.faceGroups, bt)
             }
-            if (0 === bb.rangeCount) return
-          } else - 1 !== bb.faceMask && this.drawWhole(bb);
-          Mb.meshes.push(bb), rb += 2 * ((bb.rangeCount > 0 ? bb.count0 : 0) + (bb.rangeCount > 1 ? bb.count1 : 0))
+            if (0 === tt.rangeCount) return
+          } else - 1 !== tt.faceMask && this.drawWhole(tt);
+          bt.meshes.push(tt), Ot += 2 * ((tt.rangeCount > 0 ? tt.count0 : 0) + (tt.rangeCount > 1 ? tt.count1 : 0))
         };
-        for (const cb of this.chunks.values()) {
-          Lb && this.writeSlot(cb);
-          const bb = cb.mesh.visibility;
-          bb !== cb.visibility && (cb.visibility = bb, this.slots.setVisibility(cb.slot, bb));
+        for (const Ht of this.chunks.values()) {
+          Ct && this.writeSlot(Ht);
+          const tt = Ht.mesh.visibility;
+          tt !== Ht.visibility && (Ht.visibility = tt, this.slots.setVisibility(Ht.slot, tt));
           const {
-            material: Mb
-          } = cb;
-          this.geometry.lost(cb) && performance.now() >= cb.lostRetryAt && this.remeshLost(Vb, cb);
-          const eb = !(null === Mb || void 0 === Mb || !Mb.bindGroup) && this.geometry.backed(cb),
-            Hb = eb && this.lighting && !cb.vertices.page.twin;
-          if (zb && (Number.isNaN(cb.key) && (cb.ci = Math.floor(cb.origin[0] / Eb), cb.cj = Math.floor(cb.origin[1] / Eb), cb.ck = Math.floor(cb.origin[2] / Eb), cb.key = (0, Pg.g)(cb.ci, cb.cj, cb.ck)), (!eb || bb < 1 || Hb || !this.batchDraws(Mb, cb.packed, zb)) && this.visSeeThrough(cb, zb) && Xb.add(cb.key)), !eb) continue;
-          Hb || (cb.lostRemeshes = 0);
-          const pb = cb.origin[0] - this.originOffset[0],
-            gb = cb.origin[1] - this.originOffset[1],
-            lb = cb.origin[2] - this.originOffset[2];
-          if (!(0, lg.e)(wb.frustum, pb, gb, lb, Eb)) continue;
-          const Ib = pb + Eb / 2 - this.eye[0],
-            Ob = gb + Eb / 2 - this.eye[1],
-            tb = lb + Eb / 2 - this.eye[2];
-          if (cb.distance = Ib * Ib + Ob * Ob + tb * tb, this.lighting && !cb.lit && (Bb = Math.max(Bb, cb.vertexCount), this.unlit.push(cb)), Hb) continue;
-          const Cb = this.isBlended(Mb) ? null : this.batchFor(Mb, cb.packed, cb.vertices.page, 1 === bb, Ub);
-          zb ? (xb[Kb] = cb, jb[Kb++] = Cb) : Rb(cb, Cb)
+            material: bt
+          } = Ht;
+          this.geometry.lost(Ht) && performance.now() >= Ht.lostRetryAt && this.remeshLost(Wt, Ht);
+          const dt = !(null === bt || void 0 === bt || !bt.bindGroup) && this.geometry.backed(Ht),
+            qt = dt && this.lighting && !Ht.vertices.page.twin;
+          if (lt && (Number.isNaN(Ht.key) && (Ht.ci = Math.floor(Ht.origin[0] / nt), Ht.cj = Math.floor(Ht.origin[1] / nt), Ht.ck = Math.floor(Ht.origin[2] / nt), Ht.key = (0, LD.g)(Ht.ci, Ht.cj, Ht.ck)), (!dt || tt < 1 || qt || !this.batchDraws(bt, Ht.packed, lt)) && this.visSeeThrough(Ht, lt) && Bt.add(Ht.key)), !dt) continue;
+          qt || (Ht.lostRemeshes = 0);
+          const Kt = Ht.origin[0] - this.originOffset[0],
+            Dt = Ht.origin[1] - this.originOffset[1],
+            Qt = Ht.origin[2] - this.originOffset[2];
+          if (!(0, QD.c)(jt.frustum, Kt, Dt, Qt, nt)) continue;
+          const Jt = Kt + nt / 2 - this.eye[0],
+            Vt = Dt + nt / 2 - this.eye[1],
+            It = Qt + nt / 2 - this.eye[2];
+          if (Ht.distance = Jt * Jt + Vt * Vt + It * It, this.lighting && !Ht.lit && (rt = Math.max(rt, Ht.vertexCount), this.unlit.push(Ht)), qt) continue;
+          const Tt = this.isBlended(bt) ? null : this.batchFor(bt, Ht.packed, Ht.vertices.page, 1 === tt, pt);
+          lt ? (Yt[vt] = Ht, Nt[vt++] = Tt) : St(Ht, Tt)
         }
-        const Db = zb ? this.sweepVisibility(bb, wb, hb) : null;
-        null === (pb = (0, Jp.C)(Vb)) || void 0 === pb || pb.update(wb.frustum, this.originOffset, Eb, Db);
-        for (let cb = 0; cb < Kb; cb++) {
-          const bb = xb[cb];
-          !Db || Db.isDrawn(bb.ci, bb.cj, bb.ck) ? Rb(bb, jb[cb]) : (this.visCulledParts++, this.visCulledTriangles += 2 * bb.faceCount)
+        const Mt = lt ? this.sweepVisibility(tt, jt, zt) : null;
+        null === (Kt = (0, xK.E)(Wt)) || void 0 === Kt || Kt.update(jt.frustum, this.originOffset, nt, Mt);
+        for (let Ht = 0; Ht < vt; Ht++) {
+          const tt = Yt[Ht];
+          !Mt || Mt.isDrawn(tt.ci, tt.cj, tt.ck) ? St(tt, Nt[Ht]) : (this.visCulledParts++, this.visCulledTriangles += 2 * tt.faceCount)
         }
-        for (const cb of this.transparent) mb ||= sb && cb.material.liquid && !cb.material.customRenderMat;
-        this.submittedTriangles = rb, Db && this.visCheck && ++this.visCheckFrame >= 60 && (this.visCheckFrame = 0, this.runVisCheck(bb, wb, Db)), this.slots.flush(), this.sceneDepth ? this.sceneDepth.setWanted(mb) : mb && this.warnOnce("sceneDepth", "Lite: a shader pack reads scene depth on a page that didn't turn it on, so liquids find nothing behind them"), this.lighting && Bb > 0 && this.geometry.lightFullSky(this.unlit, Bb);
-        for (const cb of this.opaqueBatches) this.chunkSorter.sort(cb.meshes, 1) || cb.meshes.sort(Hl);
-        this.orderBatches(), this.chunkSorter.sort(this.transparent, -1) || this.transparent.sort(pl)
+        for (const Ht of this.transparent) Rt ||= it && Ht.material.liquid && !Ht.material.customRenderMat;
+        this.submittedTriangles = Ot, Mt && this.visCheck && ++this.visCheckFrame >= 60 && (this.visCheckFrame = 0, this.runVisCheck(tt, jt, Mt)), this.slots.flush(), this.sceneDepth ? this.sceneDepth.setWanted(Rt) : Rt && this.warnOnce("sceneDepth", "Lite: a shader pack reads scene depth on a page that didn't turn it on, so liquids find nothing behind them"), this.lighting && rt > 0 && this.geometry.lightFullSky(this.unlit, rt);
+        for (const Ht of this.opaqueBatches) this.chunkSorter.sort(Ht.meshes, 1) || Ht.meshes.sort(Ka);
+        this.orderBatches(), this.chunkSorter.sort(this.transparent, -1) || this.transparent.sort(Wa)
       }
-      sweepVisibility(bb, wb, Mb) {
+      sweepVisibility(tt, jt, bt) {
         const {
-          XO: eb
-        } = bb.hU, Hb = eb.lO, pb = this.visPassable, Vb = this.eye[0] + this.originOffset[0], gb = this.eye[1] + this.originOffset[1], lb = this.eye[2] + this.originOffset[2];
-        if (!Mb.eyeClear(Vb, gb, lb, wb.near, wb.projectionMatrix, eb)) return null;
-        const [Lb, Ib] = eb.Lpb, Ob = Mb.update(Vb, gb, lb, Hb, Lb, Ib, pb);
-        return this.visSweeps = Mb.sweeps, Ob ? Mb : null
+          OJ: dt
+        } = tt.BV, qt = dt.pJ, Kt = this.visPassable, Wt = this.eye[0] + this.originOffset[0], Dt = this.eye[1] + this.originOffset[1], Qt = this.eye[2] + this.originOffset[2];
+        if (!bt.eyeClear(Wt, Dt, Qt, jt.near, jt.projectionMatrix, dt)) return null;
+        const [Ct, Jt] = dt.NKt, Vt = bt.update(Wt, Dt, Qt, qt, Ct, Jt, Kt);
+        return this.visSweeps = bt.sweeps, Vt ? bt : null
       }
-      visSeeThrough(bb, wb) {
+      visSeeThrough(tt, jt) {
         const {
-          material: Mb
-        } = bb;
-        return (!Mb || !this.isBlended(Mb)) && (bb.mesh.visibility < 1 || !(null !== Mb && void 0 !== Mb && Mb.bindGroup) || bb.faceCount > 0 && (!this.geometry.backed(bb) || this.lighting && !bb.vertices.page.twin) || !this.batchDraws(Mb, bb.packed, wb))
+          material: bt
+        } = tt;
+        return (!bt || !this.isBlended(bt)) && (tt.mesh.visibility < 1 || !(null !== bt && void 0 !== bt && bt.bindGroup) || tt.faceCount > 0 && (!this.geometry.backed(tt) || this.lighting && !tt.vertices.page.twin) || !this.batchDraws(bt, tt.packed, jt))
       }
-      batchDraws(bb, wb, Mb) {
-        var eb;
-        const Hb = wb ? 2 : 0;
-        if (bb === this.visDrawsMaterial && function(bb, wb) {
-            return 0 !== (bb & 1 << wb)
-          }(this.visDrawsBits, Hb)) return 0 !== (this.visDrawsBits & 2 << Hb);
-        let pb = null !== (eb = this.visBatchDraws.get(bb)) && void 0 !== eb ? eb : 0;
-        if (!(pb & 1 << Hb)) {
-          pb |= 1 << Hb | (!!bb.bindGroupLayout && this.canDraw(bb, wb) && !!this.pipelines.get(this.pipelineIdNow(bb, wb, !1, Mb)) ? 2 << Hb : 0), this.visBatchDraws.set(bb, pb)
+      batchDraws(tt, jt, bt) {
+        var dt;
+        const qt = jt ? 2 : 0;
+        if (tt === this.visDrawsMaterial && function(tt, jt) {
+            return 0 !== (tt & 1 << jt)
+          }(this.visDrawsBits, qt)) return 0 !== (this.visDrawsBits & 2 << qt);
+        let Kt = null !== (dt = this.visBatchDraws.get(tt)) && void 0 !== dt ? dt : 0;
+        if (!(Kt & 1 << qt)) {
+          Kt |= 1 << qt | (!!tt.bindGroupLayout && this.canDraw(tt, jt) && !!this.pipelines.get(this.pipelineIdNow(tt, jt, !1, bt)) ? 2 << qt : 0), this.visBatchDraws.set(tt, Kt)
         }
-        return this.visDrawsMaterial = bb, this.visDrawsBits = pb, 0 !== (pb & 2 << Hb)
+        return this.visDrawsMaterial = tt, this.visDrawsBits = Kt, 0 !== (Kt & 2 << qt)
       }
-      runVisCheck(bb, wb, Mb) {
+      runVisCheck(tt, jt, bt) {
         const {
-          hU: eb
-        } = bb, {
-          XO: Hb
-        } = eb, pb = Hb.lO, Vb = new Set;
-        for (const tb of this.chunks.values()) Vb.add(tb.key);
-        const gb = aH.Matrix.FromArray(wb.viewProjectionMatrix).invert(),
-          [lb, Lb, Ib] = this.originOffset,
-          Ob = new aH.YC,
-          Ub = function(bb, wb, Mb, eb) {
-            const Hb = new Set;
-            for (let pb = 0; pb < 27; pb++)
-              for (let Vb = 0; Vb < 48; Vb++) {
-                const gb = Mb((Vb + .5) / 48 * 2 - 1, (pb + .5) / 27 * 2 - 1);
-                ng(bb, wb, [gb[0] - wb[0], gb[1] - wb[1], gb[2] - wb[2]], eb, Hb)
+          BV: dt
+        } = tt, {
+          OJ: qt
+        } = dt, Kt = qt.pJ, Wt = new Set;
+        for (const It of this.chunks.values()) Wt.add(It.key);
+        const Dt = Eq.Matrix.FromArray(jt.viewProjectionMatrix).invert(),
+          [Qt, Ct, Jt] = this.originOffset,
+          Vt = new Eq.sI,
+          pt = function(tt, jt, bt, dt) {
+            const qt = new Set;
+            for (let Kt = 0; Kt < 27; Kt++)
+              for (let Wt = 0; Wt < 48; Wt++) {
+                const Dt = bt((Wt + .5) / 48 * 2 - 1, (Kt + .5) / 27 * 2 - 1);
+                kD(tt, jt, [Dt[0] - jt[0], Dt[1] - jt[1], Dt[2] - jt[2]], dt, qt)
               }
-            return Hb
+            return qt
           }({
-            Vk: (bb, wb, Mb) => Hb.Vk(bb, wb, Mb),
-            occluders: Mb.occluders,
-            opaque: Mb.opaque,
-            gO: pb,
-            isDrawn: (bb, wb, eb) => Mb.isDrawn(bb, wb, eb),
-            hasParts: (bb, wb, Mb) => Vb.has((0, Pg.g)(bb, wb, Mb))
-          }, [this.eye[0] + lb, this.eye[1] + Lb, this.eye[2] + Ib], ((bb, wb) => (aH.YC.TransformCoordinatesFromFloatsToRef(bb, wb, .5, gb, Ob), [Ob.x + lb, Ob.y + Lb, Ob.z + Ib])), (Hb.Lpb[0] + 1) * pb);
-        this.visViolations = Ub.size;
-        for (const tb of Ub) this.warnOnce(`vis:${tb}`, `Lite terrain cave culling skipped chunk ${tb}, which a ray from the eye reaches.`)
+            Y1: (tt, jt, bt) => qt.Y1(tt, jt, bt),
+            occluders: bt.occluders,
+            opaque: bt.opaque,
+            VJ: Kt,
+            isDrawn: (tt, jt, dt) => bt.isDrawn(tt, jt, dt),
+            hasParts: (tt, jt, bt) => Wt.has((0, LD.g)(tt, jt, bt))
+          }, [this.eye[0] + Qt, this.eye[1] + Ct, this.eye[2] + Jt], ((tt, jt) => (Eq.sI.TransformCoordinatesFromFloatsToRef(tt, jt, .5, Dt, Vt), [Vt.x + Qt, Vt.y + Ct, Vt.z + Jt])), (qt.NKt[0] + 1) * Kt);
+        this.visViolations = pt.size;
+        for (const It of pt) this.warnOnce(`vis:${It}`, `Lite terrain cave culling skipped chunk ${It}, which a ray from the eye reaches.`)
       }
       writeShaderPackInputs() {
-        var bb;
-        null !== (bb = this.LC) && void 0 !== bb && bb.isRunning() && (this.shaderPackInputs ??= new yp(this.device, this.LC.textureLayers(), this.sunShadow), this.shaderPackInputs.write(this.LC, this.eye, this.lighting))
+        var tt;
+        null !== (tt = this.JI) && void 0 !== tt && tt.isRunning() && (this.shaderPackInputs ??= new fK(this.device, this.JI.textureLayers(), this.sunShadow), this.shaderPackInputs.write(this.JI, this.eye, this.lighting))
       }
-      bindShaderPackInputs(bb, wb, Mb) {
-        var eb, Hb, pb, Vb;
-        let gb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const lb = this.packVariant(wb, Mb);
-        if (void 0 === lb) return;
-        this.shaderPackInputs || (this.shaderPackInputs = new yp(this.device, Mb.textureLayers(), this.sunShadow), this.shaderPackInputs.write(Mb, this.eye, this.lighting));
-        const Lb = Re(lb) ? null !== (eb = null === (Hb = this.sceneDepth) || void 0 === Hb ? void 0 : Hb.view) && void 0 !== eb ? eb : this.standIn() : null,
-          Ib = gb ? null !== (pb = null === (Vb = this.shadowMask) || void 0 === Vb ? void 0 : Vb.view) && void 0 !== pb ? pb : this.standIn() : null;
-        this.shaderPackInputs.bind(bb, Lb, Pp(lb, !!this.sunShadow), Ib)
+      bindShaderPackInputs(tt, jt, bt) {
+        var dt, qt, Kt, Wt;
+        let Dt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const Qt = this.packVariant(jt, bt);
+        if (void 0 === Qt) return;
+        this.shaderPackInputs || (this.shaderPackInputs = new fK(this.device, bt.textureLayers(), this.sunShadow), this.shaderPackInputs.write(bt, this.eye, this.lighting));
+        const Ct = Md(Qt) ? null !== (dt = null === (qt = this.sceneDepth) || void 0 === qt ? void 0 : qt.view) && void 0 !== dt ? dt : this.standIn() : null,
+          Jt = Dt ? null !== (Kt = null === (Wt = this.shadowMask) || void 0 === Wt ? void 0 : Wt.view) && void 0 !== Kt ? Kt : this.standIn() : null;
+        this.shaderPackInputs.bind(tt, Ct, LK(Qt, !!this.sunShadow), Jt)
       }
       standIn() {
         return this.depthStandIn ??= this.device.createTexture({
@@ -6912,954 +6912,954 @@ export const modules = {
         }).createView()
       }
       sunShadowGroup() {
-        var bb, wb;
-        return null !== (bb = null === (wb = this.shaderPackInputs) || void 0 === wb ? void 0 : wb.bindGroupFor(null, !0)) && void 0 !== bb ? bb : null
+        var tt, jt;
+        return null !== (tt = null === (jt = this.shaderPackInputs) || void 0 === jt ? void 0 : jt.bindGroupFor(null, !0)) && void 0 !== tt ? tt : null
       }
-      resetBatches(bb) {
-        const wb = this.opaqueBatches;
-        let Mb = 0;
-        for (const eb of wb) eb.meshes.length > 0 && (eb.meshes.length = 0, eb.faceCull = this.batchFaceCull(eb.material, bb), wb[Mb++] = eb);
-        wb.length = Mb
+      resetBatches(tt) {
+        const jt = this.opaqueBatches;
+        let bt = 0;
+        for (const dt of jt) dt.meshes.length > 0 && (dt.meshes.length = 0, dt.faceCull = this.batchFaceCull(dt.material, tt), jt[bt++] = dt);
+        jt.length = bt
       }
       orderBatches() {
-        const bb = this.opaqueBatches;
-        for (let wb = 0; wb < bb.length; wb++) {
-          const Mb = bb[wb];
-          Mb.group = wb;
-          for (let eb = 0; eb < wb; eb++) {
-            const wb = bb[eb];
-            if (wb.material === Mb.material && wb.packed === Mb.packed) {
-              Mb.group = wb.group;
+        const tt = this.opaqueBatches;
+        for (let jt = 0; jt < tt.length; jt++) {
+          const bt = tt[jt];
+          bt.group = jt;
+          for (let dt = 0; dt < jt; dt++) {
+            const jt = tt[dt];
+            if (jt.material === bt.material && jt.packed === bt.packed) {
+              bt.group = jt.group;
               break
             }
           }
-          Mb.nearest = Mb.meshes.length > 0 ? Mb.meshes[0].distance : 1 / 0
+          bt.nearest = bt.meshes.length > 0 ? bt.meshes[0].distance : 1 / 0
         }
-        bb.sort(yg)
+        tt.sort(fD)
       }
-      batchFor(bb, wb, Mb, eb, Hb) {
-        for (const Vb of this.opaqueBatches)
-          if (Vb.material === bb && Vb.packed === wb && Vb.page === Mb && Vb.resting === eb) return Vb;
-        const pb = {
-          material: bb,
-          packed: wb,
-          page: Mb,
-          resting: eb,
+      batchFor(tt, jt, bt, dt, qt) {
+        for (const Wt of this.opaqueBatches)
+          if (Wt.material === tt && Wt.packed === jt && Wt.page === bt && Wt.resting === dt) return Wt;
+        const Kt = {
+          material: tt,
+          packed: jt,
+          page: bt,
+          resting: dt,
           meshes: [],
           group: 0,
           nearest: 0,
-          faceCull: this.batchFaceCull(bb, Hb)
+          faceCull: this.batchFaceCull(tt, qt)
         };
-        return this.opaqueBatches.push(pb), pb
+        return this.opaqueBatches.push(Kt), Kt
       }
-      batchFaceCull(bb, wb) {
-        return !(!wb || !(0, ig.o)(bb.model)) && (!this.LC || ! function(bb) {
-          var wb;
-          return !(null === (wb = (0, Tw.i)(bb)) || void 0 === wb || !wb.movesVertices)
-        }(this.packVariant(bb, this.LC)))
+      batchFaceCull(tt, jt) {
+        return !(!jt || !(0, ED.n)(tt.model)) && (!this.JI || ! function(tt) {
+          var jt;
+          return !(null === (jt = (0, wj.f)(tt)) || void 0 === jt || !jt.movesVertices)
+        }(this.packVariant(tt, this.JI)))
       }
-      writeFrameUniforms(bb, wb) {
-        const Mb = this.frameUniforms,
-          eb = Ae;
-        if ((0, hg.y)(bb, Mb), Mb[eb.fogInfos] = wb.fogEnabled ? wb.fogMode : 0, Mb[eb.fogInfos + 1] = wb.fogStart, Mb[eb.fogInfos + 2] = wb.fogEnd, Mb[eb.fogInfos + 3] = wb.fogDensity, Mb.set(wb.fogColour, eb.fogColour), Mb[eb.outputHeight] = wb.renderHeight, Mb.set(wb.ambientColour, eb.sceneAmbient), (0, hg.t)(wb, this.dirLightCount, this.dirLightUniforms), !this.aoLevelsWritten) {
-          const wb = (0, zg.i)(bb.TC, bb.jC, bb.KC);
-          for (let bb = 0; bb < 4; bb++) Mb[eb.aoLevels + bb] = wb[bb] / 255;
+      writeFrameUniforms(tt, jt) {
+        const bt = this.frameUniforms,
+          dt = Ud;
+        if ((0, zD.s)(tt, bt), bt[dt.fogInfos] = jt.fogEnabled ? jt.fogMode : 0, bt[dt.fogInfos + 1] = jt.fogStart, bt[dt.fogInfos + 2] = jt.fogEnd, bt[dt.fogInfos + 3] = jt.fogDensity, bt.set(jt.fogColour, dt.fogColour), bt[dt.outputHeight] = jt.renderHeight, bt.set(jt.ambientColour, dt.sceneAmbient), (0, zD.p)(jt, this.dirLightCount, this.dirLightUniforms), !this.aoLevelsWritten) {
+          const jt = (0, lD.i)(tt.tT, tt.vI, tt.OI);
+          for (let tt = 0; tt < 4; tt++) bt[dt.aoLevels + tt] = jt[tt] / 255;
           this.aoLevelsWritten = !0
         }
-        this.device.queue.writeBuffer(this.frameBuffer, 0, Mb)
+        this.device.queue.writeBuffer(this.frameBuffer, 0, bt)
       }
-      animateMaterials(bb) {
-        const wb = Je.anim;
-        for (const Mb of this.materials.values()) Mb.animated && (Mb.uniformData[wb] = bb, this.device.queue.writeBuffer(Mb.uniformBuffer, 4 * wb, Mb.uniformData, wb, 1))
+      animateMaterials(tt) {
+        const jt = xd.anim;
+        for (const bt of this.materials.values()) bt.animated && (bt.uniformData[jt] = tt, this.device.queue.writeBuffer(bt.uniformBuffer, 4 * jt, bt.uniformData, jt, 1))
       }
-      canDraw(bb, wb) {
-        return !("atlas" === bb.texture && !wb) || (this.warnOnce(`stride:${bb.id}`, `Lite terrain: material "${bb.model.name}" samples the atlas but its mesh has no quad records, which hold its atlas indices.`), !1)
+      canDraw(tt, jt) {
+        return !("atlas" === tt.texture && !jt) || (this.warnOnce(`stride:${tt.id}`, `Lite terrain: material "${tt.model.name}" samples the atlas but its mesh has no quad records, which hold its atlas indices.`), !1)
       }
-      drawOpaque(bb, wb) {
-        let Mb = 0;
-        bb.setBindGroup(1, this.frameBindGroup);
-        for (const eb of this.opaqueBatches) {
-          if (!eb.meshes.length || !this.canDraw(eb.material, eb.packed)) continue;
-          const Hb = this.pipelineFor(eb.material, eb.packed, wb, eb.resting);
-          Hb && (bb.setPipeline(Hb), bb.setBindGroup(2, eb.material.bindGroup), this.LC && this.bindShaderPackInputs(bb, eb.material, this.LC, this.prepassOf.has(Hb)), Mb += this.drawBatch(bb, eb))
+      drawOpaque(tt, jt) {
+        let bt = 0;
+        tt.setBindGroup(1, this.frameBindGroup);
+        for (const dt of this.opaqueBatches) {
+          if (!dt.meshes.length || !this.canDraw(dt.material, dt.packed)) continue;
+          const qt = this.pipelineFor(dt.material, dt.packed, jt, dt.resting);
+          qt && (tt.setPipeline(qt), tt.setBindGroup(2, dt.material.bindGroup), this.JI && this.bindShaderPackInputs(tt, dt.material, this.JI, this.prepassOf.has(qt)), bt += this.drawBatch(tt, dt))
         }
-        return Mb
+        return bt
       }
       get readsMask() {
         return this.maskPipelines > 0
       }
-      drawPrepass(bb, wb, Mb) {
-        const eb = this.target,
-          Hb = this.LC;
-        if (!eb || !Hb || 0 === this.maskPipelines) return 0;
-        let pb = 0,
-          Vb = null;
+      drawPrepass(tt, jt, bt) {
+        const dt = this.target,
+          qt = this.JI;
+        if (!dt || !qt || 0 === this.maskPipelines) return 0;
+        let Kt = 0,
+          Wt = null;
         this.geometry.setDrawing(!0);
         try {
-          for (const gb of this.opaqueBatches) {
-            if (!gb.meshes.length || !this.canDraw(gb.material, gb.packed)) continue;
-            const lb = this.pipelineFor(gb.material, gb.packed, eb, gb.resting),
-              Lb = lb && this.prepassOf.get(lb);
-            Lb && (Vb || (Vb = bb.beginRenderPass(wb), Vb.setBindGroup(0, Mb), Vb.setBindGroup(1, this.frameBindGroup)), Vb.setPipeline(Lb), Vb.setBindGroup(2, gb.material.bindGroup), this.bindShaderPackInputs(Vb, gb.material, Hb, !0), pb += this.drawBatch(Vb, gb))
+          for (const Dt of this.opaqueBatches) {
+            if (!Dt.meshes.length || !this.canDraw(Dt.material, Dt.packed)) continue;
+            const Qt = this.pipelineFor(Dt.material, Dt.packed, dt, Dt.resting),
+              Ct = Qt && this.prepassOf.get(Qt);
+            Ct && (Wt || (Wt = tt.beginRenderPass(jt), Wt.setBindGroup(0, bt), Wt.setBindGroup(1, this.frameBindGroup)), Wt.setPipeline(Ct), Wt.setBindGroup(2, Dt.material.bindGroup), this.bindShaderPackInputs(Wt, Dt.material, qt, !0), Kt += this.drawBatch(Wt, Dt))
           }
         } finally {
-          var gb;
-          null === (gb = Vb) || void 0 === gb || gb.end(), this.geometry.setDrawing(!1)
+          var Dt;
+          null === (Dt = Wt) || void 0 === Dt || Dt.end(), this.geometry.setDrawing(!1)
         }
-        return pb
+        return Kt
       }
-      drawBatch(bb, wb) {
-        let Mb = 0;
-        for (const eb of wb.meshes) {
+      drawBatch(tt, jt) {
+        let bt = 0;
+        for (const dt of jt.meshes) {
           const {
-            rangeCount: wb
-          } = eb;
-          wb > 0 && (Mb += this.geometry.draw(bb, eb, this.lighting, eb.first0, eb.count0), wb > 1 && (Mb += this.geometry.draw(bb, eb, this.lighting, eb.first1, eb.count1)))
+            rangeCount: jt
+          } = dt;
+          jt > 0 && (bt += this.geometry.draw(tt, dt, this.lighting, dt.first0, dt.count0), jt > 1 && (bt += this.geometry.draw(tt, dt, this.lighting, dt.first1, dt.count1)))
         }
-        return Mb
+        return bt
       }
-      drawTransparent(bb, wb) {
-        let Mb = 0,
-          eb = null,
-          Hb = null;
-        bb.setBindGroup(1, this.frameBindGroup);
-        for (const pb of this.transparent) {
-          const Vb = pb.material;
-          if (!this.canDraw(Vb, pb.packed)) continue;
-          const gb = this.pipelineFor(Vb, pb.packed, wb);
-          gb && (gb !== eb && (bb.setPipeline(gb), eb = gb, this.LC && this.bindShaderPackInputs(bb, Vb, this.LC)), Vb !== Hb && (bb.setBindGroup(2, Vb.bindGroup), Hb = Vb), Mb += this.geometry.draw(bb, pb, this.lighting))
+      drawTransparent(tt, jt) {
+        let bt = 0,
+          dt = null,
+          qt = null;
+        tt.setBindGroup(1, this.frameBindGroup);
+        for (const Kt of this.transparent) {
+          const Wt = Kt.material;
+          if (!this.canDraw(Wt, Kt.packed)) continue;
+          const Dt = this.pipelineFor(Wt, Kt.packed, jt);
+          Dt && (Dt !== dt && (tt.setPipeline(Dt), dt = Dt, this.JI && this.bindShaderPackInputs(tt, Wt, this.JI)), Wt !== qt && (tt.setBindGroup(2, Wt.bindGroup), qt = Wt), bt += this.geometry.draw(tt, Kt, this.lighting))
         }
-        return Mb
+        return bt
       }
     }
 
-    function el(bb, wb, Mb, eb) {
-      return `${ke(bb)}|${bb.atlasLayers}|${bb.W4}|${wb}|${Mb}|${eb._colorFormat}|${eb._depthStencilFormat}|${eb._sampleCount}`
+    function qa(tt, jt, bt, dt) {
+      return `${jq(tt)}|${tt.atlasLayers}|${tt.qtt}|${jt}|${bt}|${dt._colorFormat}|${dt._depthStencilFormat}|${dt._sampleCount}`
     }
 
-    function Hl(bb, wb) {
-      return bb.distance - wb.distance
+    function Ka(tt, jt) {
+      return tt.distance - jt.distance
     }
 
-    function pl(bb, wb) {
-      return wb.distance - bb.distance
+    function Wa(tt, jt) {
+      return jt.distance - tt.distance
     }
-    class Vl {
+    class Da {
       constructor() {
         this.left = []
       }
-      sort(bb, wb) {
-        for (let Mb = 0; Mb < bb.length; Mb++) {
-          const wb = bb[Mb].distance;
-          if (wb - wb !== 0) return !1
+      sort(tt, jt) {
+        for (let bt = 0; bt < tt.length; bt++) {
+          const jt = tt[bt].distance;
+          if (jt - jt !== 0) return !1
         }
-        return this.sortRange(bb, 0, bb.length, wb), !0
+        return this.sortRange(tt, 0, tt.length, jt), !0
       }
-      sortRange(bb, wb, Mb, eb) {
-        if (Mb - wb <= 16) {
-          for (let Hb = wb + 1; Hb < Mb; Hb++) {
-            const Mb = bb[Hb],
-              pb = eb * Mb.distance;
-            let Vb = Hb - 1;
-            for (; Vb >= wb && eb * bb[Vb].distance > pb; Vb--) bb[Vb + 1] = bb[Vb];
-            bb[Vb + 1] = Mb
+      sortRange(tt, jt, bt, dt) {
+        if (bt - jt <= 16) {
+          for (let qt = jt + 1; qt < bt; qt++) {
+            const bt = tt[qt],
+              Kt = dt * bt.distance;
+            let Wt = qt - 1;
+            for (; Wt >= jt && dt * tt[Wt].distance > Kt; Wt--) tt[Wt + 1] = tt[Wt];
+            tt[Wt + 1] = bt
           }
           return
         }
-        const Hb = wb + Mb >>> 1;
-        if (this.sortRange(bb, wb, Hb, eb), this.sortRange(bb, Hb, Mb, eb), eb * bb[Hb - 1].distance <= eb * bb[Hb].distance) return;
+        const qt = jt + bt >>> 1;
+        if (this.sortRange(tt, jt, qt, dt), this.sortRange(tt, qt, bt, dt), dt * tt[qt - 1].distance <= dt * tt[qt].distance) return;
         const {
-          left: pb
-        } = this, Vb = Hb - wb;
-        for (let Ib = 0; Ib < Vb; Ib++) pb[Ib] = bb[wb + Ib];
-        let gb = 0,
-          lb = Hb,
-          Lb = wb;
-        for (; gb < Vb && lb < Mb;) bb[Lb++] = eb * bb[lb].distance < eb * pb[gb].distance ? bb[lb++] : pb[gb++];
-        for (; gb < Vb;) bb[Lb++] = pb[gb++]
+          left: Kt
+        } = this, Wt = qt - jt;
+        for (let Jt = 0; Jt < Wt; Jt++) Kt[Jt] = tt[jt + Jt];
+        let Dt = 0,
+          Qt = qt,
+          Ct = jt;
+        for (; Dt < Wt && Qt < bt;) tt[Ct++] = dt * tt[Qt].distance < dt * Kt[Dt].distance ? tt[Qt++] : Kt[Dt++];
+        for (; Dt < Wt;) tt[Ct++] = Kt[Dt++]
       }
     }
-    const gl = Math.ceil(102);
+    const aa = Math.ceil(102);
 
-    function ll(bb, wb, Mb, eb) {
-      let Hb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : wb;
-      const pb = Math.min(wb, Mb),
-        Vb = new Uint32Array(xM(eb));
-      for (let gb = 0; gb < eb; gb++) {
-        const wb = Math.floor(gb * pb / eb),
-          Mb = Math.max(wb + 1, Math.floor((gb + 1) * pb / eb));
-        for (let lb = 0; lb < eb; lb++) {
-          const Lb = Math.floor(lb * pb / eb),
-            Ib = Math.max(Lb + 1, Math.floor((lb + 1) * pb / eb));
-          let Ob = 0;
-          for (let eb = wb; eb < Mb; eb++)
-            for (let wb = Lb; wb < Ib; wb++) bb[eb * Hb + wb] >= gl && Ob++;
-          if (2 * Ob >= (Mb - wb) * (Ib - Lb)) {
-            const bb = lb + eb * gb;
-            Vb[bb >>> 5] |= 1 << (31 & bb)
+    function Qa(tt, jt, bt, dt) {
+      let qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : jt;
+      const Kt = Math.min(jt, bt),
+        Wt = new Uint32Array(Bb(dt));
+      for (let Dt = 0; Dt < dt; Dt++) {
+        const jt = Math.floor(Dt * Kt / dt),
+          bt = Math.max(jt + 1, Math.floor((Dt + 1) * Kt / dt));
+        for (let Qt = 0; Qt < dt; Qt++) {
+          const Ct = Math.floor(Qt * Kt / dt),
+            Jt = Math.max(Ct + 1, Math.floor((Qt + 1) * Kt / dt));
+          let Vt = 0;
+          for (let dt = jt; dt < bt; dt++)
+            for (let jt = Ct; jt < Jt; jt++) tt[dt * qt + jt] >= aa && Vt++;
+          if (2 * Vt >= (bt - jt) * (Jt - Ct)) {
+            const tt = Qt + dt * Dt;
+            Wt[tt >>> 5] |= 1 << (31 & tt)
           }
         }
       }
-      return Vb
+      return Wt
     }
 
-    function Ll(bb) {
-      return Math.max(1, Math.min(16, bb))
+    function Ca(tt) {
+      return Math.max(1, Math.min(16, tt))
     }
-    class Il {
-      constructor(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : console.warn;
-        this.sink = bb, this.loadTexture = wb, this.warn = Mb, this.blockCaster = new Uint16Array(1), this.builtVersion = -1, this.byKey = new Map, this.nextCaster = 1, this.nextMaskWord = 0, this.warned = new Set, this.textures = new Map, this.loads = [], this.pending = Promise.resolve(), this.planesLoading = 0
+    class Ja {
+      constructor(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : console.warn;
+        this.sink = tt, this.loadTexture = jt, this.warn = bt, this.blockCaster = new Uint16Array(1), this.builtVersion = -1, this.byKey = new Map, this.nextCaster = 1, this.nextMaskWord = 0, this.warned = new Set, this.textures = new Map, this.loads = [], this.pending = Promise.resolve(), this.planesLoading = 0
       }
-      update(bb, wb) {
-        return (bb.hq !== this.builtVersion || this.blockCaster.length !== wb) && (this.build(bb, wb), !0)
+      update(tt, jt) {
+        return (tt.lL !== this.builtVersion || this.blockCaster.length !== jt) && (this.build(tt, jt), !0)
       }
-      build(bb, wb) {
-        this.builtVersion = bb.hq;
-        const Mb = new Uint16Array(wb),
-          eb = new Map;
-        for (let Hb = 1; Hb < wb; Hb++) {
-          const wb = this.classify(bb, Hb, eb);
-          if (null === wb || wb === sM) {
-            Mb[Hb] = null === wb ? 0 : sM;
+      build(tt, jt) {
+        this.builtVersion = tt.lL;
+        const bt = new Uint16Array(jt),
+          dt = new Map;
+        for (let qt = 1; qt < jt; qt++) {
+          const jt = this.classify(tt, qt, dt);
+          if (null === jt || jt === rb) {
+            bt[qt] = null === jt ? 0 : rb;
             continue
           }
-          let pb = this.byKey.get(wb.key);
-          void 0 === pb && (pb = this.allocate(wb), this.byKey.set(wb.key, pb)), Mb[Hb] = pb
+          let Kt = this.byKey.get(jt.key);
+          void 0 === Kt && (Kt = this.allocate(jt), this.byKey.set(jt.key, Kt)), bt[qt] = Kt
         }
-        this.blockCaster = Mb, this.pending = Promise.all(this.loads).then((() => {}))
+        this.blockCaster = bt, this.pending = Promise.all(this.loads).then((() => {}))
       }
-      option(bb, wb) {
-        const Mb = bb.gbb[wb];
-        if ("function" !== typeof Mb) return Mb;
+      option(tt, jt) {
+        const bt = tt.Rtt[jt];
+        if ("function" !== typeof bt) return bt;
         try {
-          return Mb()
-        } catch (eb) {
-          return this.warnOnce(`Sun shadows: no caster option for block ${wb}: ${eb instanceof Error?eb.message:String(eb)}`), null
+          return bt()
+        } catch (dt) {
+          return this.warnOnce(`Sun shadows: no caster option for block ${jt}: ${dt instanceof Error?dt.message:String(dt)}`), null
         }
       }
-      classify(bb, wb, Mb) {
-        const eb = this.option(bb, wb);
-        if ("none" === eb) return null;
-        if (eb && eb.planes.length > 0) {
-          const bb = eb.planes.slice(0, 4);
+      classify(tt, jt, bt) {
+        const dt = this.option(tt, jt);
+        if ("none" === dt) return null;
+        if (dt && dt.planes.length > 0) {
+          const tt = dt.planes.slice(0, 4);
           return {
             kind: "planes",
-            key: `planes:${JSON.stringify(bb)}`,
-            planes: bb
+            key: `planes:${JSON.stringify(tt)}`,
+            planes: tt
           }
         }
-        if (bb.Bt[wb]) return null;
-        const Hb = bb.zt[wb] ? bb.Aq(wb) : null;
-        if (Hb && Hb.length >= 6) {
-          const bb = function(bb) {
-            const wb = new Uint32Array(16);
-            for (let Mb = 0; Mb + 6 <= bb.length; Mb += 6) {
-              const eb = [0, 1, 2].map((wb => Math.max(0, Math.ceil(8 * bb[Mb + wb] - .5)))),
-                Hb = [0, 1, 2].map((wb => Math.min(7, Math.floor(8 * bb[Mb + wb + 3] - .5))));
-              for (let bb = eb[2]; bb <= Hb[2]; bb++)
-                for (let Mb = eb[1]; Mb <= Hb[1]; Mb++)
-                  for (let pb = eb[0]; pb <= Hb[0]; pb++) {
-                    const eb = pb + 8 * (Mb + 8 * bb);
-                    wb[eb >>> 5] |= 1 << (31 & eb)
+        if (tt.Rp[jt]) return null;
+        const qt = tt.lp[jt] ? tt.cL(jt) : null;
+        if (qt && qt.length >= 6) {
+          const tt = function(tt) {
+            const jt = new Uint32Array(16);
+            for (let bt = 0; bt + 6 <= tt.length; bt += 6) {
+              const dt = [0, 1, 2].map((jt => Math.max(0, Math.ceil(8 * tt[bt + jt] - .5)))),
+                qt = [0, 1, 2].map((jt => Math.min(7, Math.floor(8 * tt[bt + jt + 3] - .5))));
+              for (let tt = dt[2]; tt <= qt[2]; tt++)
+                for (let bt = dt[1]; bt <= qt[1]; bt++)
+                  for (let Kt = dt[0]; Kt <= qt[0]; Kt++) {
+                    const dt = Kt + 8 * (bt + 8 * tt);
+                    jt[dt >>> 5] |= 1 << (31 & dt)
                   }
             }
-            return wb
-          }(Hb);
-          return function(bb) {
-            return bb.every((bb => 4294967295 === bb))
-          }(bb) ? sM : bb.every((bb => 0 === bb)) ? null : {
+            return jt
+          }(qt);
+          return function(tt) {
+            return tt.every((tt => 4294967295 === tt))
+          }(tt) ? rb : tt.every((tt => 0 === tt)) ? null : {
             kind: "shape",
-            key: `shape:${bb.join(",")}`,
-            mask: bb
+            key: `shape:${tt.join(",")}`,
+            mask: tt
           }
         }
-        if (bb.VY[wb] || !bb.kC[wb]) return null;
-        const pb = [0, 1, 2, 3, 4, 5].map((eb => {
-          const Hb = bb.bE[6 * wb + eb];
-          let pb = Mb.get(Hb);
-          return void 0 === pb && (pb = function(bb) {
-            if (!bb || bb.IE) return null;
+        if (tt.IH[jt] || !tt.jT[jt]) return null;
+        const Kt = [0, 1, 2, 3, 4, 5].map((dt => {
+          const qt = tt.bT[6 * jt + dt];
+          let Kt = bt.get(qt);
+          return void 0 === Kt && (Kt = function(tt) {
+            if (!tt || tt.VT) return null;
             const {
-              A4: wb,
-              W4: Mb,
-              f4: eb
-            } = bb;
-            if (!wb || !Mb || !(Mb > 0) || void 0 === eb || !(eb >= 0)) return null;
-            const Hb = wb[0],
-              pb = Mb * Mb * 4;
-            if (!Hb || Hb.byteLength < pb) return null;
-            const Vb = Math.floor(Hb.byteLength / pb),
-              gb = wb[Math.floor(eb / Vb)];
-            if (!gb) return null;
-            const lb = new Uint8Array(gb.buffer, gb.byteOffset, gb.byteLength),
-              Lb = eb % Vb * pb;
-            if (Lb + pb > lb.length) return null;
-            const Ib = new Uint8Array(Mb * Mb);
-            let Ob = !1;
-            for (let Ub = 0; Ub < Ib.length; Ub++) Ib[Ub] = lb[Lb + 4 * Ub + 3], Ob ||= Ib[Ub] < gl;
-            return Ob ? {
-              alpha: Ib,
-              width: Mb
+              dtt: jt,
+              qtt: bt,
+              btt: dt
+            } = tt;
+            if (!jt || !bt || !(bt > 0) || void 0 === dt || !(dt >= 0)) return null;
+            const qt = jt[0],
+              Kt = bt * bt * 4;
+            if (!qt || qt.byteLength < Kt) return null;
+            const Wt = Math.floor(qt.byteLength / Kt),
+              Dt = jt[Math.floor(dt / Wt)];
+            if (!Dt) return null;
+            const Qt = new Uint8Array(Dt.buffer, Dt.byteOffset, Dt.byteLength),
+              Ct = dt % Wt * Kt;
+            if (Ct + Kt > Qt.length) return null;
+            const Jt = new Uint8Array(bt * bt);
+            let Vt = !1;
+            for (let pt = 0; pt < Jt.length; pt++) Jt[pt] = Qt[Ct + 4 * pt + 3], Vt ||= Jt[pt] < aa;
+            return Vt ? {
+              alpha: Jt,
+              width: bt
             } : null
-          }(bb.LE(Hb)), Mb.set(Hb, pb)), pb
+          }(tt.JT(qt)), bt.set(qt, Kt)), Kt
         }));
-        if (pb.every((bb => null === bb))) return sM;
-        const Vb = Ll(Math.max(...pb.map((bb => {
-            var wb;
-            return null !== (wb = null === bb || void 0 === bb ? void 0 : bb.width) && void 0 !== wb ? wb : 1
+        if (Kt.every((tt => null === tt))) return rb;
+        const Wt = Ca(Math.max(...Kt.map((tt => {
+            var jt;
+            return null !== (jt = null === tt || void 0 === tt ? void 0 : tt.width) && void 0 !== jt ? jt : 1
           })))),
-          gb = new Uint32Array(xM(Vb)).fill(4294967295),
-          lb = pb.map((bb => null === bb ? gb : ll(bb.alpha, bb.width, bb.width, Vb)));
+          Dt = new Uint32Array(Bb(Wt)).fill(4294967295),
+          Qt = Kt.map((tt => null === tt ? Dt : Qa(tt.alpha, tt.width, tt.width, Wt)));
         return {
           kind: "cutout",
-          key: `cutout:${Vb}:${lb.map((bb=>bb.join(","))).join("|")}`,
-          size: Vb,
-          faces: lb
+          key: `cutout:${Wt}:${Qt.map((tt=>tt.join(","))).join("|")}`,
+          size: Wt,
+          faces: Qt
         }
       }
-      allocate(bb) {
-        if (this.nextCaster >= jM) return this.warnOnce("Sun shadows: more than 8191 casters; the rest cast nothing."), 0;
-        const wb = this.nextCaster++;
-        if (this.writeCaster(wb, mM, 0, 0, 0), "shape" === bb.kind) {
-          const Mb = this.allocateMask(bb.mask.length);
-          Mb >= 0 && (this.sink(Mb, bb.mask), this.writeCaster(wb, hM, Mb, 0, 8))
-        } else if ("cutout" === bb.kind) {
-          const Mb = xM(bb.size),
-            eb = this.allocateMask(6 * Mb);
-          if (eb >= 0) {
-            const Hb = new Uint32Array(6 * Mb);
-            bb.faces.forEach(((bb, wb) => {
-              Hb.set(bb, wb * Mb)
-            })), this.sink(eb, Hb), this.writeCaster(wb, XM, eb, 0, bb.size)
+      allocate(tt) {
+        if (this.nextCaster >= Yb) return this.warnOnce("Sun shadows: more than 8191 casters; the rest cast nothing."), 0;
+        const jt = this.nextCaster++;
+        if (this.writeCaster(jt, ib, 0, 0, 0), "shape" === tt.kind) {
+          const bt = this.allocateMask(tt.mask.length);
+          bt >= 0 && (this.sink(bt, tt.mask), this.writeCaster(jt, Rb, bt, 0, 8))
+        } else if ("cutout" === tt.kind) {
+          const bt = Bb(tt.size),
+            dt = this.allocateMask(6 * bt);
+          if (dt >= 0) {
+            const qt = new Uint32Array(6 * bt);
+            tt.faces.forEach(((tt, jt) => {
+              qt.set(tt, jt * bt)
+            })), this.sink(dt, qt), this.writeCaster(jt, lb, dt, 0, tt.size)
           }
-        } else this.planesLoading++, this.loads.push(this.loadPlanes(wb, bb.planes).finally((() => {
+        } else this.planesLoading++, this.loads.push(this.loadPlanes(jt, tt.planes).finally((() => {
           this.planesLoading--
         })));
-        return wb
+        return jt
       }
-      async loadPlanes(bb, wb) {
-        const Mb = await Promise.all(wb.map((bb => this.texture(bb.texture))));
-        if (Mb.some((bb => null === bb))) return;
-        const eb = Mb,
-          Hb = Ll(Math.max(...eb.map((bb => Math.min(bb.width, bb.height))))),
-          pb = xM(Hb),
-          Vb = this.allocateMask(wb.length * (4 + pb));
-        if (Vb < 0) return;
-        const gb = new Uint32Array(wb.length * (4 + pb)),
-          lb = 4 * wb.length;
-        wb.forEach(((bb, wb) => {
-          const Mb = Vb + lb + wb * pb;
-          gb.set(function(bb, wb) {
-            const [Mb, eb] = bb.tangent, Hb = Math.hypot(Mb, eb) || 1, pb = Mb / Hb, Vb = eb / Hb, gb = bb.centre[0] * Vb - bb.centre[1] * pb, lb = new Uint32Array(4);
-            return new Float32Array(lb.buffer, 0, 3).set([pb, Vb, gb]), lb[3] = wb, lb
-          }(bb, Mb), 4 * wb), gb.set(ll(eb[wb].alpha, eb[wb].width, eb[wb].height, Hb), lb + wb * pb)
-        })), this.sink(Vb, gb), this.writeCaster(bb, zM, Vb, wb.length, Hb)
+      async loadPlanes(tt, jt) {
+        const bt = await Promise.all(jt.map((tt => this.texture(tt.texture))));
+        if (bt.some((tt => null === tt))) return;
+        const dt = bt,
+          qt = Ca(Math.max(...dt.map((tt => Math.min(tt.width, tt.height))))),
+          Kt = Bb(qt),
+          Wt = this.allocateMask(jt.length * (4 + Kt));
+        if (Wt < 0) return;
+        const Dt = new Uint32Array(jt.length * (4 + Kt)),
+          Qt = 4 * jt.length;
+        jt.forEach(((tt, jt) => {
+          const bt = Wt + Qt + jt * Kt;
+          Dt.set(function(tt, jt) {
+            const [bt, dt] = tt.tangent, qt = Math.hypot(bt, dt) || 1, Kt = bt / qt, Wt = dt / qt, Dt = tt.centre[0] * Wt - tt.centre[1] * Kt, Qt = new Uint32Array(4);
+            return new Float32Array(Qt.buffer, 0, 3).set([Kt, Wt, Dt]), Qt[3] = jt, Qt
+          }(tt, bt), 4 * jt), Dt.set(Qa(dt[jt].alpha, dt[jt].width, dt[jt].height, qt), Qt + jt * Kt)
+        })), this.sink(Wt, Dt), this.writeCaster(tt, zb, Wt, jt.length, qt)
       }
-      texture(bb) {
-        let wb = this.textures.get(bb);
-        return wb || (wb = this.loadTexture(bb).catch((wb => (this.warn(`Sun shadows: no mask for ${bb}: ${wb instanceof Error?wb.message:String(wb)}`), null))), this.textures.set(bb, wb)), wb
+      texture(tt) {
+        let jt = this.textures.get(tt);
+        return jt || (jt = this.loadTexture(tt).catch((jt => (this.warn(`Sun shadows: no mask for ${tt}: ${jt instanceof Error?jt.message:String(jt)}`), null))), this.textures.set(tt, jt)), jt
       }
-      allocateMask(bb) {
-        if (this.nextMaskWord + bb > KM) return this.warnOnce("Sun shadows: casters' masks are over 262144 words; the rest cast nothing."), -1;
-        const wb = 32768 + this.nextMaskWord;
-        return this.nextMaskWord += bb, wb
+      allocateMask(tt) {
+        if (this.nextMaskWord + tt > Nb) return this.warnOnce("Sun shadows: casters' masks are over 262144 words; the rest cast nothing."), -1;
+        const jt = 32768 + this.nextMaskWord;
+        return this.nextMaskWord += tt, jt
       }
-      writeCaster(bb, wb, Mb, eb, Hb) {
-        this.sink(0 + 4 * bb, Uint32Array.of(wb, Mb, eb, Hb))
+      writeCaster(tt, jt, bt, dt, qt) {
+        this.sink(0 + 4 * tt, Uint32Array.of(jt, bt, dt, qt))
       }
-      warnOnce(bb) {
-        this.warned.has(bb) || (this.warned.add(bb), this.warn(bb))
+      warnOnce(tt) {
+        this.warned.has(tt) || (this.warned.add(tt), this.warn(tt))
       }
     }
-    var Ol = Mb(4081);
+    var Va = bt(3960);
 
-    function Ul(bb) {
-      return !bb.UE && !bb.ZD && !bb.aC
+    function pa(tt) {
+      return !tt.IT && !tt.pM && !tt.EI
     }
 
-    function tl() {
+    function Ia() {
       return {
-        bricks: new Uint32Array(IM),
+        bricks: new Uint32Array(Cb),
         cells: new Uint16Array(32768),
-        special: new Uint8Array(lM)
+        special: new Uint8Array(ab)
       }
     }
-    class Cl {
-      constructor(bb, wb, Mb) {
-        let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : console.warn;
-        this.casters = bb, this.writeVoxels = wb, this.writePool = Mb, this.warn = eb, this.eyeChunk = null, this.slotChunk = new Array(MM).fill(null), this.slotVersion = new Float64Array(MM).fill(-1), this.slotPool = new Array(MM).fill(null), this.starved = new Uint8Array(MM), this.queue = [], this.queued = new Uint8Array(MM), this.queueSorted = !0, this.freePool = new Uint32Array(rM), this.freeCount = rM, this.casterTable = null, this.warnedPool = !1, this.scratch = tl(), this.victimScratch = tl(), this.record = new Uint32Array(4), this.entry = new Uint32Array(32), this.records = new Int32Array(4 * MM), this.windowTopStale = !0, this.windowTop = new Uint32Array(1), this.encoded = null;
-        for (let Hb = 0; Hb < rM; Hb++) this.freePool[Hb] = 65535 - Hb
+    class Ta {
+      constructor(tt, jt, bt) {
+        let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : console.warn;
+        this.casters = tt, this.writeVoxels = jt, this.writePool = bt, this.warn = dt, this.eyeChunk = null, this.slotChunk = new Array(bb).fill(null), this.slotVersion = new Float64Array(bb).fill(-1), this.slotPool = new Array(bb).fill(null), this.starved = new Uint8Array(bb), this.queue = [], this.queued = new Uint8Array(bb), this.queueSorted = !0, this.freePool = new Uint32Array(vb), this.freeCount = vb, this.casterTable = null, this.warnedPool = !1, this.scratch = Ia(), this.victimScratch = Ia(), this.record = new Uint32Array(4), this.entry = new Uint32Array(32), this.records = new Int32Array(4 * bb), this.windowTopStale = !0, this.windowTop = new Uint32Array(1), this.encoded = null;
+        for (let qt = 0; qt < vb; qt++) this.freePool[qt] = 65535 - qt
       }
       get queuedCount() {
         return this.queue.length
       }
       get poolInUse() {
-        return rM - this.freeCount
+        return vb - this.freeCount
       }
-      chunkAdded(bb) {
-        if (null === this.eyeChunk || !this.inRadius(bb.i, bb.j, bb.k)) return;
-        const wb = EM(bb.i, bb.j, bb.k);
-        this.slotChunk[wb] = bb, this.slotVersion[wb] = -1, this.enqueue(wb)
+      chunkAdded(tt) {
+        if (null === this.eyeChunk || !this.inRadius(tt.i, tt.j, tt.k)) return;
+        const jt = Tb(tt.i, tt.j, tt.k);
+        this.slotChunk[jt] = tt, this.slotVersion[jt] = -1, this.enqueue(jt)
       }
-      update(bb, wb, Mb) {
-        const eb = this.casters.blockCaster;
-        if (eb !== this.casterTable) {
-          this.casterTable = eb;
-          for (let bb = 0; bb < MM; bb++) this.slotVersion[bb] = -1, this.slotChunk[bb] && this.enqueue(bb)
+      update(tt, jt, bt) {
+        const dt = this.casters.blockCaster;
+        if (dt !== this.casterTable) {
+          this.casterTable = dt;
+          for (let tt = 0; tt < bb; tt++) this.slotVersion[tt] = -1, this.slotChunk[tt] && this.enqueue(tt)
         }
-        const Hb = Math.floor(bb[0] / 32),
-          pb = Math.floor(bb[1] / 32),
-          Vb = Math.floor(bb[2] / 32);
-        (null === this.eyeChunk || this.eyeChunk[0] !== Hb || this.eyeChunk[1] !== pb || this.eyeChunk[2] !== Vb) && (this.eyeChunk = [Hb, pb, Vb], this.follow(wb), this.queueSorted = !1, this.requeueStarved(), this.windowTopStale = !0);
-        for (let gb = 0; gb < MM; gb++) {
-          const bb = this.slotChunk[gb];
-          bb && (bb.RD || bb.dC !== this.slotVersion[gb]) && this.enqueue(gb)
+        const qt = Math.floor(tt[0] / 32),
+          Kt = Math.floor(tt[1] / 32),
+          Wt = Math.floor(tt[2] / 32);
+        (null === this.eyeChunk || this.eyeChunk[0] !== qt || this.eyeChunk[1] !== Kt || this.eyeChunk[2] !== Wt) && (this.eyeChunk = [qt, Kt, Wt], this.follow(jt), this.queueSorted = !1, this.requeueStarved(), this.windowTopStale = !0);
+        for (let Dt = 0; Dt < bb; Dt++) {
+          const tt = this.slotChunk[Dt];
+          tt && (tt.bM || tt.LI !== this.slotVersion[Dt]) && this.enqueue(Dt)
         }
-        this.drain(Mb), this.windowTopStale && this.writeWindowTop()
+        this.drain(bt), this.windowTopStale && this.writeWindowTop()
       }
-      writeRecord(bb, wb) {
-        this.records.set(wb, 4 * bb), this.windowTopStale = !0, this.writeVoxels(4 * bb, wb)
+      writeRecord(tt, jt) {
+        this.records.set(jt, 4 * tt), this.windowTopStale = !0, this.writeVoxels(4 * tt, jt)
       }
       writeWindowTop() {
         this.windowTopStale = !1;
-        const bb = this.records;
-        let wb = -1 / 0;
-        for (let eb = 0; eb < bb.length; eb += 4) {
-          const Mb = 255 & bb[eb + 3];
-          Mb !== pM && Mb !== VM || !this.inRadius(bb[eb], bb[eb + 1], bb[eb + 2]) || (wb = Math.max(wb, bb[eb + 1] * kw + (bb[eb + 3] >>> 8)))
+        const tt = this.records;
+        let jt = -1 / 0;
+        for (let dt = 0; dt < tt.length; dt += 4) {
+          const bt = 255 & tt[dt + 3];
+          bt !== Kb && bt !== Wb || !this.inRadius(tt[dt], tt[dt + 1], tt[dt + 2]) || (jt = Math.max(jt, tt[dt + 1] * Aj + (tt[dt + 3] >>> 8)))
         }
-        const Mb = wb === -1 / 0 ? 1 : wb + UM;
-        Mb !== this.windowTop[0] && (this.windowTop[0] = Mb, this.writeVoxels(OM, this.windowTop))
+        const bt = jt === -1 / 0 ? 1 : jt + Vb;
+        bt !== this.windowTop[0] && (this.windowTop[0] = bt, this.writeVoxels(Jb, this.windowTop))
       }
-      follow(bb) {
-        const wb = this.eyeChunk,
-          [Mb, eb, Hb] = bM;
-        for (let Vb = -Hb; Vb <= Hb; Vb++)
-          for (let Hb = -eb; Hb <= eb; Hb++)
-            for (let eb = -Mb; eb <= Mb; eb++) {
-              var pb;
-              const Mb = wb[0] + eb,
-                gb = wb[1] + Hb,
-                lb = wb[2] + Vb,
-                Lb = EM(Mb, gb, lb),
-                Ib = this.slotChunk[Lb];
-              if (Ib && !Ib.RD && Ib.i === Mb && Ib.j === gb && Ib.k === lb) continue;
-              const Ob = null !== (pb = bb(Mb, gb, lb)) && void 0 !== pb ? pb : null;
-              Ib && (Ib.i !== Mb || Ib.j !== gb || Ib.k !== lb) && this.slotPool[Lb] && (this.release(Lb), this.record.fill(0), this.writeRecord(Lb, this.record)), this.slotChunk[Lb] = Ob, this.slotVersion[Lb] = -1, (Ob || Ib) && this.enqueue(Lb)
+      follow(tt) {
+        const jt = this.eyeChunk,
+          [bt, dt, qt] = tb;
+        for (let Wt = -qt; Wt <= qt; Wt++)
+          for (let qt = -dt; qt <= dt; qt++)
+            for (let dt = -bt; dt <= bt; dt++) {
+              var Kt;
+              const bt = jt[0] + dt,
+                Dt = jt[1] + qt,
+                Qt = jt[2] + Wt,
+                Ct = Tb(bt, Dt, Qt),
+                Jt = this.slotChunk[Ct];
+              if (Jt && !Jt.bM && Jt.i === bt && Jt.j === Dt && Jt.k === Qt) continue;
+              const Vt = null !== (Kt = tt(bt, Dt, Qt)) && void 0 !== Kt ? Kt : null;
+              Jt && (Jt.i !== bt || Jt.j !== Dt || Jt.k !== Qt) && this.slotPool[Ct] && (this.release(Ct), this.record.fill(0), this.writeRecord(Ct, this.record)), this.slotChunk[Ct] = Vt, this.slotVersion[Ct] = -1, (Vt || Jt) && this.enqueue(Ct)
             }
       }
       requeueStarved() {
-        for (let bb = 0; bb < MM; bb++) this.starved[bb] && this.slotChunk[bb] && this.enqueue(bb)
+        for (let tt = 0; tt < bb; tt++) this.starved[tt] && this.slotChunk[tt] && this.enqueue(tt)
       }
-      enqueue(bb) {
-        this.queued[bb] || (this.queued[bb] = 1, this.queue.push(bb), this.queueSorted = !1)
+      enqueue(tt) {
+        this.queued[tt] || (this.queued[tt] = 1, this.queue.push(tt), this.queueSorted = !1)
       }
-      drain(bb) {
+      drain(tt) {
         if (0 === this.queue.length) return;
         if (!this.queueSorted) {
-          const bb = new Map;
-          for (const wb of this.queue) bb.set(wb, this.slotDistance(wb));
-          this.queue.sort(((wb, Mb) => bb.get(Mb) - bb.get(wb))), this.queueSorted = !0
+          const tt = new Map;
+          for (const jt of this.queue) tt.set(jt, this.slotDistance(jt));
+          this.queue.sort(((jt, bt) => tt.get(bt) - tt.get(jt))), this.queueSorted = !0
         }
-        const wb = performance.now();
-        let Mb = 0;
-        const eb = [];
-        for (; this.queue.length > 0 && (0 === Mb || performance.now() - wb < bb);) {
-          const bb = this.queue.pop(),
-            wb = this.slotChunk[bb];
-          !wb || wb.RD || Ul(wb) ? (this.queued[bb] = 0, this.encodeSlot(bb), Mb++) : eb.push(bb)
+        const jt = performance.now();
+        let bt = 0;
+        const dt = [];
+        for (; this.queue.length > 0 && (0 === bt || performance.now() - jt < tt);) {
+          const tt = this.queue.pop(),
+            jt = this.slotChunk[tt];
+          !jt || jt.bM || pa(jt) ? (this.queued[tt] = 0, this.encodeSlot(tt), bt++) : dt.push(tt)
         }
-        for (let Hb = eb.length - 1; Hb >= 0; Hb--) this.queue.push(eb[Hb])
+        for (let qt = dt.length - 1; qt >= 0; qt--) this.queue.push(dt[qt])
       }
-      slotDistance(bb) {
-        const wb = this.slotChunk[bb],
-          Mb = this.eyeChunk;
-        return wb ? Math.max(Math.abs(wb.i - Mb[0]), Math.abs(wb.j - Mb[1]), Math.abs(wb.k - Mb[2])) : 0
+      slotDistance(tt) {
+        const jt = this.slotChunk[tt],
+          bt = this.eyeChunk;
+        return jt ? Math.max(Math.abs(jt.i - bt[0]), Math.abs(jt.j - bt[1]), Math.abs(jt.k - bt[2])) : 0
       }
-      inRadius(bb, wb, Mb) {
-        const eb = this.eyeChunk,
-          [Hb, pb, Vb] = bM;
-        return Math.abs(bb - eb[0]) <= Hb && Math.abs(wb - eb[1]) <= pb && Math.abs(Mb - eb[2]) <= Vb
+      inRadius(tt, jt, bt) {
+        const dt = this.eyeChunk,
+          [qt, Kt, Wt] = tb;
+        return Math.abs(tt - dt[0]) <= qt && Math.abs(jt - dt[1]) <= Kt && Math.abs(bt - dt[2]) <= Wt
       }
-      release(bb) {
-        const wb = this.slotPool[bb];
-        if (wb) {
-          for (let bb = wb.length - 1; bb >= 0; bb--) this.freePool[this.freeCount++] = wb[bb];
-          this.slotPool[bb] = null
+      release(tt) {
+        const jt = this.slotPool[tt];
+        if (jt) {
+          for (let tt = jt.length - 1; tt >= 0; tt--) this.freePool[this.freeCount++] = jt[tt];
+          this.slotPool[tt] = null
         }
       }
-      encodeSlot(bb) {
-        var wb, Mb, eb, Hb, pb;
-        let Vb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.scratch,
-          gb = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        const lb = null !== (wb = null === (Mb = this.slotPool[bb]) || void 0 === Mb ? void 0 : Mb.length) && void 0 !== wb ? wb : 0;
-        this.release(bb), this.starved[bb] = 0;
-        const Lb = this.slotChunk[bb],
-          Ib = this.record;
-        if (!Lb || Lb.RD || !Lb.GU) return this.slotChunk[bb] = null, this.slotVersion[bb] = -1, Ib.fill(0), this.writeRecord(bb, Ib), void(lb > 0 && this.requeueStarved());
-        this.slotVersion[bb] = Lb.dC;
-        const Ob = this.encodeBricks(Lb, bb, Vb, gb);
-        Ib[0] = Lb.i, Ib[1] = Lb.j, Ib[2] = Lb.k, Ib[3] = Ob, this.writeRecord(bb, Ib), null === (eb = this.encoded) || void 0 === eb || eb.call(this, Lb), gb && (null !== (Hb = null === (pb = this.slotPool[bb]) || void 0 === pb ? void 0 : pb.length) && void 0 !== Hb ? Hb : 0) < lb && this.requeueStarved()
+      encodeSlot(tt) {
+        var jt, bt, dt, qt, Kt;
+        let Wt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.scratch,
+          Dt = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        const Qt = null !== (jt = null === (bt = this.slotPool[tt]) || void 0 === bt ? void 0 : bt.length) && void 0 !== jt ? jt : 0;
+        this.release(tt), this.starved[tt] = 0;
+        const Ct = this.slotChunk[tt],
+          Jt = this.record;
+        if (!Ct || Ct.bM || !Ct.XV) return this.slotChunk[tt] = null, this.slotVersion[tt] = -1, Jt.fill(0), this.writeRecord(tt, Jt), void(Qt > 0 && this.requeueStarved());
+        this.slotVersion[tt] = Ct.LI;
+        const Vt = this.encodeBricks(Ct, tt, Wt, Dt);
+        Jt[0] = Ct.i, Jt[1] = Ct.j, Jt[2] = Ct.k, Jt[3] = Vt, this.writeRecord(tt, Jt), null === (dt = this.encoded) || void 0 === dt || dt.call(this, Ct), Dt && (null !== (qt = null === (Kt = this.slotPool[tt]) || void 0 === Kt ? void 0 : Kt.length) && void 0 !== qt ? qt : 0) < Qt && this.requeueStarved()
       }
-      encodeBricks(bb, wb, Mb, eb) {
-        if (bb.CC) return HM;
-        const Hb = this.casters.blockCaster,
+      encodeBricks(tt, jt, bt, dt) {
+        if (tt.nI) return qb;
+        const qt = this.casters.blockCaster,
           {
-            data: pb,
-            stride: Vb,
-            offset: gb
-          } = bb.GU,
-          [lb, Lb, Ib] = Vb,
-          Ob = kw,
+            data: Kt,
+            stride: Wt,
+            offset: Dt
+          } = tt.XV,
+          [Qt, Ct, Jt] = Wt,
+          Vt = Aj,
           {
-            bricks: Ub,
-            cells: tb,
-            special: Cb
-          } = Mb;
-        Ub.fill(0), Cb.fill(0);
-        let Eb = 0,
-          Fb = 0,
-          Bb = 0;
-        for (let sb = 0; sb < Ob; sb++) {
-          const wb = sb >> 2,
-            Mb = 3 & sb,
-            eb = bb.vt[sb],
-            Vb = eb === Ol.g ? -1 : eb < Hb.length ? Hb[eb] : 0;
-          if (0 !== Vb)
-            for (let bb = 0; bb < Ob; bb++) {
-              const eb = bb >> 2,
-                mb = 3 & bb;
-              let hb = gb + bb * lb + sb * Lb;
-              for (let bb = 0; bb < Ob; bb++, hb += Ib) {
-                let gb = Vb;
-                if (gb < 0) {
-                  const bb = pb[hb];
-                  if (gb = bb < Hb.length ? Hb[bb] : 0, 0 === gb) continue
+            bricks: pt,
+            cells: It,
+            special: Tt
+          } = bt;
+        pt.fill(0), Tt.fill(0);
+        let nt = 0,
+          ot = 0,
+          rt = 0;
+        for (let it = 0; it < Vt; it++) {
+          const jt = it >> 2,
+            bt = 3 & it,
+            dt = tt.Zp[it],
+            Wt = dt === Va.e ? -1 : dt < qt.length ? qt[dt] : 0;
+          if (0 !== Wt)
+            for (let tt = 0; tt < Vt; tt++) {
+              const dt = tt >> 2,
+                Rt = 3 & tt;
+              let zt = Dt + tt * Qt + it * Ct;
+              for (let tt = 0; tt < Vt; tt++, zt += Jt) {
+                let Dt = Wt;
+                if (Dt < 0) {
+                  const tt = Kt[zt];
+                  if (Dt = tt < qt.length ? qt[tt] : 0, 0 === Dt) continue
                 }
-                const lb = FM(eb, wb, bb >> 2),
-                  Lb = BM(mb, Mb, 3 & bb);
-                Ub[3 * lb + (Lb >>> 5)] |= 1 << (31 & Lb), tb[lb * gM + Lb] = gb, Eb++, Bb = sb, gb === sM ? Fb++ : Cb[lb] = 1
+                const Qt = nb(dt, jt, tt >> 2),
+                  Ct = ob(Rt, bt, 3 & tt);
+                pt[3 * Qt + (Ct >>> 5)] |= 1 << (31 & Ct), It[Qt * Db + Ct] = Dt, nt++, rt = it, Dt === rb ? ot++ : Tt[Qt] = 1
               }
             }
         }
-        return 0 === Eb ? HM : 32768 === Fb ? pM | Bb << 8 : (this.writePoolEntries(wb, Mb, eb), this.writeVoxels(LM + wb * IM, Ub), VM | Bb << 8)
+        return 0 === nt ? qb : 32768 === ot ? Kb | rt << 8 : (this.writePoolEntries(jt, bt, dt), this.writeVoxels(Qb + jt * Cb, pt), Wb | rt << 8)
       }
-      writePoolEntries(bb, wb, Mb) {
+      writePoolEntries(tt, jt, bt) {
         const {
-          bricks: eb,
-          cells: Hb,
-          special: pb
-        } = wb, Vb = this.entry;
-        let gb = 0;
-        for (let Ib = 0; Ib < lM; Ib++) gb += pb[Ib];
-        if (0 === gb) return;
-        Mb && this.freeCount < gb && this.evictBeyond(bb, gb);
-        const lb = new Uint32Array(Mb ? Math.min(gb, this.freeCount) : 0);
-        let Lb = 0;
-        for (let Ib = 0; Ib < lM; Ib++) {
-          if (!pb[Ib]) continue;
-          const Mb = 3 * Ib;
-          if (Lb === lb.length) {
-            this.dropSpecials(wb, Ib), this.starved[bb] = 1;
+          bricks: dt,
+          cells: qt,
+          special: Kt
+        } = jt, Wt = this.entry;
+        let Dt = 0;
+        for (let Jt = 0; Jt < ab; Jt++) Dt += Kt[Jt];
+        if (0 === Dt) return;
+        bt && this.freeCount < Dt && this.evictBeyond(tt, Dt);
+        const Qt = new Uint32Array(bt ? Math.min(Dt, this.freeCount) : 0);
+        let Ct = 0;
+        for (let Jt = 0; Jt < ab; Jt++) {
+          if (!Kt[Jt]) continue;
+          const bt = 3 * Jt;
+          if (Ct === Qt.length) {
+            this.dropSpecials(jt, Jt), this.starved[tt] = 1;
             continue
           }
-          const gb = this.freePool[--this.freeCount];
-          lb[Lb++] = gb;
-          for (let bb = 0; bb < gM; bb++) {
-            const wb = eb[Mb + (bb >>> 5)] >>> (31 & bb) & 1 ? Hb[Ib * gM + bb] : 0;
-            1 & bb ? Vb[bb >> 1] |= wb << 16 : Vb[bb >> 1] = wb
+          const Dt = this.freePool[--this.freeCount];
+          Qt[Ct++] = Dt;
+          for (let tt = 0; tt < Db; tt++) {
+            const jt = dt[bt + (tt >>> 5)] >>> (31 & tt) & 1 ? qt[Jt * Db + tt] : 0;
+            1 & tt ? Wt[tt >> 1] |= jt << 16 : Wt[tt >> 1] = jt
           }
-          eb[Mb + 2] = gb + 1, this.writePool(RM + 32 * gb, Vb)
+          dt[bt + 2] = Dt + 1, this.writePool(Ob + 32 * Dt, Wt)
         }
-        lb.length > 0 && (this.slotPool[bb] = lb)
+        Qt.length > 0 && (this.slotPool[tt] = Qt)
       }
-      evictBeyond(bb, wb) {
-        const Mb = this.slotDistance(bb),
-          eb = [];
-        for (let Hb = 0; Hb < MM; Hb++) Hb !== bb && this.slotPool[Hb] && this.slotDistance(Hb) > Mb && eb.push(Hb);
-        eb.sort(((bb, wb) => this.slotDistance(wb) - this.slotDistance(bb)));
-        for (const Hb of eb) {
-          if (this.freeCount >= wb) return;
-          const bb = this.slotChunk[Hb];
-          bb && !bb.RD && bb.GU && (bb.dC === this.slotVersion[Hb] || Ul(bb)) && this.encodeSlot(Hb, this.victimScratch, !1)
+      evictBeyond(tt, jt) {
+        const bt = this.slotDistance(tt),
+          dt = [];
+        for (let qt = 0; qt < bb; qt++) qt !== tt && this.slotPool[qt] && this.slotDistance(qt) > bt && dt.push(qt);
+        dt.sort(((tt, jt) => this.slotDistance(jt) - this.slotDistance(tt)));
+        for (const qt of dt) {
+          if (this.freeCount >= jt) return;
+          const tt = this.slotChunk[qt];
+          tt && !tt.bM && tt.XV && (tt.LI === this.slotVersion[qt] || pa(tt)) && this.encodeSlot(qt, this.victimScratch, !1)
         }
       }
-      dropSpecials(bb, wb) {
+      dropSpecials(tt, jt) {
         this.warnedPool || (this.warnedPool = !0, this.warn("Sun shadows: the special pool's 65536 entries are in use; plants and shapes in the furthest chunks cast nothing."));
-        const Mb = 3 * wb;
-        for (let eb = 0; eb < gM; eb++) bb.cells[wb * gM + eb] !== sM && (bb.bricks[Mb + (eb >>> 5)] &= ~(1 << (31 & eb)))
+        const bt = 3 * jt;
+        for (let dt = 0; dt < Db; dt++) tt.cells[jt * Db + dt] !== rb && (tt.bricks[bt + (dt >>> 5)] &= ~(1 << (31 & dt)))
       }
     }
-    var El = Mb(38599);
-    class Fl {
-      constructor(bb) {
-        this.device = bb, this.frameBuffer = void 0, this.gridBuffer = void 0, this.frame = new vM, this.grids = new WeakMap, this.gridTop = 0, this.gridsFull = !1, this.uploadedEmpty = !1, this.XO = new Float64Array(16), this.bakeDeadline = 0, this.frameBuffer = bb.createBuffer({
+    var na = bt(38853);
+    class oa {
+      constructor(tt) {
+        this.device = tt, this.frameBuffer = void 0, this.gridBuffer = void 0, this.frame = new hb, this.grids = new WeakMap, this.gridTop = 0, this.gridsFull = !1, this.uploadedEmpty = !1, this.OJ = new Float64Array(16), this.bakeDeadline = 0, this.frameBuffer = tt.createBuffer({
           label: "sun-shadow-entities",
           size: 589828,
           usage: GPUBufferUsage.STORAGE | GPUBufferUsage.COPY_DST
-        }), this.gridBuffer = bb.createBuffer({
+        }), this.gridBuffer = tt.createBuffer({
           label: "sun-shadow-entity-grids",
           size: 16777216,
           usage: GPUBufferUsage.STORAGE | GPUBufferUsage.COPY_DST
         })
       }
-      update(bb, wb, Mb) {
+      update(tt, jt, bt) {
         this.gridsFull && (this.gridsFull = !1, this.grids = new WeakMap, this.gridTop = 0), this.bakeDeadline = -1;
         const {
-          frame: eb
+          frame: dt
         } = this;
-        eb.LO(bb, wb), Mb.forEachSunShadowCaster((bb => {
-          this.add(bb)
-        })), eb.finish();
-        const Hb = 0 === eb.parts;
-        if (Hb && this.uploadedEmpty) return;
-        this.uploadedEmpty = Hb;
+        dt.IJ(tt, jt), bt.forEachSunShadowCaster((tt => {
+          this.add(tt)
+        })), dt.finish();
+        const qt = 0 === dt.parts;
+        if (qt && this.uploadedEmpty) return;
+        this.uploadedEmpty = qt;
         const {
-          queue: pb
+          queue: Kt
         } = this.device, {
-          words: Vb
-        } = eb;
-        pb.writeBuffer(this.frameBuffer, 0, Vb, 0, 16385), eb.refs > 0 && pb.writeBuffer(this.frameBuffer, 65540, Vb, ZM, eb.refs), Hb || pb.writeBuffer(this.frameBuffer, 327684, Vb, fM, eb.parts * YM)
+          words: Wt
+        } = dt;
+        Kt.writeBuffer(this.frameBuffer, 0, Wt, 0, 16385), dt.refs > 0 && Kt.writeBuffer(this.frameBuffer, 65540, Wt, cb, dt.refs), qt || Kt.writeBuffer(this.frameBuffer, 327684, Wt, sb, dt.parts * Hb)
       }
-      add(bb) {
-        const wb = this.gridFor(bb);
-        if (!wb) return;
+      add(tt) {
+        const jt = this.gridFor(tt);
+        if (!jt) return;
         const {
-          frame: Mb
+          frame: bt
         } = this, {
-          XO: eb,
-          worldAt: Hb,
-          instances: pb,
-          instanceCount: Vb,
-          thin: gb
-        } = bb;
-        if (pb)
-          for (let lb = 0; lb < Vb; lb++) gb ? (GM(pb, 16 * lb, eb, Hb, this.XO), Mb.add(wb, this.XO)) : Mb.add(wb, pb, 16 * lb);
-        else Mb.add(wb, eb, Hb)
+          OJ: dt,
+          worldAt: qt,
+          instances: Kt,
+          instanceCount: Wt,
+          thin: Dt
+        } = tt;
+        if (Kt)
+          for (let Qt = 0; Qt < Wt; Qt++) Dt ? (Pb(Kt, 16 * Qt, dt, qt, this.OJ), bt.add(jt, this.OJ)) : bt.add(jt, Kt, 16 * Qt);
+        else bt.add(jt, dt, qt)
       }
-      gridFor(bb) {
+      gridFor(tt) {
         let {
-          geometry: wb,
-          indexed: Mb,
-          first: eb,
-          count: Hb,
-          skip: pb
-        } = bb, Vb = this.grids.get(wb);
-        Vb || (Vb = new Map, this.grids.set(wb, Vb));
-        const gb = `${Mb?eb:-1-eb}:${Hb}:${null!==pb&&void 0!==pb?pb:""}`;
-        let lb = Vb.get(gb);
-        if (void 0 !== lb || this.gridsFull) return lb;
-        const Lb = performance.now();
-        if (this.bakeDeadline < 0) this.bakeDeadline = Lb + 2;
-        else if (Lb > this.bakeDeadline) return;
-        return lb = this.bake(wb, Mb, eb, Hb, pb), void 0 !== lb && Vb.set(gb, lb), lb
+          geometry: jt,
+          indexed: bt,
+          first: dt,
+          count: qt,
+          skip: Kt
+        } = tt, Wt = this.grids.get(jt);
+        Wt || (Wt = new Map, this.grids.set(jt, Wt));
+        const Dt = `${bt?dt:-1-dt}:${qt}:${null!==Kt&&void 0!==Kt?Kt:""}`;
+        let Qt = Wt.get(Dt);
+        if (void 0 !== Qt || this.gridsFull) return Qt;
+        const Ct = performance.now();
+        if (this.bakeDeadline < 0) this.bakeDeadline = Ct + 2;
+        else if (Ct > this.bakeDeadline) return;
+        return Qt = this.bake(jt, bt, dt, qt, Kt), void 0 !== Qt && Wt.set(Dt, Qt), Qt
       }
-      bake(bb, wb, Mb, eb, Hb) {
-        const pb = bb.vertexAttributes.find((bb => "position" === bb.kind)),
-          Vb = pb ? function(bb, wb, Mb, eb) {
-            let Hb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-            const pb = bb => wb ? wb[Mb + bb] : Mb + bb,
-              Vb = bb => null !== Hb && [0, 1, 2].some((wb => {
-                const Mb = pb(bb + wb);
-                return Mb >= Hb[0] && Mb < Hb[1]
+      bake(tt, jt, bt, dt, qt) {
+        const Kt = tt.vertexAttributes.find((tt => "position" === tt.kind)),
+          Wt = Kt ? function(tt, jt, bt, dt) {
+            let qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+            const Kt = tt => jt ? jt[bt + tt] : bt + tt,
+              Wt = tt => null !== qt && [0, 1, 2].some((jt => {
+                const bt = Kt(tt + jt);
+                return bt >= qt[0] && bt < qt[1]
               })),
-              gb = [1 / 0, 1 / 0, 1 / 0],
-              lb = [-1 / 0, -1 / 0, -1 / 0];
-            for (let sb = 0; sb + 2 < eb; sb += 3)
-              if (!Vb(sb))
-                for (let wb = 0; wb < 3; wb++) {
-                  const Mb = pb(sb + wb);
-                  for (let wb = 0; wb < 3; wb++) gb[wb] = Math.min(gb[wb], bb[3 * Mb + wb]), lb[wb] = Math.max(lb[wb], bb[3 * Mb + wb])
+              Dt = [1 / 0, 1 / 0, 1 / 0],
+              Qt = [-1 / 0, -1 / 0, -1 / 0];
+            for (let it = 0; it + 2 < dt; it += 3)
+              if (!Wt(it))
+                for (let jt = 0; jt < 3; jt++) {
+                  const bt = Kt(it + jt);
+                  for (let jt = 0; jt < 3; jt++) Dt[jt] = Math.min(Dt[jt], tt[3 * bt + jt]), Qt[jt] = Math.max(Qt[jt], tt[3 * bt + jt])
                 }
-            const Lb = Math.max(lb[0] - gb[0], lb[1] - gb[1], lb[2] - gb[2]);
-            if (!(Lb > 0)) return null;
-            const Ib = Lb / 64,
-              Ob = [0, 0, 0],
-              Ub = [0, 0, 0],
-              tb = [0, 0, 0];
-            for (let sb = 0; sb < 3; sb++) Ob[sb] = Math.min(65, Math.ceil((lb[sb] - gb[sb]) / Ib) + 1), Ub[sb] = gb[sb] - Ib / 2, tb[sb] = Ub[sb] + Ob[sb] * Ib;
-            const Cb = new Uint32Array(Math.ceil(Ob[0] * Ob[1] * Ob[2] / 32)),
-              Eb = new Float64Array(9),
-              Fb = [0, 0, 0],
-              Bb = [0, 0, 0];
-            for (let sb = 0; sb + 2 < eb; sb += 3)
-              if (!Vb(sb)) {
-                for (let wb = 0; wb < 3; wb++) {
-                  const Mb = pb(sb + wb);
-                  for (let eb = 0; eb < 3; eb++) Eb[3 * wb + eb] = bb[3 * Mb + eb]
+            const Ct = Math.max(Qt[0] - Dt[0], Qt[1] - Dt[1], Qt[2] - Dt[2]);
+            if (!(Ct > 0)) return null;
+            const Jt = Ct / 64,
+              Vt = [0, 0, 0],
+              pt = [0, 0, 0],
+              It = [0, 0, 0];
+            for (let it = 0; it < 3; it++) Vt[it] = Math.min(65, Math.ceil((Qt[it] - Dt[it]) / Jt) + 1), pt[it] = Dt[it] - Jt / 2, It[it] = pt[it] + Vt[it] * Jt;
+            const Tt = new Uint32Array(Math.ceil(Vt[0] * Vt[1] * Vt[2] / 32)),
+              nt = new Float64Array(9),
+              ot = [0, 0, 0],
+              rt = [0, 0, 0];
+            for (let it = 0; it + 2 < dt; it += 3)
+              if (!Wt(it)) {
+                for (let jt = 0; jt < 3; jt++) {
+                  const bt = Kt(it + jt);
+                  for (let dt = 0; dt < 3; dt++) nt[3 * jt + dt] = tt[3 * bt + dt]
                 }
-                for (let bb = 0; bb < 3; bb++) {
-                  const wb = Math.min(Eb[bb], Eb[3 + bb], Eb[6 + bb]),
-                    Mb = Math.max(Eb[bb], Eb[3 + bb], Eb[6 + bb]);
-                  Fb[bb] = Math.max(0, Math.floor((wb - Ub[bb]) / Ib - 1e-6)), Bb[bb] = Math.min(Ob[bb] - 1, Math.floor((Mb - Ub[bb]) / Ib + 1e-6))
+                for (let tt = 0; tt < 3; tt++) {
+                  const jt = Math.min(nt[tt], nt[3 + tt], nt[6 + tt]),
+                    bt = Math.max(nt[tt], nt[3 + tt], nt[6 + tt]);
+                  ot[tt] = Math.max(0, Math.floor((jt - pt[tt]) / Jt - 1e-6)), rt[tt] = Math.min(Vt[tt] - 1, Math.floor((bt - pt[tt]) / Jt + 1e-6))
                 }
-                for (let bb = Fb[2]; bb <= Bb[2]; bb++)
-                  for (let wb = Fb[1]; wb <= Bb[1]; wb++)
-                    for (let Mb = Fb[0]; Mb <= Bb[0]; Mb++)
-                      if (qM(Eb, Ub[0] + (Mb + .5) * Ib, Ub[1] + (wb + .5) * Ib, Ub[2] + (bb + .5) * Ib, Ib / 2)) {
-                        const eb = Mb + Ob[0] * (wb + Ob[1] * bb);
-                        Cb[eb >>> 5] |= 1 << (31 & eb)
+                for (let tt = ot[2]; tt <= rt[2]; tt++)
+                  for (let jt = ot[1]; jt <= rt[1]; jt++)
+                    for (let bt = ot[0]; bt <= rt[0]; bt++)
+                      if (ub(nt, pt[0] + (bt + .5) * Jt, pt[1] + (jt + .5) * Jt, pt[2] + (tt + .5) * Jt, Jt / 2)) {
+                        const dt = bt + Vt[0] * (jt + Vt[1] * tt);
+                        Tt[dt >>> 5] |= 1 << (31 & dt)
                       }
               } return {
-              words: Cb,
-              lo: Ub,
-              hi: tb,
-              cell: Ib,
-              dims: Ob
+              words: Tt,
+              lo: pt,
+              hi: It,
+              cell: Jt,
+              dims: Vt
             }
-          }((0, El.g)(pb, bb.vertexCount), wb ? bb.indexData : null, Mb, eb, Hb) : null;
-        if (!Vb) return null;
+          }((0, na.k)(Kt, tt.vertexCount), jt ? tt.indexData : null, bt, dt, qt) : null;
+        if (!Wt) return null;
         const {
-          words: gb,
-          ...lb
-        } = Vb;
-        if (this.gridTop + gb.length > WM) return void(this.gridsFull = !0);
-        const Lb = this.gridTop;
-        return this.gridTop += gb.length, this.device.queue.writeBuffer(this.gridBuffer, 4 * Lb, gb), {
-          ...lb,
-          at: Lb
+          words: Dt,
+          ...Qt
+        } = Wt;
+        if (this.gridTop + Dt.length > eb) return void(this.gridsFull = !0);
+        const Ct = this.gridTop;
+        return this.gridTop += Dt.length, this.device.queue.writeBuffer(this.gridBuffer, 4 * Ct, Dt), {
+          ...Qt,
+          at: Ct
         }
       }
     }
-    const Bl = Math.cos(1 * Math.PI / 180);
+    const ra = Math.cos(1 * Math.PI / 180);
 
-    function sl(bb, wb) {
-      return bb[0] * wb[0] + bb[1] * wb[1] + bb[2] * wb[2] < Bl
+    function ia(tt, jt) {
+      return tt[0] * jt[0] + tt[1] * jt[1] + tt[2] * jt[2] < ra
     }
-    async function ml(bb) {
+    async function Ra(tt) {
       const {
-        pixels: wb,
-        width: Mb,
-        height: eb
-      } = await bw(bb), Hb = new Uint8Array(Mb * eb);
-      for (let pb = 0; pb < Hb.length; pb++) Hb[pb] = wb[4 * pb + 3];
+        pixels: jt,
+        width: bt,
+        height: dt
+      } = await jj(tt), qt = new Uint8Array(bt * dt);
+      for (let Kt = 0; Kt < qt.length; Kt++) qt[Kt] = jt[4 * Kt + 3];
       return {
-        width: Mb,
-        height: eb,
-        alpha: Hb
+        width: bt,
+        height: dt,
+        alpha: qt
       }
     }
-    class hl {
-      constructor(bb, wb) {
-        this.device = bb, this.uniform = void 0, this.voxelBuffer = void 0, this.special = void 0, this.volume = void 0, this.volumeView = void 0, this.volumeSampler = void 0, this.work = void 0, this.workData = new ArrayBuffer(iM.n), this.entities = void 0, this.entityStandIn = void 0, this.entitiesThisFrame = !1, this.window = null, this.stopWindow = null, this.casters = null, this.uniformData = new ArrayBuffer(128), this.uniformInts = new Int32Array(this.uniformData), this.uniformFloats = new Float32Array(this.uniformData), this.uniformWritten = null, this.eye = [0, 0, 0], this.warned = !1, this.volumePass = null, this.volumePassStarted = !1, this.volumePassFailed = !1, this.volumeHolds = null, this.slice = 0, this.sweepLeft = 0, this.written = !1, this.sweptChunk = [0, 0, 0], this.sweptLight = [0, 0, 0], this.stale = [], this.staleAll = !1, this.staleAllSwept = 0, this.castersWritten = !1, this.swept = 0, this.fastLeft = 0, this.paced = 0, this.staleNear = [0, 0, 0], this.uniform = bb.createBuffer({
+    class za {
+      constructor(tt, jt) {
+        this.device = tt, this.uniform = void 0, this.voxelBuffer = void 0, this.special = void 0, this.volume = void 0, this.volumeView = void 0, this.volumeSampler = void 0, this.work = void 0, this.workData = new ArrayBuffer(Xb.p), this.entities = void 0, this.entityStandIn = void 0, this.entitiesThisFrame = !1, this.window = null, this.stopWindow = null, this.casters = null, this.uniformData = new ArrayBuffer(128), this.uniformInts = new Int32Array(this.uniformData), this.uniformFloats = new Float32Array(this.uniformData), this.uniformWritten = null, this.eye = [0, 0, 0], this.warned = !1, this.volumePass = null, this.volumePassStarted = !1, this.volumePassFailed = !1, this.volumeHolds = null, this.slice = 0, this.sweepLeft = 0, this.written = !1, this.sweptChunk = [0, 0, 0], this.sweptLight = [0, 0, 0], this.stale = [], this.staleAll = !1, this.staleAllSwept = 0, this.castersWritten = !1, this.swept = 0, this.fastLeft = 0, this.paced = 0, this.staleNear = [0, 0, 0], this.uniform = tt.createBuffer({
           label: "sun-shadow",
           size: 128,
           usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST
-        }), this.voxelBuffer = bb.createBuffer({
+        }), this.voxelBuffer = tt.createBuffer({
           label: "sun-shadow-voxels",
-          size: 4 * tM,
+          size: 4 * pb,
           usage: GPUBufferUsage.STORAGE | GPUBufferUsage.COPY_DST
-        }), this.special = bb.createBuffer({
+        }), this.special = tt.createBuffer({
           label: "sun-shadow-special",
           size: 9568256,
           usage: GPUBufferUsage.STORAGE | GPUBufferUsage.COPY_DST
         });
-        const [Mb, eb, Hb] = iM.p;
-        this.volume = bb.createTexture({
+        const [bt, dt, qt] = Xb.r;
+        this.volume = tt.createTexture({
           label: "sun-shadow-volume",
           size: {
-            width: Mb,
-            height: eb,
-            depthOrArrayLayers: Hb
+            width: bt,
+            height: dt,
+            depthOrArrayLayers: qt
           },
           dimension: "3d",
           format: "rgba8unorm",
           usage: GPUTextureUsage.STORAGE_BINDING | GPUTextureUsage.TEXTURE_BINDING
         }), this.volumeView = this.volume.createView({
           label: "sun-shadow-volume"
-        }), this.volumeSampler = bb.createSampler({
+        }), this.volumeSampler = tt.createSampler({
           label: "sun-shadow-volume",
           magFilter: "linear",
           minFilter: "linear",
           addressModeU: "repeat",
           addressModeV: "repeat",
           addressModeW: "repeat"
-        }), this.work = bb.createBuffer({
+        }), this.work = tt.createBuffer({
           label: "sun-shadow-volume-work",
-          size: iM.n,
+          size: Xb.p,
           usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST
-        }), this.entities = wb ? new Fl(bb) : null, this.entityStandIn = wb ? null : bb.createBuffer({
+        }), this.entities = jt ? new oa(tt) : null, this.entityStandIn = jt ? null : tt.createBuffer({
           label: "sun-shadow-entities-stand-in",
           size: 16,
           usage: GPUBufferUsage.STORAGE
         })
       }
       dispose() {
-        var bb;
-        null === (bb = this.stopWindow) || void 0 === bb || bb.call(this)
+        var tt;
+        null === (tt = this.stopWindow) || void 0 === tt || tt.call(this)
       }
       get tracesEntities() {
         return null !== this.entities
       }
       describePendingWork() {
-        var bb, wb;
-        const Mb = [];
-        !this.volumePassStarted || this.volumePass || this.volumePassFailed || Mb.push("Lite sun shadow volume pipeline compiling");
-        const eb = null !== (bb = null === (wb = this.casters) || void 0 === wb ? void 0 : wb.planesLoading) && void 0 !== bb ? bb : 0;
-        return eb > 0 && Mb.push(`${eb} Lite sun shadow plane casters loading their textures`), Mb
+        var tt, jt;
+        const bt = [];
+        !this.volumePassStarted || this.volumePass || this.volumePassFailed || bt.push("Lite sun shadow volume pipeline compiling");
+        const dt = null !== (tt = null === (jt = this.casters) || void 0 === jt ? void 0 : jt.planesLoading) && void 0 !== tt ? tt : 0;
+        return dt > 0 && bt.push(`${dt} Lite sun shadow plane casters loading their textures`), bt
       }
       entries() {
-        var bb, wb, Mb, eb;
-        const Hb = ow.u;
+        var tt, jt, bt, dt;
+        const qt = fj.p;
         return [{
-          binding: Hb.uniform,
+          binding: qt.uniform,
           resource: {
             buffer: this.uniform
           }
         }, {
-          binding: Hb.GU,
+          binding: qt.XV,
           resource: {
             buffer: this.voxelBuffer
           }
         }, {
-          binding: Hb.special,
+          binding: qt.special,
           resource: {
             buffer: this.special
           }
         }, {
-          binding: Hb.volume,
+          binding: qt.volume,
           resource: this.volumeView
         }, {
-          binding: Hb.sampler,
+          binding: qt.sampler,
           resource: this.volumeSampler
         }, {
-          binding: Hb.entities,
+          binding: qt.entities,
           resource: {
-            buffer: null !== (bb = null === (wb = this.entities) || void 0 === wb ? void 0 : wb.frameBuffer) && void 0 !== bb ? bb : this.entityStandIn
+            buffer: null !== (tt = null === (jt = this.entities) || void 0 === jt ? void 0 : jt.frameBuffer) && void 0 !== tt ? tt : this.entityStandIn
           }
         }, {
-          binding: Hb.entityGrids,
+          binding: qt.entityGrids,
           resource: {
-            buffer: null !== (Mb = null === (eb = this.entities) || void 0 === eb ? void 0 : eb.gridBuffer) && void 0 !== Mb ? Mb : this.entityStandIn
+            buffer: null !== (bt = null === (dt = this.entities) || void 0 === dt ? void 0 : dt.gridBuffer) && void 0 !== bt ? bt : this.entityStandIn
           }
         }]
       }
-      prepare(bb, wb, Mb) {
-        var eb;
+      prepare(tt, jt, bt) {
+        var dt;
         this.entitiesThisFrame = !1;
-        const Hb = null !== (eb = null === Mb || void 0 === Mb ? void 0 : Mb.sunShadowReach()) && void 0 !== eb ? eb : {
+        const qt = null !== (dt = null === bt || void 0 === bt ? void 0 : bt.sunShadowReach()) && void 0 !== dt ? dt : {
           sunShadow: !1,
           airShadow: !1
         };
-        if (!Mb || !Hb.sunShadow && !Hb.airShadow) return void(this.volumeHolds = null);
-        if (bb.XO.lO !== kw) return void(this.warned || (this.warned = !0, console.warn(`Lite: sun shadows need chunks of 32 blocks, not ${bb.XO.lO}; everything is lit.`)));
-        const pb = this.start(bb);
-        this.casters.update(bb.MO, bb.MO.zt.length);
-        const Vb = bb.SU;
-        for (let Ub = 0; Ub < 3; Ub++) this.eye[Ub] = wb[Ub] + Vb[Ub];
-        const gb = (0, iM.w)(this.eye);
-        this.staleNear = gb;
-        const lb = bb.XO.CE;
-        pb.update(this.eye, ((bb, wb, Mb) => lb.EE(bb, wb, Mb)), 1);
-        const Lb = (0, iM.s)(Mb.jwb()),
-          Ib = pb.eyeChunk,
-          Ob = this.uniformInts;
-        for (let Ub = 0; Ub < 3; Ub++) Ob[Ub] = Ib[Ub], Ob[4 + Ub] = gb[Ub];
-        this.entitiesThisFrame = null !== this.entities && Hb.sunShadow, this.entitiesThisFrame && NM(this.uniformFloats, 8, wb, Lb), null !== this.volumeHolds && (this.castersWritten || sl(Lb, this.sweptLight)) && (this.staleAll = !0, this.staleAllSwept = this.swept), this.castersWritten = !1, this.writeStale(), this.writeUniform(), this.computeVolume(gb, Lb, Ib)
+        if (!bt || !qt.sunShadow && !qt.airShadow) return void(this.volumeHolds = null);
+        if (tt.OJ.pJ !== Aj) return void(this.warned || (this.warned = !0, console.warn(`Lite: sun shadows need chunks of 32 blocks, not ${tt.OJ.pJ}; everything is lit.`)));
+        const Kt = this.start(tt);
+        this.casters.update(tt.DJ, tt.DJ.lp.length);
+        const Wt = tt.ZV;
+        for (let pt = 0; pt < 3; pt++) this.eye[pt] = jt[pt] + Wt[pt];
+        const Dt = (0, Xb.A)(this.eye);
+        this.staleNear = Dt;
+        const Qt = tt.OJ.nT;
+        Kt.update(this.eye, ((tt, jt, bt) => Qt.oT(tt, jt, bt)), 1);
+        const Ct = (0, Xb.u)(bt.sjt()),
+          Jt = Kt.eyeChunk,
+          Vt = this.uniformInts;
+        for (let pt = 0; pt < 3; pt++) Vt[pt] = Jt[pt], Vt[4 + pt] = Dt[pt];
+        this.entitiesThisFrame = null !== this.entities && qt.sunShadow, this.entitiesThisFrame && xb(this.uniformFloats, 8, jt, Ct), null !== this.volumeHolds && (this.castersWritten || ia(Ct, this.sweptLight)) && (this.staleAll = !0, this.staleAllSwept = this.swept), this.castersWritten = !1, this.writeStale(), this.writeUniform(), this.computeVolume(Dt, Ct, Jt)
       }
-      markStale(bb) {
-        const wb = this.staleNear,
-          Mb = kw,
-          eb = [bb.i * Mb, bb.j * Mb, bb.k * Mb];
-        for (let pb = 0; pb < 3; pb++)
-          if (eb[pb] + Mb <= wb[pb] - Mb || eb[pb] >= wb[pb] + iM.p[pb] + Mb) return;
+      markStale(tt) {
+        const jt = this.staleNear,
+          bt = Aj,
+          dt = [tt.i * bt, tt.j * bt, tt.k * bt];
+        for (let Kt = 0; Kt < 3; Kt++)
+          if (dt[Kt] + bt <= jt[Kt] - bt || dt[Kt] >= jt[Kt] + Xb.r[Kt] + bt) return;
         if (this.staleAll) return void(this.staleAllSwept = this.swept);
-        const Hb = this.stale;
-        for (let pb = 0; pb < Hb.length; pb += 4)
-          if (Hb[pb] === bb.i && Hb[pb + 1] === bb.j && Hb[pb + 2] === bb.k) return void(Hb[pb + 3] = this.swept);
-        if (16 === Hb.length) return this.staleAll = !0, void(this.staleAllSwept = this.swept);
-        Hb.push(bb.i, bb.j, bb.k, this.swept)
+        const qt = this.stale;
+        for (let Kt = 0; Kt < qt.length; Kt += 4)
+          if (qt[Kt] === tt.i && qt[Kt + 1] === tt.j && qt[Kt + 2] === tt.k) return void(qt[Kt + 3] = this.swept);
+        if (16 === qt.length) return this.staleAll = !0, void(this.staleAllSwept = this.swept);
+        qt.push(tt.i, tt.j, tt.k, this.swept)
       }
       writeStale() {
-        const bb = this.swept,
-          wb = this.stale;
-        this.staleAll && bb - this.staleAllSwept >= iM.f && (this.staleAll = !1, wb.length = 0);
-        let Mb = 0;
-        for (let Hb = 0; Hb < wb.length; Hb += 4)
-          if (bb - wb[Hb + 3] < iM.f) {
-            for (let bb = 0; bb < 4; bb++) wb[Mb + bb] = wb[Hb + bb];
-            Mb += 4
-          } wb.length = Mb;
-        const eb = this.uniformInts;
-        eb[3] = this.staleAll ? 5 : Mb / 4;
-        for (let Hb = 0; Hb < 4; Hb++)
-          for (let bb = 0; bb < 3; bb++) eb[16 + 4 * Hb + bb] = 4 * Hb < Mb ? wb[4 * Hb + bb] * kw : 0
+        const tt = this.swept,
+          jt = this.stale;
+        this.staleAll && tt - this.staleAllSwept >= Xb.j && (this.staleAll = !1, jt.length = 0);
+        let bt = 0;
+        for (let qt = 0; qt < jt.length; qt += 4)
+          if (tt - jt[qt + 3] < Xb.j) {
+            for (let tt = 0; tt < 4; tt++) jt[bt + tt] = jt[qt + tt];
+            bt += 4
+          } jt.length = bt;
+        const dt = this.uniformInts;
+        dt[3] = this.staleAll ? 5 : bt / 4;
+        for (let qt = 0; qt < 4; qt++)
+          for (let tt = 0; tt < 3; tt++) dt[16 + 4 * qt + tt] = 4 * qt < bt ? jt[4 * qt + tt] * Aj : 0
       }
       writeUniform() {
-        const bb = this.uniformInts;
-        let wb = this.uniformWritten;
-        if (wb) {
-          let Mb = !0;
-          for (let eb = 0; eb < bb.length && Mb; eb++) Mb = bb[eb] === wb[eb];
-          if (Mb) return
+        const tt = this.uniformInts;
+        let jt = this.uniformWritten;
+        if (jt) {
+          let bt = !0;
+          for (let dt = 0; dt < tt.length && bt; dt++) bt = tt[dt] === jt[dt];
+          if (bt) return
         }
-        wb ??= this.uniformWritten = new Int32Array(bb.length), wb.set(bb), this.device.queue.writeBuffer(this.uniform, 0, this.uniformData)
+        jt ??= this.uniformWritten = new Int32Array(tt.length), jt.set(tt), this.device.queue.writeBuffer(this.uniform, 0, this.uniformData)
       }
-      traceEntities(bb) {
-        this.entitiesThisFrame && this.entities.update(this.uniformFloats, 8, bb)
+      traceEntities(tt) {
+        this.entitiesThisFrame && this.entities.update(this.uniformFloats, 8, tt)
       }
-      computeVolume(bb, wb, Mb) {
-        const eb = this.buildVolumePass();
-        if (!eb) return void(this.volumeHolds = null);
-        const Hb = (0, iM.v)(this.volumeHolds, bb);
-        this.volumeHolds = bb;
-        const pb = 1 === Hb.length && Hb[0].size.every(((bb, wb) => bb === iM.p[wb])),
-          Vb = this.sweptChunk,
-          gb = this.sweptLight,
-          lb = wb[0] !== gb[0] || wb[1] !== gb[1] || wb[2] !== gb[2],
-          Lb = Mb[0] !== Vb[0] || Mb[1] !== Vb[1] || Mb[2] !== Vb[2],
-          Ib = lb && sl(wb, gb);
-        if ((pb || this.written || Lb || Ib) && (this.fastLeft = iM.f), pb || this.written || lb || Lb) {
+      computeVolume(tt, jt, bt) {
+        const dt = this.buildVolumePass();
+        if (!dt) return void(this.volumeHolds = null);
+        const qt = (0, Xb.w)(this.volumeHolds, tt);
+        this.volumeHolds = tt;
+        const Kt = 1 === qt.length && qt[0].size.every(((tt, jt) => tt === Xb.r[jt])),
+          Wt = this.sweptChunk,
+          Dt = this.sweptLight,
+          Qt = jt[0] !== Dt[0] || jt[1] !== Dt[1] || jt[2] !== Dt[2],
+          Ct = bt[0] !== Wt[0] || bt[1] !== Wt[1] || bt[2] !== Wt[2],
+          Jt = Qt && ia(jt, Dt);
+        if ((Kt || this.written || Ct || Jt) && (this.fastLeft = Xb.j), Kt || this.written || Qt || Ct) {
           this.written = !1;
-          for (let bb = 0; bb < 3; bb++) Vb[bb] = Mb[bb], gb[bb] = wb[bb];
-          this.sweepLeft = pb ? 0 : iM.f
+          for (let tt = 0; tt < 3; tt++) Wt[tt] = bt[tt], Dt[tt] = jt[tt];
+          this.sweepLeft = Kt ? 0 : Xb.j
         }
-        if (pb ? this.swept += iM.f : this.sweepLeft > 0 && (this.fastLeft > 0 || ++this.paced % 2 === 0) && (this.fastLeft = Math.max(this.fastLeft - 1, 0), this.sweepLeft--, Hb.push(...(0, iM.y)(bb, this.slice)), this.slice = (this.slice + 1) % iM.f, this.swept++), 0 === Hb.length) return;
-        const Ob = (0, iM.C)(this.workData, wb, Hb);
+        if (Kt ? this.swept += Xb.j : this.sweepLeft > 0 && (this.fastLeft > 0 || ++this.paced % 2 === 0) && (this.fastLeft = Math.max(this.fastLeft - 1, 0), this.sweepLeft--, qt.push(...(0, Xb.D)(tt, this.slice)), this.slice = (this.slice + 1) % Xb.j, this.swept++), 0 === qt.length) return;
+        const Vt = (0, Xb.G)(this.workData, jt, qt);
         this.device.queue.writeBuffer(this.work, 0, this.workData);
-        const Ub = this.device.createCommandEncoder({
+        const pt = this.device.createCommandEncoder({
             label: "sun-shadow-volume"
           }),
-          tb = Ub.beginComputePass({
+          It = pt.beginComputePass({
             label: "sun-shadow-volume"
           });
-        tb.setPipeline(eb.pipeline), tb.setBindGroup(PM.group, eb.bindGroup), tb.dispatchWorkgroups(Math.ceil(Ob / iM.j)), tb.end(), this.device.queue.submit([Ub.finish()])
+        It.setPipeline(dt.pipeline), It.setBindGroup(yb.group, dt.bindGroup), It.dispatchWorkgroups(Math.ceil(Vt / Xb.m)), It.end(), this.device.queue.submit([pt.finish()])
       }
       buildVolumePass() {
         if (this.volumePass || this.volumePassStarted) return this.volumePass;
         this.volumePassStarted = !0;
-        const bb = PM,
-          wb = GPUShaderStage.COMPUTE,
-          Mb = this.device.createBindGroupLayout({
+        const tt = yb,
+          jt = GPUShaderStage.COMPUTE,
+          bt = this.device.createBindGroupLayout({
             label: "sun-shadow-volume",
             entries: [{
-              binding: bb.uniform,
-              visibility: wb,
+              binding: tt.uniform,
+              visibility: jt,
               buffer: {
                 type: "uniform"
               }
             }, {
-              binding: bb.GU,
-              visibility: wb,
+              binding: tt.XV,
+              visibility: jt,
               buffer: {
                 type: "read-only-storage"
               }
             }, {
-              binding: bb.special,
-              visibility: wb,
+              binding: tt.special,
+              visibility: jt,
               buffer: {
                 type: "read-only-storage"
               }
             }, {
-              binding: bb.work,
-              visibility: wb,
+              binding: tt.work,
+              visibility: jt,
               buffer: {
                 type: "uniform"
               }
             }, {
-              binding: bb.volume,
-              visibility: wb,
+              binding: tt.volume,
+              visibility: jt,
               storageTexture: {
                 access: "write-only",
                 format: "rgba8unorm",
@@ -7867,31 +7867,31 @@ export const modules = {
               }
             }]
           }),
-          eb = this.device.createBindGroup({
+          dt = this.device.createBindGroup({
             label: "sun-shadow-volume",
-            layout: Mb,
+            layout: bt,
             entries: [{
-              binding: bb.uniform,
+              binding: tt.uniform,
               resource: {
                 buffer: this.uniform
               }
             }, {
-              binding: bb.GU,
+              binding: tt.XV,
               resource: {
                 buffer: this.voxelBuffer
               }
             }, {
-              binding: bb.special,
+              binding: tt.special,
               resource: {
                 buffer: this.special
               }
             }, {
-              binding: bb.work,
+              binding: tt.work,
               resource: {
                 buffer: this.work
               }
             }, {
-              binding: bb.volume,
+              binding: tt.volume,
               resource: this.volumeView
             }]
           });
@@ -7899,97 +7899,97 @@ export const modules = {
           label: "sun-shadow-volume",
           layout: this.device.createPipelineLayout({
             label: "sun-shadow-volume",
-            bindGroupLayouts: [Mb]
+            bindGroupLayouts: [bt]
           }),
           compute: {
             module: this.device.createShaderModule({
               label: "sun-shadow-volume",
-              code: nM()
+              code: Lb()
             }),
             entryPoint: "main"
           }
-        }).then((bb => {
+        }).then((tt => {
           this.volumePass = {
-            pipeline: bb,
-            bindGroup: eb
+            pipeline: tt,
+            bindGroup: dt
           }
-        }), (bb => {
-          this.volumePassFailed = !0, console.warn(`Lite: sun shadows' visibility volume didn't build, so air shadows and far traces are lit: ${String(bb)}`)
+        }), (tt => {
+          this.volumePassFailed = !0, console.warn(`Lite: sun shadows' visibility volume didn't build, so air shadows and far traces are lit: ${String(tt)}`)
         })), null
       }
-      start(bb) {
+      start(tt) {
         if (this.window) return this.window;
-        const wb = (bb, wb) => {
-          this.written = !0, this.device.queue.writeBuffer(this.special, 4 * bb, wb)
+        const jt = (tt, jt) => {
+          this.written = !0, this.device.queue.writeBuffer(this.special, 4 * tt, jt)
         };
-        this.casters = new Il(((bb, Mb) => {
-          this.castersWritten = !0, wb(bb, Mb)
-        }), ml);
-        const Mb = new Cl(this.casters, ((bb, wb) => {
-          this.written = !0, this.device.queue.writeBuffer(this.voxelBuffer, 4 * bb, wb)
-        }), wb);
-        Mb.encoded = bb => {
-          this.markStale(bb)
+        this.casters = new Ja(((tt, bt) => {
+          this.castersWritten = !0, jt(tt, bt)
+        }), Ra);
+        const bt = new Ta(this.casters, ((tt, jt) => {
+          this.written = !0, this.device.queue.writeBuffer(this.voxelBuffer, 4 * tt, jt)
+        }), jt);
+        bt.encoded = tt => {
+          this.markStale(tt)
         };
-        const eb = bb => {
-          Mb.chunkAdded(bb)
+        const dt = tt => {
+          bt.chunkAdded(tt)
         };
-        return bb.XO.on("chunkAdded", eb), this.stopWindow = () => {
-          bb.XO.removeListener("chunkAdded", eb)
-        }, this.window = Mb, Mb
+        return tt.OJ.on("chunkAdded", dt), this.stopWindow = () => {
+          tt.OJ.removeListener("chunkAdded", dt)
+        }, this.window = bt, bt
       }
     }
-    var zl = Mb(39992),
-      Xl = Mb(39998);
-    const xl = 0,
-      jl = 3,
-      Kl = 4,
-      rl = 5;
+    var la = bt(40208),
+      Ba = bt(40213);
+    const Ya = 0,
+      Na = 3,
+      va = 4,
+      Oa = 5;
 
-    function Rl(bb, wb, Mb, eb) {
-      bb.drawOffset(wb, eb + xl), wb[eb + jl] = bb.drawTime(), Mb[eb + Kl] = bb.ring.drawStart(), Mb[eb + rl] = bb.ring.drawCount()
+    function Sa(tt, jt, bt, dt) {
+      tt.drawOffset(jt, dt + Ya), jt[dt + Na] = tt.drawTime(), bt[dt + va] = tt.ring.drawStart(), bt[dt + Oa] = tt.ring.drawCount()
     }
-    const Dl = `\n${ve}\n\nconst MAX_STOPS = ${Xl.d}u;\n\nstruct SystemUniforms {\n\tgravity: vec3f,\n\tcolorCount: u32,\n\tcolorDead: vec4f,\n\tvelocityCount: u32,\n\tremapCount: u32,\n\tramp: u32,\n\tcolorPositions: array<vec4f, ${Xl.d/4}>,\n\tcolor1: array<vec4f, ${Xl.d}>,\n\tcolor2: array<vec4f, ${Xl.d}>,\n\t// Position, factor and factor2 per stop.\n\tvelocity: array<vec4f, ${Xl.d}>,\n\t// Position, min and max per stop.\n\tremap: array<vec4f, ${Xl.d}>,\n}\n\n// A particle as spawned: position relative to the frame offset and spawn time; direction times emit power and\n// lifetime; size, random seed and colour.\nstruct Particle {\n\tspawn: vec4f,\n\tvelocity: vec4f,\n\tsize: f32,\n\tseed: u32,\n\tcolour: vec4f,\n}\n\nstruct SystemFrame {\n\toffset: vec3f,\n\tnow: f32,\n\t// The slot drawn first (the oldest), and the slots in use.\n\tstart: u32,\n\tcount: u32,\n}\n\n@group(1) @binding(0) var<uniform> system: SystemUniforms;\n@group(1) @binding(1) var<storage, read> particles: array<Particle>;\n@group(1) @binding(2) var diffuseSampler: sampler;\n@group(1) @binding(3) var diffuseTexture: texture_2d<f32>;\n@group(1) @binding(4) var rampSampler: sampler;\n@group(1) @binding(5) var rampTexture: texture_2d<f32>;\n@group(2) @binding(0) var<uniform> frame: SystemFrame;\n\n// The MULTIPLY pass of BLENDMULTIPLYMODE, which MULTIPLYADD draws before its ADD pass.\noverride MULTIPLY_PASS: bool = false;\n\nstruct VertexOutput {\n\t@builtin(position) position: vec4f,\n\t@location(0) uv: vec2f,\n\t@location(1) colour: vec4f,\n\t@location(2) remap: vec4f,\n}\n\nfn hash(v: u32) -> u32 {\n\tlet state = v * 747796405u + 2891336453u;\n\t// (state >> 28) + 4 as constant shifts: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 shifts by a variable amount wrongly\n\tlet top = state >> 28u;\n\tlet bits0 = state >> 4u;\n\tlet bits1 = select(bits0, bits0 >> 1u, (top & 1u) != 0u);\n\tlet bits2 = select(bits1, bits1 >> 2u, (top & 2u) != 0u);\n\tlet bits3 = select(bits2, bits2 >> 4u, (top & 4u) != 0u);\n\tlet word = (select(bits3, bits3 >> 8u, (top & 8u) != 0u) ^ state) * 277803737u;\n\treturn (word >> 22u) ^ word;\n}\n\n// The particle's own random pick for a gradient stop, as Babylon picks one when the particle reaches it.\nfn random(seed: u32, stop: u32) -> f32 {\n\treturn f32(hash(seed ^ (stop * 0x9e3779b9u)) >> 8u) / 16777216.0;\n}\n\nfn colourPosition(i: u32) -> f32 {\n\treturn system.colorPositions[i / 4u][i % 4u];\n}\n\nfn stopColour(i: u32, seed: u32) -> vec4f {\n\treturn mix(system.color1[i], system.color2[i], random(seed, i));\n}\n\nfn velocityFactor(i: u32, seed: u32) -> f32 {\n\tlet stop = system.velocity[i];\n\treturn mix(stop.y, stop.z, random(seed, MAX_STOPS + i));\n}\n\n// _ProcessColorGradients / _ProcessColor at the particle's age. Babylon's GetCurrentGradient picks stop 0's pair\n// below the first stop, where a particle keeps the colour it was given for the next stop (stop 1's pick); the first\n// segment containing the ratio; or else the last stop.\nfn colourAt(p: Particle, age: f32, ratio: f32, seed: u32) -> vec4f {\n\tlet n = system.colorCount;\n\tvar colour: vec4f;\n\tif (n == 0u) {\n\t\tcolour = mix(p.colour, system.colorDead, ratio);\n\t} else if (age == 0.0) {\n\t\treturn stopColour(0u, seed);\n\t} else if (ratio < colourPosition(0u)) {\n\t\tcolour = stopColour(min(1u, n - 1u), seed);\n\t} else {\n\t\tcolour = stopColour(n - 1u, seed);\n\t\tfor (var i = 0u; i + 1u < n; i++) {\n\t\t\tlet a = colourPosition(i);\n\t\t\tlet b = colourPosition(i + 1u);\n\t\t\tif (ratio >= a && ratio <= b) {\n\t\t\t\tlet scale = select(0.0, (ratio - a) / (b - a), b > a);\n\t\t\t\tcolour = mix(stopColour(i, seed), stopColour(i + 1u, seed), scale);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\tcolour.a = max(colour.a, 0.0);\n\treturn colour;\n}\n\n// The integral of (alpha + beta s)(d + g s) over s0..s1: the distance travelled while the velocity factor is\n// alpha + beta s at age s and the direction d + g s.\nfn travel(alpha: f32, beta: f32, d: vec3f, g: vec3f, s0: f32, s1: f32) -> vec3f {\n\tlet ds = s1 - s0;\n\tlet ds2 = (s1 * s1 - s0 * s0) * 0.5;\n\tlet ds3 = (s1 * s1 * s1 - s0 * s0 * s0) / 3.0;\n\treturn d * (alpha * ds) + (g * alpha + d * beta) * ds2 + g * (beta * ds3);\n}\n\n// Where the particle has moved by its age: each frame Babylon moves it by its direction times the step and the\n// velocity factor, then adds gravity times the step to the direction. The factor is piecewise linear in the age,\n// picked as colourAt picks colours.\nfn displacement(d: vec3f, age: f32, life: f32, seed: u32) -> vec3f {\n\tlet g = system.gravity;\n\tlet n = system.velocityCount;\n\tif (n == 0u) {\n\t\treturn d * age + g * (0.5 * age * age);\n\t}\n\tvar total = vec3f(0.0);\n\tlet first = system.velocity[0u].x * life;\n\tlet beforeFirst = min(age, first);\n\tif (beforeFirst > 0.0) {\n\t\ttotal += travel(velocityFactor(min(1u, n - 1u), seed), 0.0, d, g, 0.0, beforeFirst);\n\t}\n\tfor (var i = 0u; i + 1u < n; i++) {\n\t\tlet a = system.velocity[i].x * life;\n\t\tlet b = system.velocity[i + 1u].x * life;\n\t\tlet lo = max(a, 0.0);\n\t\tlet hi = min(b, age);\n\t\tif (hi > lo) {\n\t\t\tlet fa = velocityFactor(i, seed);\n\t\t\tlet beta = (velocityFactor(i + 1u, seed) - fa) / (b - a);\n\t\t\ttotal += travel(fa - beta * a, beta, d, g, lo, hi);\n\t\t}\n\t}\n\tlet afterLast = max(system.velocity[n - 1u].x * life, 0.0);\n\tif (age > afterLast) {\n\t\ttotal += travel(velocityFactor(n - 1u, seed), 0.0, d, g, afterLast, age);\n\t}\n\treturn total;\n}\n\n// _ProcessRemapGradients: the colour remap's min and range at the ratio; a new particle has (0, 1, 0, 1).\nfn remapAt(age: f32, ratio: f32) -> vec4f {\n\tlet n = system.remapCount;\n\tif (n == 0u || age == 0.0) {\n\t\treturn vec4f(0.0, 1.0, 0.0, 1.0);\n\t}\n\tvar stop = system.remap[n - 1u].yz;\n\tif (ratio < system.remap[0u].x) {\n\t\tstop = system.remap[0u].yz;\n\t} else {\n\t\tfor (var i = 0u; i + 1u < n; i++) {\n\t\t\tlet a = system.remap[i];\n\t\t\tlet b = system.remap[i + 1u];\n\t\t\tif (ratio >= a.x && ratio <= b.x) {\n\t\t\t\tstop = mix(a.yz, b.yz, select(0.0, (ratio - a.x) / (b.x - a.x), b.x > a.x));\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\treturn vec4f(stop.x, stop.y - stop.x, 0.0, 1.0);\n}\n\n@vertex\nfn mainVertex(@builtin(vertex_index) vertexIndex: u32, @builtin(instance_index) instanceIndex: u32) -> VertexOutput {\n\tvar out: VertexOutput;\n\t// One wrap, not %, as glParticleShader.ts picks the slot, since start < count and a draw's instances are count\n\t// (gpuParticleRing.ts)\n\tlet count = frame.count;\n\tlet unwrapped = frame.start + instanceIndex;\n\tlet p = particles[select(unwrapped, unwrapped - count, unwrapped >= count)];\n\tlet age = frame.now - p.spawn.w;\n\tlet life = p.velocity.w;\n\tif (!(age >= 0.0 && age < life)) {\n\t\t// Dead, or not yet written: outside the clip volume.\n\t\tout.position = vec4f(0.0, 0.0, 2.0, 1.0);\n\t\treturn out;\n\t}\n\tlet ratio = age / life;\n\tlet seed = p.seed;\n\tlet centre = frame.offset + p.spawn.xyz + displacement(p.velocity.xyz, age, life, seed);\n\t// ThinParticleSystem's billboard: the corner offset in view space, here along the camera's right and up.\n\tlet corner = vec2f(f32(vertexIndex & 1u), f32(vertexIndex >> 1u));\n\tlet offset = (corner - 0.5) * p.size;\n\tlet right = vec3f(scene.view[0][0], scene.view[1][0], scene.view[2][0]);\n\tlet up = vec3f(scene.view[0][1], scene.view[1][1], scene.view[2][1]);\n\tout.position = liteWorldLayer(scene.viewProjection * vec4f(centre + right * offset.x + up * offset.y, 1.0));\n\tout.uv = corner;\n\tout.colour = colourAt(p, age, ratio, seed);\n\tout.remap = remapAt(age, ratio);\n\treturn out;\n}\n\n// Babylon's particles.fragment with the default texture mask, without fog or image processing.\n@fragment\nfn mainFragment(in: VertexOutput) -> @location(0) vec4f {\n\tlet textureColour = textureSample(diffuseTexture, diffuseSampler, in.uv);\n\tvar colour = textureColour * in.colour;\n\tif (system.ramp != 0u) {\n\t\tlet index = clamp((colour.a - in.remap.x) / in.remap.y, 0.0, 1.0);\n\t\tlet rampColour = textureSample(rampTexture, rampSampler, vec2f(1.0 - index, 0.0));\n\t\tcolour = vec4f(colour.rgb * rampColour.rgb, clamp((colour.a * rampColour.a - in.remap.z) / in.remap.w, 0.0, 1.0));\n\t}\n\tif (MULTIPLY_PASS) {\n\t\tlet sourceAlpha = in.colour.a * textureColour.a;\n\t\tcolour = vec4f(colour.rgb * sourceAlpha + vec3f(1.0 - sourceAlpha), colour.a);\n\t}\n\treturn colour;\n}\n`;
-    var cl = Mb(53794);
-    class Yl {
-      constructor(bb, wb, Mb, eb) {
-        this.device = bb, this.system = wb, this.frameIndex = Mb, this.bindings = eb, this.ring = void 0, this.uniforms = void 0, this.uniformBits = null, this.rampTexels = (0, cl.f)(), this.ramp = null, this.rampView = null, this.bindGroup = null, this.boundView = null, this.boundSampler = null, this.boundRamp = null, this.texture = null, this.pipelines = [], this.count = 0, this.upload = (bb, wb) => {
-          this.device.queue.writeBuffer(this.ring, bb * Xl.g * 4, this.system.ring.records, bb * Xl.g, (wb - bb) * Xl.g)
+    const Ma = `\n${Pd}\n\nconst MAX_STOPS = ${Ba.d}u;\n\nstruct SystemUniforms {\n\tgravity: vec3f,\n\tcolorCount: u32,\n\tcolorDead: vec4f,\n\tvelocityCount: u32,\n\tremapCount: u32,\n\tramp: u32,\n\tcolorPositions: array<vec4f, ${Ba.d/4}>,\n\tcolor1: array<vec4f, ${Ba.d}>,\n\tcolor2: array<vec4f, ${Ba.d}>,\n\t// Position, factor and factor2 per stop.\n\tvelocity: array<vec4f, ${Ba.d}>,\n\t// Position, min and max per stop.\n\tremap: array<vec4f, ${Ba.d}>,\n}\n\n// A particle as spawned: position relative to the frame offset and spawn time; direction times emit power and\n// lifetime; size, random seed and colour.\nstruct Particle {\n\tspawn: vec4f,\n\tvelocity: vec4f,\n\tsize: f32,\n\tseed: u32,\n\tcolour: vec4f,\n}\n\nstruct SystemFrame {\n\toffset: vec3f,\n\tnow: f32,\n\t// The slot drawn first (the oldest), and the slots in use.\n\tstart: u32,\n\tcount: u32,\n}\n\n@group(1) @binding(0) var<uniform> system: SystemUniforms;\n@group(1) @binding(1) var<storage, read> particles: array<Particle>;\n@group(1) @binding(2) var diffuseSampler: sampler;\n@group(1) @binding(3) var diffuseTexture: texture_2d<f32>;\n@group(1) @binding(4) var rampSampler: sampler;\n@group(1) @binding(5) var rampTexture: texture_2d<f32>;\n@group(2) @binding(0) var<uniform> frame: SystemFrame;\n\n// The MULTIPLY pass of BLENDMULTIPLYMODE, which MULTIPLYADD draws before its ADD pass.\noverride MULTIPLY_PASS: bool = false;\n\nstruct VertexOutput {\n\t@builtin(position) position: vec4f,\n\t@location(0) uv: vec2f,\n\t@location(1) colour: vec4f,\n\t@location(2) remap: vec4f,\n}\n\nfn hash(v: u32) -> u32 {\n\tlet state = v * 747796405u + 2891336453u;\n\t// (state >> 28) + 4 as constant shifts: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 shifts by a variable amount wrongly\n\tlet top = state >> 28u;\n\tlet bits0 = state >> 4u;\n\tlet bits1 = select(bits0, bits0 >> 1u, (top & 1u) != 0u);\n\tlet bits2 = select(bits1, bits1 >> 2u, (top & 2u) != 0u);\n\tlet bits3 = select(bits2, bits2 >> 4u, (top & 4u) != 0u);\n\tlet word = (select(bits3, bits3 >> 8u, (top & 8u) != 0u) ^ state) * 277803737u;\n\treturn (word >> 22u) ^ word;\n}\n\n// The particle's own random pick for a gradient stop, as Babylon picks one when the particle reaches it.\nfn random(seed: u32, stop: u32) -> f32 {\n\treturn f32(hash(seed ^ (stop * 0x9e3779b9u)) >> 8u) / 16777216.0;\n}\n\nfn colourPosition(i: u32) -> f32 {\n\treturn system.colorPositions[i / 4u][i % 4u];\n}\n\nfn stopColour(i: u32, seed: u32) -> vec4f {\n\treturn mix(system.color1[i], system.color2[i], random(seed, i));\n}\n\nfn velocityFactor(i: u32, seed: u32) -> f32 {\n\tlet stop = system.velocity[i];\n\treturn mix(stop.y, stop.z, random(seed, MAX_STOPS + i));\n}\n\n// _ProcessColorGradients / _ProcessColor at the particle's age. Babylon's GetCurrentGradient picks stop 0's pair\n// below the first stop, where a particle keeps the colour it was given for the next stop (stop 1's pick); the first\n// segment containing the ratio; or else the last stop.\nfn colourAt(p: Particle, age: f32, ratio: f32, seed: u32) -> vec4f {\n\tlet n = system.colorCount;\n\tvar colour: vec4f;\n\tif (n == 0u) {\n\t\tcolour = mix(p.colour, system.colorDead, ratio);\n\t} else if (age == 0.0) {\n\t\treturn stopColour(0u, seed);\n\t} else if (ratio < colourPosition(0u)) {\n\t\tcolour = stopColour(min(1u, n - 1u), seed);\n\t} else {\n\t\tcolour = stopColour(n - 1u, seed);\n\t\tfor (var i = 0u; i + 1u < n; i++) {\n\t\t\tlet a = colourPosition(i);\n\t\t\tlet b = colourPosition(i + 1u);\n\t\t\tif (ratio >= a && ratio <= b) {\n\t\t\t\tlet scale = select(0.0, (ratio - a) / (b - a), b > a);\n\t\t\t\tcolour = mix(stopColour(i, seed), stopColour(i + 1u, seed), scale);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\tcolour.a = max(colour.a, 0.0);\n\treturn colour;\n}\n\n// The integral of (alpha + beta s)(d + g s) over s0..s1: the distance travelled while the velocity factor is\n// alpha + beta s at age s and the direction d + g s.\nfn travel(alpha: f32, beta: f32, d: vec3f, g: vec3f, s0: f32, s1: f32) -> vec3f {\n\tlet ds = s1 - s0;\n\tlet ds2 = (s1 * s1 - s0 * s0) * 0.5;\n\tlet ds3 = (s1 * s1 * s1 - s0 * s0 * s0) / 3.0;\n\treturn d * (alpha * ds) + (g * alpha + d * beta) * ds2 + g * (beta * ds3);\n}\n\n// Where the particle has moved by its age: each frame Babylon moves it by its direction times the step and the\n// velocity factor, then adds gravity times the step to the direction. The factor is piecewise linear in the age,\n// picked as colourAt picks colours.\nfn displacement(d: vec3f, age: f32, life: f32, seed: u32) -> vec3f {\n\tlet g = system.gravity;\n\tlet n = system.velocityCount;\n\tif (n == 0u) {\n\t\treturn d * age + g * (0.5 * age * age);\n\t}\n\tvar total = vec3f(0.0);\n\tlet first = system.velocity[0u].x * life;\n\tlet beforeFirst = min(age, first);\n\tif (beforeFirst > 0.0) {\n\t\ttotal += travel(velocityFactor(min(1u, n - 1u), seed), 0.0, d, g, 0.0, beforeFirst);\n\t}\n\tfor (var i = 0u; i + 1u < n; i++) {\n\t\tlet a = system.velocity[i].x * life;\n\t\tlet b = system.velocity[i + 1u].x * life;\n\t\tlet lo = max(a, 0.0);\n\t\tlet hi = min(b, age);\n\t\tif (hi > lo) {\n\t\t\tlet fa = velocityFactor(i, seed);\n\t\t\tlet beta = (velocityFactor(i + 1u, seed) - fa) / (b - a);\n\t\t\ttotal += travel(fa - beta * a, beta, d, g, lo, hi);\n\t\t}\n\t}\n\tlet afterLast = max(system.velocity[n - 1u].x * life, 0.0);\n\tif (age > afterLast) {\n\t\ttotal += travel(velocityFactor(n - 1u, seed), 0.0, d, g, afterLast, age);\n\t}\n\treturn total;\n}\n\n// _ProcessRemapGradients: the colour remap's min and range at the ratio; a new particle has (0, 1, 0, 1).\nfn remapAt(age: f32, ratio: f32) -> vec4f {\n\tlet n = system.remapCount;\n\tif (n == 0u || age == 0.0) {\n\t\treturn vec4f(0.0, 1.0, 0.0, 1.0);\n\t}\n\tvar stop = system.remap[n - 1u].yz;\n\tif (ratio < system.remap[0u].x) {\n\t\tstop = system.remap[0u].yz;\n\t} else {\n\t\tfor (var i = 0u; i + 1u < n; i++) {\n\t\t\tlet a = system.remap[i];\n\t\t\tlet b = system.remap[i + 1u];\n\t\t\tif (ratio >= a.x && ratio <= b.x) {\n\t\t\t\tstop = mix(a.yz, b.yz, select(0.0, (ratio - a.x) / (b.x - a.x), b.x > a.x));\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\treturn vec4f(stop.x, stop.y - stop.x, 0.0, 1.0);\n}\n\n@vertex\nfn mainVertex(@builtin(vertex_index) vertexIndex: u32, @builtin(instance_index) instanceIndex: u32) -> VertexOutput {\n\tvar out: VertexOutput;\n\t// One wrap, not %, as glParticleShader.ts picks the slot, since start < count and a draw's instances are count\n\t// (gpuParticleRing.ts)\n\tlet count = frame.count;\n\tlet unwrapped = frame.start + instanceIndex;\n\tlet p = particles[select(unwrapped, unwrapped - count, unwrapped >= count)];\n\tlet age = frame.now - p.spawn.w;\n\tlet life = p.velocity.w;\n\tif (!(age >= 0.0 && age < life)) {\n\t\t// Dead, or not yet written: outside the clip volume.\n\t\tout.position = vec4f(0.0, 0.0, 2.0, 1.0);\n\t\treturn out;\n\t}\n\tlet ratio = age / life;\n\tlet seed = p.seed;\n\tlet centre = frame.offset + p.spawn.xyz + displacement(p.velocity.xyz, age, life, seed);\n\t// ThinParticleSystem's billboard: the corner offset in view space, here along the camera's right and up.\n\tlet corner = vec2f(f32(vertexIndex & 1u), f32(vertexIndex >> 1u));\n\tlet offset = (corner - 0.5) * p.size;\n\tlet right = vec3f(scene.view[0][0], scene.view[1][0], scene.view[2][0]);\n\tlet up = vec3f(scene.view[0][1], scene.view[1][1], scene.view[2][1]);\n\tout.position = liteWorldLayer(scene.viewProjection * vec4f(centre + right * offset.x + up * offset.y, 1.0));\n\tout.uv = corner;\n\tout.colour = colourAt(p, age, ratio, seed);\n\tout.remap = remapAt(age, ratio);\n\treturn out;\n}\n\n// Babylon's particles.fragment with the default texture mask, without fog or image processing.\n@fragment\nfn mainFragment(in: VertexOutput) -> @location(0) vec4f {\n\tlet textureColour = textureSample(diffuseTexture, diffuseSampler, in.uv);\n\tvar colour = textureColour * in.colour;\n\tif (system.ramp != 0u) {\n\t\tlet index = clamp((colour.a - in.remap.x) / in.remap.y, 0.0, 1.0);\n\t\tlet rampColour = textureSample(rampTexture, rampSampler, vec2f(1.0 - index, 0.0));\n\t\tcolour = vec4f(colour.rgb * rampColour.rgb, clamp((colour.a * rampColour.a - in.remap.z) / in.remap.w, 0.0, 1.0));\n\t}\n\tif (MULTIPLY_PASS) {\n\t\tlet sourceAlpha = in.colour.a * textureColour.a;\n\t\tcolour = vec4f(colour.rgb * sourceAlpha + vec3f(1.0 - sourceAlpha), colour.a);\n\t}\n\treturn colour;\n}\n`;
+    var Ha = bt(53957);
+    class ca {
+      constructor(tt, jt, bt, dt) {
+        this.device = tt, this.system = jt, this.frameIndex = bt, this.bindings = dt, this.ring = void 0, this.uniforms = void 0, this.uniformBits = null, this.rampTexels = (0, Ha.f)(), this.ramp = null, this.rampView = null, this.bindGroup = null, this.boundView = null, this.boundSampler = null, this.boundRamp = null, this.texture = null, this.pipelines = [], this.count = 0, this.upload = (tt, jt) => {
+          this.device.queue.writeBuffer(this.ring, tt * Ba.h * 4, this.system.ring.records, tt * Ba.h, (jt - tt) * Ba.h)
         };
         const {
-          name: Hb
-        } = wb;
-        this.ring = bb.createBuffer({
-          label: `particles-${Hb}`,
-          size: wb.ring.records.byteLength,
+          name: qt
+        } = jt;
+        this.ring = tt.createBuffer({
+          label: `particles-${qt}`,
+          size: jt.ring.records.byteLength,
           usage: GPUBufferUsage.STORAGE | GPUBufferUsage.COPY_DST
-        }), this.uniforms = bb.createBuffer({
-          label: `particles-uniforms-${Hb}`,
-          size: 4 * Xl.r,
+        }), this.uniforms = tt.createBuffer({
+          label: `particles-uniforms-${qt}`,
+          size: 4 * Ba.s,
           usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST
         })
       }
-      writeUniforms(bb) {
-        const wb = (0, cl.b)(this.system, this.uniformBits, bb);
-        wb && (this.uniformBits = wb, this.device.queue.writeBuffer(this.uniforms, 0, wb))
+      writeUniforms(tt) {
+        const jt = (0, Ha.c)(this.system, this.uniformBits, tt);
+        jt && (this.uniformBits = jt, this.device.queue.writeBuffer(this.uniforms, 0, jt))
       }
       bind() {
         const {
-          system: bb
-        } = this, wb = this.texture;
-        (0, cl.m)(bb, this.rampTexels) && this.rampTexels.key.length > 0 && (this.ramp || (this.ramp = this.device.createTexture({
-          label: `particles-ramp-${bb.name}`,
-          size: [Xl.k, 1],
+          system: tt
+        } = this, jt = this.texture;
+        (0, Ha.n)(tt, this.rampTexels) && this.rampTexels.key.length > 0 && (this.ramp || (this.ramp = this.device.createTexture({
+          label: `particles-ramp-${tt.name}`,
+          size: [Ba.m, 1],
           format: "rgba8unorm",
           usage: GPUTextureUsage.TEXTURE_BINDING | GPUTextureUsage.COPY_DST
         }), this.rampView = this.ramp.createView()), this.device.queue.writeTexture({
           texture: this.ramp
         }, this.rampTexels.texels, {
-          bytesPerRow: 4 * Xl.k
-        }, [Xl.k, 1]));
-        const Mb = this.rampTexels.key.length > 0 && this.rampView ? this.rampView : this.bindings.whiteRamp;
-        this.bindGroup && this.boundView === wb.view && this.boundSampler === wb.sampler && this.boundRamp === Mb || (this.boundView = wb.view, this.boundSampler = wb.sampler, this.boundRamp = Mb, this.bindGroup = this.device.createBindGroup({
-          label: `particles-${bb.name}`,
+          bytesPerRow: 4 * Ba.m
+        }, [Ba.m, 1]));
+        const bt = this.rampTexels.key.length > 0 && this.rampView ? this.rampView : this.bindings.whiteRamp;
+        this.bindGroup && this.boundView === jt.view && this.boundSampler === jt.sampler && this.boundRamp === bt || (this.boundView = jt.view, this.boundSampler = jt.sampler, this.boundRamp = bt, this.bindGroup = this.device.createBindGroup({
+          label: `particles-${tt.name}`,
           layout: this.bindings.layout,
           entries: [{
             binding: 0,
@@ -8003,49 +8003,49 @@ export const modules = {
             }
           }, {
             binding: 2,
-            resource: wb.sampler
+            resource: jt.sampler
           }, {
             binding: 3,
-            resource: wb.view
+            resource: jt.view
           }, {
             binding: 4,
             resource: this.bindings.rampSampler
           }, {
             binding: 5,
-            resource: Mb
+            resource: bt
           }]
         }))
       }
       destroy() {
-        var bb;
-        this.ring.destroy(), this.uniforms.destroy(), null === (bb = this.ramp) || void 0 === bb || bb.destroy()
+        var tt;
+        this.ring.destroy(), this.uniforms.destroy(), null === (tt = this.ramp) || void 0 === tt || tt.destroy()
       }
     }
-    class Zl {
-      constructor(bb, wb) {
-        this.device = bb, this.resources = wb, this.renderable = void 0, this.systems = new Map, this.draws = [], this.bindings = void 0, this.frameLayout = void 0, this.pipelineLayout = void 0, this.module = void 0, this.pipelines = new Map, this.frameData = new Float32Array(4096), this.frameBits = new Uint32Array(this.frameData.buffer), this.frameBuffer = void 0, this.frameBindGroup = void 0, this.freeFrameIndices = [], this.nextFrameIndex = 0, this.target = null, this.targetPipelines = null, this.preparedTarget = null, this.warnOnce = (0, fw.d)(), this.build(), this.renderable = {
+    class sa {
+      constructor(tt, jt) {
+        this.device = tt, this.resources = jt, this.renderable = void 0, this.systems = new Map, this.draws = [], this.bindings = void 0, this.frameLayout = void 0, this.pipelineLayout = void 0, this.module = void 0, this.pipelines = new Map, this.frameData = new Float32Array(4096), this.frameBits = new Uint32Array(this.frameData.buffer), this.frameBuffer = void 0, this.frameBindGroup = void 0, this.freeFrameIndices = [], this.nextFrameIndex = 0, this.target = null, this.targetPipelines = null, this.preparedTarget = null, this.warnOnce = (0, sj.e)(), this.build(), this.renderable = {
           order: 251,
           isTransparent: !0,
           _worldCenter: [0, 0, 0],
-          bind: (bb, wb) => (this.bindTarget(wb), {
+          bind: (tt, jt) => (this.bindTarget(jt), {
             renderable: this.renderable,
-            pipeline: Dw(this.device, wb),
-            draw: bb => wb === this.preparedTarget ? this.draw(bb) : 0
+            pipeline: Mj(this.device, jt),
+            draw: tt => jt === this.preparedTarget ? this.draw(tt) : 0
           })
         }
       }
-      rebind(bb) {
-        this.device = bb, this.build(), this.pipelines.clear(), this.target = null, this.targetPipelines = null, this.preparedTarget = null, this.draws.length = 0;
-        for (const [wb, Mb] of this.systems) {
-          const eb = new Yl(bb, wb, Mb.frameIndex, this.bindings),
-            Hb = wb.ring.drawCount();
-          Hb > 0 && eb.upload(0, Hb), this.systems.set(wb, eb)
+      rebind(tt) {
+        this.device = tt, this.build(), this.pipelines.clear(), this.target = null, this.targetPipelines = null, this.preparedTarget = null, this.draws.length = 0;
+        for (const [jt, bt] of this.systems) {
+          const dt = new ca(tt, jt, bt.frameIndex, this.bindings),
+            qt = jt.ring.drawCount();
+          qt > 0 && dt.upload(0, qt), this.systems.set(jt, dt)
         }
       }
       build() {
         const {
-          device: bb
-        } = this, wb = bb.createBindGroupLayout({
+          device: tt
+        } = this, jt = tt.createBindGroupLayout({
           label: "particles-system",
           entries: [{
             binding: 0,
@@ -8085,7 +8085,7 @@ export const modules = {
             }
           }]
         });
-        this.frameLayout = bb.createBindGroupLayout({
+        this.frameLayout = tt.createBindGroupLayout({
           label: "particles-frame",
           entries: [{
             binding: 0,
@@ -8095,152 +8095,152 @@ export const modules = {
               hasDynamicOffset: !0
             }
           }]
-        }), this.pipelineLayout = bb.createPipelineLayout({
-          bindGroupLayouts: [xw(bb), wb, this.frameLayout]
-        }), this.module = bb.createShaderModule({
+        }), this.pipelineLayout = tt.createPipelineLayout({
+          bindGroupLayouts: [Yj(tt), jt, this.frameLayout]
+        }), this.module = tt.createShaderModule({
           label: "particles",
-          code: Dl
+          code: Ma
         });
-        const Mb = bb.createTexture({
+        const bt = tt.createTexture({
           label: "particles-no-ramp",
           size: [1, 1],
           format: "rgba8unorm",
           usage: GPUTextureUsage.TEXTURE_BINDING | GPUTextureUsage.COPY_DST
         });
-        bb.queue.writeTexture({
-          texture: Mb
+        tt.queue.writeTexture({
+          texture: bt
         }, new Uint8Array([255, 255, 255, 255]), {
           bytesPerRow: 4
         }, [1, 1]), this.bindings = {
-          layout: wb,
-          rampSampler: bb.createSampler({
+          layout: jt,
+          rampSampler: tt.createSampler({
             label: "particles-ramp",
             magFilter: "nearest",
             minFilter: "nearest",
             addressModeU: "repeat",
             addressModeV: "repeat"
           }),
-          whiteRamp: Mb.createView()
+          whiteRamp: bt.createView()
         }, this.frameBuffer = this.createFrameBuffer(), this.frameBindGroup = this.createFrameBindGroup()
       }
-      get kpb() {
+      get IWt() {
         return this.systems.size
       }
       reset() {
-        for (const bb of this.systems.keys()) bb.reset()
+        for (const tt of this.systems.keys()) tt.reset()
       }
       describePendingWork() {
-        return (0, zl.g)(this.systems.keys(), "Lite")
+        return (0, la.g)(this.systems.keys(), "Lite")
       }
-      lN(bb, wb) {
-        const Mb = new zl.e(bb, wb, this);
-        return this.systems.set(Mb, new Yl(this.device, Mb, this.allocateFrameIndex(), this.bindings)), Mb
+      EX(tt, jt) {
+        const bt = new la.e(tt, jt, this);
+        return this.systems.set(bt, new ca(this.device, bt, this.allocateFrameIndex(), this.bindings)), bt
       }
-      Uwb(bb, wb) {
-        for (const Mb of this.systems.keys()) Mb.Uwb(bb, wb)
+      zjt(tt, jt) {
+        for (const bt of this.systems.keys()) bt.zjt(tt, jt)
       }
-      canDraw(bb) {
-        const wb = this.systems.get(bb),
-          Mb = bb.texture ? this.resources.boundTexture(bb.texture) : null;
-        if (!wb || !Mb || !this.targetPipelines) return !1;
-        if (wb.texture = Mb, wb.pipelines.length = 0, !Hw(bb.blendMode)) return this.warnOnce(`blend:${bb.blendMode}`, `particle blend mode ${bb.blendMode} is not drawn (${bb.name})`), !0;
-        const eb = (0, ub.l)(bb.blendMode);
-        for (const Hb of eb) {
-          const bb = this.pipelineFor(Hb);
-          if (!1 === bb) return wb.pipelines.length = 0, !0;
-          bb && wb.pipelines.push(bb)
+      canDraw(tt) {
+        const jt = this.systems.get(tt),
+          bt = tt.texture ? this.resources.boundTexture(tt.texture) : null;
+        if (!jt || !bt || !this.targetPipelines) return !1;
+        if (jt.texture = bt, jt.pipelines.length = 0, !Kj(tt.blendMode)) return this.warnOnce(`blend:${tt.blendMode}`, `particle blend mode ${tt.blendMode} is not drawn (${tt.name})`), !0;
+        const dt = (0, Ft.k)(tt.blendMode);
+        for (const qt of dt) {
+          const tt = this.pipelineFor(qt);
+          if (!1 === tt) return jt.pipelines.length = 0, !0;
+          tt && jt.pipelines.push(tt)
         }
-        return wb.pipelines.length === eb.length
+        return jt.pipelines.length === dt.length
       }
-      disposeStopped(bb) {
-        bb.dispose()
+      disposeStopped(tt) {
+        tt.dispose()
       }
-      remove(bb) {
-        const wb = this.systems.get(bb);
-        wb && (this.systems.delete(bb), wb.destroy(), this.freeFrameIndices.push(wb.frameIndex))
+      remove(tt) {
+        const jt = this.systems.get(tt);
+        jt && (this.systems.delete(tt), jt.destroy(), this.freeFrameIndices.push(jt.frameIndex))
       }
-      prepare(bb) {
-        const wb = bb.animationRatio || 1;
-        Yw(this.renderable._worldCenter, bb, Kw), this.preparedTarget = this.target, this.draws.length = 0;
-        let Mb = 0;
-        for (const eb of this.systems.values()) {
-          const bb = eb.system;
-          if (!bb.animateIfActive(wb)) continue;
-          if (bb.ring.takeUploads(eb.upload), !bb.hasLiveParticles() || 0 === eb.pipelines.length) continue;
-          eb.writeUniforms(this.warnOnce), eb.bind();
-          const Hb = 64 * eb.frameIndex;
-          eb.count = bb.ring.drawCount(), Rl(bb, this.frameData, this.frameBits, Hb), Mb = Math.max(Mb, Hb + 64), this.draws.push(eb)
+      prepare(tt) {
+        const jt = tt.animationRatio || 1;
+        Hj(this.renderable._worldCenter, tt, vj), this.preparedTarget = this.target, this.draws.length = 0;
+        let bt = 0;
+        for (const dt of this.systems.values()) {
+          const tt = dt.system;
+          if (!tt.animateIfActive(jt)) continue;
+          if (tt.ring.takeUploads(dt.upload), !tt.hasLiveParticles() || 0 === dt.pipelines.length) continue;
+          dt.writeUniforms(this.warnOnce), dt.bind();
+          const qt = 64 * dt.frameIndex;
+          dt.count = tt.ring.drawCount(), Sa(tt, this.frameData, this.frameBits, qt), bt = Math.max(bt, qt + 64), this.draws.push(dt)
         }
-        Mb > 0 && this.device.queue.writeBuffer(this.frameBuffer, 0, this.frameData, 0, Mb)
+        bt > 0 && this.device.queue.writeBuffer(this.frameBuffer, 0, this.frameData, 0, bt)
       }
-      draw(bb) {
-        let wb = 0,
-          Mb = null;
-        for (const eb of this.draws) {
-          bb.setBindGroup(1, eb.bindGroup), bb.setBindGroup(2, this.frameBindGroup, [256 * eb.frameIndex]);
-          for (const Hb of eb.pipelines) Hb !== Mb && (bb.setPipeline(Hb), Mb = Hb), bb.draw(4, eb.count), wb++
+      draw(tt) {
+        let jt = 0,
+          bt = null;
+        for (const dt of this.draws) {
+          tt.setBindGroup(1, dt.bindGroup), tt.setBindGroup(2, this.frameBindGroup, [256 * dt.frameIndex]);
+          for (const qt of dt.pipelines) qt !== bt && (tt.setPipeline(qt), bt = qt), tt.draw(4, dt.count), jt++
         }
-        return wb
+        return jt
       }
-      bindTarget(bb) {
-        this.target = bb;
-        const wb = `${bb._colorFormat}|${bb._depthStencilFormat}|${bb._depthCompare}|${bb._sampleCount}`;
-        let Mb = this.pipelines.get(wb);
-        Mb || (Mb = new Map, this.pipelines.set(wb, Mb)), this.targetPipelines = Mb
+      bindTarget(tt) {
+        this.target = tt;
+        const jt = `${tt._colorFormat}|${tt._depthStencilFormat}|${tt._depthCompare}|${tt._sampleCount}`;
+        let bt = this.pipelines.get(jt);
+        bt || (bt = new Map, this.pipelines.set(jt, bt)), this.targetPipelines = bt
       }
-      pipelineFor(bb) {
-        var wb;
-        const Mb = this.targetPipelines,
-          eb = Mb.get(bb);
-        if (void 0 !== eb) return eb;
-        Mb.set(bb, null);
-        const Hb = this.target,
-          pb = bb === ub.b,
-          Vb = null !== (wb = Hb._depthCompare) && void 0 !== wb ? wb : jw,
+      pipelineFor(tt) {
+        var jt;
+        const bt = this.targetPipelines,
+          dt = bt.get(tt);
+        if (void 0 !== dt) return dt;
+        bt.set(tt, null);
+        const qt = this.target,
+          Kt = tt === Ft.c,
+          Wt = null !== (jt = qt._depthCompare) && void 0 !== jt ? jt : Nj,
           {
-            device: gb
+            device: Dt
           } = this;
-        return gb.createRenderPipelineAsync({
-          label: `particles-${bb}`,
+        return Dt.createRenderPipelineAsync({
+          label: `particles-${tt}`,
           layout: this.pipelineLayout,
           vertex: {
             module: this.module,
             entryPoint: "mainVertex"
           },
-          fragment: sw({
+          fragment: ij({
             module: this.module,
             entryPoint: "mainFragment",
             constants: {
-              MULTIPLY_PASS: pb ? 1 : 0
+              MULTIPLY_PASS: Kt ? 1 : 0
             }
-          }, Hb, pw((0, ub.i)(bb))),
+          }, qt, Wj((0, Ft.i)(tt))),
           primitive: {
             topology: "triangle-strip",
             cullMode: "none"
           },
-          depthStencil: Hb._depthStencilFormat ? {
-            format: Hb._depthStencilFormat,
-            depthCompare: Vb,
+          depthStencil: qt._depthStencilFormat ? {
+            format: qt._depthStencilFormat,
+            depthCompare: Wt,
             depthWriteEnabled: !1
           } : void 0,
           multisample: {
-            count: Hb._sampleCount
+            count: qt._sampleCount
           }
-        }).then((wb => {
-          Mb.set(bb, wb)
-        }), (wb => {
-          Mb.set(bb, !1), console.error("Lite particle pipeline failed", wb), Iw(gb, "particles", `blend-${bb}`, wb)
+        }).then((jt => {
+          bt.set(tt, jt)
+        }), (jt => {
+          bt.set(tt, !1), console.error("Lite particle pipeline failed", jt), Jj(Dt, "particles", `blend-${tt}`, jt)
         })), null
       }
       allocateFrameIndex() {
-        const bb = this.freeFrameIndices.pop();
-        if (void 0 !== bb) return bb;
-        const wb = this.nextFrameIndex++;
-        if (64 * (wb + 1) > this.frameData.length) {
-          const bb = new Float32Array(2 * this.frameData.length);
-          bb.set(this.frameData), this.frameData = bb, this.frameBits = new Uint32Array(bb.buffer), this.frameBuffer.destroy(), this.frameBuffer = this.createFrameBuffer(), this.frameBindGroup = this.createFrameBindGroup()
+        const tt = this.freeFrameIndices.pop();
+        if (void 0 !== tt) return tt;
+        const jt = this.nextFrameIndex++;
+        if (64 * (jt + 1) > this.frameData.length) {
+          const tt = new Float32Array(2 * this.frameData.length);
+          tt.set(this.frameData), this.frameData = tt, this.frameBits = new Uint32Array(tt.buffer), this.frameBuffer.destroy(), this.frameBuffer = this.createFrameBuffer(), this.frameBindGroup = this.createFrameBindGroup()
         }
-        return wb
+        return jt
       }
       createFrameBuffer() {
         return this.device.createBuffer({
@@ -8263,15 +8263,15 @@ export const modules = {
         })
       }
     }
-    class fl {
-      constructor(bb, wb, Mb, eb, Hb) {
-        this.lite = bb, this.canvas = wb, this.info = Mb, this.resources = Hb, this.rHb = !1, this.needPOTTextures = !1, this.Obb = !0, this.renderWidth = void 0, this.renderHeight = void 0, this.performanceMonitor = {
+    class ma {
+      constructor(tt, jt, bt, dt, qt) {
+        this.lite = tt, this.canvas = jt, this.info = bt, this.resources = qt, this.Pqt = !1, this.needPOTTextures = !1, this.Ntt = !0, this.renderWidth = void 0, this.renderHeight = void 0, this.performanceMonitor = {
           reset: () => {
             this.lastFrameTime = null
           }
-        }, this.caps = void 0, this.deltaTime = 0, this.lastFrameTime = null, this.renderWidth = wb.width, this.renderHeight = wb.height, this.caps = {
-          maxTextureSize: eb.maxTextureDimension2D,
-          texture2DArrayMaxLayerCount: eb.maxTextureArrayLayers
+        }, this.caps = void 0, this.deltaTime = 0, this.lastFrameTime = null, this.renderWidth = jt.width, this.renderHeight = jt.height, this.caps = {
+          maxTextureSize: dt.maxTextureDimension2D,
+          texture2DArrayMaxLayerCount: dt.maxTextureArrayLayers
         }
       }
       getCaps() {
@@ -8280,8 +8280,8 @@ export const modules = {
       detach() {
         this.lite = null
       }
-      rebind(bb) {
-        this.lite = bb, (0, Qb.q)(bb, this.renderWidth, this.renderHeight)
+      rebind(tt) {
+        this.lite = tt, (0, Pt.k)(tt, this.renderWidth, this.renderHeight)
       }
       getRenderWidth() {
         return this.renderWidth
@@ -8292,26 +8292,26 @@ export const modules = {
       getHardwareScalingLevel() {
         return 1
       }
-      setSize(bb, wb) {
-        if (this.renderWidth === bb && this.renderHeight === wb) return !1;
-        const Mb = this.renderWidth,
-          eb = this.renderHeight;
-        this.renderWidth = bb, this.renderHeight = wb;
-        const Hb = this.lite;
-        if (null === Hb) return !0;
+      setSize(tt, jt) {
+        if (this.renderWidth === tt && this.renderHeight === jt) return !1;
+        const bt = this.renderWidth,
+          dt = this.renderHeight;
+        this.renderWidth = tt, this.renderHeight = jt;
+        const qt = this.lite;
+        if (null === qt) return !0;
         try {
-          (0, Qb.q)(Hb, bb, wb)
-        } catch (pb) {
-          if (pb instanceof DOMException && "InvalidStateError" === pb.name) {
-            this.renderWidth = Mb, this.renderHeight = eb;
+          (0, Pt.k)(qt, tt, jt)
+        } catch (Kt) {
+          if (Kt instanceof DOMException && "InvalidStateError" === Kt.name) {
+            this.renderWidth = bt, this.renderHeight = dt;
             try {
-              (0, Qb.q)(Hb, Mb, eb)
+              (0, Pt.k)(qt, bt, dt)
             } catch {
-              this.canvas.width = Mb, this.canvas.height = eb
+              this.canvas.width = bt, this.canvas.height = dt
             }
-            return console.warn("WebGPU could not allocate render targets for resize", bb, wb, pb.message), !1
+            return console.warn("WebGPU could not allocate render targets for resize", tt, jt, Kt.message), !1
           }
-          throw pb
+          throw Kt
         }
         return !0
       }
@@ -8322,52 +8322,52 @@ export const modules = {
       getInfo() {
         return this.info
       }
-      jR() {
-        const bb = performance.now();
-        this.deltaTime = null === this.lastFrameTime ? 0 : bb - this.lastFrameTime, this.lastFrameTime = bb
+      hN() {
+        const tt = performance.now();
+        this.deltaTime = null === this.lastFrameTime ? 0 : tt - this.lastFrameTime, this.lastFrameTime = tt
       }
       getDeltaTime() {
         return this.deltaTime
       }
-      createCanvas(bb, wb) {
-        const Mb = document.createElement("canvas");
-        return Mb.width = bb, Mb.height = wb, Mb
+      createCanvas(tt, jt) {
+        const bt = document.createElement("canvas");
+        return bt.width = tt, bt.height = jt, bt
       }
-      Cbb(bb, wb) {
-        var Mb;
-        return null !== (Mb = this.resources.Cbb.get(bb)) && void 0 !== Mb ? Mb : new Uw(this.resources, bb, wb)
+      Stt(tt, jt) {
+        var bt;
+        return null !== (bt = this.resources.Stt.get(tt)) && void 0 !== bt ? bt : new pj(this.resources, tt, jt)
       }
-      atlasArrays(bb) {
-        return this.resources.atlasArrays(bb)
+      atlasArrays(tt) {
+        return this.resources.atlasArrays(tt)
       }
     }
-    class Al {
+    class ea {
       constructor() {
         this.fov = .8, this.nearPlane = 1, this.farPlane = 1e3, this.children = [], this.worldMatrix = new Float32Array(16), this.worldMatrixVersion = 0, this._viewCache = new Float32Array(16), this._projCache = new Float32Array(16), this._vpCache = new Float32Array(16)
       }
-      copyFromView(bb) {
-        this.fov = bb.fov, this.nearPlane = bb.near, this.farPlane = bb.far;
-        const wb = bb.worldMatrix;
-        for (let Mb = 0; Mb < 16; Mb++)
-          if (this.worldMatrix[Mb] !== wb[Mb]) return this.worldMatrix.set(wb), void this.worldMatrixVersion++
+      copyFromView(tt) {
+        this.fov = tt.fov, this.nearPlane = tt.near, this.farPlane = tt.far;
+        const jt = tt.worldMatrix;
+        for (let bt = 0; bt < 16; bt++)
+          if (this.worldMatrix[bt] !== jt[bt]) return this.worldMatrix.set(jt), void this.worldMatrixVersion++
       }
     }
-    class Wl {
-      constructor(bb, wb, Mb, eb) {
-        this.canvas = wb, this.options = Mb, this.peb = void 0, this.backendName = "WebGPU (Lite)", this.Sbb = void 0, this.modelMeshes = void 0, this.particles = void 0, this.resources = void 0, this.camera = new Al, this.lastFrameTime = 0, this.engine = void 0, this.JE = void 0, this.sceneTask = void 0, this.device = void 0, this.liteTerrain = void 0, this.meshes = void 0, this.sunShadow = void 0, this.refusals = void 0, this.halted = !1, this.FO = null, this.firstTerrain = null, this.trialFrames = 0, this.install(bb);
+    class Ua {
+      constructor(tt, jt, bt, dt) {
+        this.canvas = jt, this.options = bt, this.zdt = void 0, this.backendName = "WebGPU (Lite)", this.Ftt = void 0, this.modelMeshes = void 0, this.particles = void 0, this.resources = void 0, this.camera = new ea, this.lastFrameTime = 0, this.engine = void 0, this.xT = void 0, this.sceneTask = void 0, this.device = void 0, this.liteTerrain = void 0, this.meshes = void 0, this.sunShadow = void 0, this.refusals = void 0, this.halted = !1, this.zJ = null, this.firstTerrain = null, this.trialFrames = 0, this.install(tt);
         const {
-          resources: Hb,
-          meshes: pb
-        } = bb;
-        this.resources = Hb, this.particles = bb.particles, this.peb = new fl(bb.engine, wb, eb, bb.device.limits, Hb), (0, Rb.C)({
-          dg: bb => {
-            Zb(bb) && Hb.textureSlot(bb)
+          resources: qt,
+          meshes: Kt
+        } = tt;
+        this.resources = qt, this.particles = tt.particles, this.zdt = new ma(tt.engine, jt, dt, tt.device.limits, qt), (0, St.E)({
+          ED: tt => {
+            st(tt) && qt.textureSlot(tt)
           },
-          loaded: bb => Zb(bb) ? Hb.textureLoaded(bb) : null,
-          canvasUpdated: (bb, wb, Mb) => {
-            Zb(bb) && Hb.canvasUpdated(bb, wb, Mb)
+          loaded: tt => st(tt) ? qt.textureLoaded(tt) : null,
+          canvasUpdated: (tt, jt, bt) => {
+            st(tt) && qt.canvasUpdated(tt, jt, bt)
           }
-        }), this.Sbb = pb.Sbb, this.modelMeshes = pb.modelMeshes
+        }), this.Ftt = Kt.Ftt, this.modelMeshes = Kt.modelMeshes
       }
       get gpuDevice() {
         return this.device
@@ -8378,85 +8378,85 @@ export const modules = {
       get terrain() {
         return this.liteTerrain
       }
-      install(bb) {
-        this.engine = bb.engine, this.JE = bb.JE, this.sceneTask = bb.sceneTask, this.device = bb.device, this.liteTerrain = bb.terrain, this.meshes = bb.meshes, this.sunShadow = bb.sunShadow;
-        const wb = new ab(bb.device.lost);
-        this.refusals = wb, wb.deviceLost.then((() => {
-          var wb;
-          wb = bb.device, lw.add(wb)
-        })), bb.JE.camera = this.camera
+      install(tt) {
+        this.engine = tt.engine, this.xT = tt.xT, this.sceneTask = tt.sceneTask, this.device = tt.device, this.liteTerrain = tt.terrain, this.meshes = tt.meshes, this.sunShadow = tt.sunShadow;
+        const jt = new Xt(tt.device.lost);
+        this.refusals = jt, jt.deviceLost.then((() => {
+          var jt;
+          jt = tt.device, Qj.add(jt)
+        })), tt.xT.camera = this.camera
       }
       async rebuild() {
-        var bb, wb, Mb, eb, Hb;
-        const pb = await vl();
-        this.halted = !0, this.liteTerrain.retire(), null === (bb = this.sunShadow) || void 0 === bb || bb.dispose(), this.peb.detach();
+        var tt, jt, bt, dt, qt;
+        const Kt = await Za();
+        this.halted = !0, this.liteTerrain.retire(), null === (tt = this.sunShadow) || void 0 === tt || tt.dispose(), this.zdt.detach();
         try {
-          (0, Gb.e)(this.engine)
-        } catch (Ib) {
-          console.warn("Lite: disposing the lost device's engine threw", Ib)
+          (0, ut.b)(this.engine)
+        } catch (Jt) {
+          console.warn("Lite: disposing the lost device's engine threw", Jt)
         }
-        const Vb = {
-            width: this.peb.renderWidth,
-            height: this.peb.renderHeight
+        const Wt = {
+            width: this.zdt.renderWidth,
+            height: this.zdt.renderHeight
           },
-          gb = await Ql(this.canvas, this.options, Vb, pb),
-          lb = hw(gb),
-          Lb = Gl(lb);
+          Dt = await Pa(this.canvas, this.options, Wt, Kt),
+          Qt = zj(Dt),
+          Ct = ua(Qt);
         try {
-          this.resources.rebind(gb, lb), this.particles.rebind(lb), this.Sbb.dropSteady();
-          const bb = {
+          this.resources.rebind(Dt, Qt), this.particles.rebind(Qt), this.Ftt.dropSteady();
+          const tt = {
               resources: this.resources,
               particles: this.particles,
-              Sbb: this.Sbb,
+              Ftt: this.Ftt,
               modelMeshes: this.modelMeshes
             },
-            wb = await ql(gb, lb, this.options, bb),
-            Mb = Lb();
-          if (null !== Mb) throw new Error(`WebGPU device lost while Lite was rebuilding (${Mb.reason}): ${Mb.message}`);
+            jt = await ga(Dt, Qt, this.options, tt),
+            bt = Ct();
+          if (null !== bt) throw new Error(`WebGPU device lost while Lite was rebuilding (${bt.reason}): ${bt.message}`);
           const {
-            r: eb,
-            g: Hb,
-            b: pb
-          } = this.JE.clearColor;
-          this.install(wb), this.setClearColour(eb, Hb, pb), this.peb.rebind(gb)
-        } catch (Ib) {
-          throw lb.destroy(), Ib
+            r: dt,
+            g: qt,
+            b: Kt
+          } = this.xT.clearColor;
+          this.install(jt), this.setClearColour(dt, qt, Kt), this.zdt.rebind(Dt)
+        } catch (Jt) {
+          throw Qt.destroy(), Jt
         }
-        return this.lastFrameTime = 0, this.halted = !1, this.trialFrames = 30, null === (wb = this.FO) || void 0 === wb || wb.resize(), null === (Mb = this.FO) || void 0 === Mb || null === (eb = Mb.hU) || void 0 === eb || null === (Hb = eb.fR) || void 0 === Hb || Hb.remeshForRendererRebuild(), {
+        return this.lastFrameTime = 0, this.halted = !1, this.trialFrames = 30, null === (jt = this.zJ) || void 0 === jt || jt.resize(), null === (bt = this.zJ) || void 0 === bt || null === (dt = bt.BV) || void 0 === dt || null === (qt = dt.ZN) || void 0 === qt || qt.remeshForRendererRebuild(), {
           terrainDrawn: this.whenTerrainDrawn()
         }
       }
       whenTerrainDrawn() {
-        return new Promise(((bb, wb) => {
+        return new Promise(((tt, jt) => {
           this.firstTerrain = {
-            drawn: bb,
-            failed: wb
+            drawn: tt,
+            failed: jt
           }
         }))
       }
       get castsEntitySunShadows() {
-        var bb, wb;
-        return null !== (bb = null === (wb = this.sunShadow) || void 0 === wb ? void 0 : wb.tracesEntities) && void 0 !== bb && bb
+        var tt, jt;
+        return null !== (tt = null === (jt = this.sunShadow) || void 0 === jt ? void 0 : jt.tracesEntities) && void 0 !== tt && tt
       }
       get sampleCount() {
         return this.engine.msaaSamples
       }
-      attach(bb) {
-        this.FO = bb, this.modelMeshes.attach(bb.model, bb.sceneMirror);
-        const wb = bb.JE;
-        this.setClearColour(wb.clearColor.r, wb.clearColor.g, wb.clearColor.b), wb.draw = () => {
-          this.drawFrame(bb, wb)
+      attach(tt) {
+        this.zJ = tt, this.modelMeshes.attach(tt.model, tt.sceneMirror);
+        const jt = tt.xT;
+        this.setClearColour(jt.clearColor.r, jt.clearColor.g, jt.clearColor.b), jt.draw = () => {
+          this.drawFrame(tt, jt)
         }
       }
-      get UO() {
+      get oJ() {
         return !this.refusals.lost && !this.halted
       }
-      render(bb) {
-        if (this.UO) {
+      render(tt) {
+        if (this.oJ) {
           try {
-            this.peb.jR(), bb.JE.render()
-          } catch (wb) {
-            throw this.refusals.frameFailed(wb), this.firstTerrain && this.trialFrames > 0 && (this.halted = !0, this.firstTerrain.failed(wb), this.firstTerrain = null), wb
+            this.zdt.hN(), tt.xT.render()
+          } catch (jt) {
+            throw this.refusals.frameFailed(jt), this.firstTerrain && this.trialFrames > 0 && (this.halted = !0, this.firstTerrain.failed(jt), this.firstTerrain = null), jt
           }
           this.refusals.frameDrawn(), this.trialFrames > 0 && this.trialFrames--
         }
@@ -8465,175 +8465,175 @@ export const modules = {
         return this.engine.drawCallCount
       }
       describePendingWork() {
-        var bb, wb, Mb, eb;
-        const Hb = [...this.particles.describePendingWork(), ...null !== (bb = null === (wb = this.sunShadow) || void 0 === wb ? void 0 : wb.describePendingWork()) && void 0 !== bb ? bb : []],
-          pb = this.meshes.pipelinesCompiling + this.terrain.pipelinesCompiling + (null !== (Mb = this.terrain.sceneDepth) && void 0 !== Mb && Mb.compiling ? 1 : 0) + (null !== (eb = this.terrain.shadowMask) && void 0 !== eb && eb.compiling ? 1 : 0);
-        pb > 0 && Hb.push(`${pb} Lite pipelines compiling`);
-        const Vb = this.terrain.buffersAwaitingVerdict;
-        Vb > 0 && Hb.push(`${Vb} Lite terrain buffers awaiting their out-of-memory verdict`);
-        const gb = this.resources.texturesLoading;
-        return gb > 0 && Hb.push(`${gb} Lite textures loading`), Hb
+        var tt, jt, bt, dt;
+        const qt = [...this.particles.describePendingWork(), ...null !== (tt = null === (jt = this.sunShadow) || void 0 === jt ? void 0 : jt.describePendingWork()) && void 0 !== tt ? tt : []],
+          Kt = this.meshes.pipelinesCompiling + this.terrain.pipelinesCompiling + (null !== (bt = this.terrain.sceneDepth) && void 0 !== bt && bt.compiling ? 1 : 0) + (null !== (dt = this.terrain.shadowMask) && void 0 !== dt && dt.compiling ? 1 : 0);
+        Kt > 0 && qt.push(`${Kt} Lite pipelines compiling`);
+        const Wt = this.terrain.buffersAwaitingVerdict;
+        Wt > 0 && qt.push(`${Wt} Lite terrain buffers awaiting their out-of-memory verdict`);
+        const Dt = this.resources.texturesLoading;
+        return Dt > 0 && qt.push(`${Dt} Lite textures loading`), qt
       }
-      prepareTexture(bb) {
-        return null !== this.resources.boundTexture(bb) || this.resources.textureFailed(bb)
+      prepareTexture(tt) {
+        return null !== this.resources.boundTexture(tt) || this.resources.textureFailed(tt)
       }
-      drawFrame(bb, wb) {
-        var Mb, eb, Hb, pb, Vb, gb;
-        const lb = mg(bb);
-        this.camera.copyFromView(lb), this.setClearColour(lb.clearColour[0], lb.clearColour[1], lb.clearColour[2]), null === (Mb = this.sunShadow) || void 0 === Mb || Mb.prepare(bb.hU, lb.eye, null !== (eb = bb.hU.LC) && void 0 !== eb ? eb : null), this.terrain.prepare(bb, lb), null === (Hb = this.terrain.sceneDepth) || void 0 === Hb || Hb.setPlanes(lb.near, lb.far), null === (pb = this.terrain.shadowMask) || void 0 === pb || pb.prepare(lb), Hg(this.sceneTask), this.meshes.prepare(wb, lb, bb.model.earthSky, null !== (Vb = bb.hU.LC) && void 0 !== Vb ? Vb : null), this.particles.prepare(lb);
-        const Lb = performance.now();
-        this.resources.flushUploads(), null === (gb = this.sunShadow) || void 0 === gb || gb.traceEntities(this.meshes);
+      drawFrame(tt, jt) {
+        var bt, dt, qt, Kt, Wt, Dt;
+        const Qt = RD(tt);
+        this.camera.copyFromView(Qt), this.setClearColour(Qt.clearColour[0], Qt.clearColour[1], Qt.clearColour[2]), null === (bt = this.sunShadow) || void 0 === bt || bt.prepare(tt.BV, Qt.eye, null !== (dt = tt.BV.JI) && void 0 !== dt ? dt : null), this.terrain.prepare(tt, Qt), null === (qt = this.terrain.sceneDepth) || void 0 === qt || qt.setPlanes(Qt.near, Qt.far), null === (Kt = this.terrain.shadowMask) || void 0 === Kt || Kt.prepare(Qt), KD(this.sceneTask), this.meshes.prepare(jt, Qt, tt.model.earthSky, null !== (Wt = tt.BV.JI) && void 0 !== Wt ? Wt : null), this.particles.prepare(Qt);
+        const Ct = performance.now();
+        this.resources.flushUploads(), null === (Dt = this.sunShadow) || void 0 === Dt || Dt.traceEntities(this.meshes);
         try {
-          (0, Qb.m)(this.engine, this.lastFrameTime > 0 ? Lb - this.lastFrameTime : 0)
+          (0, Pt.g)(this.engine, this.lastFrameTime > 0 ? Ct - this.lastFrameTime : 0)
         } finally {
           this.resources.endUploadFrame()
         }
-        this.lastFrameTime = Lb, this.firstTerrain && this.liteTerrain.drawStats().drawn > 0 && (this.firstTerrain.drawn(Lb), this.firstTerrain = null)
+        this.lastFrameTime = Ct, this.firstTerrain && this.liteTerrain.drawStats().drawn > 0 && (this.firstTerrain.drawn(Ct), this.firstTerrain = null)
       }
-      setClearColour(bb, wb, Mb) {
-        const eb = this.JE.clearColor;
-        eb.r = bb, eb.g = wb, eb.b = Mb, eb.a = 1
+      setClearColour(tt, jt, bt) {
+        const dt = this.xT.clearColor;
+        dt.r = tt, dt.g = jt, dt.b = bt, dt.a = 1
       }
     }
 
-    function Jl(bb) {
-      const wb = {};
-      for (const Mb in bb.limits) {
-        const eb = bb.limits[Mb];
-        "number" === typeof eb && (wb[Mb] = eb)
+    function Ga(tt) {
+      const jt = {};
+      for (const bt in tt.limits) {
+        const dt = tt.limits[bt];
+        "number" === typeof dt && (jt[bt] = dt)
       }
-      return wb
+      return jt
     }
-    const Sl = "WebGPU device lost while Lite was starting";
-    async function Nl(bb, wb) {
-      const Mb = await vl(),
-        eb = Mb.info,
-        Hb = {
-          vendor: (null === eb || void 0 === eb ? void 0 : eb.vendor) || "unknown vendor",
-          renderer: (null === eb || void 0 === eb ? void 0 : eb.architecture) || "unknown renderer",
-          version: (null === eb || void 0 === eb ? void 0 : eb.description) || "unknown version"
+    const xa = "WebGPU device lost while Lite was starting";
+    async function ha(tt, jt) {
+      const bt = await Za(),
+        dt = bt.info,
+        qt = {
+          vendor: (null === dt || void 0 === dt ? void 0 : dt.vendor) || "unknown vendor",
+          renderer: (null === dt || void 0 === dt ? void 0 : dt.architecture) || "unknown renderer",
+          version: (null === dt || void 0 === dt ? void 0 : dt.description) || "unknown version"
         };
-      bb.style.background = "black";
-      const pb = await Ql(bb, wb, wb.bufferSize, Mb),
-        Vb = hw(pb),
-        gb = Gl(Vb);
+      tt.style.background = "black";
+      const Kt = await Pa(tt, jt, jt.bufferSize, bt),
+        Wt = zj(Kt),
+        Dt = ua(Wt);
       try {
-        const Mb = new Wl(await ql(pb, Vb, wb, null), bb, wb, Hb),
-          eb = gb();
-        if (null !== eb) {
+        const bt = new Ua(await ga(Kt, Wt, jt, null), tt, jt, qt),
+          dt = Dt();
+        if (null !== dt) {
           const {
-            reason: bb,
-            message: wb
-          } = eb;
-          throw Object.assign(new Error(`${Sl} (${bb}): ${wb}`), {
-            fallbackReason: Sl
+            reason: tt,
+            message: jt
+          } = dt;
+          throw Object.assign(new Error(`${xa} (${tt}): ${jt}`), {
+            fallbackReason: xa
           })
         }
-        return Mb
-      } catch (lb) {
-        throw Vb.destroy(), null === gb() ? lb : (0, eg.f)(lb, "device")
+        return bt
+      } catch (Qt) {
+        throw Wt.destroy(), null === Dt() ? Qt : (0, qD.f)(Qt, "device")
       }
     }
-    async function vl() {
-      const bb = await navigator.gpu.requestAdapter({
+    async function Za() {
+      const tt = await navigator.gpu.requestAdapter({
         powerPreference: "high-performance"
       });
-      if (!bb) throw (0, eg.f)(new Error("No WebGPU adapter"), "no_adapter");
-      return bb
+      if (!tt) throw (0, qD.f)(new Error("No WebGPU adapter"), "no_adapter");
+      return tt
     }
-    async function Ql(bb, wb, Mb, eb) {
-      let Hb;
+    async function Pa(tt, jt, bt, dt) {
+      let qt;
       try {
-        Hb = await (0, Qb.g)(bb, {
-          msaaSamples: wb.Geb ? 4 : 1,
-          requiredLimits: Jl(eb),
+        qt = await (0, Pt.d)(tt, {
+          msaaSamples: jt.dqt ? 4 : 1,
+          requiredLimits: Ga(dt),
           alphaMode: "premultiplied"
         })
-      } catch (Vb) {
-        throw (0, eg.f)(Vb, "#47" === (null === (pb = Vb) || void 0 === pb ? void 0 : pb.message) ? "no_adapter" : "device")
+      } catch (Wt) {
+        throw (0, qD.f)(Wt, "#47" === (null === (Kt = Wt) || void 0 === Kt ? void 0 : Kt.message) ? "no_adapter" : "device")
       }
-      var pb;
-      return null !== Mb && (0, Qb.q)(Hb, Mb.width, Mb.height), Hb
+      var Kt;
+      return null !== bt && (0, Pt.k)(qt, bt.width, bt.height), qt
     }
 
-    function Gl(bb) {
-      let wb = null;
-      return bb.lost.then((bb => {
-        wb = bb, console.error(`WebGPU device lost (${bb.reason}): ${bb.message}`)
-      })), () => wb
+    function ua(tt) {
+      let jt = null;
+      return tt.lost.then((tt => {
+        jt = tt, console.error(`WebGPU device lost (${tt.reason}): ${tt.message}`)
+      })), () => jt
     }
-    async function ql(bb, wb, Mb, eb) {
-      var Hb, pb;
+    async function ga(tt, jt, bt, dt) {
+      var qt, Kt;
       let {
-        sceneDepth: Vb,
-        sunShadow: gb
-      } = Mb;
-      const lb = (0, qb.c)(bb),
-        Lb = null !== (Hb = null === eb || void 0 === eb ? void 0 : eb.resources) && void 0 !== Hb ? Hb : new bg(bb, wb),
-        Ib = new Ml(wb),
-        Ob = new JV(wb, Lb, (bb => function(bb, wb) {
-          for (const eb of zw(bb)) {
-            var Mb;
-            if (eb._targetSignature === wb) return null !== (Mb = eb._sceneBG) && void 0 !== Mb ? Mb : null
+        sceneDepth: Wt,
+        sunShadow: Dt
+      } = bt;
+      const Qt = (0, gt.b)(tt),
+        Ct = null !== (qt = null === dt || void 0 === dt ? void 0 : dt.resources) && void 0 !== qt ? qt : new jD(tt, jt),
+        Jt = new da(jt),
+        Vt = new GW(jt, Ct, (tt => function(tt, jt) {
+          for (const dt of lj(tt)) {
+            var bt;
+            if (dt._targetSignature === jt) return null !== (bt = dt._sceneBG) && void 0 !== bt ? bt : null
           }
           return null
-        }(lb, bb)), null === eb || void 0 === eb ? void 0 : eb.Sbb, null === eb || void 0 === eb ? void 0 : eb.modelMeshes),
-        Ub = null !== (pb = null === eb || void 0 === eb ? void 0 : eb.particles) && void 0 !== pb ? pb : new Zl(wb, Lb);
-      for (const Eb of function(bb, wb, Mb) {
-          return [wb.opaqueRenderable, bb.opaqueRenderable, bb.skyLastRenderable, Mb.renderable, wb.transparentRenderable, bb.transparentRenderable, bb.frontRenderable]
-        }(Ob, Ib, Ub)) mw(lb, Eb);
-      const tb = function(bb) {
-        for (const wb of zw(bb))
-          if ("JE" === wb.name) return wb;
+        }(Qt, tt)), null === dt || void 0 === dt ? void 0 : dt.Ftt, null === dt || void 0 === dt ? void 0 : dt.modelMeshes),
+        pt = null !== (Kt = null === dt || void 0 === dt ? void 0 : dt.particles) && void 0 !== Kt ? Kt : new sa(jt, Ct);
+      for (const nt of function(tt, jt, bt) {
+          return [jt.opaqueRenderable, tt.opaqueRenderable, tt.skyLastRenderable, bt.renderable, jt.transparentRenderable, tt.transparentRenderable, tt.frontRenderable]
+        }(Vt, Jt, pt)) Rj(Qt, nt);
+      const It = function(tt) {
+        for (const jt of lj(tt))
+          if ("xT" === jt.name) return jt;
         throw new Error("Lite: the scene has no render task named scene")
-      }(lb);
-      Vb && Ib.installSceneDepth(tb, bb);
-      const Cb = gb ? new hl(wb, gb.entities) : null;
-      return Ib.sunShadow = Cb, Cb && null !== gb && void 0 !== gb && gb.entities && (Ib.shadowMask = new Wg(wb, tb, bb, Ib)), Ob.sunShadow = Cb, await (0, qb.f)(lb), {
-        engine: bb,
-        JE: lb,
-        sceneTask: tb,
-        device: wb,
-        terrain: Ib,
-        meshes: Ob,
-        sunShadow: Cb,
-        resources: Lb,
-        particles: Ub
+      }(Qt);
+      Wt && Jt.installSceneDepth(It, tt);
+      const Tt = Dt ? new za(jt, Dt.entities) : null;
+      return Jt.sunShadow = Tt, Tt && null !== Dt && void 0 !== Dt && Dt.entities && (Jt.shadowMask = new UD(jt, It, tt, Jt)), Vt.sunShadow = Tt, await (0, gt.f)(Qt), {
+        engine: tt,
+        xT: Qt,
+        sceneTask: It,
+        device: jt,
+        terrain: Jt,
+        meshes: Vt,
+        sunShadow: Tt,
+        resources: Ct,
+        particles: pt
       }
     }
   },
-  42488: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      B: () => Eb,
-      C: () => tb,
-      E: () => Cb,
-      c: () => Hb,
-      g: () => eb,
-      j: () => Ub,
-      l: () => Ib,
-      p: () => Fb,
-      r: () => pb,
-      u: () => gb,
-      v: () => lb,
-      x: () => Vb
+  42657: (tt, jt, bt) => {
+    bt.d(jt, {
+      A: () => Tt,
+      e: () => qt,
+      f: () => dt,
+      j: () => pt,
+      m: () => Jt,
+      n: () => ot,
+      o: () => Kt,
+      p: () => Dt,
+      r: () => Qt,
+      u: () => Wt,
+      w: () => nt,
+      y: () => It
     });
-    const eb = 3,
-      Hb = 0,
-      pb = 1,
-      Vb = 2,
-      gb = {
+    const dt = 3,
+      qt = 0,
+      Kt = 1,
+      Wt = 2,
+      Dt = {
         uniform: 3,
-        GU: 4,
+        XV: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      lb = 10,
-      Lb = "BloxdPackInputs",
-      Ib = "bloxdPackInputs",
-      Ob = [{
+      Qt = 10,
+      Ct = "BloxdPackInputs",
+      Jt = "bloxdPackInputs",
+      Vt = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -8658,37 +8658,37 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      Ub = 80;
+      pt = 80;
 
-    function tb() {
-      const bb = Ob.map((bb => {
+    function It() {
+      const tt = Vt.map((tt => {
         let {
-          name: wb,
-          type: Mb
-        } = bb;
-        return `    ${wb}: ${Mb},\n`
+          name: jt,
+          type: bt
+        } = tt;
+        return `    ${jt}: ${bt},\n`
       })).join("");
-      return `struct ${Lb} {\n${bb}}\n@group(${eb}) @binding(${Hb}) var<uniform> ${Ib}: ${Lb};\n`
+      return `struct ${Ct} {\n${tt}}\n@group(${dt}) @binding(${qt}) var<uniform> ${Jt}: ${Ct};\n`
     }
 
-    function Cb(bb, wb) {
-      const Mb = new DataView(bb, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Ub),
-        [eb, Hb, pb, Vb, gb, lb] = Ob;
-      Mb.setFloat32(eb.offset, wb.seconds, !0), Mb.setUint32(Hb.offset, wb.lit ? 1 : 0, !0);
-      for (let Lb = 0; Lb < 3; Lb++) Mb.setInt32(pb.offset + 4 * Lb, wb.renderOffset[Lb], !0), Mb.setFloat32(Vb.offset + 4 * Lb, wb.jwb[Lb], !0), Mb.setFloat32(gb.offset + 4 * Lb, wb.eyePosition[Lb], !0), Mb.setFloat32(lb.offset + 4 * Lb, wb.shadowDirection[Lb], !0)
+    function Tt(tt, jt) {
+      const bt = new DataView(tt, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, pt),
+        [dt, qt, Kt, Wt, Dt, Qt] = Vt;
+      bt.setFloat32(dt.offset, jt.seconds, !0), bt.setUint32(qt.offset, jt.lit ? 1 : 0, !0);
+      for (let Ct = 0; Ct < 3; Ct++) bt.setInt32(Kt.offset + 4 * Ct, jt.renderOffset[Ct], !0), bt.setFloat32(Wt.offset + 4 * Ct, jt.sjt[Ct], !0), bt.setFloat32(Dt.offset + 4 * Ct, jt.eyePosition[Ct], !0), bt.setFloat32(Qt.offset + 4 * Ct, jt.shadowDirection[Ct], !0)
     }
 
-    function Eb(bb) {
-      const wb = new Uint32Array(Math.max(1, bb.length));
-      return bb.forEach(((bb, Mb) => {
+    function nt(tt) {
+      const jt = new Uint32Array(Math.max(1, tt.length));
+      return tt.forEach(((tt, bt) => {
         let {
-          id: eb,
-          rotation: Hb
-        } = bb;
-        wb[Mb] = 65535 & eb | (3 & Hb) << 16
-      })), wb
+          id: dt,
+          rotation: qt
+        } = tt;
+        jt[bt] = 65535 & dt | (3 & qt) << 16
+      })), jt
     }
-    const Fb = {
+    const ot = {
       off: 0,
       strict: 1,
       allow: 2
@@ -8696,4 +8696,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

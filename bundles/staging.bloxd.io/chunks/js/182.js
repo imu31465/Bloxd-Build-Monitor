@@ -1,247 +1,247 @@
 export const id = 182;
 export const ids = [182];
 export const modules = {
-  37898: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Fb,
-      d: () => Bb,
-      e: () => Ub,
-      g: () => Ob
+  38134: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => ot,
+      f: () => rt,
+      j: () => pt,
+      m: () => Vt
     });
-    var eb = Mb(35320),
-      Hb = Mb(3531),
-      pb = Mb(3538),
-      Vb = Mb(10064),
-      gb = Mb(1611),
-      lb = Mb(64),
-      Lb = Mb(81),
-      Ib = Mb(1364);
+    var dt = bt(35445),
+      qt = bt(3398),
+      Kt = bt(3406),
+      Wt = bt(9865),
+      Dt = bt(1539),
+      Qt = bt(44),
+      Ct = bt(64),
+      Jt = bt(1317);
 
-    function Ob() {
-      var bb;
-      return (0, gb.h)(Hb.e, (0, Hb.x)()), (0, Ib.jsx)(Ib.Fragment, {
-        children: null === (bb = (0, Hb.x)()) || void 0 === bb ? void 0 : bb.content
+    function Vt() {
+      var tt;
+      return (0, Dt.j)(qt.g, (0, qt.y)()), (0, Jt.jsx)(Jt.Fragment, {
+        children: null === (tt = (0, qt.y)()) || void 0 === tt ? void 0 : tt.content
       })
     }
 
-    function Ub(bb) {
-      var wb;
+    function pt(tt) {
+      var jt;
       let {
-        show: Mb
-      } = bb;
-      (0, gb.h)(Hb.e, (0, Hb.x)());
-      const Lb = null === (wb = (0, Hb.x)()) || void 0 === wb ? void 0 : wb.menu;
-      return (0, lb.useEffect)((() => {
-        var bb;
-        Mb || (null === Lb || void 0 === Lb || null === (bb = Lb.onClose) || void 0 === bb || bb.call(Lb), (0, pb.l)())
-      }), [Mb, Lb]), (0, lb.useEffect)((() => Mb ? (0, Vb.g)(pb.u, pb.g) : void 0), [Mb]), (0, Ib.jsx)(eb.c, {
-        showing: Mb,
+        show: bt
+      } = tt;
+      (0, Dt.j)(qt.g, (0, qt.y)());
+      const Ct = null === (jt = (0, qt.y)()) || void 0 === jt ? void 0 : jt.menu;
+      return (0, Qt.useEffect)((() => {
+        var tt;
+        bt || (null === Ct || void 0 === Ct || null === (tt = Ct.onClose) || void 0 === tt || tt.call(Ct), (0, Kt.p)())
+      }), [bt, Ct]), (0, Qt.useEffect)((() => bt ? (0, Wt.g)(Kt.y, Kt.h) : void 0), [bt]), (0, Jt.jsx)(dt.c, {
+        showing: bt,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Lb || void 0 === Lb ? void 0 : Lb.content
+        children: null === Ct || void 0 === Ct ? void 0 : Ct.content
       })
     }
-    const tb = new Map,
-      Cb = new Set;
+    const It = new Map,
+      Tt = new Set;
 
-    function Eb(bb, wb) {
-      wb ? tb.set(bb, wb) : tb.delete(bb);
-      for (const Mb of Cb) Mb()
+    function nt(tt, jt) {
+      jt ? It.set(tt, jt) : It.delete(tt);
+      for (const bt of Tt) bt()
     }
 
-    function Fb(bb) {
+    function ot(tt) {
       let {
-        placement: wb = "bottom"
-      } = bb;
-      const Mb = (0, lb.useRef)(null);
-      return (0, lb.useLayoutEffect)((() => {
-        const bb = Mb.current;
-        return Eb(wb, bb), () => {
-          tb.get(wb) === bb && Eb(wb, null)
+        placement: jt = "bottom"
+      } = tt;
+      const bt = (0, Qt.useRef)(null);
+      return (0, Qt.useLayoutEffect)((() => {
+        const tt = bt.current;
+        return nt(jt, tt), () => {
+          It.get(jt) === tt && nt(jt, null)
         }
-      }), [wb]), (0, Ib.jsx)("div", {
-        ref: Mb,
-        id: `clientGameHud-${wb}`,
+      }), [jt]), (0, Jt.jsx)("div", {
+        ref: bt,
+        id: `clientGameHud-${jt}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Bb(bb) {
+    function rt(tt) {
       let {
-        children: wb,
-        placement: Mb = "bottom"
-      } = bb;
-      const [eb, Hb] = (0, lb.useState)((() => {
-        var bb;
-        return null !== (bb = tb.get(Mb)) && void 0 !== bb ? bb : null
+        children: jt,
+        placement: bt = "bottom"
+      } = tt;
+      const [dt, qt] = (0, Qt.useState)((() => {
+        var tt;
+        return null !== (tt = It.get(bt)) && void 0 !== tt ? tt : null
       }));
-      return (0, lb.useEffect)((() => {
-        const bb = () => {
-          var bb;
-          Hb(null !== (bb = tb.get(Mb)) && void 0 !== bb ? bb : null)
+      return (0, Qt.useEffect)((() => {
+        const tt = () => {
+          var tt;
+          qt(null !== (tt = It.get(bt)) && void 0 !== tt ? tt : null)
         };
-        return Cb.add(bb), bb(), () => {
-          Cb.delete(bb)
+        return Tt.add(tt), tt(), () => {
+          Tt.delete(tt)
         }
-      }), [Mb]), eb ? (0, Lb.createPortal)(wb, eb) : null
+      }), [bt]), dt ? (0, Ct.createPortal)(jt, dt) : null
     }
   },
-  35320: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => pb
+  35445: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Kt
     });
-    var eb = Mb(5387),
-      Hb = Mb(5395);
+    var dt = bt(5287),
+      qt = bt(5289);
 
-    function pb(bb) {
+    function Kt(tt) {
       let {
-        children: wb,
-        showing: Mb,
-        globallyUniqueKey: pb,
-        alwaysMountChildren: Vb = !1,
-        doGameplayStartStopOnShow: gb = !0,
-        keepsMovement: lb = !1
-      } = bb;
-      return (0, Hb.d)(!0, Mb, pb, lb), (0, eb.b)(gb, Mb), Mb || Vb ? wb : null
+        children: jt,
+        showing: bt,
+        globallyUniqueKey: Kt,
+        alwaysMountChildren: Wt = !1,
+        doGameplayStartStopOnShow: Dt = !0,
+        keepsMovement: Qt = !1
+      } = tt;
+      return (0, qt.c)(!0, bt, Kt, Qt), (0, dt.e)(Dt, bt), bt || Wt ? jt : null
     }
   },
-  10064: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => pb,
-      g: () => Hb
+  9865: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Kt,
+      g: () => qt
     });
-    let eb = null;
-    const Hb = function(bb) {
-        const wb = {
-          cycle: bb,
+    let dt = null;
+    const qt = function(tt) {
+        const jt = {
+          cycle: tt,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return eb = wb, () => {
-          eb === wb && (eb = null)
+        return dt = jt, () => {
+          dt === jt && (dt = null)
         }
       },
-      pb = () => {
-        var bb;
-        return null !== (bb = eb) && void 0 !== bb && bb.canCycle() ? eb.cycle : null
+      Kt = () => {
+        var tt;
+        return null !== (tt = dt) && void 0 !== tt && tt.canCycle() ? dt.cycle : null
       }
   },
-  53979: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      Smp2OnboardingUi: () => Eb
+  54133: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      Smp2OnboardingUi: () => nt
     });
-    var eb = Mb(64),
-      Hb = Mb(1159),
-      pb = Mb.n(Hb),
-      Vb = Mb(40661),
-      gb = Mb(29),
-      lb = Mb(37898),
-      Lb = Mb(3108),
-      Ib = Mb(2130),
-      Ob = Mb(3778),
-      Ub = Mb(26),
-      tb = Mb(40653),
-      Cb = Mb(1364);
+    var dt = bt(44),
+      qt = bt(1116),
+      Kt = bt.n(qt),
+      Wt = bt(40795),
+      Dt = bt(19),
+      Qt = bt(38134),
+      Ct = bt(2993),
+      Jt = bt(2051),
+      Vt = bt(3666),
+      pt = bt(16),
+      It = bt(40787),
+      Tt = bt(1317);
 
-    function Eb(bb) {
+    function nt(tt) {
       let {
-        store: wb
-      } = bb;
-      const Mb = function(bb) {
-          const [wb, Mb] = (0, eb.useState)((() => bb.get()));
-          return (0, eb.useEffect)((() => {
-            const wb = gb.k.subscribe(tb.c, (bb => {
-              Mb(bb)
+        store: jt
+      } = tt;
+      const bt = function(tt) {
+          const [jt, bt] = (0, dt.useState)((() => tt.get()));
+          return (0, dt.useEffect)((() => {
+            const jt = Dt.k.subscribe(It.b, (tt => {
+              bt(tt)
             }));
-            return Mb(bb.get()), () => {
-              gb.k.unsubscribe(wb)
+            return bt(tt.get()), () => {
+              Dt.k.unsubscribe(jt)
             }
-          }), [bb]), wb
-        }(wb),
-        Hb = (0, Ob.b)(),
+          }), [tt]), jt
+        }(jt),
+        qt = (0, Vt.e)(),
         {
-          openInGameMenuName: pb,
-          openEverythingMenuName: Vb
-        } = (0, Ub.o)(["openInGameMenuName", "openEverythingMenuName"]),
-        Eb = !Hb && null === pb && null === Vb;
-      (0, eb.useEffect)((() => {
-        wb.setShowing(Eb)
-      }), [wb, Eb]);
-      const Bb = Boolean(Mb.path);
-      return (0, eb.useEffect)((() => {
-        if (Bb) return (0, Lb.f)()
-      }), [Bb]), Eb ? (0, Cb.jsxs)(Cb.Fragment, {
-        children: [Mb.path && (0, Cb.jsx)(lb.d, {
+          openInGameMenuName: Kt,
+          openEverythingMenuName: Wt
+        } = (0, pt.m)(["openInGameMenuName", "openEverythingMenuName"]),
+        nt = !qt && null === Kt && null === Wt;
+      (0, dt.useEffect)((() => {
+        jt.setShowing(nt)
+      }), [jt, nt]);
+      const rt = Boolean(bt.path);
+      return (0, dt.useEffect)((() => {
+        if (rt) return (0, Ct.d)()
+      }), [rt]), nt ? (0, Tt.jsxs)(Tt.Fragment, {
+        children: [bt.path && (0, Tt.jsx)(Qt.f, {
           placement: "topRight",
-          children: (0, Cb.jsx)(Fb, {
-            path: Mb.path
+          children: (0, Tt.jsx)(ot, {
+            path: bt.path
           })
-        }), Mb.reward && (0, Cb.jsxs)("div", {
+        }), bt.reward && (0, Tt.jsxs)("div", {
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${tb.g}ms`
+            "--smp2-reward-show-ms": `${It.f}ms`
           },
-          children: [(0, Cb.jsx)("span", {
+          children: [(0, Tt.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, Cb.jsx)("div", {
+          }), (0, Tt.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, Cb.jsx)(Ib.c, {
-              itemName: Mb.reward.icon,
+            children: (0, Tt.jsx)(Jt.d, {
+              itemName: bt.reward.icon,
               amount: 1
             })
-          }), (0, Cb.jsxs)("div", {
+          }), (0, Tt.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, Cb.jsx)("strong", {
-              children: Mb.reward.title
-            }), (0, Cb.jsx)("span", {
-              children: Mb.reward.text
+            children: [(0, Tt.jsx)("strong", {
+              children: bt.reward.title
+            }), (0, Tt.jsx)("span", {
+              children: bt.reward.text
             })]
           })]
-        }, Mb.reward.id)]
+        }, bt.reward.id)]
       }) : null
     }
 
-    function Fb(bb) {
+    function ot(tt) {
       let {
-        path: wb
-      } = bb;
-      const Mb = wb.steps[wb.step],
-        eb = (0, Vb.o)(Mb);
-      return (0, Cb.jsxs)("div", {
+        path: jt
+      } = tt;
+      const bt = jt.steps[jt.step],
+        dt = (0, Wt.k)(bt);
+      return (0, Tt.jsxs)("div", {
         className: "Smp2PathCard",
-        children: [(0, Cb.jsx)("span", {
+        children: [(0, Tt.jsx)("span", {
           className: "Smp2PathTitle",
-          children: wb.title
-        }), (0, Cb.jsx)("div", {
+          children: jt.title
+        }), (0, Tt.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: wb.steps.map(((bb, Mb) => (0, Cb.jsx)("span", {
-            className: pb()("Smp2PathSegment", {
-              Filled: Mb < wb.step,
-              Current: Mb === wb.step
+          children: jt.steps.map(((tt, bt) => (0, Tt.jsx)("span", {
+            className: Kt()("Smp2PathSegment", {
+              Filled: bt < jt.step,
+              Current: bt === jt.step
             })
-          }, bb.key)))
-        }), (0, Cb.jsxs)("div", {
+          }, tt.key)))
+        }), (0, Tt.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, Cb.jsx)("div", {
+          children: [(0, Tt.jsx)("div", {
             className: "Smp2PathStepIcon",
-            children: (0, Cb.jsx)(Ib.c, {
-              itemName: Mb.icon,
+            children: (0, Tt.jsx)(Jt.d, {
+              itemName: bt.icon,
               amount: 1
             })
-          }), (0, Cb.jsx)("span", {
+          }), (0, Tt.jsx)("span", {
             className: "Smp2PathStepText",
-            children: Mb.text
-          }), eb > 1 && (0, Cb.jsxs)("span", {
+            children: bt.text
+          }), dt > 1 && (0, Tt.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [wb.progress, "/", eb]
+            children: [jt.progress, "/", dt]
           })]
-        }, `${wb.step}`)]
+        }, `${jt.step}`)]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,583 +1,583 @@
 export const id = 291;
 export const ids = [291];
 export const modules = {
-  41773: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => pb
+  41917: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Kt
     });
-    var eb = Mb(39971),
-      Hb = Mb(38333);
-    class pb {
-      static Instantiate(bb) {
-        if (this.RegisteredExternalClasses && this.RegisteredExternalClasses[bb]) return this.RegisteredExternalClasses[bb];
-        const wb = (0, Hb.c)(bb);
-        if (wb) return wb;
-        eb.b.Warn(bb + " not found, you may have missed an import.");
-        const Mb = bb.split(".");
-        let pb = "undefined" !== typeof window ? window : "undefined" !== typeof globalThis ? globalThis : this;
-        for (let eb = 0, Hb = Mb.length; eb < Hb; eb++) pb = pb[Mb[eb]];
-        return "function" !== typeof pb ? null : pb
+    var dt = bt(40187),
+      qt = bt(38591);
+    class Kt {
+      static Instantiate(tt) {
+        if (this.RegisteredExternalClasses && this.RegisteredExternalClasses[tt]) return this.RegisteredExternalClasses[tt];
+        const jt = (0, qt.c)(tt);
+        if (jt) return jt;
+        dt.d.Warn(tt + " not found, you may have missed an import.");
+        const bt = tt.split(".");
+        let Kt = "undefined" !== typeof window ? window : "undefined" !== typeof globalThis ? globalThis : this;
+        for (let dt = 0, qt = bt.length; dt < qt; dt++) Kt = Kt[bt[dt]];
+        return "function" !== typeof Kt ? null : Kt
       }
     }
-    pb.RegisteredExternalClasses = {}
+    Kt.RegisteredExternalClasses = {}
   },
-  41581: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Hb
+  41723: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => qt
     });
-    var eb = Mb(41535);
-    class Hb {
+    var dt = bt(41688);
+    class qt {
       static get Now() {
-        return (0, eb.j)() && window.performance && window.performance.now ? window.performance.now() : Date.now()
+        return (0, dt.k)() && window.performance && window.performance.now ? window.performance.now() : Date.now()
       }
     }
   },
-  41611: (bb, wb, Mb) => {
-    function eb(bb) {
-      let wb = 1;
+  41754: (tt, jt, bt) => {
+    function dt(tt) {
+      let jt = 1;
       do {
-        wb *= 2
-      } while (wb < bb);
-      return wb === bb
+        jt *= 2
+      } while (jt < tt);
+      return jt === tt
     }
 
-    function Hb(bb, wb, Mb) {
-      return bb * (1 - Mb) + wb * Mb
+    function qt(tt, jt, bt) {
+      return tt * (1 - bt) + jt * bt
     }
 
-    function pb(bb) {
-      const wb = Vb(bb),
-        Mb = gb(bb);
-      return wb - bb > bb - Mb ? Mb : wb
+    function Kt(tt) {
+      const jt = Wt(tt),
+        bt = Dt(tt);
+      return jt - tt > tt - bt ? bt : jt
     }
 
-    function Vb(bb) {
-      return bb--, bb |= bb >> 1, bb |= bb >> 2, bb |= bb >> 4, bb |= bb >> 8, bb |= bb >> 16, ++bb
+    function Wt(tt) {
+      return tt--, tt |= tt >> 1, tt |= tt >> 2, tt |= tt >> 4, tt |= tt >> 8, tt |= tt >> 16, ++tt
     }
 
-    function gb(bb) {
-      return bb |= bb >> 1, bb |= bb >> 2, bb |= bb >> 4, bb |= bb >> 8, (bb |= bb >> 16) - (bb >> 1)
+    function Dt(tt) {
+      return tt |= tt >> 1, tt |= tt >> 2, tt |= tt >> 4, tt |= tt >> 8, (tt |= tt >> 16) - (tt >> 1)
     }
 
-    function lb(bb, wb) {
-      let Mb;
+    function Qt(tt, jt) {
+      let bt;
       switch (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 2) {
         case 1:
-          Mb = gb(bb);
+          bt = Dt(tt);
           break;
         case 2:
-          Mb = pb(bb);
+          bt = Kt(tt);
           break;
         default:
-          Mb = Vb(bb)
+          bt = Wt(tt)
       }
-      return Math.min(Mb, wb)
+      return Math.min(bt, jt)
     }
-    Mb.d(wb, {
-      b: () => gb,
-      e: () => lb,
-      i: () => eb,
-      k: () => Hb,
-      l: () => pb
+    bt.d(jt, {
+      b: () => Dt,
+      e: () => Qt,
+      i: () => dt,
+      m: () => qt,
+      p: () => Kt
     })
   },
-  41771: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => mb,
-      d: () => zb,
-      e: () => Bb,
-      h: () => sb
+  41912: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Rt,
+      c: () => lt,
+      e: () => rt,
+      g: () => it
     });
-    var eb, Hb = Mb(38318),
-      pb = Mb(41535),
-      Vb = Mb(39971),
-      gb = Mb(39966),
-      lb = Mb(41581),
-      Lb = Mb(41554),
-      Ib = Mb(41727),
-      Ob = Mb(38313),
-      Ub = Mb(41722),
-      tb = Mb(41565),
-      Cb = Mb(41773),
-      Eb = Mb(39148),
-      Fb = Mb(41611);
-    class Bb {
+    var dt, qt = bt(38578),
+      Kt = bt(41688),
+      Wt = bt(40187),
+      Dt = bt(40185),
+      Qt = bt(41723),
+      Ct = bt(41707),
+      Jt = bt(41849),
+      Vt = bt(38570),
+      pt = bt(41846),
+      It = bt(41713),
+      Tt = bt(41917),
+      nt = bt(39409),
+      ot = bt(41754);
+    class rt {
       static get BaseUrl() {
-        return Ub.c.BaseUrl
+        return pt.g.BaseUrl
       }
-      static set BaseUrl(bb) {
-        Ub.c.BaseUrl = bb
+      static set BaseUrl(tt) {
+        pt.g.BaseUrl = tt
       }
       static get CleanUrl() {
-        return Ub.c.CleanUrl
+        return pt.g.CleanUrl
       }
-      static set CleanUrl(bb) {
-        Ub.c.CleanUrl = bb
+      static set CleanUrl(tt) {
+        pt.g.CleanUrl = tt
       }
-      static IsAbsoluteUrl(bb) {
-        return 0 === bb.indexOf("//") || -1 !== bb.indexOf("://") && (-1 !== bb.indexOf(".") && (-1 !== bb.indexOf("/") && (!(bb.indexOf(":") > bb.indexOf("/")) && (bb.indexOf("://") < bb.indexOf(".") || (0 === bb.indexOf("data:") || 0 === bb.indexOf("blob:"))))))
+      static IsAbsoluteUrl(tt) {
+        return 0 === tt.indexOf("//") || -1 !== tt.indexOf("://") && (-1 !== tt.indexOf(".") && (-1 !== tt.indexOf("/") && (!(tt.indexOf(":") > tt.indexOf("/")) && (tt.indexOf("://") < tt.indexOf(".") || (0 === tt.indexOf("data:") || 0 === tt.indexOf("blob:"))))))
       }
-      static set ScriptBaseUrl(bb) {
-        Ub.c.ScriptBaseUrl = bb
+      static set ScriptBaseUrl(tt) {
+        pt.g.ScriptBaseUrl = tt
       }
       static get ScriptBaseUrl() {
-        return Ub.c.ScriptBaseUrl
+        return pt.g.ScriptBaseUrl
       }
-      static set CDNBaseUrl(bb) {
-        eb.ScriptBaseUrl = bb, eb.AssetBaseUrl = bb
+      static set CDNBaseUrl(tt) {
+        dt.ScriptBaseUrl = tt, dt.AssetBaseUrl = tt
       }
-      static set ScriptPreprocessUrl(bb) {
-        Ub.c.ScriptPreprocessUrl = bb
+      static set ScriptPreprocessUrl(tt) {
+        pt.g.ScriptPreprocessUrl = tt
       }
       static get ScriptPreprocessUrl() {
-        return Ub.c.ScriptPreprocessUrl
+        return pt.g.ScriptPreprocessUrl
       }
       static get DefaultRetryStrategy() {
-        return Ub.c.DefaultRetryStrategy
+        return pt.g.DefaultRetryStrategy
       }
-      static set DefaultRetryStrategy(bb) {
-        Ub.c.DefaultRetryStrategy = bb
+      static set DefaultRetryStrategy(tt) {
+        pt.g.DefaultRetryStrategy = tt
       }
       static get CorsBehavior() {
-        return Ub.c.CorsBehavior
+        return pt.g.CorsBehavior
       }
-      static set CorsBehavior(bb) {
-        Ub.c.CorsBehavior = bb
+      static set CorsBehavior(tt) {
+        pt.g.CorsBehavior = tt
       }
       static get UseFallbackTexture() {
-        return Ob.e.UseFallbackTexture
+        return Vt.d.UseFallbackTexture
       }
-      static set UseFallbackTexture(bb) {
-        Ob.e.UseFallbackTexture = bb
+      static set UseFallbackTexture(tt) {
+        Vt.d.UseFallbackTexture = tt
       }
       static get RegisteredExternalClasses() {
-        return Cb.e.RegisteredExternalClasses
+        return Tt.d.RegisteredExternalClasses
       }
-      static set RegisteredExternalClasses(bb) {
-        Cb.e.RegisteredExternalClasses = bb
+      static set RegisteredExternalClasses(tt) {
+        Tt.d.RegisteredExternalClasses = tt
       }
       static get fallbackTexture() {
-        return Ob.e.FallbackTexture
+        return Vt.d.FallbackTexture
       }
-      static set fallbackTexture(bb) {
-        Ob.e.FallbackTexture = bb
+      static set fallbackTexture(tt) {
+        Vt.d.FallbackTexture = tt
       }
-      static FetchToRef(bb, wb, Mb, eb, Hb, pb) {
-        const Vb = 4 * ((Math.abs(bb) * Mb % Mb | 0) + (Math.abs(wb) * eb % eb | 0) * Mb);
-        pb.r = Hb[Vb] / 255, pb.g = Hb[Vb + 1] / 255, pb.b = Hb[Vb + 2] / 255, pb.a = Hb[Vb + 3] / 255
+      static FetchToRef(tt, jt, bt, dt, qt, Kt) {
+        const Wt = 4 * ((Math.abs(tt) * bt % bt | 0) + (Math.abs(jt) * dt % dt | 0) * bt);
+        Kt.r = qt[Wt] / 255, Kt.g = qt[Wt + 1] / 255, Kt.b = qt[Wt + 2] / 255, Kt.a = qt[Wt + 3] / 255
       }
-      static Mix(bb, wb, Mb) {
+      static Mix(tt, jt, bt) {
         return 0
       }
-      static Instantiate(bb) {
-        return Cb.e.Instantiate(bb)
+      static Instantiate(tt) {
+        return Tt.d.Instantiate(tt)
       }
-      static SetImmediate(bb) {
-        tb.d.SetImmediate(bb)
+      static SetImmediate(tt) {
+        It.e.SetImmediate(tt)
       }
-      static IsExponentOfTwo(bb) {
+      static IsExponentOfTwo(tt) {
         return !0
       }
-      static FloatRound(bb) {
-        return Math.fround(bb)
+      static FloatRound(tt) {
+        return Math.fround(tt)
       }
-      static GetFilename(bb) {
-        const wb = bb.lastIndexOf("/");
-        return wb < 0 ? bb : bb.substring(wb + 1)
+      static GetFilename(tt) {
+        const jt = tt.lastIndexOf("/");
+        return jt < 0 ? tt : tt.substring(jt + 1)
       }
-      static GetFolderPath(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Mb = bb.lastIndexOf("/");
-        return Mb < 0 ? wb ? bb : "" : bb.substring(0, Mb + 1)
+      static GetFolderPath(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const bt = tt.lastIndexOf("/");
+        return bt < 0 ? jt ? tt : "" : tt.substring(0, bt + 1)
       }
-      static ToDegrees(bb) {
-        return 180 * bb / Math.PI
+      static ToDegrees(tt) {
+        return 180 * tt / Math.PI
       }
-      static ToRadians(bb) {
-        return bb * Math.PI / 180
+      static ToRadians(tt) {
+        return tt * Math.PI / 180
       }
-      static SmoothAngleChange(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .9;
-        const eb = this.ToRadians(bb),
-          Hb = this.ToRadians(wb);
-        return this.ToDegrees(Math.atan2((1 - Mb) * Math.sin(Hb) + Mb * Math.sin(eb), (1 - Mb) * Math.cos(Hb) + Mb * Math.cos(eb)))
+      static SmoothAngleChange(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .9;
+        const dt = this.ToRadians(tt),
+          qt = this.ToRadians(jt);
+        return this.ToDegrees(Math.atan2((1 - bt) * Math.sin(qt) + bt * Math.sin(dt), (1 - bt) * Math.cos(qt) + bt * Math.cos(dt)))
       }
-      static MakeArray(bb, wb) {
-        return !0 === wb || void 0 !== bb && null != bb ? Array.isArray(bb) ? bb : [bb] : null
+      static MakeArray(tt, jt) {
+        return !0 === jt || void 0 !== tt && null != tt ? Array.isArray(tt) ? tt : [tt] : null
       }
-      static GetPointerPrefix(bb) {
-        return (0, pb.j)() && !window.PointerEvent ? "mouse" : "pointer"
+      static GetPointerPrefix(tt) {
+        return (0, Kt.k)() && !window.PointerEvent ? "mouse" : "pointer"
       }
-      static SetCorsBehavior(bb, wb) {
-        (0, Ub.x)(bb, wb)
+      static SetCorsBehavior(tt, jt) {
+        (0, pt.A)(tt, jt)
       }
-      static SetReferrerPolicyBehavior(bb, wb) {
-        wb.referrerPolicy = bb
+      static SetReferrerPolicyBehavior(tt, jt) {
+        jt.referrerPolicy = tt
       }
       static get PreprocessUrl() {
-        return Ub.c.PreprocessUrl
+        return pt.g.PreprocessUrl
       }
-      static set PreprocessUrl(bb) {
-        Ub.c.PreprocessUrl = bb
+      static set PreprocessUrl(tt) {
+        pt.g.PreprocessUrl = tt
       }
-      static LoadImage(bb, wb, Mb, eb, Hb, pb) {
-        return (0, Ub.o)(bb, wb, Mb, eb, Hb, pb)
+      static LoadImage(tt, jt, bt, dt, qt, Kt) {
+        return (0, pt.q)(tt, jt, bt, dt, qt, Kt)
       }
-      static LoadFile(bb, wb, Mb, eb, Hb, pb) {
-        return (0, Ub.k)(bb, wb, Mb, eb, Hb, pb)
+      static LoadFile(tt, jt, bt, dt, qt, Kt) {
+        return (0, pt.p)(tt, jt, bt, dt, qt, Kt)
       }
-      static async LoadFileAsync(bb) {
-        let wb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return await new Promise(((Mb, eb) => {
-          (0, Ub.k)(bb, (bb => {
-            Mb(bb)
-          }), void 0, void 0, wb, ((bb, wb) => {
-            eb(wb)
+      static async LoadFileAsync(tt) {
+        let jt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return await new Promise(((bt, dt) => {
+          (0, pt.p)(tt, (tt => {
+            bt(tt)
+          }), void 0, void 0, jt, ((tt, jt) => {
+            dt(jt)
           }))
         }))
       }
-      static GetAssetUrl(bb) {
-        if (!bb) return "";
-        if (eb.AssetBaseUrl && bb.startsWith(eb._DefaultAssetsUrl)) {
-          const wb = eb.AssetBaseUrl.endsWith("/") ? eb.AssetBaseUrl.slice(0, -1) : eb.AssetBaseUrl;
-          return bb.replace(eb._DefaultAssetsUrl, wb)
+      static GetAssetUrl(tt) {
+        if (!tt) return "";
+        if (dt.AssetBaseUrl && tt.startsWith(dt._DefaultAssetsUrl)) {
+          const jt = dt.AssetBaseUrl.endsWith("/") ? dt.AssetBaseUrl.slice(0, -1) : dt.AssetBaseUrl;
+          return tt.replace(dt._DefaultAssetsUrl, jt)
         }
-        return bb
+        return tt
       }
-      static GetBabylonScriptURL(bb, wb) {
-        if (!bb) return "";
-        if (bb.startsWith(eb._DefaultCdnUrl))
-          if (eb.ScriptBaseUrl) {
-            const wb = eb.ScriptBaseUrl.endsWith("/") ? eb.ScriptBaseUrl.slice(0, -1) : eb.ScriptBaseUrl;
-            bb = bb.replace(eb._DefaultCdnUrl, wb)
-          } else if (eb._CdnVersion) {
-          const wb = `${eb._DefaultCdnUrl}/v${eb._CdnVersion}`;
-          bb.startsWith(wb) || (bb = bb.replace(eb._DefaultCdnUrl, wb))
+      static GetBabylonScriptURL(tt, jt) {
+        if (!tt) return "";
+        if (tt.startsWith(dt._DefaultCdnUrl))
+          if (dt.ScriptBaseUrl) {
+            const jt = dt.ScriptBaseUrl.endsWith("/") ? dt.ScriptBaseUrl.slice(0, -1) : dt.ScriptBaseUrl;
+            tt = tt.replace(dt._DefaultCdnUrl, jt)
+          } else if (dt._CdnVersion) {
+          const jt = `${dt._DefaultCdnUrl}/v${dt._CdnVersion}`;
+          tt.startsWith(jt) || (tt = tt.replace(dt._DefaultCdnUrl, jt))
         }
-        return bb = eb.ScriptPreprocessUrl(bb), wb && !eb.IsAbsoluteUrl(bb) && (bb = eb.GetAbsoluteUrl(bb)), bb
+        return tt = dt.ScriptPreprocessUrl(tt), jt && !dt.IsAbsoluteUrl(tt) && (tt = dt.GetAbsoluteUrl(tt)), tt
       }
-      static LoadBabylonScript(bb, wb, Mb, Hb) {
-        bb = eb.GetBabylonScriptURL(bb), eb.LoadScript(bb, wb, Mb)
+      static LoadBabylonScript(tt, jt, bt, qt) {
+        tt = dt.GetBabylonScriptURL(tt), dt.LoadScript(tt, jt, bt)
       }
-      static async LoadBabylonScriptAsync(bb) {
-        return bb = eb.GetBabylonScriptURL(bb), await eb.LoadScriptAsync(bb)
+      static async LoadBabylonScriptAsync(tt) {
+        return tt = dt.GetBabylonScriptURL(tt), await dt.LoadScriptAsync(tt)
       }
-      static _LoadScriptNative(bb, wb, Mb, Hb) {
+      static _LoadScriptNative(tt, jt, bt, qt) {
         if (_native) {
           if (arguments.length > 4 && void 0 !== arguments[4] && arguments[4]) {
-            const bb = "Loading a script as an ES module is not supported in Babylon Native";
-            return void Mb?.(bb, new Error(bb))
+            const tt = "Loading a script as an ES module is not supported in Babylon Native";
+            return void bt?.(tt, new Error(tt))
           }
-          eb.LoadFile(bb, (bb => {
+          dt.LoadFile(tt, (tt => {
             try {
-              Function(bb).apply(null), wb && wb()
-            } catch (eb) {
-              Mb && Mb("LoadScript Error", eb)
+              Function(tt).apply(null), jt && jt()
+            } catch (dt) {
+              bt && bt("LoadScript Error", dt)
             }
-          }), void 0, void 0, !1, ((bb, wb) => {
-            Mb && Mb("LoadScript Error", wb)
+          }), void 0, void 0, !1, ((tt, jt) => {
+            bt && bt("LoadScript Error", jt)
           }))
         }
       }
-      static _LoadScriptWeb(bb, wb, Mb, eb) {
-        let Hb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      static _LoadScriptWeb(tt, jt, bt, dt) {
+        let qt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
         if ("function" === typeof importScripts) {
           try {
-            importScripts(bb), wb && wb()
-          } catch (lb) {
-            Mb?.(`Unable to load script '${bb}' in worker`, lb)
+            importScripts(tt), jt && jt()
+          } catch (Qt) {
+            bt?.(`Unable to load script '${tt}' in worker`, Qt)
           }
           return
         }
-        if (!(0, pb.j)()) return void Mb?.(`Cannot load script '${bb}' outside of a window or a worker`);
-        const Vb = document.getElementsByTagName("head")[0],
-          gb = document.createElement("script");
-        Hb ? (gb.setAttribute("type", "module"), gb.innerText = bb) : (gb.setAttribute("type", "text/javascript"), gb.setAttribute("src", bb)), eb && (gb.id = eb), gb.onload = () => {
-          wb && wb()
-        }, gb.onerror = wb => {
-          Mb && Mb(`Unable to load script '${bb}'`, wb)
-        }, Vb.appendChild(gb)
+        if (!(0, Kt.k)()) return void bt?.(`Cannot load script '${tt}' outside of a window or a worker`);
+        const Wt = document.getElementsByTagName("head")[0],
+          Dt = document.createElement("script");
+        qt ? (Dt.setAttribute("type", "module"), Dt.innerText = tt) : (Dt.setAttribute("type", "text/javascript"), Dt.setAttribute("src", tt)), dt && (Dt.id = dt), Dt.onload = () => {
+          jt && jt()
+        }, Dt.onerror = jt => {
+          bt && bt(`Unable to load script '${tt}'`, jt)
+        }, Wt.appendChild(Dt)
       }
-      static async LoadScriptAsync(bb, wb) {
-        return await new Promise(((Mb, eb) => {
-          this.LoadScript(bb, (() => {
-            Mb()
-          }), ((bb, wb) => {
-            eb(wb || new Error(bb))
-          }), wb)
+      static async LoadScriptAsync(tt, jt) {
+        return await new Promise(((bt, dt) => {
+          this.LoadScript(tt, (() => {
+            bt()
+          }), ((tt, jt) => {
+            dt(jt || new Error(tt))
+          }), jt)
         }))
       }
-      static ReadFileAsDataURL(bb, wb, Mb) {
-        const eb = new FileReader,
-          pb = {
-            onCompleteObservable: new Hb.b,
-            abort: () => eb.abort()
+      static ReadFileAsDataURL(tt, jt, bt) {
+        const dt = new FileReader,
+          Kt = {
+            onCompleteObservable: new qt.d,
+            abort: () => dt.abort()
           };
-        return eb.onloadend = () => {
-          pb.onCompleteObservable.notifyObservers(pb)
-        }, eb.onload = bb => {
-          wb(bb.target.result)
-        }, eb.onprogress = Mb, eb.readAsDataURL(bb), pb
+        return dt.onloadend = () => {
+          Kt.onCompleteObservable.notifyObservers(Kt)
+        }, dt.onload = tt => {
+          jt(tt.target.result)
+        }, dt.onprogress = bt, dt.readAsDataURL(tt), Kt
       }
-      static ReadFile(bb, wb, Mb, eb, Hb) {
-        return (0, Ub.p)(bb, wb, Mb, eb, Hb)
+      static ReadFile(tt, jt, bt, dt, qt) {
+        return (0, pt.r)(tt, jt, bt, dt, qt)
       }
-      static FileAsURL(bb) {
-        const wb = new Blob([bb]);
-        return window.URL.createObjectURL(wb)
+      static FileAsURL(tt) {
+        const jt = new Blob([tt]);
+        return window.URL.createObjectURL(jt)
       }
-      static Format(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-        return bb.toFixed(wb)
+      static Format(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+        return tt.toFixed(jt)
       }
-      static DeepCopy(bb, wb, Mb, eb) {
-        gb.e.DeepCopy(bb, wb, Mb, eb)
+      static DeepCopy(tt, jt, bt, dt) {
+        Dt.d.DeepCopy(tt, jt, bt, dt)
       }
-      static IsEmpty(bb) {
-        for (const wb in bb)
-          if (Object.prototype.hasOwnProperty.call(bb, wb)) return !1;
+      static IsEmpty(tt) {
+        for (const jt in tt)
+          if (Object.prototype.hasOwnProperty.call(tt, jt)) return !1;
         return !0
       }
-      static RegisterTopRootEvents(bb, wb) {
-        for (let eb = 0; eb < wb.length; eb++) {
-          const Hb = wb[eb];
-          bb.addEventListener(Hb.name, Hb.handler, !1);
+      static RegisterTopRootEvents(tt, jt) {
+        for (let dt = 0; dt < jt.length; dt++) {
+          const qt = jt[dt];
+          tt.addEventListener(qt.name, qt.handler, !1);
           try {
-            window.parent && window.parent.addEventListener(Hb.name, Hb.handler, !1)
-          } catch (Mb) {}
+            window.parent && window.parent.addEventListener(qt.name, qt.handler, !1)
+          } catch (bt) {}
         }
       }
-      static UnregisterTopRootEvents(bb, wb) {
-        for (let eb = 0; eb < wb.length; eb++) {
-          const Hb = wb[eb];
-          bb.removeEventListener(Hb.name, Hb.handler);
+      static UnregisterTopRootEvents(tt, jt) {
+        for (let dt = 0; dt < jt.length; dt++) {
+          const qt = jt[dt];
+          tt.removeEventListener(qt.name, qt.handler);
           try {
-            bb.parent && bb.parent.removeEventListener(Hb.name, Hb.handler)
-          } catch (Mb) {}
+            tt.parent && tt.parent.removeEventListener(qt.name, qt.handler)
+          } catch (bt) {}
         }
       }
-      static async DumpFramebuffer(bb, wb, Mb, eb) {
-        throw (0, Lb.k)("DumpTools")
+      static async DumpFramebuffer(tt, jt, bt, dt) {
+        throw (0, Ct.m)("DumpTools")
       }
-      static DumpData(bb, wb, Mb, eb) {
-        throw (0, Lb.k)("DumpTools")
+      static DumpData(tt, jt, bt, dt) {
+        throw (0, Ct.m)("DumpTools")
       }
-      static async DumpDataAsync(bb, wb, Mb) {
-        throw (0, Lb.k)("DumpTools")
+      static async DumpDataAsync(tt, jt, bt) {
+        throw (0, Ct.m)("DumpTools")
       }
-      static _IsOffScreenCanvas(bb) {
-        return void 0 !== bb.convertToBlob
+      static _IsOffScreenCanvas(tt) {
+        return void 0 !== tt.convertToBlob
       }
-      static ToBlob(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
-          Hb = arguments.length > 3 ? arguments[3] : void 0;
-        eb._IsOffScreenCanvas(bb) || bb.toBlob || (bb.toBlob = function(bb, wb, Mb) {
+      static ToBlob(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
+          qt = arguments.length > 3 ? arguments[3] : void 0;
+        dt._IsOffScreenCanvas(tt) || tt.toBlob || (tt.toBlob = function(tt, jt, bt) {
           setTimeout((() => {
-            const eb = atob(this.toDataURL(wb, Mb).split(",")[1]),
-              Hb = eb.length,
-              pb = new Uint8Array(Hb);
-            for (let bb = 0; bb < Hb; bb++) pb[bb] = eb.charCodeAt(bb);
-            bb(new Blob([pb]))
+            const dt = atob(this.toDataURL(jt, bt).split(",")[1]),
+              qt = dt.length,
+              Kt = new Uint8Array(qt);
+            for (let tt = 0; tt < qt; tt++) Kt[tt] = dt.charCodeAt(tt);
+            tt(new Blob([Kt]))
           }))
-        }), eb._IsOffScreenCanvas(bb) ? bb.convertToBlob({
-          type: Mb,
-          quality: Hb
-        }).then((bb => wb(bb))) : bb.toBlob((function(bb) {
-          wb(bb)
-        }), Mb, Hb)
+        }), dt._IsOffScreenCanvas(tt) ? tt.convertToBlob({
+          type: bt,
+          quality: qt
+        }).then((tt => jt(tt))) : tt.toBlob((function(tt) {
+          jt(tt)
+        }), bt, qt)
       }
-      static DownloadBlob(bb, wb) {
+      static DownloadBlob(tt, jt) {
         if ("download" in document.createElement("a")) {
-          if (!wb) {
-            const bb = new Date;
-            wb = "screenshot_" + ((bb.getFullYear() + "-" + (bb.getMonth() + 1)).slice(2) + "-" + bb.getDate() + "_" + bb.getHours() + "-" + ("0" + bb.getMinutes()).slice(-2)) + ".png"
+          if (!jt) {
+            const tt = new Date;
+            jt = "screenshot_" + ((tt.getFullYear() + "-" + (tt.getMonth() + 1)).slice(2) + "-" + tt.getDate() + "_" + tt.getHours() + "-" + ("0" + tt.getMinutes()).slice(-2)) + ".png"
           }
-          eb.Download(bb, wb)
-        } else if (bb && "undefined" !== typeof URL) {
-          const wb = URL.createObjectURL(bb),
-            Mb = window.open("");
-          if (!Mb) return;
-          const eb = Mb.document.createElement("img");
-          eb.onload = function() {
-            URL.revokeObjectURL(wb)
-          }, eb.src = wb, Mb.document.body.appendChild(eb)
+          dt.Download(tt, jt)
+        } else if (tt && "undefined" !== typeof URL) {
+          const jt = URL.createObjectURL(tt),
+            bt = window.open("");
+          if (!bt) return;
+          const dt = bt.document.createElement("img");
+          dt.onload = function() {
+            URL.revokeObjectURL(jt)
+          }, dt.src = jt, bt.document.body.appendChild(dt)
         }
       }
-      static EncodeScreenshotCanvasData(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
-          Hb = arguments.length > 3 ? arguments[3] : void 0,
-          pb = arguments.length > 4 ? arguments[4] : void 0;
-        if ("string" !== typeof Hb && wb) {
-          if (wb) {
-            if (eb._IsOffScreenCanvas(bb)) return void bb.convertToBlob({
-              type: Mb,
-              quality: pb
-            }).then((bb => {
-              const Mb = new FileReader;
-              Mb.readAsDataURL(bb), Mb.onloadend = () => {
-                const bb = Mb.result;
-                wb(bb)
+      static EncodeScreenshotCanvasData(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
+          qt = arguments.length > 3 ? arguments[3] : void 0,
+          Kt = arguments.length > 4 ? arguments[4] : void 0;
+        if ("string" !== typeof qt && jt) {
+          if (jt) {
+            if (dt._IsOffScreenCanvas(tt)) return void tt.convertToBlob({
+              type: bt,
+              quality: Kt
+            }).then((tt => {
+              const bt = new FileReader;
+              bt.readAsDataURL(tt), bt.onloadend = () => {
+                const tt = bt.result;
+                jt(tt)
               }
             }));
-            const Hb = bb.toDataURL(Mb, pb);
-            wb(Hb)
+            const qt = tt.toDataURL(bt, Kt);
+            jt(qt)
           }
-        } else this.ToBlob(bb, (function(bb) {
-          bb && eb.DownloadBlob(bb, Hb), wb && wb("")
-        }), Mb, pb)
+        } else this.ToBlob(tt, (function(tt) {
+          tt && dt.DownloadBlob(tt, qt), jt && jt("")
+        }), bt, Kt)
       }
-      static Download(bb, wb) {
+      static Download(tt, jt) {
         if ("undefined" === typeof URL) return;
-        const Mb = window.URL.createObjectURL(bb),
-          eb = document.createElement("a");
-        document.body.appendChild(eb), eb.style.display = "none", eb.href = Mb, eb.download = wb, eb.addEventListener("click", (() => {
-          eb.parentElement && eb.parentElement.removeChild(eb)
-        })), eb.click(), window.URL.revokeObjectURL(Mb)
+        const bt = window.URL.createObjectURL(tt),
+          dt = document.createElement("a");
+        document.body.appendChild(dt), dt.style.display = "none", dt.href = bt, dt.download = jt, dt.addEventListener("click", (() => {
+          dt.parentElement && dt.parentElement.removeChild(dt)
+        })), dt.click(), window.URL.revokeObjectURL(bt)
       }
-      static BackCompatCameraNoPreventDefault(bb) {
-        return "boolean" === typeof bb[0] ? bb[0] : "boolean" === typeof bb[1] && bb[1]
+      static BackCompatCameraNoPreventDefault(tt) {
+        return "boolean" === typeof tt[0] ? tt[0] : "boolean" === typeof tt[1] && tt[1]
       }
-      static CreateScreenshot(bb, wb, Mb, eb) {
-        throw (0, Lb.k)("ScreenshotTools")
+      static CreateScreenshot(tt, jt, bt, dt) {
+        throw (0, Ct.m)("ScreenshotTools")
       }
-      static async CreateScreenshotAsync(bb, wb, Mb) {
-        throw (0, Lb.k)("ScreenshotTools")
+      static async CreateScreenshotAsync(tt, jt, bt) {
+        throw (0, Ct.m)("ScreenshotTools")
       }
-      static CreateScreenshotUsingRenderTarget(bb, wb, Mb, eb) {
-        throw (0, Lb.k)("ScreenshotTools")
+      static CreateScreenshotUsingRenderTarget(tt, jt, bt, dt) {
+        throw (0, Ct.m)("ScreenshotTools")
       }
-      static async CreateScreenshotUsingRenderTargetAsync(bb, wb, Mb) {
-        throw (0, Lb.k)("ScreenshotTools")
+      static async CreateScreenshotUsingRenderTargetAsync(tt, jt, bt) {
+        throw (0, Ct.m)("ScreenshotTools")
       }
       static RandomId() {
-        return (0, Eb.c)()
+        return (0, nt.d)()
       }
-      static IsBase64(bb) {
-        return (0, Ub.g)(bb)
+      static IsBase64(tt) {
+        return (0, pt.l)(tt)
       }
-      static DecodeBase64(bb) {
-        return (0, Ub.b)(bb)
+      static DecodeBase64(tt) {
+        return (0, pt.e)(tt)
       }
       static get errorsCount() {
-        return Vb.b.errorsCount
+        return Wt.d.errorsCount
       }
-      static Log(bb) {
-        Vb.b.Log(bb)
+      static Log(tt) {
+        Wt.d.Log(tt)
       }
-      static Warn(bb) {
-        Vb.b.Warn(bb)
+      static Warn(tt) {
+        Wt.d.Warn(tt)
       }
-      static Error(bb) {
-        Vb.b.Error(bb)
+      static Error(tt) {
+        Wt.d.Error(tt)
       }
       static get LogCache() {
-        return Vb.b.LogCache
+        return Wt.d.LogCache
       }
       static ClearLogCache() {
-        Vb.b.ClearLogCache()
+        Wt.d.ClearLogCache()
       }
-      static set LogLevels(bb) {
-        Vb.b.LogLevels = bb
+      static set LogLevels(tt) {
+        Wt.d.LogLevels = tt
       }
-      static set PerformanceLogLevel(bb) {
-        (bb & eb.PerformanceUserMarkLogLevel) !== eb.PerformanceUserMarkLogLevel ? (bb & eb.PerformanceConsoleLogLevel) !== eb.PerformanceConsoleLogLevel ? (eb.StartPerformanceCounter = eb._StartPerformanceCounterDisabled, eb.EndPerformanceCounter = eb._EndPerformanceCounterDisabled, _native?.disablePerformanceLogging?.()) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(2), eb.StartPerformanceCounter = eb._StartMarkNative, eb.EndPerformanceCounter = eb._EndMarkNative) : (eb.StartPerformanceCounter = eb._StartPerformanceConsole, eb.EndPerformanceCounter = eb._EndPerformanceConsole) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(1), eb.StartPerformanceCounter = eb._StartMarkNative, eb.EndPerformanceCounter = eb._EndMarkNative) : (eb.StartPerformanceCounter = eb._StartUserMark, eb.EndPerformanceCounter = eb._EndUserMark)
+      static set PerformanceLogLevel(tt) {
+        (tt & dt.PerformanceUserMarkLogLevel) !== dt.PerformanceUserMarkLogLevel ? (tt & dt.PerformanceConsoleLogLevel) !== dt.PerformanceConsoleLogLevel ? (dt.StartPerformanceCounter = dt._StartPerformanceCounterDisabled, dt.EndPerformanceCounter = dt._EndPerformanceCounterDisabled, _native?.disablePerformanceLogging?.()) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(2), dt.StartPerformanceCounter = dt._StartMarkNative, dt.EndPerformanceCounter = dt._EndMarkNative) : (dt.StartPerformanceCounter = dt._StartPerformanceConsole, dt.EndPerformanceCounter = dt._EndPerformanceConsole) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(1), dt.StartPerformanceCounter = dt._StartMarkNative, dt.EndPerformanceCounter = dt._EndMarkNative) : (dt.StartPerformanceCounter = dt._StartUserMark, dt.EndPerformanceCounter = dt._EndUserMark)
       }
-      static _StartPerformanceCounterDisabled(bb, wb) {}
-      static _EndPerformanceCounterDisabled(bb, wb) {}
-      static _StartUserMark(bb) {
-        let wb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!eb._Performance) {
-          if (!(0, pb.j)()) return;
-          eb._Performance = window.performance
+      static _StartPerformanceCounterDisabled(tt, jt) {}
+      static _EndPerformanceCounterDisabled(tt, jt) {}
+      static _StartUserMark(tt) {
+        let jt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!dt._Performance) {
+          if (!(0, Kt.k)()) return;
+          dt._Performance = window.performance
         }
-        wb && eb._Performance.mark && eb._Performance.mark(bb + "-Begin")
+        jt && dt._Performance.mark && dt._Performance.mark(tt + "-Begin")
       }
-      static _EndUserMark(bb) {
-        (!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && eb._Performance.mark && (eb._Performance.mark(bb + "-End"), eb._Performance.measure(bb, bb + "-Begin", bb + "-End"))
+      static _EndUserMark(tt) {
+        (!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && dt._Performance.mark && (dt._Performance.mark(tt + "-End"), dt._Performance.measure(tt, tt + "-Begin", tt + "-End"))
       }
-      static _StartPerformanceConsole(bb) {
-        let wb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        wb && (eb._StartUserMark(bb, wb), console.time && console.time(bb))
+      static _StartPerformanceConsole(tt) {
+        let jt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        jt && (dt._StartUserMark(tt, jt), console.time && console.time(tt))
       }
-      static _EndPerformanceConsole(bb) {
-        let wb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        wb && (eb._EndUserMark(bb, wb), console.timeEnd(bb))
+      static _EndPerformanceConsole(tt) {
+        let jt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        jt && (dt._EndUserMark(tt, jt), console.timeEnd(tt))
       }
-      static _StartMarkNative(bb) {
+      static _StartMarkNative(tt) {
         if ((!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && _native?.startPerformanceCounter)
-          if (eb._NativePerformanceCounterHandles.has(bb)) eb.Warn(`Performance counter with name ${bb} is already started.`);
+          if (dt._NativePerformanceCounterHandles.has(tt)) dt.Warn(`Performance counter with name ${tt} is already started.`);
           else {
-            const wb = _native.startPerformanceCounter(bb);
-            eb._NativePerformanceCounterHandles.set(bb, wb)
+            const jt = _native.startPerformanceCounter(tt);
+            dt._NativePerformanceCounterHandles.set(tt, jt)
           }
       }
-      static _EndMarkNative(bb) {
+      static _EndMarkNative(tt) {
         if ((!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && _native?.endPerformanceCounter) {
-          const wb = eb._NativePerformanceCounterHandles.get(bb);
-          wb ? (_native.endPerformanceCounter(wb), eb._NativePerformanceCounterHandles.delete(bb)) : eb.Warn(`Performance counter with name ${bb} was not started.`)
+          const jt = dt._NativePerformanceCounterHandles.get(tt);
+          jt ? (_native.endPerformanceCounter(jt), dt._NativePerformanceCounterHandles.delete(tt)) : dt.Warn(`Performance counter with name ${tt} was not started.`)
         }
       }
       static get Now() {
-        return lb.e.Now
+        return Qt.d.Now
       }
-      static GetClassName(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Mb = null;
-        if (!wb && bb.getClassName) Mb = bb.getClassName();
+      static GetClassName(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bt = null;
+        if (!jt && tt.getClassName) bt = tt.getClassName();
         else {
-          if (bb instanceof Object) {
-            Mb = (wb ? bb : Object.getPrototypeOf(bb)).constructor.__bjsclassName__
+          if (tt instanceof Object) {
+            bt = (jt ? tt : Object.getPrototypeOf(tt)).constructor.__bjsclassName__
           }
-          Mb || (Mb = typeof bb)
+          bt || (bt = typeof tt)
         }
-        return Mb
+        return bt
       }
-      static First(bb, wb) {
-        for (const Mb of bb)
-          if (wb(Mb)) return Mb;
+      static First(tt, jt) {
+        for (const bt of tt)
+          if (jt(bt)) return bt;
         return null
       }
-      static getFullClassName(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Mb = null,
-          eb = null;
-        if (!wb && bb.getClassName) Mb = bb.getClassName();
+      static getFullClassName(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bt = null,
+          dt = null;
+        if (!jt && tt.getClassName) bt = tt.getClassName();
         else {
-          if (bb instanceof Object) {
-            const Hb = wb ? bb : Object.getPrototypeOf(bb);
-            Mb = Hb.constructor.__bjsclassName__, eb = Hb.constructor.__bjsmoduleName__
+          if (tt instanceof Object) {
+            const qt = jt ? tt : Object.getPrototypeOf(tt);
+            bt = qt.constructor.__bjsclassName__, dt = qt.constructor.__bjsmoduleName__
           }
-          Mb || (Mb = typeof bb)
+          bt || (bt = typeof tt)
         }
-        return Mb ? (null != eb ? eb + "." : "") + Mb : null
+        return bt ? (null != dt ? dt + "." : "") + bt : null
       }
-      static async DelayAsync(bb) {
-        await new Promise((wb => {
+      static async DelayAsync(tt) {
+        await new Promise((jt => {
           setTimeout((() => {
-            wb()
-          }), bb)
+            jt()
+          }), tt)
         }))
       }
       static IsSafari() {
-        return !!(0, pb.g)() && /^((?!chrome|android).)*safari/i.test(navigator.userAgent)
+        return !!(0, Kt.j)() && /^((?!chrome|android).)*safari/i.test(navigator.userAgent)
       }
     }
 
-    function sb(bb, wb) {
-      return Mb => {
-        Mb.__bjsclassName__ = bb, Mb.__bjsmoduleName__ = null != wb ? wb : null
+    function it(tt, jt) {
+      return bt => {
+        bt.__bjsclassName__ = tt, bt.__bjsmoduleName__ = null != jt ? jt : null
       }
     }
-    eb = Bb, Bb.AssetBaseUrl = "", Bb.UseCustomRequestHeaders = !1, Bb.CustomRequestHeaders = Ib.b.CustomRequestHeaders, Bb.GetDOMTextContent = pb.e, Bb._DefaultCdnUrl = "https://cdn.babylonjs.com", Bb._CdnVersion = "9.28.0", Bb._DefaultAssetsUrl = "https://assets.babylonjs.com/core", Bb.LoadScript = "undefined" === typeof _native ? eb._LoadScriptWeb : eb._LoadScriptNative, Bb.GetAbsoluteUrl = "object" === typeof document ? bb => {
-      const wb = document.createElement("a");
-      return wb.href = bb, wb.href
-    } : "function" === typeof URL && "object" === typeof location ? bb => new URL(bb, location.origin).href : () => {
+    dt = rt, rt.AssetBaseUrl = "", rt.UseCustomRequestHeaders = !1, rt.CustomRequestHeaders = Jt.b.CustomRequestHeaders, rt.GetDOMTextContent = Kt.e, rt._DefaultCdnUrl = "https://cdn.babylonjs.com", rt._CdnVersion = "9.28.0", rt._DefaultAssetsUrl = "https://assets.babylonjs.com/core", rt.LoadScript = "undefined" === typeof _native ? dt._LoadScriptWeb : dt._LoadScriptNative, rt.GetAbsoluteUrl = "object" === typeof document ? tt => {
+      const jt = document.createElement("a");
+      return jt.href = tt, jt.href
+    } : "function" === typeof URL && "object" === typeof location ? tt => new URL(tt, location.origin).href : () => {
       throw new Error("Unable to get absolute URL. Override BABYLON.Tools.GetAbsoluteUrl to a custom implementation for the current context.")
-    }, Bb.NoneLogLevel = Vb.b.NoneLogLevel, Bb.MessageLogLevel = Vb.b.MessageLogLevel, Bb.WarningLogLevel = Vb.b.WarningLogLevel, Bb.ErrorLogLevel = Vb.b.ErrorLogLevel, Bb.AllLogLevel = Vb.b.AllLogLevel, Bb.IsWindowObjectExist = pb.j, Bb.PerformanceNoneLogLevel = 0, Bb.PerformanceUserMarkLogLevel = 1, Bb.PerformanceConsoleLogLevel = 2, Bb._NativePerformanceCounterHandles = new Map, Bb.StartPerformanceCounter = eb._StartPerformanceCounterDisabled, Bb.EndPerformanceCounter = eb._EndPerformanceCounterDisabled;
-    class mb {
-      constructor(bb, wb, Mb) {
-        let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.iterations = bb, this.index = eb - 1, this._done = !1, this._fn = wb, this._successCallback = Mb
+    }, rt.NoneLogLevel = Wt.d.NoneLogLevel, rt.MessageLogLevel = Wt.d.MessageLogLevel, rt.WarningLogLevel = Wt.d.WarningLogLevel, rt.ErrorLogLevel = Wt.d.ErrorLogLevel, rt.AllLogLevel = Wt.d.AllLogLevel, rt.IsWindowObjectExist = Kt.k, rt.PerformanceNoneLogLevel = 0, rt.PerformanceUserMarkLogLevel = 1, rt.PerformanceConsoleLogLevel = 2, rt._NativePerformanceCounterHandles = new Map, rt.StartPerformanceCounter = dt._StartPerformanceCounterDisabled, rt.EndPerformanceCounter = dt._EndPerformanceCounterDisabled;
+    class Rt {
+      constructor(tt, jt, bt) {
+        let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.iterations = tt, this.index = dt - 1, this._done = !1, this._fn = jt, this._successCallback = bt
       }
       executeNext() {
         this._done || (this.index + 1 < this.iterations ? (++this.index, this._fn(this)) : this.breakLoop())
@@ -585,33 +585,33 @@ export const modules = {
       breakLoop() {
         this._done = !0, this._successCallback()
       }
-      static Run(bb, wb, Mb) {
-        const eb = new mb(bb, wb, Mb, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0);
-        return eb.executeNext(), eb
+      static Run(tt, jt, bt) {
+        const dt = new Rt(tt, jt, bt, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0);
+        return dt.executeNext(), dt
       }
-      static SyncAsyncForLoop(bb, wb, Mb, eb, Hb) {
-        let pb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        return mb.Run(Math.ceil(bb / wb), (eb => {
-          Hb && Hb() ? eb.breakLoop() : setTimeout((() => {
-            for (let pb = 0; pb < wb; ++pb) {
-              const Vb = eb.index * wb + pb;
-              if (Vb >= bb) break;
-              if (Mb(Vb), Hb && Hb()) {
-                eb.breakLoop();
+      static SyncAsyncForLoop(tt, jt, bt, dt, qt) {
+        let Kt = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        return Rt.Run(Math.ceil(tt / jt), (dt => {
+          qt && qt() ? dt.breakLoop() : setTimeout((() => {
+            for (let Kt = 0; Kt < jt; ++Kt) {
+              const Wt = dt.index * jt + Kt;
+              if (Wt >= tt) break;
+              if (bt(Wt), qt && qt()) {
+                dt.breakLoop();
                 break
               }
             }
-            eb.executeNext()
-          }), pb)
-        }), eb)
+            dt.executeNext()
+          }), Kt)
+        }), dt)
       }
     }
-    let hb = !1;
+    let zt = !1;
 
-    function zb() {
-      hb || (hb = !0, Bb.Mix = Fb.k, Bb.IsExponentOfTwo = Fb.i, Ob.e.FallbackTexture = "data:image/jpg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBmRXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAAExAAIAAAAQAAAATgAAAAAAAABgAAAAAQAAAGAAAAABcGFpbnQubmV0IDQuMC41AP/bAEMABAIDAwMCBAMDAwQEBAQFCQYFBQUFCwgIBgkNCw0NDQsMDA4QFBEODxMPDAwSGBITFRYXFxcOERkbGRYaFBYXFv/bAEMBBAQEBQUFCgYGChYPDA8WFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFv/AABEIAQABAAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APH6KKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76P//Z")
+    function lt() {
+      zt || (zt = !0, rt.Mix = ot.m, rt.IsExponentOfTwo = ot.i, Vt.d.FallbackTexture = "data:image/jpg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBmRXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAAExAAIAAAAQAAAATgAAAAAAAABgAAAAAQAAAGAAAAABcGFpbnQubmV0IDQuMC41AP/bAEMABAIDAwMCBAMDAwQEBAQFCQYFBQUFCwgIBgkNCw0NDQsMDA4QFBEODxMPDAwSGBITFRYXFxcOERkbGRYaFBYXFv/bAEMBBAQEBQUFCgYGChYPDA8WFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFv/AABEIAQABAAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APH6KKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76P//Z")
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

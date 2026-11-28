@@ -1,48 +1,48 @@
 export const id = 147;
 export const ids = [147];
 export const modules = {
-  7717: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      WorldCodeAiChatGptNotice: () => Ib,
-      WorldCodeAiDeepSeekNotice: () => Lb,
-      e: () => Vb,
-      h: () => lb,
-      j: () => gb
+  7479: (tt, jt, bt) => {
+    bt.d(jt, {
+      WorldCodeAiChatGptNotice: () => Jt,
+      WorldCodeAiDeepSeekNotice: () => Ct,
+      c: () => Wt,
+      d: () => Qt,
+      g: () => Dt
     });
-    var eb = Mb(1259),
-      Hb = Mb(7724),
-      pb = Mb(1364);
-    const Vb = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
-      gb = "https://openai.com/policies/terms-of-use/",
-      lb = "https://openai.com/policies/privacy-policy/";
+    var dt = bt(1204),
+      qt = bt(7488),
+      Kt = bt(1317);
+    const Wt = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+      Dt = "https://openai.com/policies/terms-of-use/",
+      Qt = "https://openai.com/policies/privacy-policy/";
 
-    function Lb() {
+    function Ct() {
       const {
-        t: bb
-      } = (0, eb.C)();
-      return (0, pb.jsxs)(pb.Fragment, {
-        children: [bb("superBotXd:deepSeekNotice"), " ", (0, pb.jsx)(Hb.c, {
-          href: Vb,
-          children: bb("superBotXd:deepSeekPrivacyPolicy")
+        t: tt
+      } = (0, dt.J)();
+      return (0, Kt.jsxs)(Kt.Fragment, {
+        children: [tt("superBotXd:deepSeekNotice"), " ", (0, Kt.jsx)(qt.e, {
+          href: Wt,
+          children: tt("superBotXd:deepSeekPrivacyPolicy")
         })]
       })
     }
 
-    function Ib() {
+    function Jt() {
       const {
-        t: bb
-      } = (0, eb.C)();
-      return (0, pb.jsxs)(pb.Fragment, {
-        children: [bb("aiHelperChatGpt:notice"), " ", (0, pb.jsx)(Hb.c, {
-          href: gb,
-          children: bb("aiHelperChatGpt:terms")
-        }), " ", (0, pb.jsx)(Hb.c, {
-          href: lb,
-          children: bb("aiHelperChatGpt:privacyPolicy")
+        t: tt
+      } = (0, dt.J)();
+      return (0, Kt.jsxs)(Kt.Fragment, {
+        children: [tt("aiHelperChatGpt:notice"), " ", (0, Kt.jsx)(qt.e, {
+          href: Dt,
+          children: tt("aiHelperChatGpt:terms")
+        }), " ", (0, Kt.jsx)(qt.e, {
+          href: Qt,
+          children: tt("aiHelperChatGpt:privacyPolicy")
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

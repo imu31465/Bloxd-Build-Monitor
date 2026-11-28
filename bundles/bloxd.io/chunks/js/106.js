@@ -1,60 +1,60 @@
 export const id = 106;
 export const ids = [106];
 export const modules = {
-  5685: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      $: () => Lb,
-      $b: () => Gb,
-      A: () => Vb,
-      Cb: () => Qb,
-      E: () => gb,
-      Eb: () => Wb,
-      Fb: () => Nb,
-      H: () => eb,
-      Jb: () => Jb,
-      L: () => pb,
-      Lb: () => Fb,
-      O: () => hb,
-      Ob: () => Db,
-      Q: () => Tb,
-      Rb: () => Rb,
-      Sb: () => Sb,
-      U: () => Ob,
-      W: () => Ub,
-      Wb: () => ib,
-      X: () => Ib,
-      Yb: () => vb,
-      b: () => sb,
-      cc: () => qb,
-      db: () => zb,
-      dc: () => Kb,
-      f: () => Bb,
-      fc: () => rb,
-      hb: () => lb,
-      i: () => yb,
-      jb: () => Eb,
-      jc: () => db,
-      m: () => mb,
-      mb: () => Cb,
-      mc: () => Hb,
-      nc: () => ob,
-      p: () => nb,
-      pb: () => cb,
-      q: () => tb,
-      qb: () => Zb,
-      t: () => jb,
-      tb: () => fb,
-      ub: () => Yb,
-      vb: () => Ab,
-      wb: () => ub,
-      x: () => Pb,
-      y: () => xb,
-      yb: () => ab,
-      z: () => Xb
+  5593: (tt, jt, bt) => {
+    bt.d(jt, {
+      Ab: () => Gt,
+      C: () => Wt,
+      Eb: () => ot,
+      G: () => Dt,
+      Gb: () => Mt,
+      H: () => dt,
+      I: () => Kt,
+      J: () => zt,
+      Kb: () => St,
+      M: () => At,
+      Nb: () => xt,
+      O: () => Vt,
+      Ob: () => Et,
+      Pb: () => Zt,
+      Q: () => pt,
+      S: () => Jt,
+      Tb: () => ut,
+      U: () => Ct,
+      V: () => lt,
+      W: () => Qt,
+      Wb: () => gt,
+      Zb: () => vt,
+      _: () => nt,
+      bc: () => Ot,
+      cb: () => Tt,
+      db: () => Ht,
+      e: () => it,
+      eb: () => st,
+      fc: () => yt,
+      gb: () => mt,
+      gc: () => qt,
+      hb: () => ct,
+      i: () => rt,
+      j: () => ft,
+      jb: () => et,
+      k: () => Rt,
+      kc: () => wt,
+      l: () => kt,
+      mb: () => Ft,
+      o: () => It,
+      qb: () => Xt,
+      r: () => Nt,
+      s: () => Lt,
+      tb: () => Pt,
+      vb: () => Ut,
+      w: () => Yt,
+      wb: () => ht,
+      z: () => Bt
     });
-    const eb = 32,
-      Hb = 33.333333333333336,
-      pb = {
+    const dt = 32,
+      qt = 33.333333333333336,
+      Kt = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -88,36 +88,36 @@ export const modules = {
         PacingLagUs: 30,
         LoadSteps: 31
       },
-      Vb = {
+      Wt = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      gb = {
+      Dt = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      lb = {
+      Qt = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      Lb = {
+      Ct = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
         MeshLanded: 8,
         PlayerChunk: 16
       },
-      Ib = {
+      Jt = {
         PlayerBound: 32,
         JoinPreload: 64
       },
-      Ob = 14,
-      Ub = {
+      Vt = 14,
+      pt = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -133,14 +133,14 @@ export const modules = {
         FirstViewGaps: 12,
         FirstViewGapMs: 13
       },
-      tb = {
+      It = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2
       },
-      Cb = 8,
-      Eb = 1,
-      Fb = {
+      Tt = 8,
+      nt = 1,
+      ot = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -149,16 +149,16 @@ export const modules = {
         Replaced: 5,
         Emptied: 6
       },
-      Bb = 6,
-      sb = 1,
-      mb = {
+      rt = 6,
+      it = 1,
+      Rt = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      hb = {
+      zt = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -186,12 +186,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      zb = {
+      lt = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      Xb = {
+      Bt = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -245,7 +245,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      xb = {
+      Yt = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -255,10 +255,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      jb = 4,
-      Kb = 4,
-      rb = 65535,
-      Rb = {
+      Nt = 4,
+      vt = 4,
+      Ot = 65535,
+      St = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -271,7 +271,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      Db = {
+      Mt = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -279,12 +279,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      cb = 88,
-      Yb = 0,
-      Zb = 24,
-      fb = 48,
-      Ab = 80,
-      Wb = {
+      Ht = 88,
+      ct = 0,
+      st = 24,
+      mt = 48,
+      et = 80,
+      Ut = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -295,18 +295,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      Jb = {
+      Gt = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      Sb = {
+      xt = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      Nb = {
+      ht = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -324,34 +324,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      vb = {
+      Zt = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      Qb = 65535,
-      Gb = {
+      Pt = 65535,
+      ut = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      qb = {
+      gt = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      ab = 2,
-      ib = {
+      Xt = 2,
+      Et = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      ub = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      db = {
+      Ft = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      yt = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -365,7 +365,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      Pb = {
+      Lt = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -392,7 +392,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      nb = {
+      kt = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -550,8 +550,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      yb = 8,
-      ob = {
+      ft = 8,
+      wt = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -577,8 +577,8 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      Tb = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      At = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

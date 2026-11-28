@@ -1,239 +1,239 @@
 export const id = 277;
 export const ids = [277];
 export const modules = {
-  41041: (bb, wb, Mb) => {
-    bb.exports = Hb;
-    var eb = Mb(398);
+  41149: (tt, jt, bt) => {
+    tt.exports = qt;
+    var dt = bt(365);
 
-    function Hb(bb, wb) {
-      if (!(this instanceof Hb)) return new Hb(bb, wb);
-      var Mb = eb.create();
-      eb.add(Mb, bb, wb), this.base = eb.min(eb.create(), bb, Mb), this.vec = eb.clone(wb), this.max = eb.max(eb.create(), bb, Mb), this.mag = eb.length(this.vec)
+    function qt(tt, jt) {
+      if (!(this instanceof qt)) return new qt(tt, jt);
+      var bt = dt.create();
+      dt.add(bt, tt, jt), this.base = dt.min(dt.create(), tt, bt), this.vec = dt.clone(jt), this.max = dt.max(dt.create(), tt, bt), this.mag = dt.length(this.vec)
     }
-    var pb = Hb.prototype;
-    pb.width = function() {
+    var Kt = qt.prototype;
+    Kt.width = function() {
       return this.vec[0]
-    }, pb.height = function() {
+    }, Kt.height = function() {
       return this.vec[1]
-    }, pb.depth = function() {
+    }, Kt.depth = function() {
       return this.vec[2]
-    }, pb.x0 = function() {
+    }, Kt.x0 = function() {
       return this.base[0]
-    }, pb.y0 = function() {
+    }, Kt.y0 = function() {
       return this.base[1]
-    }, pb.z0 = function() {
+    }, Kt.z0 = function() {
       return this.base[2]
-    }, pb.x1 = function() {
+    }, Kt.x1 = function() {
       return this.max[0]
-    }, pb.y1 = function() {
+    }, Kt.y1 = function() {
       return this.max[1]
-    }, pb.z1 = function() {
+    }, Kt.z1 = function() {
       return this.max[2]
-    }, pb.translate = function(bb) {
-      return eb.add(this.max, this.max, bb), eb.add(this.base, this.base, bb), this
-    }, pb.setPosition = function(bb) {
-      return eb.add(this.max, bb, this.vec), eb.copy(this.base, bb), this
-    }, pb.expand = function(bb) {
-      var wb = eb.create(),
-        Mb = eb.create();
-      return eb.max(wb, bb.max, this.max), eb.min(Mb, bb.base, this.base), eb.subtract(wb, wb, Mb), new Hb(Mb, wb)
-    }, pb.intersects = function(bb) {
-      return !(bb.base[0] > this.max[0]) && (!(bb.base[1] > this.max[1]) && (!(bb.base[2] > this.max[2]) && (!(bb.max[0] < this.base[0]) && (!(bb.max[1] < this.base[1]) && !(bb.max[2] < this.base[2])))))
-    }, pb.touches = function(bb) {
-      var wb = this.union(bb);
-      return null !== wb && (0 == wb.width() || 0 == wb.height() || 0 == wb.depth())
-    }, pb.union = function(bb) {
-      if (!this.intersects(bb)) return null;
-      var wb = Math.max(bb.base[0], this.base[0]),
-        Mb = Math.max(bb.base[1], this.base[1]),
-        eb = Math.max(bb.base[2], this.base[2]);
-      return new Hb([wb, Mb, eb], [Math.min(bb.max[0], this.max[0]) - wb, Math.min(bb.max[1], this.max[1]) - Mb, Math.min(bb.max[2], this.max[2]) - eb])
+    }, Kt.translate = function(tt) {
+      return dt.add(this.max, this.max, tt), dt.add(this.base, this.base, tt), this
+    }, Kt.setPosition = function(tt) {
+      return dt.add(this.max, tt, this.vec), dt.copy(this.base, tt), this
+    }, Kt.expand = function(tt) {
+      var jt = dt.create(),
+        bt = dt.create();
+      return dt.max(jt, tt.max, this.max), dt.min(bt, tt.base, this.base), dt.subtract(jt, jt, bt), new qt(bt, jt)
+    }, Kt.intersects = function(tt) {
+      return !(tt.base[0] > this.max[0]) && (!(tt.base[1] > this.max[1]) && (!(tt.base[2] > this.max[2]) && (!(tt.max[0] < this.base[0]) && (!(tt.max[1] < this.base[1]) && !(tt.max[2] < this.base[2])))))
+    }, Kt.touches = function(tt) {
+      var jt = this.union(tt);
+      return null !== jt && (0 == jt.width() || 0 == jt.height() || 0 == jt.depth())
+    }, Kt.union = function(tt) {
+      if (!this.intersects(tt)) return null;
+      var jt = Math.max(tt.base[0], this.base[0]),
+        bt = Math.max(tt.base[1], this.base[1]),
+        dt = Math.max(tt.base[2], this.base[2]);
+      return new qt([jt, bt, dt], [Math.min(tt.max[0], this.max[0]) - jt, Math.min(tt.max[1], this.max[1]) - bt, Math.min(tt.max[2], this.max[2]) - dt])
     }
   },
-  41033: bb => {
-    bb.exports = function(bb, wb, Mb, eb, Hb, pb) {
-      var Vb = +wb[0],
-        gb = +wb[1],
-        lb = +wb[2],
-        Lb = +Mb[0],
-        Ib = +Mb[1],
-        Ob = +Mb[2],
-        Ub = Math.sqrt(Lb * Lb + Ib * Ib + Ob * Ob);
-      if (0 === Ub) throw new Error("Can't raycast along a zero vector");
-      return function(bb, wb, Mb, eb, Hb, pb, Vb, gb, lb, Lb) {
-        for (var Ib = 0, Ob = Math.floor, Ub = 0 | Ob(wb), tb = 0 | Ob(Mb), Cb = 0 | Ob(eb), Eb = Hb > 0 ? 1 : -1, Fb = pb > 0 ? 1 : -1, Bb = Vb > 0 ? 1 : -1, sb = Math.abs(1 / Hb), mb = Math.abs(1 / pb), hb = Math.abs(1 / Vb), zb = sb < 1 / 0 ? sb * (Eb > 0 ? Ub + 1 - wb : wb - Ub) : 1 / 0, Xb = mb < 1 / 0 ? mb * (Fb > 0 ? tb + 1 - Mb : Mb - tb) : 1 / 0, xb = hb < 1 / 0 ? hb * (Bb > 0 ? Cb + 1 - eb : eb - Cb) : 1 / 0, jb = -1; Ib <= gb;) {
-          var Kb = bb(Ub, tb, Cb);
-          if (Kb) return lb && (lb[0] = wb + Ib * Hb, lb[1] = Mb + Ib * pb, lb[2] = eb + Ib * Vb), Lb && (Lb[0] = Lb[1] = Lb[2] = 0, 0 === jb && (Lb[0] = -Eb), 1 === jb && (Lb[1] = -Fb), 2 === jb && (Lb[2] = -Bb)), Kb;
-          zb < Xb ? zb < xb ? (Ub += Eb, Ib = zb, zb += sb, jb = 0) : (Cb += Bb, Ib = xb, xb += hb, jb = 2) : Xb < xb ? (tb += Fb, Ib = Xb, Xb += mb, jb = 1) : (Cb += Bb, Ib = xb, xb += hb, jb = 2)
+  41147: tt => {
+    tt.exports = function(tt, jt, bt, dt, qt, Kt) {
+      var Wt = +jt[0],
+        Dt = +jt[1],
+        Qt = +jt[2],
+        Ct = +bt[0],
+        Jt = +bt[1],
+        Vt = +bt[2],
+        pt = Math.sqrt(Ct * Ct + Jt * Jt + Vt * Vt);
+      if (0 === pt) throw new Error("Can't raycast along a zero vector");
+      return function(tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt, Ct) {
+        for (var Jt = 0, Vt = Math.floor, pt = 0 | Vt(jt), It = 0 | Vt(bt), Tt = 0 | Vt(dt), nt = qt > 0 ? 1 : -1, ot = Kt > 0 ? 1 : -1, rt = Wt > 0 ? 1 : -1, it = Math.abs(1 / qt), Rt = Math.abs(1 / Kt), zt = Math.abs(1 / Wt), lt = it < 1 / 0 ? it * (nt > 0 ? pt + 1 - jt : jt - pt) : 1 / 0, Bt = Rt < 1 / 0 ? Rt * (ot > 0 ? It + 1 - bt : bt - It) : 1 / 0, Yt = zt < 1 / 0 ? zt * (rt > 0 ? Tt + 1 - dt : dt - Tt) : 1 / 0, Nt = -1; Jt <= Dt;) {
+          var vt = tt(pt, It, Tt);
+          if (vt) return Qt && (Qt[0] = jt + Jt * qt, Qt[1] = bt + Jt * Kt, Qt[2] = dt + Jt * Wt), Ct && (Ct[0] = Ct[1] = Ct[2] = 0, 0 === Nt && (Ct[0] = -nt), 1 === Nt && (Ct[1] = -ot), 2 === Nt && (Ct[2] = -rt)), vt;
+          lt < Bt ? lt < Yt ? (pt += nt, Jt = lt, lt += it, Nt = 0) : (Tt += rt, Jt = Yt, Yt += zt, Nt = 2) : Bt < Yt ? (It += ot, Jt = Bt, Bt += Rt, Nt = 1) : (Tt += rt, Jt = Yt, Yt += zt, Nt = 2)
         }
-        return lb && (lb[0] = wb + Ib * Hb, lb[1] = Mb + Ib * pb, lb[2] = eb + Ib * Vb), Lb && (Lb[0] = Lb[1] = Lb[2] = 0), 0
-      }(bb, Vb, gb, lb, Lb /= Ub, Ib /= Ub, Ob /= Ub, eb = "undefined" === typeof eb ? 64 : +eb, Hb, pb)
+        return Qt && (Qt[0] = jt + Jt * qt, Qt[1] = bt + Jt * Kt, Qt[2] = dt + Jt * Wt), Ct && (Ct[0] = Ct[1] = Ct[2] = 0), 0
+      }(tt, Wt, Dt, Qt, Ct /= pt, Jt /= pt, Vt /= pt, dt = "undefined" === typeof dt ? 64 : +dt, qt, Kt)
     }
   },
-  40433: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => gb,
-      f: () => pb
+  40585: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Dt,
+      g: () => Kt
     });
-    var eb = Mb(2919);
-    let Hb = null;
+    var dt = bt(2807);
+    let qt = null;
 
-    function pb(bb) {
-      return null !== Hb && bb === Hb
+    function Kt(tt) {
+      return null !== qt && tt === qt
     }
 
-    function Vb() {
-      this.qT = !1, this.stopPropagation = !1, this.aT = !1, this.disabled = !1
+    function Wt() {
+      this.JA = !1, this.stopPropagation = !1, this.HA = !1, this.disabled = !1
     }
-    class gb {
-      constructor(bb, wb) {
+    class Dt {
+      constructor(tt, jt) {
         this.version = "0.7.0";
-        var Mb = Object.assign({}, new Vb, wb || {});
-        this.element = bb || document, this.qT = !!Mb.qT, this.stopPropagation = !!Mb.stopPropagation, this.aT = !!Mb.aT, this.disabled = !!Mb.disabled, this.filterEvents = (bb, wb) => !0, this.ignoreEvent = bb => !1, this.down = new eb.EventEmitter, this.up = new eb.EventEmitter, this.state = {}, this.Hk = {
+        var bt = Object.assign({}, new Wt, jt || {});
+        this.element = tt || document, this.JA = !!bt.JA, this.stopPropagation = !!bt.stopPropagation, this.HA = !!bt.HA, this.disabled = !!bt.disabled, this.filterEvents = (tt, jt) => !0, this.ignoreEvent = tt => !1, this.down = new dt.EventEmitter, this.up = new dt.EventEmitter, this.state = {}, this.sA = {
           dx: 0,
           dy: 0,
-          XMb: 0,
-          xMb: 0,
-          jMb: 0
+          xbt: 0,
+          hbt: 0,
+          Zbt: 0
         }, this.pressCount = {}, this.releaseCount = {}, this._keyBindmap = {}, this._keyStates = {}, this._bindPressCount = {}, this._touches = {
           lastX: 0,
           lastY: 0,
           currID: null
-        }, "loading" !== document.readyState ? Lb(this) : document.addEventListener("DOMContentLoaded", (bb => {
-          Lb(this)
+        }, "loading" !== document.readyState ? Ct(this) : document.addEventListener("DOMContentLoaded", (tt => {
+          Ct(this)
         }), {
           once: !0
         })
       }
-      bind(bb) {
-        for (var wb = arguments.length, Mb = new Array(wb > 1 ? wb - 1 : 0), eb = 1; eb < wb; eb++) Mb[eb - 1] = arguments[eb];
-        Mb.forEach((wb => {
-          var Mb = this._keyBindmap[wb] || [];
-          Mb.includes(bb) || (Mb.push(bb), this._keyBindmap[wb] = Mb)
-        })), this.state[bb] = !!this.state[bb], this.pressCount[bb] = this.pressCount[bb] || 0, this.releaseCount[bb] = this.releaseCount[bb] || 0
+      bind(tt) {
+        for (var jt = arguments.length, bt = new Array(jt > 1 ? jt - 1 : 0), dt = 1; dt < jt; dt++) bt[dt - 1] = arguments[dt];
+        bt.forEach((jt => {
+          var bt = this._keyBindmap[jt] || [];
+          bt.includes(tt) || (bt.push(tt), this._keyBindmap[jt] = bt)
+        })), this.state[tt] = !!this.state[tt], this.pressCount[tt] = this.pressCount[tt] || 0, this.releaseCount[tt] = this.releaseCount[tt] || 0
       }
-      unbind(bb) {
-        for (var wb in this._keyBindmap) {
-          var Mb = this._keyBindmap[wb],
-            eb = Mb.indexOf(bb);
-          eb > -1 && Mb.splice(eb, 1)
+      unbind(tt) {
+        for (var jt in this._keyBindmap) {
+          var bt = this._keyBindmap[jt],
+            dt = bt.indexOf(tt);
+          dt > -1 && bt.splice(dt, 1)
         }
       }
       getBindings() {
-        var bb = {};
-        for (var wb in this._keyBindmap) {
-          this._keyBindmap[wb].forEach((Mb => {
-            bb[Mb] = bb[Mb] || [], bb[Mb].push(wb)
+        var tt = {};
+        for (var jt in this._keyBindmap) {
+          this._keyBindmap[jt].forEach((bt => {
+            tt[bt] = tt[bt] || [], tt[bt].push(jt)
           }))
         }
-        return bb
+        return tt
       }
-      sO() {
-        lb(this.Hk), lb(this.pressCount), lb(this.releaseCount)
+      BJ() {
+        Qt(this.sA), Qt(this.pressCount), Qt(this.releaseCount)
       }
     }
 
-    function lb(bb) {
-      for (var wb in bb) bb[wb] = 0
+    function Qt(tt) {
+      for (var jt in tt) tt[jt] = 0
     }
 
-    function Lb(bb) {
-      window.addEventListener("keydown", Fb.bind(null, bb, !0), !1), window.addEventListener("keyup", Fb.bind(null, bb, !1), !1);
-      var wb = {
+    function Ct(tt) {
+      window.addEventListener("keydown", ot.bind(null, tt, !0), !1), window.addEventListener("keyup", ot.bind(null, tt, !1), !1);
+      var jt = {
         passive: !0
       };
-      bb.element.addEventListener("touchstart", tb.bind(void 0, bb), {
+      tt.element.addEventListener("touchstart", It.bind(void 0, tt), {
         passive: !1
-      }), bb.element.addEventListener("touchend", Eb.bind(void 0, bb), wb), bb.element.addEventListener("mousedown", Bb.bind(null, bb, !0), wb), window.document.addEventListener("mouseup", Bb.bind(null, bb, !1), wb), bb.element.addEventListener("touchmove", sb.bind(null, bb), wb), bb.element.addEventListener("mousemove", sb.bind(null, bb), wb), window.PointerEvent, bb.element.addEventListener("wheel", mb.bind(null, bb), wb), bb.element.addEventListener("contextmenu", hb.bind(null, bb), !1), window.addEventListener("blur", xb.bind(null, bb), !1)
+      }), tt.element.addEventListener("touchend", nt.bind(void 0, tt), jt), tt.element.addEventListener("mousedown", rt.bind(null, tt, !0), jt), window.document.addEventListener("mouseup", rt.bind(null, tt, !1), jt), tt.element.addEventListener("touchmove", it.bind(null, tt), jt), tt.element.addEventListener("mousemove", it.bind(null, tt), jt), window.PointerEvent, tt.element.addEventListener("wheel", Rt.bind(null, tt), jt), tt.element.addEventListener("contextmenu", zt.bind(null, tt), !1), window.addEventListener("blur", Yt.bind(null, tt), !1)
     }
-    var Ib = 0,
-      Ob = 0,
-      Ub = null;
+    var Jt = 0,
+      Vt = 0,
+      pt = null;
 
-    function tb(bb, wb) {
-      wb.preventDefault(), Cb(wb)
+    function It(tt, jt) {
+      jt.preventDefault(), Tt(jt)
     }
 
-    function Cb(bb) {
-      let wb = !1;
-      for (let Mb = 0; Mb < bb.touches.length; ++Mb)
-        if (bb.touches[Mb].identifier === Ub) {
-          wb = !0;
+    function Tt(tt) {
+      let jt = !1;
+      for (let bt = 0; bt < tt.touches.length; ++bt)
+        if (tt.touches[bt].identifier === pt) {
+          jt = !0;
           break
-        } if (!wb) {
-        const wb = bb.changedTouches[0];
-        Ib = wb.clientX, Ob = wb.clientY, Ub = wb.identifier
+        } if (!jt) {
+        const jt = tt.changedTouches[0];
+        Jt = jt.clientX, Vt = jt.clientY, pt = jt.identifier
       }
     }
 
-    function Eb(bb, wb) {
-      for (var Mb = wb.changedTouches, eb = 0; eb < Mb.length; ++eb) Mb[eb].identifier === Ub && (Ub = null)
+    function nt(tt, jt) {
+      for (var bt = jt.changedTouches, dt = 0; dt < bt.length; ++dt) bt[dt].identifier === pt && (pt = null)
     }
 
-    function Fb(bb, wb, Mb) {
-      if (!bb.ignoreEvent(Mb)) try {
-        jb(bb, Mb), wb && Mb.isTrusted && !Mb.repeat && bb._keyStates[Mb.code] && Kb(bb, Mb.code)
+    function ot(tt, jt, bt) {
+      if (!tt.ignoreEvent(bt)) try {
+        Nt(tt, bt), jt && bt.isTrusted && !bt.repeat && tt._keyStates[bt.code] && vt(tt, bt.code)
       } finally {
-        rb(Mb.code, wb, bb, Mb)
+        Ot(bt.code, jt, tt, bt)
       }
     }
 
-    function Bb(bb, wb, Mb) {
-      if (!bb.ignoreEvent(Mb)) try {
-        jb(bb, Mb)
+    function rt(tt, jt, bt) {
+      if (!tt.ignoreEvent(bt)) try {
+        Nt(tt, bt)
       } finally {
-        ! function(bb, wb, Mb) {
-          if ("pointerId" in Mb)
-            if (wb) {
-              if (null !== bb._touches.currID) return;
-              bb._touches.currID = Mb.pointerId
+        ! function(tt, jt, bt) {
+          if ("pointerId" in bt)
+            if (jt) {
+              if (null !== tt._touches.currID) return;
+              tt._touches.currID = bt.pointerId
             } else {
-              if (bb._touches.currID !== Mb.pointerId) return;
-              bb._touches.currID = null
-            } var eb = "button" in Mb ? Mb.button + 1 : 1;
-          rb("Mouse" + eb, wb, bb, Mb)
-        }(bb, wb, Mb)
+              if (tt._touches.currID !== bt.pointerId) return;
+              tt._touches.currID = null
+            } var dt = "button" in bt ? bt.button + 1 : 1;
+          Ot("Mouse" + dt, jt, tt, bt)
+        }(tt, jt, bt)
       }
     }
 
-    function sb(bb, wb) {
-      var Mb = wb.movementX || wb.mozMovementX || 0,
-        eb = wb.movementY || wb.mozMovementY || 0;
-      if (wb.touches && 0 === (Mb | eb)) {
-        var Hb = function(bb) {
-          Cb(bb);
-          for (let wb = 0; wb < bb.changedTouches.length; ++wb)
-            if (bb.changedTouches[wb].identifier == Ub) {
-              const Mb = bb.changedTouches[wb],
-                eb = [Mb.clientX - Ib, Mb.clientY - Ob];
-              return Ib = Mb.clientX, Ob = Mb.clientY, eb
-            } return console.error(`Did not find touch id ${Ub}`), [0, 0]
-        }(wb);
-        Mb = Hb[0], eb = Hb[1]
+    function it(tt, jt) {
+      var bt = jt.movementX || jt.mozMovementX || 0,
+        dt = jt.movementY || jt.mozMovementY || 0;
+      if (jt.touches && 0 === (bt | dt)) {
+        var qt = function(tt) {
+          Tt(tt);
+          for (let jt = 0; jt < tt.changedTouches.length; ++jt)
+            if (tt.changedTouches[jt].identifier == pt) {
+              const bt = tt.changedTouches[jt],
+                dt = [bt.clientX - Jt, bt.clientY - Vt];
+              return Jt = bt.clientX, Vt = bt.clientY, dt
+            } return console.error(`Did not find touch id ${pt}`), [0, 0]
+        }(jt);
+        bt = qt[0], dt = qt[1]
       }
-      bb.Hk.dx += Mb, bb.Hk.dy += eb
+      tt.sA.dx += bt, tt.sA.dy += dt
     }
 
-    function mb(bb, wb) {
-      jb(bb, wb);
-      var Mb = 1;
-      switch (wb.deltaMode) {
+    function Rt(tt, jt) {
+      Nt(tt, jt);
+      var bt = 1;
+      switch (jt.deltaMode) {
         case 0:
-          Mb = 1;
+          bt = 1;
           break;
         case 1:
-          Mb = 12;
+          bt = 12;
           break;
         case 2:
-          Mb = bb.element.clientHeight || window.innerHeight
+          bt = tt.element.clientHeight || window.innerHeight
       }
-      bb.Hk.XMb += (wb.deltaX || 0) * Mb, bb.Hk.xMb += (wb.deltaY || 0) * Mb, bb.Hk.jMb += (wb.deltaZ || 0) * Mb
+      tt.sA.xbt += (jt.deltaX || 0) * bt, tt.sA.hbt += (jt.deltaY || 0) * bt, tt.sA.Zbt += (jt.deltaZ || 0) * bt
     }
 
-    function hb(bb, wb) {
-      if (!bb.aT) return wb.preventDefault(), !1
+    function zt(tt, jt) {
+      if (!tt.HA) return jt.preventDefault(), !1
     }
-    var zb = {
+    var lt = {
       AltLeft: "altKey",
       AltRight: "altKey",
       ControlLeft: "ctrlKey",
@@ -244,331 +244,331 @@ export const modules = {
       MetaRight: "metaKey"
     };
 
-    function Xb(bb, wb) {
-      return !!bb[zb[wb]] || ("AltRight" === wb || "ControlLeft" === wb) && "function" === typeof bb.getModifierState && !0 === bb.getModifierState("AltGraph")
+    function Bt(tt, jt) {
+      return !!tt[lt[jt]] || ("AltRight" === jt || "ControlLeft" === jt) && "function" === typeof tt.getModifierState && !0 === tt.getModifierState("AltGraph")
     }
 
-    function xb(bb, wb) {
-      for (var Mb in bb._modifiersHeldThroughBlur = {}, zb) bb._keyStates[Mb] && (bb._modifiersHeldThroughBlur[Mb] = !0);
-      wb && wb.isTrusted && function() {
+    function Yt(tt, jt) {
+      for (var bt in tt._modifiersHeldThroughBlur = {}, lt) tt._keyStates[bt] && (tt._modifiersHeldThroughBlur[bt] = !0);
+      jt && jt.isTrusted && function() {
         try {
           return window.self !== window.top
-        } catch (bb) {
+        } catch (tt) {
           return !0
         }
-      }() && (clearTimeout(bb._blurRelease), bb._blurRelease = setTimeout((function() {
+      }() && (clearTimeout(tt._blurRelease), tt._blurRelease = setTimeout((function() {
         if (!document.hasFocus())
-          for (var wb in bb._modifiersHeldThroughBlur = {}, bb._keyStates) bb._keyStates[wb] && !/^Mouse\d/.test(wb) && Kb(bb, wb)
+          for (var jt in tt._modifiersHeldThroughBlur = {}, tt._keyStates) tt._keyStates[jt] && !/^Mouse\d/.test(jt) && vt(tt, jt)
       }), 0))
     }
 
-    function jb(bb, wb) {
-      var Mb = bb._modifiersHeldThroughBlur;
-      if (Mb && wb.isTrusted && document.hasFocus())
-        for (var eb in Mb) delete Mb[eb], bb._keyStates[eb] && eb !== wb.code && (Xb(wb, eb) || Kb(bb, eb))
+    function Nt(tt, jt) {
+      var bt = tt._modifiersHeldThroughBlur;
+      if (bt && jt.isTrusted && document.hasFocus())
+        for (var dt in bt) delete bt[dt], tt._keyStates[dt] && dt !== jt.code && (Bt(jt, dt) || vt(tt, dt))
     }
 
-    function Kb(bb, wb) {
-      const Mb = {
-          code: wb,
+    function vt(tt, jt) {
+      const bt = {
+          code: jt,
           preventDefault: () => {},
           stopPropagation: () => {}
         },
-        eb = Hb;
-      Hb = Mb;
+        dt = qt;
+      qt = bt;
       try {
-        rb(wb, !1, bb, Mb)
+        Ot(jt, !1, tt, bt)
       } finally {
-        Hb = eb
+        qt = dt
       }
     }
 
-    function rb(bb, wb, Mb, eb) {
-      var Hb = Mb._keyBindmap[bb];
-      Hb && (Rb(Mb._keyStates[bb], wb) && (Mb._keyStates[bb] = wb, Hb.forEach((bb => {
-        (!Mb.filterEvents || Mb.filterEvents(eb, bb)) && function(bb, wb, Mb, eb) {
-          var Hb = wb ? Mb.pressCount : Mb.releaseCount;
-          Hb[bb] = (Hb[bb] || 0) + 1;
-          var pb = Mb._bindPressCount[bb] || 0;
-          (pb += wb ? 1 : -1) < 0 && (pb = 0);
-          Mb._bindPressCount[bb] = pb;
-          var Vb = Mb.state[bb];
-          if (Rb(Vb, pb)) {
-            Mb.state[bb] = pb > 0;
-            var gb = wb ? Mb.down : Mb.up;
-            Mb.disabled || gb.emit(bb, eb)
+    function Ot(tt, jt, bt, dt) {
+      var qt = bt._keyBindmap[tt];
+      qt && (St(bt._keyStates[tt], jt) && (bt._keyStates[tt] = jt, qt.forEach((tt => {
+        (!bt.filterEvents || bt.filterEvents(dt, tt)) && function(tt, jt, bt, dt) {
+          var qt = jt ? bt.pressCount : bt.releaseCount;
+          qt[tt] = (qt[tt] || 0) + 1;
+          var Kt = bt._bindPressCount[tt] || 0;
+          (Kt += jt ? 1 : -1) < 0 && (Kt = 0);
+          bt._bindPressCount[tt] = Kt;
+          var Wt = bt.state[tt];
+          if (St(Wt, Kt)) {
+            bt.state[tt] = Kt > 0;
+            var Dt = jt ? bt.down : bt.up;
+            bt.disabled || Dt.emit(tt, dt)
           }
-        }(bb, wb, Mb, eb)
-      }))), "button" in eb || (Mb.qT && !eb.defaultPrevented && eb.preventDefault(), Mb.stopPropagation && eb.stopPropagation()))
+        }(tt, jt, bt, dt)
+      }))), "button" in dt || (bt.JA && !dt.defaultPrevented && dt.preventDefault(), bt.stopPropagation && dt.stopPropagation()))
     }
 
-    function Rb(bb, wb) {
-      return bb ? !wb : wb
+    function St(tt, jt) {
+      return tt ? !jt : jt
     }
   },
-  41021: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => eb
+  41141: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => dt
     });
-    class eb {
+    class dt {
       constructor() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10;
-        this.FQ = !1, this.wG = !1, this.gJ = 30, this.Fv = 0, this.pG = 100, this.uF = !1, this.fullscreen = !1, this.Wm = function(bb) {}, this.lG = function(bb, wb, Mb) {}, this.zO = function() {}, this.Rm = function() {}, this.sG = function() {}, this.onFullscreenChanged = function() {}, this.onPointerLockError = function(bb) {}, this._data = new Hb(wb),
-          function(bb) {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10;
+        this.jF = !1, this.JF = !1, this.hG = 30, this.uE = 0, this.lF = 100, this.bo = !1, this.fullscreen = !1, this.nB = function(tt) {}, this.YF = function(tt, jt, bt) {}, this.vJ = function() {}, this.jB = function() {}, this.SF = function() {}, this.onFullscreenChanged = function() {}, this.onPointerLockError = function(tt) {}, this._data = new qt(jt),
+          function(tt) {
             if ("loading" === document.readyState) {
-              var wb = () => {
-                document.removeEventListener("readystatechange", wb), bb()
+              var jt = () => {
+                document.removeEventListener("readystatechange", jt), tt()
               };
-              document.addEventListener("readystatechange", wb)
-            } else setTimeout(bb, 0)
+              document.addEventListener("readystatechange", jt)
+            } else setTimeout(tt, 0)
           }((() => {
-            ! function(bb) {
-              var wb = bb._data,
-                Mb = wb.nowObject.now();
-              wb.lastTickStarted = Mb, wb.lastFrameStarted = Mb, wb.lastRenderStarted = Mb, wb.frameCB = () => function(bb) {
-                var wb = bb._data;
-                requestAnimationFrame(wb.frameCB), gb(bb);
-                var Mb = wb.nowObject.now(),
-                  eb = Mb - wb.lastFrameStarted;
-                if (wb.lastFrameStarted = Mb, bb.Fv > 0) {
-                  wb.renderAccum += eb;
-                  var Hb = 1e3 / bb.Fv;
-                  if (wb.renderAccum < Hb) return;
-                  wb.renderAccum -= Hb, wb.renderAccum > Hb && (wb.renderAccum = Hb)
+            ! function(tt) {
+              var jt = tt._data,
+                bt = jt.nowObject.now();
+              jt.lastTickStarted = bt, jt.lastFrameStarted = bt, jt.lastRenderStarted = bt, jt.frameCB = () => function(tt) {
+                var jt = tt._data;
+                requestAnimationFrame(jt.frameCB), Dt(tt);
+                var bt = jt.nowObject.now(),
+                  dt = bt - jt.lastFrameStarted;
+                if (jt.lastFrameStarted = bt, tt.uE > 0) {
+                  jt.renderAccum += dt;
+                  var qt = 1e3 / tt.uE;
+                  if (jt.renderAccum < qt) return;
+                  jt.renderAccum -= qt, jt.renderAccum > qt && (jt.renderAccum = qt)
                 }
-                var pb = Mb - wb.lastRenderStarted;
-                wb.lastRenderStarted = Mb;
-                var Vb = 1e3 / bb.gJ,
-                  lb = (Mb - wb.lastTickStarted) / Vb;
-                lb < 0 && (lb = 0);
-                bb.lG(pb, lb, Vb), setTimeout(gb, 0, bb, !0)
-              }(bb), wb.intervalCB = () => gb(bb), requestAnimationFrame(wb.frameCB), wb.pollTime > 0 && (wb.intervalID = setInterval(wb.intervalCB, Math.max(wb.pollTime, 1e3 / bb.gJ / 2)))
+                var Kt = bt - jt.lastRenderStarted;
+                jt.lastRenderStarted = bt;
+                var Wt = 1e3 / tt.hG,
+                  Qt = (bt - jt.lastTickStarted) / Wt;
+                Qt < 0 && (Qt = 0);
+                tt.YF(Kt, Qt, Wt), setTimeout(Dt, 0, tt, !0)
+              }(tt), jt.intervalCB = () => Dt(tt), requestAnimationFrame(jt.frameCB), jt.pollTime > 0 && (jt.intervalID = setInterval(jt.intervalCB, Math.max(jt.pollTime, 1e3 / tt.hG / 2)))
             }(this),
-            function(bb, wb) {
-              if (!wb) return;
-              var Mb = !1,
-                eb = !1,
-                Hb = bb => {
-                  if (!!bb !== (Mb = wb === document.pointerLockElement))
-                    if (bb) {
-                      var eb = wb.requestPointerLock();
-                      eb && eb.catch && eb.catch((bb => {}))
+            function(tt, jt) {
+              if (!jt) return;
+              var bt = !1,
+                dt = !1,
+                qt = tt => {
+                  if (!!tt !== (bt = jt === document.pointerLockElement))
+                    if (tt) {
+                      var dt = jt.requestPointerLock();
+                      dt && dt.catch && dt.catch((tt => {}))
                     } else document.exitPointerLock()
                 },
-                pb = bb => {
-                  !!bb !== (eb = wb === document.fullscreenElement) && (bb ? wb.requestFullscreen ? wb.requestFullscreen() : wb.webkitRequestFullscreen && wb.webkitRequestFullscreen() : document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen && document.webkitExitFullscreen())
+                Kt = tt => {
+                  !!tt !== (dt = jt === document.fullscreenElement) && (tt ? jt.requestFullscreen ? jt.requestFullscreen() : jt.webkitRequestFullscreen && jt.webkitRequestFullscreen() : document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen && document.webkitExitFullscreen())
                 };
-              document.addEventListener("pointerlockchange", (eb => {
-                Mb = wb === document.pointerLockElement, bb.sG(Mb)
-              })), document.addEventListener("fullscreenchange", (Mb => {
-                eb = wb === document.fullscreenElement, bb.onFullscreenChanged(eb)
-              })), document.addEventListener("pointerlockerror", (eb => {
-                Mb = wb === document.pointerLockElement, bb.onPointerLockError(eb)
-              })), Object.defineProperty(bb, "uF", {
-                get: () => Mb,
-                set: Hb
-              }), Object.defineProperty(bb, "fullscreen", {
-                get: () => eb,
-                set: pb
-              }), wb.addEventListener("click", (wb => {
-                bb.FQ && Hb(!0), bb.wG && pb(!0)
+              document.addEventListener("pointerlockchange", (dt => {
+                bt = jt === document.pointerLockElement, tt.SF(bt)
+              })), document.addEventListener("fullscreenchange", (bt => {
+                dt = jt === document.fullscreenElement, tt.onFullscreenChanged(dt)
+              })), document.addEventListener("pointerlockerror", (dt => {
+                bt = jt === document.pointerLockElement, tt.onPointerLockError(dt)
+              })), Object.defineProperty(tt, "bo", {
+                get: () => bt,
+                set: qt
+              }), Object.defineProperty(tt, "fullscreen", {
+                get: () => dt,
+                set: Kt
+              }), jt.addEventListener("click", (jt => {
+                tt.jF && qt(!0), tt.JF && Kt(!0)
               }));
-              var Vb = () => bb.Rm();
+              var Wt = () => tt.jB();
               if (window.ResizeObserver) {
-                new ResizeObserver(Vb).observe(wb)
-              } else window.addEventListener("resize", Vb)
-            }(this, bb), this.zO()
+                new ResizeObserver(Wt).observe(jt)
+              } else window.addEventListener("resize", Wt)
+            }(this, tt), this.vJ()
           }))
       }
     }
 
-    function Hb() {
-      let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
-      this.nowObject = performance || Date, this.pollTime = bb, this.renderAccum = 0, this.lastTickStarted = 0, this.lastFrameStarted = 0, this.lastRenderStarted = 0, this.avgTickTime = 2, this.frameCB = null, this.intervalCB = null, this.intervalID = -1
+    function qt() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
+      this.nowObject = performance || Date, this.pollTime = tt, this.renderAccum = 0, this.lastTickStarted = 0, this.lastFrameStarted = 0, this.lastRenderStarted = 0, this.avgTickTime = 2, this.frameCB = null, this.intervalCB = null, this.intervalID = -1
     }
-    var pb = 3,
-      Vb = 20;
+    var Kt = 3,
+      Wt = 20;
 
-    function gb(bb) {
-      for (var wb = bb._data, Mb = 1e3 / bb.gJ, eb = wb.nowObject.now() + Vb, Hb = 0; wb.nowObject.now() >= wb.lastTickStarted + Mb && wb.nowObject.now() < eb && ++Hb <= pb;) bb.Wm(Mb), wb.lastTickStarted += Mb;
-      var gb = 5 * (Mb + 5),
-        lb = wb.nowObject.now();
-      if (lb - wb.lastTickStarted > gb)
-        for (; lb >= wb.lastTickStarted + Mb;) wb.lastTickStarted += Mb
+    function Dt(tt) {
+      for (var jt = tt._data, bt = 1e3 / tt.hG, dt = jt.nowObject.now() + Wt, qt = 0; jt.nowObject.now() >= jt.lastTickStarted + bt && jt.nowObject.now() < dt && ++qt <= Kt;) tt.nB(bt), jt.lastTickStarted += bt;
+      var Dt = 5 * (bt + 5),
+        Qt = jt.nowObject.now();
+      if (Qt - jt.lastTickStarted > Dt)
+        for (; Qt >= jt.lastTickStarted + bt;) jt.lastTickStarted += bt
     }
   },
-  40291: (bb, wb, Mb) => {
-    function eb(bb, wb, Mb, eb, Hb) {
-      var pb = {};
-      return Object.keys(eb).forEach((function(bb) {
-        pb[bb] = eb[bb]
-      })), pb.enumerable = !!pb.enumerable, pb.configurable = !!pb.configurable, ("value" in pb || pb.initializer) && (pb.writable = !0), pb = Mb.slice().reverse().reduce((function(Mb, eb) {
-        return eb(bb, wb, Mb) || Mb
-      }), pb), Hb && void 0 !== pb.initializer && (pb.value = pb.initializer ? pb.initializer.call(Hb) : void 0, pb.initializer = void 0), void 0 === pb.initializer && (Object.defineProperty(bb, wb, pb), pb = null), pb
+  40479: (tt, jt, bt) => {
+    function dt(tt, jt, bt, dt, qt) {
+      var Kt = {};
+      return Object.keys(dt).forEach((function(tt) {
+        Kt[tt] = dt[tt]
+      })), Kt.enumerable = !!Kt.enumerable, Kt.configurable = !!Kt.configurable, ("value" in Kt || Kt.initializer) && (Kt.writable = !0), Kt = bt.slice().reverse().reduce((function(bt, dt) {
+        return dt(tt, jt, bt) || bt
+      }), Kt), qt && void 0 !== Kt.initializer && (Kt.value = Kt.initializer ? Kt.initializer.call(qt) : void 0, Kt.initializer = void 0), void 0 === Kt.initializer && (Object.defineProperty(tt, jt, Kt), Kt = null), Kt
     }
-    Mb.d(wb, {
-      b: () => eb
+    bt.d(jt, {
+      d: () => dt
     })
   },
-  40282: (bb, wb, Mb) => {
-    function eb(bb, wb, Mb, eb) {
-      Mb && Object.defineProperty(bb, wb, {
-        enumerable: Mb.enumerable,
-        configurable: Mb.configurable,
-        writable: Mb.writable,
-        value: Mb.initializer ? Mb.initializer.call(eb) : void 0
+  40477: (tt, jt, bt) => {
+    function dt(tt, jt, bt, dt) {
+      bt && Object.defineProperty(tt, jt, {
+        enumerable: bt.enumerable,
+        configurable: bt.configurable,
+        writable: bt.writable,
+        value: bt.initializer ? bt.initializer.call(dt) : void 0
       })
     }
-    Mb.d(wb, {
-      e: () => eb
+    bt.d(jt, {
+      d: () => dt
     })
   },
-  39966: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => pb
+  40185: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Kt
     });
-    var eb = Mb(39971);
-    const Hb = (bb, wb, Mb) => bb ? bb.getClassName && "Mesh" === bb.getClassName() ? null : !bb.getClassName || "SubMesh" !== bb.getClassName() && "PhysicsBody" !== bb.getClassName() ? bb.clone ? bb.clone() : Array.isArray(bb) ? bb.slice() : Mb && "object" === typeof bb ? {
-      ...bb
-    } : null : bb.clone(wb) : null;
-    class pb {
-      static DeepCopy(bb, wb, Mb, pb) {
-        let Vb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const gb = function(bb) {
-          const wb = [];
+    var dt = bt(40187);
+    const qt = (tt, jt, bt) => tt ? tt.getClassName && "Mesh" === tt.getClassName() ? null : !tt.getClassName || "SubMesh" !== tt.getClassName() && "PhysicsBody" !== tt.getClassName() ? tt.clone ? tt.clone() : Array.isArray(tt) ? tt.slice() : bt && "object" === typeof tt ? {
+      ...tt
+    } : null : tt.clone(jt) : null;
+    class Kt {
+      static DeepCopy(tt, jt, bt, Kt) {
+        let Wt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Dt = function(tt) {
+          const jt = [];
           do {
-            const Mb = Object.getOwnPropertyNames(bb);
-            for (const bb of Mb) - 1 === wb.indexOf(bb) && wb.push(bb)
-          } while (bb = Object.getPrototypeOf(bb));
-          return wb
-        }(bb);
-        for (const Lb of gb) {
-          if ("_" === Lb[0] && (!pb || -1 === pb.indexOf(Lb))) continue;
-          if (Lb.endsWith("Observable")) continue;
-          if (Mb && -1 !== Mb.indexOf(Lb)) continue;
-          const gb = bb[Lb],
-            Ib = typeof gb;
-          if ("function" !== Ib) try {
-            if ("object" === Ib)
-              if (gb instanceof Uint8Array) wb[Lb] = Uint8Array.from(gb);
-              else if (gb instanceof Array) {
-              if (wb[Lb] = [], gb.length > 0)
-                if ("object" == typeof gb[0])
-                  for (let bb = 0; bb < gb.length; bb++) {
-                    const Mb = Hb(gb[bb], wb, Vb); - 1 === wb[Lb].indexOf(Mb) && wb[Lb].push(Mb)
-                  } else wb[Lb] = gb.slice(0)
-            } else wb[Lb] = Hb(gb, wb, Vb);
-            else wb[Lb] = gb
-          } catch (lb) {
-            eb.b.Warn(lb.message)
+            const bt = Object.getOwnPropertyNames(tt);
+            for (const tt of bt) - 1 === jt.indexOf(tt) && jt.push(tt)
+          } while (tt = Object.getPrototypeOf(tt));
+          return jt
+        }(tt);
+        for (const Ct of Dt) {
+          if ("_" === Ct[0] && (!Kt || -1 === Kt.indexOf(Ct))) continue;
+          if (Ct.endsWith("Observable")) continue;
+          if (bt && -1 !== bt.indexOf(Ct)) continue;
+          const Dt = tt[Ct],
+            Jt = typeof Dt;
+          if ("function" !== Jt) try {
+            if ("object" === Jt)
+              if (Dt instanceof Uint8Array) jt[Ct] = Uint8Array.from(Dt);
+              else if (Dt instanceof Array) {
+              if (jt[Ct] = [], Dt.length > 0)
+                if ("object" == typeof Dt[0])
+                  for (let tt = 0; tt < Dt.length; tt++) {
+                    const bt = qt(Dt[tt], jt, Wt); - 1 === jt[Ct].indexOf(bt) && jt[Ct].push(bt)
+                  } else jt[Ct] = Dt.slice(0)
+            } else jt[Ct] = qt(Dt, jt, Wt);
+            else jt[Ct] = Dt
+          } catch (Qt) {
+            dt.d.Warn(Qt.message)
           }
         }
       }
     }
   },
-  40004: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Hb,
-      h: () => pb,
-      i: () => Vb,
-      j: () => gb
+  40221: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => qt,
+      e: () => Kt,
+      i: () => Wt,
+      k: () => Dt
     });
-    var eb = Mb(38406);
-    class Hb {
-      constructor(bb, wb, Mb) {
-        this.gradient = bb, this.color1 = wb, this.color2 = Mb
+    var dt = bt(38663);
+    class qt {
+      constructor(tt, jt, bt) {
+        this.gradient = tt, this.color1 = jt, this.color2 = bt
       }
-      getColorToRef(bb) {
-        this.color2 ? eb.f.LerpToRef(this.color1, this.color2, Math.random(), bb) : bb.eZ(this.color1)
-      }
-    }
-    class pb {
-      constructor(bb, wb) {
-        this.gradient = bb, this.color = wb
+      getColorToRef(tt) {
+        this.color2 ? dt.d.LerpToRef(this.color1, this.color2, Math.random(), tt) : tt.Tm(this.color1)
       }
     }
-    class Vb {
-      constructor(bb, wb, Mb) {
-        this.gradient = bb, this.factor1 = wb, this.factor2 = Mb
+    class Kt {
+      constructor(tt, jt) {
+        this.gradient = tt, this.color = jt
+      }
+    }
+    class Wt {
+      constructor(tt, jt, bt) {
+        this.gradient = tt, this.factor1 = jt, this.factor2 = bt
       }
       getFactor() {
         return void 0 === this.factor2 || this.factor2 === this.factor1 ? this.factor1 : this.factor1 + (this.factor2 - this.factor1) * Math.random()
       }
     }
-    class gb {
-      static GetCurrentGradient(bb, wb, Mb) {
-        if (wb[0].gradient > bb) return void Mb(wb[0], wb[0], 1);
-        for (let Hb = 0; Hb < wb.length - 1; Hb++) {
-          const eb = wb[Hb],
-            pb = wb[Hb + 1];
-          if (bb >= eb.gradient && bb <= pb.gradient) {
-            return void Mb(eb, pb, (bb - eb.gradient) / (pb.gradient - eb.gradient))
+    class Dt {
+      static GetCurrentGradient(tt, jt, bt) {
+        if (jt[0].gradient > tt) return void bt(jt[0], jt[0], 1);
+        for (let qt = 0; qt < jt.length - 1; qt++) {
+          const dt = jt[qt],
+            Kt = jt[qt + 1];
+          if (tt >= dt.gradient && tt <= Kt.gradient) {
+            return void bt(dt, Kt, (tt - dt.gradient) / (Kt.gradient - dt.gradient))
           }
         }
-        const eb = wb.length - 1;
-        Mb(wb[eb], wb[eb], 1)
+        const dt = jt.length - 1;
+        bt(jt[dt], jt[dt], 1)
       }
     }
   },
-  39971: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => eb
+  40187: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => dt
     });
-    class eb {
-      static _CheckLimit(bb, wb) {
-        let Mb = eb._LogLimitOutputs[bb];
-        return Mb ? Mb.current++ : (Mb = {
-          limit: wb,
+    class dt {
+      static _CheckLimit(tt, jt) {
+        let bt = dt._LogLimitOutputs[tt];
+        return bt ? bt.current++ : (bt = {
+          limit: jt,
           current: 1
-        }, eb._LogLimitOutputs[bb] = Mb), Mb.current <= Mb.limit
+        }, dt._LogLimitOutputs[tt] = bt), bt.current <= bt.limit
       }
-      static _GenerateLimitMessage(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const Mb = eb._LogLimitOutputs[bb];
-        if (!Mb || !eb.MessageLimitReached) return;
-        const Hb = this._Levels[wb];
-        Mb.current === Mb.limit && eb[Hb.name](eb.MessageLimitReached.replace(/%LIMIT%/g, "" + Mb.limit).replace(/%TYPE%/g, Hb.name ?? ""))
+      static _GenerateLimitMessage(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const bt = dt._LogLimitOutputs[tt];
+        if (!bt || !dt.MessageLimitReached) return;
+        const qt = this._Levels[jt];
+        bt.current === bt.limit && dt[qt.name](dt.MessageLimitReached.replace(/%LIMIT%/g, "" + bt.limit).replace(/%TYPE%/g, qt.name ?? ""))
       }
-      static _AddLogEntry(bb) {
-        eb._LogCache = bb + eb._LogCache, eb.OnNewCacheEntry && eb.OnNewCacheEntry(bb)
+      static _AddLogEntry(tt) {
+        dt._LogCache = tt + dt._LogCache, dt.OnNewCacheEntry && dt.OnNewCacheEntry(tt)
       }
-      static _FormatMessage(bb) {
-        const wb = bb => bb < 10 ? "0" + bb : "" + bb,
-          Mb = new Date;
-        return "[" + wb(Mb.getHours()) + ":" + wb(Mb.getMinutes()) + ":" + wb(Mb.getSeconds()) + "]: " + bb
+      static _FormatMessage(tt) {
+        const jt = tt => tt < 10 ? "0" + tt : "" + tt,
+          bt = new Date;
+        return "[" + jt(bt.getHours()) + ":" + jt(bt.getMinutes()) + ":" + jt(bt.getSeconds()) + "]: " + tt
       }
-      static _LogDisabled(bb, wb) {}
+      static _LogDisabled(tt, jt) {}
       static _LogEnabled() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          wb = arguments.length > 1 ? arguments[1] : void 0,
-          Mb = arguments.length > 2 ? arguments[2] : void 0;
-        const Hb = Array.isArray(wb) ? wb[0] : wb;
-        if (void 0 !== Mb && !eb._CheckLimit(Hb, Mb)) return;
-        const pb = eb._FormatMessage(Hb),
-          Vb = this._Levels[bb],
-          gb = Array.isArray(wb) ? wb.slice(1) : [];
-        Vb.logFunc && Vb.logFunc("BJS - " + pb, ...gb);
-        const lb = `<div style='color:${Vb.color}'>${pb}</div><br>`;
-        eb._AddLogEntry(lb), eb._GenerateLimitMessage(Hb, bb)
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          jt = arguments.length > 1 ? arguments[1] : void 0,
+          bt = arguments.length > 2 ? arguments[2] : void 0;
+        const qt = Array.isArray(jt) ? jt[0] : jt;
+        if (void 0 !== bt && !dt._CheckLimit(qt, bt)) return;
+        const Kt = dt._FormatMessage(qt),
+          Wt = this._Levels[tt],
+          Dt = Array.isArray(jt) ? jt.slice(1) : [];
+        Wt.logFunc && Wt.logFunc("BJS - " + Kt, ...Dt);
+        const Qt = `<div style='color:${Wt.color}'>${Kt}</div><br>`;
+        dt._AddLogEntry(Qt), dt._GenerateLimitMessage(qt, tt)
       }
       static get LogCache() {
-        return eb._LogCache
+        return dt._LogCache
       }
       static ClearLogCache() {
-        eb._LogCache = "", eb._LogLimitOutputs = {}, eb.errorsCount = 0
+        dt._LogCache = "", dt._LogLimitOutputs = {}, dt.errorsCount = 0
       }
-      static set LogLevels(bb) {
-        eb.Log = eb._LogDisabled, eb.Warn = eb._LogDisabled, eb.Error = eb._LogDisabled;
-        const wb = [eb.MessageLogLevel, eb.WarningLogLevel, eb.ErrorLogLevel];
-        for (const Mb of wb)
-          if ((bb & Mb) === Mb) {
-            const bb = this._Levels[Mb];
-            eb[bb.name] = eb._LogEnabled.bind(eb, Mb)
+      static set LogLevels(tt) {
+        dt.Log = dt._LogDisabled, dt.Warn = dt._LogDisabled, dt.Error = dt._LogDisabled;
+        const jt = [dt.MessageLogLevel, dt.WarningLogLevel, dt.ErrorLogLevel];
+        for (const bt of jt)
+          if ((tt & bt) === bt) {
+            const tt = this._Levels[bt];
+            dt[tt.name] = dt._LogEnabled.bind(dt, bt)
           }
       }
     }
-    eb.NoneLogLevel = 0, eb.MessageLogLevel = 1, eb.WarningLogLevel = 2, eb.ErrorLogLevel = 4, eb.AllLogLevel = 7, eb.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", eb._LogCache = "", eb._LogLimitOutputs = {}, eb._Levels = [{}, {
+    dt.NoneLogLevel = 0, dt.MessageLogLevel = 1, dt.WarningLogLevel = 2, dt.ErrorLogLevel = 4, dt.AllLogLevel = 7, dt.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", dt._LogCache = "", dt._LogLimitOutputs = {}, dt._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -580,42 +580,42 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], eb.errorsCount = 0, eb.Log = eb._LogEnabled.bind(eb, eb.MessageLogLevel), eb.Warn = eb._LogEnabled.bind(eb, eb.WarningLogLevel), eb.Error = eb._LogEnabled.bind(eb, eb.ErrorLogLevel)
+    }], dt.errorsCount = 0, dt.Log = dt._LogEnabled.bind(dt, dt.MessageLogLevel), dt.Warn = dt._LogEnabled.bind(dt, dt.WarningLogLevel), dt.Error = dt._LogEnabled.bind(dt, dt.ErrorLogLevel)
   },
-  40007: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Vb
+  40223: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Wt
     });
-    var eb = Mb(38285),
-      Hb = Mb(38322),
-      pb = Mb(39966);
-    class Vb {
+    var dt = bt(38548),
+      qt = bt(38584),
+      Kt = bt(40185);
+    class Wt {
       constructor() {
-        this.direction1 = new eb.o(0, 1, 0), this.direction2 = new eb.o(0, 1, 0), this.minEmitBox = new eb.o(-.5, -.5, -.5), this.maxEmitBox = new eb.o(.5, .5, .5)
+        this.direction1 = new dt.o(0, 1, 0), this.direction2 = new dt.o(0, 1, 0), this.minEmitBox = new dt.o(-.5, -.5, -.5), this.maxEmitBox = new dt.o(.5, .5, .5)
       }
-      startDirectionFunction(bb, wb, Mb, pb) {
-        const Vb = (0, Hb.RandomRange)(this.direction1.x, this.direction2.x),
-          gb = (0, Hb.RandomRange)(this.direction1.y, this.direction2.y),
-          lb = (0, Hb.RandomRange)(this.direction1.z, this.direction2.z);
-        if (pb) return wb.x = Vb, wb.y = gb, void(wb.z = lb);
-        eb.o.TransformNormalFromFloatsToRef(Vb, gb, lb, bb, wb)
+      startDirectionFunction(tt, jt, bt, Kt) {
+        const Wt = (0, qt.RandomRange)(this.direction1.x, this.direction2.x),
+          Dt = (0, qt.RandomRange)(this.direction1.y, this.direction2.y),
+          Qt = (0, qt.RandomRange)(this.direction1.z, this.direction2.z);
+        if (Kt) return jt.x = Wt, jt.y = Dt, void(jt.z = Qt);
+        dt.o.TransformNormalFromFloatsToRef(Wt, Dt, Qt, tt, jt)
       }
-      startPositionFunction(bb, wb, Mb, pb) {
-        const Vb = (0, Hb.RandomRange)(this.minEmitBox.x, this.maxEmitBox.x),
-          gb = (0, Hb.RandomRange)(this.minEmitBox.y, this.maxEmitBox.y),
-          lb = (0, Hb.RandomRange)(this.minEmitBox.z, this.maxEmitBox.z);
-        if (pb) return wb.x = Vb, wb.y = gb, void(wb.z = lb);
-        eb.o.TransformCoordinatesFromFloatsToRef(Vb, gb, lb, bb, wb)
+      startPositionFunction(tt, jt, bt, Kt) {
+        const Wt = (0, qt.RandomRange)(this.minEmitBox.x, this.maxEmitBox.x),
+          Dt = (0, qt.RandomRange)(this.minEmitBox.y, this.maxEmitBox.y),
+          Qt = (0, qt.RandomRange)(this.minEmitBox.z, this.maxEmitBox.z);
+        if (Kt) return jt.x = Wt, jt.y = Dt, void(jt.z = Qt);
+        dt.o.TransformCoordinatesFromFloatsToRef(Wt, Dt, Qt, tt, jt)
       }
       clone() {
-        const bb = new Vb;
-        return pb.e.DeepCopy(this, bb), bb
+        const tt = new Wt;
+        return Kt.d.DeepCopy(this, tt), tt
       }
-      applyToShader(bb) {
-        bb.setVector3("direction1", this.direction1), bb.setVector3("direction2", this.direction2), bb.setVector3("minEmitBox", this.minEmitBox), bb.setVector3("maxEmitBox", this.maxEmitBox)
+      applyToShader(tt) {
+        tt.setVector3("direction1", this.direction1), tt.setVector3("direction2", this.direction2), tt.setVector3("minEmitBox", this.minEmitBox), tt.setVector3("maxEmitBox", this.maxEmitBox)
       }
-      buildUniformLayout(bb) {
-        bb.addUniform("direction1", 3), bb.addUniform("direction2", 3), bb.addUniform("minEmitBox", 3), bb.addUniform("maxEmitBox", 3)
+      buildUniformLayout(tt) {
+        tt.addUniform("direction1", 3), tt.addUniform("direction2", 3), tt.addUniform("minEmitBox", 3), tt.addUniform("maxEmitBox", 3)
       }
       getEffectDefines() {
         return "#define BOXEMITTER"
@@ -624,54 +624,54 @@ export const modules = {
         return "BoxParticleEmitter"
       }
       serialize() {
-        const bb = {};
-        return bb.type = this.getClassName(), bb.direction1 = this.direction1.ppb(), bb.direction2 = this.direction2.ppb(), bb.minEmitBox = this.minEmitBox.ppb(), bb.maxEmitBox = this.maxEmitBox.ppb(), bb
+        const tt = {};
+        return tt.type = this.getClassName(), tt.direction1 = this.direction1.RKt(), tt.direction2 = this.direction2.RKt(), tt.minEmitBox = this.minEmitBox.RKt(), tt.maxEmitBox = this.maxEmitBox.RKt(), tt
       }
-      parse(bb) {
-        eb.o.FromArrayToRef(bb.direction1, 0, this.direction1), eb.o.FromArrayToRef(bb.direction2, 0, this.direction2), eb.o.FromArrayToRef(bb.minEmitBox, 0, this.minEmitBox), eb.o.FromArrayToRef(bb.maxEmitBox, 0, this.maxEmitBox)
+      parse(tt) {
+        dt.o.FromArrayToRef(tt.direction1, 0, this.direction1), dt.o.FromArrayToRef(tt.direction2, 0, this.direction2), dt.o.FromArrayToRef(tt.minEmitBox, 0, this.minEmitBox), dt.o.FromArrayToRef(tt.maxEmitBox, 0, this.maxEmitBox)
       }
     }
   },
-  39961: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => gb,
-      d: () => Vb
+  40182: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Dt,
+      e: () => Wt
     });
-    var eb = Mb(38285),
-      Hb = Mb(38322),
-      pb = Mb(39966);
-    class Vb {
+    var dt = bt(38548),
+      qt = bt(38584),
+      Kt = bt(40185);
+    class Wt {
       constructor() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          Hb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.radius = bb, this.height = wb, this.radiusRange = Mb, this.directionRandomizer = Hb, this._tempVector = eb.o.Zero()
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          qt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.radius = tt, this.height = jt, this.radiusRange = bt, this.directionRandomizer = qt, this._tempVector = dt.o.Zero()
       }
-      startDirectionFunction(bb, wb, Mb, pb, Vb) {
-        Mb.position.subtractToRef(bb.getTranslation(), this._tempVector), this._tempVector.normalize(), eb.o.TransformNormalToRef(this._tempVector, Vb, this._tempVector);
-        const gb = (0, Hb.RandomRange)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
-        let lb = Math.atan2(this._tempVector.x, this._tempVector.z);
-        lb += (0, Hb.RandomRange)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = gb, this._tempVector.x = Math.sin(lb), this._tempVector.z = Math.cos(lb), this._tempVector.normalize(), pb ? wb.eZ(this._tempVector) : eb.o.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, bb, wb)
+      startDirectionFunction(tt, jt, bt, Kt, Wt) {
+        bt.position.subtractToRef(tt.getTranslation(), this._tempVector), this._tempVector.normalize(), dt.o.TransformNormalToRef(this._tempVector, Wt, this._tempVector);
+        const Dt = (0, qt.RandomRange)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
+        let Qt = Math.atan2(this._tempVector.x, this._tempVector.z);
+        Qt += (0, qt.RandomRange)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = Dt, this._tempVector.x = Math.sin(Qt), this._tempVector.z = Math.cos(Qt), this._tempVector.normalize(), Kt ? jt.Tm(this._tempVector) : dt.o.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, tt, jt)
       }
-      startPositionFunction(bb, wb, Mb, pb) {
-        const Vb = (0, Hb.RandomRange)(-this.height / 2, this.height / 2),
-          gb = (0, Hb.RandomRange)(0, 2 * Math.PI),
-          lb = (0, Hb.RandomRange)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
-          Lb = Math.sqrt(lb) * this.radius,
-          Ib = Lb * Math.cos(gb),
-          Ob = Lb * Math.sin(gb);
-        pb ? wb.twb(Ib, Vb, Ob) : eb.o.TransformCoordinatesFromFloatsToRef(Ib, Vb, Ob, bb, wb)
+      startPositionFunction(tt, jt, bt, Kt) {
+        const Wt = (0, qt.RandomRange)(-this.height / 2, this.height / 2),
+          Dt = (0, qt.RandomRange)(0, 2 * Math.PI),
+          Qt = (0, qt.RandomRange)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
+          Ct = Math.sqrt(Qt) * this.radius,
+          Jt = Ct * Math.cos(Dt),
+          Vt = Ct * Math.sin(Dt);
+        Kt ? jt.ljt(Jt, Wt, Vt) : dt.o.TransformCoordinatesFromFloatsToRef(Jt, Wt, Vt, tt, jt)
       }
       clone() {
-        const bb = new Vb(this.radius, this.directionRandomizer);
-        return pb.e.DeepCopy(this, bb), bb
+        const tt = new Wt(this.radius, this.directionRandomizer);
+        return Kt.d.DeepCopy(this, tt), tt
       }
-      applyToShader(bb) {
-        bb.setFloat("radius", this.radius), bb.setFloat("height", this.height), bb.setFloat("radiusRange", this.radiusRange), bb.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(tt) {
+        tt.setFloat("radius", this.radius), tt.setFloat("height", this.height), tt.setFloat("radiusRange", this.radiusRange), tt.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(bb) {
-        bb.addUniform("radius", 1), bb.addUniform("height", 1), bb.addUniform("radiusRange", 1), bb.addUniform("directionRandomizer", 1)
+      buildUniformLayout(tt) {
+        tt.addUniform("radius", 1), tt.addUniform("height", 1), tt.addUniform("radiusRange", 1), tt.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER"
@@ -680,37 +680,37 @@ export const modules = {
         return "CylinderParticleEmitter"
       }
       serialize() {
-        const bb = {};
-        return bb.type = this.getClassName(), bb.radius = this.radius, bb.height = this.height, bb.radiusRange = this.radiusRange, bb.directionRandomizer = this.directionRandomizer, bb
+        const tt = {};
+        return tt.type = this.getClassName(), tt.radius = this.radius, tt.height = this.height, tt.radiusRange = this.radiusRange, tt.directionRandomizer = this.directionRandomizer, tt
       }
-      parse(bb) {
-        this.radius = bb.radius, this.height = bb.height, this.radiusRange = bb.radiusRange, this.directionRandomizer = bb.directionRandomizer
+      parse(tt) {
+        this.radius = tt.radius, this.height = tt.height, this.radiusRange = tt.radiusRange, this.directionRandomizer = tt.directionRandomizer
       }
     }
-    class gb extends Vb {
+    class Dt extends Wt {
       constructor() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          Hb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new eb.o(0, 1, 0),
-          pb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new eb.o(0, 1, 0);
-        super(bb, wb, Mb), this.direction1 = Hb, this.direction2 = pb
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          qt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new dt.o(0, 1, 0),
+          Kt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new dt.o(0, 1, 0);
+        super(tt, jt, bt), this.direction1 = qt, this.direction2 = Kt
       }
-      startDirectionFunction(bb, wb, Mb, pb) {
-        const Vb = (0, Hb.RandomRange)(this.direction1.x, this.direction2.x),
-          gb = (0, Hb.RandomRange)(this.direction1.y, this.direction2.y),
-          lb = (0, Hb.RandomRange)(this.direction1.z, this.direction2.z);
-        pb ? wb.twb(Vb, gb, lb) : eb.o.TransformNormalFromFloatsToRef(Vb, gb, lb, bb, wb)
+      startDirectionFunction(tt, jt, bt, Kt) {
+        const Wt = (0, qt.RandomRange)(this.direction1.x, this.direction2.x),
+          Dt = (0, qt.RandomRange)(this.direction1.y, this.direction2.y),
+          Qt = (0, qt.RandomRange)(this.direction1.z, this.direction2.z);
+        Kt ? jt.ljt(Wt, Dt, Qt) : dt.o.TransformNormalFromFloatsToRef(Wt, Dt, Qt, tt, jt)
       }
       clone() {
-        const bb = new gb(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
-        return pb.e.DeepCopy(this, bb), bb
+        const tt = new Dt(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
+        return Kt.d.DeepCopy(this, tt), tt
       }
-      applyToShader(bb) {
-        bb.setFloat("radius", this.radius), bb.setFloat("height", this.height), bb.setFloat("radiusRange", this.radiusRange), bb.setVector3("direction1", this.direction1), bb.setVector3("direction2", this.direction2)
+      applyToShader(tt) {
+        tt.setFloat("radius", this.radius), tt.setFloat("height", this.height), tt.setFloat("radiusRange", this.radiusRange), tt.setVector3("direction1", this.direction1), tt.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(bb) {
-        bb.addUniform("radius", 1), bb.addUniform("height", 1), bb.addUniform("radiusRange", 1), bb.addUniform("direction1", 3), bb.addUniform("direction2", 3)
+      buildUniformLayout(tt) {
+        tt.addUniform("radius", 1), tt.addUniform("height", 1), tt.addUniform("radiusRange", 1), tt.addUniform("direction1", 3), tt.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER\n#define DIRECTEDCYLINDEREMITTER"
@@ -719,239 +719,239 @@ export const modules = {
         return "CylinderDirectedParticleEmitter"
       }
       serialize() {
-        const bb = super.serialize();
-        return bb.direction1 = this.direction1.ppb(), bb.direction2 = this.direction2.ppb(), bb
+        const tt = super.serialize();
+        return tt.direction1 = this.direction1.RKt(), tt.direction2 = this.direction2.RKt(), tt
       }
-      parse(bb) {
-        super.parse(bb), eb.o.FromArrayToRef(bb.direction1, 0, this.direction1), eb.o.FromArrayToRef(bb.direction2, 0, this.direction2)
+      parse(tt) {
+        super.parse(tt), dt.o.FromArrayToRef(tt.direction1, 0, this.direction1), dt.o.FromArrayToRef(tt.direction2, 0, this.direction2)
       }
     }
   },
-  40096: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Ob
+  40289: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Vt
     });
-    const eb = .5 * (Math.sqrt(3) - 1),
-      Hb = (3 - Math.sqrt(3)) / 6,
-      pb = 1 / 3,
-      Vb = 1 / 6,
-      gb = (Math.sqrt(5) - 1) / 4,
-      lb = (5 - Math.sqrt(5)) / 20,
-      Lb = new Float32Array([1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1, 0, 1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, -1, 0, 1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1]),
-      Ib = new Float32Array([0, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 1, 0, 1, 1, 1, 0, 1, -1, 1, 0, -1, 1, 1, 0, -1, -1, -1, 0, 1, 1, -1, 0, 1, -1, -1, 0, -1, 1, -1, 0, -1, -1, 1, 1, 0, 1, 1, 1, 0, -1, 1, -1, 0, 1, 1, -1, 0, -1, -1, 1, 0, 1, -1, 1, 0, -1, -1, -1, 0, 1, -1, -1, 0, -1, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 0]);
-    const Ob = class {
+    const dt = .5 * (Math.sqrt(3) - 1),
+      qt = (3 - Math.sqrt(3)) / 6,
+      Kt = 1 / 3,
+      Wt = 1 / 6,
+      Dt = (Math.sqrt(5) - 1) / 4,
+      Qt = (5 - Math.sqrt(5)) / 20,
+      Ct = new Float32Array([1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1, 0, 1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, -1, 0, 1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1]),
+      Jt = new Float32Array([0, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 1, 0, 1, 1, 1, 0, 1, -1, 1, 0, -1, 1, 1, 0, -1, -1, -1, 0, 1, 1, -1, 0, 1, -1, -1, 0, -1, 1, -1, 0, -1, -1, 1, 1, 0, 1, 1, 1, 0, -1, 1, -1, 0, 1, 1, -1, 0, -1, -1, 1, 0, 1, -1, 1, 0, -1, -1, -1, 0, 1, -1, -1, 0, -1, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 0]);
+    const Vt = class {
       constructor() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        const wb = "function" == typeof bb ? bb : function(bb) {
-          let wb = 0,
-            Mb = 0,
-            eb = 0,
-            Hb = 1;
-          const pb = function() {
-            let bb = 4022871197;
-            return function(wb) {
-              wb = wb.toString();
-              for (let Mb = 0; Mb < wb.length; Mb++) {
-                bb += wb.charCodeAt(Mb);
-                let eb = .02519603282416938 * bb;
-                bb = eb >>> 0, eb -= bb, eb *= bb, bb = eb >>> 0, eb -= bb, bb += 4294967296 * eb
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        const jt = "function" == typeof tt ? tt : function(tt) {
+          let jt = 0,
+            bt = 0,
+            dt = 0,
+            qt = 1;
+          const Kt = function() {
+            let tt = 4022871197;
+            return function(jt) {
+              jt = jt.toString();
+              for (let bt = 0; bt < jt.length; bt++) {
+                tt += jt.charCodeAt(bt);
+                let dt = .02519603282416938 * tt;
+                tt = dt >>> 0, dt -= tt, dt *= tt, tt = dt >>> 0, dt -= tt, tt += 4294967296 * dt
               }
-              return 2.3283064365386963e-10 * (bb >>> 0)
+              return 2.3283064365386963e-10 * (tt >>> 0)
             }
           }();
-          wb = pb(" "), Mb = pb(" "), eb = pb(" "), wb -= pb(bb), wb < 0 && (wb += 1);
-          Mb -= pb(bb), Mb < 0 && (Mb += 1);
-          eb -= pb(bb), eb < 0 && (eb += 1);
+          jt = Kt(" "), bt = Kt(" "), dt = Kt(" "), jt -= Kt(tt), jt < 0 && (jt += 1);
+          bt -= Kt(tt), bt < 0 && (bt += 1);
+          dt -= Kt(tt), dt < 0 && (dt += 1);
           return function() {
-            const bb = 2091639 * wb + 2.3283064365386963e-10 * Hb;
-            return wb = Mb, Mb = eb, eb = bb - (Hb = 0 | bb)
+            const tt = 2091639 * jt + 2.3283064365386963e-10 * qt;
+            return jt = bt, bt = dt, dt = tt - (qt = 0 | tt)
           }
-        }(bb);
-        this.p = function(bb) {
-          const wb = new Uint8Array(256);
-          for (let Mb = 0; Mb < 256; Mb++) wb[Mb] = Mb;
-          for (let Mb = 0; Mb < 255; Mb++) {
-            const eb = Mb + ~~(bb() * (256 - Mb)),
-              Hb = wb[Mb];
-            wb[Mb] = wb[eb], wb[eb] = Hb
+        }(tt);
+        this.p = function(tt) {
+          const jt = new Uint8Array(256);
+          for (let bt = 0; bt < 256; bt++) jt[bt] = bt;
+          for (let bt = 0; bt < 255; bt++) {
+            const dt = bt + ~~(tt() * (256 - bt)),
+              qt = jt[bt];
+            jt[bt] = jt[dt], jt[dt] = qt
           }
-          return wb
-        }(wb), this.perm = new Uint8Array(512), this.permMod12 = new Uint8Array(512);
-        for (let Mb = 0; Mb < 512; Mb++) this.perm[Mb] = this.p[255 & Mb], this.permMod12[Mb] = this.perm[Mb] % 12
+          return jt
+        }(jt), this.perm = new Uint8Array(512), this.permMod12 = new Uint8Array(512);
+        for (let bt = 0; bt < 512; bt++) this.perm[bt] = this.p[255 & bt], this.permMod12[bt] = this.perm[bt] % 12
       }
-      noise2D(bb, wb) {
-        const Mb = this.permMod12,
-          pb = this.perm;
-        let Vb = 0,
-          gb = 0,
-          lb = 0;
-        const Ib = (bb + wb) * eb,
-          Ob = Math.floor(bb + Ib),
-          Ub = Math.floor(wb + Ib),
-          tb = (Ob + Ub) * Hb,
-          Cb = bb - (Ob - tb),
-          Eb = wb - (Ub - tb);
-        let Fb, Bb;
-        Cb > Eb ? (Fb = 1, Bb = 0) : (Fb = 0, Bb = 1);
-        const sb = Cb - Fb + Hb,
-          mb = Eb - Bb + Hb,
-          hb = Cb - 1 + 2 * Hb,
-          zb = Eb - 1 + 2 * Hb,
-          Xb = 255 & Ob,
-          xb = 255 & Ub;
-        let jb = .5 - Cb * Cb - Eb * Eb;
-        if (jb >= 0) {
-          const bb = 3 * Mb[Xb + pb[xb]];
-          jb *= jb, Vb = jb * jb * (Lb[bb] * Cb + Lb[bb + 1] * Eb)
+      noise2D(tt, jt) {
+        const bt = this.permMod12,
+          Kt = this.perm;
+        let Wt = 0,
+          Dt = 0,
+          Qt = 0;
+        const Jt = (tt + jt) * dt,
+          Vt = Math.floor(tt + Jt),
+          pt = Math.floor(jt + Jt),
+          It = (Vt + pt) * qt,
+          Tt = tt - (Vt - It),
+          nt = jt - (pt - It);
+        let ot, rt;
+        Tt > nt ? (ot = 1, rt = 0) : (ot = 0, rt = 1);
+        const it = Tt - ot + qt,
+          Rt = nt - rt + qt,
+          zt = Tt - 1 + 2 * qt,
+          lt = nt - 1 + 2 * qt,
+          Bt = 255 & Vt,
+          Yt = 255 & pt;
+        let Nt = .5 - Tt * Tt - nt * nt;
+        if (Nt >= 0) {
+          const tt = 3 * bt[Bt + Kt[Yt]];
+          Nt *= Nt, Wt = Nt * Nt * (Ct[tt] * Tt + Ct[tt + 1] * nt)
         }
-        let Kb = .5 - sb * sb - mb * mb;
-        if (Kb >= 0) {
-          const bb = 3 * Mb[Xb + Fb + pb[xb + Bb]];
-          Kb *= Kb, gb = Kb * Kb * (Lb[bb] * sb + Lb[bb + 1] * mb)
+        let vt = .5 - it * it - Rt * Rt;
+        if (vt >= 0) {
+          const tt = 3 * bt[Bt + ot + Kt[Yt + rt]];
+          vt *= vt, Dt = vt * vt * (Ct[tt] * it + Ct[tt + 1] * Rt)
         }
-        let rb = .5 - hb * hb - zb * zb;
-        if (rb >= 0) {
-          const bb = 3 * Mb[Xb + 1 + pb[xb + 1]];
-          rb *= rb, lb = rb * rb * (Lb[bb] * hb + Lb[bb + 1] * zb)
+        let Ot = .5 - zt * zt - lt * lt;
+        if (Ot >= 0) {
+          const tt = 3 * bt[Bt + 1 + Kt[Yt + 1]];
+          Ot *= Ot, Qt = Ot * Ot * (Ct[tt] * zt + Ct[tt + 1] * lt)
         }
-        return 70 * (Vb + gb + lb)
+        return 70 * (Wt + Dt + Qt)
       }
-      noise3D(bb, wb, Mb) {
-        const eb = this.permMod12,
-          Hb = this.perm;
-        let gb, lb, Ib, Ob;
-        const Ub = (bb + wb + Mb) * pb,
-          tb = Math.floor(bb + Ub),
-          Cb = Math.floor(wb + Ub),
-          Eb = Math.floor(Mb + Ub),
-          Fb = (tb + Cb + Eb) * Vb,
-          Bb = bb - (tb - Fb),
-          sb = wb - (Cb - Fb),
-          mb = Mb - (Eb - Fb);
-        let hb, zb, Xb, xb, jb, Kb;
-        Bb >= sb ? sb >= mb ? (hb = 1, zb = 0, Xb = 0, xb = 1, jb = 1, Kb = 0) : Bb >= mb ? (hb = 1, zb = 0, Xb = 0, xb = 1, jb = 0, Kb = 1) : (hb = 0, zb = 0, Xb = 1, xb = 1, jb = 0, Kb = 1) : sb < mb ? (hb = 0, zb = 0, Xb = 1, xb = 0, jb = 1, Kb = 1) : Bb < mb ? (hb = 0, zb = 1, Xb = 0, xb = 0, jb = 1, Kb = 1) : (hb = 0, zb = 1, Xb = 0, xb = 1, jb = 1, Kb = 0);
-        const rb = Bb - hb + Vb,
-          Rb = sb - zb + Vb,
-          Db = mb - Xb + Vb,
-          cb = Bb - xb + 2 * Vb,
-          Yb = sb - jb + 2 * Vb,
-          Zb = mb - Kb + 2 * Vb,
-          fb = Bb - 1 + .5,
-          Ab = sb - 1 + .5,
-          Wb = mb - 1 + .5,
-          Jb = 255 & tb,
-          Sb = 255 & Cb,
-          Nb = 255 & Eb;
-        let vb = .6 - Bb * Bb - sb * sb - mb * mb;
-        if (vb < 0) gb = 0;
+      noise3D(tt, jt, bt) {
+        const dt = this.permMod12,
+          qt = this.perm;
+        let Dt, Qt, Jt, Vt;
+        const pt = (tt + jt + bt) * Kt,
+          It = Math.floor(tt + pt),
+          Tt = Math.floor(jt + pt),
+          nt = Math.floor(bt + pt),
+          ot = (It + Tt + nt) * Wt,
+          rt = tt - (It - ot),
+          it = jt - (Tt - ot),
+          Rt = bt - (nt - ot);
+        let zt, lt, Bt, Yt, Nt, vt;
+        rt >= it ? it >= Rt ? (zt = 1, lt = 0, Bt = 0, Yt = 1, Nt = 1, vt = 0) : rt >= Rt ? (zt = 1, lt = 0, Bt = 0, Yt = 1, Nt = 0, vt = 1) : (zt = 0, lt = 0, Bt = 1, Yt = 1, Nt = 0, vt = 1) : it < Rt ? (zt = 0, lt = 0, Bt = 1, Yt = 0, Nt = 1, vt = 1) : rt < Rt ? (zt = 0, lt = 1, Bt = 0, Yt = 0, Nt = 1, vt = 1) : (zt = 0, lt = 1, Bt = 0, Yt = 1, Nt = 1, vt = 0);
+        const Ot = rt - zt + Wt,
+          St = it - lt + Wt,
+          Mt = Rt - Bt + Wt,
+          Ht = rt - Yt + 2 * Wt,
+          ct = it - Nt + 2 * Wt,
+          st = Rt - vt + 2 * Wt,
+          mt = rt - 1 + .5,
+          et = it - 1 + .5,
+          Ut = Rt - 1 + .5,
+          Gt = 255 & It,
+          xt = 255 & Tt,
+          ht = 255 & nt;
+        let Zt = .6 - rt * rt - it * it - Rt * Rt;
+        if (Zt < 0) Dt = 0;
         else {
-          const bb = 3 * eb[Jb + Hb[Sb + Hb[Nb]]];
-          vb *= vb, gb = vb * vb * (Lb[bb] * Bb + Lb[bb + 1] * sb + Lb[bb + 2] * mb)
+          const tt = 3 * dt[Gt + qt[xt + qt[ht]]];
+          Zt *= Zt, Dt = Zt * Zt * (Ct[tt] * rt + Ct[tt + 1] * it + Ct[tt + 2] * Rt)
         }
-        let Qb = .6 - rb * rb - Rb * Rb - Db * Db;
-        if (Qb < 0) lb = 0;
+        let Pt = .6 - Ot * Ot - St * St - Mt * Mt;
+        if (Pt < 0) Qt = 0;
         else {
-          const bb = 3 * eb[Jb + hb + Hb[Sb + zb + Hb[Nb + Xb]]];
-          Qb *= Qb, lb = Qb * Qb * (Lb[bb] * rb + Lb[bb + 1] * Rb + Lb[bb + 2] * Db)
+          const tt = 3 * dt[Gt + zt + qt[xt + lt + qt[ht + Bt]]];
+          Pt *= Pt, Qt = Pt * Pt * (Ct[tt] * Ot + Ct[tt + 1] * St + Ct[tt + 2] * Mt)
         }
-        let Gb = .6 - cb * cb - Yb * Yb - Zb * Zb;
-        if (Gb < 0) Ib = 0;
+        let ut = .6 - Ht * Ht - ct * ct - st * st;
+        if (ut < 0) Jt = 0;
         else {
-          const bb = 3 * eb[Jb + xb + Hb[Sb + jb + Hb[Nb + Kb]]];
-          Gb *= Gb, Ib = Gb * Gb * (Lb[bb] * cb + Lb[bb + 1] * Yb + Lb[bb + 2] * Zb)
+          const tt = 3 * dt[Gt + Yt + qt[xt + Nt + qt[ht + vt]]];
+          ut *= ut, Jt = ut * ut * (Ct[tt] * Ht + Ct[tt + 1] * ct + Ct[tt + 2] * st)
         }
-        let qb = .6 - fb * fb - Ab * Ab - Wb * Wb;
-        if (qb < 0) Ob = 0;
+        let gt = .6 - mt * mt - et * et - Ut * Ut;
+        if (gt < 0) Vt = 0;
         else {
-          const bb = 3 * eb[Jb + 1 + Hb[Sb + 1 + Hb[Nb + 1]]];
-          qb *= qb, Ob = qb * qb * (Lb[bb] * fb + Lb[bb + 1] * Ab + Lb[bb + 2] * Wb)
+          const tt = 3 * dt[Gt + 1 + qt[xt + 1 + qt[ht + 1]]];
+          gt *= gt, Vt = gt * gt * (Ct[tt] * mt + Ct[tt + 1] * et + Ct[tt + 2] * Ut)
         }
-        return 32 * (gb + lb + Ib + Ob)
+        return 32 * (Dt + Qt + Jt + Vt)
       }
-      noise4D(bb, wb, Mb, eb) {
-        const Hb = this.perm;
-        let pb, Vb, Lb, Ob, Ub;
-        const tb = (bb + wb + Mb + eb) * gb,
-          Cb = Math.floor(bb + tb),
-          Eb = Math.floor(wb + tb),
-          Fb = Math.floor(Mb + tb),
-          Bb = Math.floor(eb + tb),
-          sb = (Cb + Eb + Fb + Bb) * lb,
-          mb = bb - (Cb - sb),
-          hb = wb - (Eb - sb),
-          zb = Mb - (Fb - sb),
-          Xb = eb - (Bb - sb);
-        let xb = 0,
-          jb = 0,
-          Kb = 0,
-          rb = 0;
-        mb > hb ? xb++ : jb++, mb > zb ? xb++ : Kb++, mb > Xb ? xb++ : rb++, hb > zb ? jb++ : Kb++, hb > Xb ? jb++ : rb++, zb > Xb ? Kb++ : rb++;
-        const Rb = xb >= 3 ? 1 : 0,
-          Db = jb >= 3 ? 1 : 0,
-          cb = Kb >= 3 ? 1 : 0,
-          Yb = rb >= 3 ? 1 : 0,
-          Zb = xb >= 2 ? 1 : 0,
-          fb = jb >= 2 ? 1 : 0,
-          Ab = Kb >= 2 ? 1 : 0,
-          Wb = rb >= 2 ? 1 : 0,
-          Jb = xb >= 1 ? 1 : 0,
-          Sb = jb >= 1 ? 1 : 0,
-          Nb = Kb >= 1 ? 1 : 0,
-          vb = rb >= 1 ? 1 : 0,
-          Qb = mb - Rb + lb,
-          Gb = hb - Db + lb,
-          qb = zb - cb + lb,
-          ab = Xb - Yb + lb,
-          ib = mb - Zb + 2 * lb,
-          ub = hb - fb + 2 * lb,
-          db = zb - Ab + 2 * lb,
-          Pb = Xb - Wb + 2 * lb,
-          nb = mb - Jb + 3 * lb,
-          yb = hb - Sb + 3 * lb,
-          ob = zb - Nb + 3 * lb,
-          Tb = Xb - vb + 3 * lb,
-          kb = mb - 1 + 4 * lb,
-          bw = hb - 1 + 4 * lb,
-          ww = zb - 1 + 4 * lb,
-          Mw = Xb - 1 + 4 * lb,
-          ew = 255 & Cb,
-          Hw = 255 & Eb,
-          pw = 255 & Fb,
-          Vw = 255 & Bb;
-        let gw = .6 - mb * mb - hb * hb - zb * zb - Xb * Xb;
-        if (gw < 0) pb = 0;
+      noise4D(tt, jt, bt, dt) {
+        const qt = this.perm;
+        let Kt, Wt, Ct, Vt, pt;
+        const It = (tt + jt + bt + dt) * Dt,
+          Tt = Math.floor(tt + It),
+          nt = Math.floor(jt + It),
+          ot = Math.floor(bt + It),
+          rt = Math.floor(dt + It),
+          it = (Tt + nt + ot + rt) * Qt,
+          Rt = tt - (Tt - it),
+          zt = jt - (nt - it),
+          lt = bt - (ot - it),
+          Bt = dt - (rt - it);
+        let Yt = 0,
+          Nt = 0,
+          vt = 0,
+          Ot = 0;
+        Rt > zt ? Yt++ : Nt++, Rt > lt ? Yt++ : vt++, Rt > Bt ? Yt++ : Ot++, zt > lt ? Nt++ : vt++, zt > Bt ? Nt++ : Ot++, lt > Bt ? vt++ : Ot++;
+        const St = Yt >= 3 ? 1 : 0,
+          Mt = Nt >= 3 ? 1 : 0,
+          Ht = vt >= 3 ? 1 : 0,
+          ct = Ot >= 3 ? 1 : 0,
+          st = Yt >= 2 ? 1 : 0,
+          mt = Nt >= 2 ? 1 : 0,
+          et = vt >= 2 ? 1 : 0,
+          Ut = Ot >= 2 ? 1 : 0,
+          Gt = Yt >= 1 ? 1 : 0,
+          xt = Nt >= 1 ? 1 : 0,
+          ht = vt >= 1 ? 1 : 0,
+          Zt = Ot >= 1 ? 1 : 0,
+          Pt = Rt - St + Qt,
+          ut = zt - Mt + Qt,
+          gt = lt - Ht + Qt,
+          Xt = Bt - ct + Qt,
+          Et = Rt - st + 2 * Qt,
+          Ft = zt - mt + 2 * Qt,
+          yt = lt - et + 2 * Qt,
+          Lt = Bt - Ut + 2 * Qt,
+          kt = Rt - Gt + 3 * Qt,
+          ft = zt - xt + 3 * Qt,
+          wt = lt - ht + 3 * Qt,
+          At = Bt - Zt + 3 * Qt,
+          tj = Rt - 1 + 4 * Qt,
+          jj = zt - 1 + 4 * Qt,
+          bj = lt - 1 + 4 * Qt,
+          dj = Bt - 1 + 4 * Qt,
+          qj = 255 & Tt,
+          Kj = 255 & nt,
+          Wj = 255 & ot,
+          Dj = 255 & rt;
+        let aj = .6 - Rt * Rt - zt * zt - lt * lt - Bt * Bt;
+        if (aj < 0) Kt = 0;
         else {
-          const bb = Hb[ew + Hb[Hw + Hb[pw + Hb[Vw]]]] % 32 * 4;
-          gw *= gw, pb = gw * gw * (Ib[bb] * mb + Ib[bb + 1] * hb + Ib[bb + 2] * zb + Ib[bb + 3] * Xb)
+          const tt = qt[qj + qt[Kj + qt[Wj + qt[Dj]]]] % 32 * 4;
+          aj *= aj, Kt = aj * aj * (Jt[tt] * Rt + Jt[tt + 1] * zt + Jt[tt + 2] * lt + Jt[tt + 3] * Bt)
         }
-        let lw = .6 - Qb * Qb - Gb * Gb - qb * qb - ab * ab;
-        if (lw < 0) Vb = 0;
+        let Qj = .6 - Pt * Pt - ut * ut - gt * gt - Xt * Xt;
+        if (Qj < 0) Wt = 0;
         else {
-          const bb = Hb[ew + Rb + Hb[Hw + Db + Hb[pw + cb + Hb[Vw + Yb]]]] % 32 * 4;
-          lw *= lw, Vb = lw * lw * (Ib[bb] * Qb + Ib[bb + 1] * Gb + Ib[bb + 2] * qb + Ib[bb + 3] * ab)
+          const tt = qt[qj + St + qt[Kj + Mt + qt[Wj + Ht + qt[Dj + ct]]]] % 32 * 4;
+          Qj *= Qj, Wt = Qj * Qj * (Jt[tt] * Pt + Jt[tt + 1] * ut + Jt[tt + 2] * gt + Jt[tt + 3] * Xt)
         }
-        let Lw = .6 - ib * ib - ub * ub - db * db - Pb * Pb;
-        if (Lw < 0) Lb = 0;
+        let Cj = .6 - Et * Et - Ft * Ft - yt * yt - Lt * Lt;
+        if (Cj < 0) Ct = 0;
         else {
-          const bb = Hb[ew + Zb + Hb[Hw + fb + Hb[pw + Ab + Hb[Vw + Wb]]]] % 32 * 4;
-          Lw *= Lw, Lb = Lw * Lw * (Ib[bb] * ib + Ib[bb + 1] * ub + Ib[bb + 2] * db + Ib[bb + 3] * Pb)
+          const tt = qt[qj + st + qt[Kj + mt + qt[Wj + et + qt[Dj + Ut]]]] % 32 * 4;
+          Cj *= Cj, Ct = Cj * Cj * (Jt[tt] * Et + Jt[tt + 1] * Ft + Jt[tt + 2] * yt + Jt[tt + 3] * Lt)
         }
-        let Iw = .6 - nb * nb - yb * yb - ob * ob - Tb * Tb;
-        if (Iw < 0) Ob = 0;
+        let Jj = .6 - kt * kt - ft * ft - wt * wt - At * At;
+        if (Jj < 0) Vt = 0;
         else {
-          const bb = Hb[ew + Jb + Hb[Hw + Sb + Hb[pw + Nb + Hb[Vw + vb]]]] % 32 * 4;
-          Iw *= Iw, Ob = Iw * Iw * (Ib[bb] * nb + Ib[bb + 1] * yb + Ib[bb + 2] * ob + Ib[bb + 3] * Tb)
+          const tt = qt[qj + Gt + qt[Kj + xt + qt[Wj + ht + qt[Dj + Zt]]]] % 32 * 4;
+          Jj *= Jj, Vt = Jj * Jj * (Jt[tt] * kt + Jt[tt + 1] * ft + Jt[tt + 2] * wt + Jt[tt + 3] * At)
         }
-        let Ow = .6 - kb * kb - bw * bw - ww * ww - Mw * Mw;
-        if (Ow < 0) Ub = 0;
+        let Vj = .6 - tj * tj - jj * jj - bj * bj - dj * dj;
+        if (Vj < 0) pt = 0;
         else {
-          const bb = Hb[ew + 1 + Hb[Hw + 1 + Hb[pw + 1 + Hb[Vw + 1]]]] % 32 * 4;
-          Ow *= Ow, Ub = Ow * Ow * (Ib[bb] * kb + Ib[bb + 1] * bw + Ib[bb + 2] * ww + Ib[bb + 3] * Mw)
+          const tt = qt[qj + 1 + qt[Kj + 1 + qt[Wj + 1 + qt[Dj + 1]]]] % 32 * 4;
+          Vj *= Vj, pt = Vj * Vj * (Jt[tt] * tj + Jt[tt + 1] * jj + Jt[tt + 2] * bj + Jt[tt + 3] * dj)
         }
-        return 27 * (pb + Vb + Lb + Ob + Ub)
+        return 27 * (Kt + Wt + Ct + Vt + pt)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

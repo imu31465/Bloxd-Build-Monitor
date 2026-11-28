@@ -1,56 +1,56 @@
 export const id = 20;
 export const ids = [20];
 export const modules = {
-  37923: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Vb,
-      e: () => Hb,
-      i: () => pb
+  38140: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Wt,
+      e: () => qt,
+      h: () => Kt
     });
-    var eb = Mb(64);
+    var dt = bt(44);
 
-    function Hb(bb) {
-      return gb(bb, lb)
+    function qt(tt) {
+      return Dt(tt, Qt)
     }
 
-    function pb(bb) {
-      return gb(bb, Lb)
+    function Kt(tt) {
+      return Dt(tt, Ct)
     }
 
-    function Vb(bb) {
-      return `${Math.floor(bb/60)}:${String(bb%60).padStart(2,"0")}`
+    function Wt(tt) {
+      return `${Math.floor(tt/60)}:${String(tt%60).padStart(2,"0")}`
     }
 
-    function gb(bb, wb) {
-      const [, Mb] = (0, eb.useState)(null);
-      return (0, eb.useEffect)((() => {
-        if (0 === bb) return;
-        const eb = window.setInterval((() => {
-          const eb = wb(bb);
-          Mb((wb => (null === wb || void 0 === wb ? void 0 : wb.endsAt) === bb && wb.value === eb ? wb : {
-            endsAt: bb,
-            value: eb
+    function Dt(tt, jt) {
+      const [, bt] = (0, dt.useState)(null);
+      return (0, dt.useEffect)((() => {
+        if (0 === tt) return;
+        const dt = window.setInterval((() => {
+          const dt = jt(tt);
+          bt((jt => (null === jt || void 0 === jt ? void 0 : jt.endsAt) === tt && jt.value === dt ? jt : {
+            endsAt: tt,
+            value: dt
           }))
         }), 250);
         return () => {
-          window.clearInterval(eb)
+          window.clearInterval(dt)
         }
-      }), [bb, wb]), wb(bb)
+      }), [tt, jt]), jt(tt)
     }
 
-    function lb(bb) {
-      return (bb - performance.now()) / 1e3
+    function Qt(tt) {
+      return (tt - performance.now()) / 1e3
     }
 
-    function Lb(bb) {
-      return Math.max(0, Math.ceil(lb(bb)))
+    function Ct(tt) {
+      return Math.max(0, Math.ceil(Qt(tt)))
     }
   },
-  37952: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Hb
+  38180: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => qt
     });
-    const eb = [{
+    const dt = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -67,79 +67,79 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function Hb(bb, wb, Mb) {
-      const Hb = Math.abs(bb - wb),
-        pb = Date.now() - Mb;
-      for (const Vb of eb)
-        if (bb < Vb.maxDist) return Hb >= Vb.hardUpdateDist || pb > Vb.timeBetweenSoftChecks && Hb >= Vb.softUpdateDist;
+    function qt(tt, jt, bt) {
+      const qt = Math.abs(tt - jt),
+        Kt = Date.now() - bt;
+      for (const Wt of dt)
+        if (tt < Wt.maxDist) return qt >= Wt.hardUpdateDist || Kt > Wt.timeBetweenSoftChecks && qt >= Wt.softUpdateDist;
       return !1
     }
   },
-  39714: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Vb,
-      f: () => gb
+  39955: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Wt,
+      d: () => Dt
     });
-    var eb = Mb(382),
-      Hb = Mb(35334),
-      pb = Mb(4659);
+    var dt = bt(348),
+      qt = bt(35472),
+      Kt = bt(4507);
 
-    function Vb(bb) {
-      const wb = (0, pb.c)(bb);
-      return (0, eb._b)(bb, void 0 === wb ? void 0 : (0, Hb.displayNameOf)(wb))
+    function Wt(tt) {
+      const jt = (0, Kt.b)(tt);
+      return (0, dt.$b)(tt, void 0 === jt ? void 0 : (0, qt.displayNameOf)(jt))
     }
 
-    function gb(bb, wb) {
-      return bb(Vb(wb))
+    function Dt(tt, jt) {
+      return tt(Wt(jt))
     }
   },
-  39721: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => pb,
-      h: () => gb,
-      l: () => Vb
+  39957: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Kt,
+      h: () => Dt,
+      j: () => Wt
     });
-    var eb = Mb(3639);
-    const Hb = "(max-height: 420px), (max-width: 650px)";
+    var dt = bt(3512);
+    const qt = "(max-height: 420px), (max-width: 650px)";
 
-    function pb() {
-      return (0, eb.c)(Hb)
+    function Kt() {
+      return (0, dt.c)(qt)
     }
 
-    function Vb(bb) {
-      return (0, eb.g)(Hb, bb)
+    function Wt(tt) {
+      return (0, dt.i)(qt, tt)
     }
 
-    function gb() {
-      return (0, eb.e)(Hb)
+    function Dt() {
+      return (0, dt.f)(qt)
     }
   },
-  39723: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Vb,
-      f: () => pb
+  39960: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Wt,
+      f: () => Kt
     });
-    const eb = new WeakMap;
+    const dt = new WeakMap;
 
-    function Hb(bb) {
-      let wb = eb.get(bb);
-      return wb || (wb = {
-        hidden: bb.hidden,
+    function qt(tt) {
+      let jt = dt.get(tt);
+      return jt || (jt = {
+        hidden: tt.hidden,
         x: NaN,
         y: NaN
-      }, eb.set(bb, wb)), wb
+      }, dt.set(tt, jt)), jt
     }
 
-    function pb(bb, wb) {
-      const Mb = Hb(bb);
-      Mb.hidden !== wb && (Mb.hidden = wb, bb.hidden = wb)
+    function Kt(tt, jt) {
+      const bt = qt(tt);
+      bt.hidden !== jt && (bt.hidden = jt, tt.hidden = jt)
     }
 
-    function Vb(bb, wb, Mb) {
-      const eb = Hb(bb);
-      eb.x === wb && eb.y === Mb || (eb.x = wb, eb.y = Mb, bb.style.translate = `${wb}vw ${Mb}vh`)
+    function Wt(tt, jt, bt) {
+      const dt = qt(tt);
+      dt.x === jt && dt.y === bt || (dt.x = jt, dt.y = bt, tt.style.translate = `${jt}vw ${bt}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

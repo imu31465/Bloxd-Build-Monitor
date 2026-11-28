@@ -1,582 +1,582 @@
 export const id = 634;
 export const ids = [634];
 export const modules = {
-  54094: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      ReadExrDataAsync: () => Ow,
-      _ExrTextureLoader: () => Iw
+  54251: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      ReadExrDataAsync: () => Vj,
+      _ExrTextureLoader: () => Jj
     });
-    var eb = Mb(39971),
-      Hb = Mb(38322),
-      pb = Mb(41742);
-    const Vb = 4,
-      gb = 4,
-      lb = 1,
-      Lb = 2,
-      Ib = 8,
-      Ob = 65536,
-      Ub = Ob >> 3,
-      tb = 14,
-      Cb = 65537,
-      Eb = 1 << tb,
-      Fb = Eb - 1,
-      Bb = 59,
-      sb = 63,
-      mb = 2 + sb - Bb;
-    var hb, zb;
+    var dt = bt(40187),
+      qt = bt(38584),
+      Kt = bt(41882);
+    const Wt = 4,
+      Dt = 4,
+      Qt = 1,
+      Ct = 2,
+      Jt = 8,
+      Vt = 65536,
+      pt = Vt >> 3,
+      It = 14,
+      Tt = 65537,
+      nt = 1 << It,
+      ot = nt - 1,
+      rt = 59,
+      it = 63,
+      Rt = 2 + it - rt;
+    var zt, lt;
 
-    function Xb(bb, wb) {
-      const Mb = new Uint8Array(bb);
-      let eb = 0;
-      for (; 0 != Mb[wb.value + eb];) eb += 1;
-      const Hb = (new TextDecoder).decode(Mb.slice(wb.value, wb.value + eb));
-      return wb.value = wb.value + eb + 1, Hb
+    function Bt(tt, jt) {
+      const bt = new Uint8Array(tt);
+      let dt = 0;
+      for (; 0 != bt[jt.value + dt];) dt += 1;
+      const qt = (new TextDecoder).decode(bt.slice(jt.value, jt.value + dt));
+      return jt.value = jt.value + dt + 1, qt
     }
 
-    function xb(bb, wb) {
-      const Mb = bb.getInt32(wb.value, !0);
-      return wb.value += Vb, Mb
+    function Yt(tt, jt) {
+      const bt = tt.getInt32(jt.value, !0);
+      return jt.value += Wt, bt
     }
 
-    function jb(bb, wb) {
-      const Mb = bb.getUint32(wb.value, !0);
-      return wb.value += Vb, Mb
+    function Nt(tt, jt) {
+      const bt = tt.getUint32(jt.value, !0);
+      return jt.value += Wt, bt
     }
 
-    function Kb(bb, wb) {
-      const Mb = bb.getUint8(wb.value);
-      return wb.value += lb, Mb
+    function vt(tt, jt) {
+      const bt = tt.getUint8(jt.value);
+      return jt.value += Qt, bt
     }
 
-    function rb(bb, wb) {
-      const Mb = bb.getUint16(wb.value, !0);
-      return wb.value += Lb, Mb
+    function Ot(tt, jt) {
+      const bt = tt.getUint16(jt.value, !0);
+      return jt.value += Ct, bt
     }
 
-    function Rb(bb, wb) {
-      const Mb = bb[wb.value];
-      return wb.value += lb, Mb
+    function St(tt, jt) {
+      const bt = tt[jt.value];
+      return jt.value += Qt, bt
     }
 
-    function Db(bb, wb) {
-      let Mb;
-      return Mb = "getBigInt64" in DataView.prototype ? Number(bb.getBigInt64(wb.value, !0)) : bb.getUint32(wb.value + 4, !0) + Number(bb.getUint32(wb.value, !0) << 32), wb.value += Ib, Mb
+    function Mt(tt, jt) {
+      let bt;
+      return bt = "getBigInt64" in DataView.prototype ? Number(tt.getBigInt64(jt.value, !0)) : tt.getUint32(jt.value + 4, !0) + Number(tt.getUint32(jt.value, !0) << 32), jt.value += Jt, bt
     }
 
-    function cb(bb, wb) {
-      const Mb = bb.getFloat32(wb.value, !0);
-      return wb.value += gb, Mb
+    function Ht(tt, jt) {
+      const bt = tt.getFloat32(jt.value, !0);
+      return jt.value += Dt, bt
     }
 
-    function Yb(bb, wb) {
-      return (0, pb.c)(rb(bb, wb))
+    function ct(tt, jt) {
+      return (0, Kt.c)(Ot(tt, jt))
     }
 
-    function Zb(bb, wb) {
-      return (0, pb.i)((0, Hb.Clamp)(cb(bb, wb), -pb.e, pb.e))
+    function st(tt, jt) {
+      return (0, Kt.g)((0, qt.Clamp)(Ht(tt, jt), -Kt.f, Kt.f))
     }
 
-    function fb(bb, wb, Mb, eb) {
-      switch (Mb) {
+    function mt(tt, jt, bt, dt) {
+      switch (bt) {
         case "string":
         case "stringvector":
         case "iccProfile":
-          return function(bb, wb, Mb) {
-            const eb = (new TextDecoder).decode(new Uint8Array(bb).slice(wb.value, wb.value + Mb));
-            return wb.value = wb.value + Mb, eb
-          }(bb.buffer, wb, eb);
+          return function(tt, jt, bt) {
+            const dt = (new TextDecoder).decode(new Uint8Array(tt).slice(jt.value, jt.value + bt));
+            return jt.value = jt.value + bt, dt
+          }(tt.buffer, jt, dt);
         case "chlist":
-          return function(bb, wb, Mb) {
-            const eb = wb.value,
-              Hb = [];
-            for (; wb.value < eb + Mb - 1;) {
-              const Mb = Xb(bb.buffer, wb),
-                eb = xb(bb, wb),
-                pb = Kb(bb, wb);
-              wb.value += 3;
-              const Vb = xb(bb, wb),
-                gb = xb(bb, wb);
-              Hb.push({
-                name: Mb,
-                pixelType: eb,
-                pLinear: pb,
-                xSampling: Vb,
-                ySampling: gb
+          return function(tt, jt, bt) {
+            const dt = jt.value,
+              qt = [];
+            for (; jt.value < dt + bt - 1;) {
+              const bt = Bt(tt.buffer, jt),
+                dt = Yt(tt, jt),
+                Kt = vt(tt, jt);
+              jt.value += 3;
+              const Wt = Yt(tt, jt),
+                Dt = Yt(tt, jt);
+              qt.push({
+                name: bt,
+                pixelType: dt,
+                pLinear: Kt,
+                xSampling: Wt,
+                ySampling: Dt
               })
             }
-            return wb.value += 1, Hb
-          }(bb, wb, eb);
+            return jt.value += 1, qt
+          }(tt, jt, dt);
         case "chromaticities":
-          return function(bb, wb) {
+          return function(tt, jt) {
             return {
-              redX: cb(bb, wb),
-              redY: cb(bb, wb),
-              greenX: cb(bb, wb),
-              greenY: cb(bb, wb),
-              blueX: cb(bb, wb),
-              blueY: cb(bb, wb),
-              whiteX: cb(bb, wb),
-              whiteY: cb(bb, wb)
+              redX: Ht(tt, jt),
+              redY: Ht(tt, jt),
+              greenX: Ht(tt, jt),
+              greenY: Ht(tt, jt),
+              blueX: Ht(tt, jt),
+              blueY: Ht(tt, jt),
+              whiteX: Ht(tt, jt),
+              whiteY: Ht(tt, jt)
             }
-          }(bb, wb);
+          }(tt, jt);
         case "compression":
-          return function(bb, wb) {
-            return Kb(bb, wb)
-          }(bb, wb);
+          return function(tt, jt) {
+            return vt(tt, jt)
+          }(tt, jt);
         case "box2i":
-          return function(bb, wb) {
+          return function(tt, jt) {
             return {
-              xMin: xb(bb, wb),
-              yMin: xb(bb, wb),
-              xMax: xb(bb, wb),
-              yMax: xb(bb, wb)
+              xMin: Yt(tt, jt),
+              yMin: Yt(tt, jt),
+              xMax: Yt(tt, jt),
+              yMax: Yt(tt, jt)
             }
-          }(bb, wb);
+          }(tt, jt);
         case "lineOrder":
-          return function(bb, wb) {
-            const Mb = Kb(bb, wb);
-            return zb[Mb]
-          }(bb, wb);
+          return function(tt, jt) {
+            const bt = vt(tt, jt);
+            return lt[bt]
+          }(tt, jt);
         case "float":
-          return cb(bb, wb);
+          return Ht(tt, jt);
         case "v2f":
-          return function(bb, wb) {
-            return [cb(bb, wb), cb(bb, wb)]
-          }(bb, wb);
+          return function(tt, jt) {
+            return [Ht(tt, jt), Ht(tt, jt)]
+          }(tt, jt);
         case "v3f":
-          return function(bb, wb) {
-            return [cb(bb, wb), cb(bb, wb), cb(bb, wb)]
-          }(bb, wb);
+          return function(tt, jt) {
+            return [Ht(tt, jt), Ht(tt, jt), Ht(tt, jt)]
+          }(tt, jt);
         case "int":
-          return xb(bb, wb);
+          return Yt(tt, jt);
         case "rational":
-          return function(bb, wb) {
-            return [xb(bb, wb), jb(bb, wb)]
-          }(bb, wb);
+          return function(tt, jt) {
+            return [Yt(tt, jt), Nt(tt, jt)]
+          }(tt, jt);
         case "timecode":
-          return function(bb, wb) {
-            return [jb(bb, wb), jb(bb, wb)]
-          }(bb, wb);
+          return function(tt, jt) {
+            return [Nt(tt, jt), Nt(tt, jt)]
+          }(tt, jt);
         case "preview":
-          return wb.value += eb, "skipped";
+          return jt.value += dt, "skipped";
         default:
-          return void(wb.value += eb)
+          return void(jt.value += dt)
       }
     }
 
-    function Ab(bb) {
-      for (let wb = 1; wb < bb.length; wb++) {
-        const Mb = bb[wb - 1] + bb[wb] - 128;
-        bb[wb] = Mb
+    function et(tt) {
+      for (let jt = 1; jt < tt.length; jt++) {
+        const bt = tt[jt - 1] + tt[jt] - 128;
+        tt[jt] = bt
       }
     }
 
-    function Wb(bb, wb) {
-      let Mb = 0,
-        eb = Math.floor((bb.length + 1) / 2),
-        Hb = 0;
-      const pb = bb.length - 1;
-      for (; !(Hb > pb) && (wb[Hb++] = bb[Mb++], !(Hb > pb));) wb[Hb++] = bb[eb++]
-    }! function(bb) {
-      bb[bb.NO_COMPRESSION = 0] = "NO_COMPRESSION", bb[bb.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", bb[bb.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", bb[bb.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", bb[bb.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", bb[bb.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(hb || (hb = {})),
-    function(bb) {
-      bb[bb.INCREASING_Y = 0] = "INCREASING_Y", bb[bb.DECREASING_Y = 1] = "DECREASING_Y"
-    }(zb || (zb = {}));
-    const Jb = 20000630;
+    function Ut(tt, jt) {
+      let bt = 0,
+        dt = Math.floor((tt.length + 1) / 2),
+        qt = 0;
+      const Kt = tt.length - 1;
+      for (; !(qt > Kt) && (jt[qt++] = tt[bt++], !(qt > Kt));) jt[qt++] = tt[dt++]
+    }! function(tt) {
+      tt[tt.NO_COMPRESSION = 0] = "NO_COMPRESSION", tt[tt.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", tt[tt.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", tt[tt.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", tt[tt.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", tt[tt.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(zt || (zt = {})),
+    function(tt) {
+      tt[tt.INCREASING_Y = 0] = "INCREASING_Y", tt[tt.DECREASING_Y = 1] = "DECREASING_Y"
+    }(lt || (lt = {}));
+    const Gt = 20000630;
 
-    function Sb(bb, wb) {
-      if (bb.getUint32(0, !0) != Jb) throw new Error("Incorrect OpenEXR format");
-      const Mb = bb.getUint8(4),
-        Hb = bb.getUint8(5),
-        pb = {
-          singleTile: !!(2 & Hb),
-          longName: !!(4 & Hb),
-          deepFormat: !!(8 & Hb),
-          multiPart: !!(16 & Hb)
+    function xt(tt, jt) {
+      if (tt.getUint32(0, !0) != Gt) throw new Error("Incorrect OpenEXR format");
+      const bt = tt.getUint8(4),
+        qt = tt.getUint8(5),
+        Kt = {
+          singleTile: !!(2 & qt),
+          longName: !!(4 & qt),
+          deepFormat: !!(8 & qt),
+          multiPart: !!(16 & qt)
         };
-      wb.value = 8;
-      const Vb = {};
-      let gb = !0;
-      for (; gb;) {
-        const Mb = Xb(bb.buffer, wb);
-        if (Mb) {
-          const Hb = Xb(bb.buffer, wb),
-            pb = fb(bb, wb, Hb, jb(bb, wb));
-          void 0 === pb ? eb.b.Warn(`Unknown header attribute type ${Hb}'.`) : Vb[Mb] = pb
-        } else gb = !1
+      jt.value = 8;
+      const Wt = {};
+      let Dt = !0;
+      for (; Dt;) {
+        const bt = Bt(tt.buffer, jt);
+        if (bt) {
+          const qt = Bt(tt.buffer, jt),
+            Kt = mt(tt, jt, qt, Nt(tt, jt));
+          void 0 === Kt ? dt.d.Warn(`Unknown header attribute type ${qt}'.`) : Wt[bt] = Kt
+        } else Dt = !1
       }
-      if (0 != (-5 & Hb)) throw new Error("Unsupported file format");
+      if (0 != (-5 & qt)) throw new Error("Unsupported file format");
       return {
-        version: Mb,
-        spec: pb,
-        ...Vb
-      }
-    }
-    const Nb = 32768,
-      vb = 65535;
-
-    function Qb(bb, wb, Mb, eb, Hb) {
-      for (; Mb < bb;) wb = wb << 8 | Rb(eb, Hb), Mb += 8;
-      return {
-        l: wb >> (Mb -= bb) & (1 << bb) - 1,
-        c: wb,
-        lc: Mb
+        version: bt,
+        spec: Kt,
+        ...Wt
       }
     }
+    const ht = 32768,
+      Zt = 65535;
 
-    function Gb(bb, wb, Mb, eb) {
+    function Pt(tt, jt, bt, dt, qt) {
+      for (; bt < tt;) jt = jt << 8 | St(dt, qt), bt += 8;
       return {
-        c: bb = bb << 8 | Rb(Mb, eb),
-        lc: wb += 8
+        l: jt >> (bt -= tt) & (1 << tt) - 1,
+        c: jt,
+        lc: bt
       }
     }
 
-    function qb(bb, wb, Mb, eb, Hb, pb, Vb, gb, lb) {
-      if (bb == wb) {
-        if (eb < 8) {
-          const bb = Gb(Mb, eb, Hb, pb);
-          Mb = bb.c, eb = bb.lc
+    function ut(tt, jt, bt, dt) {
+      return {
+        c: tt = tt << 8 | St(bt, dt),
+        lc: jt += 8
+      }
+    }
+
+    function gt(tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt) {
+      if (tt == jt) {
+        if (dt < 8) {
+          const tt = ut(bt, dt, qt, Kt);
+          bt = tt.c, dt = tt.lc
         }
-        let bb = Mb >> (eb -= 8);
-        if (bb = new Uint8Array([bb])[0], gb.value + bb > lb) return null;
-        const wb = Vb[gb.value - 1];
-        for (; bb-- > 0;) Vb[gb.value++] = wb
+        let tt = bt >> (dt -= 8);
+        if (tt = new Uint8Array([tt])[0], Dt.value + tt > Qt) return null;
+        const jt = Wt[Dt.value - 1];
+        for (; tt-- > 0;) Wt[Dt.value++] = jt
       } else {
-        if (!(gb.value < lb)) return null;
-        Vb[gb.value++] = bb
+        if (!(Dt.value < Qt)) return null;
+        Wt[Dt.value++] = tt
       }
       return {
-        c: Mb,
-        lc: eb
+        c: bt,
+        lc: dt
       }
     }
-    const ab = new Array(59);
+    const Xt = new Array(59);
 
-    function ib(bb, wb, Mb, eb, Hb, pb) {
-      const Vb = wb;
-      let gb = 0,
-        lb = 0;
-      for (; eb <= Hb; eb++) {
-        if (Vb.value - wb.value > Mb) return;
-        let Lb = Qb(6, gb, lb, bb, Vb);
-        const Ib = Lb.l;
-        if (gb = Lb.c, lb = Lb.lc, pb[eb] = Ib, Ib == sb) {
-          if (Vb.value - wb.value > Mb) throw new Error("Error in HufUnpackEncTable");
-          Lb = Qb(8, gb, lb, bb, Vb);
-          let Ib = Lb.l + mb;
-          if (gb = Lb.c, lb = Lb.lc, eb + Ib > Hb + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; Ib--;) pb[eb++] = 0;
-          eb--
-        } else if (Ib >= Bb) {
-          let bb = Ib - Bb + 2;
-          if (eb + bb > Hb + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; bb--;) pb[eb++] = 0;
-          eb--
+    function Et(tt, jt, bt, dt, qt, Kt) {
+      const Wt = jt;
+      let Dt = 0,
+        Qt = 0;
+      for (; dt <= qt; dt++) {
+        if (Wt.value - jt.value > bt) return;
+        let Ct = Pt(6, Dt, Qt, tt, Wt);
+        const Jt = Ct.l;
+        if (Dt = Ct.c, Qt = Ct.lc, Kt[dt] = Jt, Jt == it) {
+          if (Wt.value - jt.value > bt) throw new Error("Error in HufUnpackEncTable");
+          Ct = Pt(8, Dt, Qt, tt, Wt);
+          let Jt = Ct.l + Rt;
+          if (Dt = Ct.c, Qt = Ct.lc, dt + Jt > qt + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; Jt--;) Kt[dt++] = 0;
+          dt--
+        } else if (Jt >= rt) {
+          let tt = Jt - rt + 2;
+          if (dt + tt > qt + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; tt--;) Kt[dt++] = 0;
+          dt--
         }
-      }! function(bb) {
-        for (let Mb = 0; Mb <= 58; ++Mb) ab[Mb] = 0;
-        for (let Mb = 0; Mb < Cb; ++Mb) ab[bb[Mb]] += 1;
-        let wb = 0;
-        for (let Mb = 58; Mb > 0; --Mb) {
-          const bb = wb + ab[Mb] >> 1;
-          ab[Mb] = wb, wb = bb
+      }! function(tt) {
+        for (let bt = 0; bt <= 58; ++bt) Xt[bt] = 0;
+        for (let bt = 0; bt < Tt; ++bt) Xt[tt[bt]] += 1;
+        let jt = 0;
+        for (let bt = 58; bt > 0; --bt) {
+          const tt = jt + Xt[bt] >> 1;
+          Xt[bt] = jt, jt = tt
         }
-        for (let Mb = 0; Mb < Cb; ++Mb) {
-          const wb = bb[Mb];
-          wb > 0 && (bb[Mb] = wb | ab[wb]++ << 6)
+        for (let bt = 0; bt < Tt; ++bt) {
+          const jt = tt[bt];
+          jt > 0 && (tt[bt] = jt | Xt[jt]++ << 6)
         }
-      }(pb)
+      }(Kt)
     }
 
-    function ub(bb) {
-      return 63 & bb
+    function Ft(tt) {
+      return 63 & tt
     }
 
-    function db(bb) {
-      return bb >> 6
+    function yt(tt) {
+      return tt >> 6
     }
 
-    function Pb(bb, wb, Mb, eb, Hb, pb) {
-      const Vb = Mb.value,
-        gb = jb(wb, Mb),
-        lb = jb(wb, Mb);
-      Mb.value += 4;
-      const Lb = jb(wb, Mb);
-      if (Mb.value += 4, gb < 0 || gb >= Cb || lb < 0 || lb >= Cb) throw new Error("Wrong HUF_ENCSIZE");
-      const Ib = new Array(Cb),
-        Ob = new Array(Eb);
-      ! function(bb) {
-        for (let wb = 0; wb < Eb; wb++) bb[wb] = {}, bb[wb].len = 0, bb[wb].lit = 0, bb[wb].p = null
-      }(Ob);
-      if (ib(bb, Mb, eb - (Mb.value - Vb), gb, lb, Ib), Lb > 8 * (eb - (Mb.value - Vb))) throw new Error("Wrong hufUncompress");
-      ! function(bb, wb, Mb, eb) {
-        for (; wb <= Mb; wb++) {
-          const Mb = db(bb[wb]),
-            Hb = ub(bb[wb]);
-          if (Mb >> Hb) throw new Error("Invalid table entry");
-          if (Hb > tb) {
-            const bb = eb[Mb >> Hb - tb];
-            if (bb.len) throw new Error("Invalid table entry");
-            if (bb.lit++, bb.p) {
-              const wb = bb.p;
-              bb.p = new Array(bb.lit);
-              for (let Mb = 0; Mb < bb.lit - 1; ++Mb) bb.p[Mb] = wb[Mb]
-            } else bb.p = new Array(1);
-            bb.p[bb.lit - 1] = wb
-          } else if (Hb) {
-            let bb = 0;
-            for (let pb = 1 << tb - Hb; pb > 0; pb--) {
-              const pb = eb[(Mb << tb - Hb) + bb];
-              if (pb.len || pb.p) throw new Error("Invalid table entry");
-              pb.len = Hb, pb.lit = wb, bb++
+    function Lt(tt, jt, bt, dt, qt, Kt) {
+      const Wt = bt.value,
+        Dt = Nt(jt, bt),
+        Qt = Nt(jt, bt);
+      bt.value += 4;
+      const Ct = Nt(jt, bt);
+      if (bt.value += 4, Dt < 0 || Dt >= Tt || Qt < 0 || Qt >= Tt) throw new Error("Wrong HUF_ENCSIZE");
+      const Jt = new Array(Tt),
+        Vt = new Array(nt);
+      ! function(tt) {
+        for (let jt = 0; jt < nt; jt++) tt[jt] = {}, tt[jt].len = 0, tt[jt].lit = 0, tt[jt].p = null
+      }(Vt);
+      if (Et(tt, bt, dt - (bt.value - Wt), Dt, Qt, Jt), Ct > 8 * (dt - (bt.value - Wt))) throw new Error("Wrong hufUncompress");
+      ! function(tt, jt, bt, dt) {
+        for (; jt <= bt; jt++) {
+          const bt = yt(tt[jt]),
+            qt = Ft(tt[jt]);
+          if (bt >> qt) throw new Error("Invalid table entry");
+          if (qt > It) {
+            const tt = dt[bt >> qt - It];
+            if (tt.len) throw new Error("Invalid table entry");
+            if (tt.lit++, tt.p) {
+              const jt = tt.p;
+              tt.p = new Array(tt.lit);
+              for (let bt = 0; bt < tt.lit - 1; ++bt) tt.p[bt] = jt[bt]
+            } else tt.p = new Array(1);
+            tt.p[tt.lit - 1] = jt
+          } else if (qt) {
+            let tt = 0;
+            for (let Kt = 1 << It - qt; Kt > 0; Kt--) {
+              const Kt = dt[(bt << It - qt) + tt];
+              if (Kt.len || Kt.p) throw new Error("Invalid table entry");
+              Kt.len = qt, Kt.lit = jt, tt++
             }
           }
         }
-      }(Ib, gb, lb, Ob),
-      function(bb, wb, Mb, eb, Hb, pb, Vb, gb, lb) {
-        let Lb = 0,
-          Ib = 0;
-        const Ob = Vb,
-          Ub = Math.trunc(eb.value + (Hb + 7) / 8);
-        for (; eb.value < Ub;) {
-          let Hb = Gb(Lb, Ib, Mb, eb);
-          for (Lb = Hb.c, Ib = Hb.lc; Ib >= tb;) {
-            const Vb = wb[Lb >> Ib - tb & Fb];
-            if (Vb.len) {
-              Ib -= Vb.len;
-              const bb = qb(Vb.lit, pb, Lb, Ib, Mb, eb, gb, lb, Ob);
-              bb && (Lb = bb.c, Ib = bb.lc)
+      }(Jt, Dt, Qt, Vt),
+      function(tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt) {
+        let Ct = 0,
+          Jt = 0;
+        const Vt = Wt,
+          pt = Math.trunc(dt.value + (qt + 7) / 8);
+        for (; dt.value < pt;) {
+          let qt = ut(Ct, Jt, bt, dt);
+          for (Ct = qt.c, Jt = qt.lc; Jt >= It;) {
+            const Wt = jt[Ct >> Jt - It & ot];
+            if (Wt.len) {
+              Jt -= Wt.len;
+              const tt = gt(Wt.lit, Kt, Ct, Jt, bt, dt, Dt, Qt, Vt);
+              tt && (Ct = tt.c, Jt = tt.lc)
             } else {
-              if (!Vb.p) throw new Error("hufDecode issues");
-              let wb;
-              for (wb = 0; wb < Vb.lit; wb++) {
-                const tb = ub(bb[Vb.p[wb]]);
-                for (; Ib < tb && eb.value < Ub;) Hb = Gb(Lb, Ib, Mb, eb), Lb = Hb.c, Ib = Hb.lc;
-                if (Ib >= tb && db(bb[Vb.p[wb]]) == (Lb >> Ib - tb & (1 << tb) - 1)) {
-                  Ib -= tb;
-                  const bb = qb(Vb.p[wb], pb, Lb, Ib, Mb, eb, gb, lb, Ob);
-                  bb && (Lb = bb.c, Ib = bb.lc);
+              if (!Wt.p) throw new Error("hufDecode issues");
+              let jt;
+              for (jt = 0; jt < Wt.lit; jt++) {
+                const It = Ft(tt[Wt.p[jt]]);
+                for (; Jt < It && dt.value < pt;) qt = ut(Ct, Jt, bt, dt), Ct = qt.c, Jt = qt.lc;
+                if (Jt >= It && yt(tt[Wt.p[jt]]) == (Ct >> Jt - It & (1 << It) - 1)) {
+                  Jt -= It;
+                  const tt = gt(Wt.p[jt], Kt, Ct, Jt, bt, dt, Dt, Qt, Vt);
+                  tt && (Ct = tt.c, Jt = tt.lc);
                   break
                 }
               }
-              if (wb == Vb.lit) throw new Error("HufDecode issues")
+              if (jt == Wt.lit) throw new Error("HufDecode issues")
             }
           }
         }
-        const Cb = 8 - Hb & 7;
-        for (Lb >>= Cb, Ib -= Cb; Ib > 0;) {
-          const bb = wb[Lb << tb - Ib & Fb];
-          if (!bb.len) throw new Error("HufDecode issues");
+        const Tt = 8 - qt & 7;
+        for (Ct >>= Tt, Jt -= Tt; Jt > 0;) {
+          const tt = jt[Ct << It - Jt & ot];
+          if (!tt.len) throw new Error("HufDecode issues");
           {
-            Ib -= bb.len;
-            const wb = qb(bb.lit, pb, Lb, Ib, Mb, eb, gb, lb, Ob);
-            wb && (Lb = wb.c, Ib = wb.lc)
+            Jt -= tt.len;
+            const jt = gt(tt.lit, Kt, Ct, Jt, bt, dt, Dt, Qt, Vt);
+            jt && (Ct = jt.c, Jt = jt.lc)
           }
         }
-      }(Ib, Ob, bb, Mb, Lb, lb, pb, Hb, {
+      }(Jt, Vt, tt, bt, Ct, Qt, Kt, qt, {
         value: 0
       })
     }
 
-    function nb(bb) {
-      return 65535 & bb
+    function kt(tt) {
+      return 65535 & tt
     }
 
-    function yb(bb) {
-      const wb = nb(bb);
-      return wb > 32767 ? wb - 65536 : wb
+    function ft(tt) {
+      const jt = kt(tt);
+      return jt > 32767 ? jt - 65536 : jt
     }
 
-    function ob(bb, wb) {
-      const Mb = yb(bb),
-        eb = yb(wb),
-        Hb = Mb + (1 & eb) + (eb >> 1);
+    function wt(tt, jt) {
+      const bt = ft(tt),
+        dt = ft(jt),
+        qt = bt + (1 & dt) + (dt >> 1);
       return {
-        a: Hb,
-        b: Hb - eb
+        a: qt,
+        b: qt - dt
       }
     }
 
-    function Tb(bb, wb) {
-      const Mb = nb(bb),
-        eb = nb(wb),
-        Hb = Mb - (eb >> 1) & vb;
+    function At(tt, jt) {
+      const bt = kt(tt),
+        dt = kt(jt),
+        qt = bt - (dt >> 1) & Zt;
       return {
-        a: eb + Hb - Nb & vb,
-        b: Hb
+        a: dt + qt - ht & Zt,
+        b: qt
       }
     }
 
-    function kb(bb, wb, Mb, eb, Hb, pb, Vb) {
-      const gb = Vb < 16384,
-        lb = Mb > Hb ? Hb : Mb;
-      let Lb, Ib, Ob = 1;
-      for (; Ob <= lb;) Ob <<= 1;
-      for (Ob >>= 1, Lb = Ob, Ob >>= 1; Ob >= 1;) {
-        Ib = 0;
-        const Vb = Ib + pb * (Hb - Lb),
-          lb = pb * Ob,
-          Ub = pb * Lb,
-          tb = eb * Ob,
-          Cb = eb * Lb;
-        let Eb, Fb, Bb, sb;
-        for (; Ib <= Vb; Ib += Ub) {
-          let Hb = Ib;
-          const pb = Ib + eb * (Mb - Lb);
-          for (; Hb <= pb; Hb += Cb) {
-            const Mb = Hb + tb,
-              eb = Hb + lb,
-              pb = eb + tb;
-            if (gb) {
-              let Vb = ob(bb[Hb + wb], bb[eb + wb]);
-              Eb = Vb.a, Bb = Vb.b, Vb = ob(bb[Mb + wb], bb[pb + wb]), Fb = Vb.a, sb = Vb.b, Vb = ob(Eb, Fb), bb[Hb + wb] = Vb.a, bb[Mb + wb] = Vb.b, Vb = ob(Bb, sb), bb[eb + wb] = Vb.a, bb[pb + wb] = Vb.b
+    function tj(tt, jt, bt, dt, qt, Kt, Wt) {
+      const Dt = Wt < 16384,
+        Qt = bt > qt ? qt : bt;
+      let Ct, Jt, Vt = 1;
+      for (; Vt <= Qt;) Vt <<= 1;
+      for (Vt >>= 1, Ct = Vt, Vt >>= 1; Vt >= 1;) {
+        Jt = 0;
+        const Wt = Jt + Kt * (qt - Ct),
+          Qt = Kt * Vt,
+          pt = Kt * Ct,
+          It = dt * Vt,
+          Tt = dt * Ct;
+        let nt, ot, rt, it;
+        for (; Jt <= Wt; Jt += pt) {
+          let qt = Jt;
+          const Kt = Jt + dt * (bt - Ct);
+          for (; qt <= Kt; qt += Tt) {
+            const bt = qt + It,
+              dt = qt + Qt,
+              Kt = dt + It;
+            if (Dt) {
+              let Wt = wt(tt[qt + jt], tt[dt + jt]);
+              nt = Wt.a, rt = Wt.b, Wt = wt(tt[bt + jt], tt[Kt + jt]), ot = Wt.a, it = Wt.b, Wt = wt(nt, ot), tt[qt + jt] = Wt.a, tt[bt + jt] = Wt.b, Wt = wt(rt, it), tt[dt + jt] = Wt.a, tt[Kt + jt] = Wt.b
             } else {
-              let Vb = Tb(bb[Hb + wb], bb[eb + wb]);
-              Eb = Vb.a, Bb = Vb.b, Vb = Tb(bb[Mb + wb], bb[pb + wb]), Fb = Vb.a, sb = Vb.b, Vb = Tb(Eb, Fb), bb[Hb + wb] = Vb.a, bb[Mb + wb] = Vb.b, Vb = Tb(Bb, sb), bb[eb + wb] = Vb.a, bb[pb + wb] = Vb.b
+              let Wt = At(tt[qt + jt], tt[dt + jt]);
+              nt = Wt.a, rt = Wt.b, Wt = At(tt[bt + jt], tt[Kt + jt]), ot = Wt.a, it = Wt.b, Wt = At(nt, ot), tt[qt + jt] = Wt.a, tt[bt + jt] = Wt.b, Wt = At(rt, it), tt[dt + jt] = Wt.a, tt[Kt + jt] = Wt.b
             }
           }
-          if (Mb & Ob) {
-            const Mb = Hb + lb;
-            let eb;
-            eb = gb ? ob(bb[Hb + wb], bb[Mb + wb]) : Tb(bb[Hb + wb], bb[Mb + wb]), Eb = eb.a, bb[Mb + wb] = eb.b, bb[Hb + wb] = Eb
+          if (bt & Vt) {
+            const bt = qt + Qt;
+            let dt;
+            dt = Dt ? wt(tt[qt + jt], tt[bt + jt]) : At(tt[qt + jt], tt[bt + jt]), nt = dt.a, tt[bt + jt] = dt.b, tt[qt + jt] = nt
           }
         }
-        if (Hb & Ob) {
-          let Hb = Ib;
-          const pb = Ib + eb * (Mb - Lb);
-          for (; Hb <= pb; Hb += Cb) {
-            const Mb = Hb + tb;
-            let eb;
-            eb = gb ? ob(bb[Hb + wb], bb[Mb + wb]) : Tb(bb[Hb + wb], bb[Mb + wb]), Eb = eb.a, bb[Mb + wb] = eb.b, bb[Hb + wb] = Eb
+        if (qt & Vt) {
+          let qt = Jt;
+          const Kt = Jt + dt * (bt - Ct);
+          for (; qt <= Kt; qt += Tt) {
+            const bt = qt + It;
+            let dt;
+            dt = Dt ? wt(tt[qt + jt], tt[bt + jt]) : At(tt[qt + jt], tt[bt + jt]), nt = dt.a, tt[bt + jt] = dt.b, tt[qt + jt] = nt
           }
         }
-        Lb = Ob, Ob >>= 1
+        Ct = Vt, Vt >>= 1
       }
-      return Ib
+      return Jt
     }
 
-    function bw(bb) {
-      return new DataView(bb.array.buffer, bb.offset.value, bb.size)
+    function jj(tt) {
+      return new DataView(tt.array.buffer, tt.offset.value, tt.size)
     }
 
-    function ww(bb) {
-      const wb = bb.viewer.buffer.slice(bb.offset.value, bb.offset.value + bb.size),
-        Mb = new Uint8Array(function(bb) {
-          let wb = bb.byteLength;
-          const Mb = [];
-          let eb = 0;
-          const Hb = new DataView(bb);
-          for (; wb > 0;) {
-            const bb = Hb.getInt8(eb++);
-            if (bb < 0) {
-              const pb = -bb;
-              wb -= pb + 1;
-              for (let bb = 0; bb < pb; bb++) Mb.push(Hb.getUint8(eb++))
+    function bj(tt) {
+      const jt = tt.viewer.buffer.slice(tt.offset.value, tt.offset.value + tt.size),
+        bt = new Uint8Array(function(tt) {
+          let jt = tt.byteLength;
+          const bt = [];
+          let dt = 0;
+          const qt = new DataView(tt);
+          for (; jt > 0;) {
+            const tt = qt.getInt8(dt++);
+            if (tt < 0) {
+              const Kt = -tt;
+              jt -= Kt + 1;
+              for (let tt = 0; tt < Kt; tt++) bt.push(qt.getUint8(dt++))
             } else {
-              const pb = bb;
-              wb -= 2;
-              const Vb = Hb.getUint8(eb++);
-              for (let bb = 0; bb < pb + 1; bb++) Mb.push(Vb)
+              const Kt = tt;
+              jt -= 2;
+              const Wt = qt.getUint8(dt++);
+              for (let tt = 0; tt < Kt + 1; tt++) bt.push(Wt)
             }
           }
-          return Mb
-        }(wb)),
-        eb = new Uint8Array(Mb.length);
-      return Ab(Mb), Wb(Mb, eb), new DataView(eb.buffer)
+          return bt
+        }(jt)),
+        dt = new Uint8Array(bt.length);
+      return et(bt), Ut(bt, dt), new DataView(dt.buffer)
     }
 
-    function Mw(bb) {
-      const wb = bb.array.slice(bb.offset.value, bb.offset.value + bb.size),
-        Mb = fflate.unzlibSync(wb),
-        eb = new Uint8Array(Mb.length);
-      return Ab(Mb), Wb(Mb, eb), new DataView(eb.buffer)
+    function dj(tt) {
+      const jt = tt.array.slice(tt.offset.value, tt.offset.value + tt.size),
+        bt = fflate.unzlibSync(jt),
+        dt = new Uint8Array(bt.length);
+      return et(bt), Ut(bt, dt), new DataView(dt.buffer)
     }
 
-    function ew(bb) {
-      const wb = bb.array.slice(bb.offset.value, bb.offset.value + bb.size),
-        Mb = fflate.unzlibSync(wb),
-        eb = bb.lines * bb.channels * bb.width,
-        Hb = 1 == bb.type ? new Uint16Array(eb) : new Uint32Array(eb);
-      let pb = 0,
-        Vb = 0;
-      const gb = new Array(4);
-      for (let lb = 0; lb < bb.lines; lb++)
-        for (let wb = 0; wb < bb.channels; wb++) {
-          let wb = 0;
-          switch (bb.type) {
+    function qj(tt) {
+      const jt = tt.array.slice(tt.offset.value, tt.offset.value + tt.size),
+        bt = fflate.unzlibSync(jt),
+        dt = tt.lines * tt.channels * tt.width,
+        qt = 1 == tt.type ? new Uint16Array(dt) : new Uint32Array(dt);
+      let Kt = 0,
+        Wt = 0;
+      const Dt = new Array(4);
+      for (let Qt = 0; Qt < tt.lines; Qt++)
+        for (let jt = 0; jt < tt.channels; jt++) {
+          let jt = 0;
+          switch (tt.type) {
             case 1:
-              gb[0] = pb, gb[1] = gb[0] + bb.width, pb = gb[1] + bb.width;
-              for (let eb = 0; eb < bb.width; ++eb) {
-                wb += Mb[gb[0]++] << 8 | Mb[gb[1]++], Hb[Vb] = wb, Vb++
+              Dt[0] = Kt, Dt[1] = Dt[0] + tt.width, Kt = Dt[1] + tt.width;
+              for (let dt = 0; dt < tt.width; ++dt) {
+                jt += bt[Dt[0]++] << 8 | bt[Dt[1]++], qt[Wt] = jt, Wt++
               }
               break;
             case 2:
-              gb[0] = pb, gb[1] = gb[0] + bb.width, gb[2] = gb[1] + bb.width, pb = gb[2] + bb.width;
-              for (let eb = 0; eb < bb.width; ++eb) {
-                wb += Mb[gb[0]++] << 24 | Mb[gb[1]++] << 16 | Mb[gb[2]++] << 8, Hb[Vb] = wb, Vb++
+              Dt[0] = Kt, Dt[1] = Dt[0] + tt.width, Dt[2] = Dt[1] + tt.width, Kt = Dt[2] + tt.width;
+              for (let dt = 0; dt < tt.width; ++dt) {
+                jt += bt[Dt[0]++] << 24 | bt[Dt[1]++] << 16 | bt[Dt[2]++] << 8, qt[Wt] = jt, Wt++
               }
           }
         }
-      return new DataView(Hb.buffer)
+      return new DataView(qt.buffer)
     }
 
-    function Hw(bb) {
-      const wb = bb.viewer,
-        Mb = {
-          value: bb.offset.value
+    function Kj(tt) {
+      const jt = tt.viewer,
+        bt = {
+          value: tt.offset.value
         },
-        eb = new Uint16Array(bb.width * bb.scanlineBlockSize * (bb.channels * bb.type)),
-        Hb = new Uint8Array(Ub);
-      let pb = 0;
-      const Vb = new Array(bb.channels);
-      for (let Lb = 0; Lb < bb.channels; Lb++) Vb[Lb] = {}, Vb[Lb].start = pb, Vb[Lb].end = Vb[Lb].start, Vb[Lb].nx = bb.width, Vb[Lb].ny = bb.lines, Vb[Lb].size = bb.type, pb += Vb[Lb].nx * Vb[Lb].ny * Vb[Lb].size;
-      const gb = rb(wb, Mb),
-        lb = rb(wb, Mb);
-      if (lb >= Ub) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (gb <= lb)
-        for (let Lb = 0; Lb < lb - gb + 1; Lb++) Hb[Lb + gb] = Kb(wb, Mb);
-      const Ib = new Uint16Array(Ob),
-        tb = function(bb, wb) {
-          let Mb = 0;
-          for (let Hb = 0; Hb < Ob; ++Hb)(0 == Hb || bb[Hb >> 3] & 1 << (7 & Hb)) && (wb[Mb++] = Hb);
-          const eb = Mb - 1;
-          for (; Mb < Ob;) wb[Mb++] = 0;
-          return eb
-        }(Hb, Ib),
-        Cb = jb(wb, Mb);
-      Pb(bb.array, wb, Mb, Cb, eb, pb);
-      for (let Lb = 0; Lb < bb.channels; ++Lb) {
-        const bb = Vb[Lb];
-        for (let wb = 0; wb < Vb[Lb].size; ++wb) kb(eb, bb.start + wb, bb.nx, bb.size, bb.ny, bb.nx * bb.size, tb)
-      }! function(bb, wb, Mb) {
-        for (let eb = 0; eb < Mb; ++eb) wb[eb] = bb[wb[eb]]
-      }(Ib, eb, pb);
-      let Eb = 0;
-      const Fb = new Uint8Array(eb.buffer.byteLength);
-      for (let Ob = 0; Ob < bb.lines; Ob++)
-        for (let wb = 0; wb < bb.channels; wb++) {
-          const bb = Vb[wb],
-            Mb = bb.nx * bb.size,
-            Hb = new Uint8Array(eb.buffer, bb.end * Lb, Mb * Lb);
-          Fb.set(Hb, Eb), Eb += Mb * Lb, bb.end += Mb
+        dt = new Uint16Array(tt.width * tt.scanlineBlockSize * (tt.channels * tt.type)),
+        qt = new Uint8Array(pt);
+      let Kt = 0;
+      const Wt = new Array(tt.channels);
+      for (let Ct = 0; Ct < tt.channels; Ct++) Wt[Ct] = {}, Wt[Ct].start = Kt, Wt[Ct].end = Wt[Ct].start, Wt[Ct].nx = tt.width, Wt[Ct].ny = tt.lines, Wt[Ct].size = tt.type, Kt += Wt[Ct].nx * Wt[Ct].ny * Wt[Ct].size;
+      const Dt = Ot(jt, bt),
+        Qt = Ot(jt, bt);
+      if (Qt >= pt) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (Dt <= Qt)
+        for (let Ct = 0; Ct < Qt - Dt + 1; Ct++) qt[Ct + Dt] = vt(jt, bt);
+      const Jt = new Uint16Array(Vt),
+        It = function(tt, jt) {
+          let bt = 0;
+          for (let qt = 0; qt < Vt; ++qt)(0 == qt || tt[qt >> 3] & 1 << (7 & qt)) && (jt[bt++] = qt);
+          const dt = bt - 1;
+          for (; bt < Vt;) jt[bt++] = 0;
+          return dt
+        }(qt, Jt),
+        Tt = Nt(jt, bt);
+      Lt(tt.array, jt, bt, Tt, dt, Kt);
+      for (let Ct = 0; Ct < tt.channels; ++Ct) {
+        const tt = Wt[Ct];
+        for (let jt = 0; jt < Wt[Ct].size; ++jt) tj(dt, tt.start + jt, tt.nx, tt.size, tt.ny, tt.nx * tt.size, It)
+      }! function(tt, jt, bt) {
+        for (let dt = 0; dt < bt; ++dt) jt[dt] = tt[jt[dt]]
+      }(Jt, dt, Kt);
+      let nt = 0;
+      const ot = new Uint8Array(dt.buffer.byteLength);
+      for (let Vt = 0; Vt < tt.lines; Vt++)
+        for (let jt = 0; jt < tt.channels; jt++) {
+          const tt = Wt[jt],
+            bt = tt.nx * tt.size,
+            qt = new Uint8Array(dt.buffer, tt.end * Ct, bt * Ct);
+          ot.set(qt, nt), nt += bt * Ct, tt.end += bt
         }
-      return new DataView(Fb.buffer)
+      return new DataView(ot.buffer)
     }
-    var pw, Vw = Mb(41771);
-    ! function(bb) {
-      bb[bb.Float = 0] = "Float", bb[bb.HalfFloat = 1] = "HalfFloat"
-    }(pw || (pw = {}));
-    class gw {}
-    async function lw(bb, wb, Mb, eb) {
-      const Hb = {
+    var Wj, Dj = bt(41912);
+    ! function(tt) {
+      tt[tt.Float = 0] = "Float", tt[tt.HalfFloat = 1] = "HalfFloat"
+    }(Wj || (Wj = {}));
+    class aj {}
+    async function Qj(tt, jt, bt, dt) {
+      const qt = {
         size: 0,
-        viewer: wb,
-        array: new Uint8Array(wb.buffer),
-        offset: Mb,
-        width: bb.dataWindow.xMax - bb.dataWindow.xMin + 1,
-        height: bb.dataWindow.yMax - bb.dataWindow.yMin + 1,
-        channels: bb.channels.length,
+        viewer: jt,
+        array: new Uint8Array(jt.buffer),
+        offset: bt,
+        width: tt.dataWindow.xMax - tt.dataWindow.xMin + 1,
+        height: tt.dataWindow.yMax - tt.dataWindow.yMin + 1,
+        channels: tt.channels.length,
         channelLineOffsets: {},
         scanOrder: () => 0,
         bytesPerLine: 0,
@@ -595,174 +595,174 @@ export const modules = {
         linearSpace: !1,
         textureType: 0
       };
-      switch (bb.compression) {
-        case hb.NO_COMPRESSION:
-          Hb.lines = 1, Hb.uncompress = bw;
+      switch (tt.compression) {
+        case zt.NO_COMPRESSION:
+          qt.lines = 1, qt.uncompress = jj;
           break;
-        case hb.RLE_COMPRESSION:
-          Hb.lines = 1, Hb.uncompress = ww;
+        case zt.RLE_COMPRESSION:
+          qt.lines = 1, qt.uncompress = bj;
           break;
-        case hb.ZIPS_COMPRESSION:
-          Hb.lines = 1, Hb.uncompress = Mw, await Vw.e.LoadScriptAsync(gw.FFLATEUrl);
+        case zt.ZIPS_COMPRESSION:
+          qt.lines = 1, qt.uncompress = dj, await Dj.e.LoadScriptAsync(aj.FFLATEUrl);
           break;
-        case hb.ZIP_COMPRESSION:
-          Hb.lines = 16, Hb.uncompress = Mw, await Vw.e.LoadScriptAsync(gw.FFLATEUrl);
+        case zt.ZIP_COMPRESSION:
+          qt.lines = 16, qt.uncompress = dj, await Dj.e.LoadScriptAsync(aj.FFLATEUrl);
           break;
-        case hb.PIZ_COMPRESSION:
-          Hb.lines = 32, Hb.uncompress = Hw;
+        case zt.PIZ_COMPRESSION:
+          qt.lines = 32, qt.uncompress = Kj;
           break;
-        case hb.PXR24_COMPRESSION:
-          Hb.lines = 16, Hb.uncompress = ew, await Vw.e.LoadScriptAsync(gw.FFLATEUrl);
+        case zt.PXR24_COMPRESSION:
+          qt.lines = 16, qt.uncompress = qj, await Dj.e.LoadScriptAsync(aj.FFLATEUrl);
           break;
         default:
-          throw new Error(hb[bb.compression] + " is unsupported")
+          throw new Error(zt[tt.compression] + " is unsupported")
       }
-      Hb.scanlineBlockSize = Hb.lines;
-      const pb = {};
-      for (const gb of bb.channels) switch (gb.name) {
+      qt.scanlineBlockSize = qt.lines;
+      const Kt = {};
+      for (const Dt of tt.channels) switch (Dt.name) {
         case "R":
         case "G":
         case "B":
         case "A":
         case "Y":
-          pb[gb.name] = !0, Hb.type = gb.pixelType
+          Kt[Dt.name] = !0, qt.type = Dt.pixelType
       }
-      let Vb = !1;
-      if (pb.R && pb.G && pb.B && pb.A) Hb.outputChannels = 4, Hb.decodeChannels = {
+      let Wt = !1;
+      if (Kt.R && Kt.G && Kt.B && Kt.A) qt.outputChannels = 4, qt.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (pb.R && pb.G && pb.B) Vb = !0, Hb.outputChannels = 4, Hb.decodeChannels = {
+      else if (Kt.R && Kt.G && Kt.B) Wt = !0, qt.outputChannels = 4, qt.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (pb.R && pb.G) Hb.outputChannels = 2, Hb.decodeChannels = {
+      else if (Kt.R && Kt.G) qt.outputChannels = 2, qt.decodeChannels = {
         R: 0,
         G: 1
       };
-      else if (pb.R) Hb.outputChannels = 1, Hb.decodeChannels = {
+      else if (Kt.R) qt.outputChannels = 1, qt.decodeChannels = {
         R: 0
       };
       else {
-        if (!pb.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        Hb.outputChannels = 1, Hb.decodeChannels = {
+        if (!Kt.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        qt.outputChannels = 1, qt.decodeChannels = {
           Y: 0
         }
       }
-      if (1 === Hb.type) switch (eb) {
-        case pw.Float:
-          Hb.getter = Yb, Hb.inputSize = Lb;
+      if (1 === qt.type) switch (dt) {
+        case Wj.Float:
+          qt.getter = ct, qt.inputSize = Ct;
           break;
-        case pw.HalfFloat:
-          Hb.getter = rb, Hb.inputSize = Lb
+        case Wj.HalfFloat:
+          qt.getter = Ot, qt.inputSize = Ct
       } else {
-        if (2 !== Hb.type) throw new Error("Unsupported pixelType " + Hb.type + " for " + bb.compression);
-        switch (eb) {
-          case pw.Float:
-            Hb.getter = cb, Hb.inputSize = gb;
+        if (2 !== qt.type) throw new Error("Unsupported pixelType " + qt.type + " for " + tt.compression);
+        switch (dt) {
+          case Wj.Float:
+            qt.getter = Ht, qt.inputSize = Dt;
             break;
-          case pw.HalfFloat:
-            Hb.getter = Zb, Hb.inputSize = gb
+          case Wj.HalfFloat:
+            qt.getter = st, qt.inputSize = Dt
         }
       }
-      Hb.blockCount = Hb.height / Hb.scanlineBlockSize;
-      for (let gb = 0; gb < Hb.blockCount; gb++) Db(wb, Mb);
-      const lb = Hb.width * Hb.height * Hb.outputChannels;
-      switch (eb) {
-        case pw.Float:
-          Hb.byteArray = new Float32Array(lb), Hb.textureType = 1, Vb && Hb.byteArray.fill(1, 0, lb);
+      qt.blockCount = qt.height / qt.scanlineBlockSize;
+      for (let Dt = 0; Dt < qt.blockCount; Dt++) Mt(jt, bt);
+      const Qt = qt.width * qt.height * qt.outputChannels;
+      switch (dt) {
+        case Wj.Float:
+          qt.byteArray = new Float32Array(Qt), qt.textureType = 1, Wt && qt.byteArray.fill(1, 0, Qt);
           break;
-        case pw.HalfFloat:
-          Hb.byteArray = new Uint16Array(lb), Hb.textureType = 2, Vb && Hb.byteArray.fill(15360, 0, lb);
+        case Wj.HalfFloat:
+          qt.byteArray = new Uint16Array(Qt), qt.textureType = 2, Wt && qt.byteArray.fill(15360, 0, Qt);
           break;
         default:
-          throw new Error("Unsupported type: " + eb)
+          throw new Error("Unsupported type: " + dt)
       }
-      let Ib = 0;
-      for (const gb of bb.channels) void 0 !== Hb.decodeChannels[gb.name] && (Hb.channelLineOffsets[gb.name] = Ib * Hb.width), Ib += 2 * gb.pixelType;
-      return Hb.bytesPerLine = Hb.width * Ib, Hb.outLineWidth = Hb.width * Hb.outputChannels, "INCREASING_Y" === bb.lineOrder ? Hb.scanOrder = bb => bb : Hb.scanOrder = bb => Hb.height - 1 - bb, 4 == Hb.outputChannels ? (Hb.format = 5, Hb.linearSpace = !0) : (Hb.format = 6, Hb.linearSpace = !1), Hb
+      let Jt = 0;
+      for (const Dt of tt.channels) void 0 !== qt.decodeChannels[Dt.name] && (qt.channelLineOffsets[Dt.name] = Jt * qt.width), Jt += 2 * Dt.pixelType;
+      return qt.bytesPerLine = qt.width * Jt, qt.outLineWidth = qt.width * qt.outputChannels, "INCREASING_Y" === tt.lineOrder ? qt.scanOrder = tt => tt : qt.scanOrder = tt => qt.height - 1 - tt, 4 == qt.outputChannels ? (qt.format = 5, qt.linearSpace = !0) : (qt.format = 6, qt.linearSpace = !1), qt
     }
 
-    function Lw(bb, wb, Mb, eb) {
-      const Hb = {
+    function Cj(tt, jt, bt, dt) {
+      const qt = {
         value: 0
       };
-      for (let pb = 0; pb < bb.height / bb.scanlineBlockSize; pb++) {
-        const Vb = xb(Mb, eb) - wb.dataWindow.yMin;
-        bb.size = jb(Mb, eb), bb.lines = Vb + bb.scanlineBlockSize > bb.height ? bb.height - Vb : bb.scanlineBlockSize;
-        const gb = bb.size < bb.lines * bb.bytesPerLine && bb.uncompress ? bb.uncompress(bb) : bw(bb);
-        eb.value += bb.size;
-        for (let Mb = 0; Mb < bb.scanlineBlockSize; Mb++) {
-          const eb = pb * bb.scanlineBlockSize,
-            Vb = Mb + bb.scanOrder(eb);
-          if (Vb >= bb.height) continue;
-          const lb = Mb * bb.bytesPerLine,
-            Lb = (bb.height - 1 - Vb) * bb.outLineWidth;
-          for (let Mb = 0; Mb < bb.channels; Mb++) {
-            const eb = wb.channels[Mb].name,
-              pb = bb.channelLineOffsets[eb],
-              Vb = bb.decodeChannels[eb];
-            if (void 0 !== Vb) {
-              Hb.value = lb + pb;
-              for (let wb = 0; wb < bb.width; wb++) {
-                const Mb = Lb + wb * bb.outputChannels + Vb;
-                bb.byteArray && (bb.byteArray[Mb] = bb.getter(gb, Hb))
+      for (let Kt = 0; Kt < tt.height / tt.scanlineBlockSize; Kt++) {
+        const Wt = Yt(bt, dt) - jt.dataWindow.yMin;
+        tt.size = Nt(bt, dt), tt.lines = Wt + tt.scanlineBlockSize > tt.height ? tt.height - Wt : tt.scanlineBlockSize;
+        const Dt = tt.size < tt.lines * tt.bytesPerLine && tt.uncompress ? tt.uncompress(tt) : jj(tt);
+        dt.value += tt.size;
+        for (let bt = 0; bt < tt.scanlineBlockSize; bt++) {
+          const dt = Kt * tt.scanlineBlockSize,
+            Wt = bt + tt.scanOrder(dt);
+          if (Wt >= tt.height) continue;
+          const Qt = bt * tt.bytesPerLine,
+            Ct = (tt.height - 1 - Wt) * tt.outLineWidth;
+          for (let bt = 0; bt < tt.channels; bt++) {
+            const dt = jt.channels[bt].name,
+              Kt = tt.channelLineOffsets[dt],
+              Wt = tt.decodeChannels[dt];
+            if (void 0 !== Wt) {
+              qt.value = Qt + Kt;
+              for (let jt = 0; jt < tt.width; jt++) {
+                const bt = Ct + jt * tt.outputChannels + Wt;
+                tt.byteArray && (tt.byteArray[bt] = tt.getter(Dt, qt))
               }
             }
           }
         }
       }
     }
-    gw.DefaultOutputType = pw.HalfFloat, gw.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class Iw {
+    aj.DefaultOutputType = Wj.HalfFloat, aj.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class Jj {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(bb, wb, Mb, eb, Hb) {
+      loadCubeData(tt, jt, bt, dt, qt) {
         throw ".exr not supported in Cube."
       }
-      loadData(bb, wb, Mb) {
-        const Hb = new DataView(bb.buffer),
-          pb = {
+      loadData(tt, jt, bt) {
+        const qt = new DataView(tt.buffer),
+          Kt = {
             value: 0
           },
-          Vb = Sb(Hb, pb);
-        lw(Vb, Hb, pb, gw.DefaultOutputType).then((bb => {
-          Lw(bb, Vb, Hb, pb);
-          const eb = Vb.dataWindow.xMax - Vb.dataWindow.xMin + 1,
-            gb = Vb.dataWindow.yMax - Vb.dataWindow.yMin + 1;
-          Mb(eb, gb, wb.generateMipMaps, !1, (() => {
-            const Mb = wb.DC();
-            wb.format = Vb.format, wb.type = bb.textureType, wb.invertY = !1, wb._gammaSpace = !Vb.linearSpace, bb.byteArray && Mb._uploadDataToTextureDirectly(wb, bb.byteArray, 0, 0, void 0, !0)
+          Wt = xt(qt, Kt);
+        Qj(Wt, qt, Kt, aj.DefaultOutputType).then((tt => {
+          Cj(tt, Wt, qt, Kt);
+          const dt = Wt.dataWindow.xMax - Wt.dataWindow.xMin + 1,
+            Dt = Wt.dataWindow.yMax - Wt.dataWindow.yMin + 1;
+          bt(dt, Dt, jt.generateMipMaps, !1, (() => {
+            const bt = jt.HI();
+            jt.format = Wt.format, jt.type = tt.textureType, jt.invertY = !1, jt._gammaSpace = !Wt.linearSpace, tt.byteArray && bt._uploadDataToTextureDirectly(jt, tt.byteArray, 0, 0, void 0, !0)
           }))
-        })).catch((bb => {
-          eb.b.Error("Failed to load EXR texture: ", bb)
+        })).catch((tt => {
+          dt.d.Error("Failed to load EXR texture: ", tt)
         }))
       }
     }
-    async function Ow(bb) {
-      const wb = new DataView(bb),
-        Mb = {
+    async function Vj(tt) {
+      const jt = new DataView(tt),
+        bt = {
           value: 0
         },
-        Hb = Sb(wb, Mb);
+        qt = xt(jt, bt);
       try {
-        const bb = await lw(Hb, wb, Mb, pw.Float);
-        return Lw(bb, Hb, wb, Mb), bb.byteArray ? {
-          width: Hb.dataWindow.xMax - Hb.dataWindow.xMin + 1,
-          height: Hb.dataWindow.yMax - Hb.dataWindow.yMin + 1,
-          data: new Float32Array(bb.byteArray)
-        } : (eb.b.Error("Failed to decode EXR data: No byte array available."), {
+        const tt = await Qj(qt, jt, bt, Wj.Float);
+        return Cj(tt, qt, jt, bt), tt.byteArray ? {
+          width: qt.dataWindow.xMax - qt.dataWindow.xMin + 1,
+          height: qt.dataWindow.yMax - qt.dataWindow.yMin + 1,
+          data: new Float32Array(tt.byteArray)
+        } : (dt.d.Error("Failed to decode EXR data: No byte array available."), {
           width: 0,
           height: 0,
           data: null
         })
-      } catch (pb) {
-        eb.b.Error("Failed to load EXR data: ", pb)
+      } catch (Kt) {
+        dt.d.Error("Failed to load EXR data: ", Kt)
       }
       return {
         width: 0,
@@ -773,4 +773,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

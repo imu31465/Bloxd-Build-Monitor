@@ -1,26 +1,26 @@
 export const id = 617;
 export const ids = [617];
 export const modules = {
-  53589: (bb, wb, Mb) => {
-    function eb() {
-      return eb = Object.assign ? Object.assign.bind() : function(bb) {
-        for (var wb = 1; wb < arguments.length; wb++) {
-          var Mb = arguments[wb];
-          for (var eb in Mb)({}).hasOwnProperty.call(Mb, eb) && (bb[eb] = Mb[eb])
+  53796: (tt, jt, bt) => {
+    function dt() {
+      return dt = Object.assign ? Object.assign.bind() : function(tt) {
+        for (var jt = 1; jt < arguments.length; jt++) {
+          var bt = arguments[jt];
+          for (var dt in bt)({}).hasOwnProperty.call(bt, dt) && (tt[dt] = bt[dt])
         }
-        return bb
-      }, eb.apply(null, arguments)
+        return tt
+      }, dt.apply(null, arguments)
     }
-    Mb.d(wb, {
-      c: () => Ub,
-      e: () => gb
+    bt.d(jt, {
+      b: () => pt,
+      e: () => Dt
     });
-    var Hb = !1;
+    var qt = !1;
     try {
-      Hb = "undefined" !== typeof localStorage
-    } catch (Cb) {}
-    var pb = "undefined" !== typeof process,
-      Vb = Hb && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || pb && {
+      qt = "undefined" !== typeof localStorage
+    } catch (Tt) {}
+    var Kt = "undefined" !== typeof process,
+      Wt = qt && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || Kt && {
         NODE_ENV: "production",
         PUBLIC_URL: "",
         WDS_SOCKET_HOST: void 0,
@@ -28,141 +28,141 @@ export const modules = {
         WDS_SOCKET_PORT: void 0,
         FAST_REFRESH: !0,
         REACT_APP_DEV_URLS: "false"
-      }.DEBUG ? console.log : function(bb) {
+      }.DEBUG ? console.log : function(tt) {
         return ""
       };
 
-    function gb(bb, wb, Mb, Hb, pb) {
-      void 0 === Hb && (Hb = {});
-      var Vb = eb({}, Ib(Mb), Hb),
-        gb = function(bb, wb, Mb, Hb, pb) {
-          var Vb = [].concat(wb),
-            gb = tb(bb, Mb, Hb),
-            lb = gb.compilerHost,
-            Lb = gb.updateFile,
-            Ib = gb.deleteFile,
-            Ob = new Map,
-            Ub = 0,
-            Cb = eb({}, lb, {
+    function Dt(tt, jt, bt, qt, Kt) {
+      void 0 === qt && (qt = {});
+      var Wt = dt({}, Jt(bt), qt),
+        Dt = function(tt, jt, bt, qt, Kt) {
+          var Wt = [].concat(jt),
+            Dt = It(tt, bt, qt),
+            Qt = Dt.compilerHost,
+            Ct = Dt.updateFile,
+            Jt = Dt.deleteFile,
+            Vt = new Map,
+            pt = 0,
+            Tt = dt({}, Qt, {
               getProjectVersion: function() {
-                return Ub.toString()
+                return pt.toString()
               },
               getCompilationSettings: function() {
-                return Mb
+                return bt
               },
               getCustomTransformers: function() {
-                return pb
+                return Kt
               },
               getScriptFileNames: function() {
-                return Vb.slice()
+                return Wt.slice()
               },
-              getScriptSnapshot: function(wb) {
-                var Mb = bb.readFile(wb);
-                if (Mb && "string" === typeof Mb) return Hb.ScriptSnapshot.fromString(Mb)
+              getScriptSnapshot: function(jt) {
+                var bt = tt.readFile(jt);
+                if (bt && "string" === typeof bt) return qt.ScriptSnapshot.fromString(bt)
               },
-              getScriptVersion: function(bb) {
-                return Ob.get(bb) || "0"
+              getScriptVersion: function(tt) {
+                return Vt.get(tt) || "0"
               },
-              writeFile: bb.writeFile
+              writeFile: tt.writeFile
             }),
-            Eb = {
-              languageServiceHost: Cb,
-              updateFile: function(bb) {
-                Ub++, Ob.set(bb.fileName, Ub.toString()), Vb.includes(bb.fileName) || Vb.push(bb.fileName), Lb(bb)
+            nt = {
+              languageServiceHost: Tt,
+              updateFile: function(tt) {
+                pt++, Vt.set(tt.fileName, pt.toString()), Wt.includes(tt.fileName) || Wt.push(tt.fileName), Ct(tt)
               },
-              deleteFile: function(bb) {
-                Ub++, Ob.set(bb.fileName, Ub.toString());
-                var wb = Vb.indexOf(bb.fileName); - 1 !== wb && Vb.splice(wb, 1), Ib(bb)
+              deleteFile: function(tt) {
+                pt++, Vt.set(tt.fileName, pt.toString());
+                var jt = Wt.indexOf(tt.fileName); - 1 !== jt && Wt.splice(jt, 1), Jt(tt)
               }
             };
-          return Eb
-        }(bb, wb, Vb, Mb, pb),
-        lb = gb.languageServiceHost,
-        Lb = gb.updateFile,
-        Ob = gb.deleteFile,
-        Ub = Mb.createLanguageService(lb),
-        Cb = Ub.getCompilerOptionsDiagnostics();
-      if (Cb.length) {
-        var Eb = tb(bb, Hb, Mb);
-        throw new Error(Mb.formatDiagnostics(Cb, Eb.compilerHost))
+          return nt
+        }(tt, jt, Wt, bt, Kt),
+        Qt = Dt.languageServiceHost,
+        Ct = Dt.updateFile,
+        Vt = Dt.deleteFile,
+        pt = bt.createLanguageService(Qt),
+        Tt = pt.getCompilerOptionsDiagnostics();
+      if (Tt.length) {
+        var nt = It(tt, qt, bt);
+        throw new Error(bt.formatDiagnostics(Tt, nt.compilerHost))
       }
       return {
         name: "vfs",
-        sys: bb,
-        languageService: Ub,
-        getSourceFile: function(bb) {
-          var wb;
-          return null == (wb = Ub.getProgram()) ? void 0 : wb.getSourceFile(bb)
+        sys: tt,
+        languageService: pt,
+        getSourceFile: function(tt) {
+          var jt;
+          return null == (jt = pt.getProgram()) ? void 0 : jt.getSourceFile(tt)
         },
-        createFile: function(bb, wb) {
-          Lb(Mb.createSourceFile(bb, wb, Vb.target, !1))
+        createFile: function(tt, jt) {
+          Ct(bt.createSourceFile(tt, jt, Wt.target, !1))
         },
-        updateFile: function(bb, wb, eb) {
-          var Hb = Ub.getProgram().getSourceFile(bb);
-          if (!Hb) throw new Error("Did not find a source file for " + bb);
-          var pb = Hb.text,
-            Vb = null != eb ? eb : Mb.createTextSpan(0, pb.length),
-            gb = pb.slice(0, Vb.start) + wb + pb.slice(Vb.start + Vb.length),
-            lb = Mb.updateSourceFile(Hb, gb, {
-              span: Vb,
-              newLength: wb.length
+        updateFile: function(tt, jt, dt) {
+          var qt = pt.getProgram().getSourceFile(tt);
+          if (!qt) throw new Error("Did not find a source file for " + tt);
+          var Kt = qt.text,
+            Wt = null != dt ? dt : bt.createTextSpan(0, Kt.length),
+            Dt = Kt.slice(0, Wt.start) + jt + Kt.slice(Wt.start + Wt.length),
+            Qt = bt.updateSourceFile(qt, Dt, {
+              span: Wt,
+              newLength: jt.length
             });
-          Lb(lb)
+          Ct(Qt)
         },
-        deleteFile: function(bb) {
-          var wb = Ub.getProgram().getSourceFile(bb);
-          wb && Ob(wb)
+        deleteFile: function(tt) {
+          var jt = pt.getProgram().getSourceFile(tt);
+          jt && Vt(jt)
         }
       }
     }
 
-    function lb(bb) {
-      throw new Error("Method '" + bb + "' is not implemented.")
+    function Qt(tt) {
+      throw new Error("Method '" + tt + "' is not implemented.")
     }
 
-    function Lb(bb, wb) {
+    function Ct(tt, jt) {
       return function() {
-        for (var Mb = arguments.length, eb = new Array(Mb), Hb = 0; Hb < Mb; Hb++) eb[Hb] = arguments[Hb];
-        var pb = wb.apply(void 0, eb),
-          gb = "string" === typeof pb ? pb.slice(0, 80) + "..." : pb;
-        return Vb.apply(void 0, ["> " + bb].concat(eb)), Vb("< " + gb), pb
+        for (var bt = arguments.length, dt = new Array(bt), qt = 0; qt < bt; qt++) dt[qt] = arguments[qt];
+        var Kt = jt.apply(void 0, dt),
+          Dt = "string" === typeof Kt ? Kt.slice(0, 80) + "..." : Kt;
+        return Wt.apply(void 0, ["> " + tt].concat(dt)), Wt("< " + Dt), Kt
       }
     }
-    var Ib = function(bb) {
-        return eb({}, bb.getDefaultCompilerOptions(), {
-          jsx: bb.JsxEmit.React,
+    var Jt = function(tt) {
+        return dt({}, tt.getDefaultCompilerOptions(), {
+          jsx: tt.JsxEmit.React,
           strict: !0,
           esModuleInterop: !0,
-          module: bb.ModuleKind.ESNext,
+          module: tt.ModuleKind.ESNext,
           suppressOutputPathCheck: !0,
           skipLibCheck: !0,
           skipDefaultLibCheck: !0
-        }, bb.versionMajorMinor && Number(bb.versionMajorMinor.split(".")[0]) >= 6 ? {
+        }, tt.versionMajorMinor && Number(tt.versionMajorMinor.split(".")[0]) >= 6 ? {
           ignoreDeprecations: "6.0"
         } : {
-          moduleResolution: bb.ModuleResolutionKind.NodeJs
+          moduleResolution: tt.ModuleResolutionKind.NodeJs
         })
       },
-      Ob = function(bb) {
-        return bb.replace("/", "/lib.").toLowerCase()
+      Vt = function(tt) {
+        return tt.replace("/", "/lib.").toLowerCase()
       };
 
-    function Ub(bb) {
+    function pt(tt) {
       return {
         args: [],
         createDirectory: function() {
-          return lb("createDirectory")
+          return Qt("createDirectory")
         },
-        directoryExists: Lb("directoryExists", (function(wb) {
-          return Array.from(bb.keys()).some((function(bb) {
-            return bb.startsWith(wb)
+        directoryExists: Ct("directoryExists", (function(jt) {
+          return Array.from(tt.keys()).some((function(tt) {
+            return tt.startsWith(jt)
           }))
         })),
         exit: function() {
-          return lb("exit")
+          return Qt("exit")
         },
-        fileExists: Lb("fileExists", (function(wb) {
-          return bb.has(wb) || bb.has(Ob(wb))
+        fileExists: Ct("fileExists", (function(jt) {
+          return tt.has(jt) || tt.has(Vt(jt))
         })),
         getCurrentDirectory: function() {
           return "/"
@@ -171,64 +171,64 @@ export const modules = {
           return []
         },
         getExecutingFilePath: function() {
-          return lb("getExecutingFilePath")
+          return Qt("getExecutingFilePath")
         },
-        readDirectory: Lb("readDirectory", (function(wb) {
-          return "/" === wb ? Array.from(bb.keys()) : []
+        readDirectory: Ct("readDirectory", (function(jt) {
+          return "/" === jt ? Array.from(tt.keys()) : []
         })),
-        readFile: Lb("readFile", (function(wb) {
-          var Mb;
-          return null != (Mb = bb.get(wb)) ? Mb : bb.get(Ob(wb))
+        readFile: Ct("readFile", (function(jt) {
+          var bt;
+          return null != (bt = tt.get(jt)) ? bt : tt.get(Vt(jt))
         })),
-        resolvePath: function(bb) {
-          return bb
+        resolvePath: function(tt) {
+          return tt
         },
         newLine: "\n",
         useCaseSensitiveFileNames: !0,
         write: function() {
-          return lb("write")
+          return Qt("write")
         },
-        writeFile: function(wb, Mb) {
-          bb.set(wb, Mb)
+        writeFile: function(jt, bt) {
+          tt.set(jt, bt)
         },
-        deleteFile: function(wb) {
-          bb.delete(wb)
+        deleteFile: function(jt) {
+          tt.delete(jt)
         }
       }
     }
 
-    function tb(bb, wb, Mb) {
-      var Hb = new Map;
+    function It(tt, jt, bt) {
+      var qt = new Map;
       return {
-        compilerHost: eb({}, bb, {
-          getCanonicalFileName: function(bb) {
-            return bb
+        compilerHost: dt({}, tt, {
+          getCanonicalFileName: function(tt) {
+            return tt
           },
           getDefaultLibFileName: function() {
-            return "/" + Mb.getDefaultLibFileName(wb)
+            return "/" + bt.getDefaultLibFileName(jt)
           },
           getNewLine: function() {
-            return bb.newLine
+            return tt.newLine
           },
-          getSourceFile: function(eb, pb) {
-            var Vb, gb;
-            return Hb.get(eb) || (gb = Mb.createSourceFile(eb, bb.readFile(eb), null != (Vb = null != pb ? pb : wb.target) ? Vb : Ib(Mb).target, !1), Hb.set(gb.fileName, gb), gb)
+          getSourceFile: function(dt, Kt) {
+            var Wt, Dt;
+            return qt.get(dt) || (Dt = bt.createSourceFile(dt, tt.readFile(dt), null != (Wt = null != Kt ? Kt : jt.target) ? Wt : Jt(bt).target, !1), qt.set(Dt.fileName, Dt), Dt)
           },
           useCaseSensitiveFileNames: function() {
-            return bb.useCaseSensitiveFileNames
+            return tt.useCaseSensitiveFileNames
           }
         }),
-        updateFile: function(wb) {
-          var Mb = Hb.has(wb.fileName);
-          return bb.writeFile(wb.fileName, wb.text), Hb.set(wb.fileName, wb), Mb
+        updateFile: function(jt) {
+          var bt = qt.has(jt.fileName);
+          return tt.writeFile(jt.fileName, jt.text), qt.set(jt.fileName, jt), bt
         },
-        deleteFile: function(wb) {
-          var Mb = Hb.has(wb.fileName);
-          return Hb.delete(wb.fileName), bb.deleteFile(wb.fileName), Mb
+        deleteFile: function(jt) {
+          var bt = qt.has(jt.fileName);
+          return qt.delete(jt.fileName), tt.deleteFile(jt.fileName), bt
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

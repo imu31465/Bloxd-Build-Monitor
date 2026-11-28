@@ -1,107 +1,107 @@
 export const id = 271;
 export const ids = [271];
 export const modules = {
-  38961: (bb, wb, Mb) => {
-    var eb = Mb(38967);
+  39206: (tt, jt, bt) => {
+    var dt = bt(39212);
 
-    function Hb(bb) {
-      for (var wb, Mb, Hb = 0, pb = bb.length, Vb = 0; Vb < bb.length;) {
-        for (wb = bb[Vb], Mb = 0; Vb < pb && bb[Vb] === wb;) ++Vb, ++Mb;
-        Hb += eb.log2(Mb) / 7 | 0, Hb += eb.log2(wb >>> 0) / 7 | 0, Hb += 2
+    function qt(tt) {
+      for (var jt, bt, qt = 0, Kt = tt.length, Wt = 0; Wt < tt.length;) {
+        for (jt = tt[Wt], bt = 0; Wt < Kt && tt[Wt] === jt;) ++Wt, ++bt;
+        qt += dt.log2(bt) / 7 | 0, qt += dt.log2(jt >>> 0) / 7 | 0, qt += 2
       }
-      return Hb
+      return qt
     }
-    wb.size = Hb, wb.encode = function(bb, wb) {
-      wb || (wb = new Uint8Array(Hb(bb)));
-      for (var Mb, eb, pb = 0, Vb = wb.length, gb = 0; gb < bb.length;) {
-        for (Mb = bb[gb], eb = 0; gb < bb.length && bb[gb] === Mb;) ++gb, ++eb;
-        for (; pb < Vb && eb >= 128;) wb[pb++] = 128 + (127 & eb), eb >>>= 7;
-        if (pb >= Vb) throw new Error("RLE buffer overflow");
-        for (wb[pb++] = eb, Mb >>>= 0; pb < Vb && Mb >= 128;) wb[pb++] = 128 + (127 & Mb), Mb >>>= 7;
-        if (pb >= Vb) throw new Error("RLE buffer overflow");
-        wb[pb++] = Mb
+    jt.size = qt, jt.encode = function(tt, jt) {
+      jt || (jt = new Uint8Array(qt(tt)));
+      for (var bt, dt, Kt = 0, Wt = jt.length, Dt = 0; Dt < tt.length;) {
+        for (bt = tt[Dt], dt = 0; Dt < tt.length && tt[Dt] === bt;) ++Dt, ++dt;
+        for (; Kt < Wt && dt >= 128;) jt[Kt++] = 128 + (127 & dt), dt >>>= 7;
+        if (Kt >= Wt) throw new Error("RLE buffer overflow");
+        for (jt[Kt++] = dt, bt >>>= 0; Kt < Wt && bt >= 128;) jt[Kt++] = 128 + (127 & bt), bt >>>= 7;
+        if (Kt >= Wt) throw new Error("RLE buffer overflow");
+        jt[Kt++] = bt
       }
-      return wb
-    }, wb.decode = function(bb, wb) {
-      for (var Mb, eb, Hb, pb, Vb = wb.length, gb = bb.length, lb = 0, Lb = 0; Lb < gb;) {
-        for (Mb = 0, eb = 0; Lb < gb && bb[Lb] >= 128;) Mb += (127 & bb[Lb++]) << eb, eb += 7;
-        if (Mb += bb[Lb++] << eb, Lb >= gb) throw new Error("RLE buffer underrun");
-        if (lb + Mb > Vb) throw new Error("Chunk buffer overflow");
-        for (Hb = 0, eb = 0; Lb < gb && bb[Lb] >= 128;) Hb += (127 & bb[Lb++]) << eb, eb += 7;
-        if (Lb >= gb) throw new Error("RLE buffer underrun");
-        for (Hb += bb[Lb++] << eb, pb = 0; pb < Mb; ++pb) wb[lb++] = Hb
+      return jt
+    }, jt.decode = function(tt, jt) {
+      for (var bt, dt, qt, Kt, Wt = jt.length, Dt = tt.length, Qt = 0, Ct = 0; Ct < Dt;) {
+        for (bt = 0, dt = 0; Ct < Dt && tt[Ct] >= 128;) bt += (127 & tt[Ct++]) << dt, dt += 7;
+        if (bt += tt[Ct++] << dt, Ct >= Dt) throw new Error("RLE buffer underrun");
+        if (Qt + bt > Wt) throw new Error("Chunk buffer overflow");
+        for (qt = 0, dt = 0; Ct < Dt && tt[Ct] >= 128;) qt += (127 & tt[Ct++]) << dt, dt += 7;
+        if (Ct >= Dt) throw new Error("RLE buffer underrun");
+        for (qt += tt[Ct++] << dt, Kt = 0; Kt < bt; ++Kt) jt[Qt++] = qt
       }
-      return wb
+      return jt
     }
   },
-  38967: (bb, wb) => {
-    function Mb(bb) {
-      var wb = 32;
-      return (bb &= -bb) && wb--, 65535 & bb && (wb -= 16), 16711935 & bb && (wb -= 8), 252645135 & bb && (wb -= 4), 858993459 & bb && (wb -= 2), 1431655765 & bb && (wb -= 1), wb
+  39212: (tt, jt) => {
+    function bt(tt) {
+      var jt = 32;
+      return (tt &= -tt) && jt--, 65535 & tt && (jt -= 16), 16711935 & tt && (jt -= 8), 252645135 & tt && (jt -= 4), 858993459 & tt && (jt -= 2), 1431655765 & tt && (jt -= 1), jt
     }
-    wb.INT_BITS = 32, wb.INT_MAX = 2147483647, wb.INT_MIN = -1 << 31, wb.sign = function(bb) {
-      return (bb > 0) - (bb < 0)
-    }, wb.abs = function(bb) {
-      var wb = bb >> 31;
-      return (bb ^ wb) - wb
-    }, wb.min = function(bb, wb) {
-      return wb ^ (bb ^ wb) & -(bb < wb)
-    }, wb.max = function(bb, wb) {
-      return bb ^ (bb ^ wb) & -(bb < wb)
-    }, wb.isPow2 = function(bb) {
-      return !(bb & bb - 1) && !!bb
-    }, wb.log2 = function(bb) {
-      var wb, Mb;
-      return wb = (bb > 65535) << 4, wb |= Mb = ((bb >>>= wb) > 255) << 3, wb |= Mb = ((bb >>>= Mb) > 15) << 2, (wb |= Mb = ((bb >>>= Mb) > 3) << 1) | (bb >>>= Mb) >> 1
-    }, wb.log10 = function(bb) {
-      return bb >= 1e9 ? 9 : bb >= 1e8 ? 8 : bb >= 1e7 ? 7 : bb >= 1e6 ? 6 : bb >= 1e5 ? 5 : bb >= 1e4 ? 4 : bb >= 1e3 ? 3 : bb >= 100 ? 2 : bb >= 10 ? 1 : 0
-    }, wb.popCount = function(bb) {
-      return 16843009 * ((bb = (858993459 & (bb -= bb >>> 1 & 1431655765)) + (bb >>> 2 & 858993459)) + (bb >>> 4) & 252645135) >>> 24
-    }, wb.countTrailingZeros = Mb, wb.nextPow2 = function(bb) {
-      return bb += 0 === bb, --bb, bb |= bb >>> 1, bb |= bb >>> 2, bb |= bb >>> 4, bb |= bb >>> 8, (bb |= bb >>> 16) + 1
-    }, wb.prevPow2 = function(bb) {
-      return bb |= bb >>> 1, bb |= bb >>> 2, bb |= bb >>> 4, bb |= bb >>> 8, (bb |= bb >>> 16) - (bb >>> 1)
-    }, wb.parity = function(bb) {
-      return bb ^= bb >>> 16, bb ^= bb >>> 8, bb ^= bb >>> 4, 27030 >>> (bb &= 15) & 1
+    jt.INT_BITS = 32, jt.INT_MAX = 2147483647, jt.INT_MIN = -1 << 31, jt.sign = function(tt) {
+      return (tt > 0) - (tt < 0)
+    }, jt.abs = function(tt) {
+      var jt = tt >> 31;
+      return (tt ^ jt) - jt
+    }, jt.min = function(tt, jt) {
+      return jt ^ (tt ^ jt) & -(tt < jt)
+    }, jt.max = function(tt, jt) {
+      return tt ^ (tt ^ jt) & -(tt < jt)
+    }, jt.isPow2 = function(tt) {
+      return !(tt & tt - 1) && !!tt
+    }, jt.log2 = function(tt) {
+      var jt, bt;
+      return jt = (tt > 65535) << 4, jt |= bt = ((tt >>>= jt) > 255) << 3, jt |= bt = ((tt >>>= bt) > 15) << 2, (jt |= bt = ((tt >>>= bt) > 3) << 1) | (tt >>>= bt) >> 1
+    }, jt.log10 = function(tt) {
+      return tt >= 1e9 ? 9 : tt >= 1e8 ? 8 : tt >= 1e7 ? 7 : tt >= 1e6 ? 6 : tt >= 1e5 ? 5 : tt >= 1e4 ? 4 : tt >= 1e3 ? 3 : tt >= 100 ? 2 : tt >= 10 ? 1 : 0
+    }, jt.popCount = function(tt) {
+      return 16843009 * ((tt = (858993459 & (tt -= tt >>> 1 & 1431655765)) + (tt >>> 2 & 858993459)) + (tt >>> 4) & 252645135) >>> 24
+    }, jt.countTrailingZeros = bt, jt.nextPow2 = function(tt) {
+      return tt += 0 === tt, --tt, tt |= tt >>> 1, tt |= tt >>> 2, tt |= tt >>> 4, tt |= tt >>> 8, (tt |= tt >>> 16) + 1
+    }, jt.prevPow2 = function(tt) {
+      return tt |= tt >>> 1, tt |= tt >>> 2, tt |= tt >>> 4, tt |= tt >>> 8, (tt |= tt >>> 16) - (tt >>> 1)
+    }, jt.parity = function(tt) {
+      return tt ^= tt >>> 16, tt ^= tt >>> 8, tt ^= tt >>> 4, 27030 >>> (tt &= 15) & 1
     };
-    var eb = new Array(256);
-    ! function(bb) {
-      for (var wb = 0; wb < 256; ++wb) {
-        var Mb = wb,
-          eb = wb,
-          Hb = 7;
-        for (Mb >>>= 1; Mb; Mb >>>= 1) eb <<= 1, eb |= 1 & Mb, --Hb;
-        bb[wb] = eb << Hb & 255
+    var dt = new Array(256);
+    ! function(tt) {
+      for (var jt = 0; jt < 256; ++jt) {
+        var bt = jt,
+          dt = jt,
+          qt = 7;
+        for (bt >>>= 1; bt; bt >>>= 1) dt <<= 1, dt |= 1 & bt, --qt;
+        tt[jt] = dt << qt & 255
       }
-    }(eb), wb.reverse = function(bb) {
-      return eb[255 & bb] << 24 | eb[bb >>> 8 & 255] << 16 | eb[bb >>> 16 & 255] << 8 | eb[bb >>> 24 & 255]
-    }, wb.interleave2 = function(bb, wb) {
-      return (bb = 1431655765 & ((bb = 858993459 & ((bb = 252645135 & ((bb = 16711935 & ((bb &= 65535) | bb << 8)) | bb << 4)) | bb << 2)) | bb << 1)) | (wb = 1431655765 & ((wb = 858993459 & ((wb = 252645135 & ((wb = 16711935 & ((wb &= 65535) | wb << 8)) | wb << 4)) | wb << 2)) | wb << 1)) << 1
-    }, wb.deinterleave2 = function(bb, wb) {
-      return (bb = 65535 & ((bb = 16711935 & ((bb = 252645135 & ((bb = 858993459 & ((bb = bb >>> wb & 1431655765) | bb >>> 1)) | bb >>> 2)) | bb >>> 4)) | bb >>> 16)) << 16 >> 16
-    }, wb.interleave3 = function(bb, wb, Mb) {
-      return bb = 1227133513 & ((bb = 3272356035 & ((bb = 251719695 & ((bb = 4278190335 & ((bb &= 1023) | bb << 16)) | bb << 8)) | bb << 4)) | bb << 2), (bb |= (wb = 1227133513 & ((wb = 3272356035 & ((wb = 251719695 & ((wb = 4278190335 & ((wb &= 1023) | wb << 16)) | wb << 8)) | wb << 4)) | wb << 2)) << 1) | (Mb = 1227133513 & ((Mb = 3272356035 & ((Mb = 251719695 & ((Mb = 4278190335 & ((Mb &= 1023) | Mb << 16)) | Mb << 8)) | Mb << 4)) | Mb << 2)) << 2
-    }, wb.deinterleave3 = function(bb, wb) {
-      return (bb = 1023 & ((bb = 4278190335 & ((bb = 251719695 & ((bb = 3272356035 & ((bb = bb >>> wb & 1227133513) | bb >>> 2)) | bb >>> 4)) | bb >>> 8)) | bb >>> 16)) << 22 >> 22
-    }, wb.nextCombination = function(bb) {
-      var wb = bb | bb - 1;
-      return wb + 1 | (~wb & -~wb) - 1 >>> Mb(bb) + 1
+    }(dt), jt.reverse = function(tt) {
+      return dt[255 & tt] << 24 | dt[tt >>> 8 & 255] << 16 | dt[tt >>> 16 & 255] << 8 | dt[tt >>> 24 & 255]
+    }, jt.interleave2 = function(tt, jt) {
+      return (tt = 1431655765 & ((tt = 858993459 & ((tt = 252645135 & ((tt = 16711935 & ((tt &= 65535) | tt << 8)) | tt << 4)) | tt << 2)) | tt << 1)) | (jt = 1431655765 & ((jt = 858993459 & ((jt = 252645135 & ((jt = 16711935 & ((jt &= 65535) | jt << 8)) | jt << 4)) | jt << 2)) | jt << 1)) << 1
+    }, jt.deinterleave2 = function(tt, jt) {
+      return (tt = 65535 & ((tt = 16711935 & ((tt = 252645135 & ((tt = 858993459 & ((tt = tt >>> jt & 1431655765) | tt >>> 1)) | tt >>> 2)) | tt >>> 4)) | tt >>> 16)) << 16 >> 16
+    }, jt.interleave3 = function(tt, jt, bt) {
+      return tt = 1227133513 & ((tt = 3272356035 & ((tt = 251719695 & ((tt = 4278190335 & ((tt &= 1023) | tt << 16)) | tt << 8)) | tt << 4)) | tt << 2), (tt |= (jt = 1227133513 & ((jt = 3272356035 & ((jt = 251719695 & ((jt = 4278190335 & ((jt &= 1023) | jt << 16)) | jt << 8)) | jt << 4)) | jt << 2)) << 1) | (bt = 1227133513 & ((bt = 3272356035 & ((bt = 251719695 & ((bt = 4278190335 & ((bt &= 1023) | bt << 16)) | bt << 8)) | bt << 4)) | bt << 2)) << 2
+    }, jt.deinterleave3 = function(tt, jt) {
+      return (tt = 1023 & ((tt = 4278190335 & ((tt = 251719695 & ((tt = 3272356035 & ((tt = tt >>> jt & 1227133513) | tt >>> 2)) | tt >>> 4)) | tt >>> 8)) | tt >>> 16)) << 22 >> 22
+    }, jt.nextCombination = function(tt) {
+      var jt = tt | tt - 1;
+      return jt + 1 | (~jt & -~jt) - 1 >>> bt(tt) + 1
     }
   },
-  41486: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      emptyColumnHeight: () => mb,
-      loadHeatmapSchematic: () => hb,
-      readSchematicBlocks: () => zb
+  41629: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      emptyColumnHeight: () => Rt,
+      loadHeatmapSchematic: () => zt,
+      readSchematicBlocks: () => lt
     });
-    var eb = Mb(2553),
-      Hb = Mb.n(eb),
-      pb = Mb(2521),
-      Vb = Mb(38961),
-      gb = Mb(225),
-      lb = Mb(5868),
-      Lb = Mb(40865);
-    const Ib = [{
+    var dt = bt(2474),
+      qt = bt.n(dt),
+      Kt = bt(2451),
+      Wt = bt(39206),
+      Dt = bt(182),
+      Qt = bt(5751),
+      Ct = bt(40989);
+    const Jt = [{
         name: "x",
         type: "int"
       }, {
@@ -111,20 +111,20 @@ export const modules = {
         name: "z",
         type: "int"
       }],
-      Ob = [{
+      Vt = [{
         name: "name",
         type: "string"
       }, {
         name: "startOffset",
         type: {
           type: "record",
-          fields: Ib
+          fields: Jt
         }
       }, {
         name: "dimensions",
         type: {
           type: "record",
-          fields: Ib
+          fields: Jt
         }
       }, {
         name: "chunkData",
@@ -132,26 +132,26 @@ export const modules = {
           type: "array",
           items: {
             type: "record",
-            fields: [...Ib, {
+            fields: [...Jt, {
               name: "rle",
               type: "bytes"
             }]
           }
         }
       }],
-      Ub = Hb().Type.forSchema({
+      pt = qt().Type.forSchema({
         type: "record",
-        fields: Ob
+        fields: Vt
       }),
-      tb = Hb().Type.forSchema({
+      It = qt().Type.forSchema({
         type: "record",
-        fields: [...Ob, {
+        fields: [...Vt, {
           name: "blockData",
           type: {
             type: "array",
             items: {
               type: "record",
-              fields: [...Ib, {
+              fields: [...Jt, {
                 name: "data",
                 type: "bytes"
               }]
@@ -161,213 +161,213 @@ export const modules = {
           name: "pasteOffset",
           type: {
             type: "record",
-            fields: Ib
+            fields: Jt
           }
         }]
       }),
-      Cb = 2,
-      Eb = 6,
-      Fb = 16,
-      Bb = 4096,
-      sb = gb.e.gO,
-      mb = -2147483648;
-    async function hb(bb) {
-      const wb = await (0, Lb.b)(),
-        Mb = await zb(new Uint8Array(await bb.arrayBuffer()), (bb => wb.get(bb)));
+      Tt = 2,
+      nt = 6,
+      ot = 16,
+      rt = 4096,
+      it = Dt.e.VJ,
+      Rt = -2147483648;
+    async function zt(tt) {
+      const jt = await (0, Ct.b)(),
+        bt = await lt(new Uint8Array(await tt.arrayBuffer()), (tt => jt.get(tt)));
       return {
-        surface: Mb.surface,
-        topDown: xb(Mb.columnTops)
+        surface: bt.surface,
+        topDown: Yt(bt.columnTops)
       }
     }
-    async function zb(bb, wb) {
-      var Mb;
-      if (bb.byteLength < 4) throw new Error("The file is too short to be a schematic.");
-      const eb = new DataView(bb.buffer, bb.byteOffset, bb.byteLength).getUint32(0, !0);
-      if (eb > Eb) throw new Error("The file isn't a schematic this version of Bloxd can read.");
-      const Hb = (eb >= Cb ? tb : Ub).decode(pb.uI.from(bb.subarray(4)), 0).value;
-      if (!Hb) throw new Error("The file isn't a schematic.");
-      if (0 === Hb.chunkData.length) throw new Error("The schematic has no blocks in it.");
-      const gb = null !== (Mb = Hb.pasteOffset) && void 0 !== Mb ? Mb : {
+    async function lt(tt, jt) {
+      var bt;
+      if (tt.byteLength < 4) throw new Error("The file is too short to be a schematic.");
+      const dt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength).getUint32(0, !0);
+      if (dt > nt) throw new Error("The file isn't a schematic this version of Bloxd can read.");
+      const qt = (dt >= Tt ? It : pt).decode(Kt.fC.from(tt.subarray(4)), 0).value;
+      if (!qt) throw new Error("The file isn't a schematic.");
+      if (0 === qt.chunkData.length) throw new Error("The schematic has no blocks in it.");
+      const Dt = null !== (bt = qt.pasteOffset) && void 0 !== bt ? bt : {
           x: 0,
           y: 0,
           z: 0
         },
-        lb = [gb.x, gb.y, gb.z].map((bb => Math.floor(bb / sb))),
-        Lb = Hb.chunkData.map((bb => ({
-          x: bb.x + lb[0],
-          y: bb.y + lb[1],
-          z: bb.z + lb[2],
-          rle: bb.rle
+        Qt = [Dt.x, Dt.y, Dt.z].map((tt => Math.floor(tt / it))),
+        Ct = qt.chunkData.map((tt => ({
+          x: tt.x + Qt[0],
+          y: tt.y + Qt[1],
+          z: tt.z + Qt[2],
+          rle: tt.rle
         }))),
-        Ib = new Map;
-      for (const [pb, Ub] of Lb.entries()) {
-        const bb = new Uint16Array(sb ** 3);
-        Vb.decode(Ub.rle, bb), Ib.set(`${Ub.x},${Ub.y},${Ub.z}`, bb), pb % Fb === Fb - 1 && await jb()
+        Jt = new Map;
+      for (const [Kt, pt] of Ct.entries()) {
+        const tt = new Uint16Array(it ** 3);
+        Wt.decode(pt.rle, tt), Jt.set(`${pt.x},${pt.y},${pt.z}`, tt), Kt % ot === ot - 1 && await Nt()
       }
-      const Ob = (bb, wb, Mb) => bb * sb * sb + wb * sb + Mb,
-        Bb = (bb, wb, Mb) => {
-          var eb, Hb;
-          const pb = Math.floor(bb / sb),
-            Vb = Math.floor(wb / sb),
-            gb = Math.floor(Mb / sb);
-          return null !== (eb = null === (Hb = Ib.get(`${pb},${Vb},${gb}`)) || void 0 === Hb ? void 0 : Hb[Ob(bb - pb * sb, wb - Vb * sb, Mb - gb * sb)]) && void 0 !== eb ? eb : 0
+      const Vt = (tt, jt, bt) => tt * it * it + jt * it + bt,
+        rt = (tt, jt, bt) => {
+          var dt, qt;
+          const Kt = Math.floor(tt / it),
+            Wt = Math.floor(jt / it),
+            Dt = Math.floor(bt / it);
+          return null !== (dt = null === (qt = Jt.get(`${Kt},${Wt},${Dt}`)) || void 0 === qt ? void 0 : qt[Vt(tt - Kt * it, jt - Wt * it, bt - Dt * it)]) && void 0 !== dt ? dt : 0
         },
-        hb = new Map,
-        zb = [],
-        xb = [];
-      for (const [pb, Vb] of Lb.entries()) {
-        const bb = Ib.get(`${Vb.x},${Vb.y},${Vb.z}`),
-          Mb = [Vb.x * sb, Vb.y * sb, Vb.z * sb],
-          eb = (wb, eb, Hb) => wb < 0 || eb < 0 || Hb < 0 || wb >= sb || eb >= sb || Hb >= sb ? Bb(Mb[0] + wb, Mb[1] + eb, Mb[2] + Hb) : bb[Ob(wb, eb, Hb)],
-          Hb = `${Vb.x},${Vb.z}`;
-        let gb = hb.get(Hb);
-        void 0 === gb && (gb = {
-          chunkX: Vb.x,
-          chunkZ: Vb.z,
-          heights: new Int32Array(sb * sb).fill(mb),
-          colours: new Uint8Array(sb * sb * 3)
-        }, hb.set(Hb, gb));
-        for (let pb = 0; pb < sb; pb++)
-          for (let Hb = 0; Hb < sb; Hb++)
-            for (let Vb = 0; Vb < sb; Vb++) {
-              const lb = bb[Ob(pb, Hb, Vb)];
-              if (0 === lb) continue;
-              const Lb = Mb[0] + pb,
-                Ib = Mb[1] + Hb,
-                Ub = Mb[2] + Vb,
-                tb = wb(lb);
-              if (null === tb) continue;
-              const Cb = Vb * sb + pb;
-              Ib > gb.heights[Cb] && (gb.heights[Cb] = Ib, gb.colours.set(tb, 3 * Cb));
-              !Xb(lb) && (Xb(eb(pb + 1, Hb, Vb)) || Xb(eb(pb - 1, Hb, Vb)) || Xb(eb(pb, Hb + 1, Vb)) || Xb(eb(pb, Hb - 1, Vb)) || Xb(eb(pb, Hb, Vb + 1)) || Xb(eb(pb, Hb, Vb - 1))) && (zb.push(Lb, Ib, Ub), xb.push(tb[0], tb[1], tb[2]))
+        zt = new Map,
+        lt = [],
+        Yt = [];
+      for (const [Kt, Wt] of Ct.entries()) {
+        const tt = Jt.get(`${Wt.x},${Wt.y},${Wt.z}`),
+          bt = [Wt.x * it, Wt.y * it, Wt.z * it],
+          dt = (jt, dt, qt) => jt < 0 || dt < 0 || qt < 0 || jt >= it || dt >= it || qt >= it ? rt(bt[0] + jt, bt[1] + dt, bt[2] + qt) : tt[Vt(jt, dt, qt)],
+          qt = `${Wt.x},${Wt.z}`;
+        let Dt = zt.get(qt);
+        void 0 === Dt && (Dt = {
+          chunkX: Wt.x,
+          chunkZ: Wt.z,
+          heights: new Int32Array(it * it).fill(Rt),
+          colours: new Uint8Array(it * it * 3)
+        }, zt.set(qt, Dt));
+        for (let Kt = 0; Kt < it; Kt++)
+          for (let qt = 0; qt < it; qt++)
+            for (let Wt = 0; Wt < it; Wt++) {
+              const Qt = tt[Vt(Kt, qt, Wt)];
+              if (0 === Qt) continue;
+              const Ct = bt[0] + Kt,
+                Jt = bt[1] + qt,
+                pt = bt[2] + Wt,
+                It = jt(Qt);
+              if (null === It) continue;
+              const Tt = Wt * it + Kt;
+              Jt > Dt.heights[Tt] && (Dt.heights[Tt] = Jt, Dt.colours.set(It, 3 * Tt));
+              !Bt(Qt) && (Bt(dt(Kt + 1, qt, Wt)) || Bt(dt(Kt - 1, qt, Wt)) || Bt(dt(Kt, qt + 1, Wt)) || Bt(dt(Kt, qt - 1, Wt)) || Bt(dt(Kt, qt, Wt + 1)) || Bt(dt(Kt, qt, Wt - 1))) && (lt.push(Ct, Jt, pt), Yt.push(It[0], It[1], It[2]))
             }
-        pb % Fb === Fb - 1 && await jb()
+        Kt % ot === ot - 1 && await Nt()
       }
-      if (0 === zb.length) throw new Error("The schematic has no blocks in it.");
+      if (0 === lt.length) throw new Error("The schematic has no blocks in it.");
       return {
-        name: Hb.name,
+        name: qt.name,
         surface: {
-          positions: Int32Array.from(zb),
-          colours: Uint8Array.from(xb),
-          count: zb.length / 3
+          positions: Int32Array.from(lt),
+          colours: Uint8Array.from(Yt),
+          count: lt.length / 3
         },
-        columnTops: [...hb.values()]
+        columnTops: [...zt.values()]
       }
     }
 
-    function Xb(bb) {
-      if (0 === bb) return !0;
-      const wb = lb.g[bb];
-      return void 0 === wb || wb.ht || wb.transTex || !1 === wb.solid
+    function Bt(tt) {
+      if (0 === tt) return !0;
+      const jt = Qt.h[tt];
+      return void 0 === jt || jt.zp || jt.transTex || !1 === jt.solid
     }
 
-    function xb(bb) {
-      let wb = 1 / 0,
-        Mb = -1 / 0,
-        eb = 1 / 0,
-        Hb = -1 / 0;
+    function Yt(tt) {
+      let jt = 1 / 0,
+        bt = -1 / 0,
+        dt = 1 / 0,
+        qt = -1 / 0;
       for (const {
-          chunkX: Cb,
-          chunkZ: Eb,
-          heights: Fb
+          chunkX: Tt,
+          chunkZ: nt,
+          heights: ot
         }
-        of bb) Fb.forEach(((bb, pb) => {
-        if (bb === mb) return;
-        const Vb = Cb * sb + pb % sb,
-          gb = Eb * sb + Math.floor(pb / sb);
-        wb = Math.min(wb, Vb), Mb = Math.max(Mb, Vb), eb = Math.min(eb, gb), Hb = Math.max(Hb, gb)
+        of tt) ot.forEach(((tt, Kt) => {
+        if (tt === Rt) return;
+        const Wt = Tt * it + Kt % it,
+          Dt = nt * it + Math.floor(Kt / it);
+        jt = Math.min(jt, Wt), bt = Math.max(bt, Wt), dt = Math.min(dt, Dt), qt = Math.max(qt, Dt)
       }));
-      const pb = Mb - wb + 1,
-        Vb = Hb - eb + 1,
-        gb = Math.max(1, Math.ceil(pb / Bb), Math.ceil(Vb / Bb)),
-        lb = Math.ceil(pb / gb),
-        Lb = Math.ceil(Vb / gb),
-        Ib = document.createElement("canvas");
-      Ib.width = lb, Ib.height = Lb;
-      const Ob = Ib.getContext("2d");
-      if (!Ob) throw new Error("Couldn't draw the schematic from above.");
-      const Ub = Ob.createImageData(lb, Lb),
-        tb = new Int32Array(lb * Lb).fill(mb);
+      const Kt = bt - jt + 1,
+        Wt = qt - dt + 1,
+        Dt = Math.max(1, Math.ceil(Kt / rt), Math.ceil(Wt / rt)),
+        Qt = Math.ceil(Kt / Dt),
+        Ct = Math.ceil(Wt / Dt),
+        Jt = document.createElement("canvas");
+      Jt.width = Qt, Jt.height = Ct;
+      const Vt = Jt.getContext("2d");
+      if (!Vt) throw new Error("Couldn't draw the schematic from above.");
+      const pt = Vt.createImageData(Qt, Ct),
+        It = new Int32Array(Qt * Ct).fill(Rt);
       for (const {
-          chunkX: Cb,
-          chunkZ: Eb,
-          heights: Fb,
-          colours: Bb
+          chunkX: Tt,
+          chunkZ: nt,
+          heights: ot,
+          colours: rt
         }
-        of bb) Fb.forEach(((bb, wb) => {
-        const Hb = Cb * sb + wb % sb,
-          pb = Eb * sb + Math.floor(wb / sb),
-          Vb = Math.floor((pb - eb) / gb) * lb + Math.floor((Mb - Hb) / gb);
-        bb === mb || bb <= tb[Vb] || (tb[Vb] = bb, Ub.data.set(Bb.subarray(3 * wb, 3 * wb + 3), 4 * Vb), Ub.data[4 * Vb + 3] = 255)
+        of tt) ot.forEach(((tt, jt) => {
+        const qt = Tt * it + jt % it,
+          Kt = nt * it + Math.floor(jt / it),
+          Wt = Math.floor((Kt - dt) / Dt) * Qt + Math.floor((bt - qt) / Dt);
+        tt === Rt || tt <= It[Wt] || (It[Wt] = tt, pt.data.set(rt.subarray(3 * jt, 3 * jt + 3), 4 * Wt), pt.data[4 * Wt + 3] = 255)
       }));
-      return Ob.putImageData(Ub, 0, 0), {
-        maxX: Mb,
-        minZ: eb,
-        width: lb * gb,
-        depth: Lb * gb,
-        canvas: Ib
+      return Vt.putImageData(pt, 0, 0), {
+        maxX: bt,
+        minZ: dt,
+        width: Qt * Dt,
+        depth: Ct * Dt,
+        canvas: Jt
       }
     }
 
-    function jb() {
-      return new Promise((bb => {
-        setTimeout(bb, 0)
+    function Nt() {
+      return new Promise((tt => {
+        setTimeout(tt, 0)
       }))
     }
   },
-  40865: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Hb
+  40989: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => qt
     });
-    var eb = Mb(40872);
-    async function Hb() {
+    var dt = bt(40997);
+    async function qt() {
       const {
-        averageColors: bb
-      } = await Mb.e(235).then((() => Mb(35425)));
-      return new eb.b(bb)
+        averageColors: tt
+      } = await bt.e(235).then((() => bt(35575)));
+      return new dt.d(tt)
     }
   },
-  40872: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => gb,
-      f: () => Vb
+  40997: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Dt,
+      e: () => Wt
     });
-    var eb = Mb(5868);
-    const Hb = {
+    var dt = bt(5751);
+    const qt = {
         Water: [63, 118, 228],
         Lava: [232, 110, 30]
       },
-      pb = [150, 150, 150],
-      Vb = -2147483648;
-    class gb {
-      constructor(bb) {
-        this.averages = bb, this.byId = new Map
+      Kt = [150, 150, 150],
+      Wt = -2147483648;
+    class Dt {
+      constructor(tt) {
+        this.averages = tt, this.byId = new Map
       }
-      get(bb) {
-        var wb, Mb, Vb, gb, lb;
-        const Lb = this.byId.get(bb);
-        if (void 0 !== Lb) return Lb;
-        const Ib = null !== (wb = null === (Mb = eb.g[bb]) || void 0 === Mb ? void 0 : Mb.name) && void 0 !== wb ? wb : "",
-          Ob = Ib.split("|")[0],
-          Ub = null !== (Vb = this.averages[Ib]) && void 0 !== Vb ? Vb : this.averages[Ob],
-          tb = null !== (gb = null !== (lb = null === Ub || void 0 === Ub ? void 0 : Ub[0]) && void 0 !== lb ? lb : Hb[Ob]) && void 0 !== gb ? gb : 0 === (null === Ub || void 0 === Ub ? void 0 : Ub.length) ? null : pb;
-        return this.byId.set(bb, tb), tb
+      get(tt) {
+        var jt, bt, Wt, Dt, Qt;
+        const Ct = this.byId.get(tt);
+        if (void 0 !== Ct) return Ct;
+        const Jt = null !== (jt = null === (bt = dt.h[tt]) || void 0 === bt ? void 0 : bt.name) && void 0 !== jt ? jt : "",
+          Vt = Jt.split("|")[0],
+          pt = null !== (Wt = this.averages[Jt]) && void 0 !== Wt ? Wt : this.averages[Vt],
+          It = null !== (Dt = null !== (Qt = null === pt || void 0 === pt ? void 0 : pt[0]) && void 0 !== Qt ? Qt : qt[Vt]) && void 0 !== Dt ? Dt : 0 === (null === pt || void 0 === pt ? void 0 : pt.length) ? null : Kt;
+        return this.byId.set(tt, It), It
       }
       getDrawnIds() {
-        const bb = new Uint8Array(65536);
-        for (let wb = 1; wb < 65536; wb++) void 0 !== eb.g[wb] && null !== this.get(wb) && (bb[wb] = 1);
-        return bb
+        const tt = new Uint8Array(65536);
+        for (let jt = 1; jt < 65536; jt++) void 0 !== dt.h[jt] && null !== this.get(jt) && (tt[jt] = 1);
+        return tt
       }
-      drawPixel(bb, wb, Mb, eb, Hb, pb) {
-        const gb = function(bb, wb, Mb) {
-            const eb = bb - wb + (bb - Mb);
-            return Math.max(.65, Math.min(1.2, .97 + .055 * eb))
-          }(eb, Hb === Vb ? eb : Hb, pb === Vb ? eb : pb),
-          lb = this.get(Mb);
-        bb[wb] = lb[0] * gb, bb[wb + 1] = lb[1] * gb, bb[wb + 2] = lb[2] * gb, bb[wb + 3] = 255
+      drawPixel(tt, jt, bt, dt, qt, Kt) {
+        const Dt = function(tt, jt, bt) {
+            const dt = tt - jt + (tt - bt);
+            return Math.max(.65, Math.min(1.2, .97 + .055 * dt))
+          }(dt, qt === Wt ? dt : qt, Kt === Wt ? dt : Kt),
+          Qt = this.get(bt);
+        tt[jt] = Qt[0] * Dt, tt[jt + 1] = Qt[1] * Dt, tt[jt + 2] = Qt[2] * Dt, tt[jt + 3] = 255
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,232 +1,232 @@
 export const id = 260;
 export const ids = [260];
 export const modules = {
-  38294: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => pb,
-      g: () => eb,
-      h: () => Hb
+  38553: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Kt,
+      e: () => dt,
+      i: () => qt
     });
-    const eb = 1 / 2.2,
-      Hb = 2.2;
+    const dt = 1 / 2.2,
+      qt = 2.2;
     Math.sqrt(5);
-    let pb = .001
+    let Kt = .001
   },
-  38322: (bb, wb, Mb) => {
-    function eb(bb) {
-      return parseInt(bb.toString().replace(/\W/g, ""))
+  38584: (tt, jt, bt) => {
+    function dt(tt) {
+      return parseInt(tt.toString().replace(/\W/g, ""))
     }
 
-    function Hb(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
-      return Math.abs(bb - wb) <= Mb
+    function qt(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
+      return Math.abs(tt - jt) <= bt
     }
 
-    function pb(bb, wb, Mb) {
-      let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
-      return bb < wb - eb || bb > Mb + eb
+    function Kt(tt, jt, bt) {
+      let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
+      return tt < jt - dt || tt > bt + dt
     }
 
-    function Vb(bb, wb) {
-      return bb === wb ? bb : Math.random() * (wb - bb) + bb
+    function Wt(tt, jt) {
+      return tt === jt ? tt : Math.random() * (jt - tt) + tt
     }
 
-    function gb(bb, wb, Mb) {
-      return bb + (wb - bb) * Mb
+    function Dt(tt, jt, bt) {
+      return tt + (jt - tt) * bt
     }
 
-    function lb(bb, wb, Mb) {
-      let eb = Fb(wb - bb, 360);
-      return eb > 180 && (eb -= 360), bb + eb * Ub(Mb)
+    function Qt(tt, jt, bt) {
+      let dt = ot(jt - tt, 360);
+      return dt > 180 && (dt -= 360), tt + dt * pt(bt)
     }
 
-    function Lb(bb, wb, Mb) {
-      let eb;
-      return eb = bb != wb ? Ub((Mb - bb) / (wb - bb)) : 0, eb
+    function Ct(tt, jt, bt) {
+      let dt;
+      return dt = tt != jt ? pt((bt - tt) / (jt - tt)) : 0, dt
     }
 
-    function Ib(bb, wb, Mb, eb, Hb) {
-      const pb = Hb * Hb,
-        Vb = Hb * pb;
-      return bb * (2 * Vb - 3 * pb + 1) + Mb * (-2 * Vb + 3 * pb) + wb * (Vb - 2 * pb + Hb) + eb * (Vb - pb)
+    function Jt(tt, jt, bt, dt, qt) {
+      const Kt = qt * qt,
+        Wt = qt * Kt;
+      return tt * (2 * Wt - 3 * Kt + 1) + bt * (-2 * Wt + 3 * Kt) + jt * (Wt - 2 * Kt + qt) + dt * (Wt - Kt)
     }
 
-    function Ob(bb, wb, Mb, eb, Hb) {
-      const pb = Hb * Hb;
-      return 6 * (pb - Hb) * bb + (3 * pb - 4 * Hb + 1) * wb + 6 * (-pb + Hb) * Mb + (3 * pb - 2 * Hb) * eb
+    function Vt(tt, jt, bt, dt, qt) {
+      const Kt = qt * qt;
+      return 6 * (Kt - qt) * tt + (3 * Kt - 4 * qt + 1) * jt + 6 * (-Kt + qt) * bt + (3 * Kt - 2 * qt) * dt
     }
 
-    function Ub(bb) {
-      let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return Math.min(Mb, Math.max(wb, bb))
+    function pt(tt) {
+      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Math.min(bt, Math.max(jt, tt))
     }
 
-    function tb(bb) {
-      return bb -= 2 * Math.PI * Math.floor((bb + Math.PI) / (2 * Math.PI))
+    function It(tt) {
+      return tt -= 2 * Math.PI * Math.floor((tt + Math.PI) / (2 * Math.PI))
     }
 
-    function Cb(bb) {
-      const wb = bb.toString(16);
-      return bb <= 15 ? ("0" + wb).toUpperCase() : wb.toUpperCase()
+    function Tt(tt) {
+      const jt = tt.toString(16);
+      return tt <= 15 ? ("0" + jt).toUpperCase() : jt.toUpperCase()
     }
 
-    function Eb(bb) {
-      if (Math.log2) return Math.floor(Math.log2(bb));
-      if (bb < 0) return NaN;
-      if (0 === bb) return -1 / 0;
-      let wb = 0;
-      if (bb < 1) {
-        for (; bb < 1;) wb++, bb *= 2;
-        wb = -wb
-      } else if (bb > 1)
-        for (; bb > 1;) wb++, bb = Math.floor(bb / 2);
-      return wb
+    function nt(tt) {
+      if (Math.log2) return Math.floor(Math.log2(tt));
+      if (tt < 0) return NaN;
+      if (0 === tt) return -1 / 0;
+      let jt = 0;
+      if (tt < 1) {
+        for (; tt < 1;) jt++, tt *= 2;
+        jt = -jt
+      } else if (tt > 1)
+        for (; tt > 1;) jt++, tt = Math.floor(tt / 2);
+      return jt
     }
 
-    function Fb(bb, wb) {
-      return bb - Math.floor(bb / wb) * wb
+    function ot(tt, jt) {
+      return tt - Math.floor(tt / jt) * jt
     }
 
-    function Bb(bb, wb, Mb) {
-      return (bb - wb) / (Mb - wb)
+    function rt(tt, jt, bt) {
+      return (tt - jt) / (bt - jt)
     }
 
-    function sb(bb, wb, Mb) {
-      return bb * (Mb - wb) + wb
+    function it(tt, jt, bt) {
+      return tt * (bt - jt) + jt
     }
 
-    function mb(bb, wb) {
-      let Mb = Fb(wb - bb, 360);
-      return Mb > 180 && (Mb -= 360), Mb
+    function Rt(tt, jt) {
+      let bt = ot(jt - tt, 360);
+      return bt > 180 && (bt -= 360), bt
     }
 
-    function hb(bb, wb) {
-      const Mb = Fb(bb, 2 * wb);
-      return wb - Math.abs(Mb - wb)
+    function zt(tt, jt) {
+      const bt = ot(tt, 2 * jt);
+      return jt - Math.abs(bt - jt)
     }
 
-    function zb(bb, wb, Mb) {
-      let eb = Ub(Mb);
-      return eb = -2 * eb * eb * eb + 3 * eb * eb, wb * eb + bb * (1 - eb)
+    function lt(tt, jt, bt) {
+      let dt = pt(bt);
+      return dt = -2 * dt * dt * dt + 3 * dt * dt, jt * dt + tt * (1 - dt)
     }
 
-    function Xb(bb, wb, Mb) {
-      let eb;
-      return eb = Math.abs(wb - bb) <= Mb ? wb : bb + Math.sign(wb - bb) * Mb, eb
+    function Bt(tt, jt, bt) {
+      let dt;
+      return dt = Math.abs(jt - tt) <= bt ? jt : tt + Math.sign(jt - tt) * bt, dt
     }
 
-    function xb(bb, wb, Mb) {
-      const eb = mb(bb, wb);
-      let Hb;
-      return Hb = -Mb < eb && eb < Mb ? wb : Xb(bb, wb = bb + eb, Mb), Hb
+    function Yt(tt, jt, bt) {
+      const dt = Rt(tt, jt);
+      let qt;
+      return qt = -bt < dt && dt < bt ? jt : Bt(tt, jt = tt + dt, bt), qt
     }
 
-    function jb(bb, wb, Mb) {
-      return (bb - wb) / (Mb - wb)
+    function Nt(tt, jt, bt) {
+      return (tt - jt) / (bt - jt)
     }
 
-    function Kb(bb, wb, Mb) {
-      return (Mb - wb) * bb + wb
+    function vt(tt, jt, bt) {
+      return (bt - jt) * tt + jt
     }
 
-    function rb(bb, wb) {
-      const Mb = bb % wb;
-      return 0 === Mb ? wb : rb(wb, Mb)
+    function Ot(tt, jt) {
+      const bt = tt % jt;
+      return 0 === bt ? jt : Ot(jt, bt)
     }
-    Mb.r(wb), Mb.d(wb, {
-      Clamp: () => Ub,
-      DeltaAngle: () => mb,
-      Denormalize: () => sb,
-      ExtractAsInt: () => eb,
-      Hermite: () => Ib,
-      Hermite1stDerivative: () => Ob,
-      HighestCommonFactor: () => rb,
-      ILog2: () => Eb,
-      InverseLerp: () => Lb,
-      Lerp: () => gb,
-      LerpAngle: () => lb,
-      MoveTowards: () => Xb,
-      MoveTowardsAngle: () => xb,
-      Normalize: () => Bb,
-      NormalizeRadians: () => tb,
-      OutsideRange: () => pb,
-      PercentToRange: () => Kb,
-      PingPong: () => hb,
-      RandomRange: () => Vb,
-      RangeToPercent: () => jb,
-      Repeat: () => Fb,
-      SmoothStep: () => zb,
-      ToHex: () => Cb,
-      WithinEpsilon: () => Hb
+    bt.r(jt), bt.d(jt, {
+      Clamp: () => pt,
+      DeltaAngle: () => Rt,
+      Denormalize: () => it,
+      ExtractAsInt: () => dt,
+      Hermite: () => Jt,
+      Hermite1stDerivative: () => Vt,
+      HighestCommonFactor: () => Ot,
+      ILog2: () => nt,
+      InverseLerp: () => Ct,
+      Lerp: () => Dt,
+      LerpAngle: () => Qt,
+      MoveTowards: () => Bt,
+      MoveTowardsAngle: () => Yt,
+      Normalize: () => rt,
+      NormalizeRadians: () => It,
+      OutsideRange: () => Kt,
+      PercentToRange: () => vt,
+      PingPong: () => zt,
+      RandomRange: () => Wt,
+      RangeToPercent: () => Nt,
+      Repeat: () => ot,
+      SmoothStep: () => lt,
+      ToHex: () => Tt,
+      WithinEpsilon: () => qt
     })
   },
-  38281: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      Matrix: () => eb.b,
-      Quaternion: () => eb.e,
-      RegisterMathVector: () => eb.g,
-      TmpVectors: () => eb.j,
-      Vector2: () => eb.m,
-      YC: () => eb.o,
-      Vector4: () => eb.q
+  38543: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      Matrix: () => dt.c,
+      Quaternion: () => dt.e,
+      RegisterMathVector: () => dt.g,
+      TmpVectors: () => dt.j,
+      Vector2: () => dt.n,
+      sI: () => dt.o,
+      Vector4: () => dt.s
     });
-    var eb = Mb(38285);
-    (0, eb.g)()
+    var dt = bt(38548);
+    (0, dt.g)()
   },
-  38299: (bb, wb, Mb) => {
-    function eb(bb, wb) {
-      const Mb = [];
-      for (let eb = 0; eb < bb; ++eb) Mb.push(wb());
-      return Mb
+  38561: (tt, jt, bt) => {
+    function dt(tt, jt) {
+      const bt = [];
+      for (let dt = 0; dt < tt; ++dt) bt.push(jt());
+      return bt
     }
 
-    function Hb(bb, wb) {
-      return eb(bb, wb)
+    function qt(tt, jt) {
+      return dt(tt, jt)
     }
-    Mb.d(wb, {
-      d: () => eb,
-      f: () => Hb,
-      h: () => Vb
+    bt.d(jt, {
+      e: () => dt,
+      g: () => qt,
+      k: () => Wt
     });
-    const pb = ["push", "splice", "pop", "shift", "unshift"];
+    const Kt = ["push", "splice", "pop", "shift", "unshift"];
 
-    function Vb(bb, wb) {
-      const Mb = pb.map((Mb => function(bb, wb, Mb) {
-        const eb = bb[wb];
-        if ("function" !== typeof eb) return null;
-        const Hb = function() {
-          const eb = bb.length,
-            pb = Hb.previous.apply(bb, arguments);
-          return Mb(wb, eb), pb
+    function Wt(tt, jt) {
+      const bt = Kt.map((bt => function(tt, jt, bt) {
+        const dt = tt[jt];
+        if ("function" !== typeof dt) return null;
+        const qt = function() {
+          const dt = tt.length,
+            Kt = qt.previous.apply(tt, arguments);
+          return bt(jt, dt), Kt
         };
-        return eb.next = Hb, Hb.previous = eb, bb[wb] = Hb, () => {
-          const Mb = Hb.previous;
-          if (!Mb) return;
-          const eb = Hb.next;
-          eb ? (Mb.next = eb, eb.previous = Mb) : (Mb.next = void 0, bb[wb] = Mb), Hb.next = void 0, Hb.previous = void 0
+        return dt.next = qt, qt.previous = dt, tt[jt] = qt, () => {
+          const bt = qt.previous;
+          if (!bt) return;
+          const dt = qt.next;
+          dt ? (bt.next = dt, dt.previous = bt) : (bt.next = void 0, tt[jt] = bt), qt.next = void 0, qt.previous = void 0
         }
-      }(bb, Mb, wb)));
+      }(tt, bt, jt)));
       return () => {
-        for (const bb of Mb) bb?.()
+        for (const tt of bt) tt?.()
       }
     }
   },
-  38333: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => pb,
-      e: () => Hb
+  38591: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Kt,
+      g: () => qt
     });
-    const eb = {};
+    const dt = {};
 
-    function Hb(bb, wb) {
-      eb[bb] = wb
+    function qt(tt, jt) {
+      dt[tt] = jt
     }
 
-    function pb(bb) {
-      return eb[bb]
+    function Kt(tt) {
+      return dt[tt]
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,76 +1,76 @@
 export const id = 9;
 export const ids = [9];
 export const modules = {
-  40628: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      default: () => Hb
+  40762: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      default: () => qt
     });
-    var eb = Mb(39270);
-    const Hb = function(bb, wb, Mb) {
-      let Hb;
+    var dt = bt(39546);
+    const qt = function(tt, jt, bt) {
+      let qt;
       return {
         plugins: {
-          placeAgainstBeds: (0, eb.c)()
+          placeAgainstBeds: (0, dt.c)()
         },
-        onCreate: bb => {
-          Hb = bb
+        onCreate: tt => {
+          qt = tt
         },
-        onPlayerAltAction: (bb, wb, Mb, eb, pb, Vb) => {
-          ((bb, wb) => {
-            if (!wb || "Mesh" !== Hb.getEntityType(wb)) return;
-            const Mb = Hb.getEntityName(wb);
-            "Upgrades" === Mb ? Hb.openShop(bb, !1, "Upgrades") : "Items" === Mb && Hb.openShop(bb, !1, "Recommended")
-          })(bb, Vb)
+        onPlayerAltAction: (tt, jt, bt, dt, Kt, Wt) => {
+          ((tt, jt) => {
+            if (!jt || "Mesh" !== qt.getEntityType(jt)) return;
+            const bt = qt.getEntityName(jt);
+            "Upgrades" === bt ? qt.openShop(tt, !1, "Upgrades") : "Items" === bt && qt.openShop(tt, !1, "Recommended")
+          })(tt, Wt)
         }
       }
     }
   },
-  39270: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => gb
+  39546: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Dt
     });
-    var eb = Mb(382),
-      Hb = Mb(38145),
-      pb = Mb(5324);
-    const Vb = ["Leaf Bed", "_Leaf Bed Head", ...eb.Uc.flatMap((bb => [`${bb} Bed`, `_${bb} Bed Head`, `${bb} Strongbed`, `_${bb} Strongbed Head`]))];
+    var dt = bt(348),
+      qt = bt(38399),
+      Kt = bt(5230);
+    const Wt = ["Leaf Bed", "_Leaf Bed Head", ...dt.Qc.flatMap((tt => [`${tt} Bed`, `_${tt} Bed Head`, `${tt} Strongbed`, `_${tt} Strongbed Head`]))];
 
-    function gb() {
-      let bb;
+    function Dt() {
+      let tt;
       return {
-        onCreate(wb) {
-          bb = wb
+        onCreate(jt) {
+          tt = jt
         },
-        altVetoBlocks: Vb,
-        onPlayerAttemptAltAction(wb, Mb, eb, Vb, gb, lb) {
-          var Lb;
-          if ((0, Hb.e)(bb.getMetaInfo(gb).rootName) && !bb.isEntityInteractable(lb) && (0, pb.f)(null === (Lb = bb.Leb(wb)) || void 0 === Lb ? void 0 : Lb.typeObj.type)) return "preventAction"
+        altVetoBlocks: Wt,
+        onPlayerAttemptAltAction(jt, bt, dt, Wt, Dt, Qt) {
+          var Ct;
+          if ((0, qt.e)(tt.getMetaInfo(Dt).rootName) && !tt.isEntityInteractable(Qt) && (0, Kt.e)(null === (Ct = tt.Ndt(jt)) || void 0 === Ct ? void 0 : Ct.typeObj.type)) return "preventAction"
         }
       }
     }
   },
-  38145: (bb, wb, Mb) => {
-    function eb(bb) {
-      return bb.includes("Leaf Bed")
+  38399: (tt, jt, bt) => {
+    function dt(tt) {
+      return tt.includes("Leaf Bed")
     }
 
-    function Hb(bb) {
-      return / Bed(?: Head)?(?:\||$)/.test(bb) && !eb(bb)
+    function qt(tt) {
+      return / Bed(?: Head)?(?:\||$)/.test(tt) && !dt(tt)
     }
 
-    function pb(bb) {
-      return bb.includes(" Strongbed")
+    function Kt(tt) {
+      return tt.includes(" Strongbed")
     }
 
-    function Vb(bb) {
-      return eb(bb) || Hb(bb) || pb(bb)
+    function Wt(tt) {
+      return dt(tt) || qt(tt) || Kt(tt)
     }
-    Mb.d(wb, {
-      e: () => Vb,
-      f: () => eb,
-      g: () => pb,
-      i: () => Hb
+    bt.d(jt, {
+      e: () => Wt,
+      h: () => dt,
+      k: () => Kt,
+      o: () => qt
     })
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

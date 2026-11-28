@@ -1,209 +1,209 @@
 export const id = 276;
 export const ids = [276];
 export const modules = {
-  53477: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      PostMatchPodium: () => sb
+  53710: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      PostMatchPodium: () => it
     });
-    var eb = Mb(64),
-      Hb = Mb(1159),
-      pb = Mb.n(Hb),
-      Vb = Mb(35366),
-      gb = Mb(53482),
-      lb = Mb(53490),
-      Lb = Mb(2183),
-      Ib = Mb(2116),
-      Ob = Mb(1259),
-      Ub = Mb(37907),
-      tb = Mb(1364);
-    const Cb = [1, 0, 2],
-      Eb = [.26, .17, .1],
-      Fb = [.78, .7, .7];
+    var dt = bt(44),
+      qt = bt(1116),
+      Kt = bt.n(qt),
+      Wt = bt(35503),
+      Dt = bt(53712),
+      Qt = bt(53716),
+      Ct = bt(2098),
+      Jt = bt(2037),
+      Vt = bt(1204),
+      pt = bt(38136),
+      It = bt(1317);
+    const Tt = [1, 0, 2],
+      nt = [.26, .17, .1],
+      ot = [.78, .7, .7];
 
-    function Bb(bb) {
-      return Vb.i.openMobLineup(bb)
+    function rt(tt) {
+      return Wt.g.openMobLineup(tt)
     }
-    const sb = (0, eb.memo)((function(bb) {
+    const it = (0, dt.memo)((function(tt) {
       let {
-        view: wb
-      } = bb;
-      const Mb = (0, Lb.h)("players"),
-        Hb = (0, eb.useRef)(null),
-        pb = Cb.filter((bb => bb < wb.podium.length)),
-        Vb = (0, eb.useMemo)((() => pb.map((bb => {
-          const eb = wb.podium[bb];
+        view: jt
+      } = tt;
+      const bt = (0, Ct.g)("players"),
+        qt = (0, dt.useRef)(null),
+        Kt = Tt.filter((tt => tt < jt.podium.length)),
+        Wt = (0, dt.useMemo)((() => Kt.map((tt => {
+          const dt = jt.podium[tt];
           return {
-            cosmetics: (0, Ub.m)(eb, Mb.byId),
-            size: Fb[bb],
-            NK: null,
-            animation: gb.h,
-            lift: Eb[bb]
+            cosmetics: (0, pt.u)(dt, bt.byId),
+            size: ot[tt],
+            oN: null,
+            animation: Dt.g,
+            lift: nt[tt]
           }
-        }))), [wb.bO]),
-        Ib = (0, eb.useMemo)((() => ({
-          figures: Vb,
-          shown: Vb.map((() => !0))
-        })), [Vb]);
-      return (0, lb.b)(Hb, Bb, Ib), (0, tb.jsxs)("div", {
+        }))), [jt.KJ]),
+        Jt = (0, dt.useMemo)((() => ({
+          figures: Wt,
+          shown: Wt.map((() => !0))
+        })), [Wt]);
+      return (0, Qt.e)(qt, rt, Jt), (0, It.jsxs)("div", {
         className: "PostMatchPodium",
         style: {
-          "--columns": pb.length
+          "--columns": Kt.length
         },
-        children: [(0, tb.jsx)("div", {
+        children: [(0, It.jsx)("div", {
           className: "PostMatchPodiumFigures MobPreview",
-          ref: Hb
-        }), (0, tb.jsx)("div", {
+          ref: qt
+        }), (0, It.jsx)("div", {
           className: "PostMatchPodiumSteps",
-          children: pb.map((bb => (0, tb.jsx)(mb, {
-            view: wb,
-            row: wb.podium[bb],
-            place: bb
-          }, bb)))
+          children: Kt.map((tt => (0, It.jsx)(Rt, {
+            view: jt,
+            row: jt.podium[tt],
+            place: tt
+          }, tt)))
         })]
       })
     }));
 
-    function mb(bb) {
-      var wb;
+    function Rt(tt) {
+      var jt;
       let {
-        view: Mb,
-        row: eb,
-        place: Hb
-      } = bb;
+        view: bt,
+        row: dt,
+        place: qt
+      } = tt;
       const {
-        t: Vb
-      } = (0, Ob.C)(), gb = (0, Ub.k)(Mb, eb);
-      return (0, tb.jsx)("div", {
-        className: pb()("PostMatchPodiumStep", `Place-${Hb+1}`, {
-          IsLocal: eb.isLocal
+        t: Wt
+      } = (0, Vt.J)(), Dt = (0, pt.n)(bt, dt);
+      return (0, It.jsx)("div", {
+        className: Kt()("PostMatchPodiumStep", `Place-${qt+1}`, {
+          IsLocal: dt.isLocal
         }),
         style: {
-          "--stepHeight": .151 + Eb[Hb],
-          "--teamColour": null !== (wb = eb.colour) && void 0 !== wb ? wb : void 0
+          "--stepHeight": .151 + nt[qt],
+          "--teamColour": null !== (jt = dt.colour) && void 0 !== jt ? jt : void 0
         },
-        children: (0, tb.jsxs)("div", {
+        children: (0, It.jsxs)("div", {
           className: "PostMatchPodiumBlock",
-          children: [(0, tb.jsx)("span", {
+          children: [(0, It.jsx)("span", {
             className: "PostMatchPodiumPlace FullyFancyText",
-            children: Hb + 1
-          }), (0, tb.jsx)("span", {
+            children: qt + 1
+          }), (0, It.jsx)("span", {
             className: "PostMatchPodiumName SmallTextBold",
-            children: eb.name
-          }), (eb.isMvp || eb.isSvp) && (0, tb.jsx)("span", {
-            className: pb()("PostMatchTag", eb.isMvp ? "Tag-mvp" : "Tag-svp"),
-            children: Vb(eb.isMvp ? "postMatch:mvp" : "postMatch:svp")
-          }), null !== gb && (0, tb.jsxs)("span", {
+            children: dt.name
+          }), (dt.isMvp || dt.isSvp) && (0, It.jsx)("span", {
+            className: Kt()("PostMatchTag", dt.isMvp ? "Tag-mvp" : "Tag-svp"),
+            children: Wt(dt.isMvp ? "postMatch:mvp" : "postMatch:svp")
+          }), null !== Dt && (0, It.jsxs)("span", {
             className: "PostMatchPodiumStat SmallTextBold",
-            children: [(0, tb.jsx)("b", {
-              children: gb.value
-            }), " ", (0, tb.jsx)(Ib.d, {
-              text: gb.label
+            children: [(0, It.jsx)("b", {
+              children: Dt.value
+            }), " ", (0, It.jsx)(Jt.b, {
+              text: Dt.label
             })]
           })]
         })
       })
     }
   },
-  53490: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => pb
+  53716: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Kt
     });
-    var eb = Mb(64),
-      Hb = Mb(4005);
+    var dt = bt(44),
+      qt = bt(3886);
 
-    function pb(bb, wb, Mb) {
-      const pb = (0, eb.useRef)(null),
+    function Kt(tt, jt, bt) {
+      const Kt = (0, dt.useRef)(null),
         {
-          width: Vb,
-          height: gb
-        } = (0, Hb.b)(bb);
-      (0, eb.useEffect)((() => {
-        const Mb = wb(bb.current);
-        return pb.current = Mb, () => {
-          Mb.close(), pb.current = null
+          width: Wt,
+          height: Dt
+        } = (0, qt.c)(tt);
+      (0, dt.useEffect)((() => {
+        const bt = jt(tt.current);
+        return Kt.current = bt, () => {
+          bt.close(), Kt.current = null
         }
-      }), [bb, wb]), (0, eb.useEffect)((() => {
-        Vb <= 0 || gb <= 0 || pb.current.resize(Vb, gb)
-      }), [Vb, gb]), (0, eb.useEffect)((() => {
-        pb.current.show(Mb)
-      }), [Mb])
+      }), [tt, jt]), (0, dt.useEffect)((() => {
+        Wt <= 0 || Dt <= 0 || Kt.current.resize(Wt, Dt)
+      }), [Wt, Dt]), (0, dt.useEffect)((() => {
+        Kt.current.show(bt)
+      }), [bt])
     }
   },
-  53482: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Ub,
-      e: () => Ob,
-      h: () => lb
+  53712: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => pt,
+      e: () => Vt,
+      g: () => Qt
     });
-    var eb = Mb(38356),
-      Hb = Mb(39927);
+    var dt = bt(38614),
+      qt = bt(40148);
 
-    function pb(bb, wb) {
-      let [Mb, eb, Hb] = bb;
-      return [0, .5, 1].map((bb => ({
-        timeFraction: bb,
+    function Kt(tt, jt) {
+      let [bt, dt, qt] = tt;
+      return [0, .5, 1].map((tt => ({
+        timeFraction: tt,
         rotation: {
-          XM: "catmull-rom-spline",
-          point: [Mb, eb, Hb + (.5 === bb ? wb : 0)]
+          Nb: "catmull-rom-spline",
+          point: [bt, dt, qt + (.5 === tt ? jt : 0)]
         }
       })))
     }
 
-    function Vb(bb, wb, Mb) {
+    function Wt(tt, jt, bt) {
       return {
-        BM: 3200,
+        Rb: 3200,
         loop: !0,
-        mM: {
+        lb: {
           Root: {
-            timeline: [0, .5, 1].map((bb => ({
-              timeFraction: bb,
+            timeline: [0, .5, 1].map((tt => ({
+              timeFraction: tt,
               position: {
-                XM: "catmull-rom-spline",
-                point: [0, .5 === bb ? .18 : 0, 0]
+                Nb: "catmull-rom-spline",
+                point: [0, .5 === tt ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((bb => ({
-              timeFraction: bb,
+            timeline: [0, .25, .75, 1].map((tt => ({
+              timeFraction: tt,
               rotation: {
-                XM: "catmull-rom-spline",
-                point: [0, .25 === bb ? .12 : .75 === bb ? -.12 : 0, 0]
+                Nb: "catmull-rom-spline",
+                point: [0, .25 === tt ? .12 : .75 === tt ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: pb(bb, Mb)
+            timeline: Kt(tt, bt)
           },
           ArmRightMesh: {
-            timeline: pb(wb, -Mb)
+            timeline: Kt(jt, -bt)
           }
         }
       }
     }
-    const gb = Vb([0, 0, 0], [0, 0, 0], .07),
-      lb = (0, Hb.c)((0, eb.h)(gb), "mobIdle"),
-      Lb = Vb([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      Ib = Vb([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      Ob = (0, Hb.c)((0, eb.h)(Lb), "gunReady"),
-      Ub = (0, Hb.c)((0, eb.h)(Ib), "gunAimed")
+    const Dt = Wt([0, 0, 0], [0, 0, 0], .07),
+      Qt = (0, qt.d)((0, dt.e)(Dt), "mobIdle"),
+      Ct = Wt([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Jt = Wt([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      Vt = (0, qt.d)((0, dt.e)(Ct), "gunReady"),
+      pt = (0, qt.d)((0, dt.e)(Jt), "gunAimed")
   },
-  39927: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Hb,
-      d: () => pb
+  40148: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => qt,
+      f: () => Kt
     });
-    const eb = new WeakMap;
+    const dt = new WeakMap;
 
-    function Hb(bb, wb) {
-      return eb.set(bb, wb), bb
+    function qt(tt, jt) {
+      return dt.set(tt, jt), tt
     }
 
-    function pb(bb) {
-      var wb;
-      return null !== (wb = eb.get(bb)) && void 0 !== wb ? wb : null
+    function Kt(tt) {
+      var jt;
+      return null !== (jt = dt.get(tt)) && void 0 !== jt ? jt : null
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

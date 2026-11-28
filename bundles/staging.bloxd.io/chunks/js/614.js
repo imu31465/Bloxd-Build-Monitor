@@ -1,181 +1,181 @@
 export const id = 614;
 export const ids = [614];
 export const modules = {
-  53501: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => sw,
-      d: () => Zb,
-      ChangeSet: () => fb,
-      h: () => Yw,
-      j: () => Gb,
-      n: () => Ww,
-      o: () => ib,
-      s: () => Yb,
-      v: () => Hw,
-      B: () => qw,
-      z: () => aw,
-      C: () => Sw,
-      E: () => zw,
-      G: () => Tb,
-      H: () => Eb,
-      J: () => Xw,
-      L: () => rb,
-      M: () => Db,
-      P: () => Jw,
-      S: () => wM,
-      U: () => Kb,
-      Y: () => MM,
-      Z: () => Rb
+  53731: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => ij,
+      c: () => st,
+      ChangeSet: () => mt,
+      d: () => Hj,
+      e: () => ut,
+      h: () => ej,
+      j: () => Et,
+      l: () => ct,
+      n: () => Kj,
+      t: () => uj,
+      q: () => gj,
+      x: () => Gj,
+      B: () => lj,
+      F: () => At,
+      G: () => nt,
+      I: () => Bj,
+      J: () => Ot,
+      N: () => Mt,
+      P: () => Uj,
+      R: () => jb,
+      S: () => vt,
+      U: () => bb,
+      Y: () => St
     });
-    let eb = [],
-      Hb = [];
+    let dt = [],
+      qt = [];
 
-    function pb(bb) {
-      if (bb < 768) return !1;
-      for (let wb = 0, Mb = eb.length;;) {
-        let pb = wb + Mb >> 1;
-        if (bb < eb[pb]) Mb = pb;
+    function Kt(tt) {
+      if (tt < 768) return !1;
+      for (let jt = 0, bt = dt.length;;) {
+        let Kt = jt + bt >> 1;
+        if (tt < dt[Kt]) bt = Kt;
         else {
-          if (!(bb >= Hb[pb])) return !0;
-          wb = pb + 1
+          if (!(tt >= qt[Kt])) return !0;
+          jt = Kt + 1
         }
-        if (wb == Mb) return !1
+        if (jt == bt) return !1
       }
     }
 
-    function Vb(bb) {
-      return bb >= 127462 && bb <= 127487
+    function Wt(tt) {
+      return tt >= 127462 && tt <= 127487
     }(() => {
-      let bb = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((bb => bb ? parseInt(bb, 36) : 1));
-      for (let wb = 0, Mb = 0; wb < bb.length; wb++)(wb % 2 ? Hb : eb).push(Mb += bb[wb])
+      let tt = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((tt => tt ? parseInt(tt, 36) : 1));
+      for (let jt = 0, bt = 0; jt < tt.length; jt++)(jt % 2 ? qt : dt).push(bt += tt[jt])
     })();
-    const gb = 8205;
+    const Dt = 8205;
 
-    function lb(bb, wb) {
-      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Lb : Ib)(bb, wb, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function Qt(tt, jt) {
+      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Ct : Jt)(tt, jt, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function Lb(bb, wb, Mb) {
-      if (wb == bb.length) return wb;
-      wb && Ub(bb.charCodeAt(wb)) && tb(bb.charCodeAt(wb - 1)) && wb--;
-      let eb = Ob(bb, wb);
-      for (wb += Cb(eb); wb < bb.length;) {
-        let Hb = Ob(bb, wb);
-        if (eb == gb || Hb == gb || Mb && pb(Hb)) wb += Cb(Hb), eb = Hb;
+    function Ct(tt, jt, bt) {
+      if (jt == tt.length) return jt;
+      jt && pt(tt.charCodeAt(jt)) && It(tt.charCodeAt(jt - 1)) && jt--;
+      let dt = Vt(tt, jt);
+      for (jt += Tt(dt); jt < tt.length;) {
+        let qt = Vt(tt, jt);
+        if (dt == Dt || qt == Dt || bt && Kt(qt)) jt += Tt(qt), dt = qt;
         else {
-          if (!Vb(Hb)) break;
+          if (!Wt(qt)) break;
           {
-            let Mb = 0,
-              eb = wb - 2;
-            for (; eb >= 0 && Vb(Ob(bb, eb));) Mb++, eb -= 2;
-            if (Mb % 2 == 0) break;
-            wb += 2
+            let bt = 0,
+              dt = jt - 2;
+            for (; dt >= 0 && Wt(Vt(tt, dt));) bt++, dt -= 2;
+            if (bt % 2 == 0) break;
+            jt += 2
           }
         }
       }
-      return wb
+      return jt
     }
 
-    function Ib(bb, wb, Mb) {
-      for (; wb > 0;) {
-        let eb = Lb(bb, wb - 2, Mb);
-        if (eb < wb) return eb;
-        wb--
+    function Jt(tt, jt, bt) {
+      for (; jt > 0;) {
+        let dt = Ct(tt, jt - 2, bt);
+        if (dt < jt) return dt;
+        jt--
       }
       return 0
     }
 
-    function Ob(bb, wb) {
-      let Mb = bb.charCodeAt(wb);
-      if (!tb(Mb) || wb + 1 == bb.length) return Mb;
-      let eb = bb.charCodeAt(wb + 1);
-      return Ub(eb) ? eb - 56320 + (Mb - 55296 << 10) + 65536 : Mb
+    function Vt(tt, jt) {
+      let bt = tt.charCodeAt(jt);
+      if (!It(bt) || jt + 1 == tt.length) return bt;
+      let dt = tt.charCodeAt(jt + 1);
+      return pt(dt) ? dt - 56320 + (bt - 55296 << 10) + 65536 : bt
     }
 
-    function Ub(bb) {
-      return bb >= 56320 && bb < 57344
+    function pt(tt) {
+      return tt >= 56320 && tt < 57344
     }
 
-    function tb(bb) {
-      return bb >= 55296 && bb < 56320
+    function It(tt) {
+      return tt >= 55296 && tt < 56320
     }
 
-    function Cb(bb) {
-      return bb < 65536 ? 1 : 2
+    function Tt(tt) {
+      return tt < 65536 ? 1 : 2
     }
-    class Eb {
-      lineAt(bb) {
-        if (bb < 0 || bb > this.length) throw new RangeError(`Invalid position ${bb} in document of length ${this.length}`);
-        return this.lineInner(bb, !1, 1, 0)
+    class nt {
+      lineAt(tt) {
+        if (tt < 0 || tt > this.length) throw new RangeError(`Invalid position ${tt} in document of length ${this.length}`);
+        return this.lineInner(tt, !1, 1, 0)
       }
-      line(bb) {
-        if (bb < 1 || bb > this.lines) throw new RangeError(`Invalid line number ${bb} in ${this.lines}-line document`);
-        return this.lineInner(bb, !0, 1, 0)
+      line(tt) {
+        if (tt < 1 || tt > this.lines) throw new RangeError(`Invalid line number ${tt} in ${this.lines}-line document`);
+        return this.lineInner(tt, !0, 1, 0)
       }
-      replace(bb, wb, Mb) {
-        [bb, wb] = jb(this, bb, wb);
-        let eb = [];
-        return this.decompose(0, bb, eb, 2), Mb.length && Mb.decompose(0, Mb.length, eb, 3), this.decompose(wb, this.length, eb, 1), Bb.from(eb, this.length - (wb - bb) + Mb.length)
+      replace(tt, jt, bt) {
+        [tt, jt] = Nt(this, tt, jt);
+        let dt = [];
+        return this.decompose(0, tt, dt, 2), bt.length && bt.decompose(0, bt.length, dt, 3), this.decompose(jt, this.length, dt, 1), rt.from(dt, this.length - (jt - tt) + bt.length)
       }
-      append(bb) {
-        return this.replace(this.length, this.length, bb)
+      append(tt) {
+        return this.replace(this.length, this.length, tt)
       }
-      slice(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        [bb, wb] = jb(this, bb, wb);
-        let Mb = [];
-        return this.decompose(bb, wb, Mb, 0), Bb.from(Mb, wb - bb)
+      slice(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        [tt, jt] = Nt(this, tt, jt);
+        let bt = [];
+        return this.decompose(tt, jt, bt, 0), rt.from(bt, jt - tt)
       }
-      eq(bb) {
-        if (bb == this) return !0;
-        if (bb.length != this.length || bb.lines != this.lines) return !1;
-        let wb = this.scanIdentical(bb, 1),
-          Mb = this.length - this.scanIdentical(bb, -1),
-          eb = new hb(this),
-          Hb = new hb(bb);
-        for (let pb = wb, Vb = wb;;) {
-          if (eb.next(pb), Hb.next(pb), pb = 0, eb.lineBreak != Hb.lineBreak || eb.done != Hb.done || eb.value != Hb.value) return !1;
-          if (Vb += eb.value.length, eb.done || Vb >= Mb) return !0
+      eq(tt) {
+        if (tt == this) return !0;
+        if (tt.length != this.length || tt.lines != this.lines) return !1;
+        let jt = this.scanIdentical(tt, 1),
+          bt = this.length - this.scanIdentical(tt, -1),
+          dt = new zt(this),
+          qt = new zt(tt);
+        for (let Kt = jt, Wt = jt;;) {
+          if (dt.next(Kt), qt.next(Kt), Kt = 0, dt.lineBreak != qt.lineBreak || dt.done != qt.done || dt.value != qt.value) return !1;
+          if (Wt += dt.value.length, dt.done || Wt >= bt) return !0
         }
       }
       iter() {
-        return new hb(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
+        return new zt(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
       }
-      iterRange(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        return new zb(this, bb, wb)
+      iterRange(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        return new lt(this, tt, jt)
       }
-      iterLines(bb, wb) {
-        let Mb;
-        if (null == bb) Mb = this.iter();
+      iterLines(tt, jt) {
+        let bt;
+        if (null == tt) bt = this.iter();
         else {
-          null == wb && (wb = this.lines + 1);
-          let eb = this.line(bb).from;
-          Mb = this.iterRange(eb, Math.max(eb, wb == this.lines + 1 ? this.length : wb <= 1 ? 0 : this.line(wb - 1).to))
+          null == jt && (jt = this.lines + 1);
+          let dt = this.line(tt).from;
+          bt = this.iterRange(dt, Math.max(dt, jt == this.lines + 1 ? this.length : jt <= 1 ? 0 : this.line(jt - 1).to))
         }
-        return new Xb(Mb)
+        return new Bt(bt)
       }
       toString() {
         return this.sliceString(0)
       }
       toJSON() {
-        let bb = [];
-        return this.flatten(bb), bb
+        let tt = [];
+        return this.flatten(tt), tt
       }
       constructor() {}
-      static of (bb) {
-        if (0 == bb.length) throw new RangeError("A document must have at least one line");
-        return 1 != bb.length || bb[0] ? bb.length <= 32 ? new Fb(bb) : Bb.from(Fb.split(bb, [])) : Eb.empty
+      static of (tt) {
+        if (0 == tt.length) throw new RangeError("A document must have at least one line");
+        return 1 != tt.length || tt[0] ? tt.length <= 32 ? new ot(tt) : rt.from(ot.split(tt, [])) : nt.empty
       }
     }
-    class Fb extends Eb {
-      constructor(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(bb) {
-          let wb = -1;
-          for (let Mb of bb) wb += Mb.length + 1;
-          return wb
-        }(bb);
-        super(), this.text = bb, this.length = wb
+    class ot extends nt {
+      constructor(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(tt) {
+          let jt = -1;
+          for (let bt of tt) jt += bt.length + 1;
+          return jt
+        }(tt);
+        super(), this.text = tt, this.length = jt
       }
       get lines() {
         return this.text.length
@@ -183,629 +183,629 @@ export const modules = {
       get children() {
         return null
       }
-      lineInner(bb, wb, Mb, eb) {
-        for (let Hb = 0;; Hb++) {
-          let pb = this.text[Hb],
-            Vb = eb + pb.length;
-          if ((wb ? Mb : Vb) >= bb) return new xb(eb, Vb, Mb, pb);
-          eb = Vb + 1, Mb++
+      lineInner(tt, jt, bt, dt) {
+        for (let qt = 0;; qt++) {
+          let Kt = this.text[qt],
+            Wt = dt + Kt.length;
+          if ((jt ? bt : Wt) >= tt) return new Yt(dt, Wt, bt, Kt);
+          dt = Wt + 1, bt++
         }
       }
-      decompose(bb, wb, Mb, eb) {
-        let Hb = bb <= 0 && wb >= this.length ? this : new Fb(mb(this.text, bb, wb), Math.min(wb, this.length) - Math.max(0, bb));
-        if (1 & eb) {
-          let bb = Mb.pop(),
-            wb = sb(Hb.text, bb.text.slice(), 0, Hb.length);
-          if (wb.length <= 32) Mb.push(new Fb(wb, bb.length + Hb.length));
+      decompose(tt, jt, bt, dt) {
+        let qt = tt <= 0 && jt >= this.length ? this : new ot(Rt(this.text, tt, jt), Math.min(jt, this.length) - Math.max(0, tt));
+        if (1 & dt) {
+          let tt = bt.pop(),
+            jt = it(qt.text, tt.text.slice(), 0, qt.length);
+          if (jt.length <= 32) bt.push(new ot(jt, tt.length + qt.length));
           else {
-            let bb = wb.length >> 1;
-            Mb.push(new Fb(wb.slice(0, bb)), new Fb(wb.slice(bb)))
+            let tt = jt.length >> 1;
+            bt.push(new ot(jt.slice(0, tt)), new ot(jt.slice(tt)))
           }
-        } else Mb.push(Hb)
+        } else bt.push(qt)
       }
-      replace(bb, wb, Mb) {
-        if (!(Mb instanceof Fb)) return super.replace(bb, wb, Mb);
-        [bb, wb] = jb(this, bb, wb);
-        let eb = sb(this.text, sb(Mb.text, mb(this.text, 0, bb)), wb),
-          Hb = this.length + Mb.length - (wb - bb);
-        return eb.length <= 32 ? new Fb(eb, Hb) : Bb.from(Fb.split(eb, []), Hb)
+      replace(tt, jt, bt) {
+        if (!(bt instanceof ot)) return super.replace(tt, jt, bt);
+        [tt, jt] = Nt(this, tt, jt);
+        let dt = it(this.text, it(bt.text, Rt(this.text, 0, tt)), jt),
+          qt = this.length + bt.length - (jt - tt);
+        return dt.length <= 32 ? new ot(dt, qt) : rt.from(ot.split(dt, []), qt)
       }
-      sliceString(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [bb, wb] = jb(this, bb, wb);
-        let eb = "";
-        for (let Hb = 0, pb = 0; Hb <= wb && pb < this.text.length; pb++) {
-          let Vb = this.text[pb],
-            gb = Hb + Vb.length;
-          Hb > bb && pb && (eb += Mb), bb < gb && wb > Hb && (eb += Vb.slice(Math.max(0, bb - Hb), wb - Hb)), Hb = gb + 1
+      sliceString(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [tt, jt] = Nt(this, tt, jt);
+        let dt = "";
+        for (let qt = 0, Kt = 0; qt <= jt && Kt < this.text.length; Kt++) {
+          let Wt = this.text[Kt],
+            Dt = qt + Wt.length;
+          qt > tt && Kt && (dt += bt), tt < Dt && jt > qt && (dt += Wt.slice(Math.max(0, tt - qt), jt - qt)), qt = Dt + 1
         }
-        return eb
+        return dt
       }
-      flatten(bb) {
-        for (let wb of this.text) bb.push(wb)
+      flatten(tt) {
+        for (let jt of this.text) tt.push(jt)
       }
       scanIdentical() {
         return 0
       }
-      static split(bb, wb) {
-        let Mb = [],
-          eb = -1;
-        for (let Hb of bb) Mb.push(Hb), eb += Hb.length + 1, 32 == Mb.length && (wb.push(new Fb(Mb, eb)), Mb = [], eb = -1);
-        return eb > -1 && wb.push(new Fb(Mb, eb)), wb
+      static split(tt, jt) {
+        let bt = [],
+          dt = -1;
+        for (let qt of tt) bt.push(qt), dt += qt.length + 1, 32 == bt.length && (jt.push(new ot(bt, dt)), bt = [], dt = -1);
+        return dt > -1 && jt.push(new ot(bt, dt)), jt
       }
     }
-    class Bb extends Eb {
-      constructor(bb, wb) {
-        super(), this.children = bb, this.length = wb, this.lines = 0;
-        for (let Mb of bb) this.lines += Mb.lines
+    class rt extends nt {
+      constructor(tt, jt) {
+        super(), this.children = tt, this.length = jt, this.lines = 0;
+        for (let bt of tt) this.lines += bt.lines
       }
-      lineInner(bb, wb, Mb, eb) {
-        for (let Hb = 0;; Hb++) {
-          let pb = this.children[Hb],
-            Vb = eb + pb.length,
-            gb = Mb + pb.lines - 1;
-          if ((wb ? gb : Vb) >= bb) return pb.lineInner(bb, wb, Mb, eb);
-          eb = Vb + 1, Mb = gb + 1
+      lineInner(tt, jt, bt, dt) {
+        for (let qt = 0;; qt++) {
+          let Kt = this.children[qt],
+            Wt = dt + Kt.length,
+            Dt = bt + Kt.lines - 1;
+          if ((jt ? Dt : Wt) >= tt) return Kt.lineInner(tt, jt, bt, dt);
+          dt = Wt + 1, bt = Dt + 1
         }
       }
-      decompose(bb, wb, Mb, eb) {
-        for (let Hb = 0, pb = 0; pb <= wb && Hb < this.children.length; Hb++) {
-          let Vb = this.children[Hb],
-            gb = pb + Vb.length;
-          if (bb <= gb && wb >= pb) {
-            let Hb = eb & ((pb <= bb ? 1 : 0) | (gb >= wb ? 2 : 0));
-            pb >= bb && gb <= wb && !Hb ? Mb.push(Vb) : Vb.decompose(bb - pb, wb - pb, Mb, Hb)
+      decompose(tt, jt, bt, dt) {
+        for (let qt = 0, Kt = 0; Kt <= jt && qt < this.children.length; qt++) {
+          let Wt = this.children[qt],
+            Dt = Kt + Wt.length;
+          if (tt <= Dt && jt >= Kt) {
+            let qt = dt & ((Kt <= tt ? 1 : 0) | (Dt >= jt ? 2 : 0));
+            Kt >= tt && Dt <= jt && !qt ? bt.push(Wt) : Wt.decompose(tt - Kt, jt - Kt, bt, qt)
           }
-          pb = gb + 1
+          Kt = Dt + 1
         }
       }
-      replace(bb, wb, Mb) {
-        if ([bb, wb] = jb(this, bb, wb), Mb.lines < this.lines)
-          for (let eb = 0, Hb = 0; eb < this.children.length; eb++) {
-            let pb = this.children[eb],
-              Vb = Hb + pb.length;
-            if (bb >= Hb && wb <= Vb) {
-              let gb = pb.replace(bb - Hb, wb - Hb, Mb),
-                lb = this.lines - pb.lines + gb.lines;
-              if (gb.lines < lb >> 4 && gb.lines > lb >> 6) {
-                let Hb = this.children.slice();
-                return Hb[eb] = gb, new Bb(Hb, this.length - (wb - bb) + Mb.length)
+      replace(tt, jt, bt) {
+        if ([tt, jt] = Nt(this, tt, jt), bt.lines < this.lines)
+          for (let dt = 0, qt = 0; dt < this.children.length; dt++) {
+            let Kt = this.children[dt],
+              Wt = qt + Kt.length;
+            if (tt >= qt && jt <= Wt) {
+              let Dt = Kt.replace(tt - qt, jt - qt, bt),
+                Qt = this.lines - Kt.lines + Dt.lines;
+              if (Dt.lines < Qt >> 4 && Dt.lines > Qt >> 6) {
+                let qt = this.children.slice();
+                return qt[dt] = Dt, new rt(qt, this.length - (jt - tt) + bt.length)
               }
-              return super.replace(Hb, Vb, gb)
+              return super.replace(qt, Wt, Dt)
             }
-            Hb = Vb + 1
+            qt = Wt + 1
           }
-        return super.replace(bb, wb, Mb)
+        return super.replace(tt, jt, bt)
       }
-      sliceString(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [bb, wb] = jb(this, bb, wb);
-        let eb = "";
-        for (let Hb = 0, pb = 0; Hb < this.children.length && pb <= wb; Hb++) {
-          let Vb = this.children[Hb],
-            gb = pb + Vb.length;
-          pb > bb && Hb && (eb += Mb), bb < gb && wb > pb && (eb += Vb.sliceString(bb - pb, wb - pb, Mb)), pb = gb + 1
+      sliceString(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [tt, jt] = Nt(this, tt, jt);
+        let dt = "";
+        for (let qt = 0, Kt = 0; qt < this.children.length && Kt <= jt; qt++) {
+          let Wt = this.children[qt],
+            Dt = Kt + Wt.length;
+          Kt > tt && qt && (dt += bt), tt < Dt && jt > Kt && (dt += Wt.sliceString(tt - Kt, jt - Kt, bt)), Kt = Dt + 1
         }
-        return eb
+        return dt
       }
-      flatten(bb) {
-        for (let wb of this.children) wb.flatten(bb)
+      flatten(tt) {
+        for (let jt of this.children) jt.flatten(tt)
       }
-      scanIdentical(bb, wb) {
-        if (!(bb instanceof Bb)) return 0;
-        let Mb = 0,
-          [eb, Hb, pb, Vb] = wb > 0 ? [0, 0, this.children.length, bb.children.length] : [this.children.length - 1, bb.children.length - 1, -1, -1];
-        for (;; eb += wb, Hb += wb) {
-          if (eb == pb || Hb == Vb) return Mb;
-          let gb = this.children[eb],
-            lb = bb.children[Hb];
-          if (gb != lb) return Mb + gb.scanIdentical(lb, wb);
-          Mb += gb.length + 1
+      scanIdentical(tt, jt) {
+        if (!(tt instanceof rt)) return 0;
+        let bt = 0,
+          [dt, qt, Kt, Wt] = jt > 0 ? [0, 0, this.children.length, tt.children.length] : [this.children.length - 1, tt.children.length - 1, -1, -1];
+        for (;; dt += jt, qt += jt) {
+          if (dt == Kt || qt == Wt) return bt;
+          let Dt = this.children[dt],
+            Qt = tt.children[qt];
+          if (Dt != Qt) return bt + Dt.scanIdentical(Qt, jt);
+          bt += Dt.length + 1
         }
       }
-      static from(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb.reduce(((bb, wb) => bb + wb.length + 1), -1),
-          Mb = 0;
-        for (let Ub of bb) Mb += Ub.lines;
-        if (Mb < 32) {
-          let Mb = [];
-          for (let wb of bb) wb.flatten(Mb);
-          return new Fb(Mb, wb)
+      static from(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tt.reduce(((tt, jt) => tt + jt.length + 1), -1),
+          bt = 0;
+        for (let pt of tt) bt += pt.lines;
+        if (bt < 32) {
+          let bt = [];
+          for (let jt of tt) jt.flatten(bt);
+          return new ot(bt, jt)
         }
-        let eb = Math.max(32, Mb >> 5),
-          Hb = eb << 1,
-          pb = eb >> 1,
-          Vb = [],
-          gb = 0,
-          lb = -1,
-          Lb = [];
+        let dt = Math.max(32, bt >> 5),
+          qt = dt << 1,
+          Kt = dt >> 1,
+          Wt = [],
+          Dt = 0,
+          Qt = -1,
+          Ct = [];
 
-        function Ib(bb) {
-          let wb;
-          if (bb.lines > Hb && bb instanceof Bb)
-            for (let Mb of bb.children) Ib(Mb);
-          else bb.lines > pb && (gb > pb || !gb) ? (Ob(), Vb.push(bb)) : bb instanceof Fb && gb && (wb = Lb[Lb.length - 1]) instanceof Fb && bb.lines + wb.lines <= 32 ? (gb += bb.lines, lb += bb.length + 1, Lb[Lb.length - 1] = new Fb(wb.text.concat(bb.text), wb.length + 1 + bb.length)) : (gb + bb.lines > eb && Ob(), gb += bb.lines, lb += bb.length + 1, Lb.push(bb))
+        function Jt(tt) {
+          let jt;
+          if (tt.lines > qt && tt instanceof rt)
+            for (let bt of tt.children) Jt(bt);
+          else tt.lines > Kt && (Dt > Kt || !Dt) ? (Vt(), Wt.push(tt)) : tt instanceof ot && Dt && (jt = Ct[Ct.length - 1]) instanceof ot && tt.lines + jt.lines <= 32 ? (Dt += tt.lines, Qt += tt.length + 1, Ct[Ct.length - 1] = new ot(jt.text.concat(tt.text), jt.length + 1 + tt.length)) : (Dt + tt.lines > dt && Vt(), Dt += tt.lines, Qt += tt.length + 1, Ct.push(tt))
         }
 
-        function Ob() {
-          0 != gb && (Vb.push(1 == Lb.length ? Lb[0] : Bb.from(Lb, lb)), lb = -1, gb = Lb.length = 0)
+        function Vt() {
+          0 != Dt && (Wt.push(1 == Ct.length ? Ct[0] : rt.from(Ct, Qt)), Qt = -1, Dt = Ct.length = 0)
         }
-        for (let Ub of bb) Ib(Ub);
-        return Ob(), 1 == Vb.length ? Vb[0] : new Bb(Vb, wb)
+        for (let pt of tt) Jt(pt);
+        return Vt(), 1 == Wt.length ? Wt[0] : new rt(Wt, jt)
       }
     }
 
-    function sb(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
-      for (let Hb = 0, pb = 0, Vb = !0; pb < bb.length && Hb <= eb; pb++) {
-        let gb = bb[pb],
-          lb = Hb + gb.length;
-        lb >= Mb && (lb > eb && (gb = gb.slice(0, eb - Hb)), Hb < Mb && (gb = gb.slice(Mb - Hb)), Vb ? (wb[wb.length - 1] += gb, Vb = !1) : wb.push(gb)), Hb = lb + 1
+    function it(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
+      for (let qt = 0, Kt = 0, Wt = !0; Kt < tt.length && qt <= dt; Kt++) {
+        let Dt = tt[Kt],
+          Qt = qt + Dt.length;
+        Qt >= bt && (Qt > dt && (Dt = Dt.slice(0, dt - qt)), qt < bt && (Dt = Dt.slice(bt - qt)), Wt ? (jt[jt.length - 1] += Dt, Wt = !1) : jt.push(Dt)), qt = Qt + 1
       }
-      return wb
+      return jt
     }
 
-    function mb(bb, wb, Mb) {
-      return sb(bb, [""], wb, Mb)
+    function Rt(tt, jt, bt) {
+      return it(tt, [""], jt, bt)
     }
-    Eb.empty = new Fb([""], 0);
-    class hb {
-      constructor(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.dir = wb, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [bb], this.offsets = [wb > 0 ? 1 : (bb instanceof Fb ? bb.text.length : bb.children.length) << 1]
+    nt.empty = new ot([""], 0);
+    class zt {
+      constructor(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.dir = jt, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [tt], this.offsets = [jt > 0 ? 1 : (tt instanceof ot ? tt.text.length : tt.children.length) << 1]
       }
-      nextInner(bb, wb) {
+      nextInner(tt, jt) {
         for (this.done = this.lineBreak = !1;;) {
-          let Mb = this.nodes.length - 1,
-            eb = this.nodes[Mb],
-            Hb = this.offsets[Mb],
-            pb = Hb >> 1,
-            Vb = eb instanceof Fb ? eb.text.length : eb.children.length;
-          if (pb == (wb > 0 ? Vb : 0)) {
-            if (0 == Mb) return this.done = !0, this.value = "", this;
-            wb > 0 && this.offsets[Mb - 1]++, this.nodes.pop(), this.offsets.pop()
-          } else if ((1 & Hb) == (wb > 0 ? 0 : 1)) {
-            if (this.offsets[Mb] += wb, 0 == bb) return this.lineBreak = !0, this.value = "\n", this;
-            bb--
-          } else if (eb instanceof Fb) {
-            let Hb = eb.text[pb + (wb < 0 ? -1 : 0)];
-            if (this.offsets[Mb] += wb, Hb.length > Math.max(0, bb)) return this.value = 0 == bb ? Hb : wb > 0 ? Hb.slice(bb) : Hb.slice(0, Hb.length - bb), this;
-            bb -= Hb.length
+          let bt = this.nodes.length - 1,
+            dt = this.nodes[bt],
+            qt = this.offsets[bt],
+            Kt = qt >> 1,
+            Wt = dt instanceof ot ? dt.text.length : dt.children.length;
+          if (Kt == (jt > 0 ? Wt : 0)) {
+            if (0 == bt) return this.done = !0, this.value = "", this;
+            jt > 0 && this.offsets[bt - 1]++, this.nodes.pop(), this.offsets.pop()
+          } else if ((1 & qt) == (jt > 0 ? 0 : 1)) {
+            if (this.offsets[bt] += jt, 0 == tt) return this.lineBreak = !0, this.value = "\n", this;
+            tt--
+          } else if (dt instanceof ot) {
+            let qt = dt.text[Kt + (jt < 0 ? -1 : 0)];
+            if (this.offsets[bt] += jt, qt.length > Math.max(0, tt)) return this.value = 0 == tt ? qt : jt > 0 ? qt.slice(tt) : qt.slice(0, qt.length - tt), this;
+            tt -= qt.length
           } else {
-            let Hb = eb.children[pb + (wb < 0 ? -1 : 0)];
-            bb > Hb.length ? (bb -= Hb.length, this.offsets[Mb] += wb) : (wb < 0 && this.offsets[Mb]--, this.nodes.push(Hb), this.offsets.push(wb > 0 ? 1 : (Hb instanceof Fb ? Hb.text.length : Hb.children.length) << 1))
+            let qt = dt.children[Kt + (jt < 0 ? -1 : 0)];
+            tt > qt.length ? (tt -= qt.length, this.offsets[bt] += jt) : (jt < 0 && this.offsets[bt]--, this.nodes.push(qt), this.offsets.push(jt > 0 ? 1 : (qt instanceof ot ? qt.text.length : qt.children.length) << 1))
           }
         }
       }
       next() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return bb < 0 && (this.nextInner(-bb, -this.dir), bb = this.value.length), this.nextInner(bb, this.dir)
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return tt < 0 && (this.nextInner(-tt, -this.dir), tt = this.value.length), this.nextInner(tt, this.dir)
       }
     }
-    class zb {
-      constructor(bb, wb, Mb) {
-        this.value = "", this.done = !1, this.cursor = new hb(bb, wb > Mb ? -1 : 1), this.pos = wb > Mb ? bb.length : 0, this.from = Math.min(wb, Mb), this.to = Math.max(wb, Mb)
+    class lt {
+      constructor(tt, jt, bt) {
+        this.value = "", this.done = !1, this.cursor = new zt(tt, jt > bt ? -1 : 1), this.pos = jt > bt ? tt.length : 0, this.from = Math.min(jt, bt), this.to = Math.max(jt, bt)
       }
-      nextInner(bb, wb) {
-        if (wb < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
-        bb += Math.max(0, wb < 0 ? this.pos - this.to : this.from - this.pos);
-        let Mb = wb < 0 ? this.pos - this.from : this.to - this.pos;
-        bb > Mb && (bb = Mb), Mb -= bb;
+      nextInner(tt, jt) {
+        if (jt < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
+        tt += Math.max(0, jt < 0 ? this.pos - this.to : this.from - this.pos);
+        let bt = jt < 0 ? this.pos - this.from : this.to - this.pos;
+        tt > bt && (tt = bt), bt -= tt;
         let {
-          value: eb
-        } = this.cursor.next(bb);
-        return this.pos += (eb.length + bb) * wb, this.value = eb.length <= Mb ? eb : wb < 0 ? eb.slice(eb.length - Mb) : eb.slice(0, Mb), this.done = !this.value, this
+          value: dt
+        } = this.cursor.next(tt);
+        return this.pos += (dt.length + tt) * jt, this.value = dt.length <= bt ? dt : jt < 0 ? dt.slice(dt.length - bt) : dt.slice(0, bt), this.done = !this.value, this
       }
       next() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return bb < 0 ? bb = Math.max(bb, this.from - this.pos) : bb > 0 && (bb = Math.min(bb, this.to - this.pos)), this.nextInner(bb, this.cursor.dir)
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return tt < 0 ? tt = Math.max(tt, this.from - this.pos) : tt > 0 && (tt = Math.min(tt, this.to - this.pos)), this.nextInner(tt, this.cursor.dir)
       }
       get lineBreak() {
         return this.cursor.lineBreak && "" != this.value
       }
     }
-    class Xb {
-      constructor(bb) {
-        this.inner = bb, this.afterBreak = !0, this.value = "", this.done = !1
+    class Bt {
+      constructor(tt) {
+        this.inner = tt, this.afterBreak = !0, this.value = "", this.done = !1
       }
       next() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
           {
-            done: wb,
-            lineBreak: Mb,
-            value: eb
-          } = this.inner.next(bb);
-        return wb && this.afterBreak ? (this.value = "", this.afterBreak = !1) : wb ? (this.done = !0, this.value = "") : Mb ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = eb, this.afterBreak = !1), this
+            done: jt,
+            lineBreak: bt,
+            value: dt
+          } = this.inner.next(tt);
+        return jt && this.afterBreak ? (this.value = "", this.afterBreak = !1) : jt ? (this.done = !0, this.value = "") : bt ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = dt, this.afterBreak = !1), this
       }
       get lineBreak() {
         return !1
       }
     }
-    "undefined" != typeof Symbol && (Eb.prototype[Symbol.iterator] = function() {
+    "undefined" != typeof Symbol && (nt.prototype[Symbol.iterator] = function() {
       return this.iter()
-    }, hb.prototype[Symbol.iterator] = zb.prototype[Symbol.iterator] = Xb.prototype[Symbol.iterator] = function() {
+    }, zt.prototype[Symbol.iterator] = lt.prototype[Symbol.iterator] = Bt.prototype[Symbol.iterator] = function() {
       return this
     });
-    class xb {
-      constructor(bb, wb, Mb, eb) {
-        this.from = bb, this.to = wb, this.number = Mb, this.text = eb
+    class Yt {
+      constructor(tt, jt, bt, dt) {
+        this.from = tt, this.to = jt, this.number = bt, this.text = dt
       }
       get length() {
         return this.to - this.from
       }
     }
 
-    function jb(bb, wb, Mb) {
-      return [wb = Math.max(0, Math.min(bb.length, wb)), Math.max(wb, Math.min(bb.length, Mb))]
+    function Nt(tt, jt, bt) {
+      return [jt = Math.max(0, Math.min(tt.length, jt)), Math.max(jt, Math.min(tt.length, bt))]
     }
 
-    function Kb(bb, wb) {
-      return lb(bb, wb, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function vt(tt, jt) {
+      return Qt(tt, jt, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function rb(bb, wb) {
-      let Mb = bb.charCodeAt(wb);
-      if (!((eb = Mb) >= 55296 && eb < 56320) || wb + 1 == bb.length) return Mb;
-      var eb;
-      let Hb = bb.charCodeAt(wb + 1);
-      return function(bb) {
-        return bb >= 56320 && bb < 57344
-      }(Hb) ? Hb - 56320 + (Mb - 55296 << 10) + 65536 : Mb
+    function Ot(tt, jt) {
+      let bt = tt.charCodeAt(jt);
+      if (!((dt = bt) >= 55296 && dt < 56320) || jt + 1 == tt.length) return bt;
+      var dt;
+      let qt = tt.charCodeAt(jt + 1);
+      return function(tt) {
+        return tt >= 56320 && tt < 57344
+      }(qt) ? qt - 56320 + (bt - 55296 << 10) + 65536 : bt
     }
 
-    function Rb(bb) {
-      return bb <= 65535 ? String.fromCharCode(bb) : (bb -= 65536, String.fromCharCode(55296 + (bb >> 10), 56320 + (1023 & bb)))
+    function St(tt) {
+      return tt <= 65535 ? String.fromCharCode(tt) : (tt -= 65536, String.fromCharCode(55296 + (tt >> 10), 56320 + (1023 & tt)))
     }
 
-    function Db(bb) {
-      return bb < 65536 ? 1 : 2
+    function Mt(tt) {
+      return tt < 65536 ? 1 : 2
     }
-    const cb = /\r\n?|\n/;
-    var Yb = function(bb) {
-      return bb[bb.Simple = 0] = "Simple", bb[bb.TrackDel = 1] = "TrackDel", bb[bb.TrackBefore = 2] = "TrackBefore", bb[bb.TrackAfter = 3] = "TrackAfter", bb
-    }(Yb || (Yb = {}));
-    class Zb {
-      constructor(bb) {
-        this.sections = bb
+    const Ht = /\r\n?|\n/;
+    var ct = function(tt) {
+      return tt[tt.Simple = 0] = "Simple", tt[tt.TrackDel = 1] = "TrackDel", tt[tt.TrackBefore = 2] = "TrackBefore", tt[tt.TrackAfter = 3] = "TrackAfter", tt
+    }(ct || (ct = {}));
+    class st {
+      constructor(tt) {
+        this.sections = tt
       }
       get length() {
-        let bb = 0;
-        for (let wb = 0; wb < this.sections.length; wb += 2) bb += this.sections[wb];
-        return bb
+        let tt = 0;
+        for (let jt = 0; jt < this.sections.length; jt += 2) tt += this.sections[jt];
+        return tt
       }
       get newLength() {
-        let bb = 0;
-        for (let wb = 0; wb < this.sections.length; wb += 2) {
-          let Mb = this.sections[wb + 1];
-          bb += Mb < 0 ? this.sections[wb] : Mb
+        let tt = 0;
+        for (let jt = 0; jt < this.sections.length; jt += 2) {
+          let bt = this.sections[jt + 1];
+          tt += bt < 0 ? this.sections[jt] : bt
         }
-        return bb
+        return tt
       }
       get empty() {
         return 0 == this.sections.length || 2 == this.sections.length && this.sections[1] < 0
       }
-      iterGaps(bb) {
-        for (let wb = 0, Mb = 0, eb = 0; wb < this.sections.length;) {
-          let Hb = this.sections[wb++],
-            pb = this.sections[wb++];
-          pb < 0 ? (bb(Mb, eb, Hb), eb += Hb) : eb += pb, Mb += Hb
+      iterGaps(tt) {
+        for (let jt = 0, bt = 0, dt = 0; jt < this.sections.length;) {
+          let qt = this.sections[jt++],
+            Kt = this.sections[jt++];
+          Kt < 0 ? (tt(bt, dt, qt), dt += qt) : dt += Kt, bt += qt
         }
       }
-      iterChangedRanges(bb) {
-        Jb(this, bb, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChangedRanges(tt) {
+        Gt(this, tt, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get invertedDesc() {
-        let bb = [];
-        for (let wb = 0; wb < this.sections.length;) {
-          let Mb = this.sections[wb++],
-            eb = this.sections[wb++];
-          eb < 0 ? bb.push(Mb, eb) : bb.push(eb, Mb)
+        let tt = [];
+        for (let jt = 0; jt < this.sections.length;) {
+          let bt = this.sections[jt++],
+            dt = this.sections[jt++];
+          dt < 0 ? tt.push(bt, dt) : tt.push(dt, bt)
         }
-        return new Zb(bb)
+        return new st(tt)
       }
-      composeDesc(bb) {
-        return this.empty ? bb : bb.empty ? this : Nb(this, bb)
+      composeDesc(tt) {
+        return this.empty ? tt : tt.empty ? this : ht(this, tt)
       }
-      mapDesc(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return bb.empty ? this : Sb(this, bb, wb)
+      mapDesc(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return tt.empty ? this : xt(this, tt, jt)
       }
-      mapPos(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Yb.Simple,
-          eb = 0,
-          Hb = 0;
-        for (let pb = 0; pb < this.sections.length;) {
-          let Vb = this.sections[pb++],
-            gb = this.sections[pb++],
-            lb = eb + Vb;
-          if (gb < 0) {
-            if (lb > bb) return Hb + (bb - eb);
-            Hb += Vb
+      mapPos(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ct.Simple,
+          dt = 0,
+          qt = 0;
+        for (let Kt = 0; Kt < this.sections.length;) {
+          let Wt = this.sections[Kt++],
+            Dt = this.sections[Kt++],
+            Qt = dt + Wt;
+          if (Dt < 0) {
+            if (Qt > tt) return qt + (tt - dt);
+            qt += Wt
           } else {
-            if (Mb != Yb.Simple && lb >= bb && (Mb == Yb.TrackDel && eb < bb && lb > bb || Mb == Yb.TrackBefore && eb < bb || Mb == Yb.TrackAfter && lb > bb)) return null;
-            if (lb > bb || lb == bb && wb < 0 && !Vb) return bb == eb || wb < 0 ? Hb : Hb + gb;
-            Hb += gb
+            if (bt != ct.Simple && Qt >= tt && (bt == ct.TrackDel && dt < tt && Qt > tt || bt == ct.TrackBefore && dt < tt || bt == ct.TrackAfter && Qt > tt)) return null;
+            if (Qt > tt || Qt == tt && jt < 0 && !Wt) return tt == dt || jt < 0 ? qt : qt + Dt;
+            qt += Dt
           }
-          eb = lb
+          dt = Qt
         }
-        if (bb > eb) throw new RangeError(`Position ${bb} is out of range for changeset of length ${eb}`);
-        return Hb
+        if (tt > dt) throw new RangeError(`Position ${tt} is out of range for changeset of length ${dt}`);
+        return qt
       }
-      touchesRange(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb;
-        for (let Mb = 0, eb = 0; Mb < this.sections.length && eb <= wb;) {
-          let Hb = eb + this.sections[Mb++];
-          if (this.sections[Mb++] >= 0 && eb <= wb && Hb >= bb) return !(eb < bb && Hb > wb) || "cover";
-          eb = Hb
+      touchesRange(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tt;
+        for (let bt = 0, dt = 0; bt < this.sections.length && dt <= jt;) {
+          let qt = dt + this.sections[bt++];
+          if (this.sections[bt++] >= 0 && dt <= jt && qt >= tt) return !(dt < tt && qt > jt) || "cover";
+          dt = qt
         }
         return !1
       }
       toString() {
-        let bb = "";
-        for (let wb = 0; wb < this.sections.length;) {
-          let Mb = this.sections[wb++],
-            eb = this.sections[wb++];
-          bb += (bb ? " " : "") + Mb + (eb >= 0 ? ":" + eb : "")
+        let tt = "";
+        for (let jt = 0; jt < this.sections.length;) {
+          let bt = this.sections[jt++],
+            dt = this.sections[jt++];
+          tt += (tt ? " " : "") + bt + (dt >= 0 ? ":" + dt : "")
         }
-        return bb
+        return tt
       }
       toJSON() {
         return this.sections
       }
-      static fromJSON(bb) {
-        if (!Array.isArray(bb) || bb.length % 2 || bb.some((bb => "number" != typeof bb))) throw new RangeError("Invalid JSON representation of ChangeDesc");
-        return new Zb(bb)
+      static fromJSON(tt) {
+        if (!Array.isArray(tt) || tt.length % 2 || tt.some((tt => "number" != typeof tt))) throw new RangeError("Invalid JSON representation of ChangeDesc");
+        return new st(tt)
       }
-      static create(bb) {
-        return new Zb(bb)
+      static create(tt) {
+        return new st(tt)
       }
     }
-    class fb extends Zb {
-      constructor(bb, wb) {
-        super(bb), this.inserted = wb
+    class mt extends st {
+      constructor(tt, jt) {
+        super(tt), this.inserted = jt
       }
-      apply(bb) {
-        if (this.length != bb.length) throw new RangeError("Applying change set to a document with the wrong length");
-        return Jb(this, ((wb, Mb, eb, Hb, pb) => bb = bb.replace(eb, eb + (Mb - wb), pb)), !1), bb
+      apply(tt) {
+        if (this.length != tt.length) throw new RangeError("Applying change set to a document with the wrong length");
+        return Gt(this, ((jt, bt, dt, qt, Kt) => tt = tt.replace(dt, dt + (bt - jt), Kt)), !1), tt
       }
-      mapDesc(bb) {
-        return Sb(this, bb, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
+      mapDesc(tt) {
+        return xt(this, tt, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
       }
-      invert(bb) {
-        let wb = this.sections.slice(),
-          Mb = [];
-        for (let eb = 0, Hb = 0; eb < wb.length; eb += 2) {
-          let pb = wb[eb],
-            Vb = wb[eb + 1];
-          if (Vb >= 0) {
-            wb[eb] = Vb, wb[eb + 1] = pb;
-            let gb = eb >> 1;
-            for (; Mb.length < gb;) Mb.push(Eb.empty);
-            Mb.push(pb ? bb.slice(Hb, Hb + pb) : Eb.empty)
+      invert(tt) {
+        let jt = this.sections.slice(),
+          bt = [];
+        for (let dt = 0, qt = 0; dt < jt.length; dt += 2) {
+          let Kt = jt[dt],
+            Wt = jt[dt + 1];
+          if (Wt >= 0) {
+            jt[dt] = Wt, jt[dt + 1] = Kt;
+            let Dt = dt >> 1;
+            for (; bt.length < Dt;) bt.push(nt.empty);
+            bt.push(Kt ? tt.slice(qt, qt + Kt) : nt.empty)
           }
-          Hb += pb
+          qt += Kt
         }
-        return new fb(wb, Mb)
+        return new mt(jt, bt)
       }
-      compose(bb) {
-        return this.empty ? bb : bb.empty ? this : Nb(this, bb, !0)
+      compose(tt) {
+        return this.empty ? tt : tt.empty ? this : ht(this, tt, !0)
       }
-      map(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return bb.empty ? this : Sb(this, bb, wb, !0)
+      map(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return tt.empty ? this : xt(this, tt, jt, !0)
       }
-      iterChanges(bb) {
-        Jb(this, bb, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChanges(tt) {
+        Gt(this, tt, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get desc() {
-        return Zb.create(this.sections)
+        return st.create(this.sections)
       }
-      filter(bb) {
-        let wb = [],
-          Mb = [],
-          eb = [],
-          Hb = new vb(this);
-        bb: for (let pb = 0, Vb = 0;;) {
-          let gb = pb == bb.length ? 1e9 : bb[pb++];
-          for (; Vb < gb || Vb == gb && 0 == Hb.len;) {
-            if (Hb.done) break bb;
-            let bb = Math.min(Hb.len, gb - Vb);
-            Ab(eb, bb, -1);
-            let pb = -1 == Hb.ins ? -1 : 0 == Hb.off ? Hb.ins : 0;
-            Ab(wb, bb, pb), pb > 0 && Wb(Mb, wb, Hb.text), Hb.forward(bb), Vb += bb
+      filter(tt) {
+        let jt = [],
+          bt = [],
+          dt = [],
+          qt = new Zt(this);
+        tt: for (let Kt = 0, Wt = 0;;) {
+          let Dt = Kt == tt.length ? 1e9 : tt[Kt++];
+          for (; Wt < Dt || Wt == Dt && 0 == qt.len;) {
+            if (qt.done) break tt;
+            let tt = Math.min(qt.len, Dt - Wt);
+            et(dt, tt, -1);
+            let Kt = -1 == qt.ins ? -1 : 0 == qt.off ? qt.ins : 0;
+            et(jt, tt, Kt), Kt > 0 && Ut(bt, jt, qt.text), qt.forward(tt), Wt += tt
           }
-          let lb = bb[pb++];
-          for (; Vb < lb;) {
-            if (Hb.done) break bb;
-            let bb = Math.min(Hb.len, lb - Vb);
-            Ab(wb, bb, -1), Ab(eb, bb, -1 == Hb.ins ? -1 : 0 == Hb.off ? Hb.ins : 0), Hb.forward(bb), Vb += bb
+          let Qt = tt[Kt++];
+          for (; Wt < Qt;) {
+            if (qt.done) break tt;
+            let tt = Math.min(qt.len, Qt - Wt);
+            et(jt, tt, -1), et(dt, tt, -1 == qt.ins ? -1 : 0 == qt.off ? qt.ins : 0), qt.forward(tt), Wt += tt
           }
         }
         return {
-          changes: new fb(wb, Mb),
-          filtered: Zb.create(eb)
+          changes: new mt(jt, bt),
+          filtered: st.create(dt)
         }
       }
       toJSON() {
-        let bb = [];
-        for (let wb = 0; wb < this.sections.length; wb += 2) {
-          let Mb = this.sections[wb],
-            eb = this.sections[wb + 1];
-          eb < 0 ? bb.push(Mb) : 0 == eb ? bb.push([Mb]) : bb.push([Mb].concat(this.inserted[wb >> 1].toJSON()))
+        let tt = [];
+        for (let jt = 0; jt < this.sections.length; jt += 2) {
+          let bt = this.sections[jt],
+            dt = this.sections[jt + 1];
+          dt < 0 ? tt.push(bt) : 0 == dt ? tt.push([bt]) : tt.push([bt].concat(this.inserted[jt >> 1].toJSON()))
         }
-        return bb
+        return tt
       }
-      static of (bb, wb, Mb) {
-        let eb = [],
-          Hb = [],
-          pb = 0,
-          Vb = null;
+      static of (tt, jt, bt) {
+        let dt = [],
+          qt = [],
+          Kt = 0,
+          Wt = null;
 
-        function gb() {
-          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !eb.length) return;
-          pb < wb && Ab(eb, wb - pb, -1);
-          let bb = new fb(eb, Hb);
-          Vb = Vb ? Vb.compose(bb.map(Vb)) : bb, eb = [], Hb = [], pb = 0
+        function Dt() {
+          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !dt.length) return;
+          Kt < jt && et(dt, jt - Kt, -1);
+          let tt = new mt(dt, qt);
+          Wt = Wt ? Wt.compose(tt.map(Wt)) : tt, dt = [], qt = [], Kt = 0
         }
-        return function bb(lb) {
-          if (Array.isArray(lb))
-            for (let wb of lb) bb(wb);
-          else if (lb instanceof fb) {
-            if (lb.length != wb) throw new RangeError(`Mismatched change set length (got ${lb.length}, expected ${wb})`);
-            gb(), Vb = Vb ? Vb.compose(lb.map(Vb)) : lb
+        return function tt(Qt) {
+          if (Array.isArray(Qt))
+            for (let jt of Qt) tt(jt);
+          else if (Qt instanceof mt) {
+            if (Qt.length != jt) throw new RangeError(`Mismatched change set length (got ${Qt.length}, expected ${jt})`);
+            Dt(), Wt = Wt ? Wt.compose(Qt.map(Wt)) : Qt
           } else {
             let {
-              from: bb,
-              to: Vb = bb,
-              insert: Lb
-            } = lb;
-            if (bb > Vb || bb < 0 || Vb > wb) throw new RangeError(`Invalid change range ${bb} to ${Vb} (in doc of length ${wb})`);
-            let Ib = Lb ? "string" == typeof Lb ? Eb.of(Lb.split(Mb || cb)) : Lb : Eb.empty,
-              Ob = Ib.length;
-            if (bb == Vb && 0 == Ob) return;
-            bb < pb && gb(), bb > pb && Ab(eb, bb - pb, -1), Ab(eb, Vb - bb, Ob), Wb(Hb, eb, Ib), pb = Vb
+              from: tt,
+              to: Wt = tt,
+              insert: Ct
+            } = Qt;
+            if (tt > Wt || tt < 0 || Wt > jt) throw new RangeError(`Invalid change range ${tt} to ${Wt} (in doc of length ${jt})`);
+            let Jt = Ct ? "string" == typeof Ct ? nt.of(Ct.split(bt || Ht)) : Ct : nt.empty,
+              Vt = Jt.length;
+            if (tt == Wt && 0 == Vt) return;
+            tt < Kt && Dt(), tt > Kt && et(dt, tt - Kt, -1), et(dt, Wt - tt, Vt), Ut(qt, dt, Jt), Kt = Wt
           }
-        }(bb), gb(!Vb), Vb
+        }(tt), Dt(!Wt), Wt
       }
-      static empty(bb) {
-        return new fb(bb ? [bb, -1] : [], [])
+      static empty(tt) {
+        return new mt(tt ? [tt, -1] : [], [])
       }
-      static fromJSON(bb) {
-        if (!Array.isArray(bb)) throw new RangeError("Invalid JSON representation of ChangeSet");
-        let wb = [],
-          Mb = [];
-        for (let eb = 0; eb < bb.length; eb++) {
-          let Hb = bb[eb];
-          if ("number" == typeof Hb) wb.push(Hb, -1);
+      static fromJSON(tt) {
+        if (!Array.isArray(tt)) throw new RangeError("Invalid JSON representation of ChangeSet");
+        let jt = [],
+          bt = [];
+        for (let dt = 0; dt < tt.length; dt++) {
+          let qt = tt[dt];
+          if ("number" == typeof qt) jt.push(qt, -1);
           else {
-            if (!Array.isArray(Hb) || "number" != typeof Hb[0] || Hb.some(((bb, wb) => wb && "string" != typeof bb))) throw new RangeError("Invalid JSON representation of ChangeSet");
-            if (1 == Hb.length) wb.push(Hb[0], 0);
+            if (!Array.isArray(qt) || "number" != typeof qt[0] || qt.some(((tt, jt) => jt && "string" != typeof tt))) throw new RangeError("Invalid JSON representation of ChangeSet");
+            if (1 == qt.length) jt.push(qt[0], 0);
             else {
-              for (; Mb.length < eb;) Mb.push(Eb.empty);
-              Mb[eb] = Eb.of(Hb.slice(1)), wb.push(Hb[0], Mb[eb].length)
+              for (; bt.length < dt;) bt.push(nt.empty);
+              bt[dt] = nt.of(qt.slice(1)), jt.push(qt[0], bt[dt].length)
             }
           }
         }
-        return new fb(wb, Mb)
+        return new mt(jt, bt)
       }
-      static createSet(bb, wb) {
-        return new fb(bb, wb)
+      static createSet(tt, jt) {
+        return new mt(tt, jt)
       }
     }
 
-    function Ab(bb, wb, Mb) {
-      let eb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (0 == wb && Mb <= 0) return;
-      let Hb = bb.length - 2;
-      Hb >= 0 && Mb <= 0 && Mb == bb[Hb + 1] ? bb[Hb] += wb : Hb >= 0 && 0 == wb && 0 == bb[Hb] ? bb[Hb + 1] += Mb : eb ? (bb[Hb] += wb, bb[Hb + 1] += Mb) : bb.push(wb, Mb)
+    function et(tt, jt, bt) {
+      let dt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (0 == jt && bt <= 0) return;
+      let qt = tt.length - 2;
+      qt >= 0 && bt <= 0 && bt == tt[qt + 1] ? tt[qt] += jt : qt >= 0 && 0 == jt && 0 == tt[qt] ? tt[qt + 1] += bt : dt ? (tt[qt] += jt, tt[qt + 1] += bt) : tt.push(jt, bt)
     }
 
-    function Wb(bb, wb, Mb) {
-      if (0 == Mb.length) return;
-      let eb = wb.length - 2 >> 1;
-      if (eb < bb.length) bb[bb.length - 1] = bb[bb.length - 1].append(Mb);
+    function Ut(tt, jt, bt) {
+      if (0 == bt.length) return;
+      let dt = jt.length - 2 >> 1;
+      if (dt < tt.length) tt[tt.length - 1] = tt[tt.length - 1].append(bt);
       else {
-        for (; bb.length < eb;) bb.push(Eb.empty);
-        bb.push(Mb)
+        for (; tt.length < dt;) tt.push(nt.empty);
+        tt.push(bt)
       }
     }
 
-    function Jb(bb, wb, Mb) {
-      let eb = bb.inserted;
-      for (let Hb = 0, pb = 0, Vb = 0; Vb < bb.sections.length;) {
-        let gb = bb.sections[Vb++],
-          lb = bb.sections[Vb++];
-        if (lb < 0) Hb += gb, pb += gb;
+    function Gt(tt, jt, bt) {
+      let dt = tt.inserted;
+      for (let qt = 0, Kt = 0, Wt = 0; Wt < tt.sections.length;) {
+        let Dt = tt.sections[Wt++],
+          Qt = tt.sections[Wt++];
+        if (Qt < 0) qt += Dt, Kt += Dt;
         else {
-          let Lb = Hb,
-            Ib = pb,
-            Ob = Eb.empty;
-          for (; Lb += gb, Ib += lb, lb && eb && (Ob = Ob.append(eb[Vb - 2 >> 1])), !(Mb || Vb == bb.sections.length || bb.sections[Vb + 1] < 0);) gb = bb.sections[Vb++], lb = bb.sections[Vb++];
-          wb(Hb, Lb, pb, Ib, Ob), Hb = Lb, pb = Ib
+          let Ct = qt,
+            Jt = Kt,
+            Vt = nt.empty;
+          for (; Ct += Dt, Jt += Qt, Qt && dt && (Vt = Vt.append(dt[Wt - 2 >> 1])), !(bt || Wt == tt.sections.length || tt.sections[Wt + 1] < 0);) Dt = tt.sections[Wt++], Qt = tt.sections[Wt++];
+          jt(qt, Ct, Kt, Jt, Vt), qt = Ct, Kt = Jt
         }
       }
     }
 
-    function Sb(bb, wb, Mb) {
-      let eb = [],
-        Hb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
-        pb = new vb(bb),
-        Vb = new vb(wb),
-        gb = 0;
-      for (let lb = -1;;) {
-        if (++gb > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
-        if (pb.done && Vb.len || Vb.done && pb.len) throw new Error("Mismatched change set lengths");
-        if (-1 == pb.ins && -1 == Vb.ins) {
-          let bb = Math.min(pb.len, Vb.len);
-          Ab(eb, bb, -1), pb.forward(bb), Vb.forward(bb)
-        } else if (Vb.ins >= 0 && (pb.ins < 0 || lb == pb.i || 0 == pb.off && (Vb.len < pb.len || Vb.len == pb.len && !Mb))) {
-          let bb = Vb.len;
-          for (Ab(eb, Vb.ins, -1); bb;) {
-            if (++gb > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
-            let wb = Math.min(pb.len, bb);
-            pb.ins >= 0 && lb < pb.i && pb.len <= wb && (Ab(eb, 0, pb.ins), Hb && Wb(Hb, eb, pb.text), lb = pb.i), pb.forward(wb), bb -= wb
+    function xt(tt, jt, bt) {
+      let dt = [],
+        qt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
+        Kt = new Zt(tt),
+        Wt = new Zt(jt),
+        Dt = 0;
+      for (let Qt = -1;;) {
+        if (++Dt > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
+        if (Kt.done && Wt.len || Wt.done && Kt.len) throw new Error("Mismatched change set lengths");
+        if (-1 == Kt.ins && -1 == Wt.ins) {
+          let tt = Math.min(Kt.len, Wt.len);
+          et(dt, tt, -1), Kt.forward(tt), Wt.forward(tt)
+        } else if (Wt.ins >= 0 && (Kt.ins < 0 || Qt == Kt.i || 0 == Kt.off && (Wt.len < Kt.len || Wt.len == Kt.len && !bt))) {
+          let tt = Wt.len;
+          for (et(dt, Wt.ins, -1); tt;) {
+            if (++Dt > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
+            let jt = Math.min(Kt.len, tt);
+            Kt.ins >= 0 && Qt < Kt.i && Kt.len <= jt && (et(dt, 0, Kt.ins), qt && Ut(qt, dt, Kt.text), Qt = Kt.i), Kt.forward(jt), tt -= jt
           }
-          Vb.next()
+          Wt.next()
         } else {
-          if (!(pb.ins >= 0)) {
-            if (pb.done && Vb.done) return Hb ? fb.createSet(eb, Hb) : Zb.create(eb);
+          if (!(Kt.ins >= 0)) {
+            if (Kt.done && Wt.done) return qt ? mt.createSet(dt, qt) : st.create(dt);
             throw new Error("Mismatched change set lengths")
           } {
-            let bb = 0,
-              wb = pb.len;
-            for (; wb;) {
-              if (++gb > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
-              if (-1 == Vb.ins) {
-                let Mb = Math.min(wb, Vb.len);
-                bb += Mb, wb -= Mb, Vb.forward(Mb)
+            let tt = 0,
+              jt = Kt.len;
+            for (; jt;) {
+              if (++Dt > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
+              if (-1 == Wt.ins) {
+                let bt = Math.min(jt, Wt.len);
+                tt += bt, jt -= bt, Wt.forward(bt)
               } else {
-                if (!(0 == Vb.ins && Vb.len < wb)) break;
-                wb -= Vb.len, Vb.next()
+                if (!(0 == Wt.ins && Wt.len < jt)) break;
+                jt -= Wt.len, Wt.next()
               }
             }
-            Ab(eb, bb, lb < pb.i ? pb.ins : 0), Hb && lb < pb.i && Wb(Hb, eb, pb.text), lb = pb.i, pb.forward(pb.len - wb)
+            et(dt, tt, Qt < Kt.i ? Kt.ins : 0), qt && Qt < Kt.i && Ut(qt, dt, Kt.text), Qt = Kt.i, Kt.forward(Kt.len - jt)
           }
         }
       }
     }
 
-    function Nb(bb, wb) {
-      let Mb = [],
-        eb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
-        Hb = new vb(bb),
-        pb = new vb(wb),
-        Vb = 0;
-      for (let gb = !1;;) {
-        if (++Vb > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
-        if (Hb.done && pb.done) return eb ? fb.createSet(Mb, eb) : Zb.create(Mb);
-        if (0 == Hb.ins) Ab(Mb, Hb.len, 0, gb), Hb.next();
-        else if (0 != pb.len || pb.done) {
-          if (Hb.done || pb.done) throw new Error("Mismatched change set lengths");
+    function ht(tt, jt) {
+      let bt = [],
+        dt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
+        qt = new Zt(tt),
+        Kt = new Zt(jt),
+        Wt = 0;
+      for (let Dt = !1;;) {
+        if (++Wt > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
+        if (qt.done && Kt.done) return dt ? mt.createSet(bt, dt) : st.create(bt);
+        if (0 == qt.ins) et(bt, qt.len, 0, Dt), qt.next();
+        else if (0 != Kt.len || Kt.done) {
+          if (qt.done || Kt.done) throw new Error("Mismatched change set lengths");
           {
-            let bb = Math.min(Hb.len2, pb.len),
-              wb = Mb.length;
-            if (-1 == Hb.ins) {
-              let wb = -1 == pb.ins ? -1 : pb.off ? 0 : pb.ins;
-              Ab(Mb, bb, wb, gb), eb && wb && Wb(eb, Mb, pb.text)
-            } else - 1 == pb.ins ? (Ab(Mb, Hb.off ? 0 : Hb.len, bb, gb), eb && Wb(eb, Mb, Hb.textBit(bb))) : (Ab(Mb, Hb.off ? 0 : Hb.len, pb.off ? 0 : pb.ins, gb), eb && !pb.off && Wb(eb, Mb, pb.text));
-            gb = (Hb.ins > bb || pb.ins >= 0 && pb.len > bb) && (gb || Mb.length > wb), Hb.forward2(bb), pb.forward(bb)
+            let tt = Math.min(qt.len2, Kt.len),
+              jt = bt.length;
+            if (-1 == qt.ins) {
+              let jt = -1 == Kt.ins ? -1 : Kt.off ? 0 : Kt.ins;
+              et(bt, tt, jt, Dt), dt && jt && Ut(dt, bt, Kt.text)
+            } else - 1 == Kt.ins ? (et(bt, qt.off ? 0 : qt.len, tt, Dt), dt && Ut(dt, bt, qt.textBit(tt))) : (et(bt, qt.off ? 0 : qt.len, Kt.off ? 0 : Kt.ins, Dt), dt && !Kt.off && Ut(dt, bt, Kt.text));
+            Dt = (qt.ins > tt || Kt.ins >= 0 && Kt.len > tt) && (Dt || bt.length > jt), qt.forward2(tt), Kt.forward(tt)
           }
-        } else Ab(Mb, 0, pb.ins, gb), eb && Wb(eb, Mb, pb.text), pb.next()
+        } else et(bt, 0, Kt.ins, Dt), dt && Ut(dt, bt, Kt.text), Kt.next()
       }
     }
-    class vb {
-      constructor(bb) {
-        this.set = bb, this.i = 0, this.next()
+    class Zt {
+      constructor(tt) {
+        this.set = tt, this.i = 0, this.next()
       }
       next() {
         let {
-          sections: bb
+          sections: tt
         } = this.set;
-        this.i < bb.length ? (this.len = bb[this.i++], this.ins = bb[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
+        this.i < tt.length ? (this.len = tt[this.i++], this.ins = tt[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
       }
       get done() {
         return -2 == this.ins
@@ -815,26 +815,26 @@ export const modules = {
       }
       get text() {
         let {
-          inserted: bb
-        } = this.set, wb = this.i - 2 >> 1;
-        return wb >= bb.length ? Eb.empty : bb[wb]
+          inserted: tt
+        } = this.set, jt = this.i - 2 >> 1;
+        return jt >= tt.length ? nt.empty : tt[jt]
       }
-      textBit(bb) {
+      textBit(tt) {
         let {
-          inserted: wb
-        } = this.set, Mb = this.i - 2 >> 1;
-        return Mb >= wb.length && !bb ? Eb.empty : wb[Mb].slice(this.off, null == bb ? void 0 : this.off + bb)
+          inserted: jt
+        } = this.set, bt = this.i - 2 >> 1;
+        return bt >= jt.length && !tt ? nt.empty : jt[bt].slice(this.off, null == tt ? void 0 : this.off + tt)
       }
-      forward(bb) {
-        bb == this.len ? this.next() : (this.len -= bb, this.off += bb)
+      forward(tt) {
+        tt == this.len ? this.next() : (this.len -= tt, this.off += tt)
       }
-      forward2(bb) {
-        -1 == this.ins ? this.forward(bb) : bb == this.ins ? this.next() : (this.ins -= bb, this.off += bb)
+      forward2(tt) {
+        -1 == this.ins ? this.forward(tt) : tt == this.ins ? this.next() : (this.ins -= tt, this.off += tt)
       }
     }
-    class Qb {
-      constructor(bb, wb, Mb) {
-        this.from = bb, this.to = wb, this.flags = Mb
+    class Pt {
+      constructor(tt, jt, bt) {
+        this.from = tt, this.to = jt, this.flags = bt
       }
       get anchor() {
         return 32 & this.flags ? this.to : this.from
@@ -849,27 +849,27 @@ export const modules = {
         return 8 & this.flags ? -1 : 16 & this.flags ? 1 : 0
       }
       get bidiLevel() {
-        let bb = 7 & this.flags;
-        return 7 == bb ? null : bb
+        let tt = 7 & this.flags;
+        return 7 == tt ? null : tt
       }
       get goalColumn() {
-        let bb = this.flags >> 6;
-        return 16777215 == bb ? void 0 : bb
+        let tt = this.flags >> 6;
+        return 16777215 == tt ? void 0 : tt
       }
-      map(bb) {
-        let wb, Mb, eb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return this.empty ? wb = Mb = bb.mapPos(this.from, eb) : (wb = bb.mapPos(this.from, 1), Mb = bb.mapPos(this.to, -1)), wb == this.from && Mb == this.to ? this : new Qb(wb, Mb, this.flags)
+      map(tt) {
+        let jt, bt, dt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return this.empty ? jt = bt = tt.mapPos(this.from, dt) : (jt = tt.mapPos(this.from, 1), bt = tt.mapPos(this.to, -1)), jt == this.from && bt == this.to ? this : new Pt(jt, bt, this.flags)
       }
-      extend(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb,
-          Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (bb <= this.anchor && wb >= this.anchor) return Gb.range(bb, wb, void 0, void 0, Mb);
-        let eb = Math.abs(bb - this.anchor) > Math.abs(wb - this.anchor) ? bb : wb;
-        return Gb.range(this.anchor, eb, void 0, void 0, Mb)
+      extend(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tt,
+          bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (tt <= this.anchor && jt >= this.anchor) return ut.range(tt, jt, void 0, void 0, bt);
+        let dt = Math.abs(tt - this.anchor) > Math.abs(jt - this.anchor) ? tt : jt;
+        return ut.range(this.anchor, dt, void 0, void 0, bt)
       }
-      eq(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.anchor == bb.anchor && this.head == bb.head && this.goalColumn == bb.goalColumn && (!wb || !this.empty || this.assoc == bb.assoc)
+      eq(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.anchor == tt.anchor && this.head == tt.head && this.goalColumn == tt.goalColumn && (!jt || !this.empty || this.assoc == tt.assoc)
       }
       toJSON() {
         return {
@@ -877,447 +877,447 @@ export const modules = {
           head: this.head
         }
       }
-      static fromJSON(bb) {
-        if (!bb || "number" != typeof bb.anchor || "number" != typeof bb.head) throw new RangeError("Invalid JSON representation for SelectionRange");
-        return Gb.range(bb.anchor, bb.head)
+      static fromJSON(tt) {
+        if (!tt || "number" != typeof tt.anchor || "number" != typeof tt.head) throw new RangeError("Invalid JSON representation for SelectionRange");
+        return ut.range(tt.anchor, tt.head)
       }
-      static create(bb, wb, Mb) {
-        return new Qb(bb, wb, Mb)
+      static create(tt, jt, bt) {
+        return new Pt(tt, jt, bt)
       }
     }
-    class Gb {
-      constructor(bb, wb) {
-        this.gF = bb, this.mainIndex = wb
+    class ut {
+      constructor(tt, jt) {
+        this.Dn = tt, this.mainIndex = jt
       }
-      map(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return bb.empty ? this : Gb.create(this.gF.map((Mb => Mb.map(bb, wb))), this.mainIndex)
+      map(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return tt.empty ? this : ut.create(this.Dn.map((bt => bt.map(tt, jt))), this.mainIndex)
       }
-      eq(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this.gF.length != bb.gF.length || this.mainIndex != bb.mainIndex) return !1;
-        for (let Mb = 0; Mb < this.gF.length; Mb++)
-          if (!this.gF[Mb].eq(bb.gF[Mb], wb)) return !1;
+      eq(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this.Dn.length != tt.Dn.length || this.mainIndex != tt.mainIndex) return !1;
+        for (let bt = 0; bt < this.Dn.length; bt++)
+          if (!this.Dn[bt].eq(tt.Dn[bt], jt)) return !1;
         return !0
       }
       get main() {
-        return this.gF[this.mainIndex]
+        return this.Dn[this.mainIndex]
       }
       asSingle() {
-        return 1 == this.gF.length ? this : new Gb([this.main], 0)
+        return 1 == this.Dn.length ? this : new ut([this.main], 0)
       }
-      addRange(bb) {
-        let wb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return Gb.create([bb].concat(this.gF), wb ? 0 : this.mainIndex + 1)
+      addRange(tt) {
+        let jt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return ut.create([tt].concat(this.Dn), jt ? 0 : this.mainIndex + 1)
       }
-      replaceRange(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
-          Mb = this.gF.slice();
-        return Mb[wb] = bb, Gb.create(Mb, this.mainIndex)
+      replaceRange(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
+          bt = this.Dn.slice();
+        return bt[jt] = tt, ut.create(bt, this.mainIndex)
       }
       toJSON() {
         return {
-          gF: this.gF.map((bb => bb.toJSON())),
+          Dn: this.Dn.map((tt => tt.toJSON())),
           main: this.mainIndex
         }
       }
-      static fromJSON(bb) {
-        if (!bb || !Array.isArray(bb.gF) || "number" != typeof bb.main || bb.main >= bb.gF.length) throw new RangeError("Invalid JSON representation for EditorSelection");
-        return new Gb(bb.gF.map((bb => Qb.fromJSON(bb))), bb.main)
+      static fromJSON(tt) {
+        if (!tt || !Array.isArray(tt.Dn) || "number" != typeof tt.main || tt.main >= tt.Dn.length) throw new RangeError("Invalid JSON representation for EditorSelection");
+        return new ut(tt.Dn.map((tt => Pt.fromJSON(tt))), tt.main)
       }
-      static single(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb;
-        return new Gb([Gb.range(bb, wb)], 0)
+      static single(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tt;
+        return new ut([ut.range(tt, jt)], 0)
       }
-      static create(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (0 == bb.length) throw new RangeError("A selection needs at least one range");
-        for (let Mb = 0, eb = 0; eb < bb.length; eb++) {
-          let Hb = bb[eb];
-          if (Hb.empty ? Hb.from <= Mb : Hb.from < Mb) return Gb.normalized(bb.slice(), wb);
-          Mb = Hb.to
+      static create(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (0 == tt.length) throw new RangeError("A selection needs at least one range");
+        for (let bt = 0, dt = 0; dt < tt.length; dt++) {
+          let qt = tt[dt];
+          if (qt.empty ? qt.from <= bt : qt.from < bt) return ut.normalized(tt.slice(), jt);
+          bt = qt.to
         }
-        return new Gb(bb, wb)
+        return new ut(tt, jt)
       }
-      static cursor(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          Mb = arguments.length > 2 ? arguments[2] : void 0,
-          eb = arguments.length > 3 ? arguments[3] : void 0;
-        return Qb.create(bb, bb, (0 == wb ? 0 : wb < 0 ? 8 : 16) | (null == Mb ? 7 : Math.min(6, Mb)) | (null !== eb && void 0 !== eb ? eb : 16777215) << 6)
+      static cursor(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          bt = arguments.length > 2 ? arguments[2] : void 0,
+          dt = arguments.length > 3 ? arguments[3] : void 0;
+        return Pt.create(tt, tt, (0 == jt ? 0 : jt < 0 ? 8 : 16) | (null == bt ? 7 : Math.min(6, bt)) | (null !== dt && void 0 !== dt ? dt : 16777215) << 6)
       }
-      static range(bb, wb, Mb, eb, Hb) {
-        let pb = (null !== Mb && void 0 !== Mb ? Mb : 16777215) << 6 | (null == eb ? 7 : Math.min(6, eb));
-        return Hb || bb == wb || (Hb = wb < bb ? 1 : -1), wb < bb ? Qb.create(wb, bb, 48 | pb) : Qb.create(bb, wb, (Hb ? Hb < 0 ? 8 : 16 : 0) | pb)
+      static range(tt, jt, bt, dt, qt) {
+        let Kt = (null !== bt && void 0 !== bt ? bt : 16777215) << 6 | (null == dt ? 7 : Math.min(6, dt));
+        return qt || tt == jt || (qt = jt < tt ? 1 : -1), jt < tt ? Pt.create(jt, tt, 48 | Kt) : Pt.create(tt, jt, (qt ? qt < 0 ? 8 : 16 : 0) | Kt)
       }
-      static normalized(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          Mb = bb[wb];
-        bb.sort(((bb, wb) => bb.from - wb.from)), wb = bb.indexOf(Mb);
-        for (let eb = 1; eb < bb.length; eb++) {
-          let Mb = bb[eb],
-            Hb = bb[eb - 1];
-          if (Mb.empty ? Mb.from <= Hb.to : Mb.from < Hb.to) {
-            let pb = Hb.from,
-              Vb = Math.max(Mb.to, Hb.to);
-            eb <= wb && wb--, bb.splice(--eb, 2, Mb.anchor > Mb.head ? Gb.range(Vb, pb) : Gb.range(pb, Vb))
+      static normalized(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          bt = tt[jt];
+        tt.sort(((tt, jt) => tt.from - jt.from)), jt = tt.indexOf(bt);
+        for (let dt = 1; dt < tt.length; dt++) {
+          let bt = tt[dt],
+            qt = tt[dt - 1];
+          if (bt.empty ? bt.from <= qt.to : bt.from < qt.to) {
+            let Kt = qt.from,
+              Wt = Math.max(bt.to, qt.to);
+            dt <= jt && jt--, tt.splice(--dt, 2, bt.anchor > bt.head ? ut.range(Wt, Kt) : ut.range(Kt, Wt))
           }
         }
-        return new Gb(bb, wb)
+        return new ut(tt, jt)
       }
     }
 
-    function qb(bb, wb) {
-      for (let Mb of bb.gF)
-        if (Mb.to > wb) throw new RangeError("Selection points outside of document")
+    function gt(tt, jt) {
+      for (let bt of tt.Dn)
+        if (bt.to > jt) throw new RangeError("Selection points outside of document")
     }
-    let ab = 0;
-    class ib {
-      constructor(bb, wb, Mb, eb, Hb) {
-        this.combine = bb, this.compareInput = wb, this.compare = Mb, this.isStatic = eb, this.id = ab++, this.default = bb([]), this.extensions = "function" == typeof Hb ? Hb(this) : Hb
+    let Xt = 0;
+    class Et {
+      constructor(tt, jt, bt, dt, qt) {
+        this.combine = tt, this.compareInput = jt, this.compare = bt, this.isStatic = dt, this.id = Xt++, this.default = tt([]), this.extensions = "function" == typeof qt ? qt(this) : qt
       }
       get reader() {
         return this
       }
       static define() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        return new ib(bb.combine || (bb => bb), bb.compareInput || ((bb, wb) => bb === wb), bb.compare || (bb.combine ? (bb, wb) => bb === wb : ub), !!bb.static, bb.enables)
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        return new Et(tt.combine || (tt => tt), tt.compareInput || ((tt, jt) => tt === jt), tt.compare || (tt.combine ? (tt, jt) => tt === jt : Ft), !!tt.static, tt.enables)
       }
-      of(bb) {
-        return new db([], this, 0, bb)
+      of(tt) {
+        return new yt([], this, 0, tt)
       }
-      compute(bb, wb) {
+      compute(tt, jt) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new db(bb, this, 1, wb)
+        return new yt(tt, this, 1, jt)
       }
-      computeN(bb, wb) {
+      computeN(tt, jt) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new db(bb, this, 2, wb)
+        return new yt(tt, this, 2, jt)
       }
-      from(bb, wb) {
-        return wb || (wb = bb => bb), this.compute([bb], (Mb => wb(Mb.field(bb))))
+      from(tt, jt) {
+        return jt || (jt = tt => tt), this.compute([tt], (bt => jt(bt.field(tt))))
       }
     }
 
-    function ub(bb, wb) {
-      return bb == wb || bb.length == wb.length && bb.every(((bb, Mb) => bb === wb[Mb]))
+    function Ft(tt, jt) {
+      return tt == jt || tt.length == jt.length && tt.every(((tt, bt) => tt === jt[bt]))
     }
-    class db {
-      constructor(bb, wb, Mb, eb) {
-        this.dependencies = bb, this.facet = wb, this.type = Mb, this.value = eb, this.id = ab++
+    class yt {
+      constructor(tt, jt, bt, dt) {
+        this.dependencies = tt, this.facet = jt, this.type = bt, this.value = dt, this.id = Xt++
       }
-      dynamicSlot(bb) {
-        var wb;
-        let Mb = this.value,
-          eb = this.facet.compareInput,
-          Hb = this.id,
-          pb = bb[Hb] >> 1,
-          Vb = 2 == this.type,
-          gb = !1,
-          lb = !1,
-          Lb = [];
-        for (let Ib of this.dependencies) "doc" == Ib ? gb = !0 : "selection" == Ib ? lb = !0 : 0 == (1 & (null !== (wb = bb[Ib.id]) && void 0 !== wb ? wb : 1)) && Lb.push(bb[Ib.id]);
+      dynamicSlot(tt) {
+        var jt;
+        let bt = this.value,
+          dt = this.facet.compareInput,
+          qt = this.id,
+          Kt = tt[qt] >> 1,
+          Wt = 2 == this.type,
+          Dt = !1,
+          Qt = !1,
+          Ct = [];
+        for (let Jt of this.dependencies) "doc" == Jt ? Dt = !0 : "selection" == Jt ? Qt = !0 : 0 == (1 & (null !== (jt = tt[Jt.id]) && void 0 !== jt ? jt : 1)) && Ct.push(tt[Jt.id]);
         return {
-          create: bb => (bb.values[pb] = Mb(bb), 1),
-          update(bb, wb) {
-            if (gb && wb.docChanged || lb && (wb.docChanged || wb.selection) || nb(bb, Lb)) {
-              let wb = Mb(bb);
-              if (Vb ? !Pb(wb, bb.values[pb], eb) : !eb(wb, bb.values[pb])) return bb.values[pb] = wb, 1
+          create: tt => (tt.values[Kt] = bt(tt), 1),
+          update(tt, jt) {
+            if (Dt && jt.docChanged || Qt && (jt.docChanged || jt.selection) || kt(tt, Ct)) {
+              let jt = bt(tt);
+              if (Wt ? !Lt(jt, tt.values[Kt], dt) : !dt(jt, tt.values[Kt])) return tt.values[Kt] = jt, 1
             }
             return 0
           },
-          reconfigure: (bb, wb) => {
-            let gb, lb = wb.config.address[Hb];
-            if (null != lb) {
-              let Hb = Iw(wb, lb);
-              if (this.dependencies.every((Mb => Mb instanceof ib ? wb.facet(Mb) === bb.facet(Mb) : !(Mb instanceof Tb) || wb.field(Mb, !1) == bb.field(Mb, !1))) || (Vb ? Pb(gb = Mb(bb), Hb, eb) : eb(gb = Mb(bb), Hb))) return bb.values[pb] = Hb, 0
-            } else gb = Mb(bb);
-            return bb.values[pb] = gb, 1
+          reconfigure: (tt, jt) => {
+            let Dt, Qt = jt.config.address[qt];
+            if (null != Qt) {
+              let qt = Jj(jt, Qt);
+              if (this.dependencies.every((bt => bt instanceof Et ? jt.facet(bt) === tt.facet(bt) : !(bt instanceof At) || jt.field(bt, !1) == tt.field(bt, !1))) || (Wt ? Lt(Dt = bt(tt), qt, dt) : dt(Dt = bt(tt), qt))) return tt.values[Kt] = qt, 0
+            } else Dt = bt(tt);
+            return tt.values[Kt] = Dt, 1
           }
         }
       }
     }
 
-    function Pb(bb, wb, Mb) {
-      if (bb.length != wb.length) return !1;
-      for (let eb = 0; eb < bb.length; eb++)
-        if (!Mb(bb[eb], wb[eb])) return !1;
+    function Lt(tt, jt, bt) {
+      if (tt.length != jt.length) return !1;
+      for (let dt = 0; dt < tt.length; dt++)
+        if (!bt(tt[dt], jt[dt])) return !1;
       return !0
     }
 
-    function nb(bb, wb) {
-      let Mb = !1;
-      for (let eb of wb) 1 & Lw(bb, eb) && (Mb = !0);
-      return Mb
+    function kt(tt, jt) {
+      let bt = !1;
+      for (let dt of jt) 1 & Cj(tt, dt) && (bt = !0);
+      return bt
     }
 
-    function yb(bb, wb, Mb) {
-      let eb = Mb.map((wb => bb[wb.id])),
-        Hb = Mb.map((bb => bb.type)),
-        pb = eb.filter((bb => !(1 & bb))),
-        Vb = bb[wb.id] >> 1;
+    function ft(tt, jt, bt) {
+      let dt = bt.map((jt => tt[jt.id])),
+        qt = bt.map((tt => tt.type)),
+        Kt = dt.filter((tt => !(1 & tt))),
+        Wt = tt[jt.id] >> 1;
 
-      function gb(bb) {
-        let Mb = [];
-        for (let wb = 0; wb < eb.length; wb++) {
-          let pb = Iw(bb, eb[wb]);
-          if (2 == Hb[wb])
-            for (let bb of pb) Mb.push(bb);
-          else Mb.push(pb)
+      function Dt(tt) {
+        let bt = [];
+        for (let jt = 0; jt < dt.length; jt++) {
+          let Kt = Jj(tt, dt[jt]);
+          if (2 == qt[jt])
+            for (let tt of Kt) bt.push(tt);
+          else bt.push(Kt)
         }
-        return wb.combine(Mb)
+        return jt.combine(bt)
       }
       return {
-        create(bb) {
-          for (let wb of eb) Lw(bb, wb);
-          return bb.values[Vb] = gb(bb), 1
+        create(tt) {
+          for (let jt of dt) Cj(tt, jt);
+          return tt.values[Wt] = Dt(tt), 1
         },
-        update(bb, Mb) {
-          if (!nb(bb, pb)) return 0;
-          let eb = gb(bb);
-          return wb.compare(eb, bb.values[Vb]) ? 0 : (bb.values[Vb] = eb, 1)
+        update(tt, bt) {
+          if (!kt(tt, Kt)) return 0;
+          let dt = Dt(tt);
+          return jt.compare(dt, tt.values[Wt]) ? 0 : (tt.values[Wt] = dt, 1)
         },
-        reconfigure(bb, Hb) {
-          let pb = nb(bb, eb),
-            lb = Hb.config.facets[wb.id],
-            Lb = Hb.facet(wb);
-          if (lb && !pb && ub(Mb, lb)) return bb.values[Vb] = Lb, 0;
-          let Ib = gb(bb);
-          return wb.compare(Ib, Lb) ? (bb.values[Vb] = Lb, 0) : (bb.values[Vb] = Ib, 1)
+        reconfigure(tt, qt) {
+          let Kt = kt(tt, dt),
+            Qt = qt.config.facets[jt.id],
+            Ct = qt.facet(jt);
+          if (Qt && !Kt && Ft(bt, Qt)) return tt.values[Wt] = Ct, 0;
+          let Jt = Dt(tt);
+          return jt.compare(Jt, Ct) ? (tt.values[Wt] = Ct, 0) : (tt.values[Wt] = Jt, 1)
         }
       }
     }
-    const ob = ib.define({
+    const wt = Et.define({
       static: !0
     });
-    class Tb {
-      constructor(bb, wb, Mb, eb, Hb) {
-        this.id = bb, this.createF = wb, this.updateF = Mb, this.compareF = eb, this.spec = Hb, this.provides = void 0
+    class At {
+      constructor(tt, jt, bt, dt, qt) {
+        this.id = tt, this.createF = jt, this.updateF = bt, this.compareF = dt, this.spec = qt, this.provides = void 0
       }
-      static define(bb) {
-        let wb = new Tb(ab++, bb.create, bb.update, bb.compare || ((bb, wb) => bb === wb), bb);
-        return bb.provide && (wb.provides = bb.provide(wb)), wb
+      static define(tt) {
+        let jt = new At(Xt++, tt.create, tt.update, tt.compare || ((tt, jt) => tt === jt), tt);
+        return tt.provide && (jt.provides = tt.provide(jt)), jt
       }
-      create(bb) {
-        let wb = bb.facet(ob).find((bb => bb.field == this));
-        return ((null === wb || void 0 === wb ? void 0 : wb.create) || this.createF)(bb)
+      create(tt) {
+        let jt = tt.facet(wt).find((tt => tt.field == this));
+        return ((null === jt || void 0 === jt ? void 0 : jt.create) || this.createF)(tt)
       }
-      slot(bb) {
-        let wb = bb[this.id] >> 1;
+      slot(tt) {
+        let jt = tt[this.id] >> 1;
         return {
-          create: bb => (bb.values[wb] = this.create(bb), 1),
-          update: (bb, Mb) => {
-            let eb = bb.values[wb],
-              Hb = this.updateF(eb, Mb);
-            return this.compareF(eb, Hb) ? 0 : (bb.values[wb] = Hb, 1)
+          create: tt => (tt.values[jt] = this.create(tt), 1),
+          update: (tt, bt) => {
+            let dt = tt.values[jt],
+              qt = this.updateF(dt, bt);
+            return this.compareF(dt, qt) ? 0 : (tt.values[jt] = qt, 1)
           },
-          reconfigure: (bb, Mb) => {
-            let eb, Hb = bb.facet(ob),
-              pb = Mb.facet(ob);
-            return (eb = Hb.find((bb => bb.field == this))) && eb != pb.find((bb => bb.field == this)) ? (bb.values[wb] = eb.create(bb), 1) : null != Mb.config.address[this.id] ? (bb.values[wb] = Mb.field(this), 0) : (bb.values[wb] = this.create(bb), 1)
+          reconfigure: (tt, bt) => {
+            let dt, qt = tt.facet(wt),
+              Kt = bt.facet(wt);
+            return (dt = qt.find((tt => tt.field == this))) && dt != Kt.find((tt => tt.field == this)) ? (tt.values[jt] = dt.create(tt), 1) : null != bt.config.address[this.id] ? (tt.values[jt] = bt.field(this), 0) : (tt.values[jt] = this.create(tt), 1)
           }
         }
       }
-      init(bb) {
-        return [this, ob.of({
+      init(tt) {
+        return [this, wt.of({
           field: this,
-          create: bb
+          create: tt
         })]
       }
       get extension() {
         return this
       }
     }
-    const kb = 4,
-      bw = 3,
-      ww = 2,
-      Mw = 1;
+    const tj = 4,
+      jj = 3,
+      bj = 2,
+      dj = 1;
 
-    function ew(bb) {
-      return wb => new pw(wb, bb)
+    function qj(tt) {
+      return jt => new Wj(jt, tt)
     }
-    const Hw = {
-      highest: ew(0),
-      high: ew(Mw),
-      default: ew(ww),
-      low: ew(bw),
-      lowest: ew(kb)
+    const Kj = {
+      highest: qj(0),
+      high: qj(dj),
+      default: qj(bj),
+      low: qj(jj),
+      lowest: qj(tj)
     };
-    class pw {
-      constructor(bb, wb) {
-        this.inner = bb, this.prec = wb
+    class Wj {
+      constructor(tt, jt) {
+        this.inner = tt, this.prec = jt
       }
     }
-    class Vw {
-      of(bb) {
-        return new gw(this, bb)
+    class Dj {
+      of(tt) {
+        return new aj(this, tt)
       }
-      reconfigure(bb) {
-        return Vw.reconfigure.of({
+      reconfigure(tt) {
+        return Dj.reconfigure.of({
           compartment: this,
-          extension: bb
+          extension: tt
         })
       }
-      get(bb) {
-        return bb.config.compartments.get(this)
+      get(tt) {
+        return tt.config.compartments.get(this)
       }
     }
-    class gw {
-      constructor(bb, wb) {
-        this.compartment = bb, this.inner = wb
+    class aj {
+      constructor(tt, jt) {
+        this.compartment = tt, this.inner = jt
       }
     }
-    class lw {
-      constructor(bb, wb, Mb, eb, Hb, pb) {
-        for (this.base = bb, this.compartments = wb, this.dynamicSlots = Mb, this.address = eb, this.staticValues = Hb, this.facets = pb, this.statusTemplate = []; this.statusTemplate.length < Mb.length;) this.statusTemplate.push(0)
+    class Qj {
+      constructor(tt, jt, bt, dt, qt, Kt) {
+        for (this.base = tt, this.compartments = jt, this.dynamicSlots = bt, this.address = dt, this.staticValues = qt, this.facets = Kt, this.statusTemplate = []; this.statusTemplate.length < bt.length;) this.statusTemplate.push(0)
       }
-      staticFacet(bb) {
-        let wb = this.address[bb.id];
-        return null == wb ? bb.default : this.staticValues[wb >> 1]
+      staticFacet(tt) {
+        let jt = this.address[tt.id];
+        return null == jt ? tt.default : this.staticValues[jt >> 1]
       }
-      static resolve(bb, wb, Mb) {
-        let eb = [],
-          Hb = Object.create(null),
-          pb = new Map;
-        for (let Ob of function(bb, wb, Mb) {
-            let eb = [
+      static resolve(tt, jt, bt) {
+        let dt = [],
+          qt = Object.create(null),
+          Kt = new Map;
+        for (let Vt of function(tt, jt, bt) {
+            let dt = [
                 [],
                 [],
                 [],
                 [],
                 []
               ],
-              Hb = new Map;
+              qt = new Map;
 
-            function pb(bb, Vb) {
-              let gb = Hb.get(bb);
-              if (null != gb) {
-                if (gb <= Vb) return;
-                let wb = eb[gb].indexOf(bb);
-                wb > -1 && eb[gb].splice(wb, 1), bb instanceof gw && Mb.delete(bb.compartment)
+            function Kt(tt, Wt) {
+              let Dt = qt.get(tt);
+              if (null != Dt) {
+                if (Dt <= Wt) return;
+                let jt = dt[Dt].indexOf(tt);
+                jt > -1 && dt[Dt].splice(jt, 1), tt instanceof aj && bt.delete(tt.compartment)
               }
-              if (Hb.set(bb, Vb), Array.isArray(bb))
-                for (let wb of bb) pb(wb, Vb);
-              else if (bb instanceof gw) {
-                if (Mb.has(bb.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
-                let eb = wb.get(bb.compartment) || bb.inner;
-                Mb.set(bb.compartment, eb), pb(eb, Vb)
-              } else if (bb instanceof pw) pb(bb.inner, bb.prec);
-              else if (bb instanceof Tb) eb[Vb].push(bb), bb.provides && pb(bb.provides, Vb);
-              else if (bb instanceof db) eb[Vb].push(bb), bb.facet.extensions && pb(bb.facet.extensions, ww);
+              if (qt.set(tt, Wt), Array.isArray(tt))
+                for (let jt of tt) Kt(jt, Wt);
+              else if (tt instanceof aj) {
+                if (bt.has(tt.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
+                let dt = jt.get(tt.compartment) || tt.inner;
+                bt.set(tt.compartment, dt), Kt(dt, Wt)
+              } else if (tt instanceof Wj) Kt(tt.inner, tt.prec);
+              else if (tt instanceof At) dt[Wt].push(tt), tt.provides && Kt(tt.provides, Wt);
+              else if (tt instanceof yt) dt[Wt].push(tt), tt.facet.extensions && Kt(tt.facet.extensions, bj);
               else {
-                let wb = bb.extension;
-                if (!wb) throw new Error(`Unrecognized extension value in extension set (${bb}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
-                pb(wb, Vb)
+                let jt = tt.extension;
+                if (!jt) throw new Error(`Unrecognized extension value in extension set (${tt}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
+                Kt(jt, Wt)
               }
             }
-            return pb(bb, ww), eb.reduce(((bb, wb) => bb.concat(wb)))
-          }(bb, wb, pb)) Ob instanceof Tb ? eb.push(Ob) : (Hb[Ob.facet.id] || (Hb[Ob.facet.id] = [])).push(Ob);
-        let Vb = Object.create(null),
-          gb = [],
-          lb = [];
-        for (let Ob of eb) Vb[Ob.id] = lb.length << 1, lb.push((bb => Ob.slot(bb)));
-        let Lb = null === Mb || void 0 === Mb ? void 0 : Mb.config.facets;
-        for (let Ob in Hb) {
-          let bb = Hb[Ob],
-            wb = bb[0].facet,
-            eb = Lb && Lb[Ob] || [];
-          if (bb.every((bb => 0 == bb.type)))
-            if (Vb[wb.id] = gb.length << 1 | 1, ub(eb, bb)) gb.push(Mb.facet(wb));
+            return Kt(tt, bj), dt.reduce(((tt, jt) => tt.concat(jt)))
+          }(tt, jt, Kt)) Vt instanceof At ? dt.push(Vt) : (qt[Vt.facet.id] || (qt[Vt.facet.id] = [])).push(Vt);
+        let Wt = Object.create(null),
+          Dt = [],
+          Qt = [];
+        for (let Vt of dt) Wt[Vt.id] = Qt.length << 1, Qt.push((tt => Vt.slot(tt)));
+        let Ct = null === bt || void 0 === bt ? void 0 : bt.config.facets;
+        for (let Vt in qt) {
+          let tt = qt[Vt],
+            jt = tt[0].facet,
+            dt = Ct && Ct[Vt] || [];
+          if (tt.every((tt => 0 == tt.type)))
+            if (Wt[jt.id] = Dt.length << 1 | 1, Ft(dt, tt)) Dt.push(bt.facet(jt));
             else {
-              let eb = wb.combine(bb.map((bb => bb.value)));
-              gb.push(Mb && wb.compare(eb, Mb.facet(wb)) ? Mb.facet(wb) : eb)
+              let dt = jt.combine(tt.map((tt => tt.value)));
+              Dt.push(bt && jt.compare(dt, bt.facet(jt)) ? bt.facet(jt) : dt)
             }
           else {
-            for (let wb of bb) 0 == wb.type ? (Vb[wb.id] = gb.length << 1 | 1, gb.push(wb.value)) : (Vb[wb.id] = lb.length << 1, lb.push((bb => wb.dynamicSlot(bb))));
-            Vb[wb.id] = lb.length << 1, lb.push((Mb => yb(Mb, wb, bb)))
+            for (let jt of tt) 0 == jt.type ? (Wt[jt.id] = Dt.length << 1 | 1, Dt.push(jt.value)) : (Wt[jt.id] = Qt.length << 1, Qt.push((tt => jt.dynamicSlot(tt))));
+            Wt[jt.id] = Qt.length << 1, Qt.push((bt => ft(bt, jt, tt)))
           }
         }
-        let Ib = lb.map((bb => bb(Vb)));
-        return new lw(bb, pb, Ib, Vb, gb, Hb)
+        let Jt = Qt.map((tt => tt(Wt)));
+        return new Qj(tt, Kt, Jt, Wt, Dt, qt)
       }
     }
 
-    function Lw(bb, wb) {
-      if (1 & wb) return 2;
-      let Mb = wb >> 1,
-        eb = bb.status[Mb];
-      if (4 == eb) throw new Error("Cyclic dependency between fields and/or facets");
-      if (2 & eb) return eb;
-      bb.status[Mb] = 4;
-      let Hb = bb.computeSlot(bb, bb.config.dynamicSlots[Mb]);
-      return bb.status[Mb] = 2 | Hb
+    function Cj(tt, jt) {
+      if (1 & jt) return 2;
+      let bt = jt >> 1,
+        dt = tt.status[bt];
+      if (4 == dt) throw new Error("Cyclic dependency between fields and/or facets");
+      if (2 & dt) return dt;
+      tt.status[bt] = 4;
+      let qt = tt.computeSlot(tt, tt.config.dynamicSlots[bt]);
+      return tt.status[bt] = 2 | qt
     }
 
-    function Iw(bb, wb) {
-      return 1 & wb ? bb.config.staticValues[wb >> 1] : bb.values[wb >> 1]
+    function Jj(tt, jt) {
+      return 1 & jt ? tt.config.staticValues[jt >> 1] : tt.values[jt >> 1]
     }
-    const Ow = ib.define(),
-      Uw = ib.define({
-        combine: bb => bb.some((bb => bb)),
+    const Vj = Et.define(),
+      pj = Et.define({
+        combine: tt => tt.some((tt => tt)),
         static: !0
       }),
-      tw = ib.define({
-        combine: bb => bb.length ? bb[0] : void 0,
+      Ij = Et.define({
+        combine: tt => tt.length ? tt[0] : void 0,
         static: !0
       }),
-      Cw = ib.define(),
-      Ew = ib.define(),
-      Fw = ib.define(),
-      Bw = ib.define({
-        combine: bb => !!bb.length && bb[0]
+      Tj = Et.define(),
+      nj = Et.define(),
+      oj = Et.define(),
+      rj = Et.define({
+        combine: tt => !!tt.length && tt[0]
       });
-    class sw {
-      constructor(bb, wb) {
-        this.type = bb, this.value = wb
+    class ij {
+      constructor(tt, jt) {
+        this.type = tt, this.value = jt
       }
       static define() {
-        return new mw
+        return new Rj
       }
     }
-    class mw {
-      of(bb) {
-        return new sw(this, bb)
+    class Rj {
+      of(tt) {
+        return new ij(this, tt)
       }
     }
-    class hw {
-      constructor(bb) {
-        this.map = bb
+    class zj {
+      constructor(tt) {
+        this.map = tt
       }
-      of(bb) {
-        return new zw(this, bb)
+      of(tt) {
+        return new lj(this, tt)
       }
     }
-    class zw {
-      constructor(bb, wb) {
-        this.type = bb, this.value = wb
+    class lj {
+      constructor(tt, jt) {
+        this.type = tt, this.value = jt
       }
-      map(bb) {
-        let wb = this.type.map(this.value, bb);
-        return void 0 === wb ? void 0 : wb == this.value ? this : new zw(this.type, wb)
+      map(tt) {
+        let jt = this.type.map(this.value, tt);
+        return void 0 === jt ? void 0 : jt == this.value ? this : new lj(this.type, jt)
       }
-      is(bb) {
-        return this.type == bb
+      is(tt) {
+        return this.type == tt
       }
       static define() {
-        return new hw((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (bb => bb))
+        return new zj((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (tt => tt))
       }
-      static mapEffects(bb, wb) {
-        if (!bb.length) return bb;
-        let Mb = [];
-        for (let eb of bb) {
-          let bb = eb.map(wb);
-          bb && Mb.push(bb)
+      static mapEffects(tt, jt) {
+        if (!tt.length) return tt;
+        let bt = [];
+        for (let dt of tt) {
+          let tt = dt.map(jt);
+          tt && bt.push(tt)
         }
-        return Mb
+        return bt
       }
     }
-    zw.reconfigure = zw.define(), zw.appendConfig = zw.define();
-    class Xw {
-      constructor(bb, wb, Mb, eb, Hb, pb) {
-        this.startState = bb, this.changes = wb, this.selection = Mb, this.effects = eb, this.annotations = Hb, this.scrollIntoView = pb, this._doc = null, this._state = null, Mb && qb(Mb, wb.newLength), Hb.some((bb => bb.type == Xw.time)) || (this.annotations = Hb.concat(Xw.time.of(Date.now())))
+    lj.reconfigure = lj.define(), lj.appendConfig = lj.define();
+    class Bj {
+      constructor(tt, jt, bt, dt, qt, Kt) {
+        this.startState = tt, this.changes = jt, this.selection = bt, this.effects = dt, this.annotations = qt, this.scrollIntoView = Kt, this._doc = null, this._state = null, bt && gt(bt, jt.newLength), qt.some((tt => tt.type == Bj.time)) || (this.annotations = qt.concat(Bj.time.of(Date.now())))
       }
-      static create(bb, wb, Mb, eb, Hb, pb) {
-        return new Xw(bb, wb, Mb, eb, Hb, pb)
+      static create(tt, jt, bt, dt, qt, Kt) {
+        return new Bj(tt, jt, bt, dt, qt, Kt)
       }
       get newDoc() {
         return this._doc || (this._doc = this.changes.apply(this.startState.doc))
@@ -1328,9 +1328,9 @@ export const modules = {
       get state() {
         return this._state || this.startState.applyTransaction(this), this._state
       }
-      annotation(bb) {
-        for (let wb of this.annotations)
-          if (wb.type == bb) return wb.value
+      annotation(tt) {
+        for (let jt of this.annotations)
+          if (jt.type == tt) return jt.value
       }
       get docChanged() {
         return !this.changes.empty
@@ -1338,584 +1338,584 @@ export const modules = {
       get reconfigured() {
         return this.startState.config != this.state.config
       }
-      isUserEvent(bb) {
-        let wb = this.annotation(Xw.userEvent);
-        return !(!wb || !(wb == bb || wb.length > bb.length && wb.slice(0, bb.length) == bb && "." == wb[bb.length]))
+      isUserEvent(tt) {
+        let jt = this.annotation(Bj.userEvent);
+        return !(!jt || !(jt == tt || jt.length > tt.length && jt.slice(0, tt.length) == tt && "." == jt[tt.length]))
       }
     }
 
-    function xw(bb, wb) {
-      let Mb = [];
-      for (let eb = 0, Hb = 0;;) {
-        let pb, Vb;
-        if (eb < bb.length && (Hb == wb.length || wb[Hb] >= bb[eb])) pb = bb[eb++], Vb = bb[eb++];
+    function Yj(tt, jt) {
+      let bt = [];
+      for (let dt = 0, qt = 0;;) {
+        let Kt, Wt;
+        if (dt < tt.length && (qt == jt.length || jt[qt] >= tt[dt])) Kt = tt[dt++], Wt = tt[dt++];
         else {
-          if (!(Hb < wb.length)) return Mb;
-          pb = wb[Hb++], Vb = wb[Hb++]
-        }!Mb.length || Mb[Mb.length - 1] < pb ? Mb.push(pb, Vb) : Mb[Mb.length - 1] < Vb && (Mb[Mb.length - 1] = Vb)
+          if (!(qt < jt.length)) return bt;
+          Kt = jt[qt++], Wt = jt[qt++]
+        }!bt.length || bt[bt.length - 1] < Kt ? bt.push(Kt, Wt) : bt[bt.length - 1] < Wt && (bt[bt.length - 1] = Wt)
       }
     }
 
-    function jw(bb, wb, Mb) {
-      var eb;
-      let Hb, pb, Vb;
-      return Mb ? (Hb = wb.changes, pb = fb.empty(wb.changes.length), Vb = bb.changes.compose(wb.changes)) : (Hb = wb.changes.map(bb.changes), pb = bb.changes.mapDesc(wb.changes, !0), Vb = bb.changes.compose(Hb)), {
-        changes: Vb,
-        selection: wb.selection ? wb.selection.map(pb) : null === (eb = bb.selection) || void 0 === eb ? void 0 : eb.map(Hb),
-        effects: zw.mapEffects(bb.effects, Hb).concat(zw.mapEffects(wb.effects, pb)),
-        annotations: bb.annotations.length ? bb.annotations.concat(wb.annotations) : wb.annotations,
-        scrollIntoView: bb.scrollIntoView || wb.scrollIntoView
+    function Nj(tt, jt, bt) {
+      var dt;
+      let qt, Kt, Wt;
+      return bt ? (qt = jt.changes, Kt = mt.empty(jt.changes.length), Wt = tt.changes.compose(jt.changes)) : (qt = jt.changes.map(tt.changes), Kt = tt.changes.mapDesc(jt.changes, !0), Wt = tt.changes.compose(qt)), {
+        changes: Wt,
+        selection: jt.selection ? jt.selection.map(Kt) : null === (dt = tt.selection) || void 0 === dt ? void 0 : dt.map(qt),
+        effects: lj.mapEffects(tt.effects, qt).concat(lj.mapEffects(jt.effects, Kt)),
+        annotations: tt.annotations.length ? tt.annotations.concat(jt.annotations) : jt.annotations,
+        scrollIntoView: tt.scrollIntoView || jt.scrollIntoView
       }
     }
 
-    function Kw(bb, wb, Mb) {
-      let eb = wb.selection,
-        Hb = Dw(wb.annotations);
-      return wb.userEvent && (Hb = Hb.concat(Xw.userEvent.of(wb.userEvent))), {
-        changes: wb.changes instanceof fb ? wb.changes : fb.of(wb.changes || [], Mb, bb.facet(tw)),
-        selection: eb && (eb instanceof Gb ? eb : Gb.single(eb.anchor, eb.head)),
-        effects: Dw(wb.effects),
-        annotations: Hb,
-        scrollIntoView: !!wb.scrollIntoView
+    function vj(tt, jt, bt) {
+      let dt = jt.selection,
+        qt = Mj(jt.annotations);
+      return jt.userEvent && (qt = qt.concat(Bj.userEvent.of(jt.userEvent))), {
+        changes: jt.changes instanceof mt ? jt.changes : mt.of(jt.changes || [], bt, tt.facet(Ij)),
+        selection: dt && (dt instanceof ut ? dt : ut.single(dt.anchor, dt.head)),
+        effects: Mj(jt.effects),
+        annotations: qt,
+        scrollIntoView: !!jt.scrollIntoView
       }
     }
 
-    function rw(bb, wb, Mb) {
-      let eb = Kw(bb, wb.length ? wb[0] : {}, bb.doc.length);
-      wb.length && !1 === wb[0].filter && (Mb = !1);
-      for (let pb = 1; pb < wb.length; pb++) {
-        !1 === wb[pb].filter && (Mb = !1);
-        let Hb = !!wb[pb].sequential;
-        eb = jw(eb, Kw(bb, wb[pb], Hb ? eb.changes.newLength : bb.doc.length), Hb)
+    function Oj(tt, jt, bt) {
+      let dt = vj(tt, jt.length ? jt[0] : {}, tt.doc.length);
+      jt.length && !1 === jt[0].filter && (bt = !1);
+      for (let Kt = 1; Kt < jt.length; Kt++) {
+        !1 === jt[Kt].filter && (bt = !1);
+        let qt = !!jt[Kt].sequential;
+        dt = Nj(dt, vj(tt, jt[Kt], qt ? dt.changes.newLength : tt.doc.length), qt)
       }
-      let Hb = Xw.create(bb, eb.changes, eb.selection, eb.effects, eb.annotations, eb.scrollIntoView);
-      return function(bb) {
-        let wb = bb.startState,
-          Mb = wb.facet(Fw),
-          eb = bb;
-        for (let Hb = Mb.length - 1; Hb >= 0; Hb--) {
-          let pb = Mb[Hb](bb);
-          pb && Object.keys(pb).length && (eb = jw(eb, Kw(wb, pb, bb.changes.newLength), !0))
+      let qt = Bj.create(tt, dt.changes, dt.selection, dt.effects, dt.annotations, dt.scrollIntoView);
+      return function(tt) {
+        let jt = tt.startState,
+          bt = jt.facet(oj),
+          dt = tt;
+        for (let qt = bt.length - 1; qt >= 0; qt--) {
+          let Kt = bt[qt](tt);
+          Kt && Object.keys(Kt).length && (dt = Nj(dt, vj(jt, Kt, tt.changes.newLength), !0))
         }
-        return eb == bb ? bb : Xw.create(wb, bb.changes, bb.selection, eb.effects, eb.annotations, eb.scrollIntoView)
-      }(Mb ? function(bb) {
-        let wb = bb.startState,
-          Mb = !0;
-        for (let Hb of wb.facet(Cw)) {
-          let wb = Hb(bb);
-          if (!1 === wb) {
-            Mb = !1;
+        return dt == tt ? tt : Bj.create(jt, tt.changes, tt.selection, dt.effects, dt.annotations, dt.scrollIntoView)
+      }(bt ? function(tt) {
+        let jt = tt.startState,
+          bt = !0;
+        for (let qt of jt.facet(Tj)) {
+          let jt = qt(tt);
+          if (!1 === jt) {
+            bt = !1;
             break
           }
-          Array.isArray(wb) && (Mb = !0 === Mb ? wb : xw(Mb, wb))
+          Array.isArray(jt) && (bt = !0 === bt ? jt : Yj(bt, jt))
         }
-        if (!0 !== Mb) {
-          let eb, Hb;
-          if (!1 === Mb) Hb = bb.changes.invertedDesc, eb = fb.empty(wb.doc.length);
+        if (!0 !== bt) {
+          let dt, qt;
+          if (!1 === bt) qt = tt.changes.invertedDesc, dt = mt.empty(jt.doc.length);
           else {
-            let wb = bb.changes.filter(Mb);
-            eb = wb.changes, Hb = wb.filtered.mapDesc(wb.changes).invertedDesc
+            let jt = tt.changes.filter(bt);
+            dt = jt.changes, qt = jt.filtered.mapDesc(jt.changes).invertedDesc
           }
-          bb = Xw.create(wb, eb, bb.selection && bb.selection.map(Hb), zw.mapEffects(bb.effects, Hb), bb.annotations, bb.scrollIntoView)
+          tt = Bj.create(jt, dt, tt.selection && tt.selection.map(qt), lj.mapEffects(tt.effects, qt), tt.annotations, tt.scrollIntoView)
         }
-        let eb = wb.facet(Ew);
-        for (let Hb = eb.length - 1; Hb >= 0; Hb--) {
-          let Mb = eb[Hb](bb);
-          bb = Mb instanceof Xw ? Mb : Array.isArray(Mb) && 1 == Mb.length && Mb[0] instanceof Xw ? Mb[0] : rw(wb, Dw(Mb), !1)
+        let dt = jt.facet(nj);
+        for (let qt = dt.length - 1; qt >= 0; qt--) {
+          let bt = dt[qt](tt);
+          tt = bt instanceof Bj ? bt : Array.isArray(bt) && 1 == bt.length && bt[0] instanceof Bj ? bt[0] : Oj(jt, Mj(bt), !1)
         }
-        return bb
-      }(Hb) : Hb)
+        return tt
+      }(qt) : qt)
     }
-    Xw.time = sw.define(), Xw.userEvent = sw.define(), Xw.addToHistory = sw.define(), Xw.remote = sw.define();
-    const Rw = [];
+    Bj.time = ij.define(), Bj.userEvent = ij.define(), Bj.addToHistory = ij.define(), Bj.remote = ij.define();
+    const Sj = [];
 
-    function Dw(bb) {
-      return null == bb ? Rw : Array.isArray(bb) ? bb : [bb]
+    function Mj(tt) {
+      return null == tt ? Sj : Array.isArray(tt) ? tt : [tt]
     }
-    var Yw = function(bb) {
-      return bb[bb.Word = 0] = "Word", bb[bb.Space = 1] = "Space", bb[bb.Other = 2] = "Other", bb
-    }(Yw || (Yw = {}));
-    const Zw = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
-    let fw;
+    var Hj = function(tt) {
+      return tt[tt.Word = 0] = "Word", tt[tt.Space = 1] = "Space", tt[tt.Other = 2] = "Other", tt
+    }(Hj || (Hj = {}));
+    const cj = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
+    let sj;
     try {
-      fw = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
-    } catch (eM) {}
+      sj = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
+    } catch (db) {}
 
-    function Aw(bb) {
-      return wb => {
-        if (!/\S/.test(wb)) return Yw.Space;
-        if (function(bb) {
-            if (fw) return fw.test(bb);
-            for (let wb = 0; wb < bb.length; wb++) {
-              let Mb = bb[wb];
-              if (/\w/.test(Mb) || Mb > "\x80" && (Mb.toUpperCase() != Mb.toLowerCase() || Zw.test(Mb))) return !0
+    function mj(tt) {
+      return jt => {
+        if (!/\S/.test(jt)) return Hj.Space;
+        if (function(tt) {
+            if (sj) return sj.test(tt);
+            for (let jt = 0; jt < tt.length; jt++) {
+              let bt = tt[jt];
+              if (/\w/.test(bt) || bt > "\x80" && (bt.toUpperCase() != bt.toLowerCase() || cj.test(bt))) return !0
             }
             return !1
-          }(wb)) return Yw.Word;
-        for (let Mb = 0; Mb < bb.length; Mb++)
-          if (wb.indexOf(bb[Mb]) > -1) return Yw.Word;
-        return Yw.Other
+          }(jt)) return Hj.Word;
+        for (let bt = 0; bt < tt.length; bt++)
+          if (jt.indexOf(tt[bt]) > -1) return Hj.Word;
+        return Hj.Other
       }
     }
-    class Ww {
-      constructor(bb, wb, Mb, eb, Hb, pb) {
-        this.config = bb, this.doc = wb, this.selection = Mb, this.values = eb, this.status = bb.statusTemplate.slice(), this.computeSlot = Hb, pb && (pb._state = this);
-        for (let Vb = 0; Vb < this.config.dynamicSlots.length; Vb++) Lw(this, Vb << 1);
+    class ej {
+      constructor(tt, jt, bt, dt, qt, Kt) {
+        this.config = tt, this.doc = jt, this.selection = bt, this.values = dt, this.status = tt.statusTemplate.slice(), this.computeSlot = qt, Kt && (Kt._state = this);
+        for (let Wt = 0; Wt < this.config.dynamicSlots.length; Wt++) Cj(this, Wt << 1);
         this.computeSlot = null
       }
-      field(bb) {
-        let wb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          Mb = this.config.address[bb.id];
-        if (null != Mb) return Lw(this, Mb), Iw(this, Mb);
-        if (wb) throw new RangeError("Field is not present in this state")
+      field(tt) {
+        let jt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          bt = this.config.address[tt.id];
+        if (null != bt) return Cj(this, bt), Jj(this, bt);
+        if (jt) throw new RangeError("Field is not present in this state")
       }
       update() {
-        for (var bb = arguments.length, wb = new Array(bb), Mb = 0; Mb < bb; Mb++) wb[Mb] = arguments[Mb];
-        return rw(this, wb, !0)
+        for (var tt = arguments.length, jt = new Array(tt), bt = 0; bt < tt; bt++) jt[bt] = arguments[bt];
+        return Oj(this, jt, !0)
       }
-      applyTransaction(bb) {
-        let wb, Mb = this.config,
+      applyTransaction(tt) {
+        let jt, bt = this.config,
           {
-            base: eb,
-            compartments: Hb
-          } = Mb;
-        for (let Vb of bb.effects) Vb.is(Vw.reconfigure) ? (Mb && (Hb = new Map, Mb.compartments.forEach(((bb, wb) => Hb.set(wb, bb))), Mb = null), Hb.set(Vb.value.compartment, Vb.value.extension)) : Vb.is(zw.reconfigure) ? (Mb = null, eb = Vb.value) : Vb.is(zw.appendConfig) && (Mb = null, eb = Dw(eb).concat(Vb.value));
-        if (Mb) wb = bb.startState.values.slice();
+            base: dt,
+            compartments: qt
+          } = bt;
+        for (let Wt of tt.effects) Wt.is(Dj.reconfigure) ? (bt && (qt = new Map, bt.compartments.forEach(((tt, jt) => qt.set(jt, tt))), bt = null), qt.set(Wt.value.compartment, Wt.value.extension)) : Wt.is(lj.reconfigure) ? (bt = null, dt = Wt.value) : Wt.is(lj.appendConfig) && (bt = null, dt = Mj(dt).concat(Wt.value));
+        if (bt) jt = tt.startState.values.slice();
         else {
-          Mb = lw.resolve(eb, Hb, this), wb = new Ww(Mb, this.doc, this.selection, Mb.dynamicSlots.map((() => null)), ((bb, wb) => wb.reconfigure(bb, this)), null).values
+          bt = Qj.resolve(dt, qt, this), jt = new ej(bt, this.doc, this.selection, bt.dynamicSlots.map((() => null)), ((tt, jt) => jt.reconfigure(tt, this)), null).values
         }
-        let pb = bb.startState.facet(Uw) ? bb.newSelection : bb.newSelection.asSingle();
-        new Ww(Mb, bb.newDoc, pb, wb, ((wb, Mb) => Mb.update(wb, bb)), bb)
+        let Kt = tt.startState.facet(pj) ? tt.newSelection : tt.newSelection.asSingle();
+        new ej(bt, tt.newDoc, Kt, jt, ((jt, bt) => bt.update(jt, tt)), tt)
       }
-      replaceSelection(bb) {
-        return "string" == typeof bb && (bb = this.toText(bb)), this.changeByRange((wb => ({
+      replaceSelection(tt) {
+        return "string" == typeof tt && (tt = this.toText(tt)), this.changeByRange((jt => ({
           changes: {
-            from: wb.from,
-            to: wb.to,
-            insert: bb
+            from: jt.from,
+            to: jt.to,
+            insert: tt
           },
-          range: Gb.cursor(wb.from + bb.length)
+          range: ut.cursor(jt.from + tt.length)
         })))
       }
-      changeByRange(bb) {
-        let wb = this.selection,
-          Mb = bb(wb.gF[0]),
-          eb = this.changes(Mb.changes),
-          Hb = [Mb.range],
-          pb = Dw(Mb.effects);
-        for (let Vb = 1; Vb < wb.gF.length; Vb++) {
-          let Mb = bb(wb.gF[Vb]),
-            gb = this.changes(Mb.changes),
-            lb = gb.map(eb);
-          for (let bb = 0; bb < Vb; bb++) Hb[bb] = Hb[bb].map(lb);
-          let Lb = eb.mapDesc(gb, !0);
-          Hb.push(Mb.range.map(Lb)), eb = eb.compose(lb), pb = zw.mapEffects(pb, lb).concat(zw.mapEffects(Dw(Mb.effects), Lb))
+      changeByRange(tt) {
+        let jt = this.selection,
+          bt = tt(jt.Dn[0]),
+          dt = this.changes(bt.changes),
+          qt = [bt.range],
+          Kt = Mj(bt.effects);
+        for (let Wt = 1; Wt < jt.Dn.length; Wt++) {
+          let bt = tt(jt.Dn[Wt]),
+            Dt = this.changes(bt.changes),
+            Qt = Dt.map(dt);
+          for (let tt = 0; tt < Wt; tt++) qt[tt] = qt[tt].map(Qt);
+          let Ct = dt.mapDesc(Dt, !0);
+          qt.push(bt.range.map(Ct)), dt = dt.compose(Qt), Kt = lj.mapEffects(Kt, Qt).concat(lj.mapEffects(Mj(bt.effects), Ct))
         }
         return {
-          changes: eb,
-          selection: Gb.create(Hb, wb.mainIndex),
-          effects: pb
+          changes: dt,
+          selection: ut.create(qt, jt.mainIndex),
+          effects: Kt
         }
       }
       changes() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return bb instanceof fb ? bb : fb.of(bb, this.doc.length, this.facet(Ww.lineSeparator))
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return tt instanceof mt ? tt : mt.of(tt, this.doc.length, this.facet(ej.lineSeparator))
       }
-      toText(bb) {
-        return Eb.of(bb.split(this.facet(Ww.lineSeparator) || cb))
+      toText(tt) {
+        return nt.of(tt.split(this.facet(ej.lineSeparator) || Ht))
       }
       sliceDoc() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
-        return this.doc.sliceString(bb, wb, this.lineBreak)
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
+        return this.doc.sliceString(tt, jt, this.lineBreak)
       }
-      facet(bb) {
-        let wb = this.config.address[bb.id];
-        return null == wb ? bb.default : (Lw(this, wb), Iw(this, wb))
+      facet(tt) {
+        let jt = this.config.address[tt.id];
+        return null == jt ? tt.default : (Cj(this, jt), Jj(this, jt))
       }
-      toJSON(bb) {
-        let wb = {
+      toJSON(tt) {
+        let jt = {
           doc: this.sliceDoc(),
           selection: this.selection.toJSON()
         };
-        if (bb)
-          for (let Mb in bb) {
-            let eb = bb[Mb];
-            eb instanceof Tb && null != this.config.address[eb.id] && (wb[Mb] = eb.spec.toJSON(this.field(bb[Mb]), this))
+        if (tt)
+          for (let bt in tt) {
+            let dt = tt[bt];
+            dt instanceof At && null != this.config.address[dt.id] && (jt[bt] = dt.spec.toJSON(this.field(tt[bt]), this))
           }
-        return wb
+        return jt
       }
-      static fromJSON(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Mb = arguments.length > 2 ? arguments[2] : void 0;
-        if (!bb || "string" != typeof bb.doc) throw new RangeError("Invalid JSON representation for EditorState");
-        let eb = [];
-        if (Mb)
-          for (let Hb in Mb)
-            if (Object.prototype.hasOwnProperty.call(bb, Hb)) {
-              let wb = Mb[Hb],
-                pb = bb[Hb];
-              eb.push(wb.init((bb => wb.spec.fromJSON(pb, bb))))
-            } return Ww.create({
-          doc: bb.doc,
-          selection: Gb.fromJSON(bb.selection),
-          extensions: wb.extensions ? eb.concat([wb.extensions]) : eb
+      static fromJSON(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          bt = arguments.length > 2 ? arguments[2] : void 0;
+        if (!tt || "string" != typeof tt.doc) throw new RangeError("Invalid JSON representation for EditorState");
+        let dt = [];
+        if (bt)
+          for (let qt in bt)
+            if (Object.prototype.hasOwnProperty.call(tt, qt)) {
+              let jt = bt[qt],
+                Kt = tt[qt];
+              dt.push(jt.init((tt => jt.spec.fromJSON(Kt, tt))))
+            } return ej.create({
+          doc: tt.doc,
+          selection: ut.fromJSON(tt.selection),
+          extensions: jt.extensions ? dt.concat([jt.extensions]) : dt
         })
       }
       static create() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          wb = lw.resolve(bb.extensions || [], new Map),
-          Mb = bb.doc instanceof Eb ? bb.doc : Eb.of((bb.doc || "").split(wb.staticFacet(Ww.lineSeparator) || cb)),
-          eb = bb.selection ? bb.selection instanceof Gb ? bb.selection : Gb.single(bb.selection.anchor, bb.selection.head) : Gb.single(0);
-        return qb(eb, Mb.length), wb.staticFacet(Uw) || (eb = eb.asSingle()), new Ww(wb, Mb, eb, wb.dynamicSlots.map((() => null)), ((bb, wb) => wb.create(bb)), null)
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          jt = Qj.resolve(tt.extensions || [], new Map),
+          bt = tt.doc instanceof nt ? tt.doc : nt.of((tt.doc || "").split(jt.staticFacet(ej.lineSeparator) || Ht)),
+          dt = tt.selection ? tt.selection instanceof ut ? tt.selection : ut.single(tt.selection.anchor, tt.selection.head) : ut.single(0);
+        return gt(dt, bt.length), jt.staticFacet(pj) || (dt = dt.asSingle()), new ej(jt, bt, dt, jt.dynamicSlots.map((() => null)), ((tt, jt) => jt.create(tt)), null)
       }
       get tabSize() {
-        return this.facet(Ww.tabSize)
+        return this.facet(ej.tabSize)
       }
       get lineBreak() {
-        return this.facet(Ww.lineSeparator) || "\n"
+        return this.facet(ej.lineSeparator) || "\n"
       }
       get readOnly() {
-        return this.facet(Bw)
+        return this.facet(rj)
       }
-      phrase(bb) {
-        for (var wb = arguments.length, Mb = new Array(wb > 1 ? wb - 1 : 0), eb = 1; eb < wb; eb++) Mb[eb - 1] = arguments[eb];
-        for (let Hb of this.facet(Ww.phrases))
-          if (Object.prototype.hasOwnProperty.call(Hb, bb)) {
-            bb = Hb[bb];
+      phrase(tt) {
+        for (var jt = arguments.length, bt = new Array(jt > 1 ? jt - 1 : 0), dt = 1; dt < jt; dt++) bt[dt - 1] = arguments[dt];
+        for (let qt of this.facet(ej.phrases))
+          if (Object.prototype.hasOwnProperty.call(qt, tt)) {
+            tt = qt[tt];
             break
-          } return Mb.length && (bb = bb.replace(/\$(\$|\d*)/g, ((bb, wb) => {
-          if ("$" == wb) return "$";
-          let eb = +(wb || 1);
-          return !eb || eb > Mb.length ? bb : Mb[eb - 1]
-        }))), bb
+          } return bt.length && (tt = tt.replace(/\$(\$|\d*)/g, ((tt, jt) => {
+          if ("$" == jt) return "$";
+          let dt = +(jt || 1);
+          return !dt || dt > bt.length ? tt : bt[dt - 1]
+        }))), tt
       }
-      languageDataAt(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          eb = [];
-        for (let Hb of this.facet(Ow))
-          for (let pb of Hb(this, wb, Mb)) Object.prototype.hasOwnProperty.call(pb, bb) && eb.push(pb[bb]);
-        return eb
+      languageDataAt(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          dt = [];
+        for (let qt of this.facet(Vj))
+          for (let Kt of qt(this, jt, bt)) Object.prototype.hasOwnProperty.call(Kt, tt) && dt.push(Kt[tt]);
+        return dt
       }
-      charCategorizer(bb) {
-        let wb = this.languageDataAt("wordChars", bb);
-        return Aw(wb.length ? wb[0] : "")
+      charCategorizer(tt) {
+        let jt = this.languageDataAt("wordChars", tt);
+        return mj(jt.length ? jt[0] : "")
       }
-      wordAt(bb) {
+      wordAt(tt) {
         let {
-          text: wb,
-          from: Mb,
-          length: eb
-        } = this.doc.lineAt(bb), Hb = this.charCategorizer(bb), pb = bb - Mb, Vb = bb - Mb;
-        for (; pb > 0;) {
-          let bb = Kb(wb, pb, !1);
-          if (Hb(wb.slice(bb, pb)) != Yw.Word) break;
-          pb = bb
+          text: jt,
+          from: bt,
+          length: dt
+        } = this.doc.lineAt(tt), qt = this.charCategorizer(tt), Kt = tt - bt, Wt = tt - bt;
+        for (; Kt > 0;) {
+          let tt = vt(jt, Kt, !1);
+          if (qt(jt.slice(tt, Kt)) != Hj.Word) break;
+          Kt = tt
         }
-        for (; Vb < eb;) {
-          let bb = Kb(wb, Vb);
-          if (Hb(wb.slice(Vb, bb)) != Yw.Word) break;
-          Vb = bb
+        for (; Wt < dt;) {
+          let tt = vt(jt, Wt);
+          if (qt(jt.slice(Wt, tt)) != Hj.Word) break;
+          Wt = tt
         }
-        return pb == Vb ? null : Gb.range(pb + Mb, Vb + Mb)
+        return Kt == Wt ? null : ut.range(Kt + bt, Wt + bt)
       }
     }
 
-    function Jw(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        eb = {};
-      for (let Hb of bb)
-        for (let bb of Object.keys(Hb)) {
-          let wb = Hb[bb],
-            pb = eb[bb];
-          if (void 0 === pb) eb[bb] = wb;
-          else if (pb === wb || void 0 === wb);
+    function Uj(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        dt = {};
+      for (let qt of tt)
+        for (let tt of Object.keys(qt)) {
+          let jt = qt[tt],
+            Kt = dt[tt];
+          if (void 0 === Kt) dt[tt] = jt;
+          else if (Kt === jt || void 0 === jt);
           else {
-            if (!Object.hasOwnProperty.call(Mb, bb)) throw new Error("Config merge conflict for field " + bb);
-            eb[bb] = Mb[bb](pb, wb)
+            if (!Object.hasOwnProperty.call(bt, tt)) throw new Error("Config merge conflict for field " + tt);
+            dt[tt] = bt[tt](Kt, jt)
           }
         }
-      for (let Hb in wb) void 0 === eb[Hb] && (eb[Hb] = wb[Hb]);
-      return eb
+      for (let qt in jt) void 0 === dt[qt] && (dt[qt] = jt[qt]);
+      return dt
     }
-    Ww.allowMultipleSelections = Uw, Ww.tabSize = ib.define({
-      combine: bb => bb.length ? bb[0] : 4
-    }), Ww.lineSeparator = tw, Ww.readOnly = Bw, Ww.phrases = ib.define({
-      compare(bb, wb) {
-        let Mb = Object.keys(bb),
-          eb = Object.keys(wb);
-        return Mb.length == eb.length && Mb.every((Mb => bb[Mb] == wb[Mb]))
+    ej.allowMultipleSelections = pj, ej.tabSize = Et.define({
+      combine: tt => tt.length ? tt[0] : 4
+    }), ej.lineSeparator = Ij, ej.readOnly = rj, ej.phrases = Et.define({
+      compare(tt, jt) {
+        let bt = Object.keys(tt),
+          dt = Object.keys(jt);
+        return bt.length == dt.length && bt.every((bt => tt[bt] == jt[bt]))
       }
-    }), Ww.languageData = Ow, Ww.changeFilter = Cw, Ww.transactionFilter = Ew, Ww.transactionExtender = Fw, Vw.reconfigure = zw.define();
-    class Sw {
-      eq(bb) {
-        return this == bb
+    }), ej.languageData = Vj, ej.changeFilter = Tj, ej.transactionFilter = nj, ej.transactionExtender = oj, Dj.reconfigure = lj.define();
+    class Gj {
+      eq(tt) {
+        return this == tt
       }
-      range(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb;
-        return vw.create(bb, wb, this)
-      }
-    }
-
-    function Nw(bb, wb) {
-      return bb == wb || bb.constructor == wb.constructor && bb.eq(wb)
-    }
-    Sw.prototype.startSide = Sw.prototype.endSide = 0, Sw.prototype.point = !1, Sw.prototype.mapMode = Yb.TrackDel;
-    class vw {
-      constructor(bb, wb, Mb) {
-        this.from = bb, this.to = wb, this.value = Mb
-      }
-      static create(bb, wb, Mb) {
-        return new vw(bb, wb, Mb)
+      range(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tt;
+        return hj.create(tt, jt, this)
       }
     }
 
-    function Qw(bb, wb) {
-      return bb.from - wb.from || bb.value.startSide - wb.value.startSide
+    function xj(tt, jt) {
+      return tt == jt || tt.constructor == jt.constructor && tt.eq(jt)
     }
-    class Gw {
-      constructor(bb, wb, Mb, eb) {
-        this.from = bb, this.to = wb, this.value = Mb, this.Vpb = eb
+    Gj.prototype.startSide = Gj.prototype.endSide = 0, Gj.prototype.point = !1, Gj.prototype.mapMode = ct.TrackDel;
+    class hj {
+      constructor(tt, jt, bt) {
+        this.from = tt, this.to = jt, this.value = bt
+      }
+      static create(tt, jt, bt) {
+        return new hj(tt, jt, bt)
+      }
+    }
+
+    function Zj(tt, jt) {
+      return tt.from - jt.from || tt.value.startSide - jt.value.startSide
+    }
+    class Pj {
+      constructor(tt, jt, bt, dt) {
+        this.from = tt, this.to = jt, this.value = bt, this.zKt = dt
       }
       get length() {
         return this.to[this.to.length - 1]
       }
-      findIndex(bb, wb, Mb) {
-        let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          Hb = Mb ? this.to : this.from;
-        for (let pb = eb, Vb = Hb.length;;) {
-          if (pb == Vb) return pb;
-          let eb = pb + Vb >> 1,
-            gb = Hb[eb] - bb || (Mb ? this.value[eb].endSide : this.value[eb].startSide) - wb;
-          if (eb == pb) return gb >= 0 ? pb : Vb;
-          gb >= 0 ? Vb = eb : pb = eb + 1
+      findIndex(tt, jt, bt) {
+        let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          qt = bt ? this.to : this.from;
+        for (let Kt = dt, Wt = qt.length;;) {
+          if (Kt == Wt) return Kt;
+          let dt = Kt + Wt >> 1,
+            Dt = qt[dt] - tt || (bt ? this.value[dt].endSide : this.value[dt].startSide) - jt;
+          if (dt == Kt) return Dt >= 0 ? Kt : Wt;
+          Dt >= 0 ? Wt = dt : Kt = dt + 1
         }
       }
-      between(bb, wb, Mb, eb) {
-        for (let Hb = this.findIndex(wb, -1e9, !0), pb = this.findIndex(Mb, 1e9, !1, Hb); Hb < pb; Hb++)
-          if (!1 === eb(this.from[Hb] + bb, this.to[Hb] + bb, this.value[Hb])) return !1
+      between(tt, jt, bt, dt) {
+        for (let qt = this.findIndex(jt, -1e9, !0), Kt = this.findIndex(bt, 1e9, !1, qt); qt < Kt; qt++)
+          if (!1 === dt(this.from[qt] + tt, this.to[qt] + tt, this.value[qt])) return !1
       }
-      map(bb, wb) {
-        let Mb = [],
-          eb = [],
-          Hb = [],
-          pb = -1,
-          Vb = -1;
-        for (let gb = 0; gb < this.value.length; gb++) {
-          let lb, Lb, Ib = this.value[gb],
-            Ob = this.from[gb] + bb,
-            Ub = this.to[gb] + bb;
-          if (Ob == Ub) {
-            let bb = wb.mapPos(Ob, Ib.startSide, Ib.mapMode);
-            if (null == bb) continue;
-            if (lb = Lb = bb, Ib.startSide != Ib.endSide && (Lb = wb.mapPos(Ob, Ib.endSide), Lb < lb)) continue
-          } else if (lb = wb.mapPos(Ob, Ib.startSide), Lb = wb.mapPos(Ub, Ib.endSide), lb > Lb || lb == Lb && Ib.startSide > 0 && Ib.endSide <= 0) continue;
-          (Lb - lb || Ib.endSide - Ib.startSide) < 0 || (pb < 0 && (pb = lb), Ib.point && (Vb = Math.max(Vb, Lb - lb)), Mb.push(Ib), eb.push(lb - pb), Hb.push(Lb - pb))
+      map(tt, jt) {
+        let bt = [],
+          dt = [],
+          qt = [],
+          Kt = -1,
+          Wt = -1;
+        for (let Dt = 0; Dt < this.value.length; Dt++) {
+          let Qt, Ct, Jt = this.value[Dt],
+            Vt = this.from[Dt] + tt,
+            pt = this.to[Dt] + tt;
+          if (Vt == pt) {
+            let tt = jt.mapPos(Vt, Jt.startSide, Jt.mapMode);
+            if (null == tt) continue;
+            if (Qt = Ct = tt, Jt.startSide != Jt.endSide && (Ct = jt.mapPos(Vt, Jt.endSide), Ct < Qt)) continue
+          } else if (Qt = jt.mapPos(Vt, Jt.startSide), Ct = jt.mapPos(pt, Jt.endSide), Qt > Ct || Qt == Ct && Jt.startSide > 0 && Jt.endSide <= 0) continue;
+          (Ct - Qt || Jt.endSide - Jt.startSide) < 0 || (Kt < 0 && (Kt = Qt), Jt.point && (Wt = Math.max(Wt, Ct - Qt)), bt.push(Jt), dt.push(Qt - Kt), qt.push(Ct - Kt))
         }
         return {
-          mapped: Mb.length ? new Gw(eb, Hb, Mb, Vb) : null,
-          pos: pb
+          mapped: bt.length ? new Pj(dt, qt, bt, Wt) : null,
+          pos: Kt
         }
       }
     }
-    class qw {
-      constructor(bb, wb, Mb, eb) {
-        this.chunkPos = bb, this.chunk = wb, this.nextLayer = Mb, this.Vpb = eb
+    class uj {
+      constructor(tt, jt, bt, dt) {
+        this.chunkPos = tt, this.chunk = jt, this.nextLayer = bt, this.zKt = dt
       }
-      static create(bb, wb, Mb, eb) {
-        return new qw(bb, wb, Mb, eb)
+      static create(tt, jt, bt, dt) {
+        return new uj(tt, jt, bt, dt)
       }
       get length() {
-        let bb = this.chunk.length - 1;
-        return bb < 0 ? 0 : Math.max(this.chunkEnd(bb), this.nextLayer.length)
+        let tt = this.chunk.length - 1;
+        return tt < 0 ? 0 : Math.max(this.chunkEnd(tt), this.nextLayer.length)
       }
       get size() {
-        if (this.IO) return 0;
-        let bb = this.nextLayer.size;
-        for (let wb of this.chunk) bb += wb.value.length;
-        return bb
+        if (this.TJ) return 0;
+        let tt = this.nextLayer.size;
+        for (let jt of this.chunk) tt += jt.value.length;
+        return tt
       }
-      chunkEnd(bb) {
-        return this.chunkPos[bb] + this.chunk[bb].length
+      chunkEnd(tt) {
+        return this.chunkPos[tt] + this.chunk[tt].length
       }
-      update(bb) {
+      update(tt) {
         let {
-          add: wb = [],
-          sort: Mb = !1,
-          filterFrom: eb = 0,
-          filterTo: Hb = this.length
-        } = bb, pb = bb.filter;
-        if (0 == wb.length && !pb) return this;
-        if (Mb && (wb = wb.slice().sort(Qw)), this.IO) return wb.length ? qw.of(wb) : this;
-        let Vb = new uw(this, null, -1).goto(0),
-          gb = 0,
-          lb = [],
-          Lb = new aw;
-        for (; Vb.value || gb < wb.length;)
-          if (gb < wb.length && (Vb.from - wb[gb].from || Vb.startSide - wb[gb].value.startSide) >= 0) {
-            let bb = wb[gb++];
-            Lb.addInner(bb.from, bb.to, bb.value) || lb.push(bb)
-          } else 1 == Vb.rangeIndex && Vb.chunkIndex < this.chunk.length && (gb == wb.length || this.chunkEnd(Vb.chunkIndex) < wb[gb].from) && (!pb || eb > this.chunkEnd(Vb.chunkIndex) || Hb < this.chunkPos[Vb.chunkIndex]) && Lb.addChunk(this.chunkPos[Vb.chunkIndex], this.chunk[Vb.chunkIndex]) ? Vb.nextChunk() : ((!pb || eb > Vb.to || Hb < Vb.from || pb(Vb.from, Vb.to, Vb.value)) && (Lb.addInner(Vb.from, Vb.to, Vb.value) || lb.push(vw.create(Vb.from, Vb.to, Vb.value))), Vb.next());
-        return Lb.finishInner(this.nextLayer.IO && !lb.length ? qw.empty : this.nextLayer.update({
-          add: lb,
-          filter: pb,
-          filterFrom: eb,
-          filterTo: Hb
+          add: jt = [],
+          sort: bt = !1,
+          filterFrom: dt = 0,
+          filterTo: qt = this.length
+        } = tt, Kt = tt.filter;
+        if (0 == jt.length && !Kt) return this;
+        if (bt && (jt = jt.slice().sort(Zj)), this.TJ) return jt.length ? uj.of(jt) : this;
+        let Wt = new Ej(this, null, -1).goto(0),
+          Dt = 0,
+          Qt = [],
+          Ct = new gj;
+        for (; Wt.value || Dt < jt.length;)
+          if (Dt < jt.length && (Wt.from - jt[Dt].from || Wt.startSide - jt[Dt].value.startSide) >= 0) {
+            let tt = jt[Dt++];
+            Ct.addInner(tt.from, tt.to, tt.value) || Qt.push(tt)
+          } else 1 == Wt.rangeIndex && Wt.chunkIndex < this.chunk.length && (Dt == jt.length || this.chunkEnd(Wt.chunkIndex) < jt[Dt].from) && (!Kt || dt > this.chunkEnd(Wt.chunkIndex) || qt < this.chunkPos[Wt.chunkIndex]) && Ct.addChunk(this.chunkPos[Wt.chunkIndex], this.chunk[Wt.chunkIndex]) ? Wt.nextChunk() : ((!Kt || dt > Wt.to || qt < Wt.from || Kt(Wt.from, Wt.to, Wt.value)) && (Ct.addInner(Wt.from, Wt.to, Wt.value) || Qt.push(hj.create(Wt.from, Wt.to, Wt.value))), Wt.next());
+        return Ct.finishInner(this.nextLayer.TJ && !Qt.length ? uj.empty : this.nextLayer.update({
+          add: Qt,
+          filter: Kt,
+          filterFrom: dt,
+          filterTo: qt
         }))
       }
-      map(bb) {
-        if (bb.empty || this.IO) return this;
-        let wb = [],
-          Mb = [],
-          eb = -1;
-        for (let pb = 0; pb < this.chunk.length; pb++) {
-          let Hb = this.chunkPos[pb],
-            Vb = this.chunk[pb],
-            gb = bb.touchesRange(Hb, Hb + Vb.length);
-          if (!1 === gb) eb = Math.max(eb, Vb.Vpb), wb.push(Vb), Mb.push(bb.mapPos(Hb));
-          else if (!0 === gb) {
+      map(tt) {
+        if (tt.empty || this.TJ) return this;
+        let jt = [],
+          bt = [],
+          dt = -1;
+        for (let Kt = 0; Kt < this.chunk.length; Kt++) {
+          let qt = this.chunkPos[Kt],
+            Wt = this.chunk[Kt],
+            Dt = tt.touchesRange(qt, qt + Wt.length);
+          if (!1 === Dt) dt = Math.max(dt, Wt.zKt), jt.push(Wt), bt.push(tt.mapPos(qt));
+          else if (!0 === Dt) {
             let {
-              mapped: pb,
-              pos: gb
-            } = Vb.map(Hb, bb);
-            pb && (eb = Math.max(eb, pb.Vpb), wb.push(pb), Mb.push(gb))
+              mapped: Kt,
+              pos: Dt
+            } = Wt.map(qt, tt);
+            Kt && (dt = Math.max(dt, Kt.zKt), jt.push(Kt), bt.push(Dt))
           }
         }
-        let Hb = this.nextLayer.map(bb);
-        return 0 == wb.length ? Hb : new qw(Mb, wb, Hb || qw.empty, eb)
+        let qt = this.nextLayer.map(tt);
+        return 0 == jt.length ? qt : new uj(bt, jt, qt || uj.empty, dt)
       }
-      between(bb, wb, Mb) {
-        if (!this.IO) {
-          for (let eb = 0; eb < this.chunk.length; eb++) {
-            let Hb = this.chunkPos[eb],
-              pb = this.chunk[eb];
-            if (wb >= Hb && bb <= Hb + pb.length && !1 === pb.between(Hb, bb - Hb, wb - Hb, Mb)) return
+      between(tt, jt, bt) {
+        if (!this.TJ) {
+          for (let dt = 0; dt < this.chunk.length; dt++) {
+            let qt = this.chunkPos[dt],
+              Kt = this.chunk[dt];
+            if (jt >= qt && tt <= qt + Kt.length && !1 === Kt.between(qt, tt - qt, jt - qt, bt)) return
           }
-          this.nextLayer.between(bb, wb, Mb)
+          this.nextLayer.between(tt, jt, bt)
         }
       }
       iter() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return dw.from([this]).goto(bb)
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return Fj.from([this]).goto(tt)
       }
-      get IO() {
+      get TJ() {
         return this.nextLayer == this
       }
-      static iter(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return dw.from(bb).goto(wb)
+      static iter(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Fj.from(tt).goto(jt)
       }
-      static compare(bb, wb, Mb, eb) {
-        let Hb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          pb = bb.filter((bb => bb.Vpb > 0 || !bb.IO && bb.Vpb >= Hb)),
-          Vb = wb.filter((bb => bb.Vpb > 0 || !bb.IO && bb.Vpb >= Hb)),
-          gb = iw(pb, Vb, Mb),
-          lb = new nw(pb, gb, Hb),
-          Lb = new nw(Vb, gb, Hb);
-        Mb.iterGaps(((bb, wb, Mb) => yw(lb, bb, Lb, wb, Mb, eb))), Mb.empty && 0 == Mb.length && yw(lb, 0, Lb, 0, 0, eb)
+      static compare(tt, jt, bt, dt) {
+        let qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          Kt = tt.filter((tt => tt.zKt > 0 || !tt.TJ && tt.zKt >= qt)),
+          Wt = jt.filter((tt => tt.zKt > 0 || !tt.TJ && tt.zKt >= qt)),
+          Dt = Xj(Kt, Wt, bt),
+          Qt = new Lj(Kt, Dt, qt),
+          Ct = new Lj(Wt, Dt, qt);
+        bt.iterGaps(((tt, jt, bt) => kj(Qt, tt, Ct, jt, bt, dt))), bt.empty && 0 == bt.length && kj(Qt, 0, Ct, 0, 0, dt)
       }
-      static eq(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          eb = arguments.length > 3 ? arguments[3] : void 0;
-        null == eb && (eb = 999999999);
-        let Hb = bb.filter((bb => !bb.IO && wb.indexOf(bb) < 0)),
-          pb = wb.filter((wb => !wb.IO && bb.indexOf(wb) < 0));
-        if (Hb.length != pb.length) return !1;
-        if (!Hb.length) return !0;
-        let Vb = iw(Hb, pb),
-          gb = new nw(Hb, Vb, 0).goto(Mb),
-          lb = new nw(pb, Vb, 0).goto(Mb);
+      static eq(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          dt = arguments.length > 3 ? arguments[3] : void 0;
+        null == dt && (dt = 999999999);
+        let qt = tt.filter((tt => !tt.TJ && jt.indexOf(tt) < 0)),
+          Kt = jt.filter((jt => !jt.TJ && tt.indexOf(jt) < 0));
+        if (qt.length != Kt.length) return !1;
+        if (!qt.length) return !0;
+        let Wt = Xj(qt, Kt),
+          Dt = new Lj(qt, Wt, 0).goto(bt),
+          Qt = new Lj(Kt, Wt, 0).goto(bt);
         for (;;) {
-          if (gb.to != lb.to || !ow(gb.active, lb.active) || gb.point && (!lb.point || !Nw(gb.point, lb.point))) return !1;
-          if (gb.to > eb) return !0;
-          gb.next(), lb.next()
+          if (Dt.to != Qt.to || !fj(Dt.active, Qt.active) || Dt.point && (!Qt.point || !xj(Dt.point, Qt.point))) return !1;
+          if (Dt.to > dt) return !0;
+          Dt.next(), Qt.next()
         }
       }
-      static spans(bb, wb, Mb, eb) {
-        let Hb = new nw(bb, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(wb),
-          pb = wb,
-          Vb = Hb.openStart;
+      static spans(tt, jt, bt, dt) {
+        let qt = new Lj(tt, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(jt),
+          Kt = jt,
+          Wt = qt.openStart;
         for (;;) {
-          let bb = Math.min(Hb.to, Mb);
-          if (Hb.point) {
-            let Mb = Hb.activeForPoint(Hb.to),
-              gb = Hb.pointFrom < wb ? Mb.length + 1 : Hb.point.startSide < 0 ? Mb.length : Math.min(Mb.length, Vb);
-            eb.point(pb, bb, Hb.point, Mb, gb, Hb.pointRank), Vb = Math.min(Hb.openEnd(bb), Mb.length)
-          } else bb > pb && (eb.span(pb, bb, Hb.active, Vb), Vb = Hb.openEnd(bb));
-          if (Hb.to > Mb) return Vb + (Hb.point && Hb.to > Mb ? 1 : 0);
-          pb = Hb.to, Hb.next()
+          let tt = Math.min(qt.to, bt);
+          if (qt.point) {
+            let bt = qt.activeForPoint(qt.to),
+              Dt = qt.pointFrom < jt ? bt.length + 1 : qt.point.startSide < 0 ? bt.length : Math.min(bt.length, Wt);
+            dt.point(Kt, tt, qt.point, bt, Dt, qt.pointRank), Wt = Math.min(qt.openEnd(tt), bt.length)
+          } else tt > Kt && (dt.span(Kt, tt, qt.active, Wt), Wt = qt.openEnd(tt));
+          if (qt.to > bt) return Wt + (qt.point && qt.to > bt ? 1 : 0);
+          Kt = qt.to, qt.next()
         }
       }
-      static of (bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Mb = new aw;
-        for (let eb of bb instanceof vw ? [bb] : wb ? function(bb) {
-            if (bb.length > 1)
-              for (let wb = bb[0], Mb = 1; Mb < bb.length; Mb++) {
-                let eb = bb[Mb];
-                if (Qw(wb, eb) > 0) return bb.slice().sort(Qw);
-                wb = eb
+      static of (tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bt = new gj;
+        for (let dt of tt instanceof hj ? [tt] : jt ? function(tt) {
+            if (tt.length > 1)
+              for (let jt = tt[0], bt = 1; bt < tt.length; bt++) {
+                let dt = tt[bt];
+                if (Zj(jt, dt) > 0) return tt.slice().sort(Zj);
+                jt = dt
               }
-            return bb
-          }(bb) : bb) Mb.add(eb.from, eb.to, eb.value);
-        return Mb.finish()
+            return tt
+          }(tt) : tt) bt.add(dt.from, dt.to, dt.value);
+        return bt.finish()
       }
-      static join(bb) {
-        if (!bb.length) return qw.empty;
-        let wb = bb[bb.length - 1];
-        for (let Mb = bb.length - 2; Mb >= 0; Mb--)
-          for (let eb = bb[Mb]; eb != qw.empty; eb = eb.nextLayer) wb = new qw(eb.chunkPos, eb.chunk, wb, Math.max(eb.Vpb, wb.Vpb));
-        return wb
+      static join(tt) {
+        if (!tt.length) return uj.empty;
+        let jt = tt[tt.length - 1];
+        for (let bt = tt.length - 2; bt >= 0; bt--)
+          for (let dt = tt[bt]; dt != uj.empty; dt = dt.nextLayer) jt = new uj(dt.chunkPos, dt.chunk, jt, Math.max(dt.zKt, jt.zKt));
+        return jt
       }
     }
-    qw.empty = new qw([], [], null, -1), qw.empty.nextLayer = qw.empty;
-    class aw {
-      finishChunk(bb) {
-        this.chunks.push(new Gw(this.from, this.to, this.value, this.Vpb)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.Vpb), this.Vpb = -1, bb && (this.from = [], this.to = [], this.value = [])
+    uj.empty = new uj([], [], null, -1), uj.empty.nextLayer = uj.empty;
+    class gj {
+      finishChunk(tt) {
+        this.chunks.push(new Pj(this.from, this.to, this.value, this.zKt)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.zKt), this.zKt = -1, tt && (this.from = [], this.to = [], this.value = [])
       }
       constructor() {
-        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.Vpb = -1, this.setMaxPoint = -1, this.nextLayer = null
+        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.zKt = -1, this.setMaxPoint = -1, this.nextLayer = null
       }
-      add(bb, wb, Mb) {
-        this.addInner(bb, wb, Mb) || (this.nextLayer || (this.nextLayer = new aw)).add(bb, wb, Mb)
+      add(tt, jt, bt) {
+        this.addInner(tt, jt, bt) || (this.nextLayer || (this.nextLayer = new gj)).add(tt, jt, bt)
       }
-      addInner(bb, wb, Mb) {
-        let eb = bb - this.lastTo || Mb.startSide - this.last.endSide;
-        if (eb <= 0 && (bb - this.lastFrom || Mb.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
-        return !(eb < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = bb), this.from.push(bb - this.chunkStart), this.to.push(wb - this.chunkStart), this.last = Mb, this.lastFrom = bb, this.lastTo = wb, this.value.push(Mb), Mb.point && (this.Vpb = Math.max(this.Vpb, wb - bb)), !0)
+      addInner(tt, jt, bt) {
+        let dt = tt - this.lastTo || bt.startSide - this.last.endSide;
+        if (dt <= 0 && (tt - this.lastFrom || bt.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
+        return !(dt < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = tt), this.from.push(tt - this.chunkStart), this.to.push(jt - this.chunkStart), this.last = bt, this.lastFrom = tt, this.lastTo = jt, this.value.push(bt), bt.point && (this.zKt = Math.max(this.zKt, jt - tt)), !0)
       }
-      addChunk(bb, wb) {
-        if ((bb - this.lastTo || wb.value[0].startSide - this.last.endSide) < 0) return !1;
-        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, wb.Vpb), this.chunks.push(wb), this.chunkPos.push(bb);
-        let Mb = wb.value.length - 1;
-        return this.last = wb.value[Mb], this.lastFrom = wb.from[Mb] + bb, this.lastTo = wb.to[Mb] + bb, !0
+      addChunk(tt, jt) {
+        if ((tt - this.lastTo || jt.value[0].startSide - this.last.endSide) < 0) return !1;
+        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, jt.zKt), this.chunks.push(jt), this.chunkPos.push(tt);
+        let bt = jt.value.length - 1;
+        return this.last = jt.value[bt], this.lastFrom = jt.from[bt] + tt, this.lastTo = jt.to[bt] + tt, !0
       }
       finish() {
-        return this.finishInner(qw.empty)
+        return this.finishInner(uj.empty)
       }
-      finishInner(bb) {
-        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return bb;
-        let wb = qw.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(bb) : bb, this.setMaxPoint);
-        return this.from = null, wb
+      finishInner(tt) {
+        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return tt;
+        let jt = uj.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(tt) : tt, this.setMaxPoint);
+        return this.from = null, jt
       }
     }
 
-    function iw(bb, wb, Mb) {
-      let eb = new Map;
-      for (let pb of bb)
-        for (let bb = 0; bb < pb.chunk.length; bb++) pb.chunk[bb].Vpb <= 0 && eb.set(pb.chunk[bb], pb.chunkPos[bb]);
-      let Hb = new Set;
-      for (let pb of wb)
-        for (let bb = 0; bb < pb.chunk.length; bb++) {
-          let wb = eb.get(pb.chunk[bb]);
-          null == wb || (Mb ? Mb.mapPos(wb) : wb) != pb.chunkPos[bb] || (null === Mb || void 0 === Mb ? void 0 : Mb.touchesRange(wb, wb + pb.chunk[bb].length)) || Hb.add(pb.chunk[bb])
+    function Xj(tt, jt, bt) {
+      let dt = new Map;
+      for (let Kt of tt)
+        for (let tt = 0; tt < Kt.chunk.length; tt++) Kt.chunk[tt].zKt <= 0 && dt.set(Kt.chunk[tt], Kt.chunkPos[tt]);
+      let qt = new Set;
+      for (let Kt of jt)
+        for (let tt = 0; tt < Kt.chunk.length; tt++) {
+          let jt = dt.get(Kt.chunk[tt]);
+          null == jt || (bt ? bt.mapPos(jt) : jt) != Kt.chunkPos[tt] || (null === bt || void 0 === bt ? void 0 : bt.touchesRange(jt, jt + Kt.chunk[tt].length)) || qt.add(Kt.chunk[tt])
         }
-      return Hb
+      return qt
     }
-    class uw {
-      constructor(bb, wb, Mb) {
-        let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.layer = bb, this.skip = wb, this.gpb = Mb, this.rank = eb
+    class Ej {
+      constructor(tt, jt, bt) {
+        let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.layer = tt, this.skip = jt, this.BKt = bt, this.rank = dt
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
@@ -1923,24 +1923,24 @@ export const modules = {
       get endSide() {
         return this.value ? this.value.endSide : 0
       }
-      goto(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(bb, wb, !1), this
+      goto(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(tt, jt, !1), this
       }
-      gotoInner(bb, wb, Mb) {
+      gotoInner(tt, jt, bt) {
         for (; this.chunkIndex < this.layer.chunk.length;) {
-          let wb = this.layer.chunk[this.chunkIndex];
-          if (!(this.skip && this.skip.has(wb) || this.layer.chunkEnd(this.chunkIndex) < bb || wb.Vpb < this.gpb)) break;
-          this.chunkIndex++, Mb = !1
+          let jt = this.layer.chunk[this.chunkIndex];
+          if (!(this.skip && this.skip.has(jt) || this.layer.chunkEnd(this.chunkIndex) < tt || jt.zKt < this.BKt)) break;
+          this.chunkIndex++, bt = !1
         }
         if (this.chunkIndex < this.layer.chunk.length) {
-          let eb = this.layer.chunk[this.chunkIndex].findIndex(bb - this.layer.chunkPos[this.chunkIndex], wb, !0);
-          (!Mb || this.rangeIndex < eb) && this.setRangeIndex(eb)
+          let dt = this.layer.chunk[this.chunkIndex].findIndex(tt - this.layer.chunkPos[this.chunkIndex], jt, !0);
+          (!bt || this.rangeIndex < dt) && this.setRangeIndex(dt)
         }
         this.next()
       }
-      forward(bb, wb) {
-        (this.to - bb || this.endSide - wb) < 0 && this.gotoInner(bb, wb, !0)
+      forward(tt, jt) {
+        (this.to - tt || this.endSide - jt) < 0 && this.gotoInner(tt, jt, !0)
       }
       next() {
         for (;;) {
@@ -1948,203 +1948,203 @@ export const modules = {
             this.from = this.to = 1e9, this.value = null;
             break
           } {
-            let bb = this.layer.chunkPos[this.chunkIndex],
-              wb = this.layer.chunk[this.chunkIndex],
-              Mb = bb + wb.from[this.rangeIndex];
-            if (this.from = Mb, this.to = bb + wb.to[this.rangeIndex], this.value = wb.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.gpb < 0 || this.value.point && this.to - this.from >= this.gpb) break
+            let tt = this.layer.chunkPos[this.chunkIndex],
+              jt = this.layer.chunk[this.chunkIndex],
+              bt = tt + jt.from[this.rangeIndex];
+            if (this.from = bt, this.to = tt + jt.to[this.rangeIndex], this.value = jt.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.BKt < 0 || this.value.point && this.to - this.from >= this.BKt) break
           }
         }
       }
-      setRangeIndex(bb) {
-        if (bb == this.layer.chunk[this.chunkIndex].value.length) {
+      setRangeIndex(tt) {
+        if (tt == this.layer.chunk[this.chunkIndex].value.length) {
           if (this.chunkIndex++, this.skip)
             for (; this.chunkIndex < this.layer.chunk.length && this.skip.has(this.layer.chunk[this.chunkIndex]);) this.chunkIndex++;
           this.rangeIndex = 0
-        } else this.rangeIndex = bb
+        } else this.rangeIndex = tt
       }
       nextChunk() {
         this.chunkIndex++, this.rangeIndex = 0, this.next()
       }
-      compare(bb) {
-        return this.from - bb.from || this.startSide - bb.startSide || this.rank - bb.rank || this.to - bb.to || this.endSide - bb.endSide
+      compare(tt) {
+        return this.from - tt.from || this.startSide - tt.startSide || this.rank - tt.rank || this.to - tt.to || this.endSide - tt.endSide
       }
     }
-    class dw {
-      constructor(bb) {
-        this.heap = bb
+    class Fj {
+      constructor(tt) {
+        this.heap = tt
       }
-      static from(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          eb = [];
-        for (let Hb = 0; Hb < bb.length; Hb++)
-          for (let pb = bb[Hb]; !pb.IO; pb = pb.nextLayer) pb.Vpb >= Mb && eb.push(new uw(pb, wb, Mb, Hb));
-        return 1 == eb.length ? eb[0] : new dw(eb)
+      static from(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          dt = [];
+        for (let qt = 0; qt < tt.length; qt++)
+          for (let Kt = tt[qt]; !Kt.TJ; Kt = Kt.nextLayer) Kt.zKt >= bt && dt.push(new Ej(Kt, jt, bt, qt));
+        return 1 == dt.length ? dt[0] : new Fj(dt)
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
       }
-      goto(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        for (let Mb of this.heap) Mb.goto(bb, wb);
-        for (let Mb = this.heap.length >> 1; Mb >= 0; Mb--) Pw(this.heap, Mb);
+      goto(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        for (let bt of this.heap) bt.goto(tt, jt);
+        for (let bt = this.heap.length >> 1; bt >= 0; bt--) yj(this.heap, bt);
         return this.next(), this
       }
-      forward(bb, wb) {
-        for (let Mb of this.heap) Mb.forward(bb, wb);
-        for (let Mb = this.heap.length >> 1; Mb >= 0; Mb--) Pw(this.heap, Mb);
-        (this.to - bb || this.value.endSide - wb) < 0 && this.next()
+      forward(tt, jt) {
+        for (let bt of this.heap) bt.forward(tt, jt);
+        for (let bt = this.heap.length >> 1; bt >= 0; bt--) yj(this.heap, bt);
+        (this.to - tt || this.value.endSide - jt) < 0 && this.next()
       }
       next() {
         if (0 == this.heap.length) this.from = this.to = 1e9, this.value = null, this.rank = -1;
         else {
-          let bb = this.heap[0];
-          this.from = bb.from, this.to = bb.to, this.value = bb.value, this.rank = bb.rank, bb.value && bb.next(), Pw(this.heap, 0)
+          let tt = this.heap[0];
+          this.from = tt.from, this.to = tt.to, this.value = tt.value, this.rank = tt.rank, tt.value && tt.next(), yj(this.heap, 0)
         }
       }
     }
 
-    function Pw(bb, wb) {
-      for (let Mb = bb[wb];;) {
-        let eb = 1 + (wb << 1);
-        if (eb >= bb.length) break;
-        let Hb = bb[eb];
-        if (eb + 1 < bb.length && Hb.compare(bb[eb + 1]) >= 0 && (Hb = bb[eb + 1], eb++), Mb.compare(Hb) < 0) break;
-        bb[eb] = Mb, bb[wb] = Hb, wb = eb
+    function yj(tt, jt) {
+      for (let bt = tt[jt];;) {
+        let dt = 1 + (jt << 1);
+        if (dt >= tt.length) break;
+        let qt = tt[dt];
+        if (dt + 1 < tt.length && qt.compare(tt[dt + 1]) >= 0 && (qt = tt[dt + 1], dt++), bt.compare(qt) < 0) break;
+        tt[dt] = bt, tt[jt] = qt, jt = dt
       }
     }
-    class nw {
-      constructor(bb, wb, Mb) {
-        this.gpb = Mb, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = dw.from(bb, wb, Mb)
+    class Lj {
+      constructor(tt, jt, bt) {
+        this.BKt = bt, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = Fj.from(tt, jt, bt)
       }
-      goto(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.cursor.goto(bb, wb), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = bb, this.endSide = wb, this.openStart = -1, this.next(), this
+      goto(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.cursor.goto(tt, jt), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = tt, this.endSide = jt, this.openStart = -1, this.next(), this
       }
-      forward(bb, wb) {
-        for (; this.minActive > -1 && (this.activeTo[this.minActive] - bb || this.active[this.minActive].endSide - wb) < 0;) this.removeActive(this.minActive);
-        this.cursor.forward(bb, wb)
+      forward(tt, jt) {
+        for (; this.minActive > -1 && (this.activeTo[this.minActive] - tt || this.active[this.minActive].endSide - jt) < 0;) this.removeActive(this.minActive);
+        this.cursor.forward(tt, jt)
       }
-      removeActive(bb) {
-        Tw(this.active, bb), Tw(this.activeTo, bb), Tw(this.activeRank, bb), this.minActive = bM(this.active, this.activeTo)
+      removeActive(tt) {
+        wj(this.active, tt), wj(this.activeTo, tt), wj(this.activeRank, tt), this.minActive = tb(this.active, this.activeTo)
       }
-      addActive(bb) {
-        let wb = 0,
+      addActive(tt) {
+        let jt = 0,
           {
-            value: Mb,
-            to: eb,
-            rank: Hb
+            value: bt,
+            to: dt,
+            rank: qt
           } = this.cursor;
-        for (; wb < this.activeRank.length && (Hb - this.activeRank[wb] || eb - this.activeTo[wb]) > 0;) wb++;
-        kw(this.active, wb, Mb), kw(this.activeTo, wb, eb), kw(this.activeRank, wb, Hb), bb && kw(bb, wb, this.cursor.from), this.minActive = bM(this.active, this.activeTo)
+        for (; jt < this.activeRank.length && (qt - this.activeRank[jt] || dt - this.activeTo[jt]) > 0;) jt++;
+        Aj(this.active, jt, bt), Aj(this.activeTo, jt, dt), Aj(this.activeRank, jt, qt), tt && Aj(tt, jt, this.cursor.from), this.minActive = tb(this.active, this.activeTo)
       }
       next() {
-        let bb = this.to,
-          wb = this.point;
+        let tt = this.to,
+          jt = this.point;
         this.point = null;
-        let Mb = this.openStart < 0 ? [] : null;
+        let bt = this.openStart < 0 ? [] : null;
         for (;;) {
-          let eb = this.minActive;
-          if (eb > -1 && (this.activeTo[eb] - this.cursor.from || this.active[eb].endSide - this.cursor.startSide) < 0) {
-            if (this.activeTo[eb] > bb) {
-              this.to = this.activeTo[eb], this.endSide = this.active[eb].endSide;
+          let dt = this.minActive;
+          if (dt > -1 && (this.activeTo[dt] - this.cursor.from || this.active[dt].endSide - this.cursor.startSide) < 0) {
+            if (this.activeTo[dt] > tt) {
+              this.to = this.activeTo[dt], this.endSide = this.active[dt].endSide;
               break
             }
-            this.removeActive(eb), Mb && Tw(Mb, eb)
+            this.removeActive(dt), bt && wj(bt, dt)
           } else {
             if (!this.cursor.value) {
               this.to = this.endSide = 1e9;
               break
             }
-            if (this.cursor.from > bb) {
+            if (this.cursor.from > tt) {
               this.to = this.cursor.from, this.endSide = this.cursor.startSide;
               break
             } {
-              let bb = this.cursor.value;
-              if (bb.point) {
-                if (!(wb && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
-                  this.point = bb, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = bb.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
+              let tt = this.cursor.value;
+              if (tt.point) {
+                if (!(jt && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
+                  this.point = tt, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = tt.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
                   break
                 }
                 this.cursor.next()
-              } else this.addActive(Mb), this.cursor.next()
+              } else this.addActive(bt), this.cursor.next()
             }
           }
         }
-        if (Mb) {
+        if (bt) {
           this.openStart = 0;
-          for (let wb = Mb.length - 1; wb >= 0 && Mb[wb] < bb; wb--) this.openStart++
+          for (let jt = bt.length - 1; jt >= 0 && bt[jt] < tt; jt--) this.openStart++
         }
       }
-      activeForPoint(bb) {
+      activeForPoint(tt) {
         if (!this.active.length) return this.active;
-        let wb = [];
-        for (let Mb = this.active.length - 1; Mb >= 0 && !(this.activeRank[Mb] < this.pointRank); Mb--)(this.activeTo[Mb] > bb || this.activeTo[Mb] == bb && this.active[Mb].endSide >= this.point.endSide) && wb.push(this.active[Mb]);
-        return wb.reverse()
+        let jt = [];
+        for (let bt = this.active.length - 1; bt >= 0 && !(this.activeRank[bt] < this.pointRank); bt--)(this.activeTo[bt] > tt || this.activeTo[bt] == tt && this.active[bt].endSide >= this.point.endSide) && jt.push(this.active[bt]);
+        return jt.reverse()
       }
-      openEnd(bb) {
-        let wb = 0;
-        for (let Mb = this.activeTo.length - 1; Mb >= 0 && this.activeTo[Mb] > bb; Mb--) wb++;
-        return wb
-      }
-    }
-
-    function yw(bb, wb, Mb, eb, Hb, pb) {
-      bb.goto(wb), Mb.goto(eb);
-      let Vb = eb + Hb,
-        gb = eb,
-        lb = eb - wb,
-        Lb = !!pb.boundChange;
-      for (let Ib = !1;;) {
-        let wb = bb.to + lb - Mb.to,
-          eb = wb || bb.endSide - Mb.endSide,
-          Hb = eb < 0 ? bb.to + lb : Mb.to,
-          Ob = Math.min(Hb, Vb);
-        if (bb.point || Mb.point ? (bb.point && Mb.point && Nw(bb.point, Mb.point) && ow(bb.activeForPoint(bb.to), Mb.activeForPoint(Mb.to)) || pb.comparePoint(gb, Ob, bb.point, Mb.point), Ib = !1) : (Ib && pb.boundChange(gb), Ob > gb && !ow(bb.active, Mb.active) && pb.compareRange(gb, Ob, bb.active, Mb.active), Lb && Ob < Vb && (wb || bb.openEnd(Hb) != Mb.openEnd(Hb)) && (Ib = !0)), Hb > Vb) break;
-        gb = Hb, eb <= 0 && bb.next(), eb >= 0 && Mb.next()
+      openEnd(tt) {
+        let jt = 0;
+        for (let bt = this.activeTo.length - 1; bt >= 0 && this.activeTo[bt] > tt; bt--) jt++;
+        return jt
       }
     }
 
-    function ow(bb, wb) {
-      if (bb.length != wb.length) return !1;
-      for (let Mb = 0; Mb < bb.length; Mb++)
-        if (bb[Mb] != wb[Mb] && !Nw(bb[Mb], wb[Mb])) return !1;
+    function kj(tt, jt, bt, dt, qt, Kt) {
+      tt.goto(jt), bt.goto(dt);
+      let Wt = dt + qt,
+        Dt = dt,
+        Qt = dt - jt,
+        Ct = !!Kt.boundChange;
+      for (let Jt = !1;;) {
+        let jt = tt.to + Qt - bt.to,
+          dt = jt || tt.endSide - bt.endSide,
+          qt = dt < 0 ? tt.to + Qt : bt.to,
+          Vt = Math.min(qt, Wt);
+        if (tt.point || bt.point ? (tt.point && bt.point && xj(tt.point, bt.point) && fj(tt.activeForPoint(tt.to), bt.activeForPoint(bt.to)) || Kt.comparePoint(Dt, Vt, tt.point, bt.point), Jt = !1) : (Jt && Kt.boundChange(Dt), Vt > Dt && !fj(tt.active, bt.active) && Kt.compareRange(Dt, Vt, tt.active, bt.active), Ct && Vt < Wt && (jt || tt.openEnd(qt) != bt.openEnd(qt)) && (Jt = !0)), qt > Wt) break;
+        Dt = qt, dt <= 0 && tt.next(), dt >= 0 && bt.next()
+      }
+    }
+
+    function fj(tt, jt) {
+      if (tt.length != jt.length) return !1;
+      for (let bt = 0; bt < tt.length; bt++)
+        if (tt[bt] != jt[bt] && !xj(tt[bt], jt[bt])) return !1;
       return !0
     }
 
-    function Tw(bb, wb) {
-      for (let Mb = wb, eb = bb.length - 1; Mb < eb; Mb++) bb[Mb] = bb[Mb + 1];
-      bb.pop()
+    function wj(tt, jt) {
+      for (let bt = jt, dt = tt.length - 1; bt < dt; bt++) tt[bt] = tt[bt + 1];
+      tt.pop()
     }
 
-    function kw(bb, wb, Mb) {
-      for (let eb = bb.length - 1; eb >= wb; eb--) bb[eb + 1] = bb[eb];
-      bb[wb] = Mb
+    function Aj(tt, jt, bt) {
+      for (let dt = tt.length - 1; dt >= jt; dt--) tt[dt + 1] = tt[dt];
+      tt[jt] = bt
     }
 
-    function bM(bb, wb) {
-      let Mb = -1,
-        eb = 1e9;
-      for (let Hb = 0; Hb < wb.length; Hb++)(wb[Hb] - eb || bb[Hb].endSide - bb[Mb].endSide) < 0 && (Mb = Hb, eb = wb[Hb]);
-      return Mb
+    function tb(tt, jt) {
+      let bt = -1,
+        dt = 1e9;
+      for (let qt = 0; qt < jt.length; qt++)(jt[qt] - dt || tt[qt].endSide - tt[bt].endSide) < 0 && (bt = qt, dt = jt[qt]);
+      return bt
     }
 
-    function wM(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : bb.length,
-        eb = 0;
-      for (let Hb = 0; Hb < Mb && Hb < bb.length;) 9 == bb.charCodeAt(Hb) ? (eb += wb - eb % wb, Hb++) : (eb++, Hb = Kb(bb, Hb));
-      return eb
+    function jb(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tt.length,
+        dt = 0;
+      for (let qt = 0; qt < bt && qt < tt.length;) 9 == tt.charCodeAt(qt) ? (dt += jt - dt % jt, qt++) : (dt++, qt = vt(tt, qt));
+      return dt
     }
 
-    function MM(bb, wb, Mb, eb) {
-      for (let Hb = 0, pb = 0;;) {
-        if (pb >= wb) return Hb;
-        if (Hb == bb.length) break;
-        pb += 9 == bb.charCodeAt(Hb) ? Mb - pb % Mb : 1, Hb = Kb(bb, Hb)
+    function bb(tt, jt, bt, dt) {
+      for (let qt = 0, Kt = 0;;) {
+        if (Kt >= jt) return qt;
+        if (qt == tt.length) break;
+        Kt += 9 == tt.charCodeAt(qt) ? bt - Kt % bt : 1, qt = vt(tt, qt)
       }
-      return !0 === eb ? -1 : bb.length
+      return !0 === dt ? -1 : tt.length
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

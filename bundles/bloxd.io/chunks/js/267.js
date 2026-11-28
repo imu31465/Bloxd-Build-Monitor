@@ -1,394 +1,394 @@
 export const id = 267;
 export const ids = [267];
 export const modules = {
-  38362: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => gb,
-      f: () => Vb,
-      j: () => Hb
+  38621: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Dt,
+      g: () => Wt,
+      k: () => qt
     });
-    const eb = 1024,
-      Hb = 16,
-      pb = 36e4;
-    class Vb {
-      constructor(bb) {
-        this.boneCount = bb, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * bb), this.position = new Float64Array(3 * bb), this.scale = new Float64Array(3 * bb).fill(1), this.touched = new Uint8Array(bb)
+    const dt = 1024,
+      qt = 16,
+      Kt = 36e4;
+    class Wt {
+      constructor(tt) {
+        this.boneCount = tt, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * tt), this.position = new Float64Array(3 * tt), this.scale = new Float64Array(3 * tt).fill(1), this.touched = new Uint8Array(tt)
       }
       clampToLimits() {
-        for (let bb = 0; bb < this.boneCount; bb++)
-          if (0 !== this.touched[bb])
-            for (let wb = 3 * bb; wb < 3 * bb + 3; wb++) {
-              const bb = this.rotation[wb],
-                Mb = this.position[wb],
-                Vb = this.scale[wb];
-              bb >= -36e4 && bb <= pb || (this.rotation[wb] = lb(bb, pb)), Mb >= -1024 && Mb <= eb || (this.position[wb] = lb(Mb, eb)), Vb >= -Hb && Vb <= Hb || (this.scale[wb] = lb(Vb, Hb, 1))
+        for (let tt = 0; tt < this.boneCount; tt++)
+          if (0 !== this.touched[tt])
+            for (let jt = 3 * tt; jt < 3 * tt + 3; jt++) {
+              const tt = this.rotation[jt],
+                bt = this.position[jt],
+                Wt = this.scale[jt];
+              tt >= -36e4 && tt <= Kt || (this.rotation[jt] = Qt(tt, Kt)), bt >= -1024 && bt <= dt || (this.position[jt] = Qt(bt, dt)), Wt >= -qt && Wt <= qt || (this.scale[jt] = Qt(Wt, qt, 1))
             }
       }
       reset() {
-        for (let bb = 0; bb < this.boneCount; bb++)
-          if (0 !== this.touched[bb]) {
-            this.touched[bb] = 0;
-            for (let wb = 3 * bb; wb < 3 * bb + 3; wb++) this.rotation[wb] = 0, this.position[wb] = 0, this.scale[wb] = 1
+        for (let tt = 0; tt < this.boneCount; tt++)
+          if (0 !== this.touched[tt]) {
+            this.touched[tt] = 0;
+            for (let jt = 3 * tt; jt < 3 * tt + 3; jt++) this.rotation[jt] = 0, this.position[jt] = 0, this.scale[jt] = 1
           }
       }
     }
-    class gb {
-      constructor(bb) {
-        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * bb), this.position = new Float64Array(3 * bb), this.scaleDelta = new Float64Array(3 * bb), this.boneWeight = new Float64Array(bb), this.touched = new Uint8Array(bb), this.overrides = new Uint8Array(bb), this.touchedBones = new Int32Array(bb)
+    class Dt {
+      constructor(tt) {
+        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * tt), this.position = new Float64Array(3 * tt), this.scaleDelta = new Float64Array(3 * tt), this.boneWeight = new Float64Array(tt), this.touched = new Uint8Array(tt), this.overrides = new Uint8Array(tt), this.touchedBones = new Int32Array(tt)
       }
-      touch(bb, wb, Mb) {
-        0 === this.touched[bb] && (this.touched[bb] = 1, this.touchedBones[this.touchedCount++] = bb), this.boneWeight[bb] += wb, Mb && (this.overrides[bb] = 1)
+      touch(tt, jt, bt) {
+        0 === this.touched[tt] && (this.touched[tt] = 1, this.touchedBones[this.touchedCount++] = tt), this.boneWeight[tt] += jt, bt && (this.overrides[tt] = 1)
       }
-      applyTo(bb, wb, Mb) {
-        let eb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        for (let Hb = 0; Hb < this.touchedCount; Hb++) {
-          const pb = this.touchedBones[Hb],
-            Vb = this.boneWeight[pb];
-          if (Mb || 1 === this.overrides[pb]) {
-            const Mb = wb * Math.min(1, Vb);
-            for (let wb = 3 * pb; wb < 3 * pb + 3; wb++) bb.rotation[wb] += (this.rotation[wb] / Vb - bb.rotation[wb]) * Mb, bb.position[wb] += (this.position[wb] / Vb - bb.position[wb]) * Mb, bb.scale[wb] += (1 + this.scaleDelta[wb] / Vb - bb.scale[wb]) * Mb
+      applyTo(tt, jt, bt) {
+        let dt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        for (let qt = 0; qt < this.touchedCount; qt++) {
+          const Kt = this.touchedBones[qt],
+            Wt = this.boneWeight[Kt];
+          if (bt || 1 === this.overrides[Kt]) {
+            const bt = jt * Math.min(1, Wt);
+            for (let jt = 3 * Kt; jt < 3 * Kt + 3; jt++) tt.rotation[jt] += (this.rotation[jt] / Wt - tt.rotation[jt]) * bt, tt.position[jt] += (this.position[jt] / Wt - tt.position[jt]) * bt, tt.scale[jt] += (1 + this.scaleDelta[jt] / Wt - tt.scale[jt]) * bt
           } else {
-            const Mb = eb && Vb > 1 ? wb / Vb : wb;
-            for (let wb = 3 * pb; wb < 3 * pb + 3; wb++) bb.rotation[wb] += this.rotation[wb] * Mb, bb.position[wb] += this.position[wb] * Mb, bb.scale[wb] *= 1 + this.scaleDelta[wb] * Mb
+            const bt = dt && Wt > 1 ? jt / Wt : jt;
+            for (let jt = 3 * Kt; jt < 3 * Kt + 3; jt++) tt.rotation[jt] += this.rotation[jt] * bt, tt.position[jt] += this.position[jt] * bt, tt.scale[jt] *= 1 + this.scaleDelta[jt] * bt
           }
-          bb.touched[pb] = 1
+          tt.touched[Kt] = 1
         }
       }
       clear() {
-        for (let bb = 0; bb < this.touchedCount; bb++) {
-          const wb = this.touchedBones[bb];
-          this.touched[wb] = 0, this.overrides[wb] = 0, this.boneWeight[wb] = 0;
-          for (let bb = 3 * wb; bb < 3 * wb + 3; bb++) this.rotation[bb] = 0, this.position[bb] = 0, this.scaleDelta[bb] = 0
+        for (let tt = 0; tt < this.touchedCount; tt++) {
+          const jt = this.touchedBones[tt];
+          this.touched[jt] = 0, this.overrides[jt] = 0, this.boneWeight[jt] = 0;
+          for (let tt = 3 * jt; tt < 3 * jt + 3; tt++) this.rotation[tt] = 0, this.position[tt] = 0, this.scaleDelta[tt] = 0
         }
         this.touchedCount = 0
       }
     }
 
-    function lb(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return Number.isNaN(bb) ? Mb : Math.min(wb, Math.max(-wb, bb))
+    function Qt(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return Number.isNaN(tt) ? bt : Math.min(jt, Math.max(-jt, tt))
     }
   },
-  38356: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => lb,
-      h: () => gb
+  38614: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Qt,
+      e: () => Dt
     });
-    var eb = Mb(38343),
-      Hb = Mb(382),
-      pb = Mb(2107),
-      Vb = Mb(38362);
+    var dt = bt(38603),
+      qt = bt(348),
+      Kt = bt(2031),
+      Wt = bt(38621);
 
-    function gb(bb) {
-      if ("BM" in bb) return Kb.createAnimationScript(bb);
-      return new Ib(bb).createAnimationScript()
+    function Dt(tt) {
+      if ("Rb" in tt) return vt.createAnimationScript(tt);
+      return new Jt(tt).createAnimationScript()
     }
 
-    function lb(bb, wb, Mb, Hb) {
-      const pb = bb.BM <= 0 ? 1 : wb + Mb * Math.max(0, Hb) / bb.BM;
-      return bb.sM === eb.j.LoopOnLastFrame ? pb % 1 : bb.sM === eb.j.NoLoop && pb >= 1 ? null : Math.min(1, pb)
+    function Qt(tt, jt, bt, qt) {
+      const Kt = tt.Rb <= 0 ? 1 : jt + bt * Math.max(0, qt) / tt.Rb;
+      return tt.zb === dt.h.LoopOnLastFrame ? Kt % 1 : tt.zb === dt.h.NoLoop && Kt >= 1 ? null : Math.min(1, Kt)
     }
-    class Lb {
-      createAnimationScript(bb) {
+    class Ct {
+      createAnimationScript(tt) {
         const {
-          BM: wb,
-          loop: Mb,
-          mM: eb
-        } = bb;
+          Rb: jt,
+          loop: bt,
+          lb: dt
+        } = tt;
         return {
-          BM: Math.round(wb),
-          sM: this.createLoopMode(null !== Mb && void 0 !== Mb && Mb),
-          mM: this.createNodeSkeletonAnimationScript(null !== eb && void 0 !== eb ? eb : null)
+          Rb: Math.round(jt),
+          zb: this.createLoopMode(null !== bt && void 0 !== bt && bt),
+          lb: this.createNodeSkeletonAnimationScript(null !== dt && void 0 !== dt ? dt : null)
         }
       }
-      createLoopMode(bb) {
-        switch (bb) {
+      createLoopMode(tt) {
+        switch (tt) {
           case !1:
-            return eb.j.NoLoop;
+            return dt.h.NoLoop;
           case !0:
-            return eb.j.LoopOnLastFrame;
+            return dt.h.LoopOnLastFrame;
           case "hold-on-last-frame":
-            return eb.j.HoldOnLastFrame
+            return dt.h.HoldOnLastFrame
         }
-        throw new Error(`Invalid loop mode schema: ${bb}`)
+        throw new Error(`Invalid loop mode schema: ${tt}`)
       }
-      createNodeSkeletonAnimationScript(bb) {
-        if (null === bb) return null;
-        const wb = {};
-        for (const Mb in bb) {
-          const eb = bb[Mb];
-          wb[Mb] = this.createNodeAnimationScript(eb)
+      createNodeSkeletonAnimationScript(tt) {
+        if (null === tt) return null;
+        const jt = {};
+        for (const bt in tt) {
+          const dt = tt[bt];
+          jt[bt] = this.createNodeAnimationScript(dt)
         }
-        return wb
+        return jt
       }
-      createNodeAnimationScript(bb) {
+      createNodeAnimationScript(tt) {
         const {
-          timeline: wb
-        } = bb, Mb = wb.filter((bb => Number.isFinite(bb.timeFraction)));
-        return Mb.sort(((bb, wb) => bb.timeFraction - wb.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(Mb, "rotation", tb),
-          position: this.createTimelineFromKeyframes(Mb, "position", Eb),
-          scale: this.createTimelineFromKeyframes(Mb, "scale", Eb, Bb)
+          timeline: jt
+        } = tt, bt = jt.filter((tt => Number.isFinite(tt.timeFraction)));
+        return bt.sort(((tt, jt) => tt.timeFraction - jt.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(bt, "rotation", It),
+          position: this.createTimelineFromKeyframes(bt, "position", nt),
+          scale: this.createTimelineFromKeyframes(bt, "scale", nt, rt)
         }
       }
-      createTimelineFromKeyframes(bb, wb, Mb) {
-        let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : bb => bb;
-        const Hb = [];
-        for (const Lb of bb) {
-          const bb = Lb[wb];
-          if (bb) {
-            const wb = this.createAnimationFrameWithoutPrecomputes(Lb.timeFraction, bb, eb);
-            Ob(wb) && Hb.push(wb)
+      createTimelineFromKeyframes(tt, jt, bt) {
+        let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : tt => tt;
+        const qt = [];
+        for (const Ct of tt) {
+          const tt = Ct[jt];
+          if (tt) {
+            const jt = this.createAnimationFrameWithoutPrecomputes(Ct.timeFraction, tt, dt);
+            Vt(jt) && qt.push(jt)
           }
         }
-        const pb = [];
-        for (let Lb = 0; Lb < Hb.length; Lb++) {
-          var Vb, gb, lb;
-          const bb = Hb[Lb],
-            wb = null !== (Vb = Hb[Lb - 1]) && void 0 !== Vb ? Vb : bb,
-            eb = null !== (gb = Hb[Lb + 1]) && void 0 !== gb ? gb : bb,
-            Ib = null !== (lb = Hb[Lb + 2]) && void 0 !== lb ? lb : eb;
-          pb.push({
-            ...bb,
-            ...Mb(wb.post, wb.timeFraction, bb.post, bb.timeFraction, eb.pre, eb.timeFraction, Ib.pre, Ib.timeFraction)
+        const Kt = [];
+        for (let Ct = 0; Ct < qt.length; Ct++) {
+          var Wt, Dt, Qt;
+          const tt = qt[Ct],
+            jt = null !== (Wt = qt[Ct - 1]) && void 0 !== Wt ? Wt : tt,
+            dt = null !== (Dt = qt[Ct + 1]) && void 0 !== Dt ? Dt : tt,
+            Jt = null !== (Qt = qt[Ct + 2]) && void 0 !== Qt ? Qt : dt;
+          Kt.push({
+            ...tt,
+            ...bt(jt.post, jt.timeFraction, tt.post, tt.timeFraction, dt.pre, dt.timeFraction, Jt.pre, Jt.timeFraction)
           })
         }
-        return pb
+        return Kt
       }
-      createAnimationFrameWithoutPrecomputes(bb, wb, Mb) {
-        let eb, Hb, pb = null;
-        var Vb;
-        if ("object" === typeof wb && "point" in wb) pb = null !== (Vb = wb.XM) && void 0 !== Vb ? Vb : null, eb = wb.point, Hb = wb.point;
-        else if ("object" === typeof wb && "pre" in wb) {
-          var gb;
-          pb = null !== (gb = wb.XM) && void 0 !== gb ? gb : null, eb = wb.pre, Hb = wb.post
-        } else eb = wb, Hb = wb;
+      createAnimationFrameWithoutPrecomputes(tt, jt, bt) {
+        let dt, qt, Kt = null;
+        var Wt;
+        if ("object" === typeof jt && "point" in jt) Kt = null !== (Wt = jt.Nb) && void 0 !== Wt ? Wt : null, dt = jt.point, qt = jt.point;
+        else if ("object" === typeof jt && "pre" in jt) {
+          var Dt;
+          Kt = null !== (Dt = jt.Nb) && void 0 !== Dt ? Dt : null, dt = jt.pre, qt = jt.post
+        } else dt = jt, qt = jt;
         return {
-          timeFraction: bb,
-          XM: this.createLerpMode(pb),
-          pre: Mb(eb),
-          post: Mb(Hb)
+          timeFraction: tt,
+          Nb: this.createLerpMode(Kt),
+          pre: bt(dt),
+          post: bt(qt)
         }
       }
-      createLerpMode(bb) {
-        return null === bb ? eb.i.Linear : Lb.LERP_MODE_SCHEMA_MAPPING[bb]
+      createLerpMode(tt) {
+        return null === tt ? dt.f.Linear : Ct.LERP_MODE_SCHEMA_MAPPING[tt]
       }
     }
-    Lb.LERP_MODE_SCHEMA_MAPPING = {
-      linear: eb.i.Linear,
-      "catmull-rom-spline": eb.i.CatmullRomSpline
+    Ct.LERP_MODE_SCHEMA_MAPPING = {
+      linear: dt.f.Linear,
+      "catmull-rom-spline": dt.f.CatmullRomSpline
     };
-    class Ib {
-      constructor(bb) {
-        this.animationSchema = bb
+    class Jt {
+      constructor(tt) {
+        this.animationSchema = tt
       }
       createAnimationScript() {
         const {
-          animation_length: bb,
-          loop: wb,
-          bones: Mb
+          animation_length: tt,
+          loop: jt,
+          bones: bt
         } = this.animationSchema;
         return {
-          BM: Math.round(1e3 * bb),
-          sM: this.createLoopMode(null !== wb && void 0 !== wb && wb),
-          mM: this.createNodeSkeletonAnimationScript(null !== Mb && void 0 !== Mb ? Mb : null)
+          Rb: Math.round(1e3 * tt),
+          zb: this.createLoopMode(null !== jt && void 0 !== jt && jt),
+          lb: this.createNodeSkeletonAnimationScript(null !== bt && void 0 !== bt ? bt : null)
         }
       }
-      createLoopMode(bb) {
-        switch (bb) {
+      createLoopMode(tt) {
+        switch (tt) {
           case !1:
-            return eb.j.NoLoop;
+            return dt.h.NoLoop;
           case !0:
-            return eb.j.LoopOnLastFrame;
+            return dt.h.LoopOnLastFrame;
           case "hold_on_last_frame":
-            return eb.j.HoldOnLastFrame
+            return dt.h.HoldOnLastFrame
         }
-        throw new Error(`Invalid Blockbench loop mode schema: ${bb}`)
+        throw new Error(`Invalid Blockbench loop mode schema: ${tt}`)
       }
-      createNodeSkeletonAnimationScript(bb) {
-        if (null === bb) return null;
-        const wb = {};
-        for (const Mb in bb) {
-          const eb = bb[Mb];
-          wb[Mb] = this.createNodeAnimationScript(eb)
+      createNodeSkeletonAnimationScript(tt) {
+        if (null === tt) return null;
+        const jt = {};
+        for (const bt in tt) {
+          const dt = tt[bt];
+          jt[bt] = this.createNodeAnimationScript(dt)
         }
-        return wb
+        return jt
       }
-      createNodeAnimationScript(bb) {
+      createNodeAnimationScript(tt) {
         const {
-          rotation: wb,
-          position: Mb,
-          scale: eb
-        } = bb;
+          rotation: jt,
+          position: bt,
+          scale: dt
+        } = tt;
         return {
-          rotation: this.createAnimationTimeline(null !== wb && void 0 !== wb ? wb : null, mb, tb, !0),
-          position: this.createAnimationTimeline(null !== Mb && void 0 !== Mb ? Mb : null, zb, Eb, !1),
-          scale: this.createAnimationTimeline(null !== eb && void 0 !== eb ? eb : null, Fb, Eb, !1)
+          rotation: this.createAnimationTimeline(null !== jt && void 0 !== jt ? jt : null, Rt, It, !0),
+          position: this.createAnimationTimeline(null !== bt && void 0 !== bt ? bt : null, lt, nt, !1),
+          scale: this.createAnimationTimeline(null !== dt && void 0 !== dt ? dt : null, ot, nt, !1)
         }
       }
-      createAnimationTimeline(bb, wb, Mb, eb) {
-        if (null === bb) return [];
-        (Array.isArray(bb) || "number" === typeof bb) && (bb = {
-          "0.0": bb
+      createAnimationTimeline(tt, jt, bt, dt) {
+        if (null === tt) return [];
+        (Array.isArray(tt) || "number" === typeof tt) && (tt = {
+          "0.0": tt
         });
-        const Hb = Object.entries(bb).map((bb => {
-          let [Mb, eb] = bb;
-          const Hb = Number(Mb) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(Hb, eb, wb)
-        })).filter(Ob);
-        Hb.sort(((bb, wb) => bb.timeFraction - wb.timeFraction)), eb && function(bb) {
-          for (let wb = 1; wb < bb.length; wb++) {
-            const Mb = bb[wb - 1].post,
-              eb = bb[wb],
-              Hb = Xb(eb.pre),
-              pb = Xb(eb.post),
-              Vb = jb(Mb, eb.pre);
-            jb(Mb, Hb) < Vb && (bb[wb] = {
-              ...eb,
-              pre: Hb,
-              post: pb
+        const qt = Object.entries(tt).map((tt => {
+          let [bt, dt] = tt;
+          const qt = Number(bt) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(qt, dt, jt)
+        })).filter(Vt);
+        qt.sort(((tt, jt) => tt.timeFraction - jt.timeFraction)), dt && function(tt) {
+          for (let jt = 1; jt < tt.length; jt++) {
+            const bt = tt[jt - 1].post,
+              dt = tt[jt],
+              qt = Bt(dt.pre),
+              Kt = Bt(dt.post),
+              Wt = Nt(bt, dt.pre);
+            Nt(bt, qt) < Wt && (tt[jt] = {
+              ...dt,
+              pre: qt,
+              post: Kt
             })
           }
-        }(Hb);
-        const pb = [];
-        for (let Lb = 0; Lb < Hb.length; Lb++) {
-          var Vb, gb, lb;
-          const bb = Hb[Lb],
-            wb = null !== (Vb = Hb[Lb - 1]) && void 0 !== Vb ? Vb : bb,
-            eb = null !== (gb = Hb[Lb + 1]) && void 0 !== gb ? gb : bb,
-            Ib = null !== (lb = Hb[Lb + 2]) && void 0 !== lb ? lb : eb;
-          pb.push({
-            ...bb,
-            ...Mb(wb.post, wb.timeFraction, bb.post, bb.timeFraction, eb.pre, eb.timeFraction, Ib.pre, Ib.timeFraction)
+        }(qt);
+        const Kt = [];
+        for (let Ct = 0; Ct < qt.length; Ct++) {
+          var Wt, Dt, Qt;
+          const tt = qt[Ct],
+            jt = null !== (Wt = qt[Ct - 1]) && void 0 !== Wt ? Wt : tt,
+            dt = null !== (Dt = qt[Ct + 1]) && void 0 !== Dt ? Dt : tt,
+            Jt = null !== (Qt = qt[Ct + 2]) && void 0 !== Qt ? Qt : dt;
+          Kt.push({
+            ...tt,
+            ...bt(jt.post, jt.timeFraction, tt.post, tt.timeFraction, dt.pre, dt.timeFraction, Jt.pre, Jt.timeFraction)
           })
         }
-        return pb
+        return Kt
       }
-      createAnimationFrameWithoutPrecomputes(bb, wb, Mb) {
-        let eb, Hb, pb = null;
-        if ("object" === typeof wb && "post" in wb) {
-          var Vb;
-          pb = null !== (Vb = wb.lerp_mode) && void 0 !== Vb ? Vb : null, Hb = Mb(wb.post), eb = void 0 !== wb.pre ? Mb(wb.pre) : Hb
+      createAnimationFrameWithoutPrecomputes(tt, jt, bt) {
+        let dt, qt, Kt = null;
+        if ("object" === typeof jt && "post" in jt) {
+          var Wt;
+          Kt = null !== (Wt = jt.lerp_mode) && void 0 !== Wt ? Wt : null, qt = bt(jt.post), dt = void 0 !== jt.pre ? bt(jt.pre) : qt
         } else {
-          const bb = Mb(wb);
-          Hb = bb, eb = bb
+          const tt = bt(jt);
+          qt = tt, dt = tt
         }
         return {
-          timeFraction: bb,
-          XM: this.createLerpMode(pb),
-          pre: eb,
-          post: Hb
+          timeFraction: tt,
+          Nb: this.createLerpMode(Kt),
+          pre: dt,
+          post: qt
         }
       }
-      createLerpMode(bb) {
-        return null === bb ? eb.i.Linear : Ib.LERP_MODE_SCHEMA_MAPPING[bb]
+      createLerpMode(tt) {
+        return null === tt ? dt.f.Linear : Jt.LERP_MODE_SCHEMA_MAPPING[tt]
       }
     }
 
-    function Ob(bb) {
-      return Number.isFinite(bb.timeFraction) && Ub(bb.pre) && Ub(bb.post)
+    function Vt(tt) {
+      return Number.isFinite(tt.timeFraction) && pt(tt.pre) && pt(tt.post)
     }
 
-    function Ub(bb) {
-      return Number.isFinite(bb[0]) && Number.isFinite(bb[1]) && Number.isFinite(bb[2])
+    function pt(tt) {
+      return Number.isFinite(tt[0]) && Number.isFinite(tt[1]) && Number.isFinite(tt[2])
     }
 
-    function tb(bb, wb, Mb, eb, Hb, pb, Vb, gb) {
-      const lb = pb - wb,
-        Lb = pb - eb,
-        Ib = gb - eb,
-        Ob = [null, null, null];
-      for (let Ub = 0; Ub < Ob.length; Ub++) Ob[Ub] = Cb(bb[Ub], Mb[Ub], Hb[Ub], Vb[Ub], lb, Ib);
+    function It(tt, jt, bt, dt, qt, Kt, Wt, Dt) {
+      const Qt = Kt - jt,
+        Ct = Kt - dt,
+        Jt = Dt - dt,
+        Vt = [null, null, null];
+      for (let pt = 0; pt < Vt.length; pt++) Vt[pt] = Tt(tt[pt], bt[pt], qt[pt], Wt[pt], Qt, Jt);
       return {
-        xM: Lb,
-        jM: Ob
+        Ob: Ct,
+        Sb: Vt
       }
     }
 
-    function Cb(bb, wb, Mb, eb, pb, Vb) {
+    function Tt(tt, jt, bt, dt, Kt, Wt) {
       return {
-        rM: Hb.e.computeShortestRotation(bb, Mb) / pb,
-        RM: Hb.e.computeShortestRotation(wb, eb) / Vb,
-        delta: Hb.e.computeShortestRotation(wb, Mb)
+        Hb: qt.e.computeShortestRotation(tt, bt) / Kt,
+        cb: qt.e.computeShortestRotation(jt, dt) / Wt,
+        delta: qt.e.computeShortestRotation(jt, bt)
       }
     }
 
-    function Eb(bb, wb, Mb, eb, Hb, pb, Vb, gb) {
-      const lb = pb - wb,
-        Lb = pb - eb,
-        Ib = gb - eb,
-        Ob = [null, null, null];
-      for (let Ub = 0; Ub < Ob.length; Ub++) Ob[Ub] = {
-        rM: (Hb[Ub] - bb[Ub]) / lb,
-        RM: (Vb[Ub] - Mb[Ub]) / Ib,
-        delta: Hb[Ub] - Mb[Ub]
+    function nt(tt, jt, bt, dt, qt, Kt, Wt, Dt) {
+      const Qt = Kt - jt,
+        Ct = Kt - dt,
+        Jt = Dt - dt,
+        Vt = [null, null, null];
+      for (let pt = 0; pt < Vt.length; pt++) Vt[pt] = {
+        Hb: (qt[pt] - tt[pt]) / Qt,
+        cb: (Wt[pt] - bt[pt]) / Jt,
+        delta: qt[pt] - bt[pt]
       };
       return {
-        xM: Lb,
-        jM: Ob
+        Ob: Ct,
+        Sb: Vt
       }
     }
 
-    function Fb(bb) {
-      return Bb("number" === typeof bb ? [bb, bb, bb] : bb)
+    function ot(tt) {
+      return rt("number" === typeof tt ? [tt, tt, tt] : tt)
     }
 
-    function Bb(bb) {
-      return [sb(bb[0]), sb(bb[1]), sb(bb[2])]
+    function rt(tt) {
+      return [it(tt[0]), it(tt[1]), it(tt[2])]
     }
 
-    function sb(bb) {
-      return Number.isFinite(bb) ? Math.min(Vb.j, Math.max(-Vb.j, bb)) : bb
+    function it(tt) {
+      return Number.isFinite(tt) ? Math.min(Wt.k, Math.max(-Wt.k, tt)) : tt
     }
 
-    function mb(bb) {
-      const [wb, Mb, eb] = bb, Vb = -(0, pb.o)(wb), gb = -(0, pb.o)(Mb), lb = (0, pb.o)(eb), Lb = Hb.e.quaternionFromEulerZYX(Vb, gb, lb);
-      return Hb.e.eulerYXZFromQuaternion(Lb)
+    function Rt(tt) {
+      const [jt, bt, dt] = tt, Wt = -(0, Kt.k)(jt), Dt = -(0, Kt.k)(bt), Qt = (0, Kt.k)(dt), Ct = qt.e.quaternionFromEulerZYX(Wt, Dt, Qt);
+      return qt.e.eulerYXZFromQuaternion(Ct)
     }
-    Ib.LERP_MODE_SCHEMA_MAPPING = {
-      linear: eb.i.Linear,
-      catmullrom: eb.i.CatmullRomSpline
+    Jt.LERP_MODE_SCHEMA_MAPPING = {
+      linear: dt.f.Linear,
+      catmullrom: dt.f.CatmullRomSpline
     };
-    const hb = 1 / 16;
+    const zt = 1 / 16;
 
-    function zb(bb) {
-      return [-bb[0] * hb, bb[1] * hb, bb[2] * hb]
+    function lt(tt) {
+      return [-tt[0] * zt, tt[1] * zt, tt[2] * zt]
     }
 
-    function Xb(bb) {
-      const [wb, Mb, eb] = bb;
-      return [wb >= 0 ? Math.PI - wb : -Math.PI - wb, xb(Mb + Math.PI), xb(eb + Math.PI)]
+    function Bt(tt) {
+      const [jt, bt, dt] = tt;
+      return [jt >= 0 ? Math.PI - jt : -Math.PI - jt, Yt(bt + Math.PI), Yt(dt + Math.PI)]
     }
 
-    function xb(bb) {
-      return Hb.e.mod(bb + Math.PI, 2 * Math.PI) - Math.PI
+    function Yt(tt) {
+      return qt.e.mod(tt + Math.PI, 2 * Math.PI) - Math.PI
     }
 
-    function jb(bb, wb) {
-      return Math.abs(Hb.e.computeShortestRotation(bb[0], wb[0])) + Math.abs(Hb.e.computeShortestRotation(bb[1], wb[1])) + Math.abs(Hb.e.computeShortestRotation(bb[2], wb[2]))
+    function Nt(tt, jt) {
+      return Math.abs(qt.e.computeShortestRotation(tt[0], jt[0])) + Math.abs(qt.e.computeShortestRotation(tt[1], jt[1])) + Math.abs(qt.e.computeShortestRotation(tt[2], jt[2]))
     }
-    const Kb = new Lb
+    const vt = new Ct
   },
-  38343: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Vb,
-      e: () => pb,
-      i: () => eb,
-      j: () => Hb
+  38603: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Wt,
+      e: () => Kt,
+      f: () => dt,
+      h: () => qt
     });
-    let eb = function(bb) {
-        return bb[bb.Linear = 0] = "Linear", bb[bb.CatmullRomSpline = 1] = "CatmullRomSpline", bb
+    let dt = function(tt) {
+        return tt[tt.Linear = 0] = "Linear", tt[tt.CatmullRomSpline = 1] = "CatmullRomSpline", tt
       }({}),
-      Hb = function(bb) {
-        return bb[bb.NoLoop = 0] = "NoLoop", bb[bb.LoopOnLastFrame = 1] = "LoopOnLastFrame", bb[bb.HoldOnLastFrame = 2] = "HoldOnLastFrame", bb
+      qt = function(tt) {
+        return tt[tt.NoLoop = 0] = "NoLoop", tt[tt.LoopOnLastFrame = 1] = "LoopOnLastFrame", tt[tt.HoldOnLastFrame = 2] = "HoldOnLastFrame", tt
       }({}),
-      pb = function(bb) {
-        return bb[bb.Movement = 0] = "Movement", bb[bb.Action = 1] = "Action", bb[bb.Emote = 2] = "Emote", bb[bb.Custom = 3] = "Custom", bb
+      Kt = function(tt) {
+        return tt[tt.Movement = 0] = "Movement", tt[tt.Action = 1] = "Action", tt[tt.Emote = 2] = "Emote", tt[tt.Custom = 3] = "Custom", tt
       }({}),
-      Vb = function(bb) {
-        return bb[bb.Start = 0] = "Start", bb[bb.Stop = 1] = "Stop", bb
+      Wt = function(tt) {
+        return tt[tt.Start = 0] = "Start", tt[tt.Stop = 1] = "Stop", tt
       }({})
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

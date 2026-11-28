@@ -1,63 +1,63 @@
 export const id = 252;
 export const ids = [252, 611];
 export const modules = {
-  45145: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      CharacterCustomisationUI: () => Ew
+  45264: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      CharacterCustomisationUI: () => nj
     });
-    var eb = Mb(64),
-      Hb = Mb(3082),
-      pb = Mb(4873),
-      Vb = Mb(4850),
-      gb = Mb(1179),
-      lb = Mb(1186),
-      Lb = Mb(1159),
-      Ib = Mb.n(Lb),
-      Ob = Mb(1313),
-      Ub = Mb(644),
-      tb = Mb(639),
-      Cb = Mb(1259),
-      Eb = Mb(3217),
-      Fb = Mb(1735),
-      Bb = Mb(3724),
-      sb = Mb(37914),
-      mb = Mb(3222),
-      hb = Mb(4446),
-      zb = Mb(2183),
-      Xb = Mb(1616),
-      xb = Mb(3257),
-      jb = Mb(3357),
-      Kb = Mb(26),
-      rb = Mb(3898),
-      Rb = Mb(1677),
-      Db = Mb(2062);
-    class cb {
+    var dt = bt(44),
+      qt = bt(2968),
+      Kt = bt(4736),
+      Wt = bt(4722),
+      Dt = bt(1136),
+      Qt = bt(1145),
+      Ct = bt(1116),
+      Jt = bt.n(Ct),
+      Vt = bt(1261),
+      pt = bt(628),
+      It = bt(616),
+      Tt = bt(1204),
+      nt = bt(3099),
+      ot = bt(1653),
+      rt = bt(3611),
+      it = bt(38138),
+      Rt = bt(3108),
+      zt = bt(4303),
+      lt = bt(2098),
+      Bt = bt(1545),
+      Yt = bt(3144),
+      Nt = bt(3223),
+      vt = bt(16),
+      Ot = bt(3775),
+      St = bt(1590),
+      Mt = bt(2001);
+    class Ht {
       constructor() {
         this.slots = new Map, this.before = new Map, this.accountId = null
       }
-      moveTo(bb) {
-        null !== bb && bb !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = bb)
+      moveTo(tt) {
+        null !== tt && tt !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = tt)
       }
-      isFor(bb) {
-        return null === this.accountId || this.accountId === bb
+      isFor(tt) {
+        return null === this.accountId || this.accountId === tt
       }
-      overlay(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
-        return bb.map(((bb, Mb) => {
-          var eb, Hb;
-          return null !== (eb = null !== (Hb = this.slots.get(Mb)) && void 0 !== Hb ? Hb : wb.get(Mb)) && void 0 !== eb ? eb : bb
+      overlay(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
+        return tt.map(((tt, bt) => {
+          var dt, qt;
+          return null !== (dt = null !== (qt = this.slots.get(bt)) && void 0 !== qt ? qt : jt.get(bt)) && void 0 !== dt ? dt : tt
         }))
       }
     }
-    class Yb extends rb.e {
+    class ct extends Ot.d {
       constructor() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new cb;
-        super("saved outfits", (async wb => {
-          const Mb = bb.isFor(wb.whamm),
-            eb = new Map(bb.slots),
-            Hb = await Rb.e.getSavedOutfits(wb);
-          return Mb ? bb.overlay(Hb, eb) : Hb
-        })), this.unsaved = bb, this.started = !1, this.sending = !1
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new Ht;
+        super("saved outfits", (async jt => {
+          const bt = tt.isFor(jt.whamm),
+            dt = new Map(tt.slots),
+            qt = await St.c.getSavedOutfits(jt);
+          return bt ? tt.overlay(qt, dt) : qt
+        })), this.unsaved = tt, this.started = !1, this.sending = !1
       }
       ensureLoaded() {
         if (this.started) {
@@ -65,311 +65,311 @@ export const modules = {
         } else this.started = !0, this.watchAccount();
         this.refresh()
       }
-      save(bb, wb) {
-        var Mb, eb;
-        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(bb)) || this.unsaved.before.set(bb, null !== (Mb = null === (eb = this.getState().data) || void 0 === eb ? void 0 : eb[bb]) && void 0 !== Mb ? Mb : {});
-        this.unsaved.slots.set(bb, wb), this.update((Mb => Mb.map(((Mb, eb) => eb === bb ? wb : Mb)))), this.sending || this.sendUnsaved()
+      save(tt, jt) {
+        var bt, dt;
+        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(tt)) || this.unsaved.before.set(tt, null !== (bt = null === (dt = this.getState().data) || void 0 === dt ? void 0 : dt[tt]) && void 0 !== bt ? bt : {});
+        this.unsaved.slots.set(tt, jt), this.update((bt => bt.map(((bt, dt) => dt === tt ? jt : bt)))), this.sending || this.sendUnsaved()
       }
-      clear(bb) {
-        this.save(bb, {})
+      clear(tt) {
+        this.save(tt, {})
       }
       async sendUnsaved() {
         this.sending = !0;
-        let bb = !1;
+        let tt = !1;
         for (; this.unsaved.slots.size > 0;) {
-          const Mb = new Map(this.unsaved.slots);
-          let eb = this.getState().accountId;
+          const bt = new Map(this.unsaved.slots);
+          let dt = this.getState().accountId;
           try {
-            const bb = await lb.userContextManager.getCurrentUserContext();
-            if (eb = bb.whamm, this.unsaved.moveTo(bb.whamm), 0 === this.unsaved.slots.size) {
+            const tt = await Qt.userContextManager.getCurrentUserContext();
+            if (dt = tt.whamm, this.unsaved.moveTo(tt.whamm), 0 === this.unsaved.slots.size) {
               this.refresh();
               break
             }
             const {
-              accountId: wb,
-              data: Hb
+              accountId: jt,
+              data: qt
             } = this.getState();
-            let pb = Hb;
-            wb === bb.whamm && null !== pb || (pb = this.unsaved.overlay(await Rb.e.getSavedOutfits(bb)), this.refresh()), await Rb.e.setSavedOutfits(bb, pb), this.unsaved.isFor(bb.whamm) && pb.forEach(((bb, wb) => {
-              const eb = this.unsaved.slots.get(wb);
-              void 0 === eb || eb === Mb.get(wb) ? this.unsaved.before.delete(wb) : this.unsaved.before.set(wb, bb)
+            let Kt = qt;
+            jt === tt.whamm && null !== Kt || (Kt = this.unsaved.overlay(await St.c.getSavedOutfits(tt)), this.refresh()), await St.c.setSavedOutfits(tt, Kt), this.unsaved.isFor(tt.whamm) && Kt.forEach(((tt, jt) => {
+              const dt = this.unsaved.slots.get(jt);
+              void 0 === dt || dt === bt.get(jt) ? this.unsaved.before.delete(jt) : this.unsaved.before.set(jt, tt)
             }))
-          } catch (wb) {
-            if (console.error("Failed to save outfits", wb), this.getState().accountId === eb && [...this.unsaved.slots].every((bb => {
-                let [wb, eb] = bb;
-                return Mb.get(wb) === eb
+          } catch (jt) {
+            if (console.error("Failed to save outfits", jt), this.getState().accountId === dt && [...this.unsaved.slots].every((tt => {
+                let [jt, dt] = tt;
+                return bt.get(jt) === dt
               }))) {
-              const wb = [...Mb.values()].every(sb.d);
-              Db.j.showMessage({
-                translationKey: wb ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
+              const jt = [...bt.values()].every(it.f);
+              Mt.l.showMessage({
+                translationKey: jt ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
               });
-              const eb = new Map(this.unsaved.before);
-              this.unsaved.before.clear(), this.update((bb => bb.map(((bb, wb) => {
-                var Mb;
-                return null !== (Mb = eb.get(wb)) && void 0 !== Mb ? Mb : bb
-              })))), bb = !0
+              const dt = new Map(this.unsaved.before);
+              this.unsaved.before.clear(), this.update((tt => tt.map(((tt, jt) => {
+                var bt;
+                return null !== (bt = dt.get(jt)) && void 0 !== bt ? bt : tt
+              })))), tt = !0
             }
           }
-          for (const [bb, wb] of Mb) this.unsaved.slots.get(bb) === wb && this.unsaved.slots.delete(bb)
+          for (const [tt, jt] of bt) this.unsaved.slots.get(tt) === jt && this.unsaved.slots.delete(tt)
         }
-        this.sending = !1, bb && this.refresh()
+        this.sending = !1, tt && this.refresh()
       }
     }
-    const Zb = new Yb;
-    var fb = Mb(45153),
-      Ab = Mb(1726),
-      Wb = Mb(3329),
-      Jb = Mb(4270),
-      Sb = Mb(4443),
-      Nb = Mb(3285),
-      vb = Mb(1475);
-    Mb(35366), Mb(4448);
+    const st = new ct;
+    var mt = bt(45266),
+      et = bt(1649),
+      Ut = bt(3199),
+      Gt = bt(4115),
+      xt = bt(4295),
+      ht = bt(3163),
+      Zt = bt(1434);
+    bt(35503), bt(4312);
     Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI;
-    var Qb = Mb(3263),
-      Gb = Mb(4460),
-      qb = Mb(4466),
-      ab = Mb(1516),
-      ib = Mb(3402),
-      ub = Mb(1504),
-      db = Mb(1364);
+    var Pt = bt(3147),
+      ut = bt(4324),
+      gt = bt(4326),
+      Xt = bt(1473),
+      Et = bt(3256),
+      Ft = bt(1461),
+      yt = bt(1317);
 
-    function Pb(bb) {
+    function Lt(tt) {
       let {
-        wornOutfit: wb,
-        onApply: Mb,
-        onOverwrite: Hb,
-        onDelete: pb
-      } = bb;
+        wornOutfit: jt,
+        onApply: bt,
+        onOverwrite: qt,
+        onDelete: Kt
+      } = tt;
       const {
-        t: Vb
-      } = (0, Cb.C)(), {
-        accountId: lb,
-        data: Lb
-      } = (0, rb.j)(Zb, !1), {
-        userContext: Ob
-      } = (0, gb.e)();
-      async function Ub(bb, wb) {
-        const Mb = await ub.NotificationProvider.showPromptPopup({
+        t: Wt
+      } = (0, Tt.J)(), {
+        accountId: Qt,
+        data: Ct
+      } = (0, Ot.g)(st, !1), {
+        userContext: Vt
+      } = (0, Dt.d)();
+      async function pt(tt, jt) {
+        const bt = await Ft.NotificationProvider.showPromptPopup({
             title: "homePage:deleteOutfitConfirm",
             confirmText: "general:delete",
             cancelText: "general:cancel",
             destructive: !0
           }).getResult(),
           {
-            accountId: eb,
-            data: Hb
-          } = Zb.getState();
-        var Vb, gb;
-        !0 === Mb && eb === lb && null !== Hb && (Vb = Hb[bb], gb = wb, (0, sb.b)(Vb, gb) && (0, sb.b)(gb, Vb)) && (Zb.clear(bb), pb(bb))
+            accountId: dt,
+            data: qt
+          } = st.getState();
+        var Wt, Dt;
+        !0 === bt && dt === Qt && null !== qt && (Wt = qt[tt], Dt = jt, (0, it.c)(Wt, Dt) && (0, it.c)(Dt, Wt)) && (st.clear(tt), Kt(tt))
       }
-      return (0, eb.useEffect)((() => {
-        Zb.ensureLoaded()
-      }), []), null === Lb || lb !== Ob.whamm ? null : (0, db.jsxs)("div", {
+      return (0, dt.useEffect)((() => {
+        st.ensureLoaded()
+      }), []), null === Ct || Qt !== Vt.whamm ? null : (0, yt.jsxs)("div", {
         className: "CosmeticPackGroup SavedOutfits",
-        children: [(0, db.jsx)("div", {
+        children: [(0, yt.jsx)("div", {
           className: "CosmeticPackGroupLabel",
-          children: (0, db.jsx)("span", {
+          children: (0, yt.jsx)("span", {
             className: "CosmeticPackGroupLabelName",
-            children: Vb("homePage:myOutfits")
+            children: Wt("homePage:myOutfits")
           })
-        }), (0, db.jsx)("div", {
+        }), (0, yt.jsx)("div", {
           className: "CharacterPresetsGrid SavedOutfitsGrid",
-          children: Lb.map(((bb, eb) => {
-            const pb = (0, sb.d)(bb);
-            return (0, db.jsxs)("div", {
-              className: Ib()("SavedOutfitSlot", {
-                SavedOutfitSlotFilled: !pb
+          children: Ct.map(((tt, dt) => {
+            const Kt = (0, it.f)(tt);
+            return (0, yt.jsxs)("div", {
+              className: Jt()("SavedOutfitSlot", {
+                SavedOutfitSlotFilled: !Kt
               }),
-              children: [(0, db.jsxs)("div", {
-                ...(0, Xb.bb)(),
-                role: pb ? "button" : "link",
+              children: [(0, yt.jsxs)("div", {
+                ...(0, Bt.V)(),
+                role: Kt ? "button" : "link",
                 "data-pad-focusable": !0,
-                className: Ib()("CharacterPresetCard SavedOutfitCard", {
-                  SavedOutfitCardEmpty: pb,
-                  CharacterPresetCardActive: !pb && (0, sb.b)(bb, wb)
+                className: Jt()("CharacterPresetCard SavedOutfitCard", {
+                  SavedOutfitCardEmpty: Kt,
+                  CharacterPresetCardActive: !Kt && (0, it.c)(tt, jt)
                 }),
                 onClick: () => {
-                  pb ? Zb.save(eb, wb) : Mb(bb)
+                  Kt ? st.save(dt, jt) : bt(tt)
                 },
-                children: [pb && (0, db.jsxs)(db.Fragment, {
-                  children: [(0, db.jsx)(vb.b, {
+                children: [Kt && (0, yt.jsxs)(yt.Fragment, {
+                  children: [(0, yt.jsx)(Zt.d, {
                     name: "plus"
-                  }), Vb("homePage:saveOutfit")]
-                }), !pb && (0, db.jsxs)(db.Fragment, {
-                  children: [(0, db.jsx)("div", {
+                  }), Wt("homePage:saveOutfit")]
+                }), !Kt && (0, yt.jsxs)(yt.Fragment, {
+                  children: [(0, yt.jsx)("div", {
                     className: "SavedOutfitCardPicture",
-                    children: (0, db.jsx)(ib.e, {
-                      cosmetics: bb
+                    children: (0, yt.jsx)(Et.c, {
+                      cosmetics: tt
                     })
-                  }), (0, db.jsx)(Xb.Y, {
+                  }), (0, yt.jsx)(Bt.P, {
                     padSecondaryLabelKey: "homePage:saveOutfit",
                     stopPropagation: !0,
                     onClick: () => {
-                      (0, sb.b)(wb, bb) || (Zb.save(eb, wb), Hb(eb, bb))
+                      (0, it.c)(jt, tt) || (st.save(dt, jt), qt(dt, tt))
                     },
-                    children: Vb("general:save")
+                    children: Wt("general:save")
                   })]
                 })]
-              }), !pb && (0, db.jsx)("button", {
+              }), !Kt && (0, yt.jsx)("button", {
                 type: "button",
                 className: "SavedOutfitDeleteButton",
                 "data-pad-destructive": !0,
-                "aria-label": Vb("general:delete"),
-                title: Vb("general:delete"),
+                "aria-label": Wt("general:delete"),
+                title: Wt("general:delete"),
                 onClick: () => {
-                  Ub(eb, bb)
+                  pt(dt, tt)
                 },
-                children: (0, db.jsx)(vb.b, {
+                children: (0, yt.jsx)(Zt.d, {
                   name: "trash-can"
                 })
               })]
-            }, eb)
+            }, dt)
           }))
         })]
       })
     }
-    var nb = Mb(382),
-      yb = Mb(1507);
+    var kt = bt(348),
+      ft = bt(1466);
 
-    function ob() {
-      (0, xb.r)({
+    function wt() {
+      (0, Yt.k)({
         mode: "self",
         source: "characterCustomisation",
         openItem: "superRank"
       })
     }
 
-    function Tb(bb) {
+    function At(tt) {
       let {
-        gH: wb,
-        lH: Mb,
-        missingRanks: eb,
-        playerRanks: Hb,
-        canBuy: pb,
-        closePopup: Vb
-      } = bb;
+        aq: jt,
+        Qq: bt,
+        missingRanks: dt,
+        playerRanks: qt,
+        canBuy: Kt,
+        closePopup: Wt
+      } = tt;
       const {
-        t: gb
-      } = (0, Cb.C)(), lb = (0, jb.s)(Date.now()), Lb = tb.j.find((bb => Hb.includes(bb.rank))), Ib = gb((void 0 === Lb ? lb : (0, jb.q)(Lb.id)).nameKey), {
-        title: Ob,
-        subtitle: Eb,
-        textOpts: Fb,
-        soldRankUnlocks: Bb
-      } = function(bb, wb, Mb, eb) {
-        const Hb = bb.find((bb => !(0, tb.f)(tb.j, bb)));
-        if (void 0 === Hb) return {
-          title: Mb.unlockWithKey,
+        t: Dt
+      } = (0, Tt.J)(), Qt = (0, Nt.p)(Date.now()), Ct = It.p.find((tt => qt.includes(tt.rank))), Jt = Dt((void 0 === Ct ? Qt : (0, Nt.m)(Ct.id)).nameKey), {
+        title: Vt,
+        subtitle: nt,
+        textOpts: ot,
+        soldRankUnlocks: rt
+      } = function(tt, jt, bt, dt) {
+        const qt = tt.find((tt => !(0, It.f)(It.p, tt)));
+        if (void 0 === qt) return {
+          title: bt.unlockWithKey,
           soldRankUnlocks: !0
         };
-        if ("youtuber" === Hb) return {
+        if ("youtuber" === qt) return {
           title: "homePage:youtuberCape",
           subtitle: "homePage:youtuberCapeHow",
           textOpts: {
             subtitle: {
-              tierRank: eb
+              tierRank: dt
             }
           },
           soldRankUnlocks: !1
         };
-        const pb = {
-          rank: Ub.l[Hb].chatTag[0].str
+        const Kt = {
+          rank: pt.k[qt].chatTag[0].str
         };
         return {
           title: "homePage:creatorCape",
-          subtitle: wb.some(Ub.n) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
+          subtitle: jt.some(pt.q) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
           textOpts: {
-            title: pb,
+            title: Kt,
             subtitle: {
-              ...pb,
-              tierRank: eb
+              ...Kt,
+              tierRank: dt
             }
           },
           soldRankUnlocks: !1
         }
-      }(eb, Hb, lb, Ib), sb = pb && Bb;
-      return (0, db.jsx)(yb.g, {
+      }(dt, qt, Qt, Jt), it = Kt && rt;
+      return (0, yt.jsx)(ft.j, {
         className: "RankLockedCosmeticPopup",
-        title: Ob,
-        subtitle: Eb,
-        textOpts: Fb,
-        confirm: sb ? {
+        title: Vt,
+        subtitle: nt,
+        textOpts: ot,
+        confirm: it ? {
           text: "general:getItNow",
           onClick: () => {
-            Vb(), ob()
+            Wt(), wt()
           }
         } : {
           text: "general:ok",
-          onClick: Vb
+          onClick: Wt
         },
-        cancel: sb ? {
+        cancel: it ? {
           text: "general:cancel",
-          onClick: Vb
+          onClick: Wt
         } : void 0,
-        children: (0, db.jsx)("div", {
+        children: (0, yt.jsx)("div", {
           className: "RankLockedCosmeticPicture",
-          children: (0, db.jsx)(qb.c, {
-            gH: wb,
-            lH: Mb
+          children: (0, yt.jsx)(gt.c, {
+            aq: jt,
+            Qq: bt
           })
         })
       })
     }
-    var kb = Mb(37611);
+    var tj = bt(37795);
 
-    function bw(bb, wb, Mb) {
-      return !(0, Wb.v)(bb, wb) && !(0, Wb.J)(bb, wb, Mb)
+    function jj(tt, jt, bt) {
+      return !(0, Ut.y)(tt, jt) && !(0, Ut.K)(tt, jt, bt)
     }
 
-    function ww(bb, wb) {
-      return !(0, Wb.G)(bb, wb)
+    function bj(tt, jt) {
+      return !(0, Ut.G)(tt, jt)
     }
 
-    function Mw(bb) {
-      return Ab.n.find((wb => (0, Ab.e)(wb) === bb))
+    function dj(tt) {
+      return et.m.find((jt => (0, et.g)(jt) === tt))
     }
 
-    function ew(bb, wb, Mb) {
-      var eb;
-      if (!bw(bb, wb, Mb)) return null;
-      const Hb = (0, Eb.l)(bb, wb).cosmeticPack;
-      return Ab.v.includes(Hb) ? Hb : null !== (eb = (0, Wb.f)(bb, wb).find((bb => Ab.v.includes(bb)))) && void 0 !== eb ? eb : null
+    function qj(tt, jt, bt) {
+      var dt;
+      if (!jj(tt, jt, bt)) return null;
+      const qt = (0, nt.n)(tt, jt).cosmeticPack;
+      return et.t.includes(qt) ? qt : null !== (dt = (0, Ut.i)(tt, jt).find((tt => et.t.includes(tt)))) && void 0 !== dt ? dt : null
     }
 
-    function Hw(bb, wb, Mb) {
-      const eb = function(bb, wb) {
-          for (const [eb, Hb] of Object.entries(Fb.d)) {
-            var Mb;
-            if (!(0, sb.b)(Hb.cosmetics, bb) || !ww(Hb.cosmetics, wb)) continue;
-            const pb = null !== (Mb = Mw(eb)) && void 0 !== Mb ? Mb : Hb.cosmeticPack;
-            if (Object.entries(Hb.cosmetics).every((bb => {
-                let [Mb, eb] = bb;
-                return !bw(Mb, eb, wb) || (0, Wb.e)(pb, Mb, eb)
-              })) && Ab.v.includes(pb)) return pb
+    function Kj(tt, jt, bt) {
+      const dt = function(tt, jt) {
+          for (const [dt, qt] of Object.entries(ot.c)) {
+            var bt;
+            if (!(0, it.c)(qt.cosmetics, tt) || !bj(qt.cosmetics, jt)) continue;
+            const Kt = null !== (bt = dj(dt)) && void 0 !== bt ? bt : qt.cosmeticPack;
+            if (Object.entries(qt.cosmetics).every((tt => {
+                let [bt, dt] = tt;
+                return !jj(bt, dt, jt) || (0, Ut.e)(Kt, bt, dt)
+              })) && et.t.includes(Kt)) return Kt
           }
           return null
-        }(wb, Mb),
-        Hb = null === eb ? [] : [{
+        }(jt, bt),
+        qt = null === dt ? [] : [{
           kind: "characters",
-          pack: eb
+          pack: dt
         }],
-        pb = "characters" === bb ? Ob.u : [bb, ...Ob.u.filter((wb => wb !== bb))];
-      for (const Vb of pb) {
-        const bb = wb[Vb];
-        if (void 0 === bb || null !== eb && (0, Wb.e)(eb, Vb, bb)) continue;
-        const pb = ew(Vb, bb, Mb);
-        if (null === pb) continue;
-        const gb = void 0 === (0, Ab.e)(pb) ? -1 : Hb.findIndex((bb => bb.pack === pb)); - 1 === gb ? Hb.push({
-          kind: Vb,
-          pack: pb
-        }) : Hb[gb] = {
+        Kt = "characters" === tt ? Vt.t : [tt, ...Vt.t.filter((jt => jt !== tt))];
+      for (const Wt of Kt) {
+        const tt = jt[Wt];
+        if (void 0 === tt || null !== dt && (0, Ut.e)(dt, Wt, tt)) continue;
+        const Kt = qj(Wt, tt, bt);
+        if (null === Kt) continue;
+        const Dt = void 0 === (0, et.g)(Kt) ? -1 : qt.findIndex((tt => tt.pack === Kt)); - 1 === Dt ? qt.push({
+          kind: Wt,
+          pack: Kt
+        }) : qt[Dt] = {
           kind: "characters",
-          pack: pb
+          pack: Kt
         }
       }
-      return Hb
+      return qt
     }
-    var pw = Mb(3113);
-    const Vw = {
+    var Wj = bt(3001);
+    const Dj = {
       skin: "homePage:getTriedOnSkin",
       hat: "homePage:getTriedOnHat",
       head: "homePage:getTriedOnHead",
@@ -387,688 +387,688 @@ export const modules = {
       aura: "homePage:getTriedOnAura"
     };
 
-    function gw(bb) {
+    function aj(tt) {
       let {
-        gets: wb
-      } = bb;
+        gets: jt
+      } = tt;
       const {
-        t: Mb
-      } = (0, Cb.C)();
-      return (0, db.jsx)("div", {
+        t: bt
+      } = (0, Tt.J)();
+      return (0, yt.jsx)("div", {
         className: "CharCustomisationGetTriedOn",
-        children: wb.map((bb => {
+        children: jt.map((tt => {
           let {
-            kind: wb,
-            pack: eb
-          } = bb;
-          return (0, db.jsxs)(Xb.p, {
+            kind: jt,
+            pack: dt
+          } = tt;
+          return (0, yt.jsxs)(Bt.q, {
             className: "CharCustomisationGetPiece",
             onClick: () => {
-              (0, Jb.i)(eb, "triedOnGet")
+              (0, Gt.h)(dt, "triedOnGet")
             },
-            children: [(0, db.jsx)(vb.b, {
+            children: [(0, yt.jsx)(Zt.d, {
               name: "store"
-            }), "characters" === wb ? Mb("homePage:getPack", {
-              name: (0, pw.g)(eb)
-            }) : Mb(Vw[wb])]
-          }, wb + eb)
+            }), "characters" === jt ? bt("homePage:getPack", {
+              name: (0, Wj.k)(dt)
+            }) : bt(Dj[jt])]
+          }, jt + dt)
         }))
       })
     }
-    var lw = Mb(3715),
-      Lw = Mb(3721);
+    var Qj = bt(3594),
+      Cj = bt(3602);
 
-    function Iw(bb, wb, Mb) {
-      return null !== bb && !(0, lw.c)(Lw.b, wb, Mb, bb.collected, bb.ownedPacks)
+    function Jj(tt, jt, bt) {
+      return null !== tt && !(0, Qj.e)(Cj.c, jt, bt, tt.collected, tt.ownedPacks)
     }
 
-    function Ow(bb) {
+    function Vj(tt) {
       let {
-        locked: wb,
-        children: Mb
-      } = bb;
-      return wb ? (0, db.jsx)(Uw, {
-        children: Mb
-      }) : Mb
+        locked: jt,
+        children: bt
+      } = tt;
+      return jt ? (0, yt.jsx)(pj, {
+        children: bt
+      }) : bt
     }
 
-    function Uw(bb) {
-      var wb;
+    function pj(tt) {
+      var jt;
       let {
-        children: Mb
-      } = bb;
+        children: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Cb.C)(), {
-        userContext: Hb
-      } = (0, gb.e)(), pb = null !== (wb = Hb.dailyDrop) && void 0 !== wb && wb.hidden ? eb("dailyDrop:lockedFromHidden") : eb("dailyDrop:lockedFrom");
-      return (0, db.jsx)(ab.d, {
-        tooltipInner: (0, db.jsx)(db.Fragment, {
-          children: pb
+        t: dt
+      } = (0, Tt.J)(), {
+        userContext: qt
+      } = (0, Dt.d)(), Kt = null !== (jt = qt.dailyDrop) && void 0 !== jt && jt.hidden ? dt("dailyDrop:lockedFromHidden") : dt("dailyDrop:lockedFrom");
+      return (0, yt.jsx)(Xt.f, {
+        tooltipInner: (0, yt.jsx)(yt.Fragment, {
+          children: Kt
         }),
-        children: Mb
+        children: bt
       })
     }
 
-    function tw(bb) {
+    function Ij(tt) {
       let {
-        pack: wb,
-        ownedPacks: Mb,
-        showStoreLink: eb = !1,
-        children: Hb
-      } = bb;
+        pack: jt,
+        ownedPacks: bt,
+        showStoreLink: dt = !1,
+        children: qt
+      } = tt;
       const {
-        t: pb
-      } = (0, Cb.C)(), Vb = Ab.c[wb].purchasable && !Mb.includes(wb) && Ab.v.includes(wb), gb = Jb.m[wb];
-      return (0, db.jsxs)("div", {
-        className: Ib()("CosmeticPackGroup", {
-          CosmeticPackGroupLocked: Vb
+        t: Kt
+      } = (0, Tt.J)(), Wt = et.d[jt].purchasable && !bt.includes(jt) && et.t.includes(jt), Dt = Gt.i[jt];
+      return (0, yt.jsxs)("div", {
+        className: Jt()("CosmeticPackGroup", {
+          CosmeticPackGroupLocked: Wt
         }),
-        children: [gb && (0, db.jsx)(gb, {}), (0, db.jsxs)("div", {
+        children: [Dt && (0, yt.jsx)(Dt, {}), (0, yt.jsxs)("div", {
           className: "CosmeticPackGroupLabel",
-          children: [(0, db.jsx)("span", {
+          children: [(0, yt.jsx)("span", {
             className: "CosmeticPackGroupLabelName",
-            children: (0, pw.g)(wb)
-          }), (Vb || eb) && (0, db.jsxs)(Xb.I, {
+            children: (0, Wj.k)(jt)
+          }), (Wt || dt) && (0, yt.jsxs)(Bt.A, {
             onClick: () => {
-              Vb ? (0, Jb.i)(wb) : (0, xb.r)({
+              Wt ? (0, Gt.h)(jt) : (0, Yt.k)({
                 mode: "self",
                 source: "characterCustomisation"
               })
             },
-            children: [(0, db.jsx)(vb.b, {
+            children: [(0, yt.jsx)(Zt.d, {
               name: "store"
-            }), " ", pb("general:viewInShop")]
+            }), " ", Kt("general:viewInShop")]
           })]
-        }), Vb && "bee" === wb && (0, db.jsx)(Jb.b, {}), Hb]
+        }), Wt && "bee" === jt && (0, yt.jsx)(Gt.c, {}), qt]
       })
     }
 
-    function Cw(bb) {
+    function Tj(tt) {
       let {
-        equippedEmoteIds: wb,
-        ownedPacks: Mb,
-        canBuy: eb,
-        onUpdateLoadout: Hb,
-        onEmoteSelected: pb,
-        onEquipPreviewSkin: Vb
-      } = bb;
+        equippedEmoteIds: jt,
+        ownedPacks: bt,
+        canBuy: dt,
+        onUpdateLoadout: qt,
+        onEmoteSelected: Kt,
+        onEquipPreviewSkin: Wt
+      } = tt;
       const {
-        t: gb
-      } = (0, Cb.C)(), lb = new Set(wb), Lb = new Map, Ub = Object.keys(Eb.g.emote).sort(((bb, wb) => {
-        var Mb, eb, Hb, pb;
-        return (null !== (Mb = null === (eb = (0, Eb.l)("emote", bb)) || void 0 === eb ? void 0 : eb.clientIdx) && void 0 !== Mb ? Mb : 0) - (null !== (Hb = null === (pb = (0, Eb.l)("emote", wb)) || void 0 === pb ? void 0 : pb.clientIdx) && void 0 !== Hb ? Hb : 0)
-      })).filter((bb => {
-        const wb = (0, Eb.m)("emote", bb),
-          Hb = (0, Wb.J)("emote", bb, Mb);
-        return !(wb.purchasable && !Hb && !eb) && (wb.clientSelectable || Hb)
+        t: Dt
+      } = (0, Tt.J)(), Qt = new Set(jt), Ct = new Map, pt = Object.keys(nt.h.emote).sort(((tt, jt) => {
+        var bt, dt, qt, Kt;
+        return (null !== (bt = null === (dt = (0, nt.n)("emote", tt)) || void 0 === dt ? void 0 : dt.clientIdx) && void 0 !== bt ? bt : 0) - (null !== (qt = null === (Kt = (0, nt.n)("emote", jt)) || void 0 === Kt ? void 0 : Kt.clientIdx) && void 0 !== qt ? qt : 0)
+      })).filter((tt => {
+        const jt = (0, nt.o)("emote", tt),
+          qt = (0, Ut.K)("emote", tt, bt);
+        return !(jt.purchasable && !qt && !dt) && (jt.clientSelectable || qt)
       }));
-      for (const Ib of Ub) {
-        const bb = (0, Eb.l)("emote", Ib).cosmeticPack;
-        Lb.has(bb) || Lb.set(bb, []), Lb.get(bb).push(Ib)
+      for (const Jt of pt) {
+        const tt = (0, nt.n)("emote", Jt).cosmeticPack;
+        Ct.has(tt) || Ct.set(tt, []), Ct.get(tt).push(Jt)
       }
-      const tb = Array.from(Lb.keys());
-      return (0, db.jsxs)("div", {
+      const It = Array.from(Ct.keys());
+      return (0, yt.jsxs)("div", {
         className: "CharCustomisPartSelectorWrapper",
-        children: [!1, (0, db.jsxs)("div", {
+        children: [!1, (0, yt.jsxs)("div", {
           className: "EmoteLoadoutSummary",
-          children: [(0, db.jsx)("span", {
+          children: [(0, yt.jsx)("span", {
             className: "EmoteLoadoutSummaryText SmallTextBold",
-            children: gb("emotes:equippedCount", {
-              count: wb.length,
-              max: Ob.n
+            children: Dt("emotes:equippedCount", {
+              count: jt.length,
+              max: Vt.l
             })
-          }), (0, db.jsx)("span", {
+          }), (0, yt.jsx)("span", {
             className: "EmoteLoadoutSummaryHint SmallTextLight",
-            children: gb("emotes:loadoutHint")
+            children: Dt("emotes:loadoutHint")
           })]
-        }), tb.map((bb => {
-          const eb = Lb.get(bb);
-          return (0, db.jsx)(tw, {
-            pack: bb,
-            ownedPacks: Mb,
-            children: (0, db.jsx)("div", {
+        }), It.map((tt => {
+          const dt = Ct.get(tt);
+          return (0, yt.jsx)(Ij, {
+            pack: tt,
+            ownedPacks: bt,
+            children: (0, yt.jsx)("div", {
               className: "CosmeticPackGroupItems",
-              children: eb.map((bb => {
-                var eb;
-                const Vb = wb.indexOf(bb),
-                  Lb = -1 !== Vb,
-                  Ub = wb.length >= Ob.n,
-                  tb = bw("emote", bb, Mb),
-                  Cb = tb || !Lb && Ub,
-                  Eb = (0, mb.h)(bb);
-                return (0, db.jsxs)("div", {
-                  className: Ib()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
-                    SelectedCharCustomPartWrapper: Lb
+              children: dt.map((tt => {
+                var dt;
+                const Wt = jt.indexOf(tt),
+                  Ct = -1 !== Wt,
+                  pt = jt.length >= Vt.l,
+                  It = jj("emote", tt, bt),
+                  Tt = It || !Ct && pt,
+                  nt = (0, Rt.h)(tt);
+                return (0, yt.jsxs)("div", {
+                  className: Jt()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
+                    SelectedCharCustomPartWrapper: Ct
                   }),
                   onClick: () => {
-                    pb(bb)
+                    Kt(tt)
                   },
-                  children: [(0, db.jsxs)("div", {
+                  children: [(0, yt.jsxs)("div", {
                     className: "CharCustomPart EmoteCustomPart",
-                    children: [(0, db.jsx)("div", {
+                    children: [(0, yt.jsx)("div", {
                       className: "EmoteCustomPartIcon",
                       style: {
-                        backgroundImage: `url(${(0,Gb.d)("emote",bb)})`
+                        backgroundImage: `url(${(0,ut.c)("emote",tt)})`
                       },
                       "aria-hidden": !0
-                    }), (0, db.jsx)("span", {
+                    }), (0, yt.jsx)("span", {
                       className: "EmoteCustomPartLabel SmallTextBold",
-                      children: null !== (eb = null === Eb || void 0 === Eb ? void 0 : Eb.displayName) && void 0 !== eb ? eb : bb
+                      children: null !== (dt = null === nt || void 0 === nt ? void 0 : nt.displayName) && void 0 !== dt ? dt : tt
                     })]
-                  }), (0, db.jsxs)("div", {
+                  }), (0, yt.jsxs)("div", {
                     className: "EmoteCustomPartToggleContainer",
-                    children: [Lb && (0, db.jsx)("span", {
+                    children: [Ct && (0, yt.jsx)("span", {
                       className: "EmoteCustomPartSlotBadge",
-                      children: Vb + 1
-                    }), tb && (0, db.jsx)(vb.b, {
+                      children: Wt + 1
+                    }), It && (0, yt.jsx)(Zt.d, {
                       name: "lock",
                       className: "LockedCosmeticIcon"
-                    }), (0, db.jsx)(ab.d, {
-                      tooltipInner: (0, db.jsx)(db.Fragment, {
-                        children: gb(Lb ? "general:remove" : "general:add")
+                    }), (0, yt.jsx)(Xt.f, {
+                      tooltipInner: (0, yt.jsx)(yt.Fragment, {
+                        children: Dt(Ct ? "general:remove" : "general:add")
                       }),
                       delayShow: 0,
                       delayHide: 0,
-                      children: (0, db.jsx)("div", {
-                        className: Ib()("EmoteCustomPartToggle", {
-                          EmoteCustomPartToggleDisabled: Cb,
-                          EmoteCustomPartToggleEquipped: Lb
+                      children: (0, yt.jsx)("div", {
+                        className: Jt()("EmoteCustomPartToggle", {
+                          EmoteCustomPartToggleDisabled: Tt,
+                          EmoteCustomPartToggleEquipped: Ct
                         }),
-                        onClick: Mb => {
-                          Mb.stopPropagation(), Cb || function(bb) {
-                            lb.has(bb) ? Hb(wb.filter((wb => wb !== bb))) : wb.length >= Ob.n || Hb([...wb, bb])
-                          }(bb)
+                        onClick: bt => {
+                          bt.stopPropagation(), Tt || function(tt) {
+                            Qt.has(tt) ? qt(jt.filter((jt => jt !== tt))) : jt.length >= Vt.l || qt([...jt, tt])
+                          }(tt)
                         },
-                        children: (0, db.jsx)(vb.b, {
-                          name: Lb ? "minus" : "plus",
+                        children: (0, yt.jsx)(Zt.d, {
+                          name: Ct ? "minus" : "plus",
                           "aria-hidden": !0
                         })
                       })
                     })]
                   })]
-                }, bb)
+                }, tt)
               }))
             })
-          }, bb)
+          }, tt)
         }))]
       })
     }
-    const Ew = (0, eb.memo)((function(bb) {
-      var wb, Mb;
+    const nj = (0, dt.memo)((function(tt) {
+      var jt, bt;
       let {
-        selectedTab: Lb
-      } = bb;
-      const mb = "characters" === Lb ? "skin" : Lb,
+        selectedTab: Ct
+      } = tt;
+      const Rt = "characters" === Ct ? "skin" : Ct,
         {
-          t: xb
-        } = (0, Cb.C)(),
+          t: Yt
+        } = (0, Tt.J)(),
         {
-          userContext: rb,
-          isUserContextUpdating: Rb
-        } = (0, gb.e)(),
-        Db = (0, Hb.e)(),
+          userContext: Ot,
+          isUserContextUpdating: St
+        } = (0, Dt.d)(),
+        Mt = (0, qt.c)(),
         {
-          gameState: cb
-        } = (0, Kb.o)(["gameState"]),
-        [Yb, Jb] = (0, eb.useState)({}),
-        Gb = (0, eb.useRef)(Yb);
-      Gb.current = Yb;
-      const [ab, ib] = (0, eb.useState)({}), [yb, ew] = (0, eb.useState)(null), {
-        previewEmote: pw,
-        triggerEmote: Vw
-      } = (0, hb.e)(), lw = (0, eb.useRef)(Ob.u.reduce(((bb, wb) => (bb[wb] = (0, Bb.b)(wb), bb)), {})), Lw = (0, eb.useRef)(!1), Uw = (0, eb.useRef)(null), Ew = (0, eb.useRef)(pw);
-      Ew.current = pw;
-      const Fw = (0, eb.useRef)(null),
-        Bw = (0, eb.useRef)(null);
+          gameState: Ht
+        } = (0, vt.m)(["gameState"]),
+        [ct, Gt] = (0, dt.useState)({}),
+        ut = (0, dt.useRef)(ct);
+      ut.current = ct;
+      const [Xt, Et] = (0, dt.useState)({}), [ft, qj] = (0, dt.useState)(null), {
+        previewEmote: Wj,
+        triggerEmote: Dj
+      } = (0, zt.d)(), Qj = (0, dt.useRef)(Vt.t.reduce(((tt, jt) => (tt[jt] = (0, rt.e)(jt), tt)), {})), Cj = (0, dt.useRef)(!1), pj = (0, dt.useRef)(null), nj = (0, dt.useRef)(Wj);
+      nj.current = Wj;
+      const oj = (0, dt.useRef)(null),
+        rj = (0, dt.useRef)(null);
 
-      function sw() {
-        null !== Fw.current && (clearTimeout(Fw.current), Fw.current = null);
-        const bb = Bw.current;
-        null !== bb && (Bw.current = null, (0, kb.c)(rb, [
-          ["emote", bb]
+      function ij() {
+        null !== oj.current && (clearTimeout(oj.current), oj.current = null);
+        const tt = rj.current;
+        null !== tt && (rj.current = null, (0, tj.b)(Ot, [
+          ["emote", tt]
         ]))
       }
 
-      function mw(bb, wb, Mb) {
-        var eb, Hb, pb;
-        lw.current = {
-          ...lw.current,
-          [bb]: wb
-        }, Db(), Mb && ((0, kb.c)(rb, [
-          [bb, wb]
-        ]), ew(null));
-        const Vb = (0, Eb.l)(bb, wb);
-        if (null !== Vb && void 0 !== Vb && Vb.colourGroup && null !== (eb = Ab.c[Vb.cosmeticPack].colourGroups) && void 0 !== eb && null !== (Hb = eb[Vb.colourGroup]) && void 0 !== Hb && Hb.showSwatchSelector) {
-          const Mb = (0, Eb.i)(wb);
-          Mb && ib((wb => ({
-            ...wb,
-            [`${Vb.cosmeticPack}_${bb}_${Vb.colourGroup}`]: parseInt(Mb[1])
+      function Rj(tt, jt, bt) {
+        var dt, qt, Kt;
+        Qj.current = {
+          ...Qj.current,
+          [tt]: jt
+        }, Mt(), bt && ((0, tj.b)(Ot, [
+          [tt, jt]
+        ]), qj(null));
+        const Wt = (0, nt.n)(tt, jt);
+        if (null !== Wt && void 0 !== Wt && Wt.colourGroup && null !== (dt = et.d[Wt.cosmeticPack].colourGroups) && void 0 !== dt && null !== (qt = dt[Wt.colourGroup]) && void 0 !== qt && qt.showSwatchSelector) {
+          const bt = (0, nt.k)(jt);
+          bt && Et((jt => ({
+            ...jt,
+            [`${Wt.cosmeticPack}_${tt}_${Wt.colourGroup}`]: parseInt(bt[1])
           })))
         }
-        null !== (pb = Uw.current) && void 0 !== pb && pb.isReady() && Uw.current.updateCosmetic(bb, wb)
+        null !== (Kt = pj.current) && void 0 !== Kt && Kt.isReady() && pj.current.updateCosmetic(tt, jt)
       }
 
-      function hw(bb) {
-        Jb((wb => {
-          const Mb = {
-            ...wb
+      function zj(tt) {
+        Gt((jt => {
+          const bt = {
+            ...jt
           };
-          return delete Mb[bb], Mb
+          return delete bt[tt], bt
         }))
       }
 
-      function zw(bb, wb) {
+      function lj(tt, jt) {
         let {
-          undoable: Mb
-        } = wb;
-        Object.keys(Yb).length > 0 && Jb({});
-        const eb = function(bb, wb, Mb, eb) {
-          return Object.entries(bb).filter((bb => {
-            let [Hb, pb] = bb;
-            return wb[Hb] !== pb && !bw(Hb, pb, Mb) && !eb(Hb, pb)
+          undoable: bt
+        } = jt;
+        Object.keys(ct).length > 0 && Gt({});
+        const dt = function(tt, jt, bt, dt) {
+          return Object.entries(tt).filter((tt => {
+            let [qt, Kt] = tt;
+            return jt[qt] !== Kt && !jj(qt, Kt, bt) && !dt(qt, Kt)
           }))
-        }(bb, lw.current, Xw, ((bb, wb) => Iw(xw, bb, wb)));
-        Mb ? eb.length > 0 && ew({
+        }(tt, Qj.current, Bj, ((tt, jt) => Jj(Yj, tt, jt)));
+        bt ? dt.length > 0 && qj({
           kind: "worn",
-          outfit: (0, sb.g)(lw.current)
-        }) : ew(null);
-        for (const [Hb, pb] of eb) mw(Hb, pb, !1);
-        eb.length > 0 && (0, kb.c)(rb, eb)
-      }(0, zb.b)("cosmeticsUpdated", (bb => {
-        let wb = !1;
+          outfit: (0, it.h)(Qj.current)
+        }) : qj(null);
+        for (const [qt, Kt] of dt) Rj(qt, Kt, !1);
+        dt.length > 0 && (0, tj.b)(Ot, dt)
+      }(0, lt.d)("cosmeticsUpdated", (tt => {
+        let jt = !1;
         for (const {
-            local: Mb,
-            gH: eb,
-            lH: Hb
+            local: bt,
+            aq: dt,
+            Qq: qt
           }
-          of bb) {
-          if (!Mb) return;
-          wb = !0, Lw.current || mw(eb, Hb, !1), Db()
+          of tt) {
+          if (!bt) return;
+          jt = !0, Cj.current || Rj(dt, qt, !1), Mt()
         }
-        wb && (Lw.current = !0)
-      })), (0, eb.useEffect)((() => {
-        if (!Rb) {
-          for (const [bb, wb] of Object.entries(rb.getPlayerCosmetics())) mw(bb, wb, !1);
-          Db()
+        jt && (Cj.current = !0)
+      })), (0, dt.useEffect)((() => {
+        if (!St) {
+          for (const [tt, jt] of Object.entries(Ot.getPlayerCosmetics())) Rj(tt, jt, !1);
+          Mt()
         }
-      }), [Rb]), (0, eb.useEffect)((() => () => {
-        sw()
+      }), [St]), (0, dt.useEffect)((() => () => {
+        ij()
       }), []);
-      const Xw = rb.getOwnedCosmeticPacks(),
-        xw = function(bb, wb) {
-          return null === bb ? null : {
-            collected: new Set(bb.collected),
-            ownedPacks: wb
+      const Bj = Ot.getOwnedCosmeticPacks(),
+        Yj = function(tt, jt) {
+          return null === tt ? null : {
+            collected: new Set(tt.collected),
+            ownedPacks: jt
           }
-        }(rb.dailyDrop, Xw),
-        jw = (0, Qb.usePurchasesAllowed)(),
-        Kw = rb.getPlayerRanks(),
-        rw = rb === lb.NULL_USER_CONTEXT ? "" : rb.getPlayerName(),
-        Rw = null !== (wb = null !== (Mb = Yb.nameColour) && void 0 !== Mb ? Mb : rb.getPlayerCosmetics().nameColour) && void 0 !== wb ? wb : Ub.d,
-        Dw = (0, eb.useMemo)((() => ({
-          name: rw,
-          ranks: Kw,
-          nameColour: Rw
-        })), [rw, Kw, Rw]),
-        Yw = Object.keys(Eb.g[mb]).filter((bb => {
-          const wb = (0, Eb.m)(mb, bb),
-            Mb = (0, Wb.J)(mb, bb, Xw);
-          return !(wb.purchasable && !Mb && !jw) && (wb.clientSelectable || Mb)
-        })).sort(((bb, wb) => {
-          var Mb, eb, Hb, pb;
-          return (null !== (Mb = null === (eb = (0, Eb.l)(mb, bb)) || void 0 === eb ? void 0 : eb.clientIdx) && void 0 !== Mb ? Mb : 0) - (null !== (Hb = null === (pb = (0, Eb.l)(mb, wb)) || void 0 === pb ? void 0 : pb.clientIdx) && void 0 !== Hb ? Hb : 0)
+        }(Ot.dailyDrop, Bj),
+        Nj = (0, Pt.usePurchasesAllowed)(),
+        vj = Ot.getPlayerRanks(),
+        Oj = Ot === Qt.NULL_USER_CONTEXT ? "" : Ot.getPlayerName(),
+        Sj = null !== (jt = null !== (bt = ct.nameColour) && void 0 !== bt ? bt : Ot.getPlayerCosmetics().nameColour) && void 0 !== jt ? jt : pt.e,
+        Mj = (0, dt.useMemo)((() => ({
+          name: Oj,
+          ranks: vj,
+          nameColour: Sj
+        })), [Oj, vj, Sj]),
+        Hj = Object.keys(nt.h[Rt]).filter((tt => {
+          const jt = (0, nt.o)(Rt, tt),
+            bt = (0, Ut.K)(Rt, tt, Bj);
+          return !(jt.purchasable && !bt && !Nj) && (jt.clientSelectable || bt)
+        })).sort(((tt, jt) => {
+          var bt, dt, qt, Kt;
+          return (null !== (bt = null === (dt = (0, nt.n)(Rt, tt)) || void 0 === dt ? void 0 : dt.clientIdx) && void 0 !== bt ? bt : 0) - (null !== (qt = null === (Kt = (0, nt.n)(Rt, jt)) || void 0 === Kt ? void 0 : Kt.clientIdx) && void 0 !== qt ? qt : 0)
         })),
-        Zw = new Map;
-      for (const eb of Yw) {
-        var fw;
-        const bb = null === (fw = (0, Eb.l)(mb, eb)) || void 0 === fw ? void 0 : fw.cosmeticPack;
-        Zw.has(bb) || Zw.set(bb, []), Zw.get(bb).push(eb)
+        cj = new Map;
+      for (const dt of Hj) {
+        var sj;
+        const tt = null === (sj = (0, nt.n)(Rt, dt)) || void 0 === sj ? void 0 : sj.cosmeticPack;
+        cj.has(tt) || cj.set(tt, []), cj.get(tt).push(dt)
       }
-      const Aw = function(bb, wb) {
-          const Mb = new Set,
-            eb = new Set;
-          for (const [Hb, pb] of Object.entries(Eb.g[bb])) {
-            if (void 0 === pb.colourGroup) continue;
-            const Vb = `${pb.cosmeticPack}_${pb.colourGroup}`;
-            (bw(bb, Hb, wb) ? eb : Mb).add(Vb)
+      const mj = function(tt, jt) {
+          const bt = new Set,
+            dt = new Set;
+          for (const [qt, Kt] of Object.entries(nt.h[tt])) {
+            if (void 0 === Kt.colourGroup) continue;
+            const Wt = `${Kt.cosmeticPack}_${Kt.colourGroup}`;
+            (jj(tt, qt, jt) ? dt : bt).add(Wt)
           }
-          return new Set([...Mb].filter((bb => eb.has(bb))))
-        }(mb, Xw),
-        Ww = new Map;
-      for (const [eb, Hb] of Zw) {
-        const bb = [],
-          wb = new Map;
-        for (const eb of Hb) {
-          var Jw, Sw;
-          const Mb = null !== (Jw = null === (Sw = (0, Eb.l)(mb, eb)) || void 0 === Sw ? void 0 : Sw.colourGroup) && void 0 !== Jw ? Jw : null;
-          wb.has(Mb) || (wb.set(Mb, []), bb.push(Mb)), wb.get(Mb).push(eb)
+          return new Set([...bt].filter((tt => dt.has(tt))))
+        }(Rt, Bj),
+        ej = new Map;
+      for (const [dt, qt] of cj) {
+        const tt = [],
+          jt = new Map;
+        for (const dt of qt) {
+          var Uj, Gj;
+          const bt = null !== (Uj = null === (Gj = (0, nt.n)(Rt, dt)) || void 0 === Gj ? void 0 : Gj.colourGroup) && void 0 !== Uj ? Uj : null;
+          jt.has(bt) || (jt.set(bt, []), tt.push(bt)), jt.get(bt).push(dt)
         }
-        const Mb = bb.map((bb => {
-          var Mb;
-          const Hb = wb.get(bb),
-            pb = bb ? null === (Mb = Ab.c[eb].colourGroups) || void 0 === Mb ? void 0 : Mb[bb] : void 0,
-            Vb = !0 === (null === pb || void 0 === pb ? void 0 : pb.showSwatchSelector) && !Aw.has(`${eb}_${bb}`);
-          if (Vb && pb) {
-            var gb;
-            const wb = null !== (gb = ab[`${eb}_${mb}_${bb}`]) && void 0 !== gb ? gb : (0, Ab.f)(pb.colours);
+        const bt = tt.map((tt => {
+          var bt;
+          const qt = jt.get(tt),
+            Kt = tt ? null === (bt = et.d[dt].colourGroups) || void 0 === bt ? void 0 : bt[tt] : void 0,
+            Wt = !0 === (null === Kt || void 0 === Kt ? void 0 : Kt.showSwatchSelector) && !mj.has(`${dt}_${tt}`);
+          if (Wt && Kt) {
+            var Dt;
+            const jt = null !== (Dt = Xt[`${dt}_${Rt}_${tt}`]) && void 0 !== Dt ? Dt : (0, et.h)(Kt.colours);
             return {
-              groupName: bb,
-              showSwatch: Vb,
-              cosmetics: Hb.filter((bb => {
-                const Mb = (0, Eb.i)(bb);
-                return !Mb || wb.toString() === Mb[1].toString()
+              groupName: tt,
+              showSwatch: Wt,
+              cosmetics: qt.filter((tt => {
+                const bt = (0, nt.k)(tt);
+                return !bt || jt.toString() === bt[1].toString()
               }))
             }
           }
           return {
-            groupName: bb,
-            cosmetics: Hb,
-            showSwatch: Vb
+            groupName: tt,
+            cosmetics: qt,
+            showSwatch: Wt
           }
         }));
-        Ww.set(eb, Mb)
+        ej.set(dt, bt)
       }
-      const Nw = Array.from(Zw.keys()),
-        vw = new Map;
-      for (const [eb, Hb] of Object.entries(Fb.d)) {
-        const bb = Ab.c[Hb.cosmeticPack],
-          wb = (0, Wb.G)(Hb.cosmetics, Xw),
-          Mb = void 0 !== Mw(eb);
-        (bb.clientSelectable || Mb || wb) && ((!bb.purchasable || wb || jw) && (vw.has(Hb.cosmeticPack) || vw.set(Hb.cosmeticPack, []), vw.get(Hb.cosmeticPack).push([eb, Hb])))
+      const xj = Array.from(cj.keys()),
+        hj = new Map;
+      for (const [dt, qt] of Object.entries(ot.c)) {
+        const tt = et.d[qt.cosmeticPack],
+          jt = (0, Ut.G)(qt.cosmetics, Bj),
+          bt = void 0 !== dj(dt);
+        (tt.clientSelectable || bt || jt) && ((!tt.purchasable || jt || Nj) && (hj.has(qt.cosmeticPack) || hj.set(qt.cosmeticPack, []), hj.get(qt.cosmeticPack).push([dt, qt])))
       }
-      const Qw = Array.from(vw.keys()),
-        Gw = jw ? Hw(Lb, Yb, Xw) : [],
-        [qw, aw] = (0, eb.useState)(!1);
-      return !qw && (Gw.length > 0 || null !== yb) && aw(!0), (0, db.jsxs)("div", {
+      const Zj = Array.from(hj.keys()),
+        Pj = Nj ? Kj(Ct, ct, Bj) : [],
+        [uj, gj] = (0, dt.useState)(!1);
+      return !uj && (Pj.length > 0 || null !== ft) && gj(!0), (0, yt.jsxs)("div", {
         className: "CharCustomisationBody",
-        children: [("cape" === mb || "nameColour" === mb) && !(0, tb.c)(Kw) && (0, db.jsxs)("div", {
+        children: [("cape" === Rt || "nameColour" === Rt) && !(0, It.b)(vj) && (0, yt.jsxs)("div", {
           className: "CharCustomisationBodyHeader",
-          children: [(0, db.jsx)(vb.b, {
+          children: [(0, yt.jsx)(Zt.d, {
             name: "bolt"
-          }), xb((0, jb.s)(Date.now()).unlockWithKey), jw && (0, db.jsx)(Xb.p, {
+          }), Yt((0, Nt.p)(Date.now()).unlockWithKey), Nj && (0, yt.jsx)(Bt.q, {
             onClick: () => {
-              ob()
+              wt()
             },
-            children: xb("general:getItNow")
+            children: Yt("general:getItNow")
           })]
-        }), (0, db.jsxs)("div", {
+        }), (0, yt.jsxs)("div", {
           className: "CharCustomisationBodyInner",
-          children: ["characters" === Lb && (0, db.jsxs)("div", {
+          children: ["characters" === Ct && (0, yt.jsxs)("div", {
             className: "CharCustomisPartSelectorWrapper",
-            children: [!1, (0, db.jsx)(Pb, {
-              wornOutfit: (0, sb.g)(lw.current),
-              onApply: bb => {
-                zw(bb, {
+            children: [!1, (0, yt.jsx)(Lt, {
+              wornOutfit: (0, it.h)(Qj.current),
+              onApply: tt => {
+                lj(tt, {
                   undoable: !0
                 })
               },
-              onOverwrite: (bb, wb) => {
-                ew({
+              onOverwrite: (tt, jt) => {
+                qj({
                   kind: "slot",
-                  slot: bb,
-                  outfit: wb
+                  slot: tt,
+                  outfit: jt
                 })
               },
-              onDelete: bb => {
-                ew((wb => "slot" === (null === wb || void 0 === wb ? void 0 : wb.kind) && wb.slot === bb ? null : wb))
+              onDelete: tt => {
+                qj((jt => "slot" === (null === jt || void 0 === jt ? void 0 : jt.kind) && jt.slot === tt ? null : jt))
               }
-            }), Qw.map((bb => {
-              const wb = vw.get(bb);
-              return (0, db.jsx)(tw, {
-                pack: bb,
-                ownedPacks: Xw,
-                showStoreLink: !Ab.r.includes(bb) && wb.some((bb => {
+            }), Zj.map((tt => {
+              const jt = hj.get(tt);
+              return (0, yt.jsx)(Ij, {
+                pack: tt,
+                ownedPacks: Bj,
+                showStoreLink: !et.p.includes(tt) && jt.some((tt => {
                   let [, {
-                    cosmetics: wb
-                  }] = bb;
-                  return ww(wb, Xw)
+                    cosmetics: jt
+                  }] = tt;
+                  return bj(jt, Bj)
                 })),
-                children: (0, db.jsx)("div", {
+                children: (0, yt.jsx)("div", {
                   className: "CharacterPresetsGrid",
-                  children: wb.map((bb => {
-                    let [wb, {
-                      cosmetics: Mb
-                    }] = bb;
-                    const eb = ww(Mb, Xw),
-                      Hb = !eb && function(bb, wb) {
-                        return Object.entries(wb).some((wb => {
-                          let [Mb, eb] = wb;
-                          return Iw(bb, Mb, eb)
+                  children: jt.map((tt => {
+                    let [jt, {
+                      cosmetics: bt
+                    }] = tt;
+                    const dt = bj(bt, Bj),
+                      qt = !dt && function(tt, jt) {
+                        return Object.entries(jt).some((jt => {
+                          let [bt, dt] = jt;
+                          return Jj(tt, bt, dt)
                         }))
-                      }(xw, Mb),
-                      pb = eb || Hb,
-                      Vb = (0, sb.b)(Mb, Yb),
-                      gb = !Vb && (0, sb.b)(Mb, lw.current);
-                    return (0, db.jsx)(Ow, {
-                      locked: Hb,
-                      children: (0, db.jsxs)("div", {
+                      }(Yj, bt),
+                      Kt = dt || qt,
+                      Wt = (0, it.c)(bt, ct),
+                      Dt = !Wt && (0, it.c)(bt, Qj.current);
+                    return (0, yt.jsx)(Vj, {
+                      locked: qt,
+                      children: (0, yt.jsxs)("div", {
                         "data-pad-focusable": !0,
-                        className: Ib()("CharacterPresetCard", {
-                          CharacterPresetCardActive: gb,
-                          CharacterPresetCardTryingOn: Vb
+                        className: Jt()("CharacterPresetCard", {
+                          CharacterPresetCardActive: Dt,
+                          CharacterPresetCardTryingOn: Wt
                         }),
                         onClick: () => {
-                          pb ? function(bb) {
-                            (0, sb.b)(bb, Yb) ? Jb({}): Jb({
-                              ...bb
+                          Kt ? function(tt) {
+                            (0, it.c)(tt, ct) ? Gt({}): Gt({
+                              ...tt
                             })
-                          }(Mb) : zw(Mb, {
+                          }(bt) : lj(bt, {
                             undoable: !0
                           })
                         },
-                        children: [(0, db.jsx)("div", {
+                        children: [(0, yt.jsx)("div", {
                           className: "CharacterPresetCardPreview",
                           style: {
-                            backgroundImage: `url(${(0,Nb.j)(wb)})`
+                            backgroundImage: `url(${(0,ht.j)(jt)})`
                           }
-                        }), pb && (0, db.jsx)(vb.b, {
+                        }), Kt && (0, yt.jsx)(Zt.d, {
                           name: "lock",
                           className: "LockedCosmeticIcon"
                         })]
                       })
-                    }, wb)
+                    }, jt)
                   }))
                 })
-              }, bb)
+              }, tt)
             }))]
-          }), "emote" === Lb && (0, db.jsx)(Cw, {
-            equippedEmoteIds: (0, Bb.f)(lw.current.emote),
-            ownedPacks: Xw,
-            canBuy: jw,
-            onUpdateLoadout: bb => {
-              const wb = (0, Bb.h)(bb);
-              var Mb;
-              lw.current = {
-                ...lw.current,
-                emote: wb
-              }, rb.setPlayerCosmetics("emote", wb), Db(), Mb = wb, Bw.current = Mb, null !== Fw.current && clearTimeout(Fw.current), Fw.current = setTimeout(sw, 350)
+          }), "emote" === Ct && (0, yt.jsx)(Tj, {
+            equippedEmoteIds: (0, rt.h)(Qj.current.emote),
+            ownedPacks: Bj,
+            canBuy: Nj,
+            onUpdateLoadout: tt => {
+              const jt = (0, rt.j)(tt);
+              var bt;
+              Qj.current = {
+                ...Qj.current,
+                emote: jt
+              }, Ot.setPlayerCosmetics("emote", jt), Mt(), bt = jt, rj.current = bt, null !== oj.current && clearTimeout(oj.current), oj.current = setTimeout(ij, 350)
             },
-            onEmoteSelected: Vw,
+            onEmoteSelected: Dj,
             onEquipPreviewSkin: () => {
-              ! function(bb, wb) {
-                for (const Mb of Ob.u)(0, Fb.g)(Mb) && bb(Mb, "skin" === Mb ? "skin_preview" : `${Mb}_none`, !1);
-                wb()
-              }(mw, Db)
+              ! function(tt, jt) {
+                for (const bt of Vt.t)(0, ot.f)(bt) && tt(bt, "skin" === bt ? "skin_preview" : `${bt}_none`, !1);
+                jt()
+              }(Rj, Mt)
             }
-          }), "characters" !== Lb && "emote" !== Lb && (0, db.jsxs)("div", {
+          }), "characters" !== Ct && "emote" !== Ct && (0, yt.jsxs)("div", {
             className: "CharCustomisPartSelectorWrapper",
-            children: [!1, Nw.map((bb => {
-              const wb = Ww.get(bb);
-              return (0, db.jsx)(tw, {
-                pack: bb,
-                ownedPacks: Xw,
-                children: wb.map((wb => {
-                  var Mb;
+            children: [!1, xj.map((tt => {
+              const jt = ej.get(tt);
+              return (0, yt.jsx)(Ij, {
+                pack: tt,
+                ownedPacks: Bj,
+                children: jt.map((jt => {
+                  var bt;
                   let {
-                    groupName: eb,
-                    cosmetics: Hb,
-                    showSwatch: pb
-                  } = wb;
-                  const Vb = eb ? null === (Mb = Ab.c[bb].colourGroups) || void 0 === Mb ? void 0 : Mb[eb] : void 0,
-                    gb = `${bb}_${mb}_${eb}`;
-                  return (0, db.jsxs)("div", {
+                    groupName: dt,
+                    cosmetics: qt,
+                    showSwatch: Kt
+                  } = jt;
+                  const Wt = dt ? null === (bt = et.d[tt].colourGroups) || void 0 === bt ? void 0 : bt[dt] : void 0,
+                    Dt = `${tt}_${Rt}_${dt}`;
+                  return (0, yt.jsxs)("div", {
                     className: "CosmeticPackGroupItems",
-                    children: [pb && Vb && (0, db.jsx)("div", {
+                    children: [Kt && Wt && (0, yt.jsx)("div", {
                       className: "CosmeticColorSwatchCell",
-                      children: [...Vb.colours.map(((bb, wb) => ({
-                        color: bb,
-                        index: wb
-                      })))].sort(((bb, wb) => bb.color.order - wb.color.order)).map((wb => {
-                        var Mb;
+                      children: [...Wt.colours.map(((tt, jt) => ({
+                        color: tt,
+                        index: jt
+                      })))].sort(((tt, jt) => tt.color.order - jt.color.order)).map((jt => {
+                        var bt;
                         let {
-                          color: Hb,
-                          index: pb
-                        } = wb;
-                        return (0, db.jsx)("div", {
-                          className: Ib()("CosmeticColorOption", {
-                            CosmeticColorOptionSelected: (null !== (Mb = ab[gb]) && void 0 !== Mb ? Mb : (0, Ab.f)(Vb.colours)) === pb
+                          color: qt,
+                          index: Kt
+                        } = jt;
+                        return (0, yt.jsx)("div", {
+                          className: Jt()("CosmeticColorOption", {
+                            CosmeticColorOptionSelected: (null !== (bt = Xt[Dt]) && void 0 !== bt ? bt : (0, et.h)(Wt.colours)) === Kt
                           }),
                           style: {
-                            backgroundColor: `rgb(${Hb.rbg.join(",")})`
+                            backgroundColor: `rgb(${qt.rbg.join(",")})`
                           },
                           onClick: () => {
-                            var wb;
-                            ib((bb => ({
-                              ...bb,
-                              [gb]: pb
+                            var jt;
+                            Et((tt => ({
+                              ...tt,
+                              [Dt]: Kt
                             })));
-                            const Mb = Yb[mb],
-                              Hb = Mb ? (0, Eb.l)(mb, Mb) : null,
-                              Vb = (null === Hb || void 0 === Hb ? void 0 : Hb.cosmeticPack) === bb,
-                              lb = Vb ? Mb : lw.current[mb],
-                              Lb = Vb ? Hb : (0, Eb.l)(mb, lb);
-                            if ((null === Lb || void 0 === Lb ? void 0 : Lb.cosmeticPack) !== bb) return;
-                            if ((null !== (wb = null === Lb || void 0 === Lb ? void 0 : Lb.colourGroup) && void 0 !== wb ? wb : null) !== eb) return;
-                            const Ib = (0, Eb.i)(lb);
-                            if (Ib) {
-                              const bb = `${mb}_${Ib[0]}_${pb}`;
-                              bw(mb, bb, Xw) || Iw(xw, mb, bb) ? Jb((wb => ({
-                                ...wb,
-                                [mb]: bb
-                              }))) : (Vb && hw(mb), mw(mb, bb, !0))
+                            const bt = ct[Rt],
+                              qt = bt ? (0, nt.n)(Rt, bt) : null,
+                              Wt = (null === qt || void 0 === qt ? void 0 : qt.cosmeticPack) === tt,
+                              Qt = Wt ? bt : Qj.current[Rt],
+                              Ct = Wt ? qt : (0, nt.n)(Rt, Qt);
+                            if ((null === Ct || void 0 === Ct ? void 0 : Ct.cosmeticPack) !== tt) return;
+                            if ((null !== (jt = null === Ct || void 0 === Ct ? void 0 : Ct.colourGroup) && void 0 !== jt ? jt : null) !== dt) return;
+                            const Jt = (0, nt.k)(Qt);
+                            if (Jt) {
+                              const tt = `${Rt}_${Jt[0]}_${Kt}`;
+                              jj(Rt, tt, Bj) || Jj(Yj, Rt, tt) ? Gt((jt => ({
+                                ...jt,
+                                [Rt]: tt
+                              }))) : (Wt && zj(Rt), Rj(Rt, tt, !0))
                             }
                           }
-                        }, Hb.rbg.join())
+                        }, qt.rbg.join())
                       }))
-                    }), Hb.map((bb => {
-                      const wb = bb === lw.current[mb],
-                        Mb = Yb[mb] === bb,
-                        eb = bw(mb, bb, Xw),
-                        Hb = !eb && Iw(xw, mb, bb),
-                        pb = eb || Hb,
-                        Vb = pb || wb ? [] : function(bb, wb, Mb) {
-                          if ("cape" === bb) {
+                    }), qt.map((tt => {
+                      const jt = tt === Qj.current[Rt],
+                        bt = ct[Rt] === tt,
+                        dt = jj(Rt, tt, Bj),
+                        qt = !dt && Jj(Yj, Rt, tt),
+                        Kt = dt || qt,
+                        Wt = Kt || jt ? [] : function(tt, jt, bt) {
+                          if ("cape" === tt) {
                             const {
-                              needsSuperRankPerks: bb,
-                              rank: eb
-                            } = Ub.h[wb];
-                            return [...bb && !(0, tb.c)(Mb) ? [tb.n.rank] : [], ...void 0 === eb || Mb.includes(eb) ? [] : [eb]]
+                              needsSuperRankPerks: tt,
+                              rank: dt
+                            } = pt.g[jt];
+                            return [...tt && !(0, It.b)(bt) ? [It.t.rank] : [], ...void 0 === dt || bt.includes(dt) ? [] : [dt]]
                           }
-                          return "nameColour" !== bb || (0, nb.Zd)(Mb, wb) ? [] : [tb.n.rank]
-                        }(mb, bb, Kw),
-                        gb = 0 === Vb.length;
-                      return (0, db.jsx)(Ow, {
-                        locked: Hb,
-                        children: (0, db.jsxs)("div", {
+                          return "nameColour" !== tt || (0, kt.Qd)(bt, jt) ? [] : [It.t.rank]
+                        }(Rt, tt, vj),
+                        Dt = 0 === Wt.length;
+                      return (0, yt.jsx)(Vj, {
+                        locked: qt,
+                        children: (0, yt.jsxs)("div", {
                           "data-pad-focusable": !0,
-                          className: Ib()("CharCustomPartWrapper", {
-                            SelectedCharCustomPartWrapper: wb && !Mb,
-                            TryingOnCharCustomPartWrapper: Mb,
-                            DisabledCharCustomPartWrapper: !gb,
-                            CharCustomPartWrapperProfileEffect: "profileEffect" === mb
+                          className: Jt()("CharCustomPartWrapper", {
+                            SelectedCharCustomPartWrapper: jt && !bt,
+                            TryingOnCharCustomPartWrapper: bt,
+                            DisabledCharCustomPartWrapper: !Dt,
+                            CharCustomPartWrapperProfileEffect: "profileEffect" === Rt
                           }),
                           onClick: () => {
-                            if (!gb) return wb = {
-                              gH: mb,
-                              lH: bb,
-                              missingRanks: Vb,
-                              playerRanks: Kw,
-                              canBuy: jw
-                            }, void ub.NotificationProvider.showCustomPopup({
-                              body: bb => (0, db.jsx)(Tb, {
-                                ...wb,
-                                closePopup: bb
+                            if (!Dt) return jt = {
+                              aq: Rt,
+                              Qq: tt,
+                              missingRanks: Wt,
+                              playerRanks: vj,
+                              canBuy: Nj
+                            }, void Ft.NotificationProvider.showCustomPopup({
+                              body: tt => (0, yt.jsx)(At, {
+                                ...jt,
+                                closePopup: tt
                               }),
                               disableExitButton: !0
                             });
-                            var wb;
-                            if (pb) Jb((wb => {
-                              if (wb[mb] === bb) {
-                                const bb = {
-                                  ...wb
+                            var jt;
+                            if (Kt) Gt((jt => {
+                              if (jt[Rt] === tt) {
+                                const tt = {
+                                  ...jt
                                 };
-                                return delete bb[mb], bb
+                                return delete tt[Rt], tt
                               }
                               return {
-                                ...wb,
-                                [mb]: bb
+                                ...jt,
+                                [Rt]: tt
                               }
                             }));
                             else {
-                              var Mb;
-                              if (Yb[mb] && hw(mb), bb === lw.current[mb]) return;
-                              null !== (Mb = Uw.current) && void 0 !== Mb && Mb.isReady() && mw(mb, bb, !0)
+                              var bt;
+                              if (ct[Rt] && zj(Rt), tt === Qj.current[Rt]) return;
+                              null !== (bt = pj.current) && void 0 !== bt && bt.isReady() && Rj(Rt, tt, !0)
                             }
                           },
-                          children: ["profileEffect" === mb ? (0, db.jsx)(Sb.d, {
-                            profileEffect: bb,
-                            name: rb.getPlayerName(),
-                            cosmetics: rb.getPlayerCosmetics()
-                          }) : (0, db.jsx)(qb.c, {
-                            gH: mb,
-                            lH: bb
-                          }), pb && (0, db.jsx)(vb.b, {
+                          children: ["profileEffect" === Rt ? (0, yt.jsx)(xt.d, {
+                            profileEffect: tt,
+                            name: Ot.getPlayerName(),
+                            cosmetics: Ot.getPlayerCosmetics()
+                          }) : (0, yt.jsx)(gt.c, {
+                            aq: Rt,
+                            Qq: tt
+                          }), Kt && (0, yt.jsx)(Zt.d, {
                             name: "lock",
                             className: "LockedCosmeticIcon"
                           })]
                         })
-                      }, bb)
+                      }, tt)
                     }))]
-                  }, null !== eb && void 0 !== eb ? eb : "ungrouped")
+                  }, null !== dt && void 0 !== dt ? dt : "ungrouped")
                 }))
-              }, bb)
+              }, tt)
             }))]
-          }), (0, db.jsxs)("div", {
+          }), (0, yt.jsxs)("div", {
             className: "CharCustomisationPreviewColumn",
-            children: [(0, db.jsx)(fb.CharacterPreview, {
-              ref: Uw,
-              forcedCosmetics: Yb,
-              Og: pw.id,
-              emotePlaySeq: pw.seq,
-              nametag: Dw,
+            children: [(0, yt.jsx)(mt.CharacterPreview, {
+              ref: pj,
+              forcedCosmetics: ct,
+              aD: Wj.id,
+              emotePlaySeq: Wj.seq,
+              nametag: Mj,
               onReady: () => {
-                for (const bb of Ob.u) mw(bb, lw.current[bb], !1)
+                for (const tt of Vt.t) Rj(tt, Qj.current[tt], !1)
               },
-              onDrawn: bb => {
-                var wb, Mb;
-                const eb = null === (wb = Uw.current) || void 0 === wb || null === (Mb = wb.getDevTools()) || void 0 === Mb ? void 0 : Mb.canvas(),
-                  Hb = (bb, wb) => 0 === Object.keys(Gb.current).length && JSON.stringify(rb.getPlayerCosmetics()) === bb && Ew.current.seq === wb.seq && null === Ew.current.id,
-                  gb = JSON.stringify(rb.getPlayerCosmetics()),
-                  lb = Ew.current;
-                if (!pb.m || !bb || void 0 === eb || !Hb(gb, lb)) return;
-                const Lb = (0, Vb.c)(rb),
-                  Ib = Uw.current;
-                Ib.setNametagShown(!1), (0, Vb.b)(eb, Lb, (() => Hb(gb, lb))).catch((bb => {
-                  console.warn("[loading-character] couldn't keep your picture from Customise", bb)
+              onDrawn: tt => {
+                var jt, bt;
+                const dt = null === (jt = pj.current) || void 0 === jt || null === (bt = jt.getDevTools()) || void 0 === bt ? void 0 : bt.canvas(),
+                  qt = (tt, jt) => 0 === Object.keys(ut.current).length && JSON.stringify(Ot.getPlayerCosmetics()) === tt && nj.current.seq === jt.seq && null === nj.current.id,
+                  Dt = JSON.stringify(Ot.getPlayerCosmetics()),
+                  Qt = nj.current;
+                if (!Kt.l || !tt || void 0 === dt || !qt(Dt, Qt)) return;
+                const Ct = (0, Wt.d)(Ot),
+                  Jt = pj.current;
+                Jt.setNametagShown(!1), (0, Wt.c)(dt, Ct, (() => qt(Dt, Qt))).catch((tt => {
+                  console.warn("[loading-character] couldn't keep your picture from Customise", tt)
                 })).finally((() => {
-                  Ib.setNametagShown(!0)
+                  Jt.setNametagShown(!0)
                 }))
               }
-            }), qw && (0, db.jsxs)("div", {
+            }), uj && (0, yt.jsxs)("div", {
               className: "CharCustomisationPreviewActions",
-              children: [Gw.length > 0 && (0, db.jsx)(gw, {
-                gets: Gw
-              }), yb && (0, db.jsxs)(Xb.f, {
+              children: [Pj.length > 0 && (0, yt.jsx)(aj, {
+                gets: Pj
+              }), ft && (0, yt.jsxs)(Bt.f, {
                 className: "CharCustomisationUndo",
                 onClick: () => {
-                  "worn" === yb.kind ? zw(yb.outfit, {
+                  "worn" === ft.kind ? lj(ft.outfit, {
                     undoable: !1
-                  }) : (Zb.save(yb.slot, yb.outfit), ew(null))
+                  }) : (st.save(ft.slot, ft.outfit), qj(null))
                 },
-                children: [(0, db.jsx)(vb.b, {
+                children: [(0, yt.jsx)(Zt.d, {
                   name: "rotate-left"
-                }), xb("general:undo")]
+                }), Yt("general:undo")]
               })]
             })]
           })]
@@ -1076,269 +1076,269 @@ export const modules = {
       })
     }))
   },
-  45153: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      CharacterPreview: () => tb
+  45266: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      CharacterPreview: () => It
     });
-    var eb = Mb(64),
-      Hb = Mb(4005),
-      pb = Mb(1313),
-      Vb = Mb(3724),
-      gb = Mb(35366),
-      lb = Mb(5003),
-      Lb = Mb(1364);
-    let Ib = null;
-    const Ob = [],
-      Ub = .6 * Math.PI,
-      tb = (0, eb.memo)((0, eb.forwardRef)((function(bb, wb) {
+    var dt = bt(44),
+      qt = bt(3886),
+      Kt = bt(1261),
+      Wt = bt(3611),
+      Dt = bt(35503),
+      Qt = bt(4876),
+      Ct = bt(1317);
+    let Jt = null;
+    const Vt = [],
+      pt = .6 * Math.PI,
+      It = (0, dt.memo)((0, dt.forwardRef)((function(tt, jt) {
         let {
-          onReady: Mb,
-          onDrawn: tb,
-          onSetupFailed: Cb,
-          owner: Eb = "other",
-          framing: Fb = "player",
-          forcedCosmetics: Bb,
-          Og: sb,
-          emotePlaySeq: mb,
-          turntableFromYaw: hb = null,
-          nametag: zb
-        } = bb;
-        const Xb = (0, eb.useRef)(null),
+          onReady: bt,
+          onDrawn: It,
+          onSetupFailed: Tt,
+          owner: nt = "other",
+          framing: ot = "player",
+          forcedCosmetics: rt,
+          aD: it,
+          emotePlaySeq: Rt,
+          turntableFromYaw: zt = null,
+          nametag: lt
+        } = tt;
+        const Bt = (0, dt.useRef)(null),
           {
-            width: xb,
-            height: jb
-          } = (0, Hb.b)(Xb),
-          Kb = (0, eb.useRef)({
-            width: xb,
-            height: jb
+            width: Yt,
+            height: Nt
+          } = (0, qt.c)(Bt),
+          vt = (0, dt.useRef)({
+            width: Yt,
+            height: Nt
           });
-        Kb.current = {
-          width: xb,
-          height: jb
+        vt.current = {
+          width: Yt,
+          height: Nt
         };
-        const rb = (0, eb.useRef)(null),
-          Rb = (0, eb.useRef)({}),
-          Db = (0, eb.useRef)({}),
-          [cb, Yb] = (0, eb.useState)(!1),
-          Zb = (0, eb.useRef)(Mb);
-        Zb.current = Mb;
-        const fb = (0, eb.useRef)(tb);
-        fb.current = tb;
-        const Ab = (0, eb.useRef)(Cb);
-        Ab.current = Cb;
-        const Wb = (0, eb.useRef)(null),
-          Jb = (0, eb.useRef)(!1),
-          Sb = (0, eb.useRef)(zb);
-        Sb.current = zb;
-        const Nb = (0, eb.useRef)(!0),
-          vb = (0, eb.useRef)(!1),
-          Qb = (0, eb.useCallback)((() => {
-            const bb = rb.current;
-            if (!bb || !fb.current || Jb.current || !vb.current) return;
-            const wb = {};
-            Wb.current = wb, queueMicrotask((() => {
-              if (Wb.current !== wb) return;
-              const Mb = Promise.all(pb.u.map((wb => bb.untilDrawn(wb)))).then((() => !0), (bb => (console.error("Failed to draw the character preview", bb), !1))),
-                eb = new Promise((bb => {
+        const Ot = (0, dt.useRef)(null),
+          St = (0, dt.useRef)({}),
+          Mt = (0, dt.useRef)({}),
+          [Ht, ct] = (0, dt.useState)(!1),
+          st = (0, dt.useRef)(bt);
+        st.current = bt;
+        const mt = (0, dt.useRef)(It);
+        mt.current = It;
+        const et = (0, dt.useRef)(Tt);
+        et.current = Tt;
+        const Ut = (0, dt.useRef)(null),
+          Gt = (0, dt.useRef)(!1),
+          xt = (0, dt.useRef)(lt);
+        xt.current = lt;
+        const ht = (0, dt.useRef)(!0),
+          Zt = (0, dt.useRef)(!1),
+          Pt = (0, dt.useCallback)((() => {
+            const tt = Ot.current;
+            if (!tt || !mt.current || Gt.current || !Zt.current) return;
+            const jt = {};
+            Ut.current = jt, queueMicrotask((() => {
+              if (Ut.current !== jt) return;
+              const bt = Promise.all(Kt.t.map((jt => tt.untilDrawn(jt)))).then((() => !0), (tt => (console.error("Failed to draw the character preview", tt), !1))),
+                dt = new Promise((tt => {
                   setTimeout((() => {
-                    bb(!1)
+                    tt(!1)
                   }), 1e4)
                 }));
-              Promise.race([Mb, eb]).then((Mb => {
-                const eb = fb.current;
-                rb.current === bb && Wb.current === wb && !Jb.current && eb && (Jb.current = !0, eb(Mb))
+              Promise.race([bt, dt]).then((bt => {
+                const dt = mt.current;
+                Ot.current === tt && Ut.current === jt && !Gt.current && dt && (Gt.current = !0, dt(bt))
               }))
             }))
           }), []);
-        return (0, eb.useImperativeHandle)(wb, (() => {
-          const bb = (bb, wb) => {
-            var Mb;
-            (Rb.current[bb] = wb, null !== Bb && void 0 !== Bb && Bb[bb]) || (null === (Mb = rb.current) || void 0 === Mb || Mb.setCosmetic(bb, wb), Qb())
+        return (0, dt.useImperativeHandle)(jt, (() => {
+          const tt = (tt, jt) => {
+            var bt;
+            (St.current[tt] = jt, null !== rt && void 0 !== rt && rt[tt]) || (null === (bt = Ot.current) || void 0 === bt || bt.setCosmetic(tt, jt), Pt())
           };
           return {
-            updateCosmetic: bb,
-            setAllCosmetics(wb) {
-              for (const eb of pb.u) {
-                var Mb;
-                bb(eb, null !== (Mb = wb[eb]) && void 0 !== Mb ? Mb : (0, Vb.b)(eb))
+            updateCosmetic: tt,
+            setAllCosmetics(jt) {
+              for (const dt of Kt.t) {
+                var bt;
+                tt(dt, null !== (bt = jt[dt]) && void 0 !== bt ? bt : (0, Wt.e)(dt))
               }
             },
             isReady() {
-              var bb, wb;
-              return null !== (bb = null === (wb = rb.current) || void 0 === wb ? void 0 : wb.isReady()) && void 0 !== bb && bb
+              var tt, jt;
+              return null !== (tt = null === (jt = Ot.current) || void 0 === jt ? void 0 : jt.isReady()) && void 0 !== tt && tt
             },
             resetCamera() {
-              var bb;
-              null === (bb = rb.current) || void 0 === bb || bb.resetCamera()
+              var tt;
+              null === (tt = Ot.current) || void 0 === tt || tt.resetCamera()
             },
-            setOrbit(bb) {
-              var wb;
-              null === (wb = rb.current) || void 0 === wb || wb.setOrbit(bb)
+            setOrbit(tt) {
+              var jt;
+              null === (jt = Ot.current) || void 0 === jt || jt.setOrbit(tt)
             },
-            turnCamera(bb) {
-              var wb;
-              const Mb = gb.e[Fb];
-              null === (wb = rb.current) || void 0 === wb || wb.setOrbit({
-                ...Mb,
-                yaw: Mb.yaw + bb
+            turnCamera(tt) {
+              var jt;
+              const bt = Dt.b[ot];
+              null === (jt = Ot.current) || void 0 === jt || jt.setOrbit({
+                ...bt,
+                yaw: bt.yaw + tt
               })
             },
-            async ensureReadyForCapture(bb) {
-              var wb;
-              await (null === (wb = rb.current) || void 0 === wb ? void 0 : wb.untilDrawn(bb))
+            async ensureReadyForCapture(tt) {
+              var jt;
+              await (null === (jt = Ot.current) || void 0 === jt ? void 0 : jt.untilDrawn(tt))
             },
             getDevTools() {
-              var bb;
-              return null !== (bb = rb.current) && void 0 !== bb && bb.isReady() ? rb.current.dev : null
+              var tt;
+              return null !== (tt = Ot.current) && void 0 !== tt && tt.isReady() ? Ot.current.dev : null
             },
-            setNametagShown(bb) {
-              var wb, Mb;
-              Nb.current = bb, null === (wb = rb.current) || void 0 === wb || wb.setNametag(bb && null !== (Mb = Sb.current) && void 0 !== Mb ? Mb : null)
+            setNametagShown(tt) {
+              var jt, bt;
+              ht.current = tt, null === (jt = Ot.current) || void 0 === jt || jt.setNametag(tt && null !== (bt = xt.current) && void 0 !== bt ? bt : null)
             }
           }
-        }), [Bb, Fb, Qb]), (0, eb.useEffect)((() => {
-          const bb = lb.e.register(Eb);
-          let wb = !0;
-          const Mb = bb => {
-            const Mb = rb.current,
-              eb = gb.i.openCharacter(Xb.current, Fb);
-            if (rb.current = eb, Ib = eb, Mb) {
-              Mb.close();
+        }), [rt, ot, Pt]), (0, dt.useEffect)((() => {
+          const tt = Qt.d.register(nt);
+          let jt = !0;
+          const bt = tt => {
+            const bt = Ot.current,
+              dt = Dt.g.openCharacter(Bt.current, ot);
+            if (Ot.current = dt, Jt = dt, bt) {
+              bt.close();
               const {
-                width: bb,
-                height: wb
-              } = Kb.current;
-              bb > 0 && wb > 0 && eb.resize(bb, wb)
+                width: tt,
+                height: jt
+              } = vt.current;
+              tt > 0 && jt > 0 && dt.resize(tt, jt)
             }
-            Db.current = {}, Yb(!1), eb.ready.then((() => {
-              if (wb && rb.current === eb)
-                if (Yb(!0), bb) {
-                  eb.resetCamera();
-                  for (const bb of pb.u) {
-                    var Mb;
-                    eb.setCosmetic(bb, null !== (Mb = Rb.current[bb]) && void 0 !== Mb ? Mb : (0, Vb.b)(bb))
+            Mt.current = {}, ct(!1), dt.ready.then((() => {
+              if (jt && Ot.current === dt)
+                if (ct(!0), tt) {
+                  dt.resetCamera();
+                  for (const tt of Kt.t) {
+                    var bt;
+                    dt.setCosmetic(tt, null !== (bt = St.current[tt]) && void 0 !== bt ? bt : (0, Wt.e)(tt))
                   }
-                } else Zb.current()
-            })).catch((bb => {
-              var Mb;
-              (console.error("Failed to set up the character preview", bb), wb && rb.current === eb) && (null === (Mb = Ab.current) || void 0 === Mb || Mb.call(Ab))
+                } else st.current()
+            })).catch((tt => {
+              var bt;
+              (console.error("Failed to set up the character preview", tt), jt && Ot.current === dt) && (null === (bt = et.current) || void 0 === bt || bt.call(et))
             }))
           };
-          Mb(!1);
-          const eb = {
+          bt(!1);
+          const dt = {
             reopen: () => {
-              Mb(!0)
+              bt(!0)
             }
           };
-          return Ob.push(eb), () => {
-            wb = !1, bb();
-            const Mb = rb.current;
-            Ib === Mb && (Mb.resetCamera(), Ib = null), Mb.close(), rb.current = null;
-            const Hb = Ob.indexOf(eb);
-            if (Ob.splice(Hb, 1), Hb === Ob.length && Hb > 0) {
-              const bb = Ob[Hb - 1];
+          return Vt.push(dt), () => {
+            jt = !1, tt();
+            const bt = Ot.current;
+            Jt === bt && (bt.resetCamera(), Jt = null), bt.close(), Ot.current = null;
+            const qt = Vt.indexOf(dt);
+            if (Vt.splice(qt, 1), qt === Vt.length && qt > 0) {
+              const tt = Vt[qt - 1];
               queueMicrotask((() => {
-                Ob.at(-1) === bb && null === Ib && gb.i.sharesCharacter() && bb.reopen()
+                Vt.at(-1) === tt && null === Jt && Dt.g.sharesCharacter() && tt.reopen()
               }))
             }
           }
-        }), []), (0, eb.useEffect)((() => {
-          xb <= 0 || jb <= 0 || rb.current.resize(xb, jb)
-        }), [xb, jb]), (0, eb.useEffect)((() => {
-          if (!cb) return;
-          const bb = Db.current;
-          for (const wb of pb.u) {
-            const Mb = null === Bb || void 0 === Bb ? void 0 : Bb[wb],
-              eb = bb[wb];
-            Mb && Mb !== eb ? rb.current.setCosmetic(wb, Mb) : !Mb && eb && Rb.current[wb] && rb.current.setCosmetic(wb, Rb.current[wb])
+        }), []), (0, dt.useEffect)((() => {
+          Yt <= 0 || Nt <= 0 || Ot.current.resize(Yt, Nt)
+        }), [Yt, Nt]), (0, dt.useEffect)((() => {
+          if (!Ht) return;
+          const tt = Mt.current;
+          for (const jt of Kt.t) {
+            const bt = null === rt || void 0 === rt ? void 0 : rt[jt],
+              dt = tt[jt];
+            bt && bt !== dt ? Ot.current.setCosmetic(jt, bt) : !bt && dt && St.current[jt] && Ot.current.setCosmetic(jt, St.current[jt])
           }
-          Db.current = {
-            ...Bb
-          }, vb.current = !0, Qb()
-        }), [Bb, cb, Qb]), (0, eb.useEffect)((() => {
-          cb && rb.current.playEmote(null !== sb && void 0 !== sb ? sb : null)
-        }), [sb, mb, cb]), (0, eb.useEffect)((() => {
-          cb && Nb.current && rb.current.setNametag(null !== zb && void 0 !== zb ? zb : null)
-        }), [zb, cb]), (0, eb.useEffect)((() => {
-          if (!cb || null === hb) return;
-          const bb = rb.current,
+          Mt.current = {
+            ...rt
+          }, Zt.current = !0, Pt()
+        }), [rt, Ht, Pt]), (0, dt.useEffect)((() => {
+          Ht && Ot.current.playEmote(null !== it && void 0 !== it ? it : null)
+        }), [it, Rt, Ht]), (0, dt.useEffect)((() => {
+          Ht && ht.current && Ot.current.setNametag(null !== lt && void 0 !== lt ? lt : null)
+        }), [lt, Ht]), (0, dt.useEffect)((() => {
+          if (!Ht || null === zt) return;
+          const tt = Ot.current,
             {
-              pitch: wb,
-              radius: Mb
-            } = gb.e[Fb];
-          if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return bb.setOrbit({
-            yaw: hb + Ub,
-            pitch: wb,
-            radius: Mb
+              pitch: jt,
+              radius: bt
+            } = Dt.b[ot];
+          if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return tt.setOrbit({
+            yaw: zt + pt,
+            pitch: jt,
+            radius: bt
           }), () => {
-            Ib === bb && bb.resetCamera()
+            Jt === tt && tt.resetCamera()
           };
-          const eb = performance.now();
-          let Hb = 0;
-          const pb = Vb => {
-            rb.current === bb && (bb.setOrbit({
-              yaw: hb + (Vb - eb) / 6e3 * 2 * Math.PI,
-              pitch: wb,
-              radius: Mb
-            }), Hb = requestAnimationFrame(pb))
+          const dt = performance.now();
+          let qt = 0;
+          const Kt = Wt => {
+            Ot.current === tt && (tt.setOrbit({
+              yaw: zt + (Wt - dt) / 6e3 * 2 * Math.PI,
+              pitch: jt,
+              radius: bt
+            }), qt = requestAnimationFrame(Kt))
           };
-          return Hb = requestAnimationFrame(pb), () => {
-            cancelAnimationFrame(Hb), Ib === bb && bb.resetCamera()
+          return qt = requestAnimationFrame(Kt), () => {
+            cancelAnimationFrame(qt), Jt === tt && tt.resetCamera()
           }
-        }), [cb, hb]), (0, Lb.jsx)("div", {
+        }), [Ht, zt]), (0, Ct.jsx)("div", {
           className: "CharCustomisationPreview",
-          ref: Xb
+          ref: Bt
         })
       })))
   },
-  37611: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Vb
+  37795: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Wt
     });
-    var eb = Mb(2142),
-      Hb = Mb(1677);
-    const pb = new class {
+    var dt = bt(2063),
+      qt = bt(1590);
+    const Kt = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(bb, wb) {
-        bb !== this.userContext && this.sendHeld(), this.userContext = bb;
-        for (const [eb, Hb] of wb) this.pending.set(eb, Hb);
+      save(tt, jt) {
+        tt !== this.userContext && this.sendHeld(), this.userContext = tt;
+        for (const [dt, qt] of jt) this.pending.set(dt, qt);
         if (null !== this.timer) return;
-        const Mb = this.lastSentAt + 1100 - Date.now();
-        Mb <= 0 ? this.send(bb) : (this.timer = setTimeout((() => {
+        const bt = this.lastSentAt + 1100 - Date.now();
+        bt <= 0 ? this.send(tt) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), Mb), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), bt), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(bb) {
-        const wb = Array.from(this.pending, (bb => {
-          let [wb, Mb] = bb;
+      send(tt) {
+        const jt = Array.from(this.pending, (tt => {
+          let [jt, bt] = tt;
           return {
-            gH: wb,
-            lH: Mb
+            aq: jt,
+            Qq: bt
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), Hb.e.updateCosmetics(bb, wb).catch((bb => {
-          console.error("Failed to update cosmetics", bb)
+        this.pending.clear(), this.lastSentAt = Date.now(), qt.c.updateCosmetics(tt, jt).catch((tt => {
+          console.error("Failed to update cosmetics", tt)
         }))
       }
     };
 
-    function Vb(bb, wb) {
-      for (const [Mb, eb] of wb) bb.setPlayerCosmetics(Mb, eb);
-      if (null === eb.gameBridge.latest("connectedGame").websocketUrl) pb.save(bb, wb);
+    function Wt(tt, jt) {
+      for (const [bt, dt] of jt) tt.setPlayerCosmetics(bt, dt);
+      if (null === dt.gameBridge.latest("connectedGame").websocketUrl) Kt.save(tt, jt);
       else
-        for (const [Mb, Hb] of wb) eb.gameBridge.send("updateMyCosmetic", {
-          gH: Mb,
-          lH: Hb
+        for (const [bt, qt] of jt) dt.gameBridge.send("updateMyCosmetic", {
+          aq: bt,
+          Qq: qt
         })
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

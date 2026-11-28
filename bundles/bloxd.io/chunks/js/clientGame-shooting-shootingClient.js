@@ -1,349 +1,349 @@
 export const id = 29;
 export const ids = [29];
 export const modules = {
-  37898: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Fb,
-      d: () => Bb,
-      e: () => Ub,
-      g: () => Ob
+  38134: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => ot,
+      f: () => rt,
+      j: () => pt,
+      m: () => Vt
     });
-    var eb = Mb(35320),
-      Hb = Mb(3531),
-      pb = Mb(3538),
-      Vb = Mb(10064),
-      gb = Mb(1611),
-      lb = Mb(64),
-      Lb = Mb(81),
-      Ib = Mb(1364);
+    var dt = bt(35445),
+      qt = bt(3398),
+      Kt = bt(3406),
+      Wt = bt(9865),
+      Dt = bt(1539),
+      Qt = bt(44),
+      Ct = bt(64),
+      Jt = bt(1317);
 
-    function Ob() {
-      var bb;
-      return (0, gb.h)(Hb.e, (0, Hb.x)()), (0, Ib.jsx)(Ib.Fragment, {
-        children: null === (bb = (0, Hb.x)()) || void 0 === bb ? void 0 : bb.content
+    function Vt() {
+      var tt;
+      return (0, Dt.j)(qt.g, (0, qt.y)()), (0, Jt.jsx)(Jt.Fragment, {
+        children: null === (tt = (0, qt.y)()) || void 0 === tt ? void 0 : tt.content
       })
     }
 
-    function Ub(bb) {
-      var wb;
+    function pt(tt) {
+      var jt;
       let {
-        show: Mb
-      } = bb;
-      (0, gb.h)(Hb.e, (0, Hb.x)());
-      const Lb = null === (wb = (0, Hb.x)()) || void 0 === wb ? void 0 : wb.menu;
-      return (0, lb.useEffect)((() => {
-        var bb;
-        Mb || (null === Lb || void 0 === Lb || null === (bb = Lb.onClose) || void 0 === bb || bb.call(Lb), (0, pb.l)())
-      }), [Mb, Lb]), (0, lb.useEffect)((() => Mb ? (0, Vb.g)(pb.u, pb.g) : void 0), [Mb]), (0, Ib.jsx)(eb.c, {
-        showing: Mb,
+        show: bt
+      } = tt;
+      (0, Dt.j)(qt.g, (0, qt.y)());
+      const Ct = null === (jt = (0, qt.y)()) || void 0 === jt ? void 0 : jt.menu;
+      return (0, Qt.useEffect)((() => {
+        var tt;
+        bt || (null === Ct || void 0 === Ct || null === (tt = Ct.onClose) || void 0 === tt || tt.call(Ct), (0, Kt.p)())
+      }), [bt, Ct]), (0, Qt.useEffect)((() => bt ? (0, Wt.g)(Kt.y, Kt.h) : void 0), [bt]), (0, Jt.jsx)(dt.c, {
+        showing: bt,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Lb || void 0 === Lb ? void 0 : Lb.content
+        children: null === Ct || void 0 === Ct ? void 0 : Ct.content
       })
     }
-    const tb = new Map,
-      Cb = new Set;
+    const It = new Map,
+      Tt = new Set;
 
-    function Eb(bb, wb) {
-      wb ? tb.set(bb, wb) : tb.delete(bb);
-      for (const Mb of Cb) Mb()
+    function nt(tt, jt) {
+      jt ? It.set(tt, jt) : It.delete(tt);
+      for (const bt of Tt) bt()
     }
 
-    function Fb(bb) {
+    function ot(tt) {
       let {
-        placement: wb = "bottom"
-      } = bb;
-      const Mb = (0, lb.useRef)(null);
-      return (0, lb.useLayoutEffect)((() => {
-        const bb = Mb.current;
-        return Eb(wb, bb), () => {
-          tb.get(wb) === bb && Eb(wb, null)
+        placement: jt = "bottom"
+      } = tt;
+      const bt = (0, Qt.useRef)(null);
+      return (0, Qt.useLayoutEffect)((() => {
+        const tt = bt.current;
+        return nt(jt, tt), () => {
+          It.get(jt) === tt && nt(jt, null)
         }
-      }), [wb]), (0, Ib.jsx)("div", {
-        ref: Mb,
-        id: `clientGameHud-${wb}`,
+      }), [jt]), (0, Jt.jsx)("div", {
+        ref: bt,
+        id: `clientGameHud-${jt}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Bb(bb) {
+    function rt(tt) {
       let {
-        children: wb,
-        placement: Mb = "bottom"
-      } = bb;
-      const [eb, Hb] = (0, lb.useState)((() => {
-        var bb;
-        return null !== (bb = tb.get(Mb)) && void 0 !== bb ? bb : null
+        children: jt,
+        placement: bt = "bottom"
+      } = tt;
+      const [dt, qt] = (0, Qt.useState)((() => {
+        var tt;
+        return null !== (tt = It.get(bt)) && void 0 !== tt ? tt : null
       }));
-      return (0, lb.useEffect)((() => {
-        const bb = () => {
-          var bb;
-          Hb(null !== (bb = tb.get(Mb)) && void 0 !== bb ? bb : null)
+      return (0, Qt.useEffect)((() => {
+        const tt = () => {
+          var tt;
+          qt(null !== (tt = It.get(bt)) && void 0 !== tt ? tt : null)
         };
-        return Cb.add(bb), bb(), () => {
-          Cb.delete(bb)
+        return Tt.add(tt), tt(), () => {
+          Tt.delete(tt)
         }
-      }), [Mb]), eb ? (0, Lb.createPortal)(wb, eb) : null
+      }), [bt]), dt ? (0, Ct.createPortal)(jt, dt) : null
     }
   },
-  5817: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Ub
+  5697: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => pt
     });
-    var eb = Mb(1159),
-      Hb = Mb.n(eb),
-      pb = Mb(1475),
-      Vb = Mb(1468),
-      gb = Mb(4896),
-      lb = Mb(160),
-      Lb = Mb(4929),
-      Ib = Mb(4920),
-      Ob = Mb(1364);
+    var dt = bt(1116),
+      qt = bt.n(dt),
+      Kt = bt(1434),
+      Wt = bt(1427),
+      Dt = bt(4763),
+      Qt = bt(111),
+      Ct = bt(4802),
+      Jt = bt(4793),
+      Vt = bt(1317);
 
-    function Ub(bb) {
+    function pt(tt) {
       let {
-        game: wb
-      } = bb;
-      const Mb = (0, lb.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        eb = (0, Lb.f)(wb, Mb),
-        Ub = (0, gb.i)(eb),
-        tb = void 0 !== Ub.blurhash;
-      return (0, Ob.jsxs)("div", {
+        game: jt
+      } = tt;
+      const bt = (0, Qt.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        dt = (0, Ct.c)(jt, bt),
+        pt = (0, Dt.f)(dt),
+        It = void 0 !== pt.blurhash;
+      return (0, Vt.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Ub.isLoading && !tb && (0, Ob.jsx)(Vb.c, {
+        children: [pt.isLoading && !It && (0, Vt.jsx)(Wt.b, {
           loaderType: "Secondary"
-        }), !Ub.failed && (null !== Ub.src || tb) && (0, Ob.jsx)("div", {
-          className: Hb()("SchematicImage", Ib.h, {
-            SchematicImageFadeIn: Ub.fadeIn && !tb
+        }), !pt.failed && (null !== pt.src || It) && (0, Vt.jsx)("div", {
+          className: qt()("SchematicImage", Jt.f, {
+            SchematicImageFadeIn: pt.fadeIn && !It
           }),
-          style: (0, Ib.d)(Ub),
-          children: (0, Ob.jsx)(Ib.b, {
-            image: Ub
+          style: (0, Jt.d)(pt),
+          children: (0, Vt.jsx)(Jt.b, {
+            image: pt
           })
-        }), Ub.failed && (0, Ob.jsx)("div", {
+        }), pt.failed && (0, Vt.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, Ob.jsx)(pb.b, {
+          children: (0, Vt.jsx)(Kt.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  35320: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => pb
+  35445: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Kt
     });
-    var eb = Mb(5387),
-      Hb = Mb(5395);
+    var dt = bt(5287),
+      qt = bt(5289);
 
-    function pb(bb) {
+    function Kt(tt) {
       let {
-        children: wb,
-        showing: Mb,
-        globallyUniqueKey: pb,
-        alwaysMountChildren: Vb = !1,
-        doGameplayStartStopOnShow: gb = !0,
-        keepsMovement: lb = !1
-      } = bb;
-      return (0, Hb.d)(!0, Mb, pb, lb), (0, eb.b)(gb, Mb), Mb || Vb ? wb : null
+        children: jt,
+        showing: bt,
+        globallyUniqueKey: Kt,
+        alwaysMountChildren: Wt = !1,
+        doGameplayStartStopOnShow: Dt = !0,
+        keepsMovement: Qt = !1
+      } = tt;
+      return (0, qt.c)(!0, bt, Kt, Qt), (0, dt.e)(Dt, bt), bt || Wt ? jt : null
     }
   },
-  5822: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => gb
+  5699: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Dt
     });
-    var eb = Mb(64),
-      Hb = Mb(1159),
-      pb = Mb.n(Hb),
-      Vb = Mb(1364);
+    var dt = bt(44),
+      qt = bt(1116),
+      Kt = bt.n(qt),
+      Wt = bt(1317);
 
-    function gb(bb) {
+    function Dt(tt) {
       let {
-        columns: wb,
-        rows: Mb,
-        getRowKey: Hb,
-        renderRow: gb,
-        className: lb
-      } = bb;
-      return (0, Vb.jsxs)("table", {
-        className: pb()("Table", lb),
-        children: [(0, Vb.jsx)("thead", {
-          children: (0, Vb.jsx)("tr", {
-            children: wb.map((bb => (0, Vb.jsx)("th", {
-              children: bb.header
-            }, bb.key)))
+        columns: jt,
+        rows: bt,
+        getRowKey: qt,
+        renderRow: Dt,
+        className: Qt
+      } = tt;
+      return (0, Wt.jsxs)("table", {
+        className: Kt()("Table", Qt),
+        children: [(0, Wt.jsx)("thead", {
+          children: (0, Wt.jsx)("tr", {
+            children: jt.map((tt => (0, Wt.jsx)("th", {
+              children: tt.header
+            }, tt.key)))
           })
-        }), (0, Vb.jsx)("tbody", {
-          children: Mb.map(((bb, wb) => (0, Vb.jsx)(eb.Fragment, {
-            children: gb(bb, wb)
-          }, Hb(bb))))
+        }), (0, Wt.jsx)("tbody", {
+          children: bt.map(((tt, jt) => (0, Wt.jsx)(dt.Fragment, {
+            children: Dt(tt, jt)
+          }, qt(tt))))
         })]
       })
     }
   },
-  37956: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => gb,
-      i: () => lb,
-      k: () => Lb,
-      o: () => Ib,
-      s: () => Cb
+  38187: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Dt,
+      g: () => Qt,
+      h: () => Ct,
+      i: () => Jt,
+      m: () => Tt
     });
-    var eb = Mb(64),
-      Hb = Mb(4472),
-      pb = Mb(3642),
-      Vb = Mb(29);
-    const gb = 8,
-      lb = "InGameHeaderContainer",
-      Lb = "TopRightElements";
+    var dt = bt(44),
+      qt = bt(4334),
+      Kt = bt(3518),
+      Wt = bt(19);
+    const Dt = 8,
+      Qt = "InGameHeaderContainer",
+      Ct = "TopRightElements";
 
-    function Ib(bb) {
-      const [wb] = (0, Hb.c)(), [Mb, pb] = (0, eb.useState)(!1);
-      return (0, eb.useLayoutEffect)((() => {
-        if (!bb) return;
-        const wb = document.querySelector(`.${lb}`),
-          Mb = document.querySelector(`.${Lb}`),
-          eb = () => {
-            const eb = bb.getBoundingClientRect(),
-              Hb = wb ? wb.getBoundingClientRect().right : 0,
-              Vb = Mb ? Mb.getBoundingClientRect().left : window.innerWidth,
-              lb = eb.left < Hb + gb,
-              Lb = eb.right > Vb - gb;
-            pb(lb || Lb)
+    function Jt(tt) {
+      const [jt] = (0, qt.c)(), [bt, Kt] = (0, dt.useState)(!1);
+      return (0, dt.useLayoutEffect)((() => {
+        if (!tt) return;
+        const jt = document.querySelector(`.${Qt}`),
+          bt = document.querySelector(`.${Ct}`),
+          dt = () => {
+            const dt = tt.getBoundingClientRect(),
+              qt = jt ? jt.getBoundingClientRect().right : 0,
+              Wt = bt ? bt.getBoundingClientRect().left : window.innerWidth,
+              Qt = dt.left < qt + Dt,
+              Ct = dt.right > Wt - Dt;
+            Kt(Qt || Ct)
           };
-        eb();
-        const Hb = new ResizeObserver(eb);
-        return Hb.observe(bb), wb && Hb.observe(wb), Mb && Hb.observe(Mb), () => {
-          Hb.disconnect()
+        dt();
+        const qt = new ResizeObserver(dt);
+        return qt.observe(tt), jt && qt.observe(jt), bt && qt.observe(bt), () => {
+          qt.disconnect()
         }
-      }), [bb, wb]), Mb
+      }), [tt, jt]), bt
     }
-    const Ob = `.InGameUi .${lb}`,
-      Ub = [Ob, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      tb = 1e3;
+    const Vt = `.InGameUi .${Qt}`,
+      pt = [Vt, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      It = 1e3;
 
-    function Cb(bb) {
-      let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb,
-        Mb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [Hb, lb] = (0, eb.useState)(null);
-      return (0, eb.useLayoutEffect)((() => {
-        if (!bb) return;
-        const eb = new ResizeObserver((() => {
-          Lb()
+    function Tt(tt) {
+      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tt,
+        bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [qt, Qt] = (0, dt.useState)(null);
+      return (0, dt.useLayoutEffect)((() => {
+        if (!tt) return;
+        const dt = new ResizeObserver((() => {
+          Ct()
         }));
-        eb.observe(bb), wb && wb !== bb && eb.observe(wb);
-        let Hb = [];
+        dt.observe(tt), jt && jt !== tt && dt.observe(jt);
+        let qt = [];
 
-        function Lb() {
-          var pb, Vb, Lb;
-          const Ib = bb.getBoundingClientRect(),
-            tb = function() {
-              const bb = Ub.map((bb => document.querySelector(bb))).filter((bb => null !== bb));
-              for (const wb of bb) Hb.includes(wb) || eb.observe(wb);
-              for (const wb of Hb) bb.includes(wb) || eb.unobserve(wb);
-              return Hb = bb, bb
+        function Ct() {
+          var Kt, Wt, Ct;
+          const Jt = tt.getBoundingClientRect(),
+            It = function() {
+              const tt = pt.map((tt => document.querySelector(tt))).filter((tt => null !== tt));
+              for (const jt of tt) qt.includes(jt) || dt.observe(jt);
+              for (const jt of qt) tt.includes(jt) || dt.unobserve(jt);
+              return qt = tt, tt
             }(),
-            Cb = tb.filter((bb => {
-              const wb = bb.getBoundingClientRect();
-              return wb.width > 0 && wb.height > 0 && Ib.left < wb.right + gb && Ib.right > wb.left - gb
+            Tt = It.filter((tt => {
+              const jt = tt.getBoundingClientRect();
+              return jt.width > 0 && jt.height > 0 && Jt.left < jt.right + Dt && Jt.right > jt.left - Dt
             }));
-          if (0 === Cb.length && !Mb) return void lb(null);
-          const Eb = tb.find((bb => bb.matches(Ob))),
-            Fb = Math.max(null !== (pb = null === Eb || void 0 === Eb ? void 0 : Eb.getBoundingClientRect().bottom) && void 0 !== pb ? pb : 0, ...Cb.map((bb => bb.getBoundingClientRect().bottom))),
-            Bb = null !== (Vb = null === wb || void 0 === wb || null === (Lb = wb.offsetParent) || void 0 === Lb ? void 0 : Lb.getBoundingClientRect().top) && void 0 !== Vb ? Vb : 0;
-          lb(Math.ceil(Fb + gb / 2) - Math.round(Bb))
+          if (0 === Tt.length && !bt) return void Qt(null);
+          const nt = It.find((tt => tt.matches(Vt))),
+            ot = Math.max(null !== (Kt = null === nt || void 0 === nt ? void 0 : nt.getBoundingClientRect().bottom) && void 0 !== Kt ? Kt : 0, ...Tt.map((tt => tt.getBoundingClientRect().bottom))),
+            rt = null !== (Wt = null === jt || void 0 === jt || null === (Ct = jt.offsetParent) || void 0 === Ct ? void 0 : Ct.getBoundingClientRect().top) && void 0 !== Wt ? Wt : 0;
+          Qt(Math.ceil(ot + Dt / 2) - Math.round(rt))
         }
-        const Ib = setInterval(Lb, tb);
-        Lb(), window.addEventListener("resize", Lb);
-        const Cb = (0, Vb.o)(pb.e, Lb);
+        const Jt = setInterval(Ct, It);
+        Ct(), window.addEventListener("resize", Ct);
+        const Tt = (0, Wt.o)(Kt.g, Ct);
         return () => {
-          eb.disconnect(), clearInterval(Ib), window.removeEventListener("resize", Lb), Cb()
+          dt.disconnect(), clearInterval(Jt), window.removeEventListener("resize", Ct), Tt()
         }
-      }), [bb, wb, Mb]), Hb
+      }), [tt, jt, bt]), qt
     }
   },
-  37923: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Vb,
-      e: () => Hb,
-      i: () => pb
+  38140: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Wt,
+      e: () => qt,
+      h: () => Kt
     });
-    var eb = Mb(64);
+    var dt = bt(44);
 
-    function Hb(bb) {
-      return gb(bb, lb)
+    function qt(tt) {
+      return Dt(tt, Qt)
     }
 
-    function pb(bb) {
-      return gb(bb, Lb)
+    function Kt(tt) {
+      return Dt(tt, Ct)
     }
 
-    function Vb(bb) {
-      return `${Math.floor(bb/60)}:${String(bb%60).padStart(2,"0")}`
+    function Wt(tt) {
+      return `${Math.floor(tt/60)}:${String(tt%60).padStart(2,"0")}`
     }
 
-    function gb(bb, wb) {
-      const [, Mb] = (0, eb.useState)(null);
-      return (0, eb.useEffect)((() => {
-        if (0 === bb) return;
-        const eb = window.setInterval((() => {
-          const eb = wb(bb);
-          Mb((wb => (null === wb || void 0 === wb ? void 0 : wb.endsAt) === bb && wb.value === eb ? wb : {
-            endsAt: bb,
-            value: eb
+    function Dt(tt, jt) {
+      const [, bt] = (0, dt.useState)(null);
+      return (0, dt.useEffect)((() => {
+        if (0 === tt) return;
+        const dt = window.setInterval((() => {
+          const dt = jt(tt);
+          bt((jt => (null === jt || void 0 === jt ? void 0 : jt.endsAt) === tt && jt.value === dt ? jt : {
+            endsAt: tt,
+            value: dt
           }))
         }), 250);
         return () => {
-          window.clearInterval(eb)
+          window.clearInterval(dt)
         }
-      }), [bb, wb]), wb(bb)
+      }), [tt, jt]), jt(tt)
     }
 
-    function lb(bb) {
-      return (bb - performance.now()) / 1e3
+    function Qt(tt) {
+      return (tt - performance.now()) / 1e3
     }
 
-    function Lb(bb) {
-      return Math.max(0, Math.ceil(lb(bb)))
+    function Ct(tt) {
+      return Math.max(0, Math.ceil(Qt(tt)))
     }
   },
-  10064: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => pb,
-      g: () => Hb
+  9865: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Kt,
+      g: () => qt
     });
-    let eb = null;
-    const Hb = function(bb) {
-        const wb = {
-          cycle: bb,
+    let dt = null;
+    const qt = function(tt) {
+        const jt = {
+          cycle: tt,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return eb = wb, () => {
-          eb === wb && (eb = null)
+        return dt = jt, () => {
+          dt === jt && (dt = null)
         }
       },
-      pb = () => {
-        var bb;
-        return null !== (bb = eb) && void 0 !== bb && bb.canCycle() ? eb.cycle : null
+      Kt = () => {
+        var tt;
+        return null !== (tt = dt) && void 0 !== tt && tt.canCycle() ? dt.cycle : null
       }
   },
-  39819: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Vb
+  40043: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Wt
     });
-    const eb = 4,
-      Hb = 12e3,
-      pb = 1e3;
-    class Vb {
+    const dt = 4,
+      qt = 12e3,
+      Kt = 1e3;
+    class Wt {
       constructor() {
         let {
-          limit: bb = eb,
-          windowMs: wb = Hb,
-          spacingMs: Mb = pb,
-          now: Vb = Date.now
+          limit: tt = dt,
+          windowMs: jt = qt,
+          spacingMs: bt = Kt,
+          now: Wt = Date.now
         } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = bb, this.windowMs = wb, this.spacingMs = Mb, this.now = Vb
+        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = tt, this.windowMs = jt, this.spacingMs = bt, this.now = Wt
       }
       isPacing() {
         return !this.canSendPriority() || this.isPriorityWaiting()
@@ -352,87 +352,87 @@ export const modules = {
         return this.prune(), this.sent.length < this.limit && this.now() - this.lastSentAt >= this.spacingMs
       }
       tryStart() {
-        for (const bb of this.priority) bb.flush();
+        for (const tt of this.priority) tt.flush();
         return !this.isPacing() && (this.start(), !0)
       }
       start() {
         this.prune();
-        const bb = this.now();
-        this.sent.push(bb), this.lastSentAt = bb, this.schedule(), this.notify()
+        const tt = this.now();
+        this.sent.push(tt), this.lastSentAt = tt, this.schedule(), this.notify()
       }
-      addPriority(bb) {
-        return this.priority.add(bb), () => {
-          this.priority.delete(bb)
+      addPriority(tt) {
+        return this.priority.add(tt), () => {
+          this.priority.delete(tt)
         }
       }
-      subscribe(bb) {
-        return this.listeners.add(bb), () => {
-          this.listeners.delete(bb)
+      subscribe(tt) {
+        return this.listeners.add(tt), () => {
+          this.listeners.delete(tt)
         }
       }
       dispose() {
         this.clearTimer(), this.sent = [], this.listeners.clear(), this.priority.clear()
       }
       isPriorityWaiting() {
-        for (const bb of this.priority)
-          if (bb.waiting()) return !0;
+        for (const tt of this.priority)
+          if (tt.waiting()) return !0;
         return !1
       }
       prune() {
-        const bb = this.now() - this.windowMs;
-        for (; this.sent.length > 0 && this.sent[0] <= bb;) this.sent.shift()
+        const tt = this.now() - this.windowMs;
+        for (; this.sent.length > 0 && this.sent[0] <= tt;) this.sent.shift()
       }
       schedule() {
         this.clearTimer();
-        const bb = this.now(),
-          wb = this.lastSentAt + this.spacingMs,
-          Mb = Math.min(wb > bb ? wb : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
-        Mb !== 1 / 0 && (this.timer = setTimeout((() => {
+        const tt = this.now(),
+          jt = this.lastSentAt + this.spacingMs,
+          bt = Math.min(jt > tt ? jt : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
+        bt !== 1 / 0 && (this.timer = setTimeout((() => {
           this.timer = null, this.prune(), this.schedule(), this.notify()
-        }), Math.max(0, Mb - bb)))
+        }), Math.max(0, bt - tt)))
       }
       notify() {
-        for (const bb of this.listeners) bb()
+        for (const tt of this.listeners) tt()
       }
       clearTimer() {
         null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
     }
   },
-  37820: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => lb,
-      g: () => Ib,
-      h: () => Vb,
-      j: () => Ob,
-      k: () => gb
+  38049: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Qt,
+      h: () => Jt,
+      i: () => Wt,
+      l: () => Vt,
+      o: () => Dt
     });
-    var eb = Mb(29),
-      Hb = Mb(1447);
-    let pb = null;
+    var dt = bt(19),
+      qt = bt(1403);
+    let Kt = null;
 
-    function Vb() {
-      return (0, Hb.f)() ? null : pb
+    function Wt() {
+      return (0, qt.h)() ? null : Kt
     }
 
-    function gb(bb) {
-      return pb = bb, () => {
-        pb === bb && (pb = null)
+    function Dt(tt) {
+      return Kt = tt, () => {
+        Kt === tt && (Kt = null)
       }
     }
-    const lb = "clientGameHeldItemLabelChanged";
-    let Lb = null;
+    const Qt = "clientGameHeldItemLabelChanged";
+    let Ct = null;
 
-    function Ib() {
-      return (0, Hb.f)() ? null : Lb
+    function Jt() {
+      return (0, qt.h)() ? null : Ct
     }
 
-    function Ob(bb) {
-      return Lb = bb, eb.k.iI(lb), () => {
-        Lb === bb && (Lb = null, eb.k.iI(lb))
+    function Vt(tt) {
+      return Ct = tt, dt.k.kC(Qt), () => {
+        Ct === tt && (Ct = null, dt.k.kC(Qt))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

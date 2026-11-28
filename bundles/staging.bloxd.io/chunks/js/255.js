@@ -1,343 +1,343 @@
 export const id = 255;
 export const ids = [255];
 export const modules = {
-  41112: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => eb,
-      e: () => Hb
+  41211: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => dt,
+      f: () => qt
     });
-    const eb = "The world isn't loaded, so no blocks can be seen.",
-      Hb = "The world isn't loaded, so nothing in it can be seen."
+    const dt = "The world isn't loaded, so no blocks can be seen.",
+      qt = "The world isn't loaded, so nothing in it can be seen."
   },
-  40427: (bb, wb, Mb) => {
-    function eb(bb) {
-      return !(!bb.lobbyLeaderboardInfo && !bb.lobbyManage)
+  40580: (tt, jt, bt) => {
+    function dt(tt) {
+      return !(!tt.lobbyLeaderboardInfo && !tt.lobbyManage)
     }
-    Mb.d(wb, {
-      b: () => eb
+    bt.d(jt, {
+      b: () => dt
     })
   },
-  38019: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Hb,
-      d: () => eb
+  38250: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => qt,
+      g: () => dt
     });
-    const eb = 3,
-      Hb = {
+    const dt = 3,
+      qt = {
         recording: !1,
         clipping: !1,
         hasClipBuffer: !1,
         seconds: 0
       }
   },
-  38024: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => pb,
-      g: () => Hb
+  38259: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Kt,
+      f: () => qt
     });
-    let eb = () => null;
+    let dt = () => null;
 
-    function Hb(bb) {
-      eb = bb
+    function qt(tt) {
+      dt = tt
     }
 
-    function pb(bb, wb) {
-      return eb(bb, wb)
+    function Kt(tt, jt) {
+      return dt(tt, jt)
     }
   },
-  42270: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Eb,
-      g: () => mb,
-      k: () => sb,
-      o: () => Fb
+  42448: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => nt,
+      e: () => Rt,
+      f: () => it,
+      i: () => ot
     });
-    var eb = Mb(29),
-      Hb = Mb(42272),
-      pb = Mb(42263),
-      Vb = Mb(42274),
-      gb = Mb(42266),
-      lb = Mb(42277),
-      Lb = Mb(42295);
+    var dt = bt(19),
+      qt = bt(42454),
+      Kt = bt(42435),
+      Wt = bt(42456),
+      Dt = bt(42442),
+      Qt = bt(42463),
+      Ct = bt(42483);
 
-    function Ib(bb) {
-      var wb, Mb;
-      const eb = (0, pb.m)();
-      return eb ? null === (wb = (0, Hb.e)(eb.api, bb[0], bb[1], bb[2])) || void 0 === wb || null === (Mb = wb.persisted) || void 0 === Mb ? void 0 : Mb.shared : void 0
+    function Jt(tt) {
+      var jt, bt;
+      const dt = (0, Kt.k)();
+      return dt ? null === (jt = (0, qt.e)(dt.api, tt[0], tt[1], tt[2])) || void 0 === jt || null === (bt = jt.persisted) || void 0 === bt ? void 0 : bt.shared : void 0
     }
 
-    function Ob(bb) {
-      return `${bb[0]},${bb[1]},${bb[2]}`
+    function Vt(tt) {
+      return `${tt[0]},${tt[1]},${tt[2]}`
     }
-    const Ub = new Map;
-    let tb = null,
-      Cb = 0;
+    const pt = new Map;
+    let It = null,
+      Tt = 0;
 
-    function Eb() {
-      return Cb
+    function nt() {
+      return Tt
     }
 
-    function Fb(bb) {
-      const wb = null !== tb && tb.key === Ob(bb.pos) ? tb.type : null;
-      if (null === wb) return bb;
-      let Mb = null;
-      if ("Iron" === wb) {
+    function ot(tt) {
+      const jt = null !== It && It.key === Vt(tt.pos) ? It.type : null;
+      if (null === jt) return tt;
+      let bt = null;
+      if ("Iron" === jt) {
         const {
-          cachedPasskey: wb,
-          ...eb
-        } = Bb(bb.pos);
-        Mb = {
-          kg: null !== wb && void 0 !== wb ? wb : [0, 0, 0, 0],
-          ...eb
+          cachedPasskey: jt,
+          ...dt
+        } = rt(tt.pos);
+        bt = {
+          AD: null !== jt && void 0 !== jt ? jt : [0, 0, 0, 0],
+          ...dt
         }
       }
       return {
-        ...bb,
-        type: wb,
-        ironChest: Mb
+        ...tt,
+        type: jt,
+        ironChest: bt
       }
     }
 
-    function Bb(bb) {
-      const wb = Ib(bb),
-        Mb = null === wb || void 0 === wb ? void 0 : wb.ownerDbId,
-        eb = function(bb) {
-          var wb;
-          let Mb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ib(bb);
-          const eb = Ob(bb),
-            Hb = Ub.get(eb);
-          return Hb ? Hb.lastOpened < (null !== (wb = null === Mb || void 0 === Mb ? void 0 : Mb.passkeyLastUpdated) && void 0 !== wb ? wb : 0) ? (Ub.delete(eb), null) : [...Hb.kg] : null
-        }(bb, wb);
-      return void 0 === Mb ? {
-        cachedPasskey: eb
+    function rt(tt) {
+      const jt = Jt(tt),
+        bt = null === jt || void 0 === jt ? void 0 : jt.ownerDbId,
+        dt = function(tt) {
+          var jt;
+          let bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Jt(tt);
+          const dt = Vt(tt),
+            qt = pt.get(dt);
+          return qt ? qt.lastOpened < (null !== (jt = null === bt || void 0 === bt ? void 0 : bt.passkeyLastUpdated) && void 0 !== jt ? jt : 0) ? (pt.delete(dt), null) : [...qt.AD] : null
+        }(tt, jt);
+      return void 0 === bt ? {
+        cachedPasskey: dt
       } : {
-        ownerDbId: Mb,
-        cachedPasskey: eb
+        ownerDbId: bt,
+        cachedPasskey: dt
       }
-    }(0, Lb.m)(Vb.b, (bb => {
-      const wb = (0, lb.d)(Vb.b, bb);
-      if (!(0, lb.c)(wb) || wb.uH) return;
-      if (Cb++, !wb.QH || null === wb.aH) return void(tb = null);
-      const Mb = Ob(wb.aH);
-      tb = {
-        key: Mb,
-        type: wb.qH
-      }, null !== wb.iH && Ub.set(Mb, {
-        kg: [...wb.iH],
+    }(0, Ct.m)(Wt.d, (tt => {
+      const jt = (0, Qt.f)(Wt.d, tt);
+      if (!(0, Qt.d)(jt) || jt.Fq) return;
+      if (Tt++, !jt.Pq || null === jt.Xq) return void(It = null);
+      const bt = Vt(jt.Xq);
+      It = {
+        key: bt,
+        type: jt.gq
+      }, null !== jt.Eq && pt.set(bt, {
+        AD: [...jt.Eq],
         lastOpened: Date.now()
       })
-    })), (0, Lb.f)((() => {
-      Ub.clear(), tb = null, Cb++
-    })), (0, Lb.i)((() => {
-      null !== tb && (tb = null, Cb++, eb.k.iI("chestToggleFromServer", !1, !0))
+    })), (0, Ct.g)((() => {
+      pt.clear(), It = null, Tt++
+    })), (0, Ct.i)((() => {
+      null !== It && (It = null, Tt++, dt.k.kC("chestToggleFromServer", !1, !0))
     }));
-    const sb = {
+    const it = {
         boardEditRequested: {
-          watch: bb => (0, eb.o)("EditBoard", (wb => {
+          watch: tt => (0, dt.o)("EditBoard", (jt => {
             let {
-              pos: Mb
-            } = wb;
-            if (null === Mb) return void bb(null);
-            const eb = (0, pb.m)(),
-              Hb = (0, pb.z)();
-            eb && Hb && bb(Hb.readBoardToEdit(eb.api, eb.chunks, Mb))
+              pos: bt
+            } = jt;
+            if (null === bt) return void tt(null);
+            const dt = (0, Kt.k)(),
+              qt = (0, Kt.u)();
+            dt && qt && tt(qt.readBoardToEdit(dt.api, dt.chunks, bt))
           }))
         },
         ironChestOpenRequested: {
-          watch: bb => (0, eb.o)("OpenIronChest", (wb => {
+          watch: tt => (0, dt.o)("OpenIronChest", (jt => {
             let {
-              pos: Mb
-            } = wb;
-            bb(function(bb) {
+              pos: bt
+            } = jt;
+            tt(function(tt) {
               return {
-                pos: bb,
-                ...Bb(bb)
+                pos: tt,
+                ...rt(tt)
               }
-            }(Mb))
+            }(bt))
           }))
         }
       },
-      mb = {
-        writeOnBoard(bb) {
-          var wb;
+      Rt = {
+        writeOnBoard(tt) {
+          var jt;
           let {
-            pos: Mb,
-            text: eb,
-            Hl: Hb,
-            textSize: Vb
-          } = bb;
-          null === (wb = (0, pb.m)()) || void 0 === wb || wb.send(gb.c.UpdateBoard, (0, gb.X)({
-            Ml: Mb,
-            el: eb,
-            Hl: Hb,
-            pl: Vb
+            pos: bt,
+            text: dt,
+            qa: qt,
+            textSize: Wt
+          } = tt;
+          null === (jt = (0, Kt.k)()) || void 0 === jt || jt.send(Dt.c.UpdateBoard, (0, Dt.U)({
+            ba: bt,
+            da: dt,
+            qa: qt,
+            Ka: Wt
           }))
         },
-        writeBook(bb) {
-          var wb;
+        writeBook(tt) {
+          var jt;
           let {
-            pages: Mb,
-            title: eb,
-            published: Hb
-          } = bb;
-          null === (wb = (0, pb.m)()) || void 0 === wb || wb.send(gb.c.UpdateBook, (0, gb.Z)({
-            OI: Mb,
-            UI: eb,
-            tI: Hb
+            pages: bt,
+            title: dt,
+            published: qt
+          } = tt;
+          null === (jt = (0, Kt.k)()) || void 0 === jt || jt.send(Dt.c.UpdateBook, (0, Dt.X)({
+            pC: bt,
+            IC: dt,
+            TC: qt
           }))
         },
-        writeNameTag(bb) {
-          var wb;
-          null === (wb = (0, pb.m)()) || void 0 === wb || wb.send(gb.c.UpdateNameTag, bb)
+        writeNameTag(tt) {
+          var jt;
+          null === (jt = (0, Kt.k)()) || void 0 === jt || jt.send(Dt.c.UpdateNameTag, tt)
         },
-        setCustomLobbyBlock(bb) {
+        setCustomLobbyBlock(tt) {
           let {
-            pos: wb,
-            blockName: Mb
-          } = bb;
-          const eb = (0, pb.z)(),
-            Hb = (0, pb.m)();
-          eb && Hb && Hb.send(gb.c.SetCustomLobbyBlock, (0, gb.K)({
-            Lg: eb.blockIdOf(Mb),
-            lg: wb
+            pos: jt,
+            blockName: bt
+          } = tt;
+          const dt = (0, Kt.u)(),
+            qt = (0, Kt.k)();
+          dt && qt && qt.send(Dt.c.SetCustomLobbyBlock, (0, Dt.J)({
+            WD: dt.blockIdOf(bt),
+            KD: jt
           }))
         }
       }
   },
-  42316: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => lb,
-      d: () => Vb,
-      h: () => gb
+  42496: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Qt,
+      c: () => Wt,
+      d: () => Dt
     });
-    var eb = Mb(42253),
-      Hb = Mb(5672),
-      pb = Mb(42263);
+    var dt = bt(42419),
+      qt = bt(5581),
+      Kt = bt(42435);
 
-    function Vb() {
-      var bb;
-      const wb = null === (bb = (0, pb.m)()) || void 0 === bb ? void 0 : bb.api.localId;
-      return void 0 === wb || wb === eb.Sc ? null : String(wb)
+    function Wt() {
+      var tt;
+      const jt = null === (tt = (0, Kt.k)()) || void 0 === tt ? void 0 : tt.api.localId;
+      return void 0 === jt || jt === dt.jd ? null : String(jt)
     }
 
-    function gb(bb) {
-      const wb = (0, pb.m)();
-      if (null !== wb) return bb(wb);
-      let Mb = null;
-      const eb = (0, Hb.w)((() => {
-        const wb = (0, pb.m)();
-        null !== wb && null === Mb && (eb(), Mb = bb(wb))
+    function Dt(tt) {
+      const jt = (0, Kt.k)();
+      if (null !== jt) return tt(jt);
+      let bt = null;
+      const dt = (0, qt.o)((() => {
+        const jt = (0, Kt.k)();
+        null !== jt && null === bt && (dt(), bt = tt(jt))
       }));
       return () => {
-        var bb;
-        eb(), null === (bb = Mb) || void 0 === bb || bb()
+        var tt;
+        dt(), null === (tt = bt) || void 0 === tt || tt()
       }
     }
 
-    function lb(bb, wb, Mb) {
+    function Qt(tt, jt, bt) {
       return {
         current: () => {
-          const Mb = (0, pb.m)();
-          return null === Mb ? wb : bb(Mb)()
+          const bt = (0, Kt.k)();
+          return null === bt ? jt : tt(bt)()
         },
-        watch: wb => gb((eb => {
-          const Hb = bb(eb);
-          let pb = Hb();
-          return wb(pb), Mb((() => {
-            const bb = Hb();
-            bb !== pb && (pb = bb, wb(bb))
+        watch: jt => Dt((dt => {
+          const qt = tt(dt);
+          let Kt = qt();
+          return jt(Kt), bt((() => {
+            const tt = qt();
+            tt !== Kt && (Kt = tt, jt(tt))
           }))
         }))
       }
     }
   },
-  42307: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Lb
+  42489: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Ct
     });
-    var eb = Mb(42263),
-      Hb = Mb(42316),
-      pb = Mb(42324);
+    var dt = bt(42435),
+      qt = bt(42496),
+      Kt = bt(42503);
 
-    function Vb() {
-      var bb, wb;
-      return null !== (bb = null === (wb = (0, eb.m)()) || void 0 === wb ? void 0 : wb.itemBridgeSources) && void 0 !== bb ? bb : pb.e
+    function Wt() {
+      var tt, jt;
+      return null !== (tt = null === (jt = (0, dt.k)()) || void 0 === jt ? void 0 : jt.itemBridgeSources) && void 0 !== tt ? tt : Kt.b
     }
 
-    function gb(bb) {
+    function Dt(tt) {
       return {
-        current: () => Vb().states[bb].current(),
-        watch: wb => (0, Hb.h)((Mb => {
-          const eb = Mb.itemBridgeSources.states[bb];
-          return wb(eb.current()), eb.watch(wb)
+        current: () => Wt().states[tt].current(),
+        watch: jt => (0, qt.d)((bt => {
+          const dt = bt.itemBridgeSources.states[tt];
+          return jt(dt.current()), dt.watch(jt)
         }))
       }
     }
 
-    function lb(bb) {
+    function Qt(tt) {
       return {
-        watch: wb => (0, Hb.h)((Mb => Mb.itemBridgeSources.events[bb].watch(wb)))
+        watch: jt => (0, qt.d)((bt => bt.itemBridgeSources.events[tt].watch(jt)))
       }
     }
-    const Lb = {
+    const Ct = {
       states: {
-        inventory: gb("inventory"),
-        hotbar: gb("hotbar"),
-        crafting: gb("crafting"),
-        heldItemAim: gb("heldItemAim")
+        inventory: Dt("inventory"),
+        hotbar: Dt("hotbar"),
+        crafting: Dt("crafting"),
+        heldItemAim: Dt("heldItemAim")
       },
       events: {
-        hotbarSlotRequested: lb("hotbarSlotRequested"),
-        hotbarScrolled: lb("hotbarScrolled"),
-        numberKeyPressed: lb("numberKeyPressed"),
-        inventoryDropRequested: lb("inventoryDropRequested"),
-        chestToggled: lb("chestToggled"),
-        chestRefreshed: lb("chestRefreshed"),
-        inventorySynced: lb("inventorySynced"),
-        enchantingTableOpened: lb("enchantingTableOpened")
+        hotbarSlotRequested: Qt("hotbarSlotRequested"),
+        hotbarScrolled: Qt("hotbarScrolled"),
+        numberKeyPressed: Qt("numberKeyPressed"),
+        inventoryDropRequested: Qt("inventoryDropRequested"),
+        chestToggled: Qt("chestToggled"),
+        chestRefreshed: Qt("chestRefreshed"),
+        inventorySynced: Qt("inventorySynced"),
+        enchantingTableOpened: Qt("enchantingTableOpened")
       },
       commands: {
-        selectHotbarSlot: bb => Vb().commands.selectHotbarSlot(bb),
-        removeInventoryItem: bb => Vb().commands.removeInventoryItem(bb),
-        swapInventorySlots: bb => Vb().commands.swapInventorySlots(bb),
-        moveInventoryItem: bb => Vb().commands.moveInventoryItem(bb),
-        quickMoveInventoryItem: bb => Vb().commands.quickMoveInventoryItem(bb),
-        closeChest: bb => Vb().commands.closeChest(bb),
-        focusCrafting: bb => Vb().commands.focusCrafting(bb),
-        craftRecipe: bb => Vb().commands.craftRecipe(bb),
-        salvageItem: bb => Vb().commands.salvageItem(bb),
-        enchantItem: bb => Vb().commands.enchantItem(bb)
+        selectHotbarSlot: tt => Wt().commands.selectHotbarSlot(tt),
+        removeInventoryItem: tt => Wt().commands.removeInventoryItem(tt),
+        swapInventorySlots: tt => Wt().commands.swapInventorySlots(tt),
+        moveInventoryItem: tt => Wt().commands.moveInventoryItem(tt),
+        quickMoveInventoryItem: tt => Wt().commands.quickMoveInventoryItem(tt),
+        closeChest: tt => Wt().commands.closeChest(tt),
+        focusCrafting: tt => Wt().commands.focusCrafting(tt),
+        craftRecipe: tt => Wt().commands.craftRecipe(tt),
+        salvageItem: tt => Wt().commands.salvageItem(tt),
+        enchantItem: tt => Wt().commands.enchantItem(tt)
       },
       queries: {
-        enchantingOffer: bb => Vb().queries.enchantingOffer(bb)
+        enchantingOffer: tt => Wt().queries.enchantingOffer(tt)
       }
     }
   },
-  42324: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => lb
+  42503: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Qt
     });
-    var eb = Mb(41112),
-      Hb = Mb(38019);
+    var dt = bt(41211),
+      qt = bt(38250);
 
-    function pb(bb) {
+    function Kt(tt) {
       return {
-        current: () => bb,
+        current: () => tt,
         watch: () => () => {}
       }
     }
 
-    function Vb() {}
-    const gb = Object.freeze([0, 0, 0]),
-      lb = {
+    function Wt() {}
+    const Dt = Object.freeze([0, 0, 0]),
+      Qt = {
         states: {
-          health: pb({
+          health: Kt({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: pb({
+          inventory: Kt({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -345,58 +345,58 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: pb({
+          hotbar: Kt({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: pb({
+          stationItems: Kt({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: pb({}),
-          creativeVisibility: pb({
+          itemInfo: Kt({}),
+          creativeVisibility: Kt({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: pb(null),
-          heldItemAim: pb({
+          aura: Kt(null),
+          heldItemAim: Kt({
             gun: !1,
             aimable: !1,
             chargeName: null
           }),
-          crouching: pb(!1),
-          gliderBoostFuel: pb(0),
-          flight: pb({
+          crouching: Kt(!1),
+          gliderBoostFuel: Kt(0),
+          flight: Kt({
             canFly: !1,
             flying: !1
           }),
-          crafting: pb({
+          crafting: Kt({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: pb({
+          players: Kt({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: pb({}),
-          fullInventory: pb(!1),
-          crosshairTarget: pb({
+          lobbyLeaderboardRows: Kt({}),
+          fullInventory: Kt(!1),
+          crosshairTarget: Kt({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: pb(!0),
-          freeCamera: pb({
+          localPlayerAlive: Kt(!0),
+          freeCamera: Kt({
             allowed: !1,
             movesFly: !1
           }),
-          replay: pb(null),
-          replayEdits: pb(null),
-          replayRecorder: pb(Hb.c),
-          replayVideoExporting: pb(!1)
+          replay: Kt(null),
+          replayEdits: Kt(null),
+          replayRecorder: Kt(qt.d),
+          replayVideoExporting: Kt(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -461,87 +461,87 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: Vb,
+          selectHotbarSlot: Wt,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: Vb,
-          setInventoryOpen: Vb,
-          changeIronChestPasskey: Vb,
-          dragReplayCamera: Vb,
-          applyTemporaryThirdPerson: Vb,
-          holdEmoteWheel: Vb,
-          recordFlyingMiddleText: Vb,
-          focusCrafting: Vb,
+          closeChest: Wt,
+          setInventoryOpen: Wt,
+          changeIronChestPasskey: Wt,
+          dragReplayCamera: Wt,
+          applyTemporaryThirdPerson: Wt,
+          holdEmoteWheel: Wt,
+          recordFlyingMiddleText: Wt,
+          focusCrafting: Wt,
           craftRecipe: () => ({
-            Bg: 0,
-            aI: null,
+            TD: 0,
+            yC: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: Vb,
-          setShopOpen: Vb,
-          buyShopItem: Vb,
-          lobbyManage: Vb,
+          enchantItem: Wt,
+          setShopOpen: Wt,
+          buyShopItem: Wt,
+          lobbyManage: Wt,
           sendChatMessage: () => !1,
-          ignorePlayer: Vb,
-          reportPlayer: Vb,
-          reportWorldCodeChat: Vb,
-          requestDiscordReportKey: Vb,
-          reportLobbyOrGame: Vb,
-          playEmote: Vb,
-          updateMyCosmetic: Vb,
-          writeOnBoard: Vb,
-          writeBook: Vb,
-          writeNameTag: Vb,
-          setCustomLobbyBlock: Vb,
-          openIronChest: Vb,
-          sendCodeCollab: Vb,
-          clickCodeBlock: Vb,
-          bindCustomButtonKeys: Vb,
-          pressCustomButton: Vb,
-          moveReplayFreecam: Vb,
-          holdReplayFreecamVertical: Vb,
-          respawn: Vb,
-          wakeUp: Vb,
-          requestLeaderboard: Vb,
-          completeTask: Vb,
-          setServerCookie: Vb,
-          answerUiRequest: Vb,
-          chooseRewardedAd: Vb,
-          setCameraZoom: Vb,
-          setFreeCameraMovesFly: Vb,
-          setBlockHighlight: Vb,
-          setCrosshairInteractPrompt: Vb,
-          setLookSensitivity: Vb,
-          replayAction: Vb,
-          setReplayPlaying: Vb,
-          seekReplay: Vb,
-          setReplayCameraMode: Vb,
-          syncReplayCameraMode: Vb,
-          setReplayCameraKeyframe: Vb,
-          moveReplayCameraKeyframe: Vb,
-          deleteReplayCameraKeyframes: Vb,
-          setReplayPlaybackMark: Vb,
+          ignorePlayer: Wt,
+          reportPlayer: Wt,
+          reportWorldCodeChat: Wt,
+          requestDiscordReportKey: Wt,
+          reportLobbyOrGame: Wt,
+          playEmote: Wt,
+          updateMyCosmetic: Wt,
+          writeOnBoard: Wt,
+          writeBook: Wt,
+          writeNameTag: Wt,
+          setCustomLobbyBlock: Wt,
+          openIronChest: Wt,
+          sendCodeCollab: Wt,
+          clickCodeBlock: Wt,
+          bindCustomButtonKeys: Wt,
+          pressCustomButton: Wt,
+          moveReplayFreecam: Wt,
+          holdReplayFreecamVertical: Wt,
+          respawn: Wt,
+          wakeUp: Wt,
+          requestLeaderboard: Wt,
+          completeTask: Wt,
+          setServerCookie: Wt,
+          answerUiRequest: Wt,
+          chooseRewardedAd: Wt,
+          setCameraZoom: Wt,
+          setFreeCameraMovesFly: Wt,
+          setBlockHighlight: Wt,
+          setCrosshairInteractPrompt: Wt,
+          setLookSensitivity: Wt,
+          replayAction: Wt,
+          setReplayPlaying: Wt,
+          seekReplay: Wt,
+          setReplayCameraMode: Wt,
+          syncReplayCameraMode: Wt,
+          setReplayCameraKeyframe: Wt,
+          moveReplayCameraKeyframe: Wt,
+          deleteReplayCameraKeyframes: Wt,
+          setReplayPlaybackMark: Wt,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: Vb,
-          exportReplayVideo: Vb,
-          toggleRecording: Vb,
-          saveClip: Vb,
-          setRecorderPrefs: Vb,
-          setReplayViewerOpen: Vb
+          holdReplayForShaderPackFailure: Wt,
+          exportReplayVideo: Wt,
+          toggleRecording: Wt,
+          saveClip: Wt,
+          setRecorderPrefs: Wt,
+          setReplayViewerOpen: Wt
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => eb.d,
-          worldCodeAiGameState: () => eb.e
+          worldCodeAiChunk: () => dt.c,
+          worldCodeAiGameState: () => dt.f
         },
         lookups: {
-          localPos: () => gb,
+          localPos: () => Dt,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -559,316 +559,316 @@ export const modules = {
         }
       }
   },
-  42258: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Kb,
-      f: () => jb,
-      j: () => rb,
-      m: () => xb,
-      n: () => zb
+  42426: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => vt,
+      d: () => Nt,
+      g: () => Ot,
+      k: () => Yt,
+      o: () => lt
     });
-    var eb = Mb(40602),
-      Hb = Mb(1301),
-      pb = Mb(2167),
-      Vb = Mb(2175),
-      gb = Mb(4659),
-      lb = Mb(38024),
-      Lb = Mb(1447),
-      Ib = Mb(42263),
-      Ob = Mb(5706),
-      Ub = Mb(3470),
-      tb = Mb(42266),
-      Cb = Mb(42270),
-      Eb = Mb(42307);
-    let Fb = null;
+    var dt = bt(40732),
+      qt = bt(1246),
+      Kt = bt(2085),
+      Wt = bt(2089),
+      Dt = bt(4507),
+      Qt = bt(38259),
+      Ct = bt(1403),
+      Jt = bt(42435),
+      Vt = bt(5609),
+      pt = bt(3329),
+      It = bt(42442),
+      Tt = bt(42448),
+      nt = bt(42489);
+    let ot = null;
 
-    function Bb(bb) {
-      const wb = new Map,
-        Mb = Mb => {
-          if ("string" !== typeof Mb) return;
-          let eb = wb.get(Mb);
-          return void 0 === eb && (eb = bb(Mb), void 0 !== eb && wb.set(Mb, eb)), eb
+    function rt(tt) {
+      const jt = new Map,
+        bt = bt => {
+          if ("string" !== typeof bt) return;
+          let dt = jt.get(bt);
+          return void 0 === dt && (dt = tt(bt), void 0 !== dt && jt.set(bt, dt)), dt
         };
       return new Proxy({}, {
-        get: (bb, wb) => Mb(wb),
-        has: (bb, wb) => void 0 !== Mb(wb)
+        get: (tt, jt) => bt(jt),
+        has: (tt, jt) => void 0 !== bt(jt)
       })
     }
 
-    function sb(bb) {
-      const wb = (0, gb.c)(bb);
-      return void 0 !== wb && (0, gb.g)(wb) === bb
+    function it(tt) {
+      const jt = (0, Dt.b)(tt);
+      return void 0 !== jt && (0, Dt.c)(jt) === tt
     }
 
-    function mb(bb) {
-      var wb;
-      const Mb = null === (wb = (0, Ib.m)()) || void 0 === wb ? void 0 : wb.tables;
-      if (void 0 === Mb || !sb(bb)) return;
-      const eb = {
-          displayName: Mb.getDisplayName(bb)
+    function Rt(tt) {
+      var jt;
+      const bt = null === (jt = (0, Jt.k)()) || void 0 === jt ? void 0 : jt.tables;
+      if (void 0 === bt || !it(tt)) return;
+      const dt = {
+          displayName: bt.getDisplayName(tt)
         },
-        Hb = Mb.getItemStat(bb, "description");
-      void 0 !== Hb && null !== Hb && (eb.description = Hb);
+        qt = bt.getItemStat(tt, "description");
+      void 0 !== qt && null !== qt && (dt.description = qt);
       const {
-        rootName: pb
-      } = Mb.getMetaInfo(bb);
-      pb !== bb && (eb.rootName = pb);
-      const Vb = Mb.getItemStat(bb, "armourReduction");
-      return void 0 !== Vb && null !== Vb && (eb.armourReduction = Vb), eb
-    }(0, Ib.D)((bb => {
-      Fb = bb
+        rootName: Kt
+      } = bt.getMetaInfo(tt);
+      Kt !== tt && (dt.rootName = Kt);
+      const Wt = bt.getItemStat(tt, "armourReduction");
+      return void 0 !== Wt && null !== Wt && (dt.armourReduction = Wt), dt
+    }(0, Jt.w)((tt => {
+      ot = tt
     }));
-    const hb = (0, Vb.e)("DisplayName", "Description");
+    const zt = (0, Wt.h)("DisplayName", "Description");
 
-    function zb() {
-      return Boolean(pb.c.get("useInventory") && pb.c.get("useFullInventory"))
+    function lt() {
+      return Boolean(Kt.e.get("useInventory") && Kt.e.get("useFullInventory"))
     }
-    let Xb = null;
-    const xb = {
+    let Bt = null;
+    const Yt = {
         inventory: function() {
-          const bb = Eb.d.states.inventory;
-          let wb = null;
-          const Mb = bb => {
-            var Mb;
-            return null === bb.chest ? bb : ((null === (Mb = wb) || void 0 === Mb ? void 0 : Mb.from) === bb && wb.chestVersion === (0, Cb.e)() || (wb = {
-              from: bb,
-              chestVersion: (0, Cb.e)(),
+          const tt = nt.c.states.inventory;
+          let jt = null;
+          const bt = tt => {
+            var bt;
+            return null === tt.chest ? tt : ((null === (bt = jt) || void 0 === bt ? void 0 : bt.from) === tt && jt.chestVersion === (0, Tt.d)() || (jt = {
+              from: tt,
+              chestVersion: (0, Tt.d)(),
               view: {
-                ...bb,
-                chest: (0, Cb.o)(bb.chest)
+                ...tt,
+                chest: (0, Tt.i)(tt.chest)
               }
-            }), wb.view)
+            }), jt.view)
           };
           return {
-            current: () => Mb(bb.current()),
-            watch: wb => bb.watch((bb => {
-              wb(Mb(bb))
+            current: () => bt(tt.current()),
+            watch: jt => tt.watch((tt => {
+              jt(bt(tt))
             }))
           }
         }(),
-        crafting: Eb.d.states.crafting,
+        crafting: nt.c.states.crafting,
         stationItems: {
           current() {
-            var bb;
-            return (null === (bb = Xb) || void 0 === bb ? void 0 : bb.namesVersion) !== (0, gb.i)() && (Xb = {
-              namesVersion: (0, gb.i)(),
+            var tt;
+            return (null === (tt = Bt) || void 0 === tt ? void 0 : tt.namesVersion) !== (0, Dt.d)() && (Bt = {
+              namesVersion: (0, Dt.d)(),
               items: {
-                enchantable: Bb((bb => {
-                  const wb = (0, gb.c)(bb);
-                  return void 0 !== wb && null !== Fb && Fb.enchantmentPerksOf(wb).length > 0 || void 0
+                enchantable: rt((tt => {
+                  const jt = (0, Dt.b)(tt);
+                  return void 0 !== jt && null !== ot && ot.enchantmentPerksOf(jt).length > 0 || void 0
                 })),
-                salvageable: Bb((bb => !(!sb(bb) || null === (0, lb.d)(bb)) || void 0))
+                salvageable: rt((tt => !(!it(tt) || null === (0, Qt.b)(tt)) || void 0))
               }
-            }), Xb.items
+            }), Bt.items
           },
           watch: () => () => {}
         },
         itemInfo: function() {
-          let bb = null;
-          const wb = () => {
-            var wb;
-            return (null === (wb = bb) || void 0 === wb ? void 0 : wb.namesVersion) !== (0, gb.i)() && (bb = {
-              namesVersion: (0, gb.i)(),
-              infos: Bb(mb)
-            }), bb.infos
+          let tt = null;
+          const jt = () => {
+            var jt;
+            return (null === (jt = tt) || void 0 === jt ? void 0 : jt.namesVersion) !== (0, Dt.d)() && (tt = {
+              namesVersion: (0, Dt.d)(),
+              infos: rt(Rt)
+            }), tt.infos
           };
           return {
-            current: wb,
-            watch: Mb => (0, Vb.o)((eb => {
-              eb.some(hb) && (bb = null, Mb(wb()))
+            current: jt,
+            watch: bt => (0, Wt.o)((dt => {
+              dt.some(zt) && (tt = null, bt(jt()))
             }))
           }
         }(),
-        creativeVisibility: (0, Vb.l)((function() {
-          const bb = {};
-          for (const Hb of null !== (wb = null === (Mb = Fb) || void 0 === Mb ? void 0 : Mb.creativeItemIds()) && void 0 !== wb ? wb : []) {
-            var wb, Mb, Vb, lb;
-            const Lb = (0, gb.g)(Hb);
-            if (void 0 === Lb) continue;
-            const Ib = null !== (Vb = pb.c.get((0, eb.f)(Lb, "showInCreativeInven"))) && void 0 !== Vb ? Vb : null === (lb = Fb) || void 0 === lb ? void 0 : lb.showInCreativeInvenOf(Hb);
-            "boolean" === typeof Ib && (bb[Lb] = Ib)
+        creativeVisibility: (0, Wt.m)((function() {
+          const tt = {};
+          for (const qt of null !== (jt = null === (bt = ot) || void 0 === bt ? void 0 : bt.creativeItemIds()) && void 0 !== jt ? jt : []) {
+            var jt, bt, Wt, Qt;
+            const Ct = (0, Dt.c)(qt);
+            if (void 0 === Ct) continue;
+            const Jt = null !== (Wt = Kt.e.get((0, dt.d)(Ct, "showInCreativeInven"))) && void 0 !== Wt ? Wt : null === (Qt = ot) || void 0 === Qt ? void 0 : Qt.showInCreativeInvenOf(qt);
+            "boolean" === typeof Jt && (tt[Ct] = Jt)
           }
           return {
-            publicLobby: (0, Hb.E)((0, Lb.e)().lobbyName),
-            shownInGame: bb
+            publicLobby: (0, qt.F)((0, Ct.e)().lobbyName),
+            shownInGame: tt
           }
-        }), ["connectedGameChanged"], (0, Vb.e)("ShowInCreativeInven")),
-        fullInventory: (0, Vb.l)(zb, [], (0, Vb.i)("useInventory", "useFullInventory"))
+        }), ["connectedGameChanged"], (0, Wt.h)("ShowInCreativeInven")),
+        fullInventory: (0, Wt.m)(lt, [], (0, Wt.l)("useInventory", "useFullInventory"))
       },
-      jb = {
-        inventoryDropRequested: Eb.d.events.inventoryDropRequested,
-        chestToggled: Eb.d.events.chestToggled,
-        chestRefreshed: Eb.d.events.chestRefreshed,
-        inventorySynced: Eb.d.events.inventorySynced,
-        enchantingTableOpened: Eb.d.events.enchantingTableOpened
+      Nt = {
+        inventoryDropRequested: nt.c.events.inventoryDropRequested,
+        chestToggled: nt.c.events.chestToggled,
+        chestRefreshed: nt.c.events.chestRefreshed,
+        inventorySynced: nt.c.events.inventorySynced,
+        enchantingTableOpened: nt.c.events.enchantingTableOpened
       },
-      Kb = {
-        removeInventoryItem: Eb.d.commands.removeInventoryItem,
-        swapInventorySlots: Eb.d.commands.swapInventorySlots,
-        moveInventoryItem: Eb.d.commands.moveInventoryItem,
-        quickMoveInventoryItem: Eb.d.commands.quickMoveInventoryItem,
-        closeChest: Eb.d.commands.closeChest,
-        setInventoryOpen(bb) {
-          (0, Ob.h)(Ub.y.InventoryOpen, bb ? Ub.y.InventoryOpen : 0)
+      vt = {
+        removeInventoryItem: nt.c.commands.removeInventoryItem,
+        swapInventorySlots: nt.c.commands.swapInventorySlots,
+        moveInventoryItem: nt.c.commands.moveInventoryItem,
+        quickMoveInventoryItem: nt.c.commands.quickMoveInventoryItem,
+        closeChest: nt.c.commands.closeChest,
+        setInventoryOpen(tt) {
+          (0, Vt.i)(pt.s.InventoryOpen, tt ? pt.s.InventoryOpen : 0)
         },
-        focusCrafting: Eb.d.commands.focusCrafting,
-        craftRecipe: Eb.d.commands.craftRecipe,
-        salvageItem: Eb.d.commands.salvageItem,
-        enchantItem: Eb.d.commands.enchantItem,
-        changeIronChestPasskey(bb) {
-          var wb;
+        focusCrafting: nt.c.commands.focusCrafting,
+        craftRecipe: nt.c.commands.craftRecipe,
+        salvageItem: nt.c.commands.salvageItem,
+        enchantItem: nt.c.commands.enchantItem,
+        changeIronChestPasskey(tt) {
+          var jt;
           let {
-            pos: Mb,
-            kg: eb
-          } = bb;
-          null === (wb = (0, Ib.m)()) || void 0 === wb || wb.send(tb.c.ChangeIronChestPasskey, (0, tb.g)({
-            aH: Mb,
-            kg: eb
+            pos: bt,
+            AD: dt
+          } = tt;
+          null === (jt = (0, Jt.k)()) || void 0 === jt || jt.send(It.c.ChangeIronChestPasskey, (0, It.h)({
+            Xq: bt,
+            AD: dt
           }))
         },
-        openIronChest(bb) {
-          var wb;
+        openIronChest(tt) {
+          var jt;
           let {
-            pos: Mb,
-            kg: eb
-          } = bb;
-          null === (wb = (0, Ib.m)()) || void 0 === wb || wb.send(tb.c.OpenIronChest, (0, tb.E)({
-            aH: Mb,
-            kg: eb
+            pos: bt,
+            AD: dt
+          } = tt;
+          null === (jt = (0, Jt.k)()) || void 0 === jt || jt.send(It.c.OpenIronChest, (0, It.A)({
+            Xq: bt,
+            AD: dt
           }))
         }
       },
-      rb = {
-        enchantingOffer: Eb.d.queries.enchantingOffer
+      Ot = {
+        enchantingOffer: nt.c.queries.enchantingOffer
       }
   },
-  42303: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => eb,
-      e: () => Ib,
-      i: () => Vb,
-      j: () => Hb,
-      m: () => gb,
-      o: () => Lb
+  42485: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => dt,
+      c: () => Jt,
+      f: () => Wt,
+      i: () => qt,
+      j: () => Dt,
+      m: () => Ct
     });
-    class eb extends Error {
+    class dt extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function Hb(bb) {
-      return bb instanceof RangeError && /call stack/i.test(bb.message) || bb instanceof Error && "InternalError" === bb.name && /recursion/i.test(bb.message)
+    function qt(tt) {
+      return tt instanceof RangeError && /call stack/i.test(tt.message) || tt instanceof Error && "InternalError" === tt.name && /recursion/i.test(tt.message)
     }
-    const pb = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const Kt = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function Vb(bb) {
-      var wb;
-      return bb instanceof WebAssembly.RuntimeError || bb instanceof eb || Hb(bb) && pb.test(null !== (wb = bb.stack) && void 0 !== wb ? wb : "")
-    }
-
-    function gb(bb, wb) {
-      if (Vb(bb)) throw bb;
-      console.error(wb, bb)
+    function Wt(tt) {
+      var jt;
+      return tt instanceof WebAssembly.RuntimeError || tt instanceof dt || qt(tt) && Kt.test(null !== (jt = tt.stack) && void 0 !== jt ? jt : "")
     }
 
-    function lb(bb, wb, Mb, Hb, pb) {
-      if (wb % Hb !== 0 || wb + Mb > bb.byteLength) throw new eb(`${pb}: ${Mb} bytes at ${wb}, ${Hb}-aligned, outside ${bb.byteLength} bytes of memory`)
+    function Dt(tt, jt) {
+      if (Wt(tt)) throw tt;
+      console.error(jt, tt)
     }
 
-    function Lb(bb, wb, Mb, eb, Hb) {
-      return 0 === Mb ? null : (lb(wb, Mb, eb * bb.BYTES_PER_ELEMENT, bb.BYTES_PER_ELEMENT, Hb), new bb(wb, Mb, eb))
+    function Qt(tt, jt, bt, qt, Kt) {
+      if (jt % qt !== 0 || jt + bt > tt.byteLength) throw new dt(`${Kt}: ${bt} bytes at ${jt}, ${qt}-aligned, outside ${tt.byteLength} bytes of memory`)
     }
 
-    function Ib(bb, wb, Mb, eb, Hb) {
-      return 0 === wb ? null : (lb(bb, wb, Mb, eb, Hb), new DataView(bb, wb, Mb))
+    function Ct(tt, jt, bt, dt, qt) {
+      return 0 === bt ? null : (Qt(jt, bt, dt * tt.BYTES_PER_ELEMENT, tt.BYTES_PER_ELEMENT, qt), new tt(jt, bt, dt))
+    }
+
+    function Jt(tt, jt, bt, dt, qt) {
+      return 0 === jt ? null : (Qt(tt, jt, bt, dt, qt), new DataView(tt, jt, bt))
     }
   },
-  42263: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      D: () => Ob,
-      F: () => Cb,
-      e: () => eb,
-      i: () => Bb,
-      m: () => Eb,
-      p: () => Fb,
-      s: () => Ub,
-      w: () => tb,
-      z: () => Ib
+  42435: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => dt,
+      g: () => rt,
+      k: () => nt,
+      o: () => ot,
+      p: () => pt,
+      r: () => It,
+      u: () => Jt,
+      w: () => Vt,
+      x: () => Tt
     });
-    class eb extends Error {
-      constructor(bb) {
-        super(`the join's code did not load: ${bb instanceof Error?bb.message:String(bb)}`, {
-          cause: bb
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === bb || void 0 === bb ? void 0 : bb.request
+    class dt extends Error {
+      constructor(tt) {
+        super(`the join's code did not load: ${tt instanceof Error?tt.message:String(tt)}`, {
+          cause: tt
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === tt || void 0 === tt ? void 0 : tt.request
       }
     }
-    let Hb = null,
-      pb = null,
-      Vb = null;
-    const gb = [];
-    let lb = null;
+    let qt = null,
+      Kt = null,
+      Wt = null;
+    const Dt = [];
+    let Qt = null;
 
-    function Lb(bb, wb) {
+    function Ct(tt, jt) {
       try {
-        bb(wb)
-      } catch (Mb) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", Mb)
+        tt(jt)
+      } catch (bt) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", bt)
       }
     }
 
-    function Ib() {
-      return lb
+    function Jt() {
+      return Qt
     }
 
-    function Ob(bb) {
-      gb.push(bb), null !== lb && Lb(bb, lb)
+    function Vt(tt) {
+      Dt.push(tt), null !== Qt && Ct(tt, Qt)
     }
 
-    function Ub(bb) {
-      return Hb ??= Promise.all([Mb.e(85), Mb.e(113), Mb.e(88), Mb.e(177), Mb.e(91), Mb.e(225), Mb.e(253), Mb.e(112), Mb.e(142), Mb.e(246), Mb.e(245), Mb.e(307), Mb.e(244), Mb.e(223), Mb.e(50), Mb.e(224), Mb.e(127), Mb.e(214), Mb.e(281), Mb.e(143), Mb.e(103), Mb.e(69)]).then((() => Mb(54811))).then((wb => {
-        wb.loadAudio(bb), lb = wb;
-        for (const bb of gb) Lb(bb, wb);
-        return wb
-      })).catch((bb => {
-        throw Hb = null, bb
-      })), Hb
+    function pt(tt) {
+      return qt ??= Promise.all([bt.e(85), bt.e(113), bt.e(88), bt.e(177), bt.e(91), bt.e(225), bt.e(253), bt.e(112), bt.e(142), bt.e(246), bt.e(245), bt.e(307), bt.e(244), bt.e(223), bt.e(50), bt.e(224), bt.e(127), bt.e(214), bt.e(281), bt.e(143), bt.e(103), bt.e(69)]).then((() => bt(54958))).then((jt => {
+        jt.loadAudio(tt), Qt = jt;
+        for (const tt of Dt) Ct(tt, jt);
+        return jt
+      })).catch((tt => {
+        throw qt = null, tt
+      })), qt
     }
-    async function tb(bb, wb) {
+    async function It(tt, jt) {
       try {
-        const Mb = await Ub(bb);
-        await Mb.loadClientGame(wb)
-      } catch (Mb) {
-        throw new eb(Mb)
+        const bt = await pt(tt);
+        await bt.loadClientGame(jt)
+      } catch (bt) {
+        throw new dt(bt)
       }
     }
 
-    function Cb(bb, wb) {
-      pb = {
-        running: bb,
-        shell: wb
+    function Tt(tt, jt) {
+      Kt = {
+        running: tt,
+        shell: jt
       }
     }
 
-    function Eb() {
-      return Vb
+    function nt() {
+      return Wt
     }
-    async function Fb(bb) {
-      const wb = pb;
-      if ((null === wb || void 0 === wb ? void 0 : wb.running) !== bb) throw new Error("the core's session has ended");
-      const Mb = await Ub(wb.shell.audio).catch((bb => {
-        throw new eb(bb)
+    async function ot(tt) {
+      const jt = Kt;
+      if ((null === jt || void 0 === jt ? void 0 : jt.running) !== tt) throw new Error("the core's session has ended");
+      const bt = await pt(jt.shell.audio).catch((tt => {
+        throw new dt(tt)
       }));
-      if (null !== Vb) return Vb;
-      if (pb !== wb || bb.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (Vb = Mb.startGameHost(bb, wb.shell), null === Vb) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return Vb
+      if (null !== Wt) return Wt;
+      if (Kt !== jt || tt.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (Wt = bt.startGameHost(tt, jt.shell), null === Wt) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return Wt
     }
 
-    function Bb() {
-      null !== Vb && (null !== lb ? lb.endGameHost(Vb) : Vb.closeGame()), Vb = null, pb = null
+    function rt() {
+      null !== Wt && (null !== Qt ? Qt.endGameHost(Wt) : Wt.closeGame()), Wt = null, Kt = null
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

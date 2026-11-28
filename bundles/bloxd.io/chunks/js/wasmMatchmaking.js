@@ -1,152 +1,152 @@
 export const id = 75;
 export const ids = [75, 186];
 export const modules = {
-  37898: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Fb,
-      d: () => Bb,
-      e: () => Ub,
-      g: () => Ob
+  38134: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => ot,
+      f: () => rt,
+      j: () => pt,
+      m: () => Vt
     });
-    var eb = Mb(35320),
-      Hb = Mb(3531),
-      pb = Mb(3538),
-      Vb = Mb(10064),
-      gb = Mb(1611),
-      lb = Mb(64),
-      Lb = Mb(81),
-      Ib = Mb(1364);
+    var dt = bt(35445),
+      qt = bt(3398),
+      Kt = bt(3406),
+      Wt = bt(9865),
+      Dt = bt(1539),
+      Qt = bt(44),
+      Ct = bt(64),
+      Jt = bt(1317);
 
-    function Ob() {
-      var bb;
-      return (0, gb.h)(Hb.e, (0, Hb.x)()), (0, Ib.jsx)(Ib.Fragment, {
-        children: null === (bb = (0, Hb.x)()) || void 0 === bb ? void 0 : bb.content
+    function Vt() {
+      var tt;
+      return (0, Dt.j)(qt.g, (0, qt.y)()), (0, Jt.jsx)(Jt.Fragment, {
+        children: null === (tt = (0, qt.y)()) || void 0 === tt ? void 0 : tt.content
       })
     }
 
-    function Ub(bb) {
-      var wb;
+    function pt(tt) {
+      var jt;
       let {
-        show: Mb
-      } = bb;
-      (0, gb.h)(Hb.e, (0, Hb.x)());
-      const Lb = null === (wb = (0, Hb.x)()) || void 0 === wb ? void 0 : wb.menu;
-      return (0, lb.useEffect)((() => {
-        var bb;
-        Mb || (null === Lb || void 0 === Lb || null === (bb = Lb.onClose) || void 0 === bb || bb.call(Lb), (0, pb.l)())
-      }), [Mb, Lb]), (0, lb.useEffect)((() => Mb ? (0, Vb.g)(pb.u, pb.g) : void 0), [Mb]), (0, Ib.jsx)(eb.c, {
-        showing: Mb,
+        show: bt
+      } = tt;
+      (0, Dt.j)(qt.g, (0, qt.y)());
+      const Ct = null === (jt = (0, qt.y)()) || void 0 === jt ? void 0 : jt.menu;
+      return (0, Qt.useEffect)((() => {
+        var tt;
+        bt || (null === Ct || void 0 === Ct || null === (tt = Ct.onClose) || void 0 === tt || tt.call(Ct), (0, Kt.p)())
+      }), [bt, Ct]), (0, Qt.useEffect)((() => bt ? (0, Wt.g)(Kt.y, Kt.h) : void 0), [bt]), (0, Jt.jsx)(dt.c, {
+        showing: bt,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Lb || void 0 === Lb ? void 0 : Lb.content
+        children: null === Ct || void 0 === Ct ? void 0 : Ct.content
       })
     }
-    const tb = new Map,
-      Cb = new Set;
+    const It = new Map,
+      Tt = new Set;
 
-    function Eb(bb, wb) {
-      wb ? tb.set(bb, wb) : tb.delete(bb);
-      for (const Mb of Cb) Mb()
+    function nt(tt, jt) {
+      jt ? It.set(tt, jt) : It.delete(tt);
+      for (const bt of Tt) bt()
     }
 
-    function Fb(bb) {
+    function ot(tt) {
       let {
-        placement: wb = "bottom"
-      } = bb;
-      const Mb = (0, lb.useRef)(null);
-      return (0, lb.useLayoutEffect)((() => {
-        const bb = Mb.current;
-        return Eb(wb, bb), () => {
-          tb.get(wb) === bb && Eb(wb, null)
+        placement: jt = "bottom"
+      } = tt;
+      const bt = (0, Qt.useRef)(null);
+      return (0, Qt.useLayoutEffect)((() => {
+        const tt = bt.current;
+        return nt(jt, tt), () => {
+          It.get(jt) === tt && nt(jt, null)
         }
-      }), [wb]), (0, Ib.jsx)("div", {
-        ref: Mb,
-        id: `clientGameHud-${wb}`,
+      }), [jt]), (0, Jt.jsx)("div", {
+        ref: bt,
+        id: `clientGameHud-${jt}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Bb(bb) {
+    function rt(tt) {
       let {
-        children: wb,
-        placement: Mb = "bottom"
-      } = bb;
-      const [eb, Hb] = (0, lb.useState)((() => {
-        var bb;
-        return null !== (bb = tb.get(Mb)) && void 0 !== bb ? bb : null
+        children: jt,
+        placement: bt = "bottom"
+      } = tt;
+      const [dt, qt] = (0, Qt.useState)((() => {
+        var tt;
+        return null !== (tt = It.get(bt)) && void 0 !== tt ? tt : null
       }));
-      return (0, lb.useEffect)((() => {
-        const bb = () => {
-          var bb;
-          Hb(null !== (bb = tb.get(Mb)) && void 0 !== bb ? bb : null)
+      return (0, Qt.useEffect)((() => {
+        const tt = () => {
+          var tt;
+          qt(null !== (tt = It.get(bt)) && void 0 !== tt ? tt : null)
         };
-        return Cb.add(bb), bb(), () => {
-          Cb.delete(bb)
+        return Tt.add(tt), tt(), () => {
+          Tt.delete(tt)
         }
-      }), [Mb]), eb ? (0, Lb.createPortal)(wb, eb) : null
+      }), [bt]), dt ? (0, Ct.createPortal)(jt, dt) : null
     }
   },
-  37930: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Eb,
-      e: () => Xb
+  38147: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => nt,
+      d: () => Bt
     });
-    Mb(35298);
-    var eb = Mb(64),
-      Hb = Mb(1611),
-      pb = Mb(2142),
-      Vb = Mb(2183),
-      gb = Mb(26),
-      lb = Mb(3503),
-      Lb = Mb(37933),
-      Ib = Mb(37936),
-      Ob = Mb(35289),
-      Ub = Mb(35294),
-      tb = Mb(35309),
-      Cb = Mb(1364);
-    const Eb = (0, eb.memo)((function() {
-      var bb;
+    bt(35424);
+    var dt = bt(44),
+      qt = bt(1539),
+      Kt = bt(2063),
+      Wt = bt(2098),
+      Dt = bt(16),
+      Qt = bt(3364),
+      Ct = bt(38155),
+      Jt = bt(38159),
+      Vt = bt(35406),
+      pt = bt(35420),
+      It = bt(35434),
+      Tt = bt(1317);
+    const nt = (0, dt.memo)((function() {
+      var tt;
       const {
-        isTouchScreen: wb,
-        clientEscMenuOptions: Mb,
-        scriptedCameraFacing: pb,
-        crosshairShownOverride: Eb,
-        crosshairGameView: Bb
-      } = (0, gb.o)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), sb = (0, lb.k)("gunshotOrigin"), mb = (0, eb.useRef)(null), hb = (0, eb.useRef)(!1), [zb, xb] = (0, eb.useState)(Fb);
-      (0, Hb.e)("cameraZoomSet", xb), (0, eb.useEffect)((() => {
-        xb(Fb())
+        isTouchScreen: jt,
+        clientEscMenuOptions: bt,
+        scriptedCameraFacing: Kt,
+        crosshairShownOverride: nt,
+        crosshairGameView: rt
+      } = (0, Dt.m)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), it = (0, Qt.h)("gunshotOrigin"), Rt = (0, dt.useRef)(null), zt = (0, dt.useRef)(!1), [lt, Yt] = (0, dt.useState)(ot);
+      (0, qt.g)("cameraZoomSet", Yt), (0, dt.useEffect)((() => {
+        Yt(ot())
       }), []);
-      const jb = (0, Vb.h)("heldItemAim"),
-        rb = jb.gun,
-        Rb = (0, tb.f)(),
-        Db = (0, eb.useRef)(Rb);
-      Db.current = Rb;
-      const [cb, Yb] = (0, eb.useState)(!1);
-      (0, eb.useEffect)((() => (0, Ib.e)("crosshairAccuracy", Xb)), []), (0, Hb.e)("mouseState", (bb => {
+      const Nt = (0, Wt.g)("heldItemAim"),
+        Ot = Nt.gun,
+        St = (0, It.e)(),
+        Mt = (0, dt.useRef)(St);
+      Mt.current = St;
+      const [Ht, ct] = (0, dt.useState)(!1);
+      (0, dt.useEffect)((() => (0, Jt.e)("crosshairAccuracy", Bt)), []), (0, qt.g)("mouseState", (tt => {
         let {
-          isDown: wb
-        } = bb;
-        hb.current = wb, mb.current && (mb.current.style.transform = (0, Ub.c)(wb, Db.current.growOnClick)), "shapes" === Db.current.style && Yb(wb)
+          isDown: jt
+        } = tt;
+        zt.current = jt, Rt.current && (Rt.current.style.transform = (0, pt.h)(jt, Mt.current.growOnClick)), "shapes" === Mt.current.style && ct(jt)
       }));
-      const Zb = (0, Ob.i)(wb, Mb.touchActionButtons);
-      return (null !== (bb = (0, Lb.b)(Bb, Eb)) && void 0 !== bb ? bb : (0, Lb.i)(jb, zb > 1, Zb, sb)) ? "movement" === pb || "cursor" === pb ? null : (0, Cb.jsxs)(Cb.Fragment, {
-        children: [rb && (0, Cb.jsx)(Kb, {
-          custom: Rb.forGuns && "shapes" === Rb.style ? Rb : null,
-          touch: wb
-        }), !rb && (0, Cb.jsx)(Ub.b, {
-          settings: Rb,
-          touch: wb,
-          pressRef: mb,
-          pressed: "shapes" === Rb.style ? cb : hb.current
+      const st = (0, Vt.e)(jt, bt.touchActionButtons);
+      return (null !== (tt = (0, Ct.b)(rt, nt)) && void 0 !== tt ? tt : (0, Ct.e)(Nt, lt > 1, st, it)) ? "movement" === Kt || "cursor" === Kt ? null : (0, Tt.jsxs)(Tt.Fragment, {
+        children: [Ot && (0, Tt.jsx)(vt, {
+          custom: St.forGuns && "shapes" === St.style ? St : null,
+          touch: jt
+        }), !Ot && (0, Tt.jsx)(pt.d, {
+          settings: St,
+          touch: jt,
+          pressRef: Rt,
+          pressed: "shapes" === St.style ? Ht : zt.current
         })]
       }) : null
     }));
 
-    function Fb() {
-      return pb.gameBridge.lookup("cameraZoom", null)
+    function ot() {
+      return Kt.gameBridge.lookup("cameraZoom", null)
     }
-    const Bb = [{
+    const rt = [{
         current: null
       }, {
         current: null
@@ -155,359 +155,359 @@ export const modules = {
       }, {
         current: null
       }],
-      sb = {
+      it = {
         current: null
       },
-      mb = {
+      Rt = {
         current: null
       };
-    let hb = 0,
-      zb = 0;
+    let zt = 0,
+      lt = 0;
 
-    function Xb(bb) {
-      zb = bb, Bb[0].current || sb.current || mb.current ? jb(bb) : hb = bb
+    function Bt(tt) {
+      lt = tt, rt[0].current || it.current || Rt.current ? Nt(tt) : zt = tt
     }
 
-    function xb(bb) {
-      return ((0, Lb.f)(bb) - (0, Lb.f)(0)) * window.innerHeight / 100
+    function Yt(tt) {
+      return ((0, Ct.c)(tt) - (0, Ct.c)(0)) * window.innerHeight / 100
     }
 
-    function jb(bb) {
-      var wb;
-      if (null === (wb = mb.current) || void 0 === wb || wb.call(mb, xb(bb)), Bb[0].current) {
-        const wb = `${(0,Lb.f)(bb)}vh`;
-        Bb[0].current.style.transform = `translateX(calc(0px - ${wb}))`, Bb[1].current.style.transform = `translateX(calc(0px + ${wb}))`, Bb[2].current.style.transform = `translateY(calc(0px - ${wb}))`, Bb[3].current.style.transform = `translateY(calc(0px + ${wb}))`
+    function Nt(tt) {
+      var jt;
+      if (null === (jt = Rt.current) || void 0 === jt || jt.call(Rt, Yt(tt)), rt[0].current) {
+        const jt = `${(0,Ct.c)(tt)}vh`;
+        rt[0].current.style.transform = `translateX(calc(0px - ${jt}))`, rt[1].current.style.transform = `translateX(calc(0px + ${jt}))`, rt[2].current.style.transform = `translateY(calc(0px - ${jt}))`, rt[3].current.style.transform = `translateY(calc(0px + ${jt}))`
       }
-      sb.current && (sb.current.style.filter = `blur(${Math.round(bb/10)}px)`)
+      it.current && (it.current.style.filter = `blur(${Math.round(tt/10)}px)`)
     }
 
-    function Kb(bb) {
+    function vt(tt) {
       let {
-        custom: wb,
-        touch: Mb
-      } = bb;
-      const pb = (0, Hb.h)("aimingOverlay", "none"),
-        Vb = "1.2vh",
-        gb = "0.3vh";
-      (0, eb.useEffect)((() => {
-        hb && jb(hb)
+        custom: jt,
+        touch: bt
+      } = tt;
+      const Kt = (0, qt.j)("aimingOverlay", "none"),
+        Wt = "1.2vh",
+        Dt = "0.3vh";
+      (0, dt.useEffect)((() => {
+        zt && Nt(zt)
       }), []);
-      const lb = (0, eb.useRef)(null !== wb);
-      return (0, eb.useLayoutEffect)((() => {
-        var bb;
-        wb ? null === (bb = mb.current) || void 0 === bb || bb.call(mb, xb(zb)) : lb.current && jb(zb);
-        lb.current = null !== wb
-      }), [wb]), (0, Cb.jsxs)(Cb.Fragment, {
-        children: ["sniper" === pb && (0, Cb.jsxs)("div", {
-          ref: sb,
+      const Qt = (0, dt.useRef)(null !== jt);
+      return (0, dt.useLayoutEffect)((() => {
+        var tt;
+        jt ? null === (tt = Rt.current) || void 0 === tt || tt.call(Rt, Yt(lt)) : Qt.current && Nt(lt);
+        Qt.current = null !== jt
+      }), [jt]), (0, Tt.jsxs)(Tt.Fragment, {
+        children: ["sniper" === Kt && (0, Tt.jsxs)("div", {
+          ref: it,
           className: "GunCrosshairOverlayWrapper",
-          children: [(0, Cb.jsx)("div", {
+          children: [(0, Tt.jsx)("div", {
             className: "GunCrosshairOverlay"
-          }), (0, Cb.jsx)("div", {
+          }), (0, Tt.jsx)("div", {
             className: "GunCrosshairOverlayLine1"
-          }), (0, Cb.jsx)("div", {
+          }), (0, Tt.jsx)("div", {
             className: "GunCrosshairOverlayLine2"
-          }), (0, Cb.jsx)("div", {
+          }), (0, Tt.jsx)("div", {
             className: "GunCrosshairOverlayDot"
           })]
-        }), (0, Cb.jsxs)("div", {
+        }), (0, Tt.jsxs)("div", {
           className: "GunCrosshairWrapper",
           style: {
-            opacity: "sniper" === pb ? 0 : 1
+            opacity: "sniper" === Kt ? 0 : 1
           },
-          children: [wb && (0, Cb.jsx)(Ub.b, {
-            settings: wb,
-            touch: Mb,
-            spreadRef: mb
-          }), !wb && (0, Cb.jsxs)(Cb.Fragment, {
-            children: [(0, Cb.jsx)("div", {
+          children: [jt && (0, Tt.jsx)(pt.d, {
+            settings: jt,
+            touch: bt,
+            spreadRef: Rt
+          }), !jt && (0, Tt.jsxs)(Tt.Fragment, {
+            children: [(0, Tt.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Vb,
-                height: gb,
+                width: Wt,
+                height: Dt,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: Bb[0]
-            }), (0, Cb.jsx)("div", {
+              ref: rt[0]
+            }), (0, Tt.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Vb,
-                height: gb,
+                width: Wt,
+                height: Dt,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: Bb[1]
-            }), (0, Cb.jsx)("div", {
+              ref: rt[1]
+            }), (0, Tt.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: gb,
-                height: Vb,
+                width: Dt,
+                height: Wt,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: Bb[2]
-            }), (0, Cb.jsx)("div", {
+              ref: rt[2]
+            }), (0, Tt.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: gb,
-                height: Vb,
+                width: Dt,
+                height: Wt,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: Bb[3]
+              ref: rt[3]
             })]
           })]
         })]
       })
     }
   },
-  35320: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => pb
+  35445: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Kt
     });
-    var eb = Mb(5387),
-      Hb = Mb(5395);
+    var dt = bt(5287),
+      qt = bt(5289);
 
-    function pb(bb) {
+    function Kt(tt) {
       let {
-        children: wb,
-        showing: Mb,
-        globallyUniqueKey: pb,
-        alwaysMountChildren: Vb = !1,
-        doGameplayStartStopOnShow: gb = !0,
-        keepsMovement: lb = !1
-      } = bb;
-      return (0, Hb.d)(!0, Mb, pb, lb), (0, eb.b)(gb, Mb), Mb || Vb ? wb : null
+        children: jt,
+        showing: bt,
+        globallyUniqueKey: Kt,
+        alwaysMountChildren: Wt = !1,
+        doGameplayStartStopOnShow: Dt = !0,
+        keepsMovement: Qt = !1
+      } = tt;
+      return (0, qt.c)(!0, bt, Kt, Qt), (0, dt.e)(Dt, bt), bt || Wt ? jt : null
     }
   },
-  35294: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Eb,
-      c: () => Cb
+  35420: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => nt,
+      h: () => Tt
     });
-    Mb(35298);
-    var eb = Mb(1159),
-      Hb = Mb.n(eb),
-      pb = Mb(64),
-      Vb = Mb(35291);
+    bt(35424);
+    var dt = bt(1116),
+      qt = bt.n(dt),
+      Kt = bt(44),
+      Wt = bt(35412);
 
-    function gb(bb, wb) {
-      return Math.max(1, Math.round(bb * wb))
+    function Dt(tt, jt) {
+      return Math.max(1, Math.round(tt * jt))
     }
 
-    function lb(bb, wb) {
-      const Mb = wb * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        eb = function(bb, wb) {
-          if (bb.lines) return gb(bb.lineThickness, wb) % 2;
-          if (bb.dot) return gb(bb.dotSize, wb) % 2;
-          return Lb(bb, wb) % 2
-        }(bb, wb),
-        Hb = Ib(bb.lineThickness * Mb, eb),
-        pb = gb(bb.lineLength, Mb),
-        Vb = Math.round(bb.gap * Mb),
-        lb = bb.outline > 0 ? gb(bb.outline, Mb) : 0,
-        Ub = [];
-      if (bb.lines && (Ub.push({
-          x: Hb + Vb,
+    function Qt(tt, jt) {
+      const bt = jt * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        dt = function(tt, jt) {
+          if (tt.lines) return Dt(tt.lineThickness, jt) % 2;
+          if (tt.dot) return Dt(tt.dotSize, jt) % 2;
+          return Ct(tt, jt) % 2
+        }(tt, jt),
+        qt = Jt(tt.lineThickness * bt, dt),
+        Kt = Dt(tt.lineLength, bt),
+        Wt = Math.round(tt.gap * bt),
+        Qt = tt.outline > 0 ? Dt(tt.outline, bt) : 0,
+        pt = [];
+      if (tt.lines && (pt.push({
+          x: qt + Wt,
           y: 0,
-          w: pb,
-          h: Hb,
+          w: Kt,
+          h: qt,
           arm: "right"
-        }), Ub.push({
-          x: -Vb - pb,
+        }), pt.push({
+          x: -Wt - Kt,
           y: 0,
-          w: pb,
-          h: Hb,
+          w: Kt,
+          h: qt,
           arm: "left"
-        }), Ub.push({
+        }), pt.push({
           x: 0,
-          y: Hb + Vb,
-          w: Hb,
-          h: pb,
+          y: qt + Wt,
+          w: qt,
+          h: Kt,
           arm: "down"
-        }), bb.tStyle || Ub.push({
+        }), tt.tStyle || pt.push({
           x: 0,
-          y: -Vb - pb,
-          w: Hb,
-          h: pb,
+          y: -Wt - Kt,
+          w: qt,
+          h: Kt,
           arm: "up"
-        }), 0 === Vb && Ub.push({
+        }), 0 === Wt && pt.push({
           x: 0,
           y: 0,
-          w: Hb,
-          h: Hb
-        })), bb.dot) {
-        const wb = Ib(bb.dotSize * Mb, eb),
-          pb = bb.lines && 0 === Vb && bb.dotSize > bb.lineThickness ? Math.max(wb, Hb + 2) : wb,
-          gb = (Hb - pb) / 2;
-        Ub.push({
-          x: gb,
-          y: gb,
-          w: pb,
-          h: pb
+          w: qt,
+          h: qt
+        })), tt.dot) {
+        const jt = Jt(tt.dotSize * bt, dt),
+          Kt = tt.lines && 0 === Wt && tt.dotSize > tt.lineThickness ? Math.max(jt, qt + 2) : jt,
+          Dt = (qt - Kt) / 2;
+        pt.push({
+          x: Dt,
+          y: Dt,
+          w: Kt,
+          h: Kt
         })
       }
-      const tb = Ub.map((bb => ({
-        ...bb,
-        x: bb.x - lb,
-        y: bb.y - lb,
-        w: bb.w + 2 * lb,
-        h: bb.h + 2 * lb
+      const It = pt.map((tt => ({
+        ...tt,
+        x: tt.x - Qt,
+        y: tt.y - Qt,
+        w: tt.w + 2 * Qt,
+        h: tt.h + 2 * Qt
       })));
-      let Cb = null,
-        Eb = null;
-      if (bb.circle) {
-        const wb = gb(bb.circleThickness, Mb),
-          pb = function(bb, wb) {
-            return bb + (bb % 2 === wb ? 0 : 1)
-          }(Lb(bb, Mb), eb),
-          Vb = (Hb - pb) / 2;
-        Cb = Ob(Vb, pb, wb), lb > 0 && (Eb = Ob(Vb - lb, pb + 2 * lb, wb + 2 * lb))
+      let Tt = null,
+        nt = null;
+      if (tt.circle) {
+        const jt = Dt(tt.circleThickness, bt),
+          Kt = function(tt, jt) {
+            return tt + (tt % 2 === jt ? 0 : 1)
+          }(Ct(tt, bt), dt),
+          Wt = (qt - Kt) / 2;
+        Tt = Vt(Wt, Kt, jt), Qt > 0 && (nt = Vt(Wt - Qt, Kt + 2 * Qt, jt + 2 * Qt))
       }
       return {
-        cell: Hb,
-        fills: Ub,
-        outlines: lb > 0 ? tb : [],
-        ring: Cb,
-        ringOutline: Eb
+        cell: qt,
+        fills: pt,
+        outlines: Qt > 0 ? It : [],
+        ring: Tt,
+        ringOutline: nt
       }
     }
 
-    function Lb(bb, wb) {
-      return Math.round(bb.circleRadius * wb * 2 + gb(bb.circleThickness, wb))
+    function Ct(tt, jt) {
+      return Math.round(tt.circleRadius * jt * 2 + Dt(tt.circleThickness, jt))
     }
 
-    function Ib(bb, wb) {
-      return Math.max(2 - wb, 2 * Math.round((bb - wb) / 2) + wb)
+    function Jt(tt, jt) {
+      return Math.max(2 - jt, 2 * Math.round((tt - jt) / 2) + jt)
     }
 
-    function Ob(bb, wb, Mb) {
-      const eb = 2 * Mb >= wb - 1;
+    function Vt(tt, jt, bt) {
+      const dt = 2 * bt >= jt - 1;
       return {
-        x: bb,
-        y: bb,
-        size: wb,
-        border: Math.min(Mb, Math.floor(wb / 2)),
-        filled: eb
+        x: tt,
+        y: tt,
+        size: jt,
+        border: Math.min(bt, Math.floor(jt / 2)),
+        filled: dt
       }
     }
-    var Ub = Mb(1364);
-    const tb = 1.4;
+    var pt = bt(1317);
+    const It = 1.4;
 
-    function Cb(bb, wb) {
-      return bb && wb ? `scale(${tb})` : "scale(1)"
+    function Tt(tt, jt) {
+      return tt && jt ? `scale(${It})` : "scale(1)"
     }
 
-    function Eb(bb) {
-      return "classic" === bb.settings.style ? (0, Ub.jsx)(sb, {
-        ...bb
-      }) : (0, Ub.jsx)(Kb, {
-        ...bb
+    function nt(tt) {
+      return "classic" === tt.settings.style ? (0, pt.jsx)(it, {
+        ...tt
+      }) : (0, pt.jsx)(vt, {
+        ...tt
       })
     }
-    const Fb = .125;
+    const ot = .125;
 
-    function Bb(bb, wb) {
-      const Mb = {};
-      if (bb.color !== Vb.e.color && (Mb.color = (0, Vb.h)(bb.color)), bb.opacity !== Vb.e.opacity && (Mb.opacity = bb.opacity / 100), bb.outline !== Vb.e.outline || bb.outlineColor !== Vb.e.outlineColor) {
-        const wb = bb.outline,
-          eb = (0, Vb.h)(bb.outlineColor);
-        Mb.textShadow = wb > 0 ? `-${wb}px 0 ${eb}, 0 ${wb}px ${eb}, ${wb}px 0 ${eb}, 0 -${wb}px ${eb}` : "none"
+    function rt(tt, jt) {
+      const bt = {};
+      if (tt.color !== Wt.h.color && (bt.color = (0, Wt.o)(tt.color)), tt.opacity !== Wt.h.opacity && (bt.opacity = tt.opacity / 100), tt.outline !== Wt.h.outline || tt.outlineColor !== Wt.h.outlineColor) {
+        const jt = tt.outline,
+          dt = (0, Wt.o)(tt.outlineColor);
+        bt.textShadow = jt > 0 ? `-${jt}px 0 ${dt}, 0 ${jt}px ${dt}, ${jt}px 0 ${dt}, 0 -${jt}px ${dt}` : "none"
       }
-      if (bb.size !== Vb.e.size) {
-        const eb = bb.size / 100;
-        Mb.fontSize = wb ? `calc(max(1.3rem, 18px) * ${eb})` : `calc(1.3rem * ${eb})`, Mb.marginTop = `-${Fb}em`, Mb.transformOrigin = `50% calc(50% + ${Fb}em)`
+      if (tt.size !== Wt.h.size) {
+        const dt = tt.size / 100;
+        bt.fontSize = jt ? `calc(max(1.3rem, 18px) * ${dt})` : `calc(1.3rem * ${dt})`, bt.marginTop = `-${ot}em`, bt.transformOrigin = `50% calc(50% + ${ot}em)`
       }
-      return Mb
+      return bt
     }
 
-    function sb(bb) {
+    function it(tt) {
       let {
-        settings: wb,
-        touch: Mb,
-        inPreview: eb,
-        inEditor: pb,
-        pressed: Vb = !1,
-        pressRef: gb
-      } = bb;
-      return (0, Ub.jsx)("div", {
-        className: Hb()("Crosshair", {
-          Touch: Mb,
-          CrosshairInPreview: eb,
-          CrosshairInEditor: pb || eb
+        settings: jt,
+        touch: bt,
+        inPreview: dt,
+        inEditor: Kt,
+        pressed: Wt = !1,
+        pressRef: Dt
+      } = tt;
+      return (0, pt.jsx)("div", {
+        className: qt()("Crosshair", {
+          Touch: bt,
+          CrosshairInPreview: dt,
+          CrosshairInEditor: Kt || dt
         }),
-        ref: gb,
+        ref: Dt,
         style: {
-          transform: Cb(Vb, wb.growOnClick),
-          ...Bb(wb, Mb)
+          transform: Tt(Wt, jt.growOnClick),
+          ...rt(jt, bt)
         },
         children: "+"
       })
     }
 
-    function mb(bb, wb) {
-      return bb / wb + "px"
+    function Rt(tt, jt) {
+      return tt / jt + "px"
     }
 
-    function hb(bb, wb, Mb, eb) {
+    function zt(tt, jt, bt, dt) {
       return {
-        ...xb(bb, wb, Mb),
-        width: mb(bb.w, Mb),
-        height: mb(bb.h, Mb),
-        background: eb
+        ...Yt(tt, jt, bt),
+        width: Rt(tt.w, bt),
+        height: Rt(tt.h, bt),
+        background: dt
       }
     }
 
-    function zb(bb, wb, Mb) {
+    function lt(tt, jt, bt) {
       return {
-        left: mb(bb.x, wb),
-        top: mb(bb.y, wb),
-        width: mb(bb.size, wb),
-        height: mb(bb.size, wb),
-        borderWidth: mb(bb.border, wb),
-        borderColor: Mb,
-        background: bb.filled ? Mb : void 0
+        left: Rt(tt.x, jt),
+        top: Rt(tt.y, jt),
+        width: Rt(tt.size, jt),
+        height: Rt(tt.size, jt),
+        borderWidth: Rt(tt.border, jt),
+        borderColor: bt,
+        background: tt.filled ? bt : void 0
       }
     }
-    const Xb = {
+    const Bt = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function xb(bb, wb, Mb) {
-      const [eb, Hb] = bb.arm ? Xb[bb.arm] : [0, 0], pb = Math.round(wb * Mb);
+    function Yt(tt, jt, bt) {
+      const [dt, qt] = tt.arm ? Bt[tt.arm] : [0, 0], Kt = Math.round(jt * bt);
       return {
-        left: mb(bb.x + eb * pb, Mb),
-        top: mb(bb.y + Hb * pb, Mb)
+        left: Rt(tt.x + dt * Kt, bt),
+        top: Rt(tt.y + qt * Kt, bt)
       }
     }
 
-    function jb(bb) {
-      return bb.arm ? {
-        "data-arm": bb.arm,
-        "data-x": bb.x,
-        "data-y": bb.y
+    function Nt(tt) {
+      return tt.arm ? {
+        "data-arm": tt.arm,
+        "data-x": tt.x,
+        "data-y": tt.y
       } : {}
     }
 
-    function Kb(bb) {
+    function vt(tt) {
       let {
-        settings: wb,
-        inPreview: Mb,
-        inEditor: eb,
-        pressed: gb = !1,
-        spread: Lb,
-        spreadRef: Ib
-      } = bb;
-      const Ob = (0, pb.useRef)(null),
+        settings: jt,
+        inPreview: bt,
+        inEditor: dt,
+        pressed: Dt = !1,
+        spread: Ct,
+        spreadRef: Jt
+      } = tt;
+      const Vt = (0, Kt.useRef)(null),
         {
-          box: Cb,
-          dpr: Eb
-        } = function(bb) {
-          const [wb, Mb] = (0, pb.useState)({
+          box: Tt,
+          dpr: nt
+        } = function(tt) {
+          const [jt, bt] = (0, Kt.useState)({
             box: {
               left: 0,
               top: 0,
@@ -516,200 +516,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, pb.useLayoutEffect)((() => {
-            const wb = bb.current;
-            if (!wb) return;
-            const eb = () => {
-              const bb = wb.getBoundingClientRect(),
-                eb = window.devicePixelRatio || 1;
-              Mb((wb => wb.dpr === eb && wb.box.left === bb.left && wb.box.top === bb.top && wb.box.width === bb.width && wb.box.height === bb.height ? wb : {
+          return (0, Kt.useLayoutEffect)((() => {
+            const jt = tt.current;
+            if (!jt) return;
+            const dt = () => {
+              const tt = jt.getBoundingClientRect(),
+                dt = window.devicePixelRatio || 1;
+              bt((jt => jt.dpr === dt && jt.box.left === tt.left && jt.box.top === tt.top && jt.box.width === tt.width && jt.box.height === tt.height ? jt : {
                 box: {
-                  left: bb.left,
-                  top: bb.top,
-                  width: bb.width,
-                  height: bb.height
+                  left: tt.left,
+                  top: tt.top,
+                  width: tt.width,
+                  height: tt.height
                 },
-                dpr: eb
+                dpr: dt
               }))
             };
-            eb();
-            const Hb = new ResizeObserver(eb);
-            return Hb.observe(wb), window.addEventListener("resize", eb), window.addEventListener("scroll", eb, !0), () => {
-              Hb.disconnect(), window.removeEventListener("resize", eb), window.removeEventListener("scroll", eb, !0)
+            dt();
+            const qt = new ResizeObserver(dt);
+            return qt.observe(jt), window.addEventListener("resize", dt), window.addEventListener("scroll", dt, !0), () => {
+              qt.disconnect(), window.removeEventListener("resize", dt), window.removeEventListener("scroll", dt, !0)
             }
-          }), [bb]), wb
-        }(Ob),
-        Fb = (0, pb.useRef)(Eb);
-      Fb.current = Eb;
-      const Bb = lb(wb, Eb, gb && wb.growOnClick ? tb : 1),
-        sb = function(bb, wb, Mb) {
-          const eb = Math.round((bb.left + bb.width / 2) * Mb - wb / 2),
-            Hb = Math.round((bb.top + bb.height / 2) * Mb - wb / 2);
+          }), [tt]), jt
+        }(Vt),
+        ot = (0, Kt.useRef)(nt);
+      ot.current = nt;
+      const rt = Qt(jt, nt, Dt && jt.growOnClick ? It : 1),
+        it = function(tt, jt, bt) {
+          const dt = Math.round((tt.left + tt.width / 2) * bt - jt / 2),
+            qt = Math.round((tt.top + tt.height / 2) * bt - jt / 2);
           return {
-            x: eb / Mb - bb.left,
-            y: Hb / Mb - bb.top
+            x: dt / bt - tt.left,
+            y: qt / bt - tt.top
           }
-        }(Cb, Bb.cell, Eb),
-        mb = (0, Vb.h)(wb.color),
-        Xb = (0, Vb.h)(wb.outlineColor),
-        Kb = (0, pb.useRef)(0);
-      (0, pb.useLayoutEffect)((() => {
-        if (Ib) return Ib.current = bb => {
-          var wb;
-          Kb.current = bb, null === (wb = Ob.current) || void 0 === wb || wb.querySelectorAll("[data-arm]").forEach((wb => {
-            Object.assign(wb.style, xb(function(bb) {
+        }(Tt, rt.cell, nt),
+        Rt = (0, Wt.o)(jt.color),
+        Bt = (0, Wt.o)(jt.outlineColor),
+        vt = (0, Kt.useRef)(0);
+      (0, Kt.useLayoutEffect)((() => {
+        if (Jt) return Jt.current = tt => {
+          var jt;
+          vt.current = tt, null === (jt = Vt.current) || void 0 === jt || jt.querySelectorAll("[data-arm]").forEach((jt => {
+            Object.assign(jt.style, Yt(function(tt) {
               return {
-                x: Number(bb.dataset.x),
-                y: Number(bb.dataset.y),
-                arm: bb.dataset.arm
+                x: Number(tt.dataset.x),
+                y: Number(tt.dataset.y),
+                arm: tt.dataset.arm
               }
-            }(wb), bb, Fb.current))
+            }(jt), tt, ot.current))
           }))
         }, () => {
-          Ib.current = null
+          Jt.current = null
         }
-      }), [Ib]);
-      const rb = null !== Lb && void 0 !== Lb ? Lb : Kb.current;
-      return (0, Ub.jsx)("div", {
-        ref: Ob,
-        className: Hb()("CrosshairShapes", {
-          CrosshairInPreview: Mb,
-          CrosshairInEditor: eb || Mb,
-          CrosshairSpreads: void 0 !== Ib
+      }), [Jt]);
+      const Ot = null !== Ct && void 0 !== Ct ? Ct : vt.current;
+      return (0, pt.jsx)("div", {
+        ref: Vt,
+        className: qt()("CrosshairShapes", {
+          CrosshairInPreview: bt,
+          CrosshairInEditor: dt || bt,
+          CrosshairSpreads: void 0 !== Jt
         }),
-        children: (0, Ub.jsx)("div", {
+        children: (0, pt.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: sb.x,
-            top: sb.y,
-            opacity: wb.opacity / 100
+            left: it.x,
+            top: it.y,
+            opacity: jt.opacity / 100
           },
-          children: (0, Ub.jsxs)("div", {
+          children: (0, pt.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [Bb.ringOutline && (0, Ub.jsx)("div", {
+            children: [rt.ringOutline && (0, pt.jsx)("div", {
               className: "CrosshairRing",
-              style: zb(Bb.ringOutline, Eb, Xb)
-            }), Bb.outlines.map(((bb, wb) => (0, Ub.jsx)("div", {
+              style: lt(rt.ringOutline, nt, Bt)
+            }), rt.outlines.map(((tt, jt) => (0, pt.jsx)("div", {
               className: "CrosshairPart",
-              ...jb(bb),
-              style: hb(bb, rb, Eb, Xb)
-            }, `o${wb}`))), Bb.ring && (0, Ub.jsx)("div", {
+              ...Nt(tt),
+              style: zt(tt, Ot, nt, Bt)
+            }, `o${jt}`))), rt.ring && (0, pt.jsx)("div", {
               className: "CrosshairRing",
-              style: zb(Bb.ring, Eb, mb)
-            }), Bb.fills.map(((bb, wb) => (0, Ub.jsx)("div", {
+              style: lt(rt.ring, nt, Rt)
+            }), rt.fills.map(((tt, jt) => (0, pt.jsx)("div", {
               className: "CrosshairPart",
-              ...jb(bb),
-              style: hb(bb, rb, Eb, mb)
-            }, `f${wb}`)))]
+              ...Nt(tt),
+              style: zt(tt, Ot, nt, Rt)
+            }, `f${jt}`)))]
           })
         })
       })
     }
   },
-  35305: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Ib,
-      e: () => Fb,
-      g: () => Eb
+  35426: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Jt,
+      f: () => ot,
+      h: () => nt
     });
-    var eb = Mb(35291);
-    const Hb = "XH1-",
-      pb = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      Vb = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      gb = ["color", "outlineColor"],
-      lb = 1 + 3 * gb.length + Vb.length + 1,
-      Lb = Math.ceil(8 * lb / Math.log2(62)),
-      Ib = Hb.length + Lb;
+    var dt = bt(35412);
+    const qt = "XH1-",
+      Kt = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      Wt = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      Dt = ["color", "outlineColor"],
+      Qt = 1 + 3 * Dt.length + Wt.length + 1,
+      Ct = Math.ceil(8 * Qt / Math.log2(62)),
+      Jt = qt.length + Ct;
 
-    function Ob(bb) {
-      let wb = 90;
-      for (const Mb of bb) wb = 31 * wb + Mb & 255;
-      return wb
+    function Vt(tt) {
+      let jt = 90;
+      for (const bt of tt) jt = 31 * jt + bt & 255;
+      return jt
     }
-    const Ub = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      tb = BigInt(Ub.length);
+    const pt = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      It = BigInt(pt.length);
 
-    function Cb(bb, wb) {
-      let Mb = 0n;
-      for (const Hb of bb) {
-        const bb = Ub.indexOf(Hb);
-        if (bb < 0) return null;
-        Mb = Mb * tb + BigInt(bb)
+    function Tt(tt, jt) {
+      let bt = 0n;
+      for (const qt of tt) {
+        const tt = pt.indexOf(qt);
+        if (tt < 0) return null;
+        bt = bt * It + BigInt(tt)
       }
-      if (Mb >> BigInt(8 * wb) !== 0n) return null;
-      const eb = [];
-      for (let Hb = 0; Hb < wb; Hb++) eb.unshift(Number(0xffn & Mb)), Mb >>= 8n;
-      return eb
+      if (bt >> BigInt(8 * jt) !== 0n) return null;
+      const dt = [];
+      for (let qt = 0; qt < jt; qt++) dt.unshift(Number(0xffn & bt)), bt >>= 8n;
+      return dt
     }
 
-    function Eb(bb) {
-      let wb = "shapes" === bb.style ? 1 : 0;
-      pb.forEach(((Mb, eb) => {
-        bb[Mb] && (wb |= 1 << eb + 1)
+    function nt(tt) {
+      let jt = "shapes" === tt.style ? 1 : 0;
+      Kt.forEach(((bt, dt) => {
+        tt[bt] && (jt |= 1 << dt + 1)
       }));
-      const Mb = [wb];
-      for (const Hb of gb) {
-        const wb = (0, eb.f)(Hb, bb[Hb]);
-        Mb.push(wb >> 16 & 255, wb >> 8 & 255, 255 & wb)
+      const bt = [jt];
+      for (const qt of Dt) {
+        const jt = (0, dt.k)(qt, tt[qt]);
+        bt.push(jt >> 16 & 255, jt >> 8 & 255, 255 & jt)
       }
-      for (const Hb of Vb) {
+      for (const qt of Wt) {
         const {
-          min: wb,
-          step: pb
-        } = eb.c[Hb];
-        Mb.push(Math.round(((0, eb.f)(Hb, bb[Hb]) - wb) / pb))
+          min: jt,
+          step: Kt
+        } = dt.d[qt];
+        bt.push(Math.round(((0, dt.k)(qt, tt[qt]) - jt) / Kt))
       }
-      return Mb.push(Ob(Mb)), Hb + function(bb, wb) {
-        let Mb = 0n;
-        for (const Hb of bb) Mb = Mb << 8n | BigInt(Hb);
-        let eb = "";
-        for (let Hb = 0; Hb < wb; Hb++) eb = Ub[Number(Mb % tb)] + eb, Mb /= tb;
-        return eb
-      }(Mb, Lb)
+      return bt.push(Vt(bt)), qt + function(tt, jt) {
+        let bt = 0n;
+        for (const qt of tt) bt = bt << 8n | BigInt(qt);
+        let dt = "";
+        for (let qt = 0; qt < jt; qt++) dt = pt[Number(bt % It)] + dt, bt /= It;
+        return dt
+      }(bt, Ct)
     }
 
-    function Fb(bb) {
-      for (const wb of bb.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${Lb}})`, "gi"))) {
-        const bb = Bb(Cb(wb[1], lb));
-        if (bb) return bb
+    function ot(tt) {
+      for (const jt of tt.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${Ct}})`, "gi"))) {
+        const tt = rt(Tt(jt[1], Qt));
+        if (tt) return tt
       }
       return null
     }
 
-    function Bb(bb) {
-      if (!bb || bb.length !== lb || Ob(bb.slice(0, -1)) !== bb[bb.length - 1]) return null;
-      const wb = bb[0],
-        Mb = {
-          ...eb.e,
-          style: 1 & wb ? "shapes" : "classic"
+    function rt(tt) {
+      if (!tt || tt.length !== Qt || Vt(tt.slice(0, -1)) !== tt[tt.length - 1]) return null;
+      const jt = tt[0],
+        bt = {
+          ...dt.h,
+          style: 1 & jt ? "shapes" : "classic"
         };
-      pb.forEach(((bb, eb) => {
-        Mb[bb] = 0 !== (wb & 1 << eb + 1)
+      Kt.forEach(((tt, dt) => {
+        bt[tt] = 0 !== (jt & 1 << dt + 1)
       }));
-      let Hb = 1;
-      for (const eb of gb) Mb[eb] = bb[Hb] << 16 | bb[Hb + 1] << 8 | bb[Hb + 2], Hb += 3;
-      for (const pb of Vb) {
+      let qt = 1;
+      for (const dt of Dt) bt[dt] = tt[qt] << 16 | tt[qt + 1] << 8 | tt[qt + 2], qt += 3;
+      for (const Kt of Wt) {
         const {
-          min: wb,
-          step: Vb
-        } = eb.c[pb];
-        Mb[pb] = (0, eb.f)(pb, wb + bb[Hb] * Vb), Hb++
+          min: jt,
+          step: Wt
+        } = dt.d[Kt];
+        bt[Kt] = (0, dt.k)(Kt, jt + tt[qt] * Wt), qt++
       }
-      return Mb
+      return bt
     }
   },
-  35291: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => eb,
-      e: () => Hb,
-      f: () => pb,
-      h: () => Lb,
-      k: () => lb,
-      n: () => Ib,
-      p: () => gb,
-      q: () => Vb
+  35412: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => dt,
+      h: () => qt,
+      k: () => Kt,
+      o: () => Ct,
+      s: () => Qt,
+      t: () => Jt,
+      x: () => Dt,
+      z: () => Wt
     });
-    const eb = {
+    const dt = {
         opacity: {
           min: 5,
           max: 100,
@@ -766,7 +766,7 @@ export const modules = {
           step: 1
         }
       },
-      Hb = Object.freeze({
+      qt = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -787,533 +787,533 @@ export const modules = {
         forGuns: !1
       });
 
-    function pb(bb, wb) {
-      var Mb;
+    function Kt(tt, jt) {
+      var bt;
       const {
-        min: pb,
-        max: Vb,
-        step: gb
-      } = eb[bb];
-      if (!Number.isFinite(wb)) return Hb[bb];
-      const lb = (null !== (Mb = String(gb).split(".")[1]) && void 0 !== Mb ? Mb : "").length,
-        Lb = Number((Math.round(wb / gb) * gb).toFixed(lb));
-      return Math.min(Vb, Math.max(pb, Lb))
+        min: Kt,
+        max: Wt,
+        step: Dt
+      } = dt[tt];
+      if (!Number.isFinite(jt)) return qt[tt];
+      const Qt = (null !== (bt = String(Dt).split(".")[1]) && void 0 !== bt ? bt : "").length,
+        Ct = Number((Math.round(jt / Dt) * Dt).toFixed(Qt));
+      return Math.min(Wt, Math.max(Kt, Ct))
     }
 
-    function Vb(bb, wb, Mb) {
-      const eb = "number" === typeof Mb ? pb(wb, Mb) : Mb;
+    function Wt(tt, jt, bt) {
+      const dt = "number" === typeof bt ? Kt(jt, bt) : bt;
       return {
-        ...bb,
-        [wb]: eb
+        ...tt,
+        [jt]: dt
       }
     }
 
-    function gb(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(Hb).every((eb => Mb.includes(eb) || bb[eb] === wb[eb]))
+    function Dt(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(qt).every((dt => bt.includes(dt) || tt[dt] === jt[dt]))
     }
 
-    function lb(bb) {
-      return gb(bb, Hb)
+    function Qt(tt) {
+      return Dt(tt, qt)
     }
 
-    function Lb(bb) {
-      return `#${bb.toString(16).padStart(6,"0")}`
+    function Ct(tt) {
+      return `#${tt.toString(16).padStart(6,"0")}`
     }
 
-    function Ib(bb) {
-      const wb = /^#?([0-9a-f]{6})$/i.exec(bb.trim());
-      return wb ? parseInt(wb[1], 16) : null
+    function Jt(tt) {
+      const jt = /^#?([0-9a-f]{6})$/i.exec(tt.trim());
+      return jt ? parseInt(jt[1], 16) : null
     }
   },
-  35309: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Ob,
-      f: () => Ub
+  35434: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Vt,
+      e: () => pt
     });
-    var eb = Mb(64),
-      Hb = Mb(43),
-      pb = Mb(35305),
-      Vb = Mb(35291);
-    const gb = "crosshairCode";
-    let lb = null;
-    const Lb = new Set;
+    var dt = bt(44),
+      qt = bt(27),
+      Kt = bt(35426),
+      Wt = bt(35412);
+    const Dt = "crosshairCode";
+    let Qt = null;
+    const Ct = new Set;
 
-    function Ib() {
-      if (null === lb) {
-        var bb;
-        const wb = Hb.i.getItem(gb);
-        lb = null !== (bb = "string" === typeof wb ? (0, pb.e)(wb) : null) && void 0 !== bb ? bb : Vb.e
+    function Jt() {
+      if (null === Qt) {
+        var tt;
+        const jt = qt.f.getItem(Dt);
+        Qt = null !== (tt = "string" === typeof jt ? (0, Kt.f)(jt) : null) && void 0 !== tt ? tt : Wt.h
       }
-      return lb
+      return Qt
     }
 
-    function Ob(bb) {
-      lb = bb, (0, Vb.k)(bb) ? Hb.i.removeItem(gb) : Hb.i.setItem(gb, (0, pb.g)(bb));
-      for (const wb of Lb) wb()
+    function Vt(tt) {
+      Qt = tt, (0, Wt.s)(tt) ? qt.f.removeItem(Dt) : qt.f.setItem(Dt, (0, Kt.h)(tt));
+      for (const jt of Ct) jt()
     }
 
-    function Ub() {
-      const [bb, wb] = (0, eb.useState)(Ib);
-      return (0, eb.useEffect)((() => {
-        const bb = () => {
-          wb(Ib())
+    function pt() {
+      const [tt, jt] = (0, dt.useState)(Jt);
+      return (0, dt.useEffect)((() => {
+        const tt = () => {
+          jt(Jt())
         };
-        return bb(), Mb = bb, Lb.add(Mb), () => {
-          Lb.delete(Mb)
+        return tt(), bt = tt, Ct.add(bt), () => {
+          Ct.delete(bt)
         };
-        var Mb
-      }), []), bb
+        var bt
+      }), []), tt
     }
   },
-  10292: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Hb,
-      e: () => Vb
+  10117: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => qt,
+      e: () => Wt
     });
-    var eb = Mb(214);
-    class Hb {
+    var dt = bt(175);
+    class qt {
       constructor() {
         this.marks = new Map, this.fromTap = !1
       }
-      mark(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(bb) || this.marks.set(bb, wb)
+      mark(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(tt) || this.marks.set(tt, jt)
       }
       marked() {
-        return eb.R.flatMap((bb => {
-          var wb;
-          const Mb = null !== (wb = this.marks.get(bb)) && void 0 !== wb ? wb : pb.marks.get(bb);
-          return void 0 === Mb ? [] : [
-            [bb, Mb]
+        return dt.P.flatMap((tt => {
+          var jt;
+          const bt = null !== (jt = this.marks.get(tt)) && void 0 !== jt ? jt : Kt.marks.get(tt);
+          return void 0 === bt ? [] : [
+            [tt, bt]
           ]
         }))
       }
     }
-    const pb = new Hb;
+    const Kt = new qt;
 
-    function Vb(bb) {
-      pb.mark(bb)
+    function Wt(tt) {
+      Kt.mark(tt)
     }
   },
-  37933: (bb, wb, Mb) => {
-    function eb(bb, wb, Mb, eb) {
-      return !(Mb && !bb.aimable) && (!wb || bb.gun && "head" !== eb)
+  38155: (tt, jt, bt) => {
+    function dt(tt, jt, bt, dt) {
+      return !(bt && !tt.aimable) && (!jt || tt.gun && "head" !== dt)
     }
 
-    function Hb(bb) {
-      return Math.max(.1 * bb, 1)
+    function qt(tt) {
+      return Math.max(.1 * tt, 1)
     }
 
-    function pb(bb, wb) {
-      return !bb && wb
+    function Kt(tt, jt) {
+      return !tt && jt
     }
-    Mb.d(wb, {
-      b: () => pb,
-      f: () => Hb,
-      i: () => eb
+    bt.d(jt, {
+      b: () => Kt,
+      c: () => qt,
+      e: () => dt
     })
   },
-  37936: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => gb,
-      e: () => Vb
+  38159: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Dt,
+      e: () => Wt
     });
-    let eb = null;
-    const Hb = {
+    let dt = null;
+    const qt = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      pb = {
-        crosshairAccuracy: bb => {
-          const wb = Hb.crosshairAccuracy.at(-1);
-          wb ? wb.hook(bb) : eb = bb
+      Kt = {
+        crosshairAccuracy: tt => {
+          const jt = qt.crosshairAccuracy.at(-1);
+          jt ? jt.hook(tt) : dt = tt
         },
-        turnDamageIndicators: bb => {
-          var wb;
-          null === (wb = Hb.turnDamageIndicators.at(-1)) || void 0 === wb || wb.hook(bb)
+        turnDamageIndicators: tt => {
+          var jt;
+          null === (jt = qt.turnDamageIndicators.at(-1)) || void 0 === jt || jt.hook(tt)
         },
-        turnSoundCues: bb => {
-          var wb;
-          null === (wb = Hb.turnSoundCues.at(-1)) || void 0 === wb || wb.hook(bb)
+        turnSoundCues: tt => {
+          var jt;
+          null === (jt = qt.turnSoundCues.at(-1)) || void 0 === jt || jt.hook(tt)
         }
       };
 
-    function Vb(bb, wb) {
-      const Mb = {
-          hook: wb
+    function Wt(tt, jt) {
+      const bt = {
+          hook: jt
         },
-        Vb = Hb[bb];
-      if (Vb.push(Mb), "crosshairAccuracy" === bb && null !== eb) {
-        const bb = eb;
-        eb = null, pb.crosshairAccuracy(bb)
+        Wt = qt[tt];
+      if (Wt.push(bt), "crosshairAccuracy" === tt && null !== dt) {
+        const tt = dt;
+        dt = null, Kt.crosshairAccuracy(tt)
       }
       return () => {
-        const bb = Vb.indexOf(Mb); - 1 !== bb && Vb.splice(bb, 1)
+        const tt = Wt.indexOf(bt); - 1 !== tt && Wt.splice(tt, 1)
       }
     }
 
-    function gb() {
-      return pb
+    function Dt() {
+      return Kt
     }
   },
-  35289: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => pb,
-      i: () => Hb
+  35406: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Kt,
+      e: () => qt
     });
-    var eb = Mb(26);
+    var dt = bt(16);
 
-    function Hb(bb, wb) {
-      return bb && !wb
+    function qt(tt, jt) {
+      return tt && !jt
     }
 
-    function pb() {
-      return Hb(eb.c.get("isTouchScreen"), eb.c.get("clientEscMenuOptions").touchActionButtons)
+    function Kt() {
+      return qt(dt.e.get("isTouchScreen"), dt.e.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  10064: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => pb,
-      g: () => Hb
+  9865: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Kt,
+      g: () => qt
     });
-    let eb = null;
-    const Hb = function(bb) {
-        const wb = {
-          cycle: bb,
+    let dt = null;
+    const qt = function(tt) {
+        const jt = {
+          cycle: tt,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return eb = wb, () => {
-          eb === wb && (eb = null)
+        return dt = jt, () => {
+          dt === jt && (dt = null)
         }
       },
-      pb = () => {
-        var bb;
-        return null !== (bb = eb) && void 0 !== bb && bb.canCycle() ? eb.cycle : null
+      Kt = () => {
+        var tt;
+        return null !== (tt = dt) && void 0 !== tt && tt.canCycle() ? dt.cycle : null
       }
   },
-  37646: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => pb,
-      g: () => lb,
-      i: () => Vb
+  37833: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Kt,
+      c: () => Qt,
+      d: () => Wt
     });
-    var eb = Mb(661),
-      Hb = Mb(2451);
+    var dt = bt(645),
+      qt = bt(2381);
 
-    function pb(bb) {
-      return bb === (0, Hb.h)().HJ ? (0, Hb.h)().VJ : bb
+    function Kt(tt) {
+      return tt === (0, qt.g)().mG ? (0, qt.g)().xG : tt
     }
 
-    function Vb(bb) {
-      return !(0, eb.K)(bb) && pb(bb) === (0, Hb.h)().VJ
+    function Wt(tt) {
+      return !(0, dt.C)(tt) && Kt(tt) === (0, qt.g)().xG
     }
-    const gb = "gravity";
+    const Dt = "gravity";
 
-    function lb() {
-      return (0, Hb.h)().physics[gb][1]
+    function Qt() {
+      return (0, qt.g)().physics[Dt][1]
     }
   },
-  37737: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      InGameUi: () => Kb.e,
-      LobbyLeaderboard: () => rb.b,
-      loadCharacterCustomisationUI: () => Rb,
-      loadCharacterPreview: () => Db,
-      matchmakeAndPlay: () => fb,
-      matchmakeForAhead: () => gb.c,
-      setUpGame: () => cb
+  37929: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      InGameUi: () => vt.c,
+      LobbyLeaderboard: () => Ot.c,
+      loadCharacterCustomisationUI: () => St,
+      loadCharacterPreview: () => Mt,
+      matchmakeAndPlay: () => mt,
+      matchmakeForAhead: () => Dt.g,
+      setUpGame: () => Ht
     });
-    var eb = Mb(1319),
-      Hb = Mb(192),
-      pb = Mb(26),
-      Vb = Mb(37742),
-      gb = Mb(37744),
-      lb = Mb(2167),
-      Lb = Mb(37776);
+    var dt = bt(1265),
+      qt = bt(142),
+      Kt = bt(16),
+      Wt = bt(37938),
+      Dt = bt(37947),
+      Qt = bt(2085),
+      Ct = bt(37996);
 
-    function Ib() {
-      return !1 !== lb.c.get("canCustomiseChar")
+    function Jt() {
+      return !1 !== Qt.e.get("canCustomiseChar")
     }
-    let Ob = !1;
-    var Ub = Mb(1447),
-      tb = Mb(5514),
-      Cb = Mb(1321),
-      Eb = Mb(294),
-      Fb = Mb(4967),
-      Bb = Mb(5511),
-      sb = Mb(10286);
+    let Vt = !1;
+    var pt = bt(1403),
+      It = bt(5410),
+      Tt = bt(1274),
+      nt = bt(242),
+      ot = bt(4841),
+      rt = bt(5405),
+      it = bt(10112);
 
-    function mb() {
-      return function(bb) {
-        var wb;
-        return !0 !== (null === bb || void 0 === bb ? void 0 : bb.saveData) && !/2g$/.test(null !== (wb = null === bb || void 0 === bb ? void 0 : bb.effectiveType) && void 0 !== wb ? wb : "")
+    function Rt() {
+      return function(tt) {
+        var jt;
+        return !0 !== (null === tt || void 0 === tt ? void 0 : tt.saveData) && !/2g$/.test(null !== (jt = null === tt || void 0 === tt ? void 0 : tt.effectiveType) && void 0 !== jt ? jt : "")
       }(navigator.connection)
     }
 
-    function hb() {
+    function zt() {
       return {
-        joinStarted: Bb.d,
-        language: Cb.g.get().getCurrentLanguageCode()
+        joinStarted: rt.c,
+        language: Tt.g.get().getCurrentLanguageCode()
       }
     }
 
-    function zb() {
-      return new Promise((bb => {
-        (0, tb.q)(bb)
+    function lt() {
+      return new Promise((tt => {
+        (0, It.r)(tt)
       }))
     }
 
-    function Xb() {
-      (0, Bb.d)() || (0, sb.loadWasmPlayAhead)().catch((bb => {
-        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", bb)
+    function Bt() {
+      (0, rt.c)() || (0, it.loadWasmPlayAhead)().catch((tt => {
+        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", tt)
       }))
     }
-    var xb = Mb(4835),
-      jb = Mb(829);
-    var Kb = Mb(37788),
-      rb = Mb(38207);
+    var Yt = bt(4690),
+      Nt = bt(797);
+    var vt = bt(38011),
+      Ot = bt(38458);
 
-    function Rb() {
-      return Mb.e(252).then((() => Mb(45145)))
+    function St() {
+      return bt.e(252).then((() => bt(45264)))
     }
 
-    function Db() {
-      return Mb.e(611).then((() => Mb(45153)))
+    function Mt() {
+      return bt.e(611).then((() => bt(45266)))
     }
-    async function cb() {
+    async function Ht() {
       return await async function() {
-        if ((0, tb.f)()) {
-          if (mb()) try {
-            await (0, tb.p)("wasm loads ahead");
-            const bb = await (0, sb.importClientLoad)();
-            await Promise.race([bb.startLoadAheadOfJoin(hb()), zb()]), await (0, tb.p)("wasm previews");
+        if ((0, It.e)()) {
+          if (Rt()) try {
+            await (0, It.p)("wasm loads ahead");
+            const tt = await (0, it.importClientLoad)();
+            await Promise.race([tt.startLoadAheadOfJoin(zt()), lt()]), await (0, It.p)("wasm previews");
             const {
-              pagePreviews: wb
-            } = await Promise.all([Mb.e(177), Mb.e(91), Mb.e(225), Mb.e(158), Mb.e(246), Mb.e(245), Mb.e(244), Mb.e(223), Mb.e(50), Mb.e(161), Mb.e(243), Mb.e(72)]).then((() => Mb(45163)));
-            wb().prefetch((0, tb.f)() ? tb.p : void 0)
-          } catch (bb) {
-            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", bb)
+              pagePreviews: jt
+            } = await Promise.all([bt.e(177), bt.e(91), bt.e(225), bt.e(158), bt.e(246), bt.e(245), bt.e(244), bt.e(223), bt.e(50), bt.e(161), bt.e(243), bt.e(72)]).then((() => bt(45276)));
+            jt().prefetch((0, It.e)() ? It.p : void 0)
+          } catch (tt) {
+            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", tt)
           }
-          await zb()
+          await lt()
         }
-      }(), (0, sb.loadWasmPreviews)()
+      }(), (0, it.loadWasmPreviews)()
     }
-    Ob || (Ob = !0, document.addEventListener("keydown", (bb => {
-      (0, Lb.c)(bb, Ib)
-    }))), mb() && (0, Fb.e)((() => {
-      (0, Bb.d)() || (0, sb.importClientLoad)().then((async bb => {
-        if ((0, Bb.d)()) return;
-        const wb = bb.startLoadAheadOfJoin(hb());
-        (0, Eb.b)((() => {
-          (0, Bb.d)() || bb.probeWebgl2AheadOfJoin()
-        })), await wb, (0, Eb.b)(Xb)
-      }), (bb => {
-        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", bb)
+    Vt || (Vt = !0, document.addEventListener("keydown", (tt => {
+      (0, Ct.b)(tt, Jt)
+    }))), Rt() && (0, ot.f)((() => {
+      (0, rt.c)() || (0, it.importClientLoad)().then((async tt => {
+        if ((0, rt.c)()) return;
+        const jt = tt.startLoadAheadOfJoin(zt());
+        (0, nt.c)((() => {
+          (0, rt.c)() || tt.probeWebgl2AheadOfJoin()
+        })), await jt, (0, nt.c)(Bt)
+      }), (tt => {
+        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", tt)
       }))
     }));
-    const Yb = pb.c.get("router");
-    null === Yb ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function bb(wb) {
-      if ((0, jb.c)(wb.state.location.pathname)) return void(0, sb.loadWasmPlay)().catch((() => {}));
-      const Mb = wb.subscribe((eb => {
-        (0, jb.c)(eb.location.pathname) && (Mb(), (0, xb.e)().then((() => {
-          bb(wb)
+    const ct = Kt.e.get("router");
+    null === ct ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function tt(jt) {
+      if ((0, Nt.d)(jt.state.location.pathname)) return void(0, it.loadWasmPlay)().catch((() => {}));
+      const bt = jt.subscribe((dt => {
+        (0, Nt.d)(dt.location.pathname) && (bt(), (0, Yt.c)().then((() => {
+          tt(jt)
         })))
       }))
-    }(Yb), (0, Vb.b)();
-    const Zb = (0, gb.b)((async function(bb, wb) {
+    }(ct), (0, Wt.c)();
+    const st = (0, Dt.e)((async function(tt, jt) {
       let {
-        place: Mb,
-        userContext: pb,
-        direct: Vb,
-        matchedAt: gb,
-        rematch: lb
-      } = bb;
-      const Lb = Vb ? 1 / 0 : gb;
-      let Ib;
+        place: bt,
+        userContext: Kt,
+        direct: Wt,
+        matchedAt: Dt,
+        rematch: Qt
+      } = tt;
+      const Ct = Wt ? 1 / 0 : Dt;
+      let Jt;
       try {
-        Ib = await (0, sb.loadWasmPlay)()
-      } catch (Ob) {
-        return console.error("The wasm client did not load:", Ob), (0, Ub.n)({
+        Jt = await (0, it.loadWasmPlay)()
+      } catch (Vt) {
+        return console.error("The wasm client did not load:", Vt), (0, pt.s)({
           websocketUrl: null
-        }), eb.d.errorWithCode(String(Ob), Hb.i.CONNECT_TO_GAME_SERVER, {
-          error: Ob,
-          severity: wb.aborted ? "low" : "medium",
-          Yb: wb.aborted
+        }), dt.b.errorWithCode(String(Vt), qt.k.CONNECT_TO_GAME_SERVER, {
+          error: Vt,
+          severity: jt.aborted ? "low" : "medium",
+          Gt: jt.aborted
         })
       }
-      return Ib.playWasmGame({
-        userContext: pb,
-        place: Mb,
-        matchedAt: Lb,
-        rematch: lb
-      }, wb)
+      return Jt.playWasmGame({
+        userContext: Kt,
+        place: bt,
+        matchedAt: Ct,
+        rematch: Qt
+      }, jt)
     }));
 
-    function fb() {
-      return (0, sb.loadWasmPlay)().catch((() => {})), Zb(...arguments)
+    function mt() {
+      return (0, it.loadWasmPlay)().catch((() => {})), st(...arguments)
     }
   },
-  10286: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      importClientLoad: () => Ob,
-      loadWasmPlay: () => Cb,
-      loadWasmPlayAhead: () => Eb,
-      loadWasmPreviews: () => Fb
+  10112: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      importClientLoad: () => Vt,
+      loadWasmPlay: () => Tt,
+      loadWasmPlayAhead: () => nt,
+      loadWasmPreviews: () => ot
     });
-    var eb = Mb(4522),
-      Hb = Mb(3287),
-      pb = Mb(2364),
-      Vb = Mb(5498),
-      gb = Mb(4896),
-      lb = Mb(5511),
-      Lb = Mb(10292);
-    let Ib = null;
+    var dt = bt(4381),
+      qt = bt(3169),
+      Kt = bt(2293),
+      Wt = bt(5387),
+      Dt = bt(4763),
+      Qt = bt(5405),
+      Ct = bt(10117);
+    let Jt = null;
 
-    function Ob() {
-      return Promise.all([Mb.e(91), Mb.e(105), Mb.e(241), Mb.e(158), Mb.e(245), Mb.e(161), Mb.e(256), Mb.e(71)]).then((() => Mb(42346)))
+    function Vt() {
+      return Promise.all([bt.e(91), bt.e(105), bt.e(241), bt.e(158), bt.e(245), bt.e(161), bt.e(256), bt.e(71)]).then((() => bt(42523)))
     }
 
-    function Ub() {
-      return Promise.all([Mb.e(88), Mb.e(91), Mb.e(105), Mb.e(241), Mb.e(158), Mb.e(245), Mb.e(223), Mb.e(161), Mb.e(251), Mb.e(243), Mb.e(103), Mb.e(247), Mb.e(256), Mb.e(76)]).then((() => Mb(42531)))
+    function pt() {
+      return Promise.all([bt.e(88), bt.e(91), bt.e(105), bt.e(241), bt.e(158), bt.e(245), bt.e(223), bt.e(161), bt.e(251), bt.e(243), bt.e(103), bt.e(247), bt.e(256), bt.e(76)]).then((() => bt(42699)))
     }
 
-    function tb() {
-      Promise.all([Mb.e(85), Mb.e(89), Mb.e(86), Mb.e(87), Mb.e(88), Mb.e(105), Mb.e(102), Mb.e(307), Mb.e(127), Mb.e(281), Mb.e(255), Mb.e(247), Mb.e(55)]).then((() => Mb(42677))).catch((() => {}))
+    function It() {
+      Promise.all([bt.e(85), bt.e(89), bt.e(86), bt.e(87), bt.e(88), bt.e(105), bt.e(102), bt.e(307), bt.e(127), bt.e(281), bt.e(255), bt.e(247), bt.e(55)]).then((() => bt(42835))).catch((() => {}))
     }
 
-    function Cb() {
-      return Vb.b.cancelDownloadForJoin(), (0, gb.e)(), (0, Hb.f)(), (0, lb.f)(), (0, pb.j)(), tb(), Ob().then((bb => {
+    function Tt() {
+      return Wt.b.cancelDownloadForJoin(), (0, Dt.c)(), (0, qt.e)(), (0, Qt.f)(), (0, Kt.e)(), It(), Vt().then((tt => {
         let {
-          startJoinLoad: wb
-        } = bb;
-        wb()
-      }), (() => {})), Ib ??= Ub().then((bb => ((0, Lb.e)("phase_chunk"), bb.startWasmPlay(), (0, Lb.e)("phase_start"), bb.followPageUiPack((bb => {
-        eb.d.showGamePack(bb)
-      })), bb)), (bb => {
-        throw Ib = null, bb
-      })), Ib
+          startJoinLoad: jt
+        } = tt;
+        jt()
+      }), (() => {})), Jt ??= pt().then((tt => ((0, Ct.e)("phase_chunk"), tt.startWasmPlay(), (0, Ct.e)("phase_start"), tt.followPageUiPack((tt => {
+        dt.e.showGamePack(tt)
+      })), tt)), (tt => {
+        throw Jt = null, tt
+      })), Jt
     }
 
-    function Eb() {
-      return tb(), Mb.e(132).then((() => Mb(42721))).catch((() => {})), Ub().then((() => {
-        (0, Lb.e)("phase_chunk")
+    function nt() {
+      return It(), bt.e(132).then((() => bt(42875))).catch((() => {})), pt().then((() => {
+        (0, Ct.e)("phase_chunk")
       }))
     }
 
-    function Fb() {
-      return Ub().then((bb => {
-        bb.startWasmPreviews(), bb.prefetchWasmPreviews()
+    function ot() {
+      return pt().then((tt => {
+        tt.startWasmPreviews(), tt.prefetchWasmPreviews()
       }))
     }
   },
-  37627: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => jb
+  37812: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Nt
     });
-    var eb = Mb(37630),
-      Hb = Mb(225),
-      pb = Mb(5766),
-      Vb = Mb(37634),
-      gb = Mb(37641),
-      lb = Mb(37695),
-      Lb = Mb(37646),
-      Ib = Mb(398),
-      Ob = Mb.n(Ib),
-      Ub = Mb(2451),
-      tb = Mb(37691),
-      Cb = Mb(29),
-      Eb = Mb(26),
-      Fb = Mb(37653),
-      Bb = Mb(37659),
-      sb = Mb(37668),
-      mb = Mb(37677),
-      hb = Mb(37687);
-    const zb = new Set(["note"]);
-    const Xb = {
-      stop: () => Xb,
-      fade: () => Xb,
-      rate: () => Xb,
+    var dt = bt(37816),
+      qt = bt(182),
+      Kt = bt(5645),
+      Wt = bt(37825),
+      Dt = bt(37829),
+      Qt = bt(37872),
+      Ct = bt(37833),
+      Jt = bt(365),
+      Vt = bt.n(Jt),
+      pt = bt(2381),
+      It = bt(37864),
+      Tt = bt(19),
+      nt = bt(16),
+      ot = bt(37836),
+      rt = bt(37840),
+      it = bt(37846),
+      Rt = bt(37851),
+      zt = bt(37856);
+    const lt = new Set(["note"]);
+    const Bt = {
+      stop: () => Bt,
+      fade: () => Bt,
+      rate: () => Bt,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => Xb,
-      setPannerAttr: () => Xb,
-      setPosition: () => Xb
+      setRelativeVolume: () => Bt,
+      setPannerAttr: () => Bt,
+      setPosition: () => Bt
     };
-    class xb {
-      constructor(bb) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new lb.f, this._howl = (0, gb.countDecodesAs)(new pb.Howl({
-          src: [...(0, eb.v)(bb).src],
+    class Yt {
+      constructor(tt) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new Qt.i, this._howl = (0, Dt.countDecodesAs)(new Kt.Howl({
+          src: [...(0, dt.p)(tt).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const wb = this._howl.play(Vb.b);
-        bb && this._howl.loop(!0, wb);
-        let Mb = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), wb);
-        const eb = {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const jt = this._howl.play(Wt.d);
+        tt && this._howl.loop(!0, jt);
+        let bt = 1;
+        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), jt);
+        const dt = {
           stop: () => {
-            var bb;
-            return null === (bb = this.liveHowl()) || void 0 === bb || bb.stop(wb), eb
+            var tt;
+            return null === (tt = this.liveHowl()) || void 0 === tt || tt.stop(jt), dt
           },
-          fade: (bb, Mb, Hb) => {
-            var pb;
-            return null === (pb = this.liveHowl()) || void 0 === pb || pb.fade(bb, Mb, Hb, wb), eb
+          fade: (tt, bt, qt) => {
+            var Kt;
+            return null === (Kt = this.liveHowl()) || void 0 === Kt || Kt.fade(tt, bt, qt, jt), dt
           },
-          rate: bb => {
-            var Mb;
-            return null === (Mb = this.liveHowl()) || void 0 === Mb || Mb.rate(bb, wb), eb
+          rate: tt => {
+            var bt;
+            return null === (bt = this.liveHowl()) || void 0 === bt || bt.rate(tt, jt), dt
           },
-          stopsAtOnce: () => this._howl.playing(wb) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(jt) && !this._howl._playLock,
           isAlive: () => {
-            const bb = this._howl._soundById(wb);
-            return !this._loadFailed && !!bb && !bb._ended
+            const tt = this._howl._soundById(jt);
+            return !this._loadFailed && !!tt && !tt._ended
           },
-          getDurationMs: () => this._howl._soundById(wb) ? 1e3 * this._howl.duration(wb) / this._howl.rate(wb) : 0,
-          getVolume: () => Mb * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => Mb,
-          setRelativeVolume: bb => {
-            var Hb;
-            if (bb > 1) throw new Error("Volume should be <= 1");
-            return Mb = Eb.c.get("soundOnFromAd") ? bb : 0, null === (Hb = this.liveHowl()) || void 0 === Hb || Hb.volume(Math.min(1, Mb * this._volumeMultiplier.getTotalMultipliedVal()), wb), eb
+          getDurationMs: () => this._howl._soundById(jt) ? 1e3 * this._howl.duration(jt) / this._howl.rate(jt) : 0,
+          getVolume: () => bt * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => bt,
+          setRelativeVolume: tt => {
+            var qt;
+            if (tt > 1) throw new Error("Volume should be <= 1");
+            return bt = nt.e.get("soundOnFromAd") ? tt : 0, null === (qt = this.liveHowl()) || void 0 === qt || qt.volume(Math.min(1, bt * this._volumeMultiplier.getTotalMultipliedVal()), jt), dt
           },
-          setPannerAttr: bb => {
+          setPannerAttr: tt => {
             let {
-              coneInnerAngle: Mb,
-              coneOuterAngle: Hb = 360,
-              coneOuterGain: pb,
-              distanceModel: Vb,
-              maxDistance: gb,
-              panningModel: lb,
-              refDistance: Lb,
-              rolloffFactor: Ib
-            } = bb;
+              coneInnerAngle: bt,
+              coneOuterAngle: qt = 360,
+              coneOuterGain: Kt,
+              distanceModel: Wt,
+              maxDistance: Dt,
+              panningModel: Qt,
+              refDistance: Ct,
+              rolloffFactor: Jt
+            } = tt;
             return this._setPannerAttr({
-              id: wb,
-              coneInnerAngle: Mb,
-              coneOuterAngle: Hb,
-              coneOuterGain: pb,
-              distanceModel: Vb,
-              maxDistance: gb,
-              panningModel: lb,
-              refDistance: Lb,
-              rolloffFactor: Ib
-            }), eb
+              id: jt,
+              coneInnerAngle: bt,
+              coneOuterAngle: qt,
+              coneOuterGain: Kt,
+              distanceModel: Wt,
+              maxDistance: Dt,
+              panningModel: Qt,
+              refDistance: Ct,
+              rolloffFactor: Jt
+            }), dt
           },
-          setPosition: bb => {
-            var Mb;
-            return null === (Mb = this.liveHowl()) || void 0 === Mb || Mb.pos(bb[2], bb[1], bb[0], wb), eb
+          setPosition: tt => {
+            var bt;
+            return null === (bt = this.liveHowl()) || void 0 === bt || bt.pos(tt[2], tt[1], tt[0], jt), dt
           }
         };
-        return eb
+        return dt
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1322,198 +1322,198 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, Vb.d)(this._howl, (() => {
+        (0, Wt.g)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(bb) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", bb), this._howl.volume(bb)
+      setGlobalVolume(tt) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", tt), this._howl.volume(tt)
       }
-      _setPannerAttr(bb) {
+      _setPannerAttr(tt) {
         let {
-          id: wb,
-          coneInnerAngle: Mb = 360,
-          coneOuterAngle: eb = 360,
-          coneOuterGain: Hb = 0,
-          distanceModel: pb = "inverse",
-          maxDistance: Vb = 1e3,
-          panningModel: gb = "HRTF",
-          refDistance: lb = tb.j,
-          rolloffFactor: Lb = 1
-        } = bb;
-        const Ib = this.liveHowl();
-        if (null === Ib) return;
-        Ib.pannerAttr({
-          coneOuterAngle: eb
-        }, wb);
-        const Ob = {
-          coneInnerAngle: Mb,
-          coneOuterAngle: eb,
-          coneOuterGain: Hb,
-          distanceModel: pb,
-          maxDistance: Vb,
-          panningModel: gb,
-          refDistance: lb,
-          rolloffFactor: Lb
+          id: jt,
+          coneInnerAngle: bt = 360,
+          coneOuterAngle: dt = 360,
+          coneOuterGain: qt = 0,
+          distanceModel: Kt = "inverse",
+          maxDistance: Wt = 1e3,
+          panningModel: Dt = "HRTF",
+          refDistance: Qt = It.k,
+          rolloffFactor: Ct = 1
+        } = tt;
+        const Jt = this.liveHowl();
+        if (null === Jt) return;
+        Jt.pannerAttr({
+          coneOuterAngle: dt
+        }, jt);
+        const Vt = {
+          coneInnerAngle: bt,
+          coneOuterAngle: dt,
+          coneOuterGain: qt,
+          distanceModel: Kt,
+          maxDistance: Wt,
+          panningModel: Dt,
+          refDistance: Qt,
+          rolloffFactor: Ct
         };
-        Ib.pannerAttr(Ob, wb)
+        Jt.pannerAttr(Vt, jt)
       }
     }
-    const jb = new class {
+    const Nt = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new Fb.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Cb.k.subscribe("appManagerUpdated|soundVolume", (bb => {
-          const wb = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const Mb of wb) Mb.setGlobalVolume(bb)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new ot.b, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Tt.k.subscribe("appManagerUpdated|soundVolume", (tt => {
+          const jt = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const bt of jt) bt.setGlobalVolume(tt)
         }))
       }
-      play(bb, wb) {
-        var Mb;
-        let pb, Vb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (Mb = (0, Ub.h)()) || void 0 === Mb ? void 0 : Mb.VJ,
-          gb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : tb.f,
-          lb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : tb.j,
-          Ib = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var Cb;
-        (0, Ub.h)() ? pb = !!Array.isArray(Vb) || (0, Lb.e)(Vb) !== (null === (Cb = (0, Ub.h)()) || void 0 === Cb ? void 0 : Cb.VJ): pb = !1;
-        const Eb = (0, eb.k)(bb),
-          Bb = this.loadSound(pb ? this.spatialSounds : this.stereoSounds, bb);
-        if (!pb) {
-          const bb = Bb.play(Ib);
-          return bb.setRelativeVolume(wb), bb
+      play(tt, jt) {
+        var bt;
+        let Kt, Wt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (bt = (0, pt.g)()) || void 0 === bt ? void 0 : bt.xG,
+          Dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : It.i,
+          Qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : It.k,
+          Jt = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var Tt;
+        (0, pt.g)() ? Kt = !!Array.isArray(Wt) || (0, Ct.b)(Wt) !== (null === (Tt = (0, pt.g)()) || void 0 === Tt ? void 0 : Tt.xG): Kt = !1;
+        const nt = (0, dt.h)(tt),
+          rt = this.loadSound(Kt ? this.spatialSounds : this.stereoSounds, tt);
+        if (!Kt) {
+          const tt = rt.play(Jt);
+          return tt.setRelativeVolume(jt), tt
         }
-        const sb = (0, Ub.h)(),
-          mb = Array.isArray(Vb) ? Vb : sb.pR.Qm(Vb),
-          xb = sb.pR.Qm(sb.VJ);
-        if (!mb || Ob().sqrDist(mb, xb) > gb * gb) return Xb;
-        let jb;
-        if (!Ib) {
+        const it = (0, pt.g)(),
+          Rt = Array.isArray(Wt) ? Wt : it.lN.zB(Wt),
+          Yt = it.lN.zB(it.xG);
+        if (!Rt || Vt().sqrDist(Rt, Yt) > Dt * Dt) return Bt;
+        let Nt;
+        if (!Jt) {
           if (!this.spatialVoices.admit({
-              group: zb.has(Eb) ? null : (0, Fb.i)(bb),
-              loudness: (0, Fb.f)(wb, Ob().DV(mb, xb), lb),
+              group: lt.has(nt) ? null : (0, ot.g)(tt),
+              loudness: (0, ot.c)(jt, Vt().OW(Rt, Yt), Qt),
               startMs: performance.now(),
               getDurationMs: () => {
-                var bb, wb;
-                return null !== (bb = null === (wb = jb) || void 0 === wb ? void 0 : wb.getDurationMs()) && void 0 !== bb ? bb : 0
+                var tt, jt;
+                return null !== (tt = null === (jt = Nt) || void 0 === jt ? void 0 : jt.getDurationMs()) && void 0 !== tt ? tt : 0
               },
               isAlive: () => {
-                var bb, wb;
-                return null !== (bb = null === (wb = jb) || void 0 === wb ? void 0 : wb.isAlive()) && void 0 !== bb && bb
+                var tt, jt;
+                return null !== (tt = null === (jt = Nt) || void 0 === jt ? void 0 : jt.isAlive()) && void 0 !== tt && tt
               },
               canStop: () => {
-                var bb, wb;
-                return null !== (bb = null === (wb = jb) || void 0 === wb ? void 0 : wb.stopsAtOnce()) && void 0 !== bb && bb
+                var tt, jt;
+                return null !== (tt = null === (jt = Nt) || void 0 === jt ? void 0 : jt.stopsAtOnce()) && void 0 !== tt && tt
               },
               stop: () => {
-                var bb;
-                null === (bb = jb) || void 0 === bb || bb.stop()
+                var tt;
+                null === (tt = Nt) || void 0 === tt || tt.stop()
               }
-            })) return Xb
+            })) return Bt
         }
-        return jb = Bb.play(Ib), jb.setRelativeVolume(wb), jb.setPannerAttr({
-          refDistance: lb
-        }), jb.setPosition([mb[0], mb[1] + Hb.e.oF * Hb.e.playerEyeToHeightRatio, mb[2]]), !Ib && (0, hb.e)() && (0, hb.d)(Eb, bb, mb[0] - xb[0], mb[2] - xb[2]), jb
+        return Nt = rt.play(Jt), Nt.setRelativeVolume(jt), Nt.setPannerAttr({
+          refDistance: Qt
+        }), Nt.setPosition([Rt[0], Rt[1] + qt.e.ao * qt.e.playerEyeToHeightRatio, Rt[2]]), !Jt && (0, zt.f)() && (0, zt.e)(nt, tt, Rt[0] - Yt[0], Rt[2] - Yt[2]), Nt
       }
-      preload(bb) {
-        const wb = (0, eb.r)(bb) ? [bb] : (0, eb.w)(bb);
-        if (0 === wb.length) throw new Error(`Invalid sound name ${bb} (no sound has it or starts with it)`);
-        for (const Mb of wb) this.loadSound(this.stereoSounds, Mb)
+      preload(tt) {
+        const jt = (0, dt.k)(tt) ? [tt] : (0, dt.q)(tt);
+        if (0 === jt.length) throw new Error(`Invalid sound name ${tt} (no sound has it or starts with it)`);
+        for (const bt of jt) this.loadSound(this.stereoSounds, bt)
       }
-      preloadAtIdle(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mb.b;
-        const Mb = bb.filter((bb => !this.idlePreloads.has(bb)));
-        for (const Hb of Mb) this.idlePreloads.add(Hb);
-        const eb = this.idlePreloadGeneration;
-        (0, sb.d)(Mb, {
-          ...wb,
-          Yb: () => eb !== this.idlePreloadGeneration,
-          fetchFile: bb => {
-            this.idlePreloads.delete(bb);
+      preloadAtIdle(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Rt.e;
+        const bt = tt.filter((tt => !this.idlePreloads.has(tt)));
+        for (const qt of bt) this.idlePreloads.add(qt);
+        const dt = this.idlePreloadGeneration;
+        (0, it.e)(bt, {
+          ...jt,
+          Gt: () => dt !== this.idlePreloadGeneration,
+          fetchFile: tt => {
+            this.idlePreloads.delete(tt);
             try {
-              return this.preload(bb), Promise.resolve()
-            } catch (wb) {
-              return Promise.reject(wb)
+              return this.preload(tt), Promise.resolve()
+            } catch (jt) {
+              return Promise.reject(jt)
             }
           }
         })
       }
-      loadSound(bb, wb) {
-        const Mb = bb[wb];
-        if (Mb) return Mb;
-        const Hb = this.makeSound(bb, wb);
-        for (const Vb of null !== (pb = (0, eb.t)(wb)) && void 0 !== pb ? pb : []) {
-          var pb;
-          bb[Vb] || this.makeSound(bb, Vb)
+      loadSound(tt, jt) {
+        const bt = tt[jt];
+        if (bt) return bt;
+        const qt = this.makeSound(tt, jt);
+        for (const Wt of null !== (Kt = (0, dt.n)(jt)) && void 0 !== Kt ? Kt : []) {
+          var Kt;
+          tt[Wt] || this.makeSound(tt, Wt)
         }
-        return Hb
+        return qt
       }
-      makeSound(bb, wb) {
-        (0, mb.f)(wb);
-        const Mb = new xb(wb);
-        return Mb.setGlobalVolume(Eb.c.get("soundVolume")), bb[wb] = Mb, Mb
+      makeSound(tt, jt) {
+        (0, Rt.f)(jt);
+        const bt = new Yt(jt);
+        return bt.setGlobalVolume(nt.e.get("soundVolume")), tt[jt] = bt, bt
       }
       freeSoundsAfterGame() {
         this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const bb of [this.stereoSounds, this.spatialSounds])
-          for (const [wb, Mb] of Object.entries(bb)) !Bb.d.has((0, eb.k)(wb)) && Mb.loaded() && (Mb.unloadOnceIdle(), delete bb[wb])
+        for (const tt of [this.stereoSounds, this.spatialSounds])
+          for (const [jt, bt] of Object.entries(tt)) !rt.b.has((0, dt.h)(jt)) && bt.loaded() && (bt.unloadOnceIdle(), delete tt[jt])
       }
     }
   },
-  37471: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Xb,
-      e: () => Rb,
-      h: () => Db,
-      j: () => cb
+  37638: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Bt,
+      g: () => St,
+      k: () => Mt,
+      n: () => Ht
     });
-    var eb = Mb(37475),
-      Hb = Mb(8107),
-      pb = Mb(8175),
-      Vb = Mb(37478),
-      gb = Mb(37480),
-      lb = Mb(37486),
-      Lb = Mb(8465),
-      Ib = Mb(8583),
-      Ob = Mb(37490),
-      Ub = Mb(8793),
-      tb = Mb(7982),
-      Cb = Mb(9065),
-      Eb = Mb(37496),
-      Fb = Mb(37503),
-      Bb = Mb(9091),
-      sb = Mb(37507),
-      mb = Mb(37509),
-      hb = Mb(382);
-    const zb = {
-        redTeam: pb.c,
-        blueTeam: Fb.h,
-        greenTeam: mb.e,
-        yellowTeam: Bb.d,
-        cyanTeam: lb.g,
-        whiteTeam: tb.faPlus,
-        pinkTeam: Ib.g,
-        grayTeam: Ob.d,
-        blackTeam: Eb.e,
-        orangeTeam: sb.h,
-        lilacTeam: Vb.d,
-        purpleTeam: Ub.g,
-        magentaTeam: gb.f,
-        brownTeam: eb.f,
-        limeTeam: Hb.faBolt,
-        lightGrayTeam: Lb.e,
-        lightBlueTeam: Cb.d
+    var dt = bt(37641),
+      qt = bt(7890),
+      Kt = bt(7972),
+      Wt = bt(37644),
+      Dt = bt(37646),
+      Qt = bt(37650),
+      Ct = bt(8296),
+      Jt = bt(8413),
+      Vt = bt(37657),
+      pt = bt(8615),
+      It = bt(7752),
+      Tt = bt(8865),
+      nt = bt(37660),
+      ot = bt(37666),
+      rt = bt(8904),
+      it = bt(37668),
+      Rt = bt(37674),
+      zt = bt(348);
+    const lt = {
+        redTeam: Kt.f,
+        blueTeam: ot.i,
+        greenTeam: Rt.e,
+        yellowTeam: rt.f,
+        cyanTeam: Qt.f,
+        whiteTeam: It.faPlus,
+        pinkTeam: Jt.e,
+        grayTeam: Vt.f,
+        blackTeam: nt.e,
+        orangeTeam: it.f,
+        lilacTeam: Wt.g,
+        purpleTeam: pt.f,
+        magentaTeam: Dt.g,
+        brownTeam: dt.d,
+        limeTeam: qt.faBolt,
+        lightGrayTeam: Ct.i,
+        lightBlueTeam: Tt.f
       },
-      Xb = Object.fromEntries(Object.values(zb).map((bb => [xb(bb), bb])));
+      Bt = Object.fromEntries(Object.values(lt).map((tt => [Yt(tt), tt])));
 
-    function xb(bb) {
-      return `team-${bb.iconName}`
+    function Yt(tt) {
+      return `team-${tt.iconName}`
     }
-    const jb = new Map;
-    for (const [Yb, Zb] of Object.entries(zb)) {
-      const bb = xb(Zb),
-        wb = hb.O[Yb];
-      wb && jb.set(wb.toLowerCase(), {
-        icon: bb,
+    const Nt = new Map;
+    for (const [ct, st] of Object.entries(lt)) {
+      const tt = Yt(st),
+        jt = zt.M[ct];
+      jt && Nt.set(jt.toLowerCase(), {
+        icon: tt,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -1523,46 +1523,46 @@ export const modules = {
         visible: !0
       })
     }
-    let Kb = !1;
-    const rb = new Set;
+    let vt = !1;
+    const Ot = new Set;
 
-    function Rb(bb) {
-      if (bb !== Kb) {
-        Kb = bb;
-        for (const bb of rb) bb()
+    function St(tt) {
+      if (tt !== vt) {
+        vt = tt;
+        for (const tt of Ot) tt()
       }
     }
 
-    function Db(bb) {
-      var wb;
-      return "string" === typeof bb && Kb && null !== (wb = jb.get(bb.toLowerCase())) && void 0 !== wb ? wb : null
+    function Mt(tt) {
+      var jt;
+      return "string" === typeof tt && vt && null !== (jt = Nt.get(tt.toLowerCase())) && void 0 !== jt ? jt : null
     }
 
-    function cb(bb) {
-      return rb.add(bb), () => {
-        rb.delete(bb)
+    function Ht(tt) {
+      return Ot.add(tt), () => {
+        Ot.delete(tt)
       }
     }
   },
-  37519: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      A: () => Ib,
-      E: () => Ob,
-      F: () => Eb,
-      J: () => Fb,
-      N: () => Bb,
-      P: () => mb,
-      e: () => Hb,
-      f: () => tb,
-      j: () => Vb,
-      n: () => Cb,
-      q: () => sb,
-      u: () => Ub,
-      w: () => hb,
-      z: () => pb
+  37689: (tt, jt, bt) => {
+    bt.d(jt, {
+      A: () => Kt,
+      B: () => Jt,
+      E: () => Vt,
+      H: () => nt,
+      K: () => ot,
+      L: () => rt,
+      N: () => Rt,
+      c: () => qt,
+      g: () => It,
+      j: () => Wt,
+      m: () => Tt,
+      p: () => it,
+      t: () => pt,
+      x: () => zt
     });
-    var eb = Mb(2107);
-    const Hb = [{
+    var dt = bt(2031);
+    const qt = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -1579,68 +1579,68 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function pb(bb) {
-      return (0, eb.w)(bb.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function Kt(tt) {
+      return (0, dt.s)(tt.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function Vb(bb, wb) {
+    function Wt(tt, jt) {
       const {
-        numLines: Mb,
-        charsPerLine: eb
-      } = Hb[wb];
-      return zb(bb, Mb, eb, !1)
+        numLines: bt,
+        charsPerLine: dt
+      } = qt[jt];
+      return lt(tt, bt, dt, !1)
     }
-    const gb = 7 / 8,
-      lb = .25,
-      Lb = 8;
+    const Dt = 7 / 8,
+      Qt = .25,
+      Ct = 8;
 
-    function Ib(bb, wb) {
+    function Jt(tt, jt) {
       return {
-        width: Math.min(bb, Lb) - 2 * lb,
-        height: Math.min(wb, Lb) - 2 * lb
+        width: Math.min(tt, Ct) - 2 * Qt,
+        height: Math.min(jt, Ct) - 2 * Qt
       }
     }
 
-    function Ob(bb, wb, Mb) {
-      const eb = Ib(bb, wb),
+    function Vt(tt, jt, bt) {
+      const dt = Jt(tt, jt),
         {
-          numLines: pb,
-          charsPerLine: Vb
-        } = Hb[Mb];
+          numLines: Kt,
+          charsPerLine: Wt
+        } = qt[bt];
       return {
-        numLines: Math.max(1, Math.floor(pb / gb * eb.height)),
-        charsPerLine: Math.max(1, Math.floor(Vb * eb.width))
+        numLines: Math.max(1, Math.floor(Kt / Dt * dt.height)),
+        charsPerLine: Math.max(1, Math.floor(Wt * dt.width))
       }
     }
 
-    function Ub(bb, wb, Mb, eb) {
+    function pt(tt, jt, bt, dt) {
       const {
-        numLines: Hb,
-        charsPerLine: pb
-      } = Ob(Mb, eb, wb);
-      return zb(bb, Hb, pb, !1)
+        numLines: qt,
+        charsPerLine: Kt
+      } = Vt(bt, dt, jt);
+      return lt(tt, qt, Kt, !1)
     }
-    const tb = 32e3;
+    const It = 32e3;
 
-    function Cb(bb) {
-      return bb.slice(0, tb)
+    function Tt(tt) {
+      return tt.slice(0, It)
     }
-    const Eb = 512e3,
-      Fb = 64,
-      Bb = Eb;
+    const nt = 512e3,
+      ot = 64,
+      rt = nt;
 
-    function sb(bb, wb) {
-      const Mb = Math.max(0, Bb - wb),
-        eb = Math.min(Eb, Mb);
-      return bb.slice(0, eb)
+    function it(tt, jt) {
+      const bt = Math.max(0, rt - jt),
+        dt = Math.min(nt, bt);
+      return tt.slice(0, dt)
     }
-    const mb = {
+    const Rt = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      UI: {
+      IC: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -1652,120 +1652,120 @@ export const modules = {
       }
     };
 
-    function hb(bb, wb) {
+    function zt(tt, jt) {
       const {
-        numLines: Mb,
-        charsPerLine: eb
-      } = mb[wb];
-      return zb(bb, Mb, eb, !1)
+        numLines: bt,
+        charsPerLine: dt
+      } = Rt[jt];
+      return lt(tt, bt, dt, !1)
     }
 
-    function zb(bb, wb, Mb, eb, Hb) {
-      (Hb || eb) && (bb = bb.slice(0, null !== Hb && void 0 !== Hb ? Hb : wb * Mb));
-      const pb = bb.split("\n");
-      if (pb.length > wb && pb.splice(wb, pb.length - wb), !eb)
-        for (let Vb = 0; Vb < pb.length; Vb++) {
-          const bb = pb[Vb];
-          bb.length > Mb && (pb[Vb] = bb.substring(0, Mb), pb.length < wb && pb.splice(Vb + 1, 0, bb.substring(Mb)))
+    function lt(tt, jt, bt, dt, qt) {
+      (qt || dt) && (tt = tt.slice(0, null !== qt && void 0 !== qt ? qt : jt * bt));
+      const Kt = tt.split("\n");
+      if (Kt.length > jt && Kt.splice(jt, Kt.length - jt), !dt)
+        for (let Wt = 0; Wt < Kt.length; Wt++) {
+          const tt = Kt[Wt];
+          tt.length > bt && (Kt[Wt] = tt.substring(0, bt), Kt.length < jt && Kt.splice(Wt + 1, 0, tt.substring(bt)))
         }
-      return pb.join("\n")
+      return Kt.join("\n")
     }
   },
-  38055: (bb, wb, Mb) => {
-    function eb(bb, wb) {
-      var Mb, eb, Hb, pb, Vb, gb, lb, Lb;
-      return bb.name === wb.name && ((null === (Mb = bb.attributes) || void 0 === Mb || null === (eb = Mb.customAttributes) || void 0 === eb ? void 0 : eb.stackKey) === (null === (Hb = wb.attributes) || void 0 === Hb || null === (pb = Hb.customAttributes) || void 0 === pb ? void 0 : pb.stackKey) && (!0 !== (null === (Vb = bb.attributes) || void 0 === Vb || null === (gb = Vb.customAttributes) || void 0 === gb ? void 0 : gb.unstackable) && !0 !== (null === (lb = wb.attributes) || void 0 === lb || null === (Lb = lb.customAttributes) || void 0 === Lb ? void 0 : Lb.unstackable)))
+  38291: (tt, jt, bt) => {
+    function dt(tt, jt) {
+      var bt, dt, qt, Kt, Wt, Dt, Qt, Ct;
+      return tt.name === jt.name && ((null === (bt = tt.attributes) || void 0 === bt || null === (dt = bt.customAttributes) || void 0 === dt ? void 0 : dt.stackKey) === (null === (qt = jt.attributes) || void 0 === qt || null === (Kt = qt.customAttributes) || void 0 === Kt ? void 0 : Kt.stackKey) && (!0 !== (null === (Wt = tt.attributes) || void 0 === Wt || null === (Dt = Wt.customAttributes) || void 0 === Dt ? void 0 : Dt.unstackable) && !0 !== (null === (Qt = jt.attributes) || void 0 === Qt || null === (Ct = Qt.customAttributes) || void 0 === Ct ? void 0 : Ct.unstackable)))
     }
-    Mb.d(wb, {
-      b: () => eb
+    bt.d(jt, {
+      c: () => dt
     })
   },
-  5967: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Hb,
-      g: () => pb
+  5847: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => qt,
+      g: () => Kt
     });
-    var eb = Mb(5914);
-    const Hb = "Air",
-      pb = Object.freeze(new eb.g(Hb, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var dt = bt(5798);
+    const qt = "Air",
+      Kt = Object.freeze(new dt.f(qt, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  38145: (bb, wb, Mb) => {
-    function eb(bb) {
-      return bb.includes("Leaf Bed")
+  38399: (tt, jt, bt) => {
+    function dt(tt) {
+      return tt.includes("Leaf Bed")
     }
 
-    function Hb(bb) {
-      return / Bed(?: Head)?(?:\||$)/.test(bb) && !eb(bb)
+    function qt(tt) {
+      return / Bed(?: Head)?(?:\||$)/.test(tt) && !dt(tt)
     }
 
-    function pb(bb) {
-      return bb.includes(" Strongbed")
+    function Kt(tt) {
+      return tt.includes(" Strongbed")
     }
 
-    function Vb(bb) {
-      return eb(bb) || Hb(bb) || pb(bb)
+    function Wt(tt) {
+      return dt(tt) || qt(tt) || Kt(tt)
     }
-    Mb.d(wb, {
-      e: () => Vb,
-      f: () => eb,
-      g: () => pb,
-      i: () => Hb
+    bt.d(jt, {
+      e: () => Wt,
+      h: () => dt,
+      k: () => Kt,
+      o: () => qt
     })
   },
-  38139: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Lb
+  38391: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Ct
     });
-    var eb = Mb(38145),
-      Hb = Mb(5868);
-    const pb = [],
-      Vb = [],
-      gb = [],
-      lb = [];
-    for (const Ib of Object.keys(Hb.l))(0, eb.f)(Ib) ? pb.push(Ib) : (0, eb.i)(Ib) && Vb.push(Ib), (0, eb.g)(Ib) && gb.push(Ib), (Ib.includes(" Bed Head") || Ib.includes(" Strongbed Head")) && lb.push(Ib);
-    const Lb = {
-      leafBeds: pb,
-      woolBeds: Vb,
-      strongBeds: gb,
-      beds: [...pb, ...Vb, ...gb],
-      bedHeads: lb,
+    var dt = bt(38399),
+      qt = bt(5751);
+    const Kt = [],
+      Wt = [],
+      Dt = [],
+      Qt = [];
+    for (const Jt of Object.keys(qt.l))(0, dt.h)(Jt) ? Kt.push(Jt) : (0, dt.o)(Jt) && Wt.push(Jt), (0, dt.k)(Jt) && Dt.push(Jt), (Jt.includes(" Bed Head") || Jt.includes(" Strongbed Head")) && Qt.push(Jt);
+    const Ct = {
+      leafBeds: Kt,
+      woolBeds: Wt,
+      strongBeds: Dt,
+      beds: [...Kt, ...Wt, ...Dt],
+      bedHeads: Qt,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  7634: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Vb,
-      h: () => Hb,
-      j: () => lb,
-      n: () => pb,
-      p: () => Lb,
-      r: () => eb,
-      t: () => gb
+  7407: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Wt,
+      i: () => qt,
+      l: () => Qt,
+      o: () => Kt,
+      p: () => Ct,
+      t: () => dt,
+      u: () => Dt
     });
-    let eb = function(bb) {
-        return bb[bb.DEFAULT = 0] = "DEFAULT", bb[bb.BOAT = 1] = "BOAT", bb[bb.GLIDER = 2] = "GLIDER", bb[bb.BALLOON = 3] = "BALLOON", bb[bb.SLEEPING = 4] = "SLEEPING", bb[bb.RIDING_MOB = 5] = "RIDING_MOB", bb[bb.CAR = 6] = "CAR", bb[bb.HOVERCRAFT = 7] = "HOVERCRAFT", bb
+    let dt = function(tt) {
+        return tt[tt.DEFAULT = 0] = "DEFAULT", tt[tt.BOAT = 1] = "BOAT", tt[tt.GLIDER = 2] = "GLIDER", tt[tt.BALLOON = 3] = "BALLOON", tt[tt.SLEEPING = 4] = "SLEEPING", tt[tt.RIDING_MOB = 5] = "RIDING_MOB", tt[tt.CAR = 6] = "CAR", tt[tt.HOVERCRAFT = 7] = "HOVERCRAFT", tt
       }({}),
-      Hb = function(bb) {
-        return bb[bb.WOOD = 0] = "WOOD", bb[bb.OBSIDIAN = 1] = "OBSIDIAN", bb[bb.SPEED = 2] = "SPEED", bb
+      qt = function(tt) {
+        return tt[tt.WOOD = 0] = "WOOD", tt[tt.OBSIDIAN = 1] = "OBSIDIAN", tt[tt.SPEED = 2] = "SPEED", tt
       }({}),
-      pb = function(bb) {
-        return bb[bb.WOOD = 0] = "WOOD", bb[bb.IRON = 1] = "IRON", bb[bb.GOLD = 2] = "GOLD", bb[bb.DIAMOND = 3] = "DIAMOND", bb
+      Kt = function(tt) {
+        return tt[tt.WOOD = 0] = "WOOD", tt[tt.IRON = 1] = "IRON", tt[tt.GOLD = 2] = "GOLD", tt[tt.DIAMOND = 3] = "DIAMOND", tt
       }({}),
-      Vb = function(bb) {
-        return bb[bb.YELLOW = 0] = "YELLOW", bb[bb.WHITE = 1] = "WHITE", bb[bb.RED = 2] = "RED", bb[bb.PURPLE = 3] = "PURPLE", bb[bb.PINK = 4] = "PINK", bb[bb.ORANGE = 5] = "ORANGE", bb[bb.MAGENTA = 6] = "MAGENTA", bb[bb.LIME = 7] = "LIME", bb[bb.LIGHT_GRAY = 8] = "LIGHT_GRAY", bb[bb.LIGHT_BLUE = 9] = "LIGHT_BLUE", bb[bb.GREEN = 10] = "GREEN", bb[bb.GRAY = 11] = "GRAY", bb[bb.CYAN = 12] = "CYAN", bb[bb.BROWN = 13] = "BROWN", bb[bb.BLUE = 14] = "BLUE", bb[bb.BLACK = 15] = "BLACK", bb
+      Wt = function(tt) {
+        return tt[tt.YELLOW = 0] = "YELLOW", tt[tt.WHITE = 1] = "WHITE", tt[tt.RED = 2] = "RED", tt[tt.PURPLE = 3] = "PURPLE", tt[tt.PINK = 4] = "PINK", tt[tt.ORANGE = 5] = "ORANGE", tt[tt.MAGENTA = 6] = "MAGENTA", tt[tt.LIME = 7] = "LIME", tt[tt.LIGHT_GRAY = 8] = "LIGHT_GRAY", tt[tt.LIGHT_BLUE = 9] = "LIGHT_BLUE", tt[tt.GREEN = 10] = "GREEN", tt[tt.GRAY = 11] = "GRAY", tt[tt.CYAN = 12] = "CYAN", tt[tt.BROWN = 13] = "BROWN", tt[tt.BLUE = 14] = "BLUE", tt[tt.BLACK = 15] = "BLACK", tt
       }({}),
-      gb = function(bb) {
-        return bb[bb.ROTATION_1 = 0] = "ROTATION_1", bb[bb.ROTATION_2 = 1] = "ROTATION_2", bb[bb.ROTATION_3 = 2] = "ROTATION_3", bb[bb.ROTATION_4 = 3] = "ROTATION_4", bb
+      Dt = function(tt) {
+        return tt[tt.ROTATION_1 = 0] = "ROTATION_1", tt[tt.ROTATION_2 = 1] = "ROTATION_2", tt[tt.ROTATION_3 = 2] = "ROTATION_3", tt[tt.ROTATION_4 = 3] = "ROTATION_4", tt
       }({}),
-      lb = function(bb) {
-        return bb[bb.KART = 0] = "KART", bb[bb.OFF_ROADER = 1] = "OFF_ROADER", bb[bb.CAR = 2] = "CAR", bb[bb.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", bb[bb.ARMORED_CAR = 4] = "ARMORED_CAR", bb[bb.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", bb[bb.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", bb[bb.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", bb
+      Qt = function(tt) {
+        return tt[tt.KART = 0] = "KART", tt[tt.OFF_ROADER = 1] = "OFF_ROADER", tt[tt.CAR = 2] = "CAR", tt[tt.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", tt[tt.ARMORED_CAR = 4] = "ARMORED_CAR", tt[tt.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", tt[tt.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", tt[tt.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", tt
       }({});
-    eb.DEFAULT, eb.BOAT, Hb.SPEED, eb.GLIDER, pb.DIAMOND, eb.BALLOON, Vb.BLACK, eb.SLEEPING, gb.ROTATION_4, eb.RIDING_MOB, eb.CAR, lb.MOONSTONE_MINING_DRILL, eb.HOVERCRAFT;
-    let Lb = function(bb) {
-      return bb[bb.NORMAL = 0] = "NORMAL", bb[bb.GLIDING = 1] = "GLIDING", bb[bb.FLOATING = 2] = "FLOATING", bb
+    dt.DEFAULT, dt.BOAT, qt.SPEED, dt.GLIDER, Kt.DIAMOND, dt.BALLOON, Wt.BLACK, dt.SLEEPING, Dt.ROTATION_4, dt.RIDING_MOB, dt.CAR, Qt.MOONSTONE_MINING_DRILL, dt.HOVERCRAFT;
+    let Ct = function(tt) {
+      return tt[tt.NORMAL = 0] = "NORMAL", tt[tt.GLIDING = 1] = "GLIDING", tt[tt.FLOATING = 2] = "FLOATING", tt
     }({})
   },
-  35298: () => {}
+  35424: () => {}
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

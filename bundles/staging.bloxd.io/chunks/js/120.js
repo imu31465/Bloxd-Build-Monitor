@@ -1,186 +1,186 @@
 export const id = 120;
 export const ids = [120];
 export const modules = {
-  5845: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Ob,
-      e: () => Ib,
-      h: () => Ub
+  5723: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Vt,
+      d: () => Jt,
+      h: () => pt
     });
-    Mb(5850);
-    var eb = Mb(1259),
-      Hb = Mb(1159),
-      pb = Mb.n(Hb),
-      Vb = Mb(1516),
-      gb = (Mb(64), Mb(5193)),
-      lb = Mb(1475),
-      Lb = Mb(1364);
+    bt(5728);
+    var dt = bt(1204),
+      qt = bt(1116),
+      Kt = bt.n(qt),
+      Wt = bt(1473),
+      Dt = (bt(44), bt(5088)),
+      Qt = bt(1434),
+      Ct = bt(1317);
 
-    function Ib(bb) {
+    function Jt(tt) {
       let {
-        children: wb,
-        label: Mb,
-        className: Hb,
-        circleInfoText: gb,
-        disabled: Ib,
-        onLabelClick: Ob
-      } = bb;
+        children: jt,
+        label: bt,
+        className: qt,
+        circleInfoText: Dt,
+        disabled: Jt,
+        onLabelClick: Vt
+      } = tt;
       const {
-        t: Ub
-      } = (0, eb.C)(), tb = (0, Lb.jsxs)("div", {
-        className: pb()("Label", {
-          ClickableLabel: void 0 !== Ob
+        t: pt
+      } = (0, dt.J)(), It = (0, Ct.jsxs)("div", {
+        className: Kt()("Label", {
+          ClickableLabel: void 0 !== Vt
         }),
-        onClick: Ob,
-        children: [Ub(Mb), gb && (0, Lb.jsx)(lb.b, {
+        onClick: Vt,
+        children: [pt(bt), Dt && (0, Ct.jsx)(Qt.d, {
           name: "circle-info"
         })]
       });
-      return (0, Lb.jsxs)("div", {
-        className: pb()("LabeledInput", {
-          [Hb]: Hb,
-          DisabledLabelInput: Ib
+      return (0, Ct.jsxs)("div", {
+        className: Kt()("LabeledInput", {
+          [qt]: qt,
+          DisabledLabelInput: Jt
         }),
-        children: [gb && (0, Lb.jsx)(Vb.d, {
-          tooltipInner: (0, Lb.jsx)("div", {
+        children: [Dt && (0, Ct.jsx)(Wt.f, {
+          tooltipInner: (0, Ct.jsx)("div", {
             className: "LabeledInputTooltip",
-            children: Ub(gb)
+            children: pt(Dt)
           }),
-          children: tb
-        }), !gb && tb, wb]
+          children: It
+        }), !Dt && It, jt]
       })
     }
 
-    function Ob(bb) {
+    function Vt(tt) {
       let {
-        checked: wb,
-        setChecked: Mb,
-        disabled: eb = !1
-      } = bb;
-      return (0, Lb.jsx)("div", {
+        checked: jt,
+        setChecked: bt,
+        disabled: dt = !1
+      } = tt;
+      return (0, Ct.jsx)("div", {
         className: "OtherInput ClickableOtherInput",
         "data-pad-focusable": !0,
-        "aria-disabled": eb || void 0,
-        onClick: bb => {
-          eb || Mb(!wb)
+        "aria-disabled": dt || void 0,
+        onClick: tt => {
+          dt || bt(!jt)
         },
-        children: (0, Lb.jsx)(gb.c, {
-          checked: wb,
-          onChange: bb => {
-            Mb(bb.target.checked)
+        children: (0, Ct.jsx)(Dt.e, {
+          checked: jt,
+          onChange: tt => {
+            bt(tt.target.checked)
           },
-          disabled: eb
+          disabled: dt
         })
       })
     }
 
-    function Ub(bb) {
+    function pt(tt) {
       let {
-        checked: wb,
-        setChecked: Mb,
-        disabled: eb
-      } = bb;
-      return (0, Lb.jsx)("div", {
-        className: pb()("SwitchContainer", {
-          SwitchContainerDisabled: eb
+        checked: jt,
+        setChecked: bt,
+        disabled: dt
+      } = tt;
+      return (0, Ct.jsx)("div", {
+        className: Kt()("SwitchContainer", {
+          SwitchContainerDisabled: dt
         }),
         onClick: () => {
-          eb || Mb(!wb)
+          dt || bt(!jt)
         },
-        children: (0, Lb.jsx)(gb.c, {
+        children: (0, Ct.jsx)(Dt.e, {
           className: "SwitchCheckbox",
-          checked: wb,
-          onChange: bb => {
-            Mb(bb.target.checked)
+          checked: jt,
+          onChange: tt => {
+            bt(tt.target.checked)
           },
-          disabled: !!eb
+          disabled: !!dt
         })
       })
     }
   },
-  5853: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Lb
+  5735: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Ct
     });
-    var eb = Mb(1159),
-      Hb = Mb.n(eb),
-      pb = Mb(5472),
-      Vb = Mb(1259),
-      gb = Mb(1364);
-    const lb = [...pb.i, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var dt = bt(1116),
+      qt = bt.n(dt),
+      Kt = bt(5363),
+      Wt = bt(1204),
+      Dt = bt(1317);
+    const Qt = [...Kt.i, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function Lb(bb) {
+    function Ct(tt) {
       const {
-        disabled: wb,
-        hideWrapper: Mb
-      } = bb, {
-        t: eb
-      } = (0, Vb.C)(), Lb = bb.advancedMode ? lb.map((wb => [wb, bb.callbacks[wb]])) : pb.i.map((wb => [wb, bb.callbacks[wb]])), Ob = (0, gb.jsx)("div", {
-        className: Hb()("PluginsGrid", {
-          SectionBody: !Mb
+        disabled: jt,
+        hideWrapper: bt
+      } = tt, {
+        t: dt
+      } = (0, Wt.J)(), Ct = tt.advancedMode ? Qt.map((jt => [jt, tt.callbacks[jt]])) : Kt.i.map((jt => [jt, tt.callbacks[jt]])), Vt = (0, Dt.jsx)("div", {
+        className: qt()("PluginsGrid", {
+          SectionBody: !bt
         }),
-        children: Lb.map((bb => {
-          let [Mb, eb] = bb;
-          return (0, gb.jsx)(Ib, {
-            plugin: Mb,
-            callbacks: eb,
-            disabled: wb
-          }, Mb)
+        children: Ct.map((tt => {
+          let [bt, dt] = tt;
+          return (0, Dt.jsx)(Jt, {
+            plugin: bt,
+            callbacks: dt,
+            disabled: jt
+          }, bt)
         }))
       });
-      return Mb ? Ob : (0, gb.jsxs)("div", {
+      return bt ? Vt : (0, Dt.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, gb.jsx)("div", {
+        children: [(0, Dt.jsx)("div", {
           className: "SectionTitle",
-          children: eb("worldBuilder:pluginsSection")
-        }), Ob]
+          children: dt("worldBuilder:pluginsSection")
+        }), Vt]
       })
     }
 
-    function Ib(bb) {
+    function Jt(tt) {
       let {
-        plugin: wb,
+        plugin: jt,
         callbacks: {
-          isEnabled: Mb,
-          Bx: eb
+          isEnabled: bt,
+          TY: dt
         },
-        disabled: pb
-      } = bb;
+        disabled: Kt
+      } = tt;
       const {
-        t: lb
-      } = (0, Vb.C)(), Lb = Mb();
-      return (0, gb.jsxs)("div", {
-        className: Hb()("PluginCard", {
-          PluginCardEnabled: Lb,
-          PluginCardDisabledForm: pb
+        t: Qt
+      } = (0, Wt.J)(), Ct = bt();
+      return (0, Dt.jsxs)("div", {
+        className: qt()("PluginCard", {
+          PluginCardEnabled: Ct,
+          PluginCardDisabledForm: Kt
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": pb || void 0,
+        "aria-disabled": Kt || void 0,
         onClick: () => {
-          pb || eb(!Lb)
+          Kt || dt(!Ct)
         },
-        children: [(0, gb.jsx)("div", {
+        children: [(0, Dt.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, gb.jsx)("img", {
-            src: `/textures/games/classic/customGames/${wb}.png`,
-            alt: wb
+          children: (0, Dt.jsx)("img", {
+            src: `/textures/games/classic/customGames/${jt}.png`,
+            alt: jt
           })
-        }), (0, gb.jsxs)("div", {
+        }), (0, Dt.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, gb.jsx)("div", {
+          children: [(0, Dt.jsx)("div", {
             className: "PluginCardTitle",
-            children: lb(Ob[wb])
-          }), (0, gb.jsx)("div", {
+            children: Qt(Vt[jt])
+          }), (0, Dt.jsx)("div", {
             className: "PluginCardDescription",
-            children: lb(Ub[wb])
+            children: Qt(pt[jt])
           })]
-        }), (0, gb.jsx)("span", {
+        }), (0, Dt.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: lb(Lb ? "general:on" : "general:off")
+          children: Qt(Ct ? "general:on" : "general:off")
         })]
       })
     }
-    const Ob = {
+    const Vt = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -189,7 +189,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      Ub = {
+      pt = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -199,823 +199,823 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  6002: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Lb
+  5874: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Ct
     });
-    var eb = Mb(1159),
-      Hb = Mb.n(eb),
-      pb = Mb(1259),
-      Vb = Mb(1475),
-      gb = Mb(1364);
+    var dt = bt(1116),
+      qt = bt.n(dt),
+      Kt = bt(1204),
+      Wt = bt(1434),
+      Dt = bt(1317);
 
-    function lb(bb) {
+    function Qt(tt) {
       let {
-        textKey: wb,
-        allowed: Mb
-      } = bb;
+        textKey: jt,
+        allowed: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, pb.C)();
-      return (0, gb.jsxs)("li", {
-        className: Hb()("PolicyListItem", Mb ? "Allowed" : "NotAllowed"),
-        children: [(0, gb.jsx)(Vb.b, {
-          name: Mb ? "check" : "x"
-        }), (0, gb.jsx)("span", {
-          children: eb(wb)
+        t: dt
+      } = (0, Kt.J)();
+      return (0, Dt.jsxs)("li", {
+        className: qt()("PolicyListItem", bt ? "Allowed" : "NotAllowed"),
+        children: [(0, Dt.jsx)(Wt.d, {
+          name: bt ? "check" : "x"
+        }), (0, Dt.jsx)("span", {
+          children: dt(jt)
         })]
       })
     }
 
-    function Lb(bb) {
+    function Ct(tt) {
       let {
-        allowed: wb,
-        notAllowed: Mb
-      } = bb;
-      return (0, gb.jsxs)("ul", {
+        allowed: jt,
+        notAllowed: bt
+      } = tt;
+      return (0, Dt.jsxs)("ul", {
         className: "PolicyList",
-        children: [wb.map((bb => (0, gb.jsx)(lb, {
-          textKey: bb,
+        children: [jt.map((tt => (0, Dt.jsx)(Qt, {
+          textKey: tt,
           allowed: !0
-        }, bb))), Mb.map((bb => (0, gb.jsx)(lb, {
-          textKey: bb,
+        }, tt))), bt.map((tt => (0, Dt.jsx)(Qt, {
+          textKey: tt,
           allowed: !1
-        }, bb)))]
+        }, tt)))]
       })
     }
   },
-  5995: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => hb,
-      d: () => zb
+  5869: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => zt,
+      d: () => lt
     });
-    var eb = Mb(64),
-      Hb = Mb(1159),
-      pb = Mb.n(Hb),
-      Vb = Mb(81),
-      gb = Mb(3072),
-      lb = Mb(1259),
-      Lb = Mb(5845),
-      Ib = Mb(1475),
-      Ob = Mb(1507),
-      Ub = Mb(1616),
-      tb = Mb(5430),
-      Cb = Mb(6002),
-      Eb = Mb(1364);
+    var dt = bt(44),
+      qt = bt(1116),
+      Kt = bt.n(qt),
+      Wt = bt(64),
+      Dt = bt(2961),
+      Qt = bt(1204),
+      Ct = bt(5723),
+      Jt = bt(1434),
+      Vt = bt(1466),
+      pt = bt(1545),
+      It = bt(5316),
+      Tt = bt(5874),
+      nt = bt(1317);
 
-    function Fb(bb) {
-      return (0, Vb.createPortal)((0, Eb.jsx)(Ob.c, {
-        ...bb
+    function ot(tt) {
+      return (0, Wt.createPortal)((0, nt.jsx)(Vt.e, {
+        ...tt
       }), document.body)
     }
-    const Bb = gb.z.map((bb => `worldBuilder:publishingPolicy_${bb}`)),
-      sb = Object.keys(gb.D).map((bb => `worldBuilder:publishingPolicy_${bb}`));
+    const rt = Dt.w.map((tt => `worldBuilder:publishingPolicy_${tt}`)),
+      it = Object.keys(Dt.z).map((tt => `worldBuilder:publishingPolicy_${tt}`));
 
-    function mb(bb) {
+    function Rt(tt) {
       let {
-        onScrolledToEnd: wb
-      } = bb;
-      const Mb = (0, eb.useRef)(null),
+        onScrolledToEnd: jt
+      } = tt;
+      const bt = (0, dt.useRef)(null),
         {
-          after: Hb
-        } = (0, tb.e)(Mb, "y");
-      return (0, eb.useEffect)((() => {
-        Hb || null === wb || void 0 === wb || wb()
-      }), [Hb, wb]), (0, Eb.jsx)("div", {
-        ref: Mb,
-        className: pb()("PublishingPolicyRows", {
-          PublishingPolicyRowsMoreBelow: Hb
+          after: qt
+        } = (0, It.b)(bt, "y");
+      return (0, dt.useEffect)((() => {
+        qt || null === jt || void 0 === jt || jt()
+      }), [qt, jt]), (0, nt.jsx)("div", {
+        ref: bt,
+        className: Kt()("PublishingPolicyRows", {
+          PublishingPolicyRowsMoreBelow: qt
         }),
         tabIndex: 0,
         "data-pad-focusable": !0,
-        children: (0, Eb.jsx)(Cb.c, {
-          allowed: Bb,
-          notAllowed: sb
+        children: (0, nt.jsx)(Tt.e, {
+          allowed: rt,
+          notAllowed: it
         })
       })
     }
 
-    function hb(bb) {
+    function zt(tt) {
       let {
-        onAnswer: wb
-      } = bb;
-      const [Mb, Hb] = (0, eb.useState)(!1), [pb, Vb] = (0, eb.useState)(!1), gb = (0, eb.useCallback)((() => {
-        Vb(!0)
+        onAnswer: jt
+      } = tt;
+      const [bt, qt] = (0, dt.useState)(!1), [Kt, Wt] = (0, dt.useState)(!1), Dt = (0, dt.useCallback)((() => {
+        Wt(!0)
       }), []);
-      return (0, Eb.jsx)(Fb, {
+      return (0, nt.jsx)(ot, {
         close: () => {
-          wb(!1)
+          jt(!1)
         },
         disableExitButton: !0,
-        body: (0, Eb.jsxs)(Ob.g, {
+        body: (0, nt.jsxs)(Vt.j, {
           className: "PublishingPolicyPopup",
           title: "worldBuilder:publishingPolicy",
           padStartsOn: "content",
           confirm: {
             text: "worldBuilder:publishAsGame",
-            disabled: !Mb,
+            disabled: !bt,
             onClick: () => {
-              wb(!0)
+              jt(!0)
             }
           },
           cancel: {
             text: "general:cancel",
             onClick: () => {
-              wb(!1)
+              jt(!1)
             }
           },
-          children: [(0, Eb.jsx)(mb, {
-            onScrolledToEnd: gb
-          }), (0, Eb.jsx)(Lb.e, {
+          children: [(0, nt.jsx)(Rt, {
+            onScrolledToEnd: Dt
+          }), (0, nt.jsx)(Ct.d, {
             className: "PublishingPolicyAgree",
-            label: pb ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
-            disabled: !pb,
+            label: Kt ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
+            disabled: !Kt,
             onLabelClick: () => {
-              Hb(!Mb)
+              qt(!bt)
             },
-            children: (0, Eb.jsx)(Lb.d, {
-              checked: Mb,
-              setChecked: Hb,
-              disabled: !pb
+            children: (0, nt.jsx)(Ct.c, {
+              checked: bt,
+              setChecked: qt,
+              disabled: !Kt
             })
           })]
         })
       })
     }
 
-    function zb() {
+    function lt() {
       const {
-        t: bb
-      } = (0, lb.C)(), [wb, Mb] = (0, eb.useState)(!1);
-      return (0, Eb.jsxs)(Eb.Fragment, {
-        children: [(0, Eb.jsxs)(Ub.Y, {
+        t: tt
+      } = (0, Qt.J)(), [jt, bt] = (0, dt.useState)(!1);
+      return (0, nt.jsxs)(nt.Fragment, {
+        children: [(0, nt.jsxs)(pt.P, {
           className: "PublishingPolicyLink",
           onClick: () => {
-            Mb(!0)
+            bt(!0)
           },
-          children: [(0, Eb.jsx)(Ib.b, {
+          children: [(0, nt.jsx)(Jt.d, {
             name: "shield-halved"
-          }), " ", bb("worldBuilder:publishingPolicy")]
-        }), wb && (0, Eb.jsx)(Fb, {
+          }), " ", tt("worldBuilder:publishingPolicy")]
+        }), jt && (0, nt.jsx)(ot, {
           close: () => {
-            Mb(!1)
+            bt(!1)
           },
-          body: (0, Eb.jsx)(Ob.g, {
+          body: (0, nt.jsx)(Vt.j, {
             className: "PublishingPolicyPopup",
             title: "worldBuilder:publishingPolicy",
-            children: (0, Eb.jsx)(mb, {})
+            children: (0, nt.jsx)(Rt, {})
           })
         })]
       })
     }
   },
-  5836: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      g: () => Uw,
-      c: () => Ow,
-      d: () => Iw,
-      h: () => tw
+  5714: (tt, jt, bt) => {
+    bt.d(jt, {
+      j: () => pj,
+      d: () => Vj,
+      f: () => Jj,
+      m: () => Ij
     });
-    var eb = Mb(64),
-      Hb = Mb(1504),
-      pb = Mb(1616),
-      Vb = Mb(1876),
-      gb = Mb(1259),
-      lb = Mb(1468),
-      Lb = Mb(1516),
-      Ib = Mb(1475),
-      Ob = Mb(1301),
-      Ub = Mb(1159),
-      tb = Mb.n(Ub),
-      Cb = Mb(366),
-      Eb = Mb(5472),
-      Fb = Mb(5857),
-      Bb = Mb(1313),
-      sb = Mb(5845),
-      mb = Mb(4490),
-      hb = Mb(5853),
-      zb = Mb(1364);
+    var dt = bt(44),
+      qt = bt(1461),
+      Kt = bt(1545),
+      Wt = bt(1814),
+      Dt = bt(1204),
+      Qt = bt(1427),
+      Ct = bt(1473),
+      Jt = bt(1434),
+      Vt = bt(1246),
+      pt = bt(1116),
+      It = bt.n(pt),
+      Tt = bt(331),
+      nt = bt(5363),
+      ot = bt(5739),
+      rt = bt(1261),
+      it = bt(5723),
+      Rt = bt(4357),
+      zt = bt(5735),
+      lt = bt(1317);
 
-    function Xb(bb) {
+    function Bt(tt) {
       let {
-        icon: wb,
-        title: Mb,
-        disabled: eb,
-        children: Hb
-      } = bb;
-      return (0, zb.jsxs)("div", {
-        className: tb()("ManageCard", {
-          ManageCardDisabled: eb
+        icon: jt,
+        title: bt,
+        disabled: dt,
+        children: qt
+      } = tt;
+      return (0, lt.jsxs)("div", {
+        className: It()("ManageCard", {
+          ManageCardDisabled: dt
         }),
-        children: [(0, zb.jsxs)("div", {
+        children: [(0, lt.jsxs)("div", {
           className: "ManageCardHead",
-          children: [(0, zb.jsx)("div", {
+          children: [(0, lt.jsx)("div", {
             className: "ManageCardIcon",
-            children: (0, zb.jsx)(Ib.b, {
-              name: wb
+            children: (0, lt.jsx)(Jt.d, {
+              name: jt
             })
-          }), (0, zb.jsx)("div", {
-            children: (0, zb.jsx)("h2", {
+          }), (0, lt.jsx)("div", {
+            children: (0, lt.jsx)("h2", {
               className: "ManageCardTitle",
-              children: Mb
+              children: bt
             })
           })]
-        }), (0, zb.jsxs)("div", {
+        }), (0, lt.jsxs)("div", {
           className: "ManageCardBody",
-          children: [Hb, eb && (0, zb.jsx)("div", {
+          children: [qt, dt && (0, lt.jsx)("div", {
             className: "ManageCardDisabledOverlay"
           })]
         })]
       })
     }
 
-    function xb(bb) {
+    function Yt(tt) {
       let {
-        label: wb,
-        caption: Mb,
-        children: eb
-      } = bb;
-      return (0, zb.jsxs)("div", {
+        label: jt,
+        caption: bt,
+        children: dt
+      } = tt;
+      return (0, lt.jsxs)("div", {
         className: "ManageStackedField",
-        children: [(0, zb.jsx)("div", {
+        children: [(0, lt.jsx)("div", {
           className: "ManageStackedFieldLabel",
-          children: wb
-        }), eb, Mb && (0, zb.jsx)("div", {
+          children: jt
+        }), dt, bt && (0, lt.jsx)("div", {
           className: "ManageStackedFieldCaption",
-          children: Mb
+          children: bt
         })]
       })
     }
 
-    function jb(bb) {
+    function Nt(tt) {
       let {
-        label: wb,
-        caption: Mb,
-        disabled: eb,
-        children: Hb
-      } = bb;
-      return (0, zb.jsxs)("div", {
-        className: tb()("ManageField", {
-          ManageFieldDisabled: eb
+        label: jt,
+        caption: bt,
+        disabled: dt,
+        children: qt
+      } = tt;
+      return (0, lt.jsxs)("div", {
+        className: It()("ManageField", {
+          ManageFieldDisabled: dt
         }),
-        children: [(0, zb.jsxs)("div", {
+        children: [(0, lt.jsxs)("div", {
           className: "ManageFieldText",
-          children: [(0, zb.jsx)("div", {
+          children: [(0, lt.jsx)("div", {
             className: "ManageFieldLabel",
-            children: wb
-          }), (0, zb.jsx)("div", {
+            children: jt
+          }), (0, lt.jsx)("div", {
             className: "ManageFieldCaption",
-            children: Mb
+            children: bt
           })]
-        }), (0, zb.jsx)("div", {
+        }), (0, lt.jsx)("div", {
           className: "ManageFieldControl",
-          children: Hb
+          children: qt
         })]
       })
     }
 
-    function Kb(bb) {
-      var wb, Mb;
+    function vt(tt) {
+      var jt, bt;
       let {
-        schematicData: eb,
-        updateSchematicData: Hb,
-        publishFormEnabled: pb,
-        formEnabled: Vb
-      } = bb;
+        schematicData: dt,
+        updateSchematicData: qt,
+        publishFormEnabled: Kt,
+        formEnabled: Wt
+      } = tt;
       const {
-        t: lb
-      } = (0, gb.C)(), Lb = !pb, Ib = {
+        t: Qt
+      } = (0, Dt.J)(), Ct = !Kt, Jt = {
         tpRequests: {
-          isEnabled: () => !eb.disableTpRequests,
-          Bx: bb => Hb("disableTpRequests", !bb)
+          isEnabled: () => !dt.disableTpRequests,
+          TY: tt => qt("disableTpRequests", !tt)
         },
         spawnProtection: {
-          isEnabled: () => !eb.disableSpawnProtection,
-          Bx: bb => Hb("disableSpawnProtection", !bb)
+          isEnabled: () => !dt.disableSpawnProtection,
+          TY: tt => qt("disableSpawnProtection", !tt)
         },
         spawnReset: {
-          isEnabled: () => !!eb.enableSpawnReset,
-          Bx: bb => Hb("enableSpawnReset", bb)
+          isEnabled: () => !!dt.enableSpawnReset,
+          TY: tt => qt("enableSpawnReset", tt)
         },
         smpMarketplace: {
-          isEnabled: () => !!eb.enableSmpMarketplace,
-          Bx: bb => Hb("enableSmpMarketplace", bb)
+          isEnabled: () => !!dt.enableSmpMarketplace,
+          TY: tt => qt("enableSmpMarketplace", tt)
         },
         survivalGuns: {
-          isEnabled: () => !!eb.enableSurvivalGuns,
-          Bx: bb => Hb("enableSurvivalGuns", bb)
+          isEnabled: () => !!dt.enableSurvivalGuns,
+          TY: tt => qt("enableSurvivalGuns", tt)
         },
         fallDamage: {
-          isEnabled: () => !eb.disableFallDamage,
-          Bx: bb => Hb("disableFallDamage", !bb)
+          isEnabled: () => !dt.disableFallDamage,
+          TY: tt => qt("disableFallDamage", !tt)
         },
         dayNight: {
-          isEnabled: () => !!eb.enableDayNight,
-          Bx: bb => Hb("enableDayNight", bb)
+          isEnabled: () => !!dt.enableDayNight,
+          TY: tt => qt("enableDayNight", tt)
         }
       };
-      return (0, zb.jsxs)(zb.Fragment, {
-        children: [!1 === eb.schematicContainsSpawnBlock && (0, zb.jsx)("div", {
+      return (0, lt.jsxs)(lt.Fragment, {
+        children: [!1 === dt.schematicContainsSpawnBlock && (0, lt.jsx)("div", {
           className: "ManageWarningBanner",
-          children: lb("worldBuilder:mustContainSpawnBlock")
-        }), (0, zb.jsxs)("div", {
+          children: Qt("worldBuilder:mustContainSpawnBlock")
+        }), (0, lt.jsxs)("div", {
           className: "ManageSettingsGrid",
-          children: [(0, zb.jsxs)(Xb, {
+          children: [(0, lt.jsxs)(Bt, {
             icon: "globe",
-            title: lb("worldBuilder:worldRulesSection"),
-            disabled: !Vb,
-            children: [(0, zb.jsx)(jb, {
-              label: lb("classic:defaultGamemode"),
-              caption: lb("classic:defaultGamemodeDescription"),
-              disabled: Lb,
-              children: (0, zb.jsx)(mb.c, {
+            title: Qt("worldBuilder:worldRulesSection"),
+            disabled: !Wt,
+            children: [(0, lt.jsx)(Nt, {
+              label: Qt("classic:defaultGamemode"),
+              caption: Qt("classic:defaultGamemodeDescription"),
+              disabled: Ct,
+              children: (0, lt.jsx)(Rt.e, {
                 controlClassName: "ManageDropdown",
-                options: Eb.y.map((bb => ({
-                  value: bb,
-                  label: Cb.o[bb]
+                options: nt.w.map((tt => ({
+                  value: tt,
+                  label: Tt.v[tt]
                 }))),
-                value: eb.defaultGamemode,
-                onChange: bb => Hb("defaultGamemode", bb.value)
+                value: dt.defaultGamemode,
+                onChange: tt => qt("defaultGamemode", tt.value)
               })
-            }), (0, zb.jsx)(jb, {
-              label: lb("classic:voidDeathHeight"),
-              caption: lb("classic:voidDeathHeightDescription"),
-              disabled: Lb,
-              children: (0, zb.jsxs)("div", {
+            }), (0, lt.jsx)(Nt, {
+              label: Qt("classic:voidDeathHeight"),
+              caption: Qt("classic:voidDeathHeightDescription"),
+              disabled: Ct,
+              children: (0, lt.jsxs)("div", {
                 className: "ManageNumberField",
-                children: [(0, zb.jsx)("input", {
+                children: [(0, lt.jsx)("input", {
                   type: "number",
-                  max: Bb.D,
-                  value: null !== (wb = eb.voidDeathHeight) && void 0 !== wb ? wb : "",
-                  onChange: bb => {
-                    const wb = parseInt(bb.target.value);
-                    Hb("voidDeathHeight", wb)
+                  max: rt.D,
+                  value: null !== (jt = dt.voidDeathHeight) && void 0 !== jt ? jt : "",
+                  onChange: tt => {
+                    const jt = parseInt(tt.target.value);
+                    qt("voidDeathHeight", jt)
                   }
-                }), (0, zb.jsx)("span", {
+                }), (0, lt.jsx)("span", {
                   className: "ManageFieldUnit",
-                  children: lb("worldBuilder:blocksUnit")
+                  children: Qt("worldBuilder:blocksUnit")
                 })]
               })
-            }), (0, zb.jsx)(jb, {
-              label: lb("classic:worldBorder"),
-              caption: lb("classic:worldBorderDescription"),
-              disabled: Lb,
-              children: (0, zb.jsxs)("div", {
+            }), (0, lt.jsx)(Nt, {
+              label: Qt("classic:worldBorder"),
+              caption: Qt("classic:worldBorderDescription"),
+              disabled: Ct,
+              children: (0, lt.jsxs)("div", {
                 className: "ManageNumberField",
-                children: [(0, zb.jsx)("input", {
+                children: [(0, lt.jsx)("input", {
                   type: "number",
-                  min: Bb.J,
-                  max: Bb.E,
-                  placeholder: lb("worldBuilder:noWorldBorderLimit"),
-                  value: null !== (Mb = eb.worldBorder) && void 0 !== Mb ? Mb : "",
-                  onChange: bb => {
-                    const wb = parseInt(bb.target.value);
-                    Hb("worldBorder", isNaN(wb) ? null : wb)
+                  min: rt.J,
+                  max: rt.E,
+                  placeholder: Qt("worldBuilder:noWorldBorderLimit"),
+                  value: null !== (bt = dt.worldBorder) && void 0 !== bt ? bt : "",
+                  onChange: tt => {
+                    const jt = parseInt(tt.target.value);
+                    qt("worldBorder", isNaN(jt) ? null : jt)
                   }
-                }), (0, zb.jsx)("span", {
+                }), (0, lt.jsx)("span", {
                   className: "ManageFieldUnit",
-                  children: lb("worldBuilder:blocksUnit")
+                  children: Qt("worldBuilder:blocksUnit")
                 })]
               })
-            }), (0, zb.jsx)(jb, {
-              label: lb("classic:disableMobs"),
-              caption: lb("classic:disableMobsDescription"),
-              disabled: Lb,
-              children: (0, zb.jsx)(sb.h, {
-                checked: eb.disableMobs,
-                setChecked: bb => Hb("disableMobs", bb),
-                disabled: Lb
+            }), (0, lt.jsx)(Nt, {
+              label: Qt("classic:disableMobs"),
+              caption: Qt("classic:disableMobsDescription"),
+              disabled: Ct,
+              children: (0, lt.jsx)(it.h, {
+                checked: dt.disableMobs,
+                setChecked: tt => qt("disableMobs", tt),
+                disabled: Ct
               })
             })]
-          }), (0, zb.jsxs)(Xb, {
+          }), (0, lt.jsxs)(Bt, {
             icon: "user-group",
-            title: lb("worldBuilder:playerAndLobbySection"),
-            disabled: !Vb,
-            children: [(0, zb.jsx)(jb, {
-              label: lb("classic:disableKeepInventory"),
-              caption: lb("classic:disableKeepInventoryDescription"),
-              disabled: Lb,
-              children: (0, zb.jsx)(sb.h, {
-                checked: eb.disableKeepInventory,
-                setChecked: bb => Hb("disableKeepInventory", bb),
-                disabled: Lb
+            title: Qt("worldBuilder:playerAndLobbySection"),
+            disabled: !Wt,
+            children: [(0, lt.jsx)(Nt, {
+              label: Qt("classic:disableKeepInventory"),
+              caption: Qt("classic:disableKeepInventoryDescription"),
+              disabled: Ct,
+              children: (0, lt.jsx)(it.h, {
+                checked: dt.disableKeepInventory,
+                setChecked: tt => qt("disableKeepInventory", tt),
+                disabled: Ct
               })
-            }), (0, zb.jsx)(jb, {
-              label: lb("classic:persistInventory"),
-              caption: lb("classic:persistInventoryDescription"),
-              disabled: Lb,
-              children: (0, zb.jsx)(mb.c, {
+            }), (0, lt.jsx)(Nt, {
+              label: Qt("classic:persistInventory"),
+              caption: Qt("classic:persistInventoryDescription"),
+              disabled: Ct,
+              children: (0, lt.jsx)(Rt.e, {
                 controlClassName: "ManageDropdown",
-                options: Eb.m.map((bb => ({
-                  value: bb,
-                  label: Cb.i[bb]
+                options: nt.j.map((tt => ({
+                  value: tt,
+                  label: Tt.k[tt]
                 }))),
-                value: eb.persistInventory,
-                onChange: bb => Hb("persistInventory", bb.value)
+                value: dt.persistInventory,
+                onChange: tt => qt("persistInventory", tt.value)
               })
-            }), (0, zb.jsx)(jb, {
-              label: lb("classic:persistWorld"),
-              caption: lb("classic:persistWorldDescription"),
-              disabled: Lb,
-              children: (0, zb.jsx)(sb.h, {
-                checked: eb.persistWorld,
-                setChecked: bb => Hb("persistWorld", bb),
-                disabled: Lb
+            }), (0, lt.jsx)(Nt, {
+              label: Qt("classic:persistWorld"),
+              caption: Qt("classic:persistWorldDescription"),
+              disabled: Ct,
+              children: (0, lt.jsx)(it.h, {
+                checked: dt.persistWorld,
+                setChecked: tt => qt("persistWorld", tt),
+                disabled: Ct
               })
-            }), Fb.c && eb.persistWorld && (0, zb.jsx)(jb, {
-              label: lb("classic:fluidFlow"),
-              caption: lb("classic:fluidFlowDescription"),
-              disabled: Lb,
-              children: (0, zb.jsx)(sb.h, {
-                checked: eb.enableFluidFlow,
-                setChecked: bb => Hb("enableFluidFlow", bb),
-                disabled: Lb
+            }), ot.c && dt.persistWorld && (0, lt.jsx)(Nt, {
+              label: Qt("classic:fluidFlow"),
+              caption: Qt("classic:fluidFlowDescription"),
+              disabled: Ct,
+              children: (0, lt.jsx)(it.h, {
+                checked: dt.enableFluidFlow,
+                setChecked: tt => qt("enableFluidFlow", tt),
+                disabled: Ct
               })
-            }), (0, zb.jsx)(jb, {
-              label: lb("classic:disableLobbySpawn"),
-              caption: lb("classic:disableLobbySpawnDescription"),
-              disabled: Lb,
-              children: (0, zb.jsx)(sb.h, {
-                checked: eb.disableLobbySpawn,
-                setChecked: bb => Hb("disableLobbySpawn", bb),
-                disabled: Lb
+            }), (0, lt.jsx)(Nt, {
+              label: Qt("classic:disableLobbySpawn"),
+              caption: Qt("classic:disableLobbySpawnDescription"),
+              disabled: Ct,
+              children: (0, lt.jsx)(it.h, {
+                checked: dt.disableLobbySpawn,
+                setChecked: tt => qt("disableLobbySpawn", tt),
+                disabled: Ct
               })
-            }), (0, zb.jsx)(jb, {
-              label: lb("classic:hideLobbyCode"),
-              caption: lb("classic:hideLobbyCodeDescription"),
-              disabled: Lb,
-              children: (0, zb.jsx)(sb.h, {
-                checked: eb.hideLobbyCode,
-                setChecked: bb => Hb("hideLobbyCode", bb),
-                disabled: Lb
+            }), (0, lt.jsx)(Nt, {
+              label: Qt("classic:hideLobbyCode"),
+              caption: Qt("classic:hideLobbyCodeDescription"),
+              disabled: Ct,
+              children: (0, lt.jsx)(it.h, {
+                checked: dt.hideLobbyCode,
+                setChecked: tt => qt("hideLobbyCode", tt),
+                disabled: Ct
               })
             })]
           })]
-        }), (0, zb.jsx)(Xb, {
+        }), (0, lt.jsx)(Bt, {
           icon: "layer-group",
-          title: lb("worldBuilder:pluginsSection"),
-          disabled: !Vb,
-          children: (0, zb.jsx)(hb.d, {
-            callbacks: Ib,
-            disabled: Lb,
+          title: Qt("worldBuilder:pluginsSection"),
+          disabled: !Wt,
+          children: (0, lt.jsx)(zt.b, {
+            callbacks: Jt,
+            disabled: Ct,
             advancedMode: !0,
             hideWrapper: !0
           })
         })]
       })
     }
-    var rb = Mb(5992),
-      Rb = Mb(1757),
-      Db = Mb(1677),
-      cb = Mb(4883),
-      Yb = Mb(1179),
-      Zb = Mb(5817),
-      fb = Mb(6014),
-      Ab = Mb(1624),
-      Wb = Mb(6005),
-      Jb = Mb(6002);
-    const Sb = 50,
-      Nb = .3;
-    async function vb(bb) {
-      const wb = await
-      function(bb) {
-        return new Promise(((wb, Mb) => {
-          const eb = new FileReader;
-          eb.onload = () => wb(eb.result), eb.onerror = Mb, eb.readAsDataURL(bb)
+    var Ot = bt(5866),
+      St = bt(1670),
+      Mt = bt(1590),
+      Ht = bt(4748),
+      ct = bt(1136),
+      st = bt(5697),
+      mt = bt(5888),
+      et = bt(1548),
+      Ut = bt(5880),
+      Gt = bt(5874);
+    const xt = 50,
+      ht = .3;
+    async function Zt(tt) {
+      const jt = await
+      function(tt) {
+        return new Promise(((jt, bt) => {
+          const dt = new FileReader;
+          dt.onload = () => jt(dt.result), dt.onerror = bt, dt.readAsDataURL(tt)
         }))
-      }(bb), Mb = await
-      function(bb) {
-        return new Promise(((wb, Mb) => {
-          const eb = new Image;
-          eb.onload = () => wb(eb), eb.onerror = () => Mb(new Error("Failed to load image")), eb.src = bb
+      }(tt), bt = await
+      function(tt) {
+        return new Promise(((jt, bt) => {
+          const dt = new Image;
+          dt.onload = () => jt(dt), dt.onerror = () => bt(new Error("Failed to load image")), dt.src = tt
         }))
-      }(wb);
-      if (Mb.naturalHeight > Mb.naturalWidth) throw new Qb;
-      const eb = 1024 * Sb,
+      }(jt);
+      if (bt.naturalHeight > bt.naturalWidth) throw new Pt;
+      const dt = 1024 * xt,
         {
-          dataUrl: Hb,
-          finalQuality: pb
-        } = function(bb, wb) {
-          const Mb = document.createElement("canvas");
-          Mb.width = bb.naturalWidth, Mb.height = bb.naturalHeight, Mb.getContext("2d").drawImage(bb, 0, 0);
-          let eb = .92,
-            Hb = Mb.toDataURL("image/jpeg", eb);
-          for (; .75 * Hb.length > wb && eb > .05;) eb -= .05, Hb = Mb.toDataURL("image/jpeg", eb);
+          dataUrl: qt,
+          finalQuality: Kt
+        } = function(tt, jt) {
+          const bt = document.createElement("canvas");
+          bt.width = tt.naturalWidth, bt.height = tt.naturalHeight, bt.getContext("2d").drawImage(tt, 0, 0);
+          let dt = .92,
+            qt = bt.toDataURL("image/jpeg", dt);
+          for (; .75 * qt.length > jt && dt > .05;) dt -= .05, qt = bt.toDataURL("image/jpeg", dt);
           return {
-            dataUrl: Hb,
-            finalQuality: eb
+            dataUrl: qt,
+            finalQuality: dt
           }
-        }(Mb, eb);
-      if (Math.ceil(.75 * Hb.length) > eb) throw new Gb;
+        }(bt, dt);
+      if (Math.ceil(.75 * qt.length) > dt) throw new ut;
       return {
-        base64Jpg: Hb,
-        heavilyCompressed: pb < Nb
+        base64Jpg: qt,
+        heavilyCompressed: Kt < ht
       }
     }
-    class Qb extends Error {}
-    class Gb extends Error {}
+    class Pt extends Error {}
+    class ut extends Error {}
 
-    function qb(bb) {
-      var wb;
+    function gt(tt) {
+      var jt;
       let {
-        schematicId: Mb,
-        hasReadUploadPolicy: Hb,
-        onPolicyValidationError: lb,
-        onThumbnailReady: Lb
-      } = bb;
+        schematicId: bt,
+        hasReadUploadPolicy: qt,
+        onPolicyValidationError: Qt,
+        onThumbnailReady: Ct
+      } = tt;
       const {
-        t: Ub
-      } = (0, gb.C)(), [Cb, Eb] = (0, eb.useState)(null), [Fb, Bb] = (0, eb.useState)(""), [sb, mb] = (0, eb.useState)(""), [hb, Xb] = (0, eb.useState)(!0), [xb, jb] = (0, eb.useState)(!1), Kb = (0, eb.useRef)(!1), [rb, Rb] = (0, eb.useState)(null), [Db, cb] = (0, eb.useState)(!1), [Yb, Zb] = (0, eb.useState)(!1), Ab = (0, eb.useRef)(0), {
-        getRootProps: Wb,
-        getInputProps: Jb,
-        isDragActive: Sb
-      } = (0, fb.c)({
+        t: pt
+      } = (0, Dt.J)(), [Tt, nt] = (0, dt.useState)(null), [ot, rt] = (0, dt.useState)(""), [it, Rt] = (0, dt.useState)(""), [zt, Bt] = (0, dt.useState)(!0), [Yt, Nt] = (0, dt.useState)(!1), vt = (0, dt.useRef)(!1), [Ot, St] = (0, dt.useState)(null), [Mt, Ht] = (0, dt.useState)(!1), [ct, st] = (0, dt.useState)(!1), et = (0, dt.useRef)(0), {
+        getRootProps: Ut,
+        getInputProps: Gt,
+        isDragActive: xt
+      } = (0, mt.b)({
         accept: {
           "image/*": [".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"]
         },
         multiple: !1,
-        onDrop: async bb => {
-          if (0 === bb.length) return;
-          const wb = bb[0],
-            Mb = ++Ab.current;
-          Rb(null), cb(!1), Eb(null), Bb(wb.name);
+        onDrop: async tt => {
+          if (0 === tt.length) return;
+          const jt = tt[0],
+            bt = ++et.current;
+          St(null), Ht(!1), nt(null), rt(jt.name);
           try {
-            const bb = await vb(wb);
-            if (Mb !== Ab.current) return;
-            Eb(bb), cb(bb.heavilyCompressed)
-          } catch (eb) {
-            if (Mb !== Ab.current) return;
-            Rb(Ub(eb instanceof Qb ? "thumbnail:portraitImagesNotAllowed" : eb instanceof Gb ? "thumbnail:couldNotCompressImage" : "thumbnail:failedToUploadImage"))
+            const tt = await Zt(jt);
+            if (bt !== et.current) return;
+            nt(tt), Ht(tt.heavilyCompressed)
+          } catch (dt) {
+            if (bt !== et.current) return;
+            St(pt(dt instanceof Pt ? "thumbnail:portraitImagesNotAllowed" : dt instanceof ut ? "thumbnail:couldNotCompressImage" : "thumbnail:failedToUploadImage"))
           }
         },
         useFsAccessApi: !1
-      }), Nb = Fb.length <= 30 ? Fb : `${Fb.slice(0,27)}...`, qb = null !== (wb = null === Cb || void 0 === Cb ? void 0 : Cb.base64Jpg) && void 0 !== wb ? wb : null, ab = sb.trim(), ib = ab.length >= Ob.h && ab.length <= Ob.g, ub = Yb && !Cb && !rb, db = Yb && !ib;
-      return (0, zb.jsxs)("div", {
+      }), ht = ot.length <= 30 ? ot : `${ot.slice(0,27)}...`, gt = null !== (jt = null === Tt || void 0 === Tt ? void 0 : Tt.base64Jpg) && void 0 !== jt ? jt : null, Xt = it.trim(), Et = Xt.length >= Vt.k && Xt.length <= Vt.i, Ft = ct && !Tt && !Ot, yt = ct && !Et;
+      return (0, lt.jsxs)("div", {
         className: "ThumbnailUploadContainer",
-        children: [(0, zb.jsxs)("div", {
-          ...Wb({
-            className: tb()("ThumbnailUploadDropzone", {
-              ActiveDrag: Sb,
-              ValidationError: ub
+        children: [(0, lt.jsxs)("div", {
+          ...Ut({
+            className: It()("ThumbnailUploadDropzone", {
+              ActiveDrag: xt,
+              ValidationError: Ft
             })
           }),
-          children: [(0, zb.jsx)("input", {
-            ...Jb()
-          }), !Sb && qb ? (0, zb.jsxs)(zb.Fragment, {
-            children: [(0, zb.jsxs)("div", {
+          children: [(0, lt.jsx)("input", {
+            ...Gt()
+          }), !xt && gt ? (0, lt.jsxs)(lt.Fragment, {
+            children: [(0, lt.jsxs)("div", {
               className: "ThumbnailAspectPreviews",
-              children: [(0, zb.jsxs)("div", {
+              children: [(0, lt.jsxs)("div", {
                 className: "ThumbnailAspectPreview",
-                children: [(0, zb.jsx)("div", {
+                children: [(0, lt.jsx)("div", {
                   className: "ThumbnailAspectLabel",
                   children: "1:1"
-                }), (0, zb.jsx)("div", {
+                }), (0, lt.jsx)("div", {
                   className: "ThumbnailAspectFrame Square",
-                  children: (0, zb.jsx)("img", {
-                    src: qb,
+                  children: (0, lt.jsx)("img", {
+                    src: gt,
                     alt: "1:1 preview"
                   })
                 })]
-              }), (0, zb.jsxs)("div", {
+              }), (0, lt.jsxs)("div", {
                 className: "ThumbnailAspectPreview",
-                children: [(0, zb.jsx)("div", {
+                children: [(0, lt.jsx)("div", {
                   className: "ThumbnailAspectLabel",
                   children: "16:9"
-                }), (0, zb.jsx)("div", {
+                }), (0, lt.jsx)("div", {
                   className: "ThumbnailAspectFrame Wide",
-                  children: (0, zb.jsx)("img", {
-                    src: qb,
+                  children: (0, lt.jsx)("img", {
+                    src: gt,
                     alt: "16:9 preview"
                   })
                 })]
               })]
-            }), (0, zb.jsxs)("div", {
-              children: [(0, zb.jsx)("div", {
+            }), (0, lt.jsxs)("div", {
+              children: [(0, lt.jsx)("div", {
                 className: "ThumbnailUploadInstructions Active",
-                children: Nb
-              }), (0, zb.jsx)("div", {
+                children: ht
+              }), (0, lt.jsx)("div", {
                 className: "ThumbnailUploadInstructions Preview",
-                children: Ub("thumbnail:preview")
+                children: pt("thumbnail:preview")
               })]
             })]
-          }) : (0, zb.jsxs)(zb.Fragment, {
-            children: [(0, zb.jsx)("div", {
+          }) : (0, lt.jsxs)(lt.Fragment, {
+            children: [(0, lt.jsx)("div", {
               className: "ThumbnailUploadIcon",
-              children: (0, zb.jsx)(Ib.b, {
+              children: (0, lt.jsx)(Jt.d, {
                 name: "image"
               })
-            }), (0, zb.jsx)("div", {
+            }), (0, lt.jsx)("div", {
               className: "ThumbnailUploadInstructions",
-              children: Ub("thumbnail:dragImageHere")
+              children: pt("thumbnail:dragImageHere")
             })]
           })]
-        }), ub && (0, zb.jsx)("div", {
+        }), Ft && (0, lt.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: Ub("thumbnail:imageRequired")
-        }), (0, zb.jsx)(Vb.d, {
-          className: tb()("ThumbnailUploadNameInput", {
-            ValidationError: db
+          children: pt("thumbnail:imageRequired")
+        }), (0, lt.jsx)(Wt.c, {
+          className: It()("ThumbnailUploadNameInput", {
+            ValidationError: yt
           }),
-          placeholderText: Ub("thumbnail:thumbnailName"),
-          defaultValue: sb,
-          onValueChange: bb => {
-            mb(bb)
+          placeholderText: pt("thumbnail:thumbnailName"),
+          defaultValue: it,
+          onValueChange: tt => {
+            Rt(tt)
           },
-          maxLength: Ob.g
-        }), db && (0, zb.jsx)("div", {
+          maxLength: Vt.i
+        }), yt && (0, lt.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: Ub("thumbnail:nameRequired", {
-            min: Ob.h,
-            max: Ob.g
+          children: pt("thumbnail:nameRequired", {
+            min: Vt.k,
+            max: Vt.i
           })
-        }), (0, zb.jsxs)("label", {
+        }), (0, lt.jsxs)("label", {
           className: "ThumbnailUploadCheckbox",
-          children: [(0, zb.jsx)("input", {
+          children: [(0, lt.jsx)("input", {
             type: "checkbox",
-            checked: hb,
-            onChange: bb => {
-              Xb(bb.target.checked)
+            checked: zt,
+            onChange: tt => {
+              Bt(tt.target.checked)
             }
-          }), Ub("thumbnail:setAsThumbnailOnceApproved")]
-        }), Db && (0, zb.jsx)("div", {
+          }), pt("thumbnail:setAsThumbnailOnceApproved")]
+        }), Mt && (0, lt.jsx)("div", {
           className: "ThumbnailUploadWarning",
-          children: Ub("thumbnail:heavyCompressionWarning")
-        }), rb && (0, zb.jsx)("div", {
+          children: pt("thumbnail:heavyCompressionWarning")
+        }), Ot && (0, lt.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: rb
-        }), (0, zb.jsx)(pb.p, {
-          disabled: xb,
+          children: Ot
+        }), (0, lt.jsx)(Kt.q, {
+          disabled: Yt,
           className: "ThumbnailUploadButton",
           onClick: async () => {
-            if (Zb(!0), !Kb.current && Cb && ib && Hb) {
-              Kb.current = !0, jb(!0), Rb(null);
+            if (st(!0), !vt.current && Tt && Et && qt) {
+              vt.current = !0, Nt(!0), St(null);
               try {
-                await Lb(Cb.base64Jpg, ab, hb ? Mb : null)
-              } catch (bb) {
-                Rb(bb.errorMessageForUser ? Ub(bb.errorMessageForUser, bb.errorMessageTranslationParams) : Ub("thumbnail:failedToUploadImage"))
+                await Ct(Tt.base64Jpg, Xt, zt ? bt : null)
+              } catch (tt) {
+                St(tt.errorMessageForUser ? pt(tt.errorMessageForUser, tt.errorMessageTranslationParams) : pt("thumbnail:failedToUploadImage"))
               } finally {
-                Kb.current = !1, jb(!1)
+                vt.current = !1, Nt(!1)
               }
-            } else Hb || lb()
+            } else qt || Qt()
           },
-          children: Ub(xb ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
+          children: pt(Yt ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
         })]
       })
     }
-    const ab = 2e3;
+    const Xt = 2e3;
 
-    function ib(bb) {
+    function Et(tt) {
       let {
-        schematicId: wb,
-        ownedThumbnailCount: Mb,
-        onClose: Hb,
-        onThumbnailReady: pb
-      } = bb;
+        schematicId: jt,
+        ownedThumbnailCount: bt,
+        onClose: qt,
+        onThumbnailReady: Kt
+      } = tt;
       const {
-        t: Vb
-      } = (0, gb.C)(), {
-        userContext: Lb
-      } = (0, Yb.e)(), [Ub, Cb] = (0, eb.useState)(!1), [Eb, Fb] = (0, eb.useState)(!1), [Bb, sb] = (0, eb.useState)(!1), mb = (0, eb.useRef)(), {
-        loading: hb,
-        eligibility: Xb
-      } = (0, Wb.b)(), xb = (0, Wb.e)();
-      (0, eb.useEffect)((() => () => {
-        clearTimeout(mb.current)
+        t: Wt
+      } = (0, Dt.J)(), {
+        userContext: Ct
+      } = (0, ct.d)(), [pt, Tt] = (0, dt.useState)(!1), [nt, ot] = (0, dt.useState)(!1), [rt, it] = (0, dt.useState)(!1), Rt = (0, dt.useRef)(), {
+        loading: zt,
+        eligibility: Bt
+      } = (0, Ut.d)(), Yt = (0, Ut.f)();
+      (0, dt.useEffect)((() => () => {
+        clearTimeout(Rt.current)
       }), []);
-      const jb = [];
-      Lb.isLoggedIn() || jb.push(Vb("thumbnail:mustBeLoggedInToUpload")), Mb >= Ob.S && jb.push(Vb("thumbnail:thumbnailLimitReachedPleaseDelete", {
-        max: Ob.S
+      const Nt = [];
+      Ct.isLoggedIn() || Nt.push(Wt("thumbnail:mustBeLoggedInToUpload")), bt >= Vt.Q && Nt.push(Wt("thumbnail:thumbnailLimitReachedPleaseDelete", {
+        max: Vt.Q
       }));
-      const Kb = null === Xb || void 0 === Xb ? void 0 : Xb.thumbnailUploadWait;
-      if (Kb && jb.push(xb("accountAge" === Kb.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", Kb.until)), !Ub && jb.length > 0) return (0, zb.jsxs)("div", {
+      const vt = null === Bt || void 0 === Bt ? void 0 : Bt.thumbnailUploadWait;
+      if (vt && Nt.push(Yt("accountAge" === vt.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", vt.until)), !pt && Nt.length > 0) return (0, lt.jsxs)("div", {
         className: "ThumbnailUploaderInner",
-        children: [(0, zb.jsx)("h1", {
+        children: [(0, lt.jsx)("h1", {
           className: "SchematicPopupTitle",
-          children: Vb("thumbnail:cannotUploadThumbnail")
-        }), jb.map((bb => (0, zb.jsxs)("div", {
+          children: Wt("thumbnail:cannotUploadThumbnail")
+        }), Nt.map((tt => (0, lt.jsxs)("div", {
           className: "CannotUploadThumbnailItem",
-          children: [(0, zb.jsx)(Ib.b, {
+          children: [(0, lt.jsx)(Jt.d, {
             name: "triangle-exclamation"
-          }), (0, zb.jsx)("span", {
-            children: bb
+          }), (0, lt.jsx)("span", {
+            children: tt
           })]
-        }, bb)))]
+        }, tt)))]
       });
-      if (hb) return (0, zb.jsx)("div", {
+      if (zt) return (0, lt.jsx)("div", {
         className: "ThumbnailUploaderInner",
-        children: (0, zb.jsx)(lb.c, {})
+        children: (0, lt.jsx)(Qt.b, {})
       });
-      return (0, zb.jsxs)("div", {
-        className: tb()("ThumbnailUploaderInner", {
-          ThumbnailUploaderSuccess: Ub
+      return (0, lt.jsxs)("div", {
+        className: It()("ThumbnailUploaderInner", {
+          ThumbnailUploaderSuccess: pt
         }),
-        children: [Ub && (0, zb.jsxs)("div", {
+        children: [pt && (0, lt.jsxs)("div", {
           className: "ThumbnailUploadSuccessOverlay",
-          children: [(0, zb.jsxs)("div", {
+          children: [(0, lt.jsxs)("div", {
             className: "ThumbnailUploadSuccessIcon FullyFancyText AnimFadeInScaleUp",
-            children: [(0, zb.jsx)(Ib.b, {
+            children: [(0, lt.jsx)(Jt.d, {
               name: "check"
-            }), (0, zb.jsx)(Ab.e, {})]
-          }), (0, zb.jsx)("div", {
+            }), (0, lt.jsx)(et.c, {})]
+          }), (0, lt.jsx)("div", {
             className: "ThumbnailUploadSuccessText AnimFadeInScaleUp",
-            children: Vb("thumbnail:thumbnailUploaded")
+            children: Wt("thumbnail:thumbnailUploaded")
           })]
-        }), (0, zb.jsx)("h1", {
+        }), (0, lt.jsx)("h1", {
           className: "SchematicPopupTitle",
-          children: Vb("thumbnail:uploadThumbnail")
-        }), (0, zb.jsxs)("div", {
+          children: Wt("thumbnail:uploadThumbnail")
+        }), (0, lt.jsxs)("div", {
           className: "ThumbnailUploaderBody",
-          children: [(0, zb.jsxs)("div", {
+          children: [(0, lt.jsxs)("div", {
             className: "ThumbnailUploaderLeft",
-            children: [(0, zb.jsx)("h3", {
+            children: [(0, lt.jsx)("h3", {
               className: "SchematicPopupSubtitle",
-              children: Vb("thumbnail:chooseImage", {
-                maxSizeKb: Sb
+              children: Wt("thumbnail:chooseImage", {
+                maxSizeKb: xt
               })
-            }), (0, zb.jsx)(qb, {
-              schematicId: wb,
-              hasReadUploadPolicy: Eb,
+            }), (0, lt.jsx)(gt, {
+              schematicId: jt,
+              hasReadUploadPolicy: nt,
               onPolicyValidationError: () => {
-                sb(!0)
+                it(!0)
               },
-              onThumbnailReady: async (bb, wb, Mb) => {
-                await pb(bb, wb, Mb), Cb(!0), mb.current = setTimeout(Hb, ab)
+              onThumbnailReady: async (tt, jt, bt) => {
+                await Kt(tt, jt, bt), Tt(!0), Rt.current = setTimeout(qt, Xt)
               }
             })]
-          }), (0, zb.jsxs)("div", {
+          }), (0, lt.jsxs)("div", {
             className: "ThumbnailUploadPolicy",
-            children: [(0, zb.jsx)("h3", {
+            children: [(0, lt.jsx)("h3", {
               className: "ThumbnailUploadPolicyTitle",
-              children: Vb("thumbnail:uploadPolicy")
-            }), (0, zb.jsx)(Jb.c, {
+              children: Wt("thumbnail:uploadPolicy")
+            }), (0, lt.jsx)(Gt.e, {
               allowed: ["thumbnail:policyFollowGuidelines", "thumbnail:policyInGameAssets", "thumbnail:policyLimitText"],
               notAllowed: ["thumbnail:policyCopyrightContent", "thumbnail:policyOutOfGameAssets", "thumbnail:policyBloxdTags", "thumbnail:policyMustReflectGame"]
-            }), (0, zb.jsxs)("label", {
-              className: tb()("ThumbnailUploadCheckbox Policy", {
-                ValidationError: Bb && !Eb
+            }), (0, lt.jsxs)("label", {
+              className: It()("ThumbnailUploadCheckbox Policy", {
+                ValidationError: rt && !nt
               }),
-              children: [(0, zb.jsx)("input", {
+              children: [(0, lt.jsx)("input", {
                 type: "checkbox",
-                checked: Eb,
-                onChange: bb => {
-                  Fb(bb.target.checked)
+                checked: nt,
+                onChange: tt => {
+                  ot(tt.target.checked)
                 }
-              }), Vb("thumbnail:agreeToUploadPolicy")]
-            }), Bb && !Eb && (0, zb.jsx)("div", {
+              }), Wt("thumbnail:agreeToUploadPolicy")]
+            }), rt && !nt && (0, lt.jsx)("div", {
               className: "ThumbnailPolicyError",
-              children: Vb("thumbnail:policyRequired")
+              children: Wt("thumbnail:policyRequired")
             })]
           })]
         })]
       })
     }
 
-    function ub(bb) {
+    function Ft(tt) {
       let {
-        imageUrl: wb,
-        thumbnailName: Mb,
-        onClose: eb
-      } = bb;
+        imageUrl: jt,
+        thumbnailName: bt,
+        onClose: dt
+      } = tt;
       const {
-        t: Hb
-      } = (0, gb.C)();
-      return (0, zb.jsxs)("div", {
+        t: qt
+      } = (0, Dt.J)();
+      return (0, lt.jsxs)("div", {
         className: "ThumbnailDeleteConfirm",
-        children: [(0, zb.jsx)("div", {
+        children: [(0, lt.jsx)("div", {
           className: "ThumbnailDeleteConfirmTitle",
-          children: Hb("thumbnail:deleteThumbnail")
-        }), (0, zb.jsxs)("div", {
+          children: qt("thumbnail:deleteThumbnail")
+        }), (0, lt.jsxs)("div", {
           className: "ThumbnailDeleteConfirmImageContainer",
-          children: [null !== wb && (0, zb.jsx)("img", {
+          children: [null !== jt && (0, lt.jsx)("img", {
             className: "ThumbnailDeleteConfirmImage",
-            src: wb,
-            alt: Mb
-          }), (0, zb.jsx)("div", {
+            src: jt,
+            alt: bt
+          }), (0, lt.jsx)("div", {
             className: "ThumbnailGridItemLabel",
-            children: Mb
+            children: bt
           })]
-        }), (0, zb.jsx)("div", {
+        }), (0, lt.jsx)("div", {
           className: "ThumbnailDeleteConfirmSubtitle",
-          children: Hb("thumbnail:deleteThumbnailConfirmation")
-        }), (0, zb.jsxs)("div", {
+          children: qt("thumbnail:deleteThumbnailConfirmation")
+        }), (0, lt.jsxs)("div", {
           className: "ThumbnailDeleteConfirmButtons",
-          children: [(0, zb.jsxs)(pb.Q, {
+          children: [(0, lt.jsxs)(Kt.H, {
             className: "ThumbnailDeleteConfirmButton",
-            onClick: () => eb(!0),
-            children: [(0, zb.jsx)(Ib.b, {
+            onClick: () => dt(!0),
+            children: [(0, lt.jsx)(Jt.d, {
               name: "trash-can"
-            }), " ", Hb("general:delete")]
-          }), (0, zb.jsx)(pb.j, {
+            }), " ", qt("general:delete")]
+          }), (0, lt.jsx)(Kt.j, {
             className: "ThumbnailDeleteConfirmButton",
-            onClick: () => eb(!1),
-            children: Hb("general:cancel")
+            onClick: () => dt(!1),
+            children: qt("general:cancel")
           })]
         })]
       })
     }
-    var db = Mb(236);
-    const Pb = ["thumbnail:policyFollowGuidelines"],
-      nb = {
+    var yt = bt(193);
+    const Lt = ["thumbnail:policyFollowGuidelines"],
+      kt = {
         "custom-game-bad-thumbnail": {
           policyRows: ["thumbnail:rejectionBreaksUploadPolicy"],
           example: null,
@@ -1037,797 +1037,797 @@ export const modules = {
           fix: "thumbnail:rejectionUnauthorisedBrandingFix"
         },
         "thumbnail-sexual-content": {
-          policyRows: Pb,
+          policyRows: Lt,
           example: "thumbnail:rejectionSexualExample",
           fix: "thumbnail:rejectionSexualFix"
         },
         "thumbnail-substances-content": {
-          policyRows: Pb,
+          policyRows: Lt,
           example: "thumbnail:rejectionSubstancesExample",
           fix: "thumbnail:rejectionSubstancesFix"
         },
         "thumbnail-violent-gore-content": {
-          policyRows: Pb,
+          policyRows: Lt,
           example: "thumbnail:rejectionViolenceExample",
           fix: "thumbnail:rejectionViolenceFix"
         }
       };
 
-    function yb(bb) {
+    function ft(tt) {
       let {
-        rejectedThumbnails: wb,
-        isAcknowledging: Mb,
-        onAcknowledge: eb
-      } = bb;
+        rejectedThumbnails: jt,
+        isAcknowledging: bt,
+        onAcknowledge: dt
+      } = tt;
       const {
-        t: Hb
-      } = (0, gb.C)();
-      return (0, zb.jsxs)("div", {
+        t: qt
+      } = (0, Dt.J)();
+      return (0, lt.jsxs)("div", {
         className: "ManageWarningBanner ThumbnailRejectionNotice",
-        children: [(0, zb.jsx)("div", {
+        children: [(0, lt.jsx)("div", {
           className: "ThumbnailRejectionNoticeTitle",
-          children: Hb("thumbnail:rejectedByModerators")
-        }), wb.map((bb => (0, zb.jsx)(ob, {
-          rejected: bb
-        }, bb.thumbnail.id))), (0, zb.jsx)(pb.p, {
+          children: qt("thumbnail:rejectedByModerators")
+        }), jt.map((tt => (0, lt.jsx)(wt, {
+          rejected: tt
+        }, tt.thumbnail.id))), (0, lt.jsx)(Kt.q, {
           className: "ThumbnailRejectionNoticeButton",
-          onClick: eb,
-          disabled: Mb,
-          children: Mb ? (0, zb.jsx)(lb.c, {}) : Hb("thumbnail:gotIt")
+          onClick: dt,
+          disabled: bt,
+          children: bt ? (0, lt.jsx)(Qt.b, {}) : qt("thumbnail:gotIt")
         })]
       })
     }
 
-    function ob(bb) {
-      var wb;
+    function wt(tt) {
+      var jt;
       let {
         rejected: {
-          thumbnail: Mb,
-          rejection: eb
+          thumbnail: bt,
+          rejection: dt
         }
-      } = bb;
+      } = tt;
       const {
-        t: Hb
-      } = (0, gb.C)(), pb = null !== (wb = (0, db.c)(nb, eb.policyId)) && void 0 !== wb ? wb : nb["custom-game-bad-thumbnail"], Vb = new Date(eb.at).toLocaleDateString();
-      return (0, zb.jsxs)("div", {
+        t: qt
+      } = (0, Dt.J)(), Kt = null !== (jt = (0, yt.d)(kt, dt.policyId)) && void 0 !== jt ? jt : kt["custom-game-bad-thumbnail"], Wt = new Date(dt.at).toLocaleDateString();
+      return (0, lt.jsxs)("div", {
         className: "RejectedThumbnail",
-        children: [(0, zb.jsxs)("div", {
+        children: [(0, lt.jsxs)("div", {
           className: "RejectedThumbnailImage",
-          children: [null !== Mb.preview && (0, zb.jsx)("img", {
-            src: Mb.preview,
-            alt: Mb.name
-          }), null === Mb.preview && (0, zb.jsx)(Ib.b, {
+          children: [null !== bt.preview && (0, lt.jsx)("img", {
+            src: bt.preview,
+            alt: bt.name
+          }), null === bt.preview && (0, lt.jsx)(Jt.d, {
             name: "image-slash"
           })]
-        }), (0, zb.jsxs)("div", {
+        }), (0, lt.jsxs)("div", {
           className: "RejectedThumbnailDetails",
-          children: [(0, zb.jsx)("div", {
+          children: [(0, lt.jsx)("div", {
             className: "RejectedThumbnailName",
-            children: Mb.name
-          }), (0, zb.jsx)("div", {
-            children: null !== eb.gameName ? Hb("thumbnail:rejectedGameAndDate", {
-              game: eb.gameName,
-              date: Vb
-            }) : Vb
-          }), null !== eb.reason && (0, zb.jsx)("div", {
-            children: Hb("creatorModeration:moderatorNote", {
-              reason: eb.reason
+            children: bt.name
+          }), (0, lt.jsx)("div", {
+            children: null !== dt.gameName ? qt("thumbnail:rejectedGameAndDate", {
+              game: dt.gameName,
+              date: Wt
+            }) : Wt
+          }), null !== dt.reason && (0, lt.jsx)("div", {
+            children: qt("creatorModeration:moderatorNote", {
+              reason: dt.reason
             })
-          }), pb.policyRows.length > 0 && (0, zb.jsx)("ul", {
+          }), Kt.policyRows.length > 0 && (0, lt.jsx)("ul", {
             className: "RejectedThumbnailPolicyRows",
-            children: pb.policyRows.map((bb => (0, zb.jsxs)("li", {
-              children: [(0, zb.jsx)(Ib.b, {
+            children: Kt.policyRows.map((tt => (0, lt.jsxs)("li", {
+              children: [(0, lt.jsx)(Jt.d, {
                 name: "x"
-              }), (0, zb.jsx)("span", {
-                children: Hb(bb)
+              }), (0, lt.jsx)("span", {
+                children: qt(tt)
               })]
-            }, bb)))
-          }), (0, zb.jsxs)("div", {
-            children: [null !== pb.example && null === eb.reason && `${Hb(pb.example)} `, Hb(pb.fix)]
+            }, tt)))
+          }), (0, lt.jsxs)("div", {
+            children: [null !== Kt.example && null === dt.reason && `${qt(Kt.example)} `, qt(Kt.fix)]
           })]
         })]
       })
     }
-    var Tb = Mb(1271);
+    var At = bt(1215);
 
-    function kb(bb) {
-      return null !== bb.preview ? bb.preview : bb.approved ? `${Tb.clientSideServerUrls.s3Url}/${(0,Rb.h)(bb.id)}` : null
+    function tj(tt) {
+      return null !== tt.preview ? tt.preview : tt.approved ? `${At.clientSideServerUrls.s3Url}/${(0,St.f)(tt.id)}` : null
     }
 
-    function bw(bb) {
-      return null !== bb.pendingKey ? {
-        pendingKey: bb.pendingKey
+    function jj(tt) {
+      return null !== tt.pendingKey ? {
+        pendingKey: tt.pendingKey
       } : {
-        thumbnailId: bb.id
+        thumbnailId: tt.id
       }
     }
 
-    function ww(bb) {
-      var wb, Mb;
+    function bj(tt) {
+      var jt, bt;
       let {
-        schematicData: Vb,
-        updateSchematicData: Lb,
-        publishFormEnabled: Ob,
-        onClose: Ub
-      } = bb;
+        schematicData: Wt,
+        updateSchematicData: Ct,
+        publishFormEnabled: Vt,
+        onClose: pt
+      } = tt;
       const {
-        t: Cb
-      } = (0, gb.C)(), {
-        userContext: Eb,
-        isUserContextUpdating: Fb
-      } = (0, Yb.e)(), Bb = (0, cb.d)(), [sb, mb] = (0, eb.useState)([]), [hb, Xb] = (0, eb.useState)([]), [xb, jb] = (0, eb.useState)(!0), [Kb, rb] = (0, eb.useState)(!1), [Rb, fb] = (0, eb.useState)(null !== (wb = Vb.customThumbnailId) && void 0 !== wb ? wb : null), [Ab, Wb] = (0, eb.useState)(null), Jb = (0, eb.useRef)(null !== (Mb = Vb.customThumbnailId) && void 0 !== Mb ? Mb : null), Sb = (0, eb.useRef)(0), Nb = (0, eb.useRef)(null), vb = (0, eb.useRef)(null), Qb = (0, eb.useRef)(null), Gb = (0, eb.useRef)(!1);
+        t: Tt
+      } = (0, Dt.J)(), {
+        userContext: nt,
+        isUserContextUpdating: ot
+      } = (0, ct.d)(), rt = (0, Ht.e)(), [it, Rt] = (0, dt.useState)([]), [zt, Bt] = (0, dt.useState)([]), [Yt, Nt] = (0, dt.useState)(!0), [vt, Ot] = (0, dt.useState)(!1), [St, mt] = (0, dt.useState)(null !== (jt = Wt.customThumbnailId) && void 0 !== jt ? jt : null), [et, Ut] = (0, dt.useState)(null), Gt = (0, dt.useRef)(null !== (bt = Wt.customThumbnailId) && void 0 !== bt ? bt : null), xt = (0, dt.useRef)(0), ht = (0, dt.useRef)(null), Zt = (0, dt.useRef)(null), Pt = (0, dt.useRef)(null), ut = (0, dt.useRef)(!1);
 
-      function qb(bb, wb) {
-        Qb.current && (clearTimeout(Qb.current), Qb.current = null), Wb(bb), null !== bb && wb && (Qb.current = setTimeout((() => {
-          Wb(null), Qb.current = null
+      function gt(tt, jt) {
+        Pt.current && (clearTimeout(Pt.current), Pt.current = null), Ut(tt), null !== tt && jt && (Pt.current = setTimeout((() => {
+          Ut(null), Pt.current = null
         }), 5e3))
-      }(0, eb.useEffect)((() => () => {
-        clearTimeout(vb.current), clearTimeout(Qb.current)
+      }(0, dt.useEffect)((() => () => {
+        clearTimeout(Zt.current), clearTimeout(Pt.current)
       }), []);
-      const ab = (0, eb.useCallback)((() => {
-        jb(!0), Db.e.getOwnedThumbnails(Eb).then((bb => {
-          const wb = [],
-            Mb = [];
-          for (const eb of bb.thumbnails) eb.rejection ? wb.push({
-            thumbnail: eb,
-            rejection: eb.rejection
-          }) : Mb.push(eb);
-          wb.sort(((bb, wb) => wb.rejection.at - bb.rejection.at)), Mb.sort(((bb, wb) => {
-            const Mb = bb.approved ? 1 : 0,
-              eb = (wb.approved ? 1 : 0) - Mb;
-            return 0 !== eb ? eb : wb.lastUpdatedAt - bb.lastUpdatedAt
-          })), Xb(wb), mb(Mb)
-        })).catch((bb => {
-          console.error("Failed to fetch thumbnails:", bb)
+      const Xt = (0, dt.useCallback)((() => {
+        Nt(!0), Mt.c.getOwnedThumbnails(nt).then((tt => {
+          const jt = [],
+            bt = [];
+          for (const dt of tt.thumbnails) dt.rejection ? jt.push({
+            thumbnail: dt,
+            rejection: dt.rejection
+          }) : bt.push(dt);
+          jt.sort(((tt, jt) => jt.rejection.at - tt.rejection.at)), bt.sort(((tt, jt) => {
+            const bt = tt.approved ? 1 : 0,
+              dt = (jt.approved ? 1 : 0) - bt;
+            return 0 !== dt ? dt : jt.lastUpdatedAt - tt.lastUpdatedAt
+          })), Bt(jt), Rt(bt)
+        })).catch((tt => {
+          console.error("Failed to fetch thumbnails:", tt)
         })).finally((() => {
-          jb(!1)
+          Nt(!1)
         }))
-      }), [Eb]);
-      async function db(bb, wb, Mb) {
-        return Db.e.uploadSchematicThumbnail(Eb, bb, wb, Mb).then((() => {
-          qb({
-            text: Cb("thumbnail:uploadedAwaitingModeration"),
+      }), [nt]);
+      async function yt(tt, jt, bt) {
+        return Mt.c.uploadSchematicThumbnail(nt, tt, jt, bt).then((() => {
+          gt({
+            text: Tt("thumbnail:uploadedAwaitingModeration"),
             type: "success"
-          }, !0), ab()
+          }, !0), Xt()
         }))
       }
 
-      function Pb() {
-        Sb.current = Date.now(), vb.current = null;
-        const bb = Nb.current;
-        Nb.current = null, qb({
-          text: Cb("thumbnail:settingThumbnail"),
+      function Lt() {
+        xt.current = Date.now(), Zt.current = null;
+        const tt = ht.current;
+        ht.current = null, gt({
+          text: Tt("thumbnail:settingThumbnail"),
           type: "info"
-        }, !1), Db.e.setSchematicThumbnail(Eb, Vb.schematicId, bb).then((() => {
-          Bb.current && (qb({
-            text: Cb("thumbnail:thumbnailUpdated"),
+        }, !1), Mt.c.setSchematicThumbnail(nt, Wt.schematicId, tt).then((() => {
+          rt.current && (gt({
+            text: Tt("thumbnail:thumbnailUpdated"),
             type: "success"
-          }, !0), Jb.current = bb, Lb("customThumbnailId", bb), Lb("customThumbnailBlurhash", void 0), Lb("customThumbnailVariants", void 0))
-        })).catch((bb => {
-          Bb.current && (qb({
-            text: bb.errorMessageForUser ? Cb(bb.errorMessageForUser, bb.errorMessageTranslationParams) : Cb("thumbnail:failedToSetThumbnail"),
+          }, !0), Gt.current = tt, Ct("customThumbnailId", tt), Ct("customThumbnailBlurhash", void 0), Ct("customThumbnailVariants", void 0))
+        })).catch((tt => {
+          rt.current && (gt({
+            text: tt.errorMessageForUser ? Tt(tt.errorMessageForUser, tt.errorMessageTranslationParams) : Tt("thumbnail:failedToSetThumbnail"),
             type: "error"
-          }, !0), fb(Jb.current))
+          }, !0), mt(Gt.current))
         }))
       }
 
-      function nb(bb) {
-        fb(bb), Nb.current = bb;
-        const wb = Date.now() - Sb.current;
-        wb >= 1e3 ? Pb() : (qb({
-          text: Cb("thumbnail:settingThumbnail"),
+      function kt(tt) {
+        mt(tt), ht.current = tt;
+        const jt = Date.now() - xt.current;
+        jt >= 1e3 ? Lt() : (gt({
+          text: Tt("thumbnail:settingThumbnail"),
           type: "info"
-        }, !1), vb.current || (vb.current = setTimeout((() => {
-          Pb()
-        }), 1e3 - wb)))
+        }, !1), Zt.current || (Zt.current = setTimeout((() => {
+          Lt()
+        }), 1e3 - jt)))
       }
-      return (0, eb.useEffect)((() => {
-        !1 === Fb && ab()
-      }), [Fb, ab]), (0, zb.jsxs)("div", {
+      return (0, dt.useEffect)((() => {
+        !1 === ot && Xt()
+      }), [ot, Xt]), (0, lt.jsxs)("div", {
         className: "BloxdForm ThumbnailSection",
-        children: [(0, zb.jsxs)("div", {
+        children: [(0, lt.jsxs)("div", {
           className: "SectionTitle",
-          children: [Cb("thumbnail:gameThumbnail"), Ab && (0, zb.jsx)("span", {
-            className: tb()("ThumbnailActionMsg", `ThumbnailActionMsg--${Ab.type}`),
-            children: Ab.text
+          children: [Tt("thumbnail:gameThumbnail"), et && (0, lt.jsx)("span", {
+            className: It()("ThumbnailActionMsg", `ThumbnailActionMsg--${et.type}`),
+            children: et.text
           })]
-        }), (0, zb.jsxs)("div", {
+        }), (0, lt.jsxs)("div", {
           className: "SectionBody",
-          children: [hb.length > 0 && (0, zb.jsx)(yb, {
-            rejectedThumbnails: hb,
-            isAcknowledging: Kb,
+          children: [zt.length > 0 && (0, lt.jsx)(ft, {
+            rejectedThumbnails: zt,
+            isAcknowledging: vt,
             onAcknowledge: async function() {
-              rb(!0);
-              const bb = await Promise.allSettled(hb.map((bb => {
+              Ot(!0);
+              const tt = await Promise.allSettled(zt.map((tt => {
                 let {
-                  thumbnail: wb
-                } = bb;
-                return Db.e.deleteSchematicThumbnail(Eb, bw(wb))
+                  thumbnail: jt
+                } = tt;
+                return Mt.c.deleteSchematicThumbnail(nt, jj(jt))
               })));
-              if (!Bb.current) return;
-              rb(!1);
-              const wb = bb.filter((bb => "rejected" === bb.status));
-              wb.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", wb), qb({
-                text: Cb("thumbnail:failedToHideRejections"),
+              if (!rt.current) return;
+              Ot(!1);
+              const jt = tt.filter((tt => "rejected" === tt.status));
+              jt.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", jt), gt({
+                text: Tt("thumbnail:failedToHideRejections"),
                 type: "error"
-              }, !0)), ab()
+              }, !0)), Xt()
             }
-          }), (0, zb.jsxs)("div", {
+          }), (0, lt.jsxs)("div", {
             className: "ThumbnailGrid",
-            children: [(0, zb.jsxs)("div", {
-              className: tb()("ThumbnailGridItem ThumbnailGridItemDefault", {
-                ThumbnailGridItemSelected: null === Rb
+            children: [(0, lt.jsxs)("div", {
+              className: It()("ThumbnailGridItem ThumbnailGridItemDefault", {
+                ThumbnailGridItemSelected: null === St
               }),
-              onClick: () => nb(null),
-              children: [(0, zb.jsx)(Zb.e, {
+              onClick: () => kt(null),
+              children: [(0, lt.jsx)(st.d, {
                 game: {
-                  schematicId: Vb.schematicId,
-                  imageBlurhash: Vb.imageBlurhash
+                  schematicId: Wt.schematicId,
+                  imageBlurhash: Wt.imageBlurhash
                 }
-              }), (0, zb.jsx)("div", {
+              }), (0, lt.jsx)("div", {
                 className: "ThumbnailGridItemLabel ThumbnailDefaultLabel",
-                children: Cb("general:default")
+                children: Tt("general:default")
               })]
-            }), xb && (0, zb.jsx)(lb.c, {}), sb.map((bb => {
-              var wb;
-              const Mb = kb(bb);
-              return (0, zb.jsxs)("div", {
-                className: tb()("ThumbnailGridItem", {
-                  ThumbnailGridItemSelected: bb.approved && Rb === bb.id,
-                  ThumbnailGridItemPending: !bb.approved
+            }), Yt && (0, lt.jsx)(Qt.b, {}), it.map((tt => {
+              var jt;
+              const bt = tj(tt);
+              return (0, lt.jsxs)("div", {
+                className: It()("ThumbnailGridItem", {
+                  ThumbnailGridItemSelected: tt.approved && St === tt.id,
+                  ThumbnailGridItemPending: !tt.approved
                 }),
                 onClick: () => {
-                  bb.approved && nb(bb.id)
+                  tt.approved && kt(tt.id)
                 },
-                children: [null !== Mb && (0, zb.jsx)("img", {
-                  src: Mb,
-                  alt: bb.name
-                }), (0, zb.jsx)(pb.Q, {
+                children: [null !== bt && (0, lt.jsx)("img", {
+                  src: bt,
+                  alt: tt.name
+                }), (0, lt.jsx)(Kt.H, {
                   className: "ThumbnailDeleteButton",
-                  onClick: wb => async function(bb, wb) {
-                    bb.stopPropagation();
-                    const Mb = await Hb.NotificationProvider.showCustomPopup({
-                        body: bb => (0, zb.jsx)(ub, {
-                          imageUrl: kb(wb),
-                          thumbnailName: wb.name,
-                          onClose: wb => {
-                            wb && (Gb.current = !0), bb()
+                  onClick: jt => async function(tt, jt) {
+                    tt.stopPropagation();
+                    const bt = await qt.NotificationProvider.showCustomPopup({
+                        body: tt => (0, lt.jsx)(Ft, {
+                          imageUrl: tj(jt),
+                          thumbnailName: jt.name,
+                          onClose: jt => {
+                            jt && (ut.current = !0), tt()
                           }
                         }),
                         middleScreenPopupClassName: "ThumbnailDeleteConfirmPopup",
-                        onClose: Ub
+                        onClose: pt
                       }).getResult(),
-                      eb = Gb.current;
-                    Gb.current = !1, eb && !0 === Mb && (Bb.current && qb({
-                      text: Cb("thumbnail:deletingThumbnail"),
+                      dt = ut.current;
+                    ut.current = !1, dt && !0 === bt && (rt.current && gt({
+                      text: Tt("thumbnail:deletingThumbnail"),
                       type: "info"
-                    }, !1), Db.e.deleteSchematicThumbnail(Eb, bw(wb)).then((() => {
-                      Bb.current && (qb({
-                        text: Cb("thumbnail:thumbnailDeleted"),
+                    }, !1), Mt.c.deleteSchematicThumbnail(nt, jj(jt)).then((() => {
+                      rt.current && (gt({
+                        text: Tt("thumbnail:thumbnailDeleted"),
                         type: "success"
-                      }, !0), null !== wb.id && Jb.current === wb.id && nb(null), ab())
-                    })).catch((bb => {
-                      Bb.current && qb({
-                        text: bb.errorMessageForUser ? Cb(bb.errorMessageForUser, bb.errorMessageTranslationParams) : Cb("thumbnail:failedToDeleteThumbnail"),
+                      }, !0), null !== jt.id && Gt.current === jt.id && kt(null), Xt())
+                    })).catch((tt => {
+                      rt.current && gt({
+                        text: tt.errorMessageForUser ? Tt(tt.errorMessageForUser, tt.errorMessageTranslationParams) : Tt("thumbnail:failedToDeleteThumbnail"),
                         type: "error"
                       }, !0)
                     })))
-                  }(wb, bb),
-                  children: (0, zb.jsx)(Ib.b, {
+                  }(jt, tt),
+                  children: (0, lt.jsx)(Jt.d, {
                     name: "trash-can"
                   })
-                }), bb.approved && (0, zb.jsx)("div", {
+                }), tt.approved && (0, lt.jsx)("div", {
                   className: "ThumbnailGridItemLabel",
-                  children: bb.name
-                }), !bb.approved && (0, zb.jsx)("div", {
+                  children: tt.name
+                }), !tt.approved && (0, lt.jsx)("div", {
                   className: "ThumbnailUnapprovedIcon",
-                  children: (0, zb.jsx)(Ib.b, {
+                  children: (0, lt.jsx)(Jt.d, {
                     name: "hourglass-clock"
                   })
-                }), !bb.approved && (0, zb.jsxs)("div", {
+                }), !tt.approved && (0, lt.jsxs)("div", {
                   className: "ThumbnailGridItemLabel ThumbnailPendingLabel",
-                  children: [bb.name, (0, zb.jsx)("br", {}), Cb("thumbnail:pendingApproval")]
+                  children: [tt.name, (0, lt.jsx)("br", {}), Tt("thumbnail:pendingApproval")]
                 })]
-              }, null !== (wb = bb.id) && void 0 !== wb ? wb : bb.pendingKey)
-            })), (0, zb.jsxs)("div", {
-              className: tb()("ThumbnailGridItem ThumbnailUploadTile", {
-                ThumbnailUploadTileDisabled: !Ob
+              }, null !== (jt = tt.id) && void 0 !== jt ? jt : tt.pendingKey)
+            })), (0, lt.jsxs)("div", {
+              className: It()("ThumbnailGridItem ThumbnailUploadTile", {
+                ThumbnailUploadTileDisabled: !Vt
               }),
               onClick: () => {
-                Ob && function(bb) {
+                Vt && function(tt) {
                   let {
-                    schematicId: wb,
-                    ownedThumbnailCount: Mb,
-                    onThumbnailReady: eb,
-                    onClose: pb
-                  } = bb;
-                  Hb.NotificationProvider.showCustomPopup({
-                    body: bb => (0, zb.jsx)(ib, {
-                      schematicId: wb,
-                      ownedThumbnailCount: Mb,
-                      onClose: bb,
-                      onThumbnailReady: eb
+                    schematicId: jt,
+                    ownedThumbnailCount: bt,
+                    onThumbnailReady: dt,
+                    onClose: Kt
+                  } = tt;
+                  qt.NotificationProvider.showCustomPopup({
+                    body: tt => (0, lt.jsx)(Et, {
+                      schematicId: jt,
+                      ownedThumbnailCount: bt,
+                      onClose: tt,
+                      onThumbnailReady: dt
                     }),
                     middleScreenPopupClassName: "SchematicThumbnailPopup",
-                    onClose: pb,
+                    onClose: Kt,
                     unlockPointerKey: "schematicThumbnailUploaderPopup"
                   })
                 }({
-                  schematicId: Vb.schematicId,
-                  ownedThumbnailCount: sb.length,
-                  onThumbnailReady: db,
-                  onClose: Ub
+                  schematicId: Wt.schematicId,
+                  ownedThumbnailCount: it.length,
+                  onThumbnailReady: yt,
+                  onClose: pt
                 })
               },
-              children: [(0, zb.jsx)(Ib.b, {
+              children: [(0, lt.jsx)(Jt.d, {
                 name: "plus"
-              }), (0, zb.jsx)("div", {
+              }), (0, lt.jsx)("div", {
                 className: "ThumbnailGridItemLabel",
-                children: Cb("thumbnail:uploadThumbnail")
+                children: Tt("thumbnail:uploadThumbnail")
               })]
             })]
           })]
         })]
       })
     }
-    var Mw = Mb(2380),
-      ew = Mb(6039),
-      Hw = Mb(6045),
-      pw = Mb(6092);
+    var dj = bt(2316),
+      qj = bt(5917),
+      Kj = bt(5919),
+      Wj = bt(5956);
 
-    function Vw(bb) {
+    function Dj(tt) {
       let {
-        schematicData: wb,
-        setTexturePack: Mb,
-        initializeTexturePack: Hb,
-        publishFormEnabled: pb
-      } = bb;
+        schematicData: jt,
+        setTexturePack: bt,
+        initializeTexturePack: qt,
+        publishFormEnabled: Kt
+      } = tt;
       const {
-        t: Vb
-      } = (0, gb.C)(), [lb, Lb] = (0, eb.useState)(null), [Ib, Ob] = (0, eb.useState)(null), [Ub, Cb] = (0, eb.useState)(!1), Eb = (0, cb.d)(), Fb = pb && !Ub, Bb = wb.customTexturePackKey;
+        t: Wt
+      } = (0, Dt.J)(), [Qt, Ct] = (0, dt.useState)(null), [Jt, Vt] = (0, dt.useState)(null), [pt, Tt] = (0, dt.useState)(!1), nt = (0, Ht.e)(), ot = Kt && !pt, rt = jt.customTexturePackKey;
 
-      function sb(bb) {
-        var wb;
-        Lb(bb.metaData.id), Ob(null !== (wb = bb.metaData.fromFolderName) && void 0 !== wb ? wb : null), (bb.metaData.id !== Mw.t.CUSTOM || bb.metaData.fromFolderName) && Mb(bb)
+      function it(tt) {
+        var jt;
+        Ct(tt.metaData.id), Vt(null !== (jt = tt.metaData.fromFolderName) && void 0 !== jt ? jt : null), (tt.metaData.id !== dj.v.CUSTOM || tt.metaData.fromFolderName) && bt(tt)
       }
-      return (0, eb.useEffect)((() => {
-        Bb && (Cb(!0), (0, ew.e)(Bb).then((bb => {
-          var wb;
-          Eb.current && (bb ? (Lb(bb.metaData.id), Ob(null !== (wb = bb.metaData.fromFolderName) && void 0 !== wb ? wb : null), Hb(bb)) : console.error(`No texture pack at ${Bb}`))
-        })).catch((bb => {
-          console.error("Error fetching texture pack: ", bb)
+      return (0, dt.useEffect)((() => {
+        rt && (Tt(!0), (0, qj.e)(rt).then((tt => {
+          var jt;
+          nt.current && (tt ? (Ct(tt.metaData.id), Vt(null !== (jt = tt.metaData.fromFolderName) && void 0 !== jt ? jt : null), qt(tt)) : console.error(`No texture pack at ${rt}`))
+        })).catch((tt => {
+          console.error("Error fetching texture pack: ", tt)
         })).finally((() => {
-          Cb(!1)
+          Tt(!1)
         })))
-      }), [Bb, Hb, Eb]), (0, zb.jsxs)("div", {
+      }), [rt, qt, nt]), (0, lt.jsxs)("div", {
         className: "BloxdForm TexturePackSection",
-        children: [(0, zb.jsx)("div", {
+        children: [(0, lt.jsx)("div", {
           className: "SectionTitle",
-          children: Vb("customTexturePack:customTexturePack")
-        }), (0, zb.jsxs)("div", {
+          children: Wt("customTexturePack:customTexturePack")
+        }), (0, lt.jsxs)("div", {
           className: "TexturePackList",
-          children: [(0, zb.jsx)("div", {
-            className: tb()("TexturePack", {
-              Selected: null === lb && !Ub,
-              Disabled: !Fb
+          children: [(0, lt.jsx)("div", {
+            className: It()("TexturePack", {
+              Selected: null === Qt && !pt,
+              Disabled: !ot
             }),
             onClick: () => {
-              Fb && (Lb(null), Mb(null), Ob(null))
+              ot && (Ct(null), bt(null), Vt(null))
             },
-            children: (0, zb.jsx)("div", {
+            children: (0, lt.jsx)("div", {
               className: "TexturePackName",
               children: "No Override"
             })
-          }), Object.values(Mw.t).map((bb => (0, zb.jsx)(Hw.c, {
-            id: bb,
-            isSelected: bb === lb,
-            setSelected: sb,
-            disabled: !Fb
-          }, bb)))]
-        }), lb === Mw.t.CUSTOM && (0, zb.jsx)(pw.d, {
-          folderName: Ib,
-          onTexturePackUpdated: sb,
-          disabled: !Fb,
+          }), Object.values(dj.v).map((tt => (0, lt.jsx)(Kj.d, {
+            id: tt,
+            isSelected: tt === Qt,
+            setSelected: it,
+            disabled: !ot
+          }, tt)))]
+        }), Qt === dj.v.CUSTOM && (0, lt.jsx)(Wj.e, {
+          folderName: Jt,
+          onTexturePackUpdated: it,
+          disabled: !ot,
           maxFileSizeMb: 25,
           packOwner: "customGame"
         })]
       })
     }
-    var gw = Mb(6134);
+    var aj = bt(5992);
 
-    function lw(bb) {
-      var wb;
+    function Qj(tt) {
+      var jt;
       let {
-        gameCategory: Mb,
-        setGameCategory: eb,
-        disabled: Hb
-      } = bb;
-      const Vb = null !== (wb = (0, Cb.fb)(Mb)) && void 0 !== wb ? wb : "other";
-      return (0, zb.jsxs)("div", {
+        gameCategory: bt,
+        setGameCategory: dt,
+        disabled: qt
+      } = tt;
+      const Wt = null !== (jt = (0, Tt.lb)(bt)) && void 0 !== jt ? jt : "other";
+      return (0, lt.jsxs)("div", {
         className: "GameCategoryPicker",
-        children: [(0, zb.jsx)(sb.e, {
+        children: [(0, lt.jsx)(it.d, {
           label: "worldBuilder:gameCategoryGroup",
           className: "GameCategoryGroup",
-          disabled: Hb,
-          children: (0, zb.jsx)(mb.c, {
-            options: Cb.X.map((bb => ({
-              value: bb,
-              label: Cb.V[bb]
+          disabled: qt,
+          children: (0, lt.jsx)(Rt.e, {
+            options: Tt._.map((tt => ({
+              value: tt,
+              label: Tt.Y[tt]
             }))),
-            value: Vb,
-            onChange: bb => {
-              bb.value !== Vb && eb(Cb.O[bb.value][0])
+            value: Wt,
+            onChange: tt => {
+              tt.value !== Wt && dt(Tt.T[tt.value][0])
             }
           })
-        }), (0, zb.jsx)(sb.e, {
+        }), (0, lt.jsx)(it.d, {
           label: "worldBuilder:gameCategory",
           className: "GameCategory",
-          disabled: Hb,
-          children: (0, zb.jsx)("div", {
+          disabled: qt,
+          children: (0, lt.jsx)("div", {
             className: "GameCategoryOptions",
-            children: Cb.O[Vb].map((bb => (0, zb.jsx)(pb.Y, {
-              active: bb === Mb,
+            children: Tt.T[Wt].map((tt => (0, lt.jsx)(Kt.P, {
+              active: tt === bt,
               onClick: () => {
-                eb(bb)
+                dt(tt)
               },
-              children: (0, Cb.eb)(bb)
-            }, bb)))
+              children: (0, Tt.hb)(tt)
+            }, tt)))
           })
         })]
       })
     }
-    var Lw = Mb(5995);
+    var Cj = bt(5869);
 
-    function Iw(bb) {
+    function Jj(tt) {
       let {
-        editor: wb,
-        onClose: Mb
-      } = bb;
+        editor: jt,
+        onClose: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, gb.C)(), {
-        schematicData: Hb,
-        updateSchematicData: pb,
-        publishFormEnabled: lb,
-        formEnabled: Lb
-      } = wb;
-      return (0, zb.jsxs)(zb.Fragment, {
-        children: [(0, zb.jsxs)(Xb, {
+        t: dt
+      } = (0, Dt.J)(), {
+        schematicData: qt,
+        updateSchematicData: Kt,
+        publishFormEnabled: Qt,
+        formEnabled: Ct
+      } = jt;
+      return (0, lt.jsxs)(lt.Fragment, {
+        children: [(0, lt.jsxs)(Bt, {
           icon: "pen-to-square",
-          title: eb("worldBuilder:basicsSection"),
-          disabled: !Lb,
-          children: [(0, zb.jsx)(xb, {
-            label: eb("general:name"),
-            caption: eb("worldBuilder:schematicNameTagsHint"),
-            children: (0, zb.jsx)(Vb.d, {
+          title: dt("worldBuilder:basicsSection"),
+          disabled: !Ct,
+          children: [(0, lt.jsx)(Yt, {
+            label: dt("general:name"),
+            caption: dt("worldBuilder:schematicNameTagsHint"),
+            children: (0, lt.jsx)(Wt.c, {
               className: "SchematicPageName",
-              defaultValue: Hb.name,
-              onValueChange: bb => pb("name", bb),
-              placeholderText: eb("worldBuilder:schematicNamePlaceholder"),
-              maxLength: Ob.ib
+              defaultValue: qt.name,
+              onValueChange: tt => Kt("name", tt),
+              placeholderText: dt("worldBuilder:schematicNamePlaceholder"),
+              maxLength: Vt.kb
             })
-          }), (0, zb.jsx)(xb, {
-            label: eb("general:description"),
-            children: (0, zb.jsx)(Vb.d, {
+          }), (0, lt.jsx)(Yt, {
+            label: dt("general:description"),
+            children: (0, lt.jsx)(Wt.c, {
               className: "SchematicPageDescription",
               useTextarea: !0,
-              defaultValue: Hb.description,
-              onValueChange: bb => pb("description", bb),
-              placeholderText: eb("worldBuilder:schematicDescriptionPlaceholder"),
-              maxLength: Ob.hb
+              defaultValue: qt.description,
+              onValueChange: tt => Kt("description", tt),
+              placeholderText: dt("worldBuilder:schematicDescriptionPlaceholder"),
+              maxLength: Vt.ib
             })
-          }), (0, zb.jsx)(lw, {
-            gameCategory: Hb.gameCategory,
-            setGameCategory: bb => pb("gameCategory", bb),
-            disabled: !lb
-          }), !0 === Hb.gamePublished && (0, zb.jsx)(ww, {
-            schematicData: Hb,
-            updateSchematicData: pb,
-            publishFormEnabled: lb,
+          }), (0, lt.jsx)(Qj, {
+            gameCategory: qt.gameCategory,
+            setGameCategory: tt => Kt("gameCategory", tt),
+            disabled: !Qt
+          }), !0 === qt.gamePublished && (0, lt.jsx)(bj, {
+            schematicData: qt,
+            updateSchematicData: Kt,
+            publishFormEnabled: Qt,
             onClose: function() {
-              null === Mb || void 0 === Mb || Mb()
+              null === bt || void 0 === bt || bt()
             }
-          }), (0, zb.jsx)(Lw.d, {})]
-        }), (0, zb.jsx)(Kb, {
-          schematicData: Hb,
-          updateSchematicData: pb,
-          publishFormEnabled: lb,
-          formEnabled: Lb
-        }), !0 === Hb.gamePublished && (0, zb.jsx)(Xb, {
+          }), (0, lt.jsx)(Cj.d, {})]
+        }), (0, lt.jsx)(vt, {
+          schematicData: qt,
+          updateSchematicData: Kt,
+          publishFormEnabled: Qt,
+          formEnabled: Ct
+        }), !0 === qt.gamePublished && (0, lt.jsx)(Bt, {
           icon: "palette",
-          title: eb("worldBuilder:texturePackSection"),
-          disabled: !Lb,
-          children: (0, zb.jsx)(Vw, {
-            schematicData: Hb,
-            setTexturePack: wb.setTexturePack,
-            initializeTexturePack: wb.initializeTexturePack,
-            publishFormEnabled: lb
+          title: dt("worldBuilder:texturePackSection"),
+          disabled: !Ct,
+          children: (0, lt.jsx)(Dj, {
+            schematicData: qt,
+            setTexturePack: jt.setTexturePack,
+            initializeTexturePack: jt.initializeTexturePack,
+            publishFormEnabled: Qt
           })
         })]
       })
     }
 
-    function Ow(bb) {
+    function Vj(tt) {
       let {
-        editor: wb
-      } = bb;
+        editor: jt
+      } = tt;
       const {
-        t: Mb
-      } = (0, gb.C)(), {
-        schematicData: eb,
-        formEnabled: Hb,
-        hasUnsavedChanges: Vb,
-        publishSuspendedUntil: Ob
-      } = wb, Ub = (0, Wb.f)(), tb = !0 === eb.gamePublished ? Ob : null, Cb = Hb && Vb && null === tb;
-      return (0, zb.jsxs)("footer", {
+        t: bt
+      } = (0, Dt.J)(), {
+        schematicData: dt,
+        formEnabled: qt,
+        hasUnsavedChanges: Wt,
+        publishSuspendedUntil: Vt
+      } = jt, pt = (0, Ut.g)(), It = !0 === dt.gamePublished ? Vt : null, Tt = qt && Wt && null === It;
+      return (0, lt.jsxs)("footer", {
         className: "SchematicPageFooter",
-        children: [null !== tb && (0, zb.jsx)("div", {
+        children: [null !== It && (0, lt.jsx)("div", {
           className: "SchematicPageFooterNotice",
-          children: Ub(tb)
-        }), Hb && Vb && null === tb && (0, zb.jsxs)("div", {
+          children: pt(It)
+        }), qt && Wt && null === It && (0, lt.jsxs)("div", {
           className: "SchematicPageFooterStatus",
-          children: [(0, zb.jsx)("span", {
+          children: [(0, lt.jsx)("span", {
             className: "SchematicPageFooterStatusDot"
-          }), Mb("worldBuilder:unsavedChanges")]
-        }), (0, zb.jsx)(Lb.d, {
-          tooltipInner: (0, zb.jsx)("div", {
+          }), bt("worldBuilder:unsavedChanges")]
+        }), (0, lt.jsx)(Ct.f, {
+          tooltipInner: (0, lt.jsx)("div", {
             className: "SaveButtonTooltip",
-            children: Mb(Hb && !Vb ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
+            children: bt(qt && !Wt ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
           }),
-          children: (0, zb.jsxs)(pb.f, {
+          children: (0, lt.jsxs)(Kt.f, {
             className: "SaveChangesButton",
-            onClick: () => wb.saveSchematic(eb.gamePublished),
-            disabled: !Cb,
-            children: [(0, zb.jsxs)("span", {
-              className: Hb ? "" : "SaveChangesButtonBodyHidden",
-              children: [(0, zb.jsx)(Ib.b, {
+            onClick: () => jt.saveSchematic(dt.gamePublished),
+            disabled: !Tt,
+            children: [(0, lt.jsxs)("span", {
+              className: qt ? "" : "SaveChangesButtonBodyHidden",
+              children: [(0, lt.jsx)(Jt.d, {
                 name: "wrench"
-              }), " ", Mb("worldBuilder:saveChanges")]
-            }), !Hb && (0, zb.jsx)(lb.c, {})]
+              }), " ", bt("worldBuilder:saveChanges")]
+            }), !qt && (0, lt.jsx)(Qt.b, {})]
           })
         })]
       })
     }
 
-    function Uw(bb) {
+    function pj(tt) {
       let {
-        schematic: wb,
-        onSchematicUpdate: Mb,
-        onClose: Hb,
-        inSourceWorld: Vb
-      } = bb;
+        schematic: jt,
+        onSchematicUpdate: bt,
+        onClose: qt,
+        inSourceWorld: Wt
+      } = tt;
       const {
-        t: lb
-      } = (0, gb.C)();
+        t: Qt
+      } = (0, Dt.J)();
 
-      function Lb() {
-        null === Hb || void 0 === Hb || Hb()
+      function Ct() {
+        null === qt || void 0 === qt || qt()
       }
-      const Ib = (0, gw.e)(wb, {
-        onNavigateAway: Lb,
-        inSourceWorld: Vb
+      const Jt = (0, aj.d)(jt, {
+        onNavigateAway: Ct,
+        inSourceWorld: Wt
       });
-      return (0, eb.useEffect)((() => {
-        null === Mb || void 0 === Mb || Mb(Ib.schematicData)
-      }), [Ib.schematicData, Mb]), (0, zb.jsxs)("div", {
+      return (0, dt.useEffect)((() => {
+        null === bt || void 0 === bt || bt(Jt.schematicData)
+      }), [Jt.schematicData, bt]), (0, lt.jsxs)("div", {
         className: "SchematicPage SchematicPagePopupVariant",
-        children: [(0, zb.jsxs)("div", {
+        children: [(0, lt.jsxs)("div", {
           className: "SchematicPageBody",
-          children: [(0, zb.jsx)(pb.b, {
-            onClick: Lb,
-            children: lb("worldBuilder:back")
-          }), (0, zb.jsx)(Xb, {
+          children: [(0, lt.jsx)(Kt.d, {
+            onClick: Ct,
+            children: Qt("worldBuilder:back")
+          }), (0, lt.jsx)(Bt, {
             icon: "rocket-launch",
-            title: lb("worldBuilder:actionsSection"),
-            disabled: !Ib.formEnabled,
-            children: (0, zb.jsx)(rb.e, {
-              editor: Ib
+            title: Qt("worldBuilder:actionsSection"),
+            disabled: !Jt.formEnabled,
+            children: (0, lt.jsx)(Ot.e, {
+              editor: Jt
             })
-          }), (0, zb.jsx)(Iw, {
-            editor: Ib,
-            onClose: Lb
+          }), (0, lt.jsx)(Jj, {
+            editor: Jt,
+            onClose: Ct
           })]
-        }), (0, zb.jsx)(Ow, {
-          editor: Ib
+        }), (0, lt.jsx)(Vj, {
+          editor: Jt
         })]
       })
     }
 
-    function tw(bb) {
+    function Ij(tt) {
       let {
-        schematic: wb,
-        onSchematicUpdate: Mb,
-        onClose: eb,
-        inSourceWorld: pb
-      } = bb;
-      Hb.NotificationProvider.showCustomPopup({
-        body: bb => (0, zb.jsx)(Uw, {
-          schematic: wb,
-          onSchematicUpdate: Mb,
-          onClose: bb,
-          inSourceWorld: pb
+        schematic: jt,
+        onSchematicUpdate: bt,
+        onClose: dt,
+        inSourceWorld: Kt
+      } = tt;
+      qt.NotificationProvider.showCustomPopup({
+        body: tt => (0, lt.jsx)(pj, {
+          schematic: jt,
+          onSchematicUpdate: bt,
+          onClose: tt,
+          inSourceWorld: Kt
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: eb,
+        onClose: dt,
         unlockPointerKey: "schematicPagePopup"
       })
     }
   },
-  5992: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => tb
+  5866: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => It
     });
-    var eb = Mb(1159),
-      Hb = Mb.n(eb),
-      pb = Mb(1259),
-      Vb = Mb(1475),
-      gb = Mb(1616),
-      lb = Mb(1516),
-      Lb = Mb(1468),
-      Ib = Mb(5995),
-      Ob = Mb(6005),
-      Ub = Mb(1364);
+    var dt = bt(1116),
+      qt = bt.n(dt),
+      Kt = bt(1204),
+      Wt = bt(1434),
+      Dt = bt(1545),
+      Qt = bt(1473),
+      Ct = bt(1427),
+      Jt = bt(5869),
+      Vt = bt(5880),
+      pt = bt(1317);
 
-    function tb(bb) {
+    function It(tt) {
       let {
-        editor: wb,
-        className: Mb,
-        publishRefusal: eb = null
-      } = bb;
+        editor: jt,
+        className: bt,
+        publishRefusal: dt = null
+      } = tt;
       const {
-        t: tb
-      } = (0, pb.C)(), {
-        schematicData: Cb,
-        formEnabled: Eb,
-        publishFormEnabled: Fb,
-        publishSuspendedUntil: Bb
-      } = wb, sb = !Eb || !Fb, mb = (0, Ob.f)();
-      return (0, Ub.jsxs)("div", {
-        className: Hb()("PublishButtonContainer", Mb),
-        children: [wb.canEditSourceWorld && (0, Ub.jsxs)(gb.f, {
-          onClick: wb.editSourceWorld,
-          disabled: sb,
-          children: [(0, Ub.jsx)(Vb.b, {
+        t: It
+      } = (0, Kt.J)(), {
+        schematicData: Tt,
+        formEnabled: nt,
+        publishFormEnabled: ot,
+        publishSuspendedUntil: rt
+      } = jt, it = !nt || !ot, Rt = (0, Vt.g)();
+      return (0, pt.jsxs)("div", {
+        className: qt()("PublishButtonContainer", bt),
+        children: [jt.canEditSourceWorld && (0, pt.jsxs)(Dt.f, {
+          onClick: jt.editSourceWorld,
+          disabled: it,
+          children: [(0, pt.jsx)(Wt.d, {
             name: "edit"
-          }), " ", tb("worldBuilder:editSourceWorld")]
-        }), !Cb.gamePublished && (0, Ub.jsx)(lb.d, {
-          tooltipInner: (0, Ub.jsx)("div", {
+          }), " ", It("worldBuilder:editSourceWorld")]
+        }), !Tt.gamePublished && (0, pt.jsx)(Qt.f, {
+          tooltipInner: (0, pt.jsx)("div", {
             className: "PublishButtonTooltip",
-            children: null !== eb && void 0 !== eb ? eb : tb("worldBuilder:publishAsGameDescription")
+            children: null !== dt && void 0 !== dt ? dt : It("worldBuilder:publishAsGameDescription")
           }),
-          children: (0, Ub.jsxs)(gb.p, {
-            onClick: () => wb.saveSchematic(!0),
-            disabled: sb || null !== eb || null !== Bb,
-            children: [(0, Ub.jsx)(Vb.b, {
+          children: (0, pt.jsxs)(Dt.q, {
+            onClick: () => jt.saveSchematic(!0),
+            disabled: it || null !== dt || null !== rt,
+            children: [(0, pt.jsx)(Wt.d, {
               name: "rocket-launch"
-            }), " ", tb("worldBuilder:publishAsGame"), " ", (0, Ub.jsx)(Vb.b, {
+            }), " ", It("worldBuilder:publishAsGame"), " ", (0, pt.jsx)(Wt.d, {
               name: "info-circle"
             })]
           })
-        }), !0 === Cb.gamePublished && (0, Ub.jsxs)(Ub.Fragment, {
-          children: [(0, Ub.jsx)(lb.d, {
-            tooltipInner: (0, Ub.jsx)("div", {
+        }), !0 === Tt.gamePublished && (0, pt.jsxs)(pt.Fragment, {
+          children: [(0, pt.jsx)(Qt.f, {
+            tooltipInner: (0, pt.jsx)("div", {
               className: "PublishButtonTooltip",
-              children: tb("worldBuilder:unpublishAsGameDescription")
+              children: It("worldBuilder:unpublishAsGameDescription")
             }),
-            children: (0, Ub.jsxs)(gb.Q, {
-              onClick: wb.unpublishSchematic,
-              disabled: sb,
-              children: [(0, Ub.jsx)(Vb.b, {
+            children: (0, pt.jsxs)(Dt.H, {
+              onClick: jt.unpublishSchematic,
+              disabled: it,
+              children: [(0, pt.jsx)(Wt.d, {
                 name: "rocket-launch"
-              }), " ", tb("worldBuilder:unpublishAsGame"), " ", (0, Ub.jsx)(Vb.b, {
+              }), " ", It("worldBuilder:unpublishAsGame"), " ", (0, pt.jsx)(Wt.d, {
                 name: "info-circle"
               })]
             })
-          }), (0, Ub.jsxs)(gb.f, {
-            onClick: wb.playGame,
-            disabled: sb,
-            children: [(0, Ub.jsx)(Vb.b, {
+          }), (0, pt.jsxs)(Dt.f, {
+            onClick: jt.playGame,
+            disabled: it,
+            children: [(0, pt.jsx)(Wt.d, {
               name: "joystick"
-            }), " ", tb("general:playGame")]
+            }), " ", It("general:playGame")]
           })]
-        }), !Eb && (0, Ub.jsx)(Lb.c, {
+        }), !nt && (0, pt.jsx)(Ct.b, {
           loaderType: "Secondary"
-        }), !Cb.gamePublished && null !== Bb && (0, Ub.jsx)("div", {
+        }), !Tt.gamePublished && null !== rt && (0, pt.jsx)("div", {
           className: "PublishSuspendedNotice",
-          children: mb(Bb)
-        }), wb.askingPublishingPolicy && (0, Ub.jsx)(Ib.b, {
-          onAnswer: wb.answerPublishingPolicy
+          children: Rt(rt)
+        }), jt.askingPublishingPolicy && (0, pt.jsx)(Jt.c, {
+          onAnswer: jt.answerPublishingPolicy
         })]
       })
     }
   },
-  6039: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Hb
+  5917: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => qt
     });
-    var eb = Mb(1271);
-    async function Hb(bb) {
-      const wb = await fetch(`${eb.clientSideServerUrls.s3Url}/${bb}`, {
+    var dt = bt(1215);
+    async function qt(tt) {
+      const jt = await fetch(`${dt.clientSideServerUrls.s3Url}/${tt}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === wb.status || 403 === wb.status) return null;
-      if (!wb.ok) throw new Error(`Failed to download the texture pack (${wb.status})`);
-      return await wb.json()
+      if (404 === jt.status || 403 === jt.status) return null;
+      if (!jt.ok) throw new Error(`Failed to download the texture pack (${jt.status})`);
+      return await jt.json()
     }
   },
-  6005: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => gb,
-      e: () => lb,
-      f: () => Lb
+  5880: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Dt,
+      f: () => Qt,
+      g: () => Ct
     });
-    var eb = Mb(64),
-      Hb = Mb(1677),
-      pb = Mb(1259),
-      Vb = Mb(1179);
+    var dt = bt(44),
+      qt = bt(1590),
+      Kt = bt(1204),
+      Wt = bt(1136);
 
-    function gb() {
-      let bb = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+    function Dt() {
+      let tt = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
       const {
-        userContext: wb
-      } = (0, Vb.e)(), [Mb, pb] = (0, eb.useState)((() => ({
-        loading: bb && wb.isLoggedIn(),
+        userContext: jt
+      } = (0, Wt.d)(), [bt, Kt] = (0, dt.useState)((() => ({
+        loading: tt && jt.isLoggedIn(),
         eligibility: null
       })));
-      if ((0, eb.useEffect)((() => {
-          if (!bb || !wb.isLoggedIn()) return void pb({
+      if ((0, dt.useEffect)((() => {
+          if (!tt || !jt.isLoggedIn()) return void Kt({
             loading: !1,
             eligibility: null
           });
-          let Mb = !1;
-          return Hb.e.getCreatorEligibility(wb).then((bb => {
-            Mb || pb({
+          let bt = !1;
+          return qt.c.getCreatorEligibility(jt).then((tt => {
+            bt || Kt({
               loading: !1,
-              eligibility: bb
+              eligibility: tt
             })
-          })).catch((bb => {
-            console.warn("Failed to load creator eligibility", bb), Mb || pb({
+          })).catch((tt => {
+            console.warn("Failed to load creator eligibility", tt), bt || Kt({
               loading: !1,
               eligibility: null
             })
           })), () => {
-            Mb = !0
+            bt = !0
           }
-        }), [wb, bb]), null === Mb.eligibility) return Mb;
-      const gb = Date.now(),
+        }), [jt, tt]), null === bt.eligibility) return bt;
+      const Dt = Date.now(),
         {
-          thumbnailUploadWait: lb,
-          publishSuspendedUntil: Lb
-        } = Mb.eligibility;
+          thumbnailUploadWait: Qt,
+          publishSuspendedUntil: Ct
+        } = bt.eligibility;
       return {
-        loading: Mb.loading,
+        loading: bt.loading,
         eligibility: {
-          thumbnailUploadWait: null !== lb && lb.until > gb ? lb : null,
-          publishSuspendedUntil: null !== Lb && Lb > gb ? Lb : null
+          thumbnailUploadWait: null !== Qt && Qt.until > Dt ? Qt : null,
+          publishSuspendedUntil: null !== Ct && Ct > Dt ? Ct : null
         }
       }
     }
 
-    function lb() {
+    function Qt() {
       const {
-        t: bb,
-        selectedLanguage: wb
-      } = (0, pb.C)();
-      return (Mb, eb) => bb(Mb, {
-        date: (0, pb.e)(wb.code, Mb, eb, {
+        t: tt,
+        selectedLanguage: jt
+      } = (0, Kt.J)();
+      return (bt, dt) => tt(bt, {
+        date: (0, Kt.h)(jt.code, bt, dt, {
           dateStyle: "medium",
           timeStyle: "short"
         })
       })
     }
 
-    function Lb() {
+    function Ct() {
       const {
-        t: bb,
-        selectedLanguage: wb
-      } = (0, pb.C)();
-      return Mb => {
-        const eb = "worldBuilder:publishSuspended";
-        return bb(eb, {
-          date: (0, pb.e)(wb.code, eb, Mb, {
+        t: tt,
+        selectedLanguage: jt
+      } = (0, Kt.J)();
+      return bt => {
+        const dt = "worldBuilder:publishSuspended";
+        return tt(dt, {
+          date: (0, Kt.h)(jt.code, dt, bt, {
             dateStyle: "medium",
             timeStyle: "short",
             timeZone: "UTC"
@@ -1836,121 +1836,121 @@ export const modules = {
       }
     }
   },
-  6134: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => mb
+  5992: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Rt
     });
-    var eb = Mb(64),
-      Hb = Mb(1455),
-      pb = Mb(1126),
-      Vb = Mb(192),
-      gb = Mb(3072),
-      lb = Mb(1720),
-      Lb = Mb(26),
-      Ib = Mb(2142),
-      Ob = Mb(1677),
-      Ub = Mb(5436),
-      tb = Mb(1504),
-      Cb = Mb(2062),
-      Eb = Mb(1179),
-      Fb = Mb(1686),
-      Bb = Mb(6005);
+    var dt = bt(44),
+      qt = bt(1412),
+      Kt = bt(1076),
+      Wt = bt(142),
+      Dt = bt(2961),
+      Qt = bt(1639),
+      Ct = bt(16),
+      Jt = bt(2063),
+      Vt = bt(1590),
+      pt = bt(5329),
+      It = bt(1461),
+      Tt = bt(2001),
+      nt = bt(1136),
+      ot = bt(1600),
+      rt = bt(5880);
 
-    function sb(bb, wb) {
+    function it(tt, jt) {
       return {
-        schematicId: bb.schematicId,
-        name: bb.name,
-        description: bb.description,
-        gamePublished: wb,
-        gameCategory: bb.gameCategory,
-        defaultGamemode: bb.defaultGamemode,
-        voidDeathHeight: bb.voidDeathHeight,
-        disableKeepInventory: bb.disableKeepInventory,
-        disableTpRequests: bb.disableTpRequests,
-        disableLobbySpawn: bb.disableLobbySpawn,
-        disableMobs: bb.disableMobs,
-        disableSpawnProtection: bb.disableSpawnProtection,
-        disableFallDamage: bb.disableFallDamage,
-        worldBorder: bb.worldBorder,
-        hideLobbyCode: bb.hideLobbyCode,
-        enableSmpMarketplace: bb.enableSmpMarketplace,
-        enableSurvivalGuns: bb.enableSurvivalGuns,
-        enableSpawnReset: bb.enableSpawnReset,
-        enableDayNight: bb.enableDayNight,
-        persistWorld: bb.persistWorld,
-        persistInventory: bb.persistInventory,
-        enableFluidFlow: bb.enableFluidFlow
+        schematicId: tt.schematicId,
+        name: tt.name,
+        description: tt.description,
+        gamePublished: jt,
+        gameCategory: tt.gameCategory,
+        defaultGamemode: tt.defaultGamemode,
+        voidDeathHeight: tt.voidDeathHeight,
+        disableKeepInventory: tt.disableKeepInventory,
+        disableTpRequests: tt.disableTpRequests,
+        disableLobbySpawn: tt.disableLobbySpawn,
+        disableMobs: tt.disableMobs,
+        disableSpawnProtection: tt.disableSpawnProtection,
+        disableFallDamage: tt.disableFallDamage,
+        worldBorder: tt.worldBorder,
+        hideLobbyCode: tt.hideLobbyCode,
+        enableSmpMarketplace: tt.enableSmpMarketplace,
+        enableSurvivalGuns: tt.enableSurvivalGuns,
+        enableSpawnReset: tt.enableSpawnReset,
+        enableDayNight: tt.enableDayNight,
+        persistWorld: tt.persistWorld,
+        persistInventory: tt.persistInventory,
+        enableFluidFlow: tt.enableFluidFlow
       }
     }
 
-    function mb(bb) {
-      var wb, Mb;
+    function Rt(tt) {
+      var jt, bt;
       let {
-        onNavigateAway: mb,
-        inSourceWorld: hb = !1,
-        canManage: zb = !0
+        onNavigateAway: Rt,
+        inSourceWorld: zt = !1,
+        canManage: lt = !0
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
       const {
-        userContext: Xb
-      } = (0, Eb.e)(), xb = (0, Fb.useNavigatePreserveSearch)(), [jb, Kb] = (0, eb.useState)({
-        ...bb
-      }), [rb, Rb] = (0, eb.useState)("Enter"), [Db, cb] = (0, eb.useState)(void 0), [Yb, Zb] = (0, eb.useState)(!1), fb = (0, eb.useRef)(sb(bb, bb.gamePublished)), Ab = (0, eb.useRef)(void 0), Wb = "Enter" === rb, Jb = null !== (wb = null === (Mb = (0, Bb.b)(zb).eligibility) || void 0 === Mb ? void 0 : Mb.publishSuspendedUntil) && void 0 !== wb ? wb : null, Sb = Xb.playerHasRank("developer") || Xb.playerHasRank("admin") || "Enter" === rb && !1 !== jb.schematicContainsSpawnBlock, Nb = void 0 !== Db && Db !== Ab.current || JSON.stringify(sb(jb, jb.gamePublished)) !== JSON.stringify(fb.current);
+        userContext: Bt
+      } = (0, nt.d)(), Yt = (0, ot.useNavigatePreserveSearch)(), [Nt, vt] = (0, dt.useState)({
+        ...tt
+      }), [Ot, St] = (0, dt.useState)("Enter"), [Mt, Ht] = (0, dt.useState)(void 0), [ct, st] = (0, dt.useState)(!1), mt = (0, dt.useRef)(it(tt, tt.gamePublished)), et = (0, dt.useRef)(void 0), Ut = "Enter" === Ot, Gt = null !== (jt = null === (bt = (0, rt.d)(lt).eligibility) || void 0 === bt ? void 0 : bt.publishSuspendedUntil) && void 0 !== jt ? jt : null, xt = Bt.playerHasRank("developer") || Bt.playerHasRank("admin") || "Enter" === Ot && !1 !== Nt.schematicContainsSpawnBlock, ht = void 0 !== Mt && Mt !== et.current || JSON.stringify(it(Nt, Nt.gamePublished)) !== JSON.stringify(mt.current);
 
-      function vb(bb, wb) {
-        Kb((Mb => ({
-          ...Mb,
-          [bb]: wb
+      function Zt(tt, jt) {
+        vt((bt => ({
+          ...bt,
+          [tt]: jt
         })))
       }
-      const Qb = (0, eb.useCallback)((bb => {
-        Ab.current = bb, cb(bb)
+      const Pt = (0, dt.useCallback)((tt => {
+        et.current = tt, Ht(tt)
       }), []);
 
-      function Gb() {
-        return (0, lb.v)((0, pb.t)(jb.schematicId), jb)
+      function ut() {
+        return (0, Qt.r)((0, Kt.v)(Nt.schematicId), Nt)
       }
 
-      function qb(bb, wb) {
-        Rb("Loading");
-        const Mb = sb(jb, bb),
-          eb = Db !== Ab.current ? Db : void 0;
-        Ob.e.updateSchematic(Xb, Mb, eb, wb).then((wb => {
+      function gt(tt, jt) {
+        St("Loading");
+        const bt = it(Nt, tt),
+          dt = Mt !== et.current ? Mt : void 0;
+        Vt.c.updateSchematic(Bt, bt, dt, jt).then((jt => {
           let {
-            customTexturePackKey: eb
-          } = wb;
-          Rb("Success"), vb("customTexturePackKey", eb), fb.current = Mb, Ab.current = void 0, cb(void 0), !bb || jb.gamePublished || mb || Cb.j.showGamePublished(jb.name, Gb()), setTimeout((() => {
-            vb("gamePublished", bb), Rb("Enter")
+            customTexturePackKey: dt
+          } = jt;
+          St("Success"), Zt("customTexturePackKey", dt), mt.current = bt, et.current = void 0, Ht(void 0), !tt || Nt.gamePublished || Rt || Tt.l.showGamePublished(Nt.name, ut()), setTimeout((() => {
+            Zt("gamePublished", tt), St("Enter")
           }), 1e3)
-        })).catch((bb => {
-          if (bb instanceof Vb.b && bb.errorMessageForUser === gb.H && void 0 === wb) return Rb("Enter"), void Zb(!0);
-          var Mb;
-          (console.error("Failed to save schematic:", bb), Rb("Error"), bb instanceof Vb.b && bb.errorMessageForUser) && tb.NotificationProvider.showAlertPopup({
+        })).catch((tt => {
+          if (tt instanceof Wt.e && tt.errorMessageForUser === Dt.B && void 0 === jt) return St("Enter"), void st(!0);
+          var bt;
+          (console.error("Failed to save schematic:", tt), St("Error"), tt instanceof Wt.e && tt.errorMessageForUser) && It.NotificationProvider.showAlertPopup({
             title: "worldBuilder:changesNotSaved",
-            subtitle: bb.errorMessageForUser,
+            subtitle: tt.errorMessageForUser,
             textOpts: {
-              subtitle: null !== (Mb = bb.errorMessageTranslationParams) && void 0 !== Mb ? Mb : void 0
+              subtitle: null !== (bt = tt.errorMessageTranslationParams) && void 0 !== bt ? bt : void 0
             },
             confirmText: "general:ok"
           });
           setTimeout((() => {
-            Rb("Enter")
+            St("Enter")
           }), 1e3)
         }))
       }
       return {
-        schematicData: jb,
-        updateSchematicData: vb,
-        setTexturePack: cb,
-        initializeTexturePack: Qb,
-        updateState: rb,
-        formEnabled: Wb,
-        publishFormEnabled: Sb,
-        hasUnsavedChanges: Nb,
-        publishSuspendedUntil: Jb,
-        canEditSourceWorld: !hb,
-        saveSchematic: qb,
+        schematicData: Nt,
+        updateSchematicData: Zt,
+        setTexturePack: Ht,
+        initializeTexturePack: Pt,
+        updateState: Ot,
+        formEnabled: Ut,
+        publishFormEnabled: xt,
+        hasUnsavedChanges: ht,
+        publishSuspendedUntil: Gt,
+        canEditSourceWorld: !zt,
+        saveSchematic: gt,
         unpublishSchematic: function() {
-          tb.NotificationProvider.showPromptPopup({
+          It.NotificationProvider.showPromptPopup({
             icon: "rocket-launch",
             title: "worldBuilder:unpublishAsGameConfirmTitle",
             subtitle: "worldBuilder:unpublishAsGameConfirmSubtitle",
@@ -1958,117 +1958,117 @@ export const modules = {
             cancelText: "general:cancel",
             destructive: !0,
             unlockPointerKey: "unpublishGamePrompt"
-          }).getResult().then((bb => {
-            !0 === bb && qb(!1)
+          }).getResult().then((tt => {
+            !0 === tt && gt(!1)
           }))
         },
-        askingPublishingPolicy: Yb,
-        answerPublishingPolicy: function(bb) {
-          Zb(!1), bb && qb(!0, gb.K)
+        askingPublishingPolicy: ct,
+        answerPublishingPolicy: function(tt) {
+          st(!1), tt && gt(!0, Dt.C)
         },
         editSourceWorld: function() {
-          Rb("Loading"), Ub.c.getSourceWorld(jb.schematicId).then((bb => {
-            Ib.gameBridge.send("leaveGame", {
+          St("Loading"), pt.c.getSourceWorld(Nt.schematicId).then((tt => {
+            Jt.gameBridge.send("leaveGame", {
               reloadPath: "/"
-            }), (0, Lb.k)("other"), xb((0, Hb.b)("classic", bb)), null === mb || void 0 === mb || mb()
-          })).catch((bb => {
-            console.error("Failed to get source world:", bb), Rb("Error"), setTimeout((() => {
-              Rb("Enter")
+            }), (0, Ct.j)("other"), Yt((0, qt.e)("classic", tt)), null === Rt || void 0 === Rt || Rt()
+          })).catch((tt => {
+            console.error("Failed to get source world:", tt), St("Error"), setTimeout((() => {
+              St("Enter")
             }), 1e3)
           }))
         },
         playGame: function() {
-          Ib.gameBridge.send("leaveGame", {
+          Jt.gameBridge.send("leaveGame", {
             reloadPath: "/"
-          }), xb(Gb()), null === mb || void 0 === mb || mb()
+          }), Yt(ut()), null === Rt || void 0 === Rt || Rt()
         }
       }
     }
   },
-  5857: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => pb,
-      e: () => Ub,
-      g: () => lb,
-      h: () => Cb,
-      i: () => Lb,
-      j: () => tb
+  5739: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Kt,
+      f: () => pt,
+      i: () => Qt,
+      j: () => Tt,
+      m: () => Ct,
+      o: () => It
     });
-    var eb = Mb(5859),
-      Hb = Mb(5868);
-    const pb = !1,
-      Vb = eb.k.map((bb => {
-        const wb = [];
-        for (let pb = 1; pb <= bb.reach; pb++) wb.push(Hb.g[(0, eb.h)(bb.source, pb)].id);
-        const Mb = "water" === bb.family;
+    var dt = bt(5747),
+      qt = bt(5751);
+    const Kt = !1,
+      Wt = dt.g.map((tt => {
+        const jt = [];
+        for (let Kt = 1; Kt <= tt.reach; Kt++) jt.push(qt.h[(0, dt.f)(tt.source, Kt)].id);
+        const bt = "water" === tt.family;
         return Object.freeze({
-          name: bb.kind,
-          family: bb.family,
-          reach: bb.reach,
-          stepTicks: Mb ? 5 : 10,
-          slopeDistance: Mb ? 4 : 2,
-          sourceId: Hb.g[bb.source].id,
-          fallingId: Hb.g[(0, eb.e)(bb.source)].id,
-          flowingIds: Object.freeze(wb),
-          makesSources: Mb,
-          stillId: Hb.g[bb.still].id
+          name: tt.kind,
+          family: tt.family,
+          reach: tt.reach,
+          stepTicks: bt ? 5 : 10,
+          slopeDistance: bt ? 4 : 2,
+          sourceId: qt.h[tt.source].id,
+          fallingId: qt.h[(0, dt.d)(tt.source)].id,
+          flowingIds: Object.freeze(jt),
+          makesSources: bt,
+          stillId: qt.h[tt.still].id
         })
       })),
-      gb = new Map;
-    for (const Eb of Vb) gb.set(Eb.sourceId, Object.freeze({
-      kind: Eb,
+      Dt = new Map;
+    for (const nt of Wt) Dt.set(nt.sourceId, Object.freeze({
+      kind: nt,
       state: "source",
       distance: 0
-    })), gb.set(Eb.fallingId, Object.freeze({
-      kind: Eb,
+    })), Dt.set(nt.fallingId, Object.freeze({
+      kind: nt,
       state: "falling",
       distance: 0
-    })), Eb.flowingIds.forEach(((bb, wb) => {
-      gb.set(bb, Object.freeze({
-        kind: Eb,
+    })), nt.flowingIds.forEach(((tt, jt) => {
+      Dt.set(tt, Object.freeze({
+        kind: nt,
         state: "flowing",
-        distance: wb + 1
+        distance: jt + 1
       }))
     }));
 
-    function lb(bb) {
-      return Vb.find((wb => wb.name === bb))
+    function Qt(tt) {
+      return Wt.find((jt => jt.name === tt))
     }
 
-    function Lb(bb) {
-      return null === bb ? void 0 : gb.get(bb)
+    function Ct(tt) {
+      return null === tt ? void 0 : Dt.get(tt)
     }
-    const Ib = new Uint8Array(65536);
-    for (const [Eb, Fb] of gb) Ib[Eb] = "source" === Fb.state ? 1 : 2;
-    const Ob = new Map;
-    for (const Eb of Vb) Ob.set(Eb.stillId, Eb.family);
+    const Jt = new Uint8Array(65536);
+    for (const [nt, ot] of Dt) Jt[nt] = "source" === ot.state ? 1 : 2;
+    const Vt = new Map;
+    for (const nt of Wt) Vt.set(nt.stillId, nt.family);
 
-    function Ub(bb) {
-      var wb, Mb;
-      return null !== (wb = null === (Mb = Lb(bb)) || void 0 === Mb ? void 0 : Mb.kind.family) && void 0 !== wb ? wb : tb(bb)
+    function pt(tt) {
+      var jt, bt;
+      return null !== (jt = null === (bt = Ct(tt)) || void 0 === bt ? void 0 : bt.kind.family) && void 0 !== jt ? jt : It(tt)
     }
 
-    function tb(bb) {
-      var wb;
-      return null === bb ? null : null !== (wb = Ob.get(bb)) && void 0 !== wb ? wb : null
+    function It(tt) {
+      var jt;
+      return null === tt ? null : null !== (jt = Vt.get(tt)) && void 0 !== jt ? jt : null
     }
-    Hb.g.Obsidian.id, Hb.g["Messy Stone"].id;
+    qt.h.Obsidian.id, qt.h["Messy Stone"].id;
 
-    function Cb() {
-      let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : function() {
-        let bb = 0;
-        for (const wb of Vb) bb = Math.max(bb, wb.stillId, wb.sourceId, wb.fallingId, ...wb.flowingIds);
-        return bb
+    function Tt() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : function() {
+        let tt = 0;
+        for (const jt of Wt) tt = Math.max(tt, jt.stillId, jt.sourceId, jt.fallingId, ...jt.flowingIds);
+        return tt
       }() + 1;
-      const wb = new Uint8Array(bb);
-      for (const Mb of Vb) {
-        const eb = ("water" === Mb.family ? 1 : 2) << 4;
-        for (const Hb of [Mb.stillId, Mb.sourceId, Mb.fallingId, ...Mb.flowingIds]) Hb < bb && (wb[Hb] = eb)
+      const jt = new Uint8Array(tt);
+      for (const bt of Wt) {
+        const dt = ("water" === bt.family ? 1 : 2) << 4;
+        for (const qt of [bt.stillId, bt.sourceId, bt.fallingId, ...bt.flowingIds]) qt < tt && (jt[qt] = dt)
       }
-      return wb
+      return jt
     }
   },
-  5850: () => {}
+  5728: () => {}
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

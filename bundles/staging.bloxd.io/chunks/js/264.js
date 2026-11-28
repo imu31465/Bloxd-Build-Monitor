@@ -1,12 +1,12 @@
 export const id = 264;
 export const ids = [264];
 export const modules = {
-  38313: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Hb
+  38570: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => qt
     });
-    var eb = Mb(38318);
-    class Hb {
+    var dt = bt(38578);
+    class qt {
       static get LastCreatedEngine() {
         return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
       }
@@ -14,178 +14,178 @@ export const modules = {
         return this._LastCreatedScene
       }
     }
-    Hb.Instances = [], Hb.OnEnginesDisposedObservable = new eb.b, Hb._LastCreatedScene = null, Hb.UseFallbackTexture = !0, Hb.FallbackTexture = ""
+    qt.Instances = [], qt.OnEnginesDisposedObservable = new dt.d, qt._LastCreatedScene = null, qt.UseFallbackTexture = !0, qt.FallbackTexture = ""
   },
-  38308: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => eb
+  38566: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => dt
     });
-    class eb {
-      static SetMatrixPrecision(bb) {
-        if (eb.MatrixTrackPrecisionChange = !1, bb && !eb.MatrixUse64Bits && eb.MatrixTrackedMatrices)
-          for (let wb = 0; wb < eb.MatrixTrackedMatrices.length; ++wb) {
-            const bb = eb.MatrixTrackedMatrices[wb],
-              Mb = bb._m;
-            bb._m = new Array(16);
-            for (let wb = 0; wb < 16; ++wb) bb._m[wb] = Mb[wb]
+    class dt {
+      static SetMatrixPrecision(tt) {
+        if (dt.MatrixTrackPrecisionChange = !1, tt && !dt.MatrixUse64Bits && dt.MatrixTrackedMatrices)
+          for (let jt = 0; jt < dt.MatrixTrackedMatrices.length; ++jt) {
+            const tt = dt.MatrixTrackedMatrices[jt],
+              bt = tt._m;
+            tt._m = new Array(16);
+            for (let jt = 0; jt < 16; ++jt) tt._m[jt] = bt[jt]
           }
-        eb.MatrixUse64Bits = bb, eb.MatrixCurrentType = eb.MatrixUse64Bits ? Array : Float32Array, eb.MatrixTrackedMatrices = null
+        dt.MatrixUse64Bits = tt, dt.MatrixCurrentType = dt.MatrixUse64Bits ? Array : Float32Array, dt.MatrixTrackedMatrices = null
       }
     }
-    eb.MatrixUse64Bits = !1, eb.MatrixTrackPrecisionChange = !0, eb.MatrixCurrentType = Float32Array, eb.MatrixTrackedMatrices = []
+    dt.MatrixUse64Bits = !1, dt.MatrixTrackPrecisionChange = !0, dt.MatrixCurrentType = Float32Array, dt.MatrixTrackedMatrices = []
   },
-  38329: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => gb,
-      e: () => Lb,
-      g: () => lb,
-      i: () => eb,
-      k: () => pb,
-      l: () => Vb
+  38586: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Dt,
+      i: () => Ct,
+      l: () => Qt,
+      n: () => dt,
+      q: () => Kt,
+      s: () => Wt
     });
-    class eb {}
+    class dt {}
 
-    function Hb(bb) {
-      bb.updateFlag = eb._UpdateFlagSeed++
+    function qt(tt) {
+      tt.updateFlag = dt._UpdateFlagSeed++
     }
 
-    function pb(bb, wb, Mb) {
-      let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      const Hb = bb.ppb(),
-        pb = wb.ppb(),
-        Vb = Hb[0],
-        gb = Hb[1],
-        lb = Hb[2],
-        Lb = Hb[3],
-        Ib = Hb[4],
-        Ob = Hb[5],
-        Ub = Hb[6],
-        tb = Hb[7],
-        Cb = Hb[8],
-        Eb = Hb[9],
-        Fb = Hb[10],
-        Bb = Hb[11],
-        sb = Hb[12],
-        mb = Hb[13],
-        hb = Hb[14],
-        zb = Hb[15],
-        Xb = pb[0],
-        xb = pb[1],
-        jb = pb[2],
-        Kb = pb[3],
-        rb = pb[4],
-        Rb = pb[5],
-        Db = pb[6],
-        cb = pb[7],
-        Yb = pb[8],
-        Zb = pb[9],
-        fb = pb[10],
-        Ab = pb[11],
-        Wb = pb[12],
-        Jb = pb[13],
-        Sb = pb[14],
-        Nb = pb[15];
-      Mb[eb] = Vb * Xb + gb * rb + lb * Yb + Lb * Wb, Mb[eb + 1] = Vb * xb + gb * Rb + lb * Zb + Lb * Jb, Mb[eb + 2] = Vb * jb + gb * Db + lb * fb + Lb * Sb, Mb[eb + 3] = Vb * Kb + gb * cb + lb * Ab + Lb * Nb, Mb[eb + 4] = Ib * Xb + Ob * rb + Ub * Yb + tb * Wb, Mb[eb + 5] = Ib * xb + Ob * Rb + Ub * Zb + tb * Jb, Mb[eb + 6] = Ib * jb + Ob * Db + Ub * fb + tb * Sb, Mb[eb + 7] = Ib * Kb + Ob * cb + Ub * Ab + tb * Nb, Mb[eb + 8] = Cb * Xb + Eb * rb + Fb * Yb + Bb * Wb, Mb[eb + 9] = Cb * xb + Eb * Rb + Fb * Zb + Bb * Jb, Mb[eb + 10] = Cb * jb + Eb * Db + Fb * fb + Bb * Sb, Mb[eb + 11] = Cb * Kb + Eb * cb + Fb * Ab + Bb * Nb, Mb[eb + 12] = sb * Xb + mb * rb + hb * Yb + zb * Wb, Mb[eb + 13] = sb * xb + mb * Rb + hb * Zb + zb * Jb, Mb[eb + 14] = sb * jb + mb * Db + hb * fb + zb * Sb, Mb[eb + 15] = sb * Kb + mb * cb + hb * Ab + zb * Nb
+    function Kt(tt, jt, bt) {
+      let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      const qt = tt.RKt(),
+        Kt = jt.RKt(),
+        Wt = qt[0],
+        Dt = qt[1],
+        Qt = qt[2],
+        Ct = qt[3],
+        Jt = qt[4],
+        Vt = qt[5],
+        pt = qt[6],
+        It = qt[7],
+        Tt = qt[8],
+        nt = qt[9],
+        ot = qt[10],
+        rt = qt[11],
+        it = qt[12],
+        Rt = qt[13],
+        zt = qt[14],
+        lt = qt[15],
+        Bt = Kt[0],
+        Yt = Kt[1],
+        Nt = Kt[2],
+        vt = Kt[3],
+        Ot = Kt[4],
+        St = Kt[5],
+        Mt = Kt[6],
+        Ht = Kt[7],
+        ct = Kt[8],
+        st = Kt[9],
+        mt = Kt[10],
+        et = Kt[11],
+        Ut = Kt[12],
+        Gt = Kt[13],
+        xt = Kt[14],
+        ht = Kt[15];
+      bt[dt] = Wt * Bt + Dt * Ot + Qt * ct + Ct * Ut, bt[dt + 1] = Wt * Yt + Dt * St + Qt * st + Ct * Gt, bt[dt + 2] = Wt * Nt + Dt * Mt + Qt * mt + Ct * xt, bt[dt + 3] = Wt * vt + Dt * Ht + Qt * et + Ct * ht, bt[dt + 4] = Jt * Bt + Vt * Ot + pt * ct + It * Ut, bt[dt + 5] = Jt * Yt + Vt * St + pt * st + It * Gt, bt[dt + 6] = Jt * Nt + Vt * Mt + pt * mt + It * xt, bt[dt + 7] = Jt * vt + Vt * Ht + pt * et + It * ht, bt[dt + 8] = Tt * Bt + nt * Ot + ot * ct + rt * Ut, bt[dt + 9] = Tt * Yt + nt * St + ot * st + rt * Gt, bt[dt + 10] = Tt * Nt + nt * Mt + ot * mt + rt * xt, bt[dt + 11] = Tt * vt + nt * Ht + ot * et + rt * ht, bt[dt + 12] = it * Bt + Rt * Ot + zt * ct + lt * Ut, bt[dt + 13] = it * Yt + Rt * St + zt * st + lt * Gt, bt[dt + 14] = it * Nt + Rt * Mt + zt * mt + lt * xt, bt[dt + 15] = it * vt + Rt * Ht + zt * et + lt * ht
     }
 
-    function Vb(bb, wb, Mb) {
-      let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      pb(bb, wb, Mb.ppb(), eb), Hb(Mb)
+    function Wt(tt, jt, bt) {
+      let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      Kt(tt, jt, bt.RKt(), dt), qt(bt)
     }
 
-    function gb(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const eb = bb.ppb();
-      wb[Mb] = eb[0], wb[Mb + 1] = eb[1], wb[Mb + 2] = eb[2], wb[Mb + 3] = eb[3], wb[Mb + 4] = eb[4], wb[Mb + 5] = eb[5], wb[Mb + 6] = eb[6], wb[Mb + 7] = eb[7], wb[Mb + 8] = eb[8], wb[Mb + 9] = eb[9], wb[Mb + 10] = eb[10], wb[Mb + 11] = eb[11], wb[Mb + 12] = eb[12], wb[Mb + 13] = eb[13], wb[Mb + 14] = eb[14], wb[Mb + 15] = eb[15]
+    function Dt(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const dt = tt.RKt();
+      jt[bt] = dt[0], jt[bt + 1] = dt[1], jt[bt + 2] = dt[2], jt[bt + 3] = dt[3], jt[bt + 4] = dt[4], jt[bt + 5] = dt[5], jt[bt + 6] = dt[6], jt[bt + 7] = dt[7], jt[bt + 8] = dt[8], jt[bt + 9] = dt[9], jt[bt + 10] = dt[10], jt[bt + 11] = dt[11], jt[bt + 12] = dt[12], jt[bt + 13] = dt[13], jt[bt + 14] = dt[14], jt[bt + 15] = dt[15]
     }
 
-    function lb(bb, wb) {
-      const Mb = Lb(bb, wb.ppb());
-      return Mb && Hb(wb), Mb
+    function Qt(tt, jt) {
+      const bt = Ct(tt, jt.RKt());
+      return bt && qt(jt), bt
     }
 
-    function Lb(bb, wb) {
-      const Mb = bb.ppb(),
-        eb = Mb[0],
-        Hb = Mb[1],
-        pb = Mb[2],
-        Vb = Mb[3],
-        gb = Mb[4],
-        lb = Mb[5],
-        Lb = Mb[6],
-        Ib = Mb[7],
-        Ob = Mb[8],
-        Ub = Mb[9],
-        tb = Mb[10],
-        Cb = Mb[11],
-        Eb = Mb[12],
-        Fb = Mb[13],
-        Bb = Mb[14],
-        sb = Mb[15],
-        mb = tb * sb - Bb * Cb,
-        hb = Ub * sb - Fb * Cb,
-        zb = Ub * Bb - Fb * tb,
-        Xb = Ob * sb - Eb * Cb,
-        xb = Ob * Bb - tb * Eb,
-        jb = Ob * Fb - Eb * Ub,
-        Kb = +(lb * mb - Lb * hb + Ib * zb),
-        rb = -(gb * mb - Lb * Xb + Ib * xb),
-        Rb = +(gb * hb - lb * Xb + Ib * jb),
-        Db = -(gb * zb - lb * xb + Lb * jb),
-        cb = eb * Kb + Hb * rb + pb * Rb + Vb * Db;
-      if (0 === cb) return !1;
-      const Yb = 1 / cb,
-        Zb = Lb * sb - Bb * Ib,
-        fb = lb * sb - Fb * Ib,
-        Ab = lb * Bb - Fb * Lb,
-        Wb = gb * sb - Eb * Ib,
-        Jb = gb * Bb - Eb * Lb,
-        Sb = gb * Fb - Eb * lb,
-        Nb = Lb * Cb - tb * Ib,
-        vb = lb * Cb - Ub * Ib,
-        Qb = lb * tb - Ub * Lb,
-        Gb = gb * Cb - Ob * Ib,
-        qb = gb * tb - Ob * Lb,
-        ab = gb * Ub - Ob * lb,
-        ib = -(Hb * mb - pb * hb + Vb * zb),
-        ub = +(eb * mb - pb * Xb + Vb * xb),
-        db = -(eb * hb - Hb * Xb + Vb * jb),
-        Pb = +(eb * zb - Hb * xb + pb * jb),
-        nb = +(Hb * Zb - pb * fb + Vb * Ab),
-        yb = -(eb * Zb - pb * Wb + Vb * Jb),
-        ob = +(eb * fb - Hb * Wb + Vb * Sb),
-        Tb = -(eb * Ab - Hb * Jb + pb * Sb),
-        kb = -(Hb * Nb - pb * vb + Vb * Qb),
-        bw = +(eb * Nb - pb * Gb + Vb * qb),
-        ww = -(eb * vb - Hb * Gb + Vb * ab),
-        Mw = +(eb * Qb - Hb * qb + pb * ab);
-      return wb[0] = Kb * Yb, wb[1] = ib * Yb, wb[2] = nb * Yb, wb[3] = kb * Yb, wb[4] = rb * Yb, wb[5] = ub * Yb, wb[6] = yb * Yb, wb[7] = bw * Yb, wb[8] = Rb * Yb, wb[9] = db * Yb, wb[10] = ob * Yb, wb[11] = ww * Yb, wb[12] = Db * Yb, wb[13] = Pb * Yb, wb[14] = Tb * Yb, wb[15] = Mw * Yb, !0
+    function Ct(tt, jt) {
+      const bt = tt.RKt(),
+        dt = bt[0],
+        qt = bt[1],
+        Kt = bt[2],
+        Wt = bt[3],
+        Dt = bt[4],
+        Qt = bt[5],
+        Ct = bt[6],
+        Jt = bt[7],
+        Vt = bt[8],
+        pt = bt[9],
+        It = bt[10],
+        Tt = bt[11],
+        nt = bt[12],
+        ot = bt[13],
+        rt = bt[14],
+        it = bt[15],
+        Rt = It * it - rt * Tt,
+        zt = pt * it - ot * Tt,
+        lt = pt * rt - ot * It,
+        Bt = Vt * it - nt * Tt,
+        Yt = Vt * rt - It * nt,
+        Nt = Vt * ot - nt * pt,
+        vt = +(Qt * Rt - Ct * zt + Jt * lt),
+        Ot = -(Dt * Rt - Ct * Bt + Jt * Yt),
+        St = +(Dt * zt - Qt * Bt + Jt * Nt),
+        Mt = -(Dt * lt - Qt * Yt + Ct * Nt),
+        Ht = dt * vt + qt * Ot + Kt * St + Wt * Mt;
+      if (0 === Ht) return !1;
+      const ct = 1 / Ht,
+        st = Ct * it - rt * Jt,
+        mt = Qt * it - ot * Jt,
+        et = Qt * rt - ot * Ct,
+        Ut = Dt * it - nt * Jt,
+        Gt = Dt * rt - nt * Ct,
+        xt = Dt * ot - nt * Qt,
+        ht = Ct * Tt - It * Jt,
+        Zt = Qt * Tt - pt * Jt,
+        Pt = Qt * It - pt * Ct,
+        ut = Dt * Tt - Vt * Jt,
+        gt = Dt * It - Vt * Ct,
+        Xt = Dt * pt - Vt * Qt,
+        Et = -(qt * Rt - Kt * zt + Wt * lt),
+        Ft = +(dt * Rt - Kt * Bt + Wt * Yt),
+        yt = -(dt * zt - qt * Bt + Wt * Nt),
+        Lt = +(dt * lt - qt * Yt + Kt * Nt),
+        kt = +(qt * st - Kt * mt + Wt * et),
+        ft = -(dt * st - Kt * Ut + Wt * Gt),
+        wt = +(dt * mt - qt * Ut + Wt * xt),
+        At = -(dt * et - qt * Gt + Kt * xt),
+        tj = -(qt * ht - Kt * Zt + Wt * Pt),
+        jj = +(dt * ht - Kt * ut + Wt * gt),
+        bj = -(dt * Zt - qt * ut + Wt * Xt),
+        dj = +(dt * Pt - qt * gt + Kt * Xt);
+      return jt[0] = vt * ct, jt[1] = Et * ct, jt[2] = kt * ct, jt[3] = tj * ct, jt[4] = Ot * ct, jt[5] = Ft * ct, jt[6] = ft * ct, jt[7] = jj * ct, jt[8] = St * ct, jt[9] = yt * ct, jt[10] = wt * ct, jt[11] = bj * ct, jt[12] = Mt * ct, jt[13] = Lt * ct, jt[14] = At * ct, jt[15] = dj * ct, !0
     }
-    eb._UpdateFlagSeed = 0
+    dt._UpdateFlagSeed = 0
   },
-  38285: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Eb,
-      e: () => Cb,
-      g: () => hb,
-      j: () => Bb,
-      m: () => Ob,
-      o: () => Ub,
-      q: () => tb
+  38548: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => nt,
+      e: () => Tt,
+      g: () => zt,
+      j: () => rt,
+      n: () => Vt,
+      o: () => pt,
+      s: () => It
     });
-    var eb = Mb(38294),
-      Hb = Mb(38299),
-      pb = Mb(38308),
-      Vb = Mb(38313),
-      gb = Mb(38322),
-      lb = Mb(38329),
-      Lb = Mb(38333);
-    const Ib = bb => parseInt(bb.toString().replace(/\W/g, ""));
-    class Ob {
+    var dt = bt(38553),
+      qt = bt(38561),
+      Kt = bt(38566),
+      Wt = bt(38570),
+      Dt = bt(38584),
+      Qt = bt(38586),
+      Ct = bt(38591);
+    const Jt = tt => parseInt(tt.toString().replace(/\W/g, ""));
+    class Vt {
       constructor() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.x = bb, this.y = wb
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.x = tt, this.y = jt
       }
       toString() {
         return `{X: ${this.x} Y: ${this.y}}`
@@ -194,145 +194,145 @@ export const modules = {
         return "Vector2"
       }
       getHashCode() {
-        let bb = Ib(this.x);
-        return bb = 397 * bb ^ Ib(this.y), bb
+        let tt = Jt(this.x);
+        return tt = 397 * tt ^ Jt(this.y), tt
       }
-      toArray(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return bb[wb] = this.x, bb[wb + 1] = this.y, this
+      toArray(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return tt[jt] = this.x, tt[jt + 1] = this.y, this
       }
-      dI(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return Ob.FromArrayToRef(bb, wb, this), this
+      wC(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Vt.FromArrayToRef(tt, jt, this), this
       }
-      ppb() {
+      RKt() {
         return [this.x, this.y]
       }
-      eZ(bb) {
-        return this.x = bb.x, this.y = bb.y, this
+      Tm(tt) {
+        return this.x = tt.x, this.y = tt.y, this
       }
-      twb(bb, wb) {
-        return this.x = bb, this.y = wb, this
+      ljt(tt, jt) {
+        return this.x = tt, this.y = jt, this
       }
-      set(bb, wb) {
-        return this.twb(bb, wb)
+      set(tt, jt) {
+        return this.ljt(tt, jt)
       }
-      Jbb(bb) {
-        return this.twb(bb, bb)
+      Ett(tt) {
+        return this.ljt(tt, tt)
       }
-      add(bb) {
-        return new Ob(this.x + bb.x, this.y + bb.y)
+      add(tt) {
+        return new Vt(this.x + tt.x, this.y + tt.y)
       }
-      addToRef(bb, wb) {
-        return wb.x = this.x + bb.x, wb.y = this.y + bb.y, wb
+      addToRef(tt, jt) {
+        return jt.x = this.x + tt.x, jt.y = this.y + tt.y, jt
       }
-      addInPlace(bb) {
-        return this.x += bb.x, this.y += bb.y, this
+      addInPlace(tt) {
+        return this.x += tt.x, this.y += tt.y, this
       }
-      addInPlaceFromFloats(bb, wb) {
-        return this.x += bb, this.y += wb, this
+      addInPlaceFromFloats(tt, jt) {
+        return this.x += tt, this.y += jt, this
       }
-      addVector3(bb) {
-        return new Ob(this.x + bb.x, this.y + bb.y)
+      addVector3(tt) {
+        return new Vt(this.x + tt.x, this.y + tt.y)
       }
-      subtract(bb) {
-        return new Ob(this.x - bb.x, this.y - bb.y)
+      subtract(tt) {
+        return new Vt(this.x - tt.x, this.y - tt.y)
       }
-      subtractToRef(bb, wb) {
-        return wb.x = this.x - bb.x, wb.y = this.y - bb.y, wb
+      subtractToRef(tt, jt) {
+        return jt.x = this.x - tt.x, jt.y = this.y - tt.y, jt
       }
-      zpb(bb) {
-        return this.x -= bb.x, this.y -= bb.y, this
+      GKt(tt) {
+        return this.x -= tt.x, this.y -= tt.y, this
       }
-      multiplyInPlace(bb) {
-        return this.x *= bb.x, this.y *= bb.y, this
+      multiplyInPlace(tt) {
+        return this.x *= tt.x, this.y *= tt.y, this
       }
-      multiply(bb) {
-        return new Ob(this.x * bb.x, this.y * bb.y)
+      multiply(tt) {
+        return new Vt(this.x * tt.x, this.y * tt.y)
       }
-      multiplyToRef(bb, wb) {
-        return wb.x = this.x * bb.x, wb.y = this.y * bb.y, wb
+      multiplyToRef(tt, jt) {
+        return jt.x = this.x * tt.x, jt.y = this.y * tt.y, jt
       }
-      multiplyByFloats(bb, wb) {
-        return new Ob(this.x * bb, this.y * wb)
+      multiplyByFloats(tt, jt) {
+        return new Vt(this.x * tt, this.y * jt)
       }
-      divide(bb) {
-        return new Ob(this.x / bb.x, this.y / bb.y)
+      divide(tt) {
+        return new Vt(this.x / tt.x, this.y / tt.y)
       }
-      divideToRef(bb, wb) {
-        return wb.x = this.x / bb.x, wb.y = this.y / bb.y, wb
+      divideToRef(tt, jt) {
+        return jt.x = this.x / tt.x, jt.y = this.y / tt.y, jt
       }
-      divideInPlace(bb) {
-        return this.x = this.x / bb.x, this.y = this.y / bb.y, this
+      divideInPlace(tt) {
+        return this.x = this.x / tt.x, this.y = this.y / tt.y, this
       }
-      minimizeInPlace(bb) {
-        return this.minimizeInPlaceFromFloats(bb.x, bb.y)
+      minimizeInPlace(tt) {
+        return this.minimizeInPlaceFromFloats(tt.x, tt.y)
       }
-      maximizeInPlace(bb) {
-        return this.maximizeInPlaceFromFloats(bb.x, bb.y)
+      maximizeInPlace(tt) {
+        return this.maximizeInPlaceFromFloats(tt.x, tt.y)
       }
-      minimizeInPlaceFromFloats(bb, wb) {
-        return this.x = Math.min(bb, this.x), this.y = Math.min(wb, this.y), this
+      minimizeInPlaceFromFloats(tt, jt) {
+        return this.x = Math.min(tt, this.x), this.y = Math.min(jt, this.y), this
       }
-      maximizeInPlaceFromFloats(bb, wb) {
-        return this.x = Math.max(bb, this.x), this.y = Math.max(wb, this.y), this
+      maximizeInPlaceFromFloats(tt, jt) {
+        return this.x = Math.max(tt, this.x), this.y = Math.max(jt, this.y), this
       }
-      subtractFromFloats(bb, wb) {
-        return new Ob(this.x - bb, this.y - wb)
+      subtractFromFloats(tt, jt) {
+        return new Vt(this.x - tt, this.y - jt)
       }
-      subtractFromFloatsToRef(bb, wb, Mb) {
-        return Mb.x = this.x - bb, Mb.y = this.y - wb, Mb
+      subtractFromFloatsToRef(tt, jt, bt) {
+        return bt.x = this.x - tt, bt.y = this.y - jt, bt
       }
-      oE() {
-        return new Ob(-this.x, -this.y)
+      kT() {
+        return new Vt(-this.x, -this.y)
       }
       negateInPlace() {
         return this.x *= -1, this.y *= -1, this
       }
-      negateToRef(bb) {
-        return bb.x = -this.x, bb.y = -this.y, bb
+      negateToRef(tt) {
+        return tt.x = -this.x, tt.y = -this.y, tt
       }
-      scaleInPlace(bb) {
-        return this.x *= bb, this.y *= bb, this
+      scaleInPlace(tt) {
+        return this.x *= tt, this.y *= tt, this
       }
-      scale(bb) {
-        return new Ob(this.x * bb, this.y * bb)
+      scale(tt) {
+        return new Vt(this.x * tt, this.y * tt)
       }
-      scaleToRef(bb, wb) {
-        return wb.x = this.x * bb, wb.y = this.y * bb, wb
+      scaleToRef(tt, jt) {
+        return jt.x = this.x * tt, jt.y = this.y * tt, jt
       }
-      scaleAndAddToRef(bb, wb) {
-        return wb.x += this.x * bb, wb.y += this.y * bb, wb
+      scaleAndAddToRef(tt, jt) {
+        return jt.x += this.x * tt, jt.y += this.y * tt, jt
       }
-      equals(bb) {
-        return bb && this.x === bb.x && this.y === bb.y
+      equals(tt) {
+        return tt && this.x === tt.x && this.y === tt.y
       }
-      equalsWithEpsilon(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eb.e;
-        return bb && (0, gb.WithinEpsilon)(this.x, bb.x, wb) && (0, gb.WithinEpsilon)(this.y, bb.y, wb)
+      equalsWithEpsilon(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dt.b;
+        return tt && (0, Dt.WithinEpsilon)(this.x, tt.x, jt) && (0, Dt.WithinEpsilon)(this.y, tt.y, jt)
       }
-      Flb(bb, wb) {
-        return this.x === bb && this.y === wb
+      Aat(tt, jt) {
+        return this.x === tt && this.y === jt
       }
       floor() {
-        return new Ob(Math.floor(this.x), Math.floor(this.y))
+        return new Vt(Math.floor(this.x), Math.floor(this.y))
       }
-      floorToRef(bb) {
-        return bb.x = Math.floor(this.x), bb.y = Math.floor(this.y), bb
+      floorToRef(tt) {
+        return tt.x = Math.floor(this.x), tt.y = Math.floor(this.y), tt
       }
       fract() {
-        return new Ob(this.x - Math.floor(this.x), this.y - Math.floor(this.y))
+        return new Vt(this.x - Math.floor(this.x), this.y - Math.floor(this.y))
       }
-      fractToRef(bb) {
-        return bb.x = this.x - Math.floor(this.x), bb.y = this.y - Math.floor(this.y), bb
+      fractToRef(tt) {
+        return tt.x = this.x - Math.floor(this.x), tt.y = this.y - Math.floor(this.y), tt
       }
-      rotate(bb) {
-        return this.rotateToRef(bb, new Ob)
+      rotate(tt) {
+        return this.rotateToRef(tt, new Vt)
       }
-      rotateToRef(bb, wb) {
-        const Mb = Math.cos(bb),
-          eb = Math.sin(bb);
-        return wb.x = Mb * this.x - eb * this.y, wb.y = eb * this.x + Mb * this.y, wb
+      rotateToRef(tt, jt) {
+        const bt = Math.cos(tt),
+          dt = Math.sin(tt);
+        return jt.x = bt * this.x - dt * this.y, jt.y = dt * this.x + bt * this.y, jt
       }
       length() {
         return Math.sqrt(this.x * this.x + this.y * this.y)
@@ -343,359 +343,359 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(bb) {
-        return 0 === bb || 1 === bb ? this : this.scaleInPlace(1 / bb)
+      normalizeFromLength(tt) {
+        return 0 === tt || 1 === tt ? this : this.scaleInPlace(1 / tt)
       }
       normalizeToNew() {
-        const bb = new Ob;
-        return this.normalizeToRef(bb), bb
+        const tt = new Vt;
+        return this.normalizeToRef(tt), tt
       }
-      normalizeToRef(bb) {
-        const wb = this.length();
-        return 0 === wb || 1 === wb ? (bb.x = this.x, bb.y = this.y, bb) : this.scaleToRef(1 / wb, bb)
+      normalizeToRef(tt) {
+        const jt = this.length();
+        return 0 === jt || 1 === jt ? (tt.x = this.x, tt.y = this.y, tt) : this.scaleToRef(1 / jt, tt)
       }
       clone() {
-        return new Ob(this.x, this.y)
+        return new Vt(this.x, this.y)
       }
-      dot(bb) {
-        return this.x * bb.x + this.y * bb.y
+      dot(tt) {
+        return this.x * tt.x + this.y * tt.y
       }
       static Zero() {
-        return new Ob(0, 0)
+        return new Vt(0, 0)
       }
       static One() {
-        return new Ob(1, 1)
+        return new Vt(1, 1)
       }
       static Random() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new Ob((0, gb.RandomRange)(bb, wb), (0, gb.RandomRange)(bb, wb))
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new Vt((0, Dt.RandomRange)(tt, jt), (0, Dt.RandomRange)(tt, jt))
       }
       static RandomToRef() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).twb((0, gb.RandomRange)(bb, wb), (0, gb.RandomRange)(bb, wb))
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).ljt((0, Dt.RandomRange)(tt, jt), (0, Dt.RandomRange)(tt, jt))
       }
       static get ZeroReadOnly() {
-        return Ob._ZeroReadOnly
+        return Vt._ZeroReadOnly
       }
-      static FromArray(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new Ob(bb[wb], bb[wb + 1])
+      static FromArray(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new Vt(tt[jt], tt[jt + 1])
       }
-      static FromArrayToRef(bb, wb, Mb) {
-        return Mb.x = bb[wb], Mb.y = bb[wb + 1], Mb
+      static FromArrayToRef(tt, jt, bt) {
+        return bt.x = tt[jt], bt.y = tt[jt + 1], bt
       }
-      static FromFloatsToRef(bb, wb, Mb) {
-        return Mb.twb(bb, wb), Mb
+      static FromFloatsToRef(tt, jt, bt) {
+        return bt.ljt(tt, jt), bt
       }
-      static CatmullRom(bb, wb, Mb, eb, Hb) {
-        const pb = Hb * Hb,
-          Vb = Hb * pb,
-          gb = .5 * (2 * wb.x + (-bb.x + Mb.x) * Hb + (2 * bb.x - 5 * wb.x + 4 * Mb.x - eb.x) * pb + (-bb.x + 3 * wb.x - 3 * Mb.x + eb.x) * Vb),
-          lb = .5 * (2 * wb.y + (-bb.y + Mb.y) * Hb + (2 * bb.y - 5 * wb.y + 4 * Mb.y - eb.y) * pb + (-bb.y + 3 * wb.y - 3 * Mb.y + eb.y) * Vb);
-        return new Ob(gb, lb)
+      static CatmullRom(tt, jt, bt, dt, qt) {
+        const Kt = qt * qt,
+          Wt = qt * Kt,
+          Dt = .5 * (2 * jt.x + (-tt.x + bt.x) * qt + (2 * tt.x - 5 * jt.x + 4 * bt.x - dt.x) * Kt + (-tt.x + 3 * jt.x - 3 * bt.x + dt.x) * Wt),
+          Qt = .5 * (2 * jt.y + (-tt.y + bt.y) * qt + (2 * tt.y - 5 * jt.y + 4 * bt.y - dt.y) * Kt + (-tt.y + 3 * jt.y - 3 * bt.y + dt.y) * Wt);
+        return new Vt(Dt, Qt)
       }
-      static ClampToRef(bb, wb, Mb, eb) {
-        return eb.x = (0, gb.Clamp)(bb.x, wb.x, Mb.x), eb.y = (0, gb.Clamp)(bb.y, wb.y, Mb.y), eb
+      static ClampToRef(tt, jt, bt, dt) {
+        return dt.x = (0, Dt.Clamp)(tt.x, jt.x, bt.x), dt.y = (0, Dt.Clamp)(tt.y, jt.y, bt.y), dt
       }
-      static Clamp(bb, wb, Mb) {
-        const eb = (0, gb.Clamp)(bb.x, wb.x, Mb.x),
-          Hb = (0, gb.Clamp)(bb.y, wb.y, Mb.y);
-        return new Ob(eb, Hb)
+      static Clamp(tt, jt, bt) {
+        const dt = (0, Dt.Clamp)(tt.x, jt.x, bt.x),
+          qt = (0, Dt.Clamp)(tt.y, jt.y, bt.y);
+        return new Vt(dt, qt)
       }
-      static Hermite(bb, wb, Mb, eb, Hb) {
-        const pb = Hb * Hb,
-          Vb = Hb * pb,
-          gb = 2 * Vb - 3 * pb + 1,
-          lb = -2 * Vb + 3 * pb,
-          Lb = Vb - 2 * pb + Hb,
-          Ib = Vb - pb,
-          Ub = bb.x * gb + Mb.x * lb + wb.x * Lb + eb.x * Ib,
-          tb = bb.y * gb + Mb.y * lb + wb.y * Lb + eb.y * Ib;
-        return new Ob(Ub, tb)
+      static Hermite(tt, jt, bt, dt, qt) {
+        const Kt = qt * qt,
+          Wt = qt * Kt,
+          Dt = 2 * Wt - 3 * Kt + 1,
+          Qt = -2 * Wt + 3 * Kt,
+          Ct = Wt - 2 * Kt + qt,
+          Jt = Wt - Kt,
+          pt = tt.x * Dt + bt.x * Qt + jt.x * Ct + dt.x * Jt,
+          It = tt.y * Dt + bt.y * Qt + jt.y * Ct + dt.y * Jt;
+        return new Vt(pt, It)
       }
-      static Hermite1stDerivative(bb, wb, Mb, eb, Hb) {
-        return this.Hermite1stDerivativeToRef(bb, wb, Mb, eb, Hb, new Ob)
+      static Hermite1stDerivative(tt, jt, bt, dt, qt) {
+        return this.Hermite1stDerivativeToRef(tt, jt, bt, dt, qt, new Vt)
       }
-      static Hermite1stDerivativeToRef(bb, wb, Mb, eb, Hb, pb) {
-        const Vb = Hb * Hb;
-        return pb.x = 6 * (Vb - Hb) * bb.x + (3 * Vb - 4 * Hb + 1) * wb.x + 6 * (-Vb + Hb) * Mb.x + (3 * Vb - 2 * Hb) * eb.x, pb.y = 6 * (Vb - Hb) * bb.y + (3 * Vb - 4 * Hb + 1) * wb.y + 6 * (-Vb + Hb) * Mb.y + (3 * Vb - 2 * Hb) * eb.y, pb
+      static Hermite1stDerivativeToRef(tt, jt, bt, dt, qt, Kt) {
+        const Wt = qt * qt;
+        return Kt.x = 6 * (Wt - qt) * tt.x + (3 * Wt - 4 * qt + 1) * jt.x + 6 * (-Wt + qt) * bt.x + (3 * Wt - 2 * qt) * dt.x, Kt.y = 6 * (Wt - qt) * tt.y + (3 * Wt - 4 * qt + 1) * jt.y + 6 * (-Wt + qt) * bt.y + (3 * Wt - 2 * qt) * dt.y, Kt
       }
-      static Lerp(bb, wb, Mb) {
-        return Ob.LerpToRef(bb, wb, Mb, new Ob)
+      static Lerp(tt, jt, bt) {
+        return Vt.LerpToRef(tt, jt, bt, new Vt)
       }
-      static LerpToRef(bb, wb, Mb, eb) {
-        return eb.x = bb.x + (wb.x - bb.x) * Mb, eb.y = bb.y + (wb.y - bb.y) * Mb, eb
+      static LerpToRef(tt, jt, bt, dt) {
+        return dt.x = tt.x + (jt.x - tt.x) * bt, dt.y = tt.y + (jt.y - tt.y) * bt, dt
       }
-      static Dot(bb, wb) {
-        return bb.x * wb.x + bb.y * wb.y
+      static Dot(tt, jt) {
+        return tt.x * jt.x + tt.y * jt.y
       }
-      static Normalize(bb) {
-        return Ob.NormalizeToRef(bb, new Ob)
+      static Normalize(tt) {
+        return Vt.NormalizeToRef(tt, new Vt)
       }
-      static NormalizeToRef(bb, wb) {
-        return bb.normalizeToRef(wb), wb
+      static NormalizeToRef(tt, jt) {
+        return tt.normalizeToRef(jt), jt
       }
-      static Minimize(bb, wb) {
-        const Mb = bb.x < wb.x ? bb.x : wb.x,
-          eb = bb.y < wb.y ? bb.y : wb.y;
-        return new Ob(Mb, eb)
+      static Minimize(tt, jt) {
+        const bt = tt.x < jt.x ? tt.x : jt.x,
+          dt = tt.y < jt.y ? tt.y : jt.y;
+        return new Vt(bt, dt)
       }
-      static Maximize(bb, wb) {
-        const Mb = bb.x > wb.x ? bb.x : wb.x,
-          eb = bb.y > wb.y ? bb.y : wb.y;
-        return new Ob(Mb, eb)
+      static Maximize(tt, jt) {
+        const bt = tt.x > jt.x ? tt.x : jt.x,
+          dt = tt.y > jt.y ? tt.y : jt.y;
+        return new Vt(bt, dt)
       }
-      static Transform(bb, wb) {
-        return Ob.TransformToRef(bb, wb, new Ob)
+      static Transform(tt, jt) {
+        return Vt.TransformToRef(tt, jt, new Vt)
       }
-      static TransformToRef(bb, wb, Mb) {
-        const eb = wb.m,
-          Hb = bb.x * eb[0] + bb.y * eb[4] + eb[12],
-          pb = bb.x * eb[1] + bb.y * eb[5] + eb[13];
-        return Mb.x = Hb, Mb.y = pb, Mb
+      static TransformToRef(tt, jt, bt) {
+        const dt = jt.m,
+          qt = tt.x * dt[0] + tt.y * dt[4] + dt[12],
+          Kt = tt.x * dt[1] + tt.y * dt[5] + dt[13];
+        return bt.x = qt, bt.y = Kt, bt
       }
-      static PointInTriangle(bb, wb, Mb, eb) {
-        const Hb = .5 * (-Mb.y * eb.x + wb.y * (-Mb.x + eb.x) + wb.x * (Mb.y - eb.y) + Mb.x * eb.y),
-          pb = Hb < 0 ? -1 : 1,
-          Vb = (wb.y * eb.x - wb.x * eb.y + (eb.y - wb.y) * bb.x + (wb.x - eb.x) * bb.y) * pb,
-          gb = (wb.x * Mb.y - wb.y * Mb.x + (wb.y - Mb.y) * bb.x + (Mb.x - wb.x) * bb.y) * pb;
-        return Vb > 0 && gb > 0 && Vb + gb < 2 * Hb * pb
+      static PointInTriangle(tt, jt, bt, dt) {
+        const qt = .5 * (-bt.y * dt.x + jt.y * (-bt.x + dt.x) + jt.x * (bt.y - dt.y) + bt.x * dt.y),
+          Kt = qt < 0 ? -1 : 1,
+          Wt = (jt.y * dt.x - jt.x * dt.y + (dt.y - jt.y) * tt.x + (jt.x - dt.x) * tt.y) * Kt,
+          Dt = (jt.x * bt.y - jt.y * bt.x + (jt.y - bt.y) * tt.x + (bt.x - jt.x) * tt.y) * Kt;
+        return Wt > 0 && Dt > 0 && Wt + Dt < 2 * qt * Kt
       }
-      static Distance(bb, wb) {
-        return Math.sqrt(Ob.DistanceSquared(bb, wb))
+      static Distance(tt, jt) {
+        return Math.sqrt(Vt.DistanceSquared(tt, jt))
       }
-      static DistanceSquared(bb, wb) {
-        const Mb = bb.x - wb.x,
-          eb = bb.y - wb.y;
-        return Mb * Mb + eb * eb
+      static DistanceSquared(tt, jt) {
+        const bt = tt.x - jt.x,
+          dt = tt.y - jt.y;
+        return bt * bt + dt * dt
       }
-      static Center(bb, wb) {
-        return Ob.CenterToRef(bb, wb, new Ob)
+      static Center(tt, jt) {
+        return Vt.CenterToRef(tt, jt, new Vt)
       }
-      static CenterToRef(bb, wb, Mb) {
-        return Mb.twb((bb.x + wb.x) / 2, (bb.y + wb.y) / 2)
+      static CenterToRef(tt, jt, bt) {
+        return bt.ljt((tt.x + jt.x) / 2, (tt.y + jt.y) / 2)
       }
-      static DistanceOfPointFromSegment(bb, wb, Mb) {
-        const eb = Ob.DistanceSquared(wb, Mb);
-        if (0 === eb) return Ob.Distance(bb, wb);
-        const Hb = Mb.subtract(wb),
-          pb = Math.max(0, Math.min(1, Ob.Dot(bb.subtract(wb), Hb) / eb)),
-          Vb = wb.add(Hb.multiplyByFloats(pb, pb));
-        return Ob.Distance(bb, Vb)
+      static DistanceOfPointFromSegment(tt, jt, bt) {
+        const dt = Vt.DistanceSquared(jt, bt);
+        if (0 === dt) return Vt.Distance(tt, jt);
+        const qt = bt.subtract(jt),
+          Kt = Math.max(0, Math.min(1, Vt.Dot(tt.subtract(jt), qt) / dt)),
+          Wt = jt.add(qt.multiplyByFloats(Kt, Kt));
+        return Vt.Distance(tt, Wt)
       }
     }
-    Ob._V8PerformanceHack = new Ob(.5, .5), Ob._ZeroReadOnly = Ob.Zero();
-    class Ub {
+    Vt._V8PerformanceHack = new Vt(.5, .5), Vt._ZeroReadOnly = Vt.Zero();
+    class pt {
       get x() {
         return this._x
       }
-      set x(bb) {
-        this._x = bb, this._isDirty = !0
+      set x(tt) {
+        this._x = tt, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(bb) {
-        this._y = bb, this._isDirty = !0
+      set y(tt) {
+        this._y = tt, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(bb) {
-        this._z = bb, this._isDirty = !0
+      set z(tt) {
+        this._z = tt, this._isDirty = !0
       }
       constructor() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this._isDirty = !0, this._x = bb, this._y = wb, this._z = Mb
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this._isDirty = !0, this._x = tt, this._y = jt, this._z = bt
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z}}`
       }
       getClassName() {
-        return "YC"
+        return "sI"
       }
       getHashCode() {
-        let bb = Ib(this._x);
-        return bb = 397 * bb ^ Ib(this._y), bb = 397 * bb ^ Ib(this._z), bb
+        let tt = Jt(this._x);
+        return tt = 397 * tt ^ Jt(this._y), tt = 397 * tt ^ Jt(this._z), tt
       }
-      ppb() {
+      RKt() {
         return [this._x, this._y, this._z]
       }
-      toArray(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return bb[wb] = this._x, bb[wb + 1] = this._y, bb[wb + 2] = this._z, this
+      toArray(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return tt[jt] = this._x, tt[jt + 1] = this._y, tt[jt + 2] = this._z, this
       }
-      dI(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return Ub.FromArrayToRef(bb, wb, this), this
+      wC(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return pt.FromArrayToRef(tt, jt, this), this
       }
       toQuaternion() {
-        return Cb.RotationYawPitchRoll(this._y, this._x, this._z)
+        return Tt.RotationYawPitchRoll(this._y, this._x, this._z)
       }
-      addInPlace(bb) {
-        return this._x += bb._x, this._y += bb._y, this._z += bb._z, this._isDirty = !0, this
+      addInPlace(tt) {
+        return this._x += tt._x, this._y += tt._y, this._z += tt._z, this._isDirty = !0, this
       }
-      addInPlaceFromFloats(bb, wb, Mb) {
-        return this._x += bb, this._y += wb, this._z += Mb, this._isDirty = !0, this
+      addInPlaceFromFloats(tt, jt, bt) {
+        return this._x += tt, this._y += jt, this._z += bt, this._isDirty = !0, this
       }
-      add(bb) {
-        return new Ub(this._x + bb._x, this._y + bb._y, this._z + bb._z)
+      add(tt) {
+        return new pt(this._x + tt._x, this._y + tt._y, this._z + tt._z)
       }
-      addToRef(bb, wb) {
-        return wb._x = this._x + bb._x, wb._y = this._y + bb._y, wb._z = this._z + bb._z, wb._isDirty = !0, wb
+      addToRef(tt, jt) {
+        return jt._x = this._x + tt._x, jt._y = this._y + tt._y, jt._z = this._z + tt._z, jt._isDirty = !0, jt
       }
-      zpb(bb) {
-        return this._x -= bb._x, this._y -= bb._y, this._z -= bb._z, this._isDirty = !0, this
+      GKt(tt) {
+        return this._x -= tt._x, this._y -= tt._y, this._z -= tt._z, this._isDirty = !0, this
       }
-      subtract(bb) {
-        return new Ub(this._x - bb._x, this._y - bb._y, this._z - bb._z)
+      subtract(tt) {
+        return new pt(this._x - tt._x, this._y - tt._y, this._z - tt._z)
       }
-      subtractToRef(bb, wb) {
-        return this.subtractFromFloatsToRef(bb._x, bb._y, bb._z, wb)
+      subtractToRef(tt, jt) {
+        return this.subtractFromFloatsToRef(tt._x, tt._y, tt._z, jt)
       }
-      subtractFromFloats(bb, wb, Mb) {
-        return new Ub(this._x - bb, this._y - wb, this._z - Mb)
+      subtractFromFloats(tt, jt, bt) {
+        return new pt(this._x - tt, this._y - jt, this._z - bt)
       }
-      subtractFromFloatsToRef(bb, wb, Mb, eb) {
-        return eb._x = this._x - bb, eb._y = this._y - wb, eb._z = this._z - Mb, eb._isDirty = !0, eb
+      subtractFromFloatsToRef(tt, jt, bt, dt) {
+        return dt._x = this._x - tt, dt._y = this._y - jt, dt._z = this._z - bt, dt._isDirty = !0, dt
       }
-      oE() {
-        return new Ub(-this._x, -this._y, -this._z)
+      kT() {
+        return new pt(-this._x, -this._y, -this._z)
       }
       negateInPlace() {
         return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
       }
-      negateToRef(bb) {
-        return bb._x = -1 * this._x, bb._y = -1 * this._y, bb._z = -1 * this._z, bb._isDirty = !0, bb
+      negateToRef(tt) {
+        return tt._x = -1 * this._x, tt._y = -1 * this._y, tt._z = -1 * this._z, tt._isDirty = !0, tt
       }
-      scaleInPlace(bb) {
-        return this._x *= bb, this._y *= bb, this._z *= bb, this._isDirty = !0, this
+      scaleInPlace(tt) {
+        return this._x *= tt, this._y *= tt, this._z *= tt, this._isDirty = !0, this
       }
-      scale(bb) {
-        return new Ub(this._x * bb, this._y * bb, this._z * bb)
+      scale(tt) {
+        return new pt(this._x * tt, this._y * tt, this._z * tt)
       }
-      scaleToRef(bb, wb) {
-        return wb._x = this._x * bb, wb._y = this._y * bb, wb._z = this._z * bb, wb._isDirty = !0, wb
+      scaleToRef(tt, jt) {
+        return jt._x = this._x * tt, jt._y = this._y * tt, jt._z = this._z * tt, jt._isDirty = !0, jt
       }
-      getNormalToRef(bb) {
-        const wb = this.length();
-        let Mb = Math.acos(this._y / wb);
-        const eb = Math.atan2(this._z, this._x);
-        Mb > Math.PI / 2 ? Mb -= Math.PI / 2 : Mb += Math.PI / 2;
-        const Hb = wb * Math.sin(Mb) * Math.cos(eb),
-          pb = wb * Math.cos(Mb),
-          Vb = wb * Math.sin(Mb) * Math.sin(eb);
-        return bb.set(Hb, pb, Vb), bb
+      getNormalToRef(tt) {
+        const jt = this.length();
+        let bt = Math.acos(this._y / jt);
+        const dt = Math.atan2(this._z, this._x);
+        bt > Math.PI / 2 ? bt -= Math.PI / 2 : bt += Math.PI / 2;
+        const qt = jt * Math.sin(bt) * Math.cos(dt),
+          Kt = jt * Math.cos(bt),
+          Wt = jt * Math.sin(bt) * Math.sin(dt);
+        return tt.set(qt, Kt, Wt), tt
       }
-      applyRotationQuaternionToRef(bb, wb) {
-        const Mb = this._x,
-          eb = this._y,
-          Hb = this._z,
-          pb = bb._x,
-          Vb = bb._y,
-          gb = bb._z,
-          lb = bb._w,
-          Lb = 2 * (Vb * Hb - gb * eb),
-          Ib = 2 * (gb * Mb - pb * Hb),
-          Ob = 2 * (pb * eb - Vb * Mb);
-        return wb._x = Mb + lb * Lb + Vb * Ob - gb * Ib, wb._y = eb + lb * Ib + gb * Lb - pb * Ob, wb._z = Hb + lb * Ob + pb * Ib - Vb * Lb, wb._isDirty = !0, wb
+      applyRotationQuaternionToRef(tt, jt) {
+        const bt = this._x,
+          dt = this._y,
+          qt = this._z,
+          Kt = tt._x,
+          Wt = tt._y,
+          Dt = tt._z,
+          Qt = tt._w,
+          Ct = 2 * (Wt * qt - Dt * dt),
+          Jt = 2 * (Dt * bt - Kt * qt),
+          Vt = 2 * (Kt * dt - Wt * bt);
+        return jt._x = bt + Qt * Ct + Wt * Vt - Dt * Jt, jt._y = dt + Qt * Jt + Dt * Ct - Kt * Vt, jt._z = qt + Qt * Vt + Kt * Jt - Wt * Ct, jt._isDirty = !0, jt
       }
-      applyRotationQuaternionInPlace(bb) {
-        return this.applyRotationQuaternionToRef(bb, this)
+      applyRotationQuaternionInPlace(tt) {
+        return this.applyRotationQuaternionToRef(tt, this)
       }
-      applyRotationQuaternion(bb) {
-        return this.applyRotationQuaternionToRef(bb, new Ub)
+      applyRotationQuaternion(tt) {
+        return this.applyRotationQuaternionToRef(tt, new pt)
       }
-      scaleAndAddToRef(bb, wb) {
-        return wb._x += this._x * bb, wb._y += this._y * bb, wb._z += this._z * bb, wb._isDirty = !0, wb
+      scaleAndAddToRef(tt, jt) {
+        return jt._x += this._x * tt, jt._y += this._y * tt, jt._z += this._z * tt, jt._isDirty = !0, jt
       }
-      projectOnPlane(bb, wb) {
-        return this.projectOnPlaneToRef(bb, wb, new Ub)
+      projectOnPlane(tt, jt) {
+        return this.projectOnPlaneToRef(tt, jt, new pt)
       }
-      projectOnPlaneToRef(bb, wb, Mb) {
-        const eb = bb.normal,
-          Hb = bb.d,
-          pb = Fb.YC[0];
-        this.subtractToRef(wb, pb), pb.normalize();
-        const Vb = Ub.Dot(pb, eb);
-        if (Math.abs(Vb) < 1e-10) Mb.Jbb(1 / 0);
+      projectOnPlaneToRef(tt, jt, bt) {
+        const dt = tt.normal,
+          qt = tt.d,
+          Kt = ot.sI[0];
+        this.subtractToRef(jt, Kt), Kt.normalize();
+        const Wt = pt.Dot(Kt, dt);
+        if (Math.abs(Wt) < 1e-10) bt.Ett(1 / 0);
         else {
-          const bb = -(Ub.Dot(wb, eb) + Hb) / Vb,
-            gb = pb.scaleInPlace(bb);
-          wb.addToRef(gb, Mb)
+          const tt = -(pt.Dot(jt, dt) + qt) / Wt,
+            Dt = Kt.scaleInPlace(tt);
+          jt.addToRef(Dt, bt)
         }
-        return Mb
+        return bt
       }
-      equals(bb) {
-        return bb && this._x === bb._x && this._y === bb._y && this._z === bb._z
+      equals(tt) {
+        return tt && this._x === tt._x && this._y === tt._y && this._z === tt._z
       }
-      equalsWithEpsilon(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eb.e;
-        return bb && (0, gb.WithinEpsilon)(this._x, bb._x, wb) && (0, gb.WithinEpsilon)(this._y, bb._y, wb) && (0, gb.WithinEpsilon)(this._z, bb._z, wb)
+      equalsWithEpsilon(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dt.b;
+        return tt && (0, Dt.WithinEpsilon)(this._x, tt._x, jt) && (0, Dt.WithinEpsilon)(this._y, tt._y, jt) && (0, Dt.WithinEpsilon)(this._z, tt._z, jt)
       }
-      Flb(bb, wb, Mb) {
-        return this._x === bb && this._y === wb && this._z === Mb
+      Aat(tt, jt, bt) {
+        return this._x === tt && this._y === jt && this._z === bt
       }
-      multiplyInPlace(bb) {
-        return this._x *= bb._x, this._y *= bb._y, this._z *= bb._z, this._isDirty = !0, this
+      multiplyInPlace(tt) {
+        return this._x *= tt._x, this._y *= tt._y, this._z *= tt._z, this._isDirty = !0, this
       }
-      multiply(bb) {
-        return this.multiplyByFloats(bb._x, bb._y, bb._z)
+      multiply(tt) {
+        return this.multiplyByFloats(tt._x, tt._y, tt._z)
       }
-      multiplyToRef(bb, wb) {
-        return wb._x = this._x * bb._x, wb._y = this._y * bb._y, wb._z = this._z * bb._z, wb._isDirty = !0, wb
+      multiplyToRef(tt, jt) {
+        return jt._x = this._x * tt._x, jt._y = this._y * tt._y, jt._z = this._z * tt._z, jt._isDirty = !0, jt
       }
-      multiplyByFloats(bb, wb, Mb) {
-        return new Ub(this._x * bb, this._y * wb, this._z * Mb)
+      multiplyByFloats(tt, jt, bt) {
+        return new pt(this._x * tt, this._y * jt, this._z * bt)
       }
-      divide(bb) {
-        return new Ub(this._x / bb._x, this._y / bb._y, this._z / bb._z)
+      divide(tt) {
+        return new pt(this._x / tt._x, this._y / tt._y, this._z / tt._z)
       }
-      divideToRef(bb, wb) {
-        return wb._x = this._x / bb._x, wb._y = this._y / bb._y, wb._z = this._z / bb._z, wb._isDirty = !0, wb
+      divideToRef(tt, jt) {
+        return jt._x = this._x / tt._x, jt._y = this._y / tt._y, jt._z = this._z / tt._z, jt._isDirty = !0, jt
       }
-      divideInPlace(bb) {
-        return this._x = this._x / bb._x, this._y = this._y / bb._y, this._z = this._z / bb._z, this._isDirty = !0, this
+      divideInPlace(tt) {
+        return this._x = this._x / tt._x, this._y = this._y / tt._y, this._z = this._z / tt._z, this._isDirty = !0, this
       }
-      minimizeInPlace(bb) {
-        return this.minimizeInPlaceFromFloats(bb._x, bb._y, bb._z)
+      minimizeInPlace(tt) {
+        return this.minimizeInPlaceFromFloats(tt._x, tt._y, tt._z)
       }
-      maximizeInPlace(bb) {
-        return this.maximizeInPlaceFromFloats(bb._x, bb._y, bb._z)
+      maximizeInPlace(tt) {
+        return this.maximizeInPlaceFromFloats(tt._x, tt._y, tt._z)
       }
-      minimizeInPlaceFromFloats(bb, wb, Mb) {
-        return bb < this._x && (this.x = bb), wb < this._y && (this.y = wb), Mb < this._z && (this.z = Mb), this
+      minimizeInPlaceFromFloats(tt, jt, bt) {
+        return tt < this._x && (this.x = tt), jt < this._y && (this.y = jt), bt < this._z && (this.z = bt), this
       }
-      maximizeInPlaceFromFloats(bb, wb, Mb) {
-        return bb > this._x && (this.x = bb), wb > this._y && (this.y = wb), Mb > this._z && (this.z = Mb), this
+      maximizeInPlaceFromFloats(tt, jt, bt) {
+        return tt > this._x && (this.x = tt), jt > this._y && (this.y = jt), bt > this._z && (this.z = bt), this
       }
-      isNonUniformWithinEpsilon(bb) {
-        const wb = Math.abs(this._x),
-          Mb = Math.abs(this._y);
-        if (!(0, gb.WithinEpsilon)(wb, Mb, bb)) return !0;
-        const eb = Math.abs(this._z);
-        return !(0, gb.WithinEpsilon)(wb, eb, bb) || !(0, gb.WithinEpsilon)(Mb, eb, bb)
+      isNonUniformWithinEpsilon(tt) {
+        const jt = Math.abs(this._x),
+          bt = Math.abs(this._y);
+        if (!(0, Dt.WithinEpsilon)(jt, bt, tt)) return !0;
+        const dt = Math.abs(this._z);
+        return !(0, Dt.WithinEpsilon)(jt, dt, tt) || !(0, Dt.WithinEpsilon)(bt, dt, tt)
       }
       get isNonUniform() {
-        const bb = Math.abs(this._x);
-        if (bb !== Math.abs(this._y)) return !0;
-        return bb !== Math.abs(this._z)
+        const tt = Math.abs(this._x);
+        if (tt !== Math.abs(this._y)) return !0;
+        return tt !== Math.abs(this._z)
       }
-      floorToRef(bb) {
-        return bb._x = Math.floor(this._x), bb._y = Math.floor(this._y), bb._z = Math.floor(this._z), bb._isDirty = !0, bb
+      floorToRef(tt) {
+        return tt._x = Math.floor(this._x), tt._y = Math.floor(this._y), tt._z = Math.floor(this._z), tt._isDirty = !0, tt
       }
       floor() {
-        return new Ub(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z))
+        return new pt(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z))
       }
-      fractToRef(bb) {
-        return bb._x = this._x - Math.floor(this._x), bb._y = this._y - Math.floor(this._y), bb._z = this._z - Math.floor(this._z), bb._isDirty = !0, bb
+      fractToRef(tt) {
+        return tt._x = this._x - Math.floor(this._x), tt._y = this._y - Math.floor(this._y), tt._z = this._z - Math.floor(this._z), tt._isDirty = !0, tt
       }
       fract() {
-        return new Ub(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z))
+        return new pt(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z))
       }
       length() {
         return Math.sqrt(this.lengthSquared())
@@ -709,438 +709,438 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      reorderInPlace(bb) {
-        if ("xyz" === (bb = bb.toLowerCase())) return this;
-        const wb = Fb.YC[0].eZ(this);
-        return this.x = wb[bb[0]], this.y = wb[bb[1]], this.z = wb[bb[2]], this
+      reorderInPlace(tt) {
+        if ("xyz" === (tt = tt.toLowerCase())) return this;
+        const jt = ot.sI[0].Tm(this);
+        return this.x = jt[tt[0]], this.y = jt[tt[1]], this.z = jt[tt[2]], this
       }
-      rotateByQuaternionToRef(bb, wb) {
-        return bb.toRotationMatrix(Fb.Matrix[0]), Ub.TransformCoordinatesToRef(this, Fb.Matrix[0], wb), wb
+      rotateByQuaternionToRef(tt, jt) {
+        return tt.toRotationMatrix(ot.Matrix[0]), pt.TransformCoordinatesToRef(this, ot.Matrix[0], jt), jt
       }
-      rotateByQuaternionAroundPointToRef(bb, wb, Mb) {
-        return this.subtractToRef(wb, Fb.YC[0]), Fb.YC[0].rotateByQuaternionToRef(bb, Fb.YC[0]), wb.addToRef(Fb.YC[0], Mb), Mb
+      rotateByQuaternionAroundPointToRef(tt, jt, bt) {
+        return this.subtractToRef(jt, ot.sI[0]), ot.sI[0].rotateByQuaternionToRef(tt, ot.sI[0]), jt.addToRef(ot.sI[0], bt), bt
       }
-      cross(bb) {
-        return Ub.CrossToRef(this, bb, new Ub)
+      cross(tt) {
+        return pt.CrossToRef(this, tt, new pt)
       }
-      normalizeFromLength(bb) {
-        return 0 === bb || 1 === bb ? this : this.scaleInPlace(1 / bb)
+      normalizeFromLength(tt) {
+        return 0 === tt || 1 === tt ? this : this.scaleInPlace(1 / tt)
       }
       normalizeToNew() {
-        return this.normalizeToRef(new Ub)
+        return this.normalizeToRef(new pt)
       }
-      normalizeToRef(bb) {
-        const wb = this.length();
-        return 0 === wb || 1 === wb ? (bb._x = this._x, bb._y = this._y, bb._z = this._z, bb._isDirty = !0, bb) : this.scaleToRef(1 / wb, bb)
+      normalizeToRef(tt) {
+        const jt = this.length();
+        return 0 === jt || 1 === jt ? (tt._x = this._x, tt._y = this._y, tt._z = this._z, tt._isDirty = !0, tt) : this.scaleToRef(1 / jt, tt)
       }
       clone() {
-        return new Ub(this._x, this._y, this._z)
+        return new pt(this._x, this._y, this._z)
       }
-      eZ(bb) {
-        return this.twb(bb._x, bb._y, bb._z)
+      Tm(tt) {
+        return this.ljt(tt._x, tt._y, tt._z)
       }
-      twb(bb, wb, Mb) {
-        return this._x = bb, this._y = wb, this._z = Mb, this._isDirty = !0, this
+      ljt(tt, jt, bt) {
+        return this._x = tt, this._y = jt, this._z = bt, this._isDirty = !0, this
       }
-      set(bb, wb, Mb) {
-        return this.twb(bb, wb, Mb)
+      set(tt, jt, bt) {
+        return this.ljt(tt, jt, bt)
       }
-      Jbb(bb) {
-        return this._x = this._y = this._z = bb, this._isDirty = !0, this
+      Ett(tt) {
+        return this._x = this._y = this._z = tt, this._isDirty = !0, this
       }
-      static GetClipFactor(bb, wb, Mb, eb) {
-        const Hb = Ub.Dot(bb, Mb);
-        return (Hb - eb) / (Hb - Ub.Dot(wb, Mb))
+      static GetClipFactor(tt, jt, bt, dt) {
+        const qt = pt.Dot(tt, bt);
+        return (qt - dt) / (qt - pt.Dot(jt, bt))
       }
-      static GetAngleBetweenVectors(bb, wb, Mb) {
-        const eb = bb.normalizeToRef(Fb.YC[1]),
-          Hb = wb.normalizeToRef(Fb.YC[2]);
-        let pb = Ub.Dot(eb, Hb);
-        pb = (0, gb.Clamp)(pb, -1, 1);
-        const Vb = Math.acos(pb),
-          lb = Fb.YC[3];
-        return Ub.CrossToRef(eb, Hb, lb), Ub.Dot(lb, Mb) > 0 ? isNaN(Vb) ? 0 : Vb : isNaN(Vb) ? -Math.PI : -Math.acos(pb)
+      static GetAngleBetweenVectors(tt, jt, bt) {
+        const dt = tt.normalizeToRef(ot.sI[1]),
+          qt = jt.normalizeToRef(ot.sI[2]);
+        let Kt = pt.Dot(dt, qt);
+        Kt = (0, Dt.Clamp)(Kt, -1, 1);
+        const Wt = Math.acos(Kt),
+          Qt = ot.sI[3];
+        return pt.CrossToRef(dt, qt, Qt), pt.Dot(Qt, bt) > 0 ? isNaN(Wt) ? 0 : Wt : isNaN(Wt) ? -Math.PI : -Math.acos(Kt)
       }
-      static GetAngleBetweenVectorsOnPlane(bb, wb, Mb) {
-        Fb.YC[0].eZ(bb);
-        const eb = Fb.YC[0];
-        Fb.YC[1].eZ(wb);
-        const Hb = Fb.YC[1];
-        Fb.YC[2].eZ(Mb);
-        const pb = Fb.YC[2],
-          Vb = Fb.YC[3],
-          lb = Fb.YC[4];
-        eb.normalize(), Hb.normalize(), pb.normalize(), Ub.CrossToRef(pb, eb, Vb), Ub.CrossToRef(Vb, pb, lb);
-        const Lb = Math.atan2(Ub.Dot(Hb, Vb), Ub.Dot(Hb, lb));
-        return (0, gb.NormalizeRadians)(Lb)
+      static GetAngleBetweenVectorsOnPlane(tt, jt, bt) {
+        ot.sI[0].Tm(tt);
+        const dt = ot.sI[0];
+        ot.sI[1].Tm(jt);
+        const qt = ot.sI[1];
+        ot.sI[2].Tm(bt);
+        const Kt = ot.sI[2],
+          Wt = ot.sI[3],
+          Qt = ot.sI[4];
+        dt.normalize(), qt.normalize(), Kt.normalize(), pt.CrossToRef(Kt, dt, Wt), pt.CrossToRef(Wt, Kt, Qt);
+        const Ct = Math.atan2(pt.Dot(qt, Wt), pt.Dot(qt, Qt));
+        return (0, Dt.NormalizeRadians)(Ct)
       }
-      static PitchYawRollToMoveBetweenPointsToRef(bb, wb, Mb) {
-        const eb = Bb.YC[0];
-        return wb.subtractToRef(bb, eb), Mb._y = Math.atan2(eb.x, eb.z) || 0, Mb._x = Math.atan2(Math.sqrt(eb.x ** 2 + eb.z ** 2), eb.y) || 0, Mb._z = 0, Mb._isDirty = !0, Mb
+      static PitchYawRollToMoveBetweenPointsToRef(tt, jt, bt) {
+        const dt = rt.sI[0];
+        return jt.subtractToRef(tt, dt), bt._y = Math.atan2(dt.x, dt.z) || 0, bt._x = Math.atan2(Math.sqrt(dt.x ** 2 + dt.z ** 2), dt.y) || 0, bt._z = 0, bt._isDirty = !0, bt
       }
-      static PitchYawRollToMoveBetweenPoints(bb, wb) {
-        const Mb = Ub.Zero();
-        return Ub.PitchYawRollToMoveBetweenPointsToRef(bb, wb, Mb)
+      static PitchYawRollToMoveBetweenPoints(tt, jt) {
+        const bt = pt.Zero();
+        return pt.PitchYawRollToMoveBetweenPointsToRef(tt, jt, bt)
       }
-      static SlerpToRef(bb, wb, Mb, Hb) {
-        Mb = (0, gb.Clamp)(Mb, 0, 1);
-        const pb = Fb.YC[0],
-          Vb = Fb.YC[1];
-        pb.eZ(bb);
-        const lb = pb.length();
-        pb.normalizeFromLength(lb), Vb.eZ(wb);
-        const Lb = Vb.length();
-        Vb.normalizeFromLength(Lb);
-        const Ib = Ub.Dot(pb, Vb);
-        let Ob, tb;
-        if (Ib < 1 - eb.e) {
-          const bb = Math.acos(Ib),
-            wb = 1 / Math.sin(bb);
-          Ob = Math.sin((1 - Mb) * bb) * wb, tb = Math.sin(Mb * bb) * wb
-        } else Ob = 1 - Mb, tb = Mb;
-        return pb.scaleInPlace(Ob), Vb.scaleInPlace(tb), Hb.eZ(pb).addInPlace(Vb), Hb.scaleInPlace((0, gb.Lerp)(lb, Lb, Mb)), Hb
+      static SlerpToRef(tt, jt, bt, qt) {
+        bt = (0, Dt.Clamp)(bt, 0, 1);
+        const Kt = ot.sI[0],
+          Wt = ot.sI[1];
+        Kt.Tm(tt);
+        const Qt = Kt.length();
+        Kt.normalizeFromLength(Qt), Wt.Tm(jt);
+        const Ct = Wt.length();
+        Wt.normalizeFromLength(Ct);
+        const Jt = pt.Dot(Kt, Wt);
+        let Vt, It;
+        if (Jt < 1 - dt.b) {
+          const tt = Math.acos(Jt),
+            jt = 1 / Math.sin(tt);
+          Vt = Math.sin((1 - bt) * tt) * jt, It = Math.sin(bt * tt) * jt
+        } else Vt = 1 - bt, It = bt;
+        return Kt.scaleInPlace(Vt), Wt.scaleInPlace(It), qt.Tm(Kt).addInPlace(Wt), qt.scaleInPlace((0, Dt.Lerp)(Qt, Ct, bt)), qt
       }
-      static SmoothToRef(bb, wb, Mb, eb, Hb) {
-        return Ub.SlerpToRef(bb, wb, 0 === eb ? 1 : Mb / eb, Hb), Hb
+      static SmoothToRef(tt, jt, bt, dt, qt) {
+        return pt.SlerpToRef(tt, jt, 0 === dt ? 1 : bt / dt, qt), qt
       }
-      static FromArray(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new Ub(bb[wb], bb[wb + 1], bb[wb + 2])
+      static FromArray(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new pt(tt[jt], tt[jt + 1], tt[jt + 2])
       }
-      static FromFloatArray(bb, wb) {
-        return Ub.FromArray(bb, wb)
+      static FromFloatArray(tt, jt) {
+        return pt.FromArray(tt, jt)
       }
-      static FromArrayToRef(bb, wb, Mb) {
-        return Mb._x = bb[wb], Mb._y = bb[wb + 1], Mb._z = bb[wb + 2], Mb._isDirty = !0, Mb
+      static FromArrayToRef(tt, jt, bt) {
+        return bt._x = tt[jt], bt._y = tt[jt + 1], bt._z = tt[jt + 2], bt._isDirty = !0, bt
       }
-      static FromFloatArrayToRef(bb, wb, Mb) {
-        return Ub.FromArrayToRef(bb, wb, Mb)
+      static FromFloatArrayToRef(tt, jt, bt) {
+        return pt.FromArrayToRef(tt, jt, bt)
       }
-      static FromFloatsToRef(bb, wb, Mb, eb) {
-        return eb.twb(bb, wb, Mb), eb
+      static FromFloatsToRef(tt, jt, bt, dt) {
+        return dt.ljt(tt, jt, bt), dt
       }
       static Zero() {
-        return new Ub(0, 0, 0)
+        return new pt(0, 0, 0)
       }
       static One() {
-        return new Ub(1, 1, 1)
+        return new pt(1, 1, 1)
       }
       static Up() {
-        return new Ub(0, 1, 0)
+        return new pt(0, 1, 0)
       }
       static get UpReadOnly() {
-        return Ub._UpReadOnly
+        return pt._UpReadOnly
       }
       static get DownReadOnly() {
-        return Ub._DownReadOnly
+        return pt._DownReadOnly
       }
       static get RightReadOnly() {
-        return Ub._RightReadOnly
+        return pt._RightReadOnly
       }
       static get LeftReadOnly() {
-        return Ub._LeftReadOnly
+        return pt._LeftReadOnly
       }
       static get LeftHandedForwardReadOnly() {
-        return Ub._LeftHandedForwardReadOnly
+        return pt._LeftHandedForwardReadOnly
       }
       static get RightHandedForwardReadOnly() {
-        return Ub._RightHandedForwardReadOnly
+        return pt._RightHandedForwardReadOnly
       }
       static get LeftHandedBackwardReadOnly() {
-        return Ub._LeftHandedBackwardReadOnly
+        return pt._LeftHandedBackwardReadOnly
       }
       static get RightHandedBackwardReadOnly() {
-        return Ub._RightHandedBackwardReadOnly
+        return pt._RightHandedBackwardReadOnly
       }
       static get ZeroReadOnly() {
-        return Ub._ZeroReadOnly
+        return pt._ZeroReadOnly
       }
       static get OneReadOnly() {
-        return Ub._OneReadOnly
+        return pt._OneReadOnly
       }
       static Down() {
-        return new Ub(0, -1, 0)
+        return new pt(0, -1, 0)
       }
       static Forward() {
-        return new Ub(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? -1 : 1)
+        return new pt(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? -1 : 1)
       }
       static Backward() {
-        return new Ub(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? 1 : -1)
+        return new pt(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? 1 : -1)
       }
       static Right() {
-        return new Ub(1, 0, 0)
+        return new pt(1, 0, 0)
       }
       static Left() {
-        return new Ub(-1, 0, 0)
+        return new pt(-1, 0, 0)
       }
       static Random() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new Ub((0, gb.RandomRange)(bb, wb), (0, gb.RandomRange)(bb, wb), (0, gb.RandomRange)(bb, wb))
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new pt((0, Dt.RandomRange)(tt, jt), (0, Dt.RandomRange)(tt, jt), (0, Dt.RandomRange)(tt, jt))
       }
       static RandomToRef() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).twb((0, gb.RandomRange)(bb, wb), (0, gb.RandomRange)(bb, wb), (0, gb.RandomRange)(bb, wb))
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).ljt((0, Dt.RandomRange)(tt, jt), (0, Dt.RandomRange)(tt, jt), (0, Dt.RandomRange)(tt, jt))
       }
-      static TransformCoordinates(bb, wb) {
-        const Mb = Ub.Zero();
-        return Ub.TransformCoordinatesToRef(bb, wb, Mb), Mb
+      static TransformCoordinates(tt, jt) {
+        const bt = pt.Zero();
+        return pt.TransformCoordinatesToRef(tt, jt, bt), bt
       }
-      static TransformCoordinatesToRef(bb, wb, Mb) {
-        return Ub.TransformCoordinatesFromFloatsToRef(bb._x, bb._y, bb._z, wb, Mb), Mb
+      static TransformCoordinatesToRef(tt, jt, bt) {
+        return pt.TransformCoordinatesFromFloatsToRef(tt._x, tt._y, tt._z, jt, bt), bt
       }
-      static TransformCoordinatesFromFloatsToRef(bb, wb, Mb, eb, Hb) {
-        const pb = eb.m,
-          Vb = bb * pb[0] + wb * pb[4] + Mb * pb[8] + pb[12],
-          gb = bb * pb[1] + wb * pb[5] + Mb * pb[9] + pb[13],
-          lb = bb * pb[2] + wb * pb[6] + Mb * pb[10] + pb[14],
-          Lb = 1 / (bb * pb[3] + wb * pb[7] + Mb * pb[11] + pb[15]);
-        return Hb._x = Vb * Lb, Hb._y = gb * Lb, Hb._z = lb * Lb, Hb._isDirty = !0, Hb
+      static TransformCoordinatesFromFloatsToRef(tt, jt, bt, dt, qt) {
+        const Kt = dt.m,
+          Wt = tt * Kt[0] + jt * Kt[4] + bt * Kt[8] + Kt[12],
+          Dt = tt * Kt[1] + jt * Kt[5] + bt * Kt[9] + Kt[13],
+          Qt = tt * Kt[2] + jt * Kt[6] + bt * Kt[10] + Kt[14],
+          Ct = 1 / (tt * Kt[3] + jt * Kt[7] + bt * Kt[11] + Kt[15]);
+        return qt._x = Wt * Ct, qt._y = Dt * Ct, qt._z = Qt * Ct, qt._isDirty = !0, qt
       }
-      static TransformNormal(bb, wb) {
-        const Mb = Ub.Zero();
-        return Ub.TransformNormalToRef(bb, wb, Mb), Mb
+      static TransformNormal(tt, jt) {
+        const bt = pt.Zero();
+        return pt.TransformNormalToRef(tt, jt, bt), bt
       }
-      static TransformNormalToRef(bb, wb, Mb) {
-        return this.TransformNormalFromFloatsToRef(bb._x, bb._y, bb._z, wb, Mb), Mb
+      static TransformNormalToRef(tt, jt, bt) {
+        return this.TransformNormalFromFloatsToRef(tt._x, tt._y, tt._z, jt, bt), bt
       }
-      static TransformNormalFromFloatsToRef(bb, wb, Mb, eb, Hb) {
-        const pb = eb.m;
-        return Hb._x = bb * pb[0] + wb * pb[4] + Mb * pb[8], Hb._y = bb * pb[1] + wb * pb[5] + Mb * pb[9], Hb._z = bb * pb[2] + wb * pb[6] + Mb * pb[10], Hb._isDirty = !0, Hb
+      static TransformNormalFromFloatsToRef(tt, jt, bt, dt, qt) {
+        const Kt = dt.m;
+        return qt._x = tt * Kt[0] + jt * Kt[4] + bt * Kt[8], qt._y = tt * Kt[1] + jt * Kt[5] + bt * Kt[9], qt._z = tt * Kt[2] + jt * Kt[6] + bt * Kt[10], qt._isDirty = !0, qt
       }
-      static CatmullRom(bb, wb, Mb, eb, Hb) {
-        const pb = Hb * Hb,
-          Vb = Hb * pb,
-          gb = .5 * (2 * wb._x + (-bb._x + Mb._x) * Hb + (2 * bb._x - 5 * wb._x + 4 * Mb._x - eb._x) * pb + (-bb._x + 3 * wb._x - 3 * Mb._x + eb._x) * Vb),
-          lb = .5 * (2 * wb._y + (-bb._y + Mb._y) * Hb + (2 * bb._y - 5 * wb._y + 4 * Mb._y - eb._y) * pb + (-bb._y + 3 * wb._y - 3 * Mb._y + eb._y) * Vb),
-          Lb = .5 * (2 * wb._z + (-bb._z + Mb._z) * Hb + (2 * bb._z - 5 * wb._z + 4 * Mb._z - eb._z) * pb + (-bb._z + 3 * wb._z - 3 * Mb._z + eb._z) * Vb);
-        return new Ub(gb, lb, Lb)
+      static CatmullRom(tt, jt, bt, dt, qt) {
+        const Kt = qt * qt,
+          Wt = qt * Kt,
+          Dt = .5 * (2 * jt._x + (-tt._x + bt._x) * qt + (2 * tt._x - 5 * jt._x + 4 * bt._x - dt._x) * Kt + (-tt._x + 3 * jt._x - 3 * bt._x + dt._x) * Wt),
+          Qt = .5 * (2 * jt._y + (-tt._y + bt._y) * qt + (2 * tt._y - 5 * jt._y + 4 * bt._y - dt._y) * Kt + (-tt._y + 3 * jt._y - 3 * bt._y + dt._y) * Wt),
+          Ct = .5 * (2 * jt._z + (-tt._z + bt._z) * qt + (2 * tt._z - 5 * jt._z + 4 * bt._z - dt._z) * Kt + (-tt._z + 3 * jt._z - 3 * bt._z + dt._z) * Wt);
+        return new pt(Dt, Qt, Ct)
       }
-      static Clamp(bb, wb, Mb) {
-        const eb = new Ub;
-        return Ub.ClampToRef(bb, wb, Mb, eb), eb
+      static Clamp(tt, jt, bt) {
+        const dt = new pt;
+        return pt.ClampToRef(tt, jt, bt, dt), dt
       }
-      static ClampToRef(bb, wb, Mb, eb) {
-        let Hb = bb._x;
-        Hb = Hb > Mb._x ? Mb._x : Hb, Hb = Hb < wb._x ? wb._x : Hb;
-        let pb = bb._y;
-        pb = pb > Mb._y ? Mb._y : pb, pb = pb < wb._y ? wb._y : pb;
-        let Vb = bb._z;
-        return Vb = Vb > Mb._z ? Mb._z : Vb, Vb = Vb < wb._z ? wb._z : Vb, eb.twb(Hb, pb, Vb), eb
+      static ClampToRef(tt, jt, bt, dt) {
+        let qt = tt._x;
+        qt = qt > bt._x ? bt._x : qt, qt = qt < jt._x ? jt._x : qt;
+        let Kt = tt._y;
+        Kt = Kt > bt._y ? bt._y : Kt, Kt = Kt < jt._y ? jt._y : Kt;
+        let Wt = tt._z;
+        return Wt = Wt > bt._z ? bt._z : Wt, Wt = Wt < jt._z ? jt._z : Wt, dt.ljt(qt, Kt, Wt), dt
       }
-      static CheckExtends(bb, wb, Mb) {
-        wb.minimizeInPlace(bb), Mb.maximizeInPlace(bb)
+      static CheckExtends(tt, jt, bt) {
+        jt.minimizeInPlace(tt), bt.maximizeInPlace(tt)
       }
-      static Hermite(bb, wb, Mb, eb, Hb) {
-        const pb = Hb * Hb,
-          Vb = Hb * pb,
-          gb = 2 * Vb - 3 * pb + 1,
-          lb = -2 * Vb + 3 * pb,
-          Lb = Vb - 2 * pb + Hb,
-          Ib = Vb - pb,
-          Ob = bb._x * gb + Mb._x * lb + wb._x * Lb + eb._x * Ib,
-          tb = bb._y * gb + Mb._y * lb + wb._y * Lb + eb._y * Ib,
-          Cb = bb._z * gb + Mb._z * lb + wb._z * Lb + eb._z * Ib;
-        return new Ub(Ob, tb, Cb)
+      static Hermite(tt, jt, bt, dt, qt) {
+        const Kt = qt * qt,
+          Wt = qt * Kt,
+          Dt = 2 * Wt - 3 * Kt + 1,
+          Qt = -2 * Wt + 3 * Kt,
+          Ct = Wt - 2 * Kt + qt,
+          Jt = Wt - Kt,
+          Vt = tt._x * Dt + bt._x * Qt + jt._x * Ct + dt._x * Jt,
+          It = tt._y * Dt + bt._y * Qt + jt._y * Ct + dt._y * Jt,
+          Tt = tt._z * Dt + bt._z * Qt + jt._z * Ct + dt._z * Jt;
+        return new pt(Vt, It, Tt)
       }
-      static Hermite1stDerivative(bb, wb, Mb, eb, Hb) {
-        const pb = new Ub;
-        return this.Hermite1stDerivativeToRef(bb, wb, Mb, eb, Hb, pb), pb
+      static Hermite1stDerivative(tt, jt, bt, dt, qt) {
+        const Kt = new pt;
+        return this.Hermite1stDerivativeToRef(tt, jt, bt, dt, qt, Kt), Kt
       }
-      static Hermite1stDerivativeToRef(bb, wb, Mb, eb, Hb, pb) {
-        const Vb = Hb * Hb;
-        return pb._x = 6 * (Vb - Hb) * bb._x + (3 * Vb - 4 * Hb + 1) * wb._x + 6 * (-Vb + Hb) * Mb._x + (3 * Vb - 2 * Hb) * eb._x, pb._y = 6 * (Vb - Hb) * bb._y + (3 * Vb - 4 * Hb + 1) * wb._y + 6 * (-Vb + Hb) * Mb._y + (3 * Vb - 2 * Hb) * eb._y, pb._z = 6 * (Vb - Hb) * bb._z + (3 * Vb - 4 * Hb + 1) * wb._z + 6 * (-Vb + Hb) * Mb._z + (3 * Vb - 2 * Hb) * eb._z, pb._isDirty = !0, pb
+      static Hermite1stDerivativeToRef(tt, jt, bt, dt, qt, Kt) {
+        const Wt = qt * qt;
+        return Kt._x = 6 * (Wt - qt) * tt._x + (3 * Wt - 4 * qt + 1) * jt._x + 6 * (-Wt + qt) * bt._x + (3 * Wt - 2 * qt) * dt._x, Kt._y = 6 * (Wt - qt) * tt._y + (3 * Wt - 4 * qt + 1) * jt._y + 6 * (-Wt + qt) * bt._y + (3 * Wt - 2 * qt) * dt._y, Kt._z = 6 * (Wt - qt) * tt._z + (3 * Wt - 4 * qt + 1) * jt._z + 6 * (-Wt + qt) * bt._z + (3 * Wt - 2 * qt) * dt._z, Kt._isDirty = !0, Kt
       }
-      static Lerp(bb, wb, Mb) {
-        const eb = new Ub(0, 0, 0);
-        return Ub.LerpToRef(bb, wb, Mb, eb), eb
+      static Lerp(tt, jt, bt) {
+        const dt = new pt(0, 0, 0);
+        return pt.LerpToRef(tt, jt, bt, dt), dt
       }
-      static LerpToRef(bb, wb, Mb, eb) {
-        return eb._x = bb._x + (wb._x - bb._x) * Mb, eb._y = bb._y + (wb._y - bb._y) * Mb, eb._z = bb._z + (wb._z - bb._z) * Mb, eb._isDirty = !0, eb
+      static LerpToRef(tt, jt, bt, dt) {
+        return dt._x = tt._x + (jt._x - tt._x) * bt, dt._y = tt._y + (jt._y - tt._y) * bt, dt._z = tt._z + (jt._z - tt._z) * bt, dt._isDirty = !0, dt
       }
-      static Dot(bb, wb) {
-        return bb._x * wb._x + bb._y * wb._y + bb._z * wb._z
+      static Dot(tt, jt) {
+        return tt._x * jt._x + tt._y * jt._y + tt._z * jt._z
       }
-      dot(bb) {
-        return this._x * bb._x + this._y * bb._y + this._z * bb._z
+      dot(tt) {
+        return this._x * tt._x + this._y * tt._y + this._z * tt._z
       }
-      static Cross(bb, wb) {
-        const Mb = new Ub;
-        return Ub.CrossToRef(bb, wb, Mb), Mb
+      static Cross(tt, jt) {
+        const bt = new pt;
+        return pt.CrossToRef(tt, jt, bt), bt
       }
-      static CrossToRef(bb, wb, Mb) {
-        const eb = bb._y * wb._z - bb._z * wb._y,
-          Hb = bb._z * wb._x - bb._x * wb._z,
-          pb = bb._x * wb._y - bb._y * wb._x;
-        return Mb.twb(eb, Hb, pb), Mb
+      static CrossToRef(tt, jt, bt) {
+        const dt = tt._y * jt._z - tt._z * jt._y,
+          qt = tt._z * jt._x - tt._x * jt._z,
+          Kt = tt._x * jt._y - tt._y * jt._x;
+        return bt.ljt(dt, qt, Kt), bt
       }
-      static Normalize(bb) {
-        const wb = Ub.Zero();
-        return Ub.NormalizeToRef(bb, wb), wb
+      static Normalize(tt) {
+        const jt = pt.Zero();
+        return pt.NormalizeToRef(tt, jt), jt
       }
-      static NormalizeToRef(bb, wb) {
-        return bb.normalizeToRef(wb), wb
+      static NormalizeToRef(tt, jt) {
+        return tt.normalizeToRef(jt), jt
       }
-      static Project(bb, wb, Mb, eb) {
-        const Hb = new Ub;
-        return Ub.ProjectToRef(bb, wb, Mb, eb, Hb), Hb
+      static Project(tt, jt, bt, dt) {
+        const qt = new pt;
+        return pt.ProjectToRef(tt, jt, bt, dt, qt), qt
       }
-      static ProjectToRef(bb, wb, Mb, eb, Hb) {
-        const pb = eb.width,
-          gb = eb.height,
-          lb = eb.x,
-          Lb = eb.y,
-          Ib = Fb.Matrix[1],
-          Ob = Vb.e.LastCreatedEngine?.isNDCHalfZRange,
-          tb = Ob ? 1 : .5,
-          Cb = Ob ? 0 : .5;
-        Eb.FromValuesToRef(pb / 2, 0, 0, 0, 0, -gb / 2, 0, 0, 0, 0, tb, 0, lb + pb / 2, gb / 2 + Lb, Cb, 1, Ib);
-        const Bb = Fb.Matrix[0];
-        return wb.multiplyToRef(Mb, Bb), Bb.multiplyToRef(Ib, Bb), Ub.TransformCoordinatesToRef(bb, Bb, Hb), Hb
+      static ProjectToRef(tt, jt, bt, dt, qt) {
+        const Kt = dt.width,
+          Dt = dt.height,
+          Qt = dt.x,
+          Ct = dt.y,
+          Jt = ot.Matrix[1],
+          Vt = Wt.d.LastCreatedEngine?.isNDCHalfZRange,
+          It = Vt ? 1 : .5,
+          Tt = Vt ? 0 : .5;
+        nt.FromValuesToRef(Kt / 2, 0, 0, 0, 0, -Dt / 2, 0, 0, 0, 0, It, 0, Qt + Kt / 2, Dt / 2 + Ct, Tt, 1, Jt);
+        const rt = ot.Matrix[0];
+        return jt.multiplyToRef(bt, rt), rt.multiplyToRef(Jt, rt), pt.TransformCoordinatesToRef(tt, rt, qt), qt
       }
-      static Reflect(bb, wb) {
-        return this.ReflectToRef(bb, wb, new Ub)
+      static Reflect(tt, jt) {
+        return this.ReflectToRef(tt, jt, new pt)
       }
-      static ReflectToRef(bb, wb, Mb) {
-        const eb = Bb.YC[0];
-        return eb.eZ(wb).scaleInPlace(2 * Ub.Dot(bb, wb)), Mb.eZ(bb).zpb(eb)
+      static ReflectToRef(tt, jt, bt) {
+        const dt = rt.sI[0];
+        return dt.Tm(jt).scaleInPlace(2 * pt.Dot(tt, jt)), bt.Tm(tt).GKt(dt)
       }
-      static UnprojectFromTransform(bb, wb, Mb, eb, Hb) {
-        return this.Unproject(bb, wb, Mb, eb, Hb, Eb.IdentityReadOnly)
+      static UnprojectFromTransform(tt, jt, bt, dt, qt) {
+        return this.Unproject(tt, jt, bt, dt, qt, nt.IdentityReadOnly)
       }
-      static Unproject(bb, wb, Mb, eb, Hb, pb) {
-        const Vb = new Ub;
-        return Ub.UnprojectToRef(bb, wb, Mb, eb, Hb, pb, Vb), Vb
+      static Unproject(tt, jt, bt, dt, qt, Kt) {
+        const Wt = new pt;
+        return pt.UnprojectToRef(tt, jt, bt, dt, qt, Kt, Wt), Wt
       }
-      static UnprojectToRef(bb, wb, Mb, eb, Hb, pb, Vb) {
-        return Ub.UnprojectFloatsToRef(bb._x, bb._y, bb._z, wb, Mb, eb, Hb, pb, Vb), Vb
+      static UnprojectToRef(tt, jt, bt, dt, qt, Kt, Wt) {
+        return pt.UnprojectFloatsToRef(tt._x, tt._y, tt._z, jt, bt, dt, qt, Kt, Wt), Wt
       }
-      static UnprojectFloatsToRef(bb, wb, Mb, eb, Hb, pb, gb, lb, Lb) {
-        const Ib = Fb.Matrix[0];
-        pb.multiplyToRef(gb, Ib), Ib.multiplyToRef(lb, Ib), Ib.invert();
-        const Ob = Fb.YC[0];
-        return Ob.x = bb / eb * 2 - 1, Ob.y = -(wb / Hb * 2 - 1), Vb.e.LastCreatedEngine?.isNDCHalfZRange ? Ob.z = Mb : Ob.z = 2 * Mb - 1, Ub.TransformCoordinatesToRef(Ob, Ib, Lb), Lb
+      static UnprojectFloatsToRef(tt, jt, bt, dt, qt, Kt, Dt, Qt, Ct) {
+        const Jt = ot.Matrix[0];
+        Kt.multiplyToRef(Dt, Jt), Jt.multiplyToRef(Qt, Jt), Jt.invert();
+        const Vt = ot.sI[0];
+        return Vt.x = tt / dt * 2 - 1, Vt.y = -(jt / qt * 2 - 1), Wt.d.LastCreatedEngine?.isNDCHalfZRange ? Vt.z = bt : Vt.z = 2 * bt - 1, pt.TransformCoordinatesToRef(Vt, Jt, Ct), Ct
       }
-      static Minimize(bb, wb) {
-        const Mb = new Ub;
-        return Mb.eZ(bb), Mb.minimizeInPlace(wb), Mb
+      static Minimize(tt, jt) {
+        const bt = new pt;
+        return bt.Tm(tt), bt.minimizeInPlace(jt), bt
       }
-      static Maximize(bb, wb) {
-        const Mb = new Ub;
-        return Mb.eZ(bb), Mb.maximizeInPlace(wb), Mb
+      static Maximize(tt, jt) {
+        const bt = new pt;
+        return bt.Tm(tt), bt.maximizeInPlace(jt), bt
       }
-      static Distance(bb, wb) {
-        return Math.sqrt(Ub.DistanceSquared(bb, wb))
+      static Distance(tt, jt) {
+        return Math.sqrt(pt.DistanceSquared(tt, jt))
       }
-      static DistanceSquared(bb, wb) {
-        const Mb = bb._x - wb._x,
-          eb = bb._y - wb._y,
-          Hb = bb._z - wb._z;
-        return Mb * Mb + eb * eb + Hb * Hb
+      static DistanceSquared(tt, jt) {
+        const bt = tt._x - jt._x,
+          dt = tt._y - jt._y,
+          qt = tt._z - jt._z;
+        return bt * bt + dt * dt + qt * qt
       }
-      static ProjectOnTriangleToRef(bb, wb, Mb, Hb, pb) {
-        const Vb = Fb.YC[0],
-          lb = Fb.YC[1],
-          Lb = Fb.YC[2],
-          Ib = Fb.YC[3],
-          Ob = Fb.YC[4];
-        Mb.subtractToRef(wb, Vb), Hb.subtractToRef(wb, lb), Hb.subtractToRef(Mb, Lb);
-        const tb = Vb.length(),
-          Cb = lb.length(),
-          Eb = Lb.length();
-        if (tb < eb.e || Cb < eb.e || Eb < eb.e) return pb.eZ(wb), Ub.Distance(bb, wb);
-        bb.subtractToRef(wb, Ob), Ub.CrossToRef(Vb, lb, Ib);
-        const Bb = Ib.length();
-        if (Bb < eb.e) return pb.eZ(wb), Ub.Distance(bb, wb);
-        Ib.normalizeFromLength(Bb);
-        let sb = Ob.length();
-        if (sb < eb.e) return pb.eZ(wb), 0;
-        Ob.normalizeFromLength(sb);
-        const mb = Ub.Dot(Ib, Ob),
-          hb = Fb.YC[5],
-          zb = Fb.YC[6];
-        hb.eZ(Ib).scaleInPlace(-sb * mb), zb.eZ(bb).addInPlace(hb);
-        const Xb = Fb.YC[4],
-          xb = Fb.YC[5],
-          jb = Fb.YC[7],
-          Kb = Fb.YC[8];
-        Xb.eZ(Vb).scaleInPlace(1 / tb), Kb.eZ(lb).scaleInPlace(1 / Cb), Xb.addInPlace(Kb).scaleInPlace(-1), xb.eZ(Vb).scaleInPlace(-1 / tb), Kb.eZ(Lb).scaleInPlace(1 / Eb), xb.addInPlace(Kb).scaleInPlace(-1), jb.eZ(Lb).scaleInPlace(-1 / Eb), Kb.eZ(lb).scaleInPlace(-1 / Cb), jb.addInPlace(Kb).scaleInPlace(-1);
-        const rb = Fb.YC[9];
-        let Rb;
-        rb.eZ(zb).zpb(wb), Ub.CrossToRef(Xb, rb, Kb), Rb = Ub.Dot(Kb, Ib);
-        const Db = Rb;
-        rb.eZ(zb).zpb(Mb), Ub.CrossToRef(xb, rb, Kb), Rb = Ub.Dot(Kb, Ib);
-        const cb = Rb;
-        rb.eZ(zb).zpb(Hb), Ub.CrossToRef(jb, rb, Kb), Rb = Ub.Dot(Kb, Ib);
-        const Yb = Rb,
-          Zb = Fb.YC[10];
-        let fb, Ab;
-        Db > 0 && cb < 0 ? (Zb.eZ(Vb), fb = wb, Ab = Mb) : cb > 0 && Yb < 0 ? (Zb.eZ(Lb), fb = Mb, Ab = Hb) : (Zb.eZ(lb).scaleInPlace(-1), fb = Hb, Ab = wb);
-        const Wb = Fb.YC[9],
-          Jb = Fb.YC[4];
-        fb.subtractToRef(zb, Kb), Ab.subtractToRef(zb, Wb), Ub.CrossToRef(Kb, Wb, Jb);
-        if (!(Ub.Dot(Jb, Ib) < 0)) return pb.eZ(zb), Math.abs(sb * mb);
-        const Sb = Fb.YC[5];
-        Ub.CrossToRef(Zb, Jb, Sb), Sb.normalize();
-        const Nb = Fb.YC[9];
-        Nb.eZ(fb).zpb(zb);
-        const vb = Nb.length();
-        if (vb < eb.e) return pb.eZ(fb), Ub.Distance(bb, fb);
-        Nb.normalizeFromLength(vb);
-        const Qb = Ub.Dot(Sb, Nb),
-          Gb = Fb.YC[7];
-        Gb.eZ(zb).addInPlace(Sb.scaleInPlace(vb * Qb)), Kb.eZ(Gb).zpb(fb), sb = Zb.length(), Zb.normalizeFromLength(sb);
-        let qb = Ub.Dot(Kb, Zb) / Math.max(sb, eb.e);
-        return qb = (0, gb.Clamp)(qb, 0, 1), Gb.eZ(fb).addInPlace(Zb.scaleInPlace(qb * sb)), pb.eZ(Gb), Ub.Distance(bb, Gb)
+      static ProjectOnTriangleToRef(tt, jt, bt, qt, Kt) {
+        const Wt = ot.sI[0],
+          Qt = ot.sI[1],
+          Ct = ot.sI[2],
+          Jt = ot.sI[3],
+          Vt = ot.sI[4];
+        bt.subtractToRef(jt, Wt), qt.subtractToRef(jt, Qt), qt.subtractToRef(bt, Ct);
+        const It = Wt.length(),
+          Tt = Qt.length(),
+          nt = Ct.length();
+        if (It < dt.b || Tt < dt.b || nt < dt.b) return Kt.Tm(jt), pt.Distance(tt, jt);
+        tt.subtractToRef(jt, Vt), pt.CrossToRef(Wt, Qt, Jt);
+        const rt = Jt.length();
+        if (rt < dt.b) return Kt.Tm(jt), pt.Distance(tt, jt);
+        Jt.normalizeFromLength(rt);
+        let it = Vt.length();
+        if (it < dt.b) return Kt.Tm(jt), 0;
+        Vt.normalizeFromLength(it);
+        const Rt = pt.Dot(Jt, Vt),
+          zt = ot.sI[5],
+          lt = ot.sI[6];
+        zt.Tm(Jt).scaleInPlace(-it * Rt), lt.Tm(tt).addInPlace(zt);
+        const Bt = ot.sI[4],
+          Yt = ot.sI[5],
+          Nt = ot.sI[7],
+          vt = ot.sI[8];
+        Bt.Tm(Wt).scaleInPlace(1 / It), vt.Tm(Qt).scaleInPlace(1 / Tt), Bt.addInPlace(vt).scaleInPlace(-1), Yt.Tm(Wt).scaleInPlace(-1 / It), vt.Tm(Ct).scaleInPlace(1 / nt), Yt.addInPlace(vt).scaleInPlace(-1), Nt.Tm(Ct).scaleInPlace(-1 / nt), vt.Tm(Qt).scaleInPlace(-1 / Tt), Nt.addInPlace(vt).scaleInPlace(-1);
+        const Ot = ot.sI[9];
+        let St;
+        Ot.Tm(lt).GKt(jt), pt.CrossToRef(Bt, Ot, vt), St = pt.Dot(vt, Jt);
+        const Mt = St;
+        Ot.Tm(lt).GKt(bt), pt.CrossToRef(Yt, Ot, vt), St = pt.Dot(vt, Jt);
+        const Ht = St;
+        Ot.Tm(lt).GKt(qt), pt.CrossToRef(Nt, Ot, vt), St = pt.Dot(vt, Jt);
+        const ct = St,
+          st = ot.sI[10];
+        let mt, et;
+        Mt > 0 && Ht < 0 ? (st.Tm(Wt), mt = jt, et = bt) : Ht > 0 && ct < 0 ? (st.Tm(Ct), mt = bt, et = qt) : (st.Tm(Qt).scaleInPlace(-1), mt = qt, et = jt);
+        const Ut = ot.sI[9],
+          Gt = ot.sI[4];
+        mt.subtractToRef(lt, vt), et.subtractToRef(lt, Ut), pt.CrossToRef(vt, Ut, Gt);
+        if (!(pt.Dot(Gt, Jt) < 0)) return Kt.Tm(lt), Math.abs(it * Rt);
+        const xt = ot.sI[5];
+        pt.CrossToRef(st, Gt, xt), xt.normalize();
+        const ht = ot.sI[9];
+        ht.Tm(mt).GKt(lt);
+        const Zt = ht.length();
+        if (Zt < dt.b) return Kt.Tm(mt), pt.Distance(tt, mt);
+        ht.normalizeFromLength(Zt);
+        const Pt = pt.Dot(xt, ht),
+          ut = ot.sI[7];
+        ut.Tm(lt).addInPlace(xt.scaleInPlace(Zt * Pt)), vt.Tm(ut).GKt(mt), it = st.length(), st.normalizeFromLength(it);
+        let gt = pt.Dot(vt, st) / Math.max(it, dt.b);
+        return gt = (0, Dt.Clamp)(gt, 0, 1), ut.Tm(mt).addInPlace(st.scaleInPlace(gt * it)), Kt.Tm(ut), pt.Distance(tt, ut)
       }
-      static Center(bb, wb) {
-        return Ub.CenterToRef(bb, wb, Ub.Zero())
+      static Center(tt, jt) {
+        return pt.CenterToRef(tt, jt, pt.Zero())
       }
-      static CenterToRef(bb, wb, Mb) {
-        return Mb.twb((bb._x + wb._x) / 2, (bb._y + wb._y) / 2, (bb._z + wb._z) / 2)
+      static CenterToRef(tt, jt, bt) {
+        return bt.ljt((tt._x + jt._x) / 2, (tt._y + jt._y) / 2, (tt._z + jt._z) / 2)
       }
-      static RotationFromAxis(bb, wb, Mb) {
-        const eb = new Ub;
-        return Ub.RotationFromAxisToRef(bb, wb, Mb, eb), eb
+      static RotationFromAxis(tt, jt, bt) {
+        const dt = new pt;
+        return pt.RotationFromAxisToRef(tt, jt, bt, dt), dt
       }
-      static RotationFromAxisToRef(bb, wb, Mb, eb) {
-        const Hb = Fb.Quaternion[0];
-        return Cb.RotationQuaternionFromAxisToRef(bb, wb, Mb, Hb), Hb.toEulerAnglesToRef(eb), eb
+      static RotationFromAxisToRef(tt, jt, bt, dt) {
+        const qt = ot.Quaternion[0];
+        return Tt.RotationQuaternionFromAxisToRef(tt, jt, bt, qt), qt.toEulerAnglesToRef(dt), dt
       }
     }
-    Ub._V8PerformanceHack = new Ub(.5, .5, .5), Ub._UpReadOnly = Ub.Up(), Ub._DownReadOnly = Ub.Down(), Ub._LeftHandedForwardReadOnly = Ub.Forward(!1), Ub._RightHandedForwardReadOnly = Ub.Forward(!0), Ub._LeftHandedBackwardReadOnly = Ub.Backward(!1), Ub._RightHandedBackwardReadOnly = Ub.Backward(!0), Ub._RightReadOnly = Ub.Right(), Ub._LeftReadOnly = Ub.Left(), Ub._ZeroReadOnly = Ub.Zero(), Ub._OneReadOnly = Ub.One();
-    class tb {
+    pt._V8PerformanceHack = new pt(.5, .5, .5), pt._UpReadOnly = pt.Up(), pt._DownReadOnly = pt.Down(), pt._LeftHandedForwardReadOnly = pt.Forward(!1), pt._RightHandedForwardReadOnly = pt.Forward(!0), pt._LeftHandedBackwardReadOnly = pt.Backward(!1), pt._RightHandedBackwardReadOnly = pt.Backward(!0), pt._RightReadOnly = pt.Right(), pt._LeftReadOnly = pt.Left(), pt._ZeroReadOnly = pt.Zero(), pt._OneReadOnly = pt.One();
+    class It {
       get x() {
         return this._x
       }
-      set x(bb) {
-        this._x = bb, this._isDirty = !0
+      set x(tt) {
+        this._x = tt, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(bb) {
-        this._y = bb, this._isDirty = !0
+      set y(tt) {
+        this._y = tt, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(bb) {
-        this._z = bb, this._isDirty = !0
+      set z(tt) {
+        this._z = tt, this._isDirty = !0
       }
       get w() {
         return this._w
       }
-      set w(bb) {
-        this._w = bb, this._isDirty = !0
+      set w(tt) {
+        this._w = tt, this._isDirty = !0
       }
       constructor() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this._isDirty = !0, this._x = bb, this._y = wb, this._z = Mb, this._w = eb
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this._isDirty = !0, this._x = tt, this._y = jt, this._z = bt, this._w = dt
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
@@ -1149,121 +1149,121 @@ export const modules = {
         return "Vector4"
       }
       getHashCode() {
-        let bb = Ib(this._x);
-        return bb = 397 * bb ^ Ib(this._y), bb = 397 * bb ^ Ib(this._z), bb = 397 * bb ^ Ib(this._w), bb
+        let tt = Jt(this._x);
+        return tt = 397 * tt ^ Jt(this._y), tt = 397 * tt ^ Jt(this._z), tt = 397 * tt ^ Jt(this._w), tt
       }
-      ppb() {
+      RKt() {
         return [this._x, this._y, this._z, this._w]
       }
-      toArray(bb, wb) {
-        return void 0 === wb && (wb = 0), bb[wb] = this._x, bb[wb + 1] = this._y, bb[wb + 2] = this._z, bb[wb + 3] = this._w, this
+      toArray(tt, jt) {
+        return void 0 === jt && (jt = 0), tt[jt] = this._x, tt[jt + 1] = this._y, tt[jt + 2] = this._z, tt[jt + 3] = this._w, this
       }
-      dI(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return tb.FromArrayToRef(bb, wb, this), this
+      wC(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return It.FromArrayToRef(tt, jt, this), this
       }
-      addInPlace(bb) {
-        return this.x += bb._x, this.y += bb._y, this.z += bb._z, this.w += bb._w, this
+      addInPlace(tt) {
+        return this.x += tt._x, this.y += tt._y, this.z += tt._z, this.w += tt._w, this
       }
-      addInPlaceFromFloats(bb, wb, Mb, eb) {
-        return this.x += bb, this.y += wb, this.z += Mb, this.w += eb, this
+      addInPlaceFromFloats(tt, jt, bt, dt) {
+        return this.x += tt, this.y += jt, this.z += bt, this.w += dt, this
       }
-      add(bb) {
-        return new tb(this._x + bb.x, this._y + bb.y, this._z + bb.z, this._w + bb.w)
+      add(tt) {
+        return new It(this._x + tt.x, this._y + tt.y, this._z + tt.z, this._w + tt.w)
       }
-      addToRef(bb, wb) {
-        return wb.x = this._x + bb.x, wb.y = this._y + bb.y, wb.z = this._z + bb.z, wb.w = this._w + bb.w, wb
+      addToRef(tt, jt) {
+        return jt.x = this._x + tt.x, jt.y = this._y + tt.y, jt.z = this._z + tt.z, jt.w = this._w + tt.w, jt
       }
-      zpb(bb) {
-        return this.x -= bb.x, this.y -= bb.y, this.z -= bb.z, this.w -= bb.w, this
+      GKt(tt) {
+        return this.x -= tt.x, this.y -= tt.y, this.z -= tt.z, this.w -= tt.w, this
       }
-      subtract(bb) {
-        return new tb(this._x - bb.x, this._y - bb.y, this._z - bb.z, this._w - bb.w)
+      subtract(tt) {
+        return new It(this._x - tt.x, this._y - tt.y, this._z - tt.z, this._w - tt.w)
       }
-      subtractToRef(bb, wb) {
-        return wb.x = this._x - bb.x, wb.y = this._y - bb.y, wb.z = this._z - bb.z, wb.w = this._w - bb.w, wb
+      subtractToRef(tt, jt) {
+        return jt.x = this._x - tt.x, jt.y = this._y - tt.y, jt.z = this._z - tt.z, jt.w = this._w - tt.w, jt
       }
-      subtractFromFloats(bb, wb, Mb, eb) {
-        return new tb(this._x - bb, this._y - wb, this._z - Mb, this._w - eb)
+      subtractFromFloats(tt, jt, bt, dt) {
+        return new It(this._x - tt, this._y - jt, this._z - bt, this._w - dt)
       }
-      subtractFromFloatsToRef(bb, wb, Mb, eb, Hb) {
-        return Hb.x = this._x - bb, Hb.y = this._y - wb, Hb.z = this._z - Mb, Hb.w = this._w - eb, Hb
+      subtractFromFloatsToRef(tt, jt, bt, dt, qt) {
+        return qt.x = this._x - tt, qt.y = this._y - jt, qt.z = this._z - bt, qt.w = this._w - dt, qt
       }
-      oE() {
-        return new tb(-this._x, -this._y, -this._z, -this._w)
+      kT() {
+        return new It(-this._x, -this._y, -this._z, -this._w)
       }
       negateInPlace() {
         return this.x *= -1, this.y *= -1, this.z *= -1, this.w *= -1, this
       }
-      negateToRef(bb) {
-        return bb.x = -this._x, bb.y = -this._y, bb.z = -this._z, bb.w = -this._w, bb
+      negateToRef(tt) {
+        return tt.x = -this._x, tt.y = -this._y, tt.z = -this._z, tt.w = -this._w, tt
       }
-      scaleInPlace(bb) {
-        return this.x *= bb, this.y *= bb, this.z *= bb, this.w *= bb, this
+      scaleInPlace(tt) {
+        return this.x *= tt, this.y *= tt, this.z *= tt, this.w *= tt, this
       }
-      scale(bb) {
-        return new tb(this._x * bb, this._y * bb, this._z * bb, this._w * bb)
+      scale(tt) {
+        return new It(this._x * tt, this._y * tt, this._z * tt, this._w * tt)
       }
-      scaleToRef(bb, wb) {
-        return wb.x = this._x * bb, wb.y = this._y * bb, wb.z = this._z * bb, wb.w = this._w * bb, wb
+      scaleToRef(tt, jt) {
+        return jt.x = this._x * tt, jt.y = this._y * tt, jt.z = this._z * tt, jt.w = this._w * tt, jt
       }
-      scaleAndAddToRef(bb, wb) {
-        return wb.x += this._x * bb, wb.y += this._y * bb, wb.z += this._z * bb, wb.w += this._w * bb, wb
+      scaleAndAddToRef(tt, jt) {
+        return jt.x += this._x * tt, jt.y += this._y * tt, jt.z += this._z * tt, jt.w += this._w * tt, jt
       }
-      equals(bb) {
-        return bb && this._x === bb.x && this._y === bb.y && this._z === bb.z && this._w === bb.w
+      equals(tt) {
+        return tt && this._x === tt.x && this._y === tt.y && this._z === tt.z && this._w === tt.w
       }
-      equalsWithEpsilon(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eb.e;
-        return bb && (0, gb.WithinEpsilon)(this._x, bb.x, wb) && (0, gb.WithinEpsilon)(this._y, bb.y, wb) && (0, gb.WithinEpsilon)(this._z, bb.z, wb) && (0, gb.WithinEpsilon)(this._w, bb.w, wb)
+      equalsWithEpsilon(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dt.b;
+        return tt && (0, Dt.WithinEpsilon)(this._x, tt.x, jt) && (0, Dt.WithinEpsilon)(this._y, tt.y, jt) && (0, Dt.WithinEpsilon)(this._z, tt.z, jt) && (0, Dt.WithinEpsilon)(this._w, tt.w, jt)
       }
-      Flb(bb, wb, Mb, eb) {
-        return this._x === bb && this._y === wb && this._z === Mb && this._w === eb
+      Aat(tt, jt, bt, dt) {
+        return this._x === tt && this._y === jt && this._z === bt && this._w === dt
       }
-      multiplyInPlace(bb) {
-        return this.x *= bb.x, this.y *= bb.y, this.z *= bb.z, this.w *= bb.w, this
+      multiplyInPlace(tt) {
+        return this.x *= tt.x, this.y *= tt.y, this.z *= tt.z, this.w *= tt.w, this
       }
-      multiply(bb) {
-        return new tb(this._x * bb.x, this._y * bb.y, this._z * bb.z, this._w * bb.w)
+      multiply(tt) {
+        return new It(this._x * tt.x, this._y * tt.y, this._z * tt.z, this._w * tt.w)
       }
-      multiplyToRef(bb, wb) {
-        return wb.x = this._x * bb.x, wb.y = this._y * bb.y, wb.z = this._z * bb.z, wb.w = this._w * bb.w, wb
+      multiplyToRef(tt, jt) {
+        return jt.x = this._x * tt.x, jt.y = this._y * tt.y, jt.z = this._z * tt.z, jt.w = this._w * tt.w, jt
       }
-      multiplyByFloats(bb, wb, Mb, eb) {
-        return new tb(this._x * bb, this._y * wb, this._z * Mb, this._w * eb)
+      multiplyByFloats(tt, jt, bt, dt) {
+        return new It(this._x * tt, this._y * jt, this._z * bt, this._w * dt)
       }
-      divide(bb) {
-        return new tb(this._x / bb.x, this._y / bb.y, this._z / bb.z, this._w / bb.w)
+      divide(tt) {
+        return new It(this._x / tt.x, this._y / tt.y, this._z / tt.z, this._w / tt.w)
       }
-      divideToRef(bb, wb) {
-        return wb.x = this._x / bb.x, wb.y = this._y / bb.y, wb.z = this._z / bb.z, wb.w = this._w / bb.w, wb
+      divideToRef(tt, jt) {
+        return jt.x = this._x / tt.x, jt.y = this._y / tt.y, jt.z = this._z / tt.z, jt.w = this._w / tt.w, jt
       }
-      divideInPlace(bb) {
-        return this.divideToRef(bb, this)
+      divideInPlace(tt) {
+        return this.divideToRef(tt, this)
       }
-      minimizeInPlace(bb) {
-        return bb.x < this._x && (this.x = bb.x), bb.y < this._y && (this.y = bb.y), bb.z < this._z && (this.z = bb.z), bb.w < this._w && (this.w = bb.w), this
+      minimizeInPlace(tt) {
+        return tt.x < this._x && (this.x = tt.x), tt.y < this._y && (this.y = tt.y), tt.z < this._z && (this.z = tt.z), tt.w < this._w && (this.w = tt.w), this
       }
-      maximizeInPlace(bb) {
-        return bb.x > this._x && (this.x = bb.x), bb.y > this._y && (this.y = bb.y), bb.z > this._z && (this.z = bb.z), bb.w > this._w && (this.w = bb.w), this
+      maximizeInPlace(tt) {
+        return tt.x > this._x && (this.x = tt.x), tt.y > this._y && (this.y = tt.y), tt.z > this._z && (this.z = tt.z), tt.w > this._w && (this.w = tt.w), this
       }
-      minimizeInPlaceFromFloats(bb, wb, Mb, eb) {
-        return this.x = Math.min(bb, this._x), this.y = Math.min(wb, this._y), this.z = Math.min(Mb, this._z), this.w = Math.min(eb, this._w), this
+      minimizeInPlaceFromFloats(tt, jt, bt, dt) {
+        return this.x = Math.min(tt, this._x), this.y = Math.min(jt, this._y), this.z = Math.min(bt, this._z), this.w = Math.min(dt, this._w), this
       }
-      maximizeInPlaceFromFloats(bb, wb, Mb, eb) {
-        return this.x = Math.max(bb, this._x), this.y = Math.max(wb, this._y), this.z = Math.max(Mb, this._z), this.w = Math.max(eb, this._w), this
+      maximizeInPlaceFromFloats(tt, jt, bt, dt) {
+        return this.x = Math.max(tt, this._x), this.y = Math.max(jt, this._y), this.z = Math.max(bt, this._z), this.w = Math.max(dt, this._w), this
       }
-      floorToRef(bb) {
-        return bb.x = Math.floor(this._x), bb.y = Math.floor(this._y), bb.z = Math.floor(this._z), bb.w = Math.floor(this._w), bb
+      floorToRef(tt) {
+        return tt.x = Math.floor(this._x), tt.y = Math.floor(this._y), tt.z = Math.floor(this._z), tt.w = Math.floor(this._w), tt
       }
       floor() {
-        return new tb(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z), Math.floor(this._w))
+        return new It(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z), Math.floor(this._w))
       }
-      fractToRef(bb) {
-        return bb.x = this._x - Math.floor(this._x), bb.y = this._y - Math.floor(this._y), bb.z = this._z - Math.floor(this._z), bb.w = this._w - Math.floor(this._w), bb
+      fractToRef(tt) {
+        return tt.x = this._x - Math.floor(this._x), tt.y = this._y - Math.floor(this._y), tt.z = this._z - Math.floor(this._z), tt.w = this._w - Math.floor(this._w), tt
       }
       fract() {
-        return new tb(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z), this._w - Math.floor(this._w))
+        return new It(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z), this._w - Math.floor(this._w))
       }
       length() {
         return Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w)
@@ -1274,176 +1274,176 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(bb) {
-        return 0 === bb || 1 === bb ? this : this.scaleInPlace(1 / bb)
+      normalizeFromLength(tt) {
+        return 0 === tt || 1 === tt ? this : this.scaleInPlace(1 / tt)
       }
       normalizeToNew() {
-        return this.normalizeToRef(new tb)
+        return this.normalizeToRef(new It)
       }
-      normalizeToRef(bb) {
-        const wb = this.length();
-        return 0 === wb || 1 === wb ? (bb.x = this._x, bb.y = this._y, bb.z = this._z, bb.w = this._w, bb) : this.scaleToRef(1 / wb, bb)
+      normalizeToRef(tt) {
+        const jt = this.length();
+        return 0 === jt || 1 === jt ? (tt.x = this._x, tt.y = this._y, tt.z = this._z, tt.w = this._w, tt) : this.scaleToRef(1 / jt, tt)
       }
       toVector3() {
-        return new Ub(this._x, this._y, this._z)
+        return new pt(this._x, this._y, this._z)
       }
       clone() {
-        return new tb(this._x, this._y, this._z, this._w)
+        return new It(this._x, this._y, this._z, this._w)
       }
-      eZ(bb) {
-        return this.x = bb.x, this.y = bb.y, this.z = bb.z, this.w = bb.w, this
+      Tm(tt) {
+        return this.x = tt.x, this.y = tt.y, this.z = tt.z, this.w = tt.w, this
       }
-      twb(bb, wb, Mb, eb) {
-        return this.x = bb, this.y = wb, this.z = Mb, this.w = eb, this
+      ljt(tt, jt, bt, dt) {
+        return this.x = tt, this.y = jt, this.z = bt, this.w = dt, this
       }
-      set(bb, wb, Mb, eb) {
-        return this.twb(bb, wb, Mb, eb)
+      set(tt, jt, bt, dt) {
+        return this.ljt(tt, jt, bt, dt)
       }
-      Jbb(bb) {
-        return this.x = this.y = this.z = this.w = bb, this
+      Ett(tt) {
+        return this.x = this.y = this.z = this.w = tt, this
       }
-      dot(bb) {
-        return this._x * bb.x + this._y * bb.y + this._z * bb.z + this._w * bb.w
+      dot(tt) {
+        return this._x * tt.x + this._y * tt.y + this._z * tt.z + this._w * tt.w
       }
-      static FromArray(bb, wb) {
-        return wb || (wb = 0), new tb(bb[wb], bb[wb + 1], bb[wb + 2], bb[wb + 3])
+      static FromArray(tt, jt) {
+        return jt || (jt = 0), new It(tt[jt], tt[jt + 1], tt[jt + 2], tt[jt + 3])
       }
-      static FromArrayToRef(bb, wb, Mb) {
-        return Mb.x = bb[wb], Mb.y = bb[wb + 1], Mb.z = bb[wb + 2], Mb.w = bb[wb + 3], Mb
+      static FromArrayToRef(tt, jt, bt) {
+        return bt.x = tt[jt], bt.y = tt[jt + 1], bt.z = tt[jt + 2], bt.w = tt[jt + 3], bt
       }
-      static FromFloatArrayToRef(bb, wb, Mb) {
-        return tb.FromArrayToRef(bb, wb, Mb), Mb
+      static FromFloatArrayToRef(tt, jt, bt) {
+        return It.FromArrayToRef(tt, jt, bt), bt
       }
-      static FromFloatsToRef(bb, wb, Mb, eb, Hb) {
-        return Hb.x = bb, Hb.y = wb, Hb.z = Mb, Hb.w = eb, Hb
+      static FromFloatsToRef(tt, jt, bt, dt, qt) {
+        return qt.x = tt, qt.y = jt, qt.z = bt, qt.w = dt, qt
       }
       static Zero() {
-        return new tb(0, 0, 0, 0)
+        return new It(0, 0, 0, 0)
       }
       static One() {
-        return new tb(1, 1, 1, 1)
+        return new It(1, 1, 1, 1)
       }
       static Random() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new tb((0, gb.RandomRange)(bb, wb), (0, gb.RandomRange)(bb, wb), (0, gb.RandomRange)(bb, wb), (0, gb.RandomRange)(bb, wb))
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new It((0, Dt.RandomRange)(tt, jt), (0, Dt.RandomRange)(tt, jt), (0, Dt.RandomRange)(tt, jt), (0, Dt.RandomRange)(tt, jt))
       }
       static RandomToRef() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          Mb = arguments.length > 2 ? arguments[2] : void 0;
-        return Mb.x = (0, gb.RandomRange)(bb, wb), Mb.y = (0, gb.RandomRange)(bb, wb), Mb.z = (0, gb.RandomRange)(bb, wb), Mb.w = (0, gb.RandomRange)(bb, wb), Mb
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          bt = arguments.length > 2 ? arguments[2] : void 0;
+        return bt.x = (0, Dt.RandomRange)(tt, jt), bt.y = (0, Dt.RandomRange)(tt, jt), bt.z = (0, Dt.RandomRange)(tt, jt), bt.w = (0, Dt.RandomRange)(tt, jt), bt
       }
-      static Clamp(bb, wb, Mb) {
-        return tb.ClampToRef(bb, wb, Mb, new tb)
+      static Clamp(tt, jt, bt) {
+        return It.ClampToRef(tt, jt, bt, new It)
       }
-      static ClampToRef(bb, wb, Mb, eb) {
-        return eb.x = (0, gb.Clamp)(bb.x, wb.x, Mb.x), eb.y = (0, gb.Clamp)(bb.y, wb.y, Mb.y), eb.z = (0, gb.Clamp)(bb.z, wb.z, Mb.z), eb.w = (0, gb.Clamp)(bb.w, wb.w, Mb.w), eb
+      static ClampToRef(tt, jt, bt, dt) {
+        return dt.x = (0, Dt.Clamp)(tt.x, jt.x, bt.x), dt.y = (0, Dt.Clamp)(tt.y, jt.y, bt.y), dt.z = (0, Dt.Clamp)(tt.z, jt.z, bt.z), dt.w = (0, Dt.Clamp)(tt.w, jt.w, bt.w), dt
       }
-      static CheckExtends(bb, wb, Mb) {
-        wb.minimizeInPlace(bb), Mb.maximizeInPlace(bb)
+      static CheckExtends(tt, jt, bt) {
+        jt.minimizeInPlace(tt), bt.maximizeInPlace(tt)
       }
       static get ZeroReadOnly() {
-        return tb._ZeroReadOnly
+        return It._ZeroReadOnly
       }
-      static Normalize(bb) {
-        return tb.NormalizeToRef(bb, new tb)
+      static Normalize(tt) {
+        return It.NormalizeToRef(tt, new It)
       }
-      static NormalizeToRef(bb, wb) {
-        return bb.normalizeToRef(wb), wb
+      static NormalizeToRef(tt, jt) {
+        return tt.normalizeToRef(jt), jt
       }
-      static Minimize(bb, wb) {
-        const Mb = new tb;
-        return Mb.eZ(bb), Mb.minimizeInPlace(wb), Mb
+      static Minimize(tt, jt) {
+        const bt = new It;
+        return bt.Tm(tt), bt.minimizeInPlace(jt), bt
       }
-      static Maximize(bb, wb) {
-        const Mb = new tb;
-        return Mb.eZ(bb), Mb.maximizeInPlace(wb), Mb
+      static Maximize(tt, jt) {
+        const bt = new It;
+        return bt.Tm(tt), bt.maximizeInPlace(jt), bt
       }
-      static Distance(bb, wb) {
-        return Math.sqrt(tb.DistanceSquared(bb, wb))
+      static Distance(tt, jt) {
+        return Math.sqrt(It.DistanceSquared(tt, jt))
       }
-      static DistanceSquared(bb, wb) {
-        const Mb = bb.x - wb.x,
-          eb = bb.y - wb.y,
-          Hb = bb.z - wb.z,
-          pb = bb.w - wb.w;
-        return Mb * Mb + eb * eb + Hb * Hb + pb * pb
+      static DistanceSquared(tt, jt) {
+        const bt = tt.x - jt.x,
+          dt = tt.y - jt.y,
+          qt = tt.z - jt.z,
+          Kt = tt.w - jt.w;
+        return bt * bt + dt * dt + qt * qt + Kt * Kt
       }
-      static Center(bb, wb) {
-        return tb.CenterToRef(bb, wb, new tb)
+      static Center(tt, jt) {
+        return It.CenterToRef(tt, jt, new It)
       }
-      static CenterToRef(bb, wb, Mb) {
-        return Mb.x = (bb.x + wb.x) / 2, Mb.y = (bb.y + wb.y) / 2, Mb.z = (bb.z + wb.z) / 2, Mb.w = (bb.w + wb.w) / 2, Mb
+      static CenterToRef(tt, jt, bt) {
+        return bt.x = (tt.x + jt.x) / 2, bt.y = (tt.y + jt.y) / 2, bt.z = (tt.z + jt.z) / 2, bt.w = (tt.w + jt.w) / 2, bt
       }
-      static TransformCoordinates(bb, wb) {
-        return tb.TransformCoordinatesToRef(bb, wb, new tb)
+      static TransformCoordinates(tt, jt) {
+        return It.TransformCoordinatesToRef(tt, jt, new It)
       }
-      static TransformCoordinatesToRef(bb, wb, Mb) {
-        return tb.TransformCoordinatesFromFloatsToRef(bb._x, bb._y, bb._z, wb, Mb), Mb
+      static TransformCoordinatesToRef(tt, jt, bt) {
+        return It.TransformCoordinatesFromFloatsToRef(tt._x, tt._y, tt._z, jt, bt), bt
       }
-      static TransformCoordinatesFromFloatsToRef(bb, wb, Mb, eb, Hb) {
-        const pb = eb.m,
-          Vb = bb * pb[0] + wb * pb[4] + Mb * pb[8] + pb[12],
-          gb = bb * pb[1] + wb * pb[5] + Mb * pb[9] + pb[13],
-          lb = bb * pb[2] + wb * pb[6] + Mb * pb[10] + pb[14],
-          Lb = bb * pb[3] + wb * pb[7] + Mb * pb[11] + pb[15];
-        return Hb.x = Vb, Hb.y = gb, Hb.z = lb, Hb.w = Lb, Hb
+      static TransformCoordinatesFromFloatsToRef(tt, jt, bt, dt, qt) {
+        const Kt = dt.m,
+          Wt = tt * Kt[0] + jt * Kt[4] + bt * Kt[8] + Kt[12],
+          Dt = tt * Kt[1] + jt * Kt[5] + bt * Kt[9] + Kt[13],
+          Qt = tt * Kt[2] + jt * Kt[6] + bt * Kt[10] + Kt[14],
+          Ct = tt * Kt[3] + jt * Kt[7] + bt * Kt[11] + Kt[15];
+        return qt.x = Wt, qt.y = Dt, qt.z = Qt, qt.w = Ct, qt
       }
-      static TransformNormal(bb, wb) {
-        return tb.TransformNormalToRef(bb, wb, new tb)
+      static TransformNormal(tt, jt) {
+        return It.TransformNormalToRef(tt, jt, new It)
       }
-      static TransformNormalToRef(bb, wb, Mb) {
-        const eb = wb.m,
-          Hb = bb.x * eb[0] + bb.y * eb[4] + bb.z * eb[8],
-          pb = bb.x * eb[1] + bb.y * eb[5] + bb.z * eb[9],
-          Vb = bb.x * eb[2] + bb.y * eb[6] + bb.z * eb[10];
-        return Mb.x = Hb, Mb.y = pb, Mb.z = Vb, Mb.w = bb.w, Mb
+      static TransformNormalToRef(tt, jt, bt) {
+        const dt = jt.m,
+          qt = tt.x * dt[0] + tt.y * dt[4] + tt.z * dt[8],
+          Kt = tt.x * dt[1] + tt.y * dt[5] + tt.z * dt[9],
+          Wt = tt.x * dt[2] + tt.y * dt[6] + tt.z * dt[10];
+        return bt.x = qt, bt.y = Kt, bt.z = Wt, bt.w = tt.w, bt
       }
-      static TransformNormalFromFloatsToRef(bb, wb, Mb, eb, Hb, pb) {
-        const Vb = Hb.m;
-        return pb.x = bb * Vb[0] + wb * Vb[4] + Mb * Vb[8], pb.y = bb * Vb[1] + wb * Vb[5] + Mb * Vb[9], pb.z = bb * Vb[2] + wb * Vb[6] + Mb * Vb[10], pb.w = eb, pb
+      static TransformNormalFromFloatsToRef(tt, jt, bt, dt, qt, Kt) {
+        const Wt = qt.m;
+        return Kt.x = tt * Wt[0] + jt * Wt[4] + bt * Wt[8], Kt.y = tt * Wt[1] + jt * Wt[5] + bt * Wt[9], Kt.z = tt * Wt[2] + jt * Wt[6] + bt * Wt[10], Kt.w = dt, Kt
       }
-      static FromVector3(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new tb(bb._x, bb._y, bb._z, wb)
+      static FromVector3(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new It(tt._x, tt._y, tt._z, jt)
       }
-      static Dot(bb, wb) {
-        return bb.x * wb.x + bb.y * wb.y + bb.z * wb.z + bb.w * wb.w
+      static Dot(tt, jt) {
+        return tt.x * jt.x + tt.y * jt.y + tt.z * jt.z + tt.w * jt.w
       }
     }
-    tb._V8PerformanceHack = new tb(.5, .5, .5, .5), tb._ZeroReadOnly = tb.Zero();
-    class Cb {
+    It._V8PerformanceHack = new It(.5, .5, .5, .5), It._ZeroReadOnly = It.Zero();
+    class Tt {
       get x() {
         return this._x
       }
-      set x(bb) {
-        this._x = bb, this._isDirty = !0
+      set x(tt) {
+        this._x = tt, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(bb) {
-        this._y = bb, this._isDirty = !0
+      set y(tt) {
+        this._y = tt, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(bb) {
-        this._z = bb, this._isDirty = !0
+      set z(tt) {
+        this._z = tt, this._isDirty = !0
       }
       get w() {
         return this._w
       }
-      set w(bb) {
-        this._w = bb, this._isDirty = !0
+      set w(tt) {
+        this._w = tt, this._isDirty = !0
       }
       constructor() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
-        this._isDirty = !0, this._x = bb, this._y = wb, this._z = Mb, this._w = eb
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this._isDirty = !0, this._x = tt, this._y = jt, this._z = bt, this._w = dt
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
@@ -1452,109 +1452,109 @@ export const modules = {
         return "Quaternion"
       }
       getHashCode() {
-        let bb = Ib(this._x);
-        return bb = 397 * bb ^ Ib(this._y), bb = 397 * bb ^ Ib(this._z), bb = 397 * bb ^ Ib(this._w), bb
+        let tt = Jt(this._x);
+        return tt = 397 * tt ^ Jt(this._y), tt = 397 * tt ^ Jt(this._z), tt = 397 * tt ^ Jt(this._w), tt
       }
-      ppb() {
+      RKt() {
         return [this._x, this._y, this._z, this._w]
       }
-      toArray(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return bb[wb] = this._x, bb[wb + 1] = this._y, bb[wb + 2] = this._z, bb[wb + 3] = this._w, this
+      toArray(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return tt[jt] = this._x, tt[jt + 1] = this._y, tt[jt + 2] = this._z, tt[jt + 3] = this._w, this
       }
-      dI(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return Cb.FromArrayToRef(bb, wb, this)
+      wC(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Tt.FromArrayToRef(tt, jt, this)
       }
-      equals(bb) {
-        return bb && this._x === bb._x && this._y === bb._y && this._z === bb._z && this._w === bb._w
+      equals(tt) {
+        return tt && this._x === tt._x && this._y === tt._y && this._z === tt._z && this._w === tt._w
       }
-      equalsWithEpsilon(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eb.e;
-        return bb && (0, gb.WithinEpsilon)(this._x, bb._x, wb) && (0, gb.WithinEpsilon)(this._y, bb._y, wb) && (0, gb.WithinEpsilon)(this._z, bb._z, wb) && (0, gb.WithinEpsilon)(this._w, bb._w, wb)
+      equalsWithEpsilon(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dt.b;
+        return tt && (0, Dt.WithinEpsilon)(this._x, tt._x, jt) && (0, Dt.WithinEpsilon)(this._y, tt._y, jt) && (0, Dt.WithinEpsilon)(this._z, tt._z, jt) && (0, Dt.WithinEpsilon)(this._w, tt._w, jt)
       }
-      isApprox(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eb.e;
-        return bb && ((0, gb.WithinEpsilon)(this._x, bb._x, wb) && (0, gb.WithinEpsilon)(this._y, bb._y, wb) && (0, gb.WithinEpsilon)(this._z, bb._z, wb) && (0, gb.WithinEpsilon)(this._w, bb._w, wb) || (0, gb.WithinEpsilon)(this._x, -bb._x, wb) && (0, gb.WithinEpsilon)(this._y, -bb._y, wb) && (0, gb.WithinEpsilon)(this._z, -bb._z, wb) && (0, gb.WithinEpsilon)(this._w, -bb._w, wb))
+      isApprox(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dt.b;
+        return tt && ((0, Dt.WithinEpsilon)(this._x, tt._x, jt) && (0, Dt.WithinEpsilon)(this._y, tt._y, jt) && (0, Dt.WithinEpsilon)(this._z, tt._z, jt) && (0, Dt.WithinEpsilon)(this._w, tt._w, jt) || (0, Dt.WithinEpsilon)(this._x, -tt._x, jt) && (0, Dt.WithinEpsilon)(this._y, -tt._y, jt) && (0, Dt.WithinEpsilon)(this._z, -tt._z, jt) && (0, Dt.WithinEpsilon)(this._w, -tt._w, jt))
       }
       clone() {
-        return new Cb(this._x, this._y, this._z, this._w)
+        return new Tt(this._x, this._y, this._z, this._w)
       }
-      eZ(bb) {
-        return this._x = bb._x, this._y = bb._y, this._z = bb._z, this._w = bb._w, this._isDirty = !0, this
+      Tm(tt) {
+        return this._x = tt._x, this._y = tt._y, this._z = tt._z, this._w = tt._w, this._isDirty = !0, this
       }
-      twb(bb, wb, Mb, eb) {
-        return this._x = bb, this._y = wb, this._z = Mb, this._w = eb, this._isDirty = !0, this
+      ljt(tt, jt, bt, dt) {
+        return this._x = tt, this._y = jt, this._z = bt, this._w = dt, this._isDirty = !0, this
       }
-      set(bb, wb, Mb, eb) {
-        return this.twb(bb, wb, Mb, eb)
+      set(tt, jt, bt, dt) {
+        return this.ljt(tt, jt, bt, dt)
       }
-      Jbb(bb) {
-        return this.twb(bb, bb, bb, bb)
+      Ett(tt) {
+        return this.ljt(tt, tt, tt, tt)
       }
-      add(bb) {
-        return new Cb(this._x + bb._x, this._y + bb._y, this._z + bb._z, this._w + bb._w)
+      add(tt) {
+        return new Tt(this._x + tt._x, this._y + tt._y, this._z + tt._z, this._w + tt._w)
       }
-      addInPlace(bb) {
-        return this._x += bb._x, this._y += bb._y, this._z += bb._z, this._w += bb._w, this._isDirty = !0, this
+      addInPlace(tt) {
+        return this._x += tt._x, this._y += tt._y, this._z += tt._z, this._w += tt._w, this._isDirty = !0, this
       }
-      addToRef(bb, wb) {
-        return wb._x = this._x + bb._x, wb._y = this._y + bb._y, wb._z = this._z + bb._z, wb._w = this._w + bb._w, wb._isDirty = !0, wb
+      addToRef(tt, jt) {
+        return jt._x = this._x + tt._x, jt._y = this._y + tt._y, jt._z = this._z + tt._z, jt._w = this._w + tt._w, jt._isDirty = !0, jt
       }
-      addInPlaceFromFloats(bb, wb, Mb, eb) {
-        return this._x += bb, this._y += wb, this._z += Mb, this._w += eb, this._isDirty = !0, this
+      addInPlaceFromFloats(tt, jt, bt, dt) {
+        return this._x += tt, this._y += jt, this._z += bt, this._w += dt, this._isDirty = !0, this
       }
-      subtractToRef(bb, wb) {
-        return wb._x = this._x - bb._x, wb._y = this._y - bb._y, wb._z = this._z - bb._z, wb._w = this._w - bb._w, wb._isDirty = !0, wb
+      subtractToRef(tt, jt) {
+        return jt._x = this._x - tt._x, jt._y = this._y - tt._y, jt._z = this._z - tt._z, jt._w = this._w - tt._w, jt._isDirty = !0, jt
       }
-      subtractFromFloats(bb, wb, Mb, eb) {
-        return this.subtractFromFloatsToRef(bb, wb, Mb, eb, new Cb)
+      subtractFromFloats(tt, jt, bt, dt) {
+        return this.subtractFromFloatsToRef(tt, jt, bt, dt, new Tt)
       }
-      subtractFromFloatsToRef(bb, wb, Mb, eb, Hb) {
-        return Hb._x = this._x - bb, Hb._y = this._y - wb, Hb._z = this._z - Mb, Hb._w = this._w - eb, Hb._isDirty = !0, Hb
+      subtractFromFloatsToRef(tt, jt, bt, dt, qt) {
+        return qt._x = this._x - tt, qt._y = this._y - jt, qt._z = this._z - bt, qt._w = this._w - dt, qt._isDirty = !0, qt
       }
-      subtract(bb) {
-        return new Cb(this._x - bb._x, this._y - bb._y, this._z - bb._z, this._w - bb._w)
+      subtract(tt) {
+        return new Tt(this._x - tt._x, this._y - tt._y, this._z - tt._z, this._w - tt._w)
       }
-      zpb(bb) {
-        return this._x -= bb._x, this._y -= bb._y, this._z -= bb._z, this._w -= bb._w, this._isDirty = !0, this
+      GKt(tt) {
+        return this._x -= tt._x, this._y -= tt._y, this._z -= tt._z, this._w -= tt._w, this._isDirty = !0, this
       }
-      scale(bb) {
-        return new Cb(this._x * bb, this._y * bb, this._z * bb, this._w * bb)
+      scale(tt) {
+        return new Tt(this._x * tt, this._y * tt, this._z * tt, this._w * tt)
       }
-      scaleToRef(bb, wb) {
-        return wb._x = this._x * bb, wb._y = this._y * bb, wb._z = this._z * bb, wb._w = this._w * bb, wb._isDirty = !0, wb
+      scaleToRef(tt, jt) {
+        return jt._x = this._x * tt, jt._y = this._y * tt, jt._z = this._z * tt, jt._w = this._w * tt, jt._isDirty = !0, jt
       }
-      scaleInPlace(bb) {
-        return this._x *= bb, this._y *= bb, this._z *= bb, this._w *= bb, this._isDirty = !0, this
+      scaleInPlace(tt) {
+        return this._x *= tt, this._y *= tt, this._z *= tt, this._w *= tt, this._isDirty = !0, this
       }
-      scaleAndAddToRef(bb, wb) {
-        return wb._x += this._x * bb, wb._y += this._y * bb, wb._z += this._z * bb, wb._w += this._w * bb, wb._isDirty = !0, wb
+      scaleAndAddToRef(tt, jt) {
+        return jt._x += this._x * tt, jt._y += this._y * tt, jt._z += this._z * tt, jt._w += this._w * tt, jt._isDirty = !0, jt
       }
-      multiply(bb) {
-        const wb = new Cb(0, 0, 0, 1);
-        return this.multiplyToRef(bb, wb), wb
+      multiply(tt) {
+        const jt = new Tt(0, 0, 0, 1);
+        return this.multiplyToRef(tt, jt), jt
       }
-      multiplyToRef(bb, wb) {
-        const Mb = this._x * bb._w + this._y * bb._z - this._z * bb._y + this._w * bb._x,
-          eb = -this._x * bb._z + this._y * bb._w + this._z * bb._x + this._w * bb._y,
-          Hb = this._x * bb._y - this._y * bb._x + this._z * bb._w + this._w * bb._z,
-          pb = -this._x * bb._x - this._y * bb._y - this._z * bb._z + this._w * bb._w;
-        return wb.twb(Mb, eb, Hb, pb), wb
+      multiplyToRef(tt, jt) {
+        const bt = this._x * tt._w + this._y * tt._z - this._z * tt._y + this._w * tt._x,
+          dt = -this._x * tt._z + this._y * tt._w + this._z * tt._x + this._w * tt._y,
+          qt = this._x * tt._y - this._y * tt._x + this._z * tt._w + this._w * tt._z,
+          Kt = -this._x * tt._x - this._y * tt._y - this._z * tt._z + this._w * tt._w;
+        return jt.ljt(bt, dt, qt, Kt), jt
       }
-      multiplyInPlace(bb) {
-        return this.multiplyToRef(bb, this)
+      multiplyInPlace(tt) {
+        return this.multiplyToRef(tt, this)
       }
-      multiplyByFloats(bb, wb, Mb, eb) {
-        return this._x *= bb, this._y *= wb, this._z *= Mb, this._w *= eb, this._isDirty = !0, this
+      multiplyByFloats(tt, jt, bt, dt) {
+        return this._x *= tt, this._y *= jt, this._z *= bt, this._w *= dt, this._isDirty = !0, this
       }
-      divide(bb) {
+      divide(tt) {
         throw new ReferenceError("Can not divide a quaternion")
       }
-      divideToRef(bb, wb) {
+      divideToRef(tt, jt) {
         throw new ReferenceError("Can not divide a quaternion")
       }
-      divideInPlace(bb) {
+      divideInPlace(tt) {
         throw new ReferenceError("Can not divide a quaternion")
       }
       minimizeInPlace() {
@@ -1569,48 +1569,48 @@ export const modules = {
       maximizeInPlaceFromFloats() {
         throw new ReferenceError("Can not maximize a quaternion")
       }
-      oE() {
-        return this.negateToRef(new Cb)
+      kT() {
+        return this.negateToRef(new Tt)
       }
       negateInPlace() {
         return this._x = -this._x, this._y = -this._y, this._z = -this._z, this._w = -this._w, this._isDirty = !0, this
       }
-      negateToRef(bb) {
-        return bb._x = -this._x, bb._y = -this._y, bb._z = -this._z, bb._w = -this._w, bb._isDirty = !0, bb
+      negateToRef(tt) {
+        return tt._x = -this._x, tt._y = -this._y, tt._z = -this._z, tt._w = -this._w, tt._isDirty = !0, tt
       }
-      Flb(bb, wb, Mb, eb) {
-        return this._x === bb && this._y === wb && this._z === Mb && this._w === eb
+      Aat(tt, jt, bt, dt) {
+        return this._x === tt && this._y === jt && this._z === bt && this._w === dt
       }
-      floorToRef(bb) {
+      floorToRef(tt) {
         throw new ReferenceError("Can not floor a quaternion")
       }
       floor() {
         throw new ReferenceError("Can not floor a quaternion")
       }
-      fractToRef(bb) {
+      fractToRef(tt) {
         throw new ReferenceError("Can not fract a quaternion")
       }
       fract() {
         throw new ReferenceError("Can not fract a quaternion")
       }
-      conjugateToRef(bb) {
-        return bb.twb(-this._x, -this._y, -this._z, this._w), bb
+      conjugateToRef(tt) {
+        return tt.ljt(-this._x, -this._y, -this._z, this._w), tt
       }
       conjugateInPlace() {
         return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
       }
       conjugate() {
-        return new Cb(-this._x, -this._y, -this._z, this._w)
+        return new Tt(-this._x, -this._y, -this._z, this._w)
       }
       invert() {
-        const bb = this.conjugate(),
-          wb = this.lengthSquared();
-        return 0 == wb || 1 == wb || bb.scaleInPlace(1 / wb), bb
+        const tt = this.conjugate(),
+          jt = this.lengthSquared();
+        return 0 == jt || 1 == jt || tt.scaleInPlace(1 / jt), tt
       }
       invertInPlace() {
         this.conjugateInPlace();
-        const bb = this.lengthSquared();
-        return 0 == bb || 1 == bb || this.scaleInPlace(1 / bb), this
+        const tt = this.lengthSquared();
+        return 0 == tt || 1 == tt || this.scaleInPlace(1 / tt), this
       }
       lengthSquared() {
         return this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w
@@ -1621,266 +1621,266 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(bb) {
-        return 0 === bb || 1 === bb ? this : this.scaleInPlace(1 / bb)
+      normalizeFromLength(tt) {
+        return 0 === tt || 1 === tt ? this : this.scaleInPlace(1 / tt)
       }
       normalizeToNew() {
-        const bb = new Cb(0, 0, 0, 1);
-        return this.normalizeToRef(bb), bb
+        const tt = new Tt(0, 0, 0, 1);
+        return this.normalizeToRef(tt), tt
       }
-      normalizeToRef(bb) {
-        const wb = this.length();
-        return 0 === wb || 1 === wb ? bb.twb(this._x, this._y, this._z, this._w) : this.scaleToRef(1 / wb, bb)
+      normalizeToRef(tt) {
+        const jt = this.length();
+        return 0 === jt || 1 === jt ? tt.ljt(this._x, this._y, this._z, this._w) : this.scaleToRef(1 / jt, tt)
       }
       toEulerAngles() {
-        const bb = Ub.Zero();
-        return this.toEulerAnglesToRef(bb), bb
+        const tt = pt.Zero();
+        return this.toEulerAnglesToRef(tt), tt
       }
-      toEulerAnglesToRef(bb) {
-        const wb = this._z,
-          Mb = this._x,
-          eb = this._y,
-          Hb = this._w,
-          pb = eb * wb - Mb * Hb,
-          Vb = .4999999;
-        if (pb < -Vb) bb._y = 2 * Math.atan2(eb, Hb), bb._x = Math.PI / 2, bb._z = 0, bb._isDirty = !0;
-        else if (pb > Vb) bb._y = 2 * Math.atan2(eb, Hb), bb._x = -Math.PI / 2, bb._z = 0, bb._isDirty = !0;
+      toEulerAnglesToRef(tt) {
+        const jt = this._z,
+          bt = this._x,
+          dt = this._y,
+          qt = this._w,
+          Kt = dt * jt - bt * qt,
+          Wt = .4999999;
+        if (Kt < -Wt) tt._y = 2 * Math.atan2(dt, qt), tt._x = Math.PI / 2, tt._z = 0, tt._isDirty = !0;
+        else if (Kt > Wt) tt._y = 2 * Math.atan2(dt, qt), tt._x = -Math.PI / 2, tt._z = 0, tt._isDirty = !0;
         else {
-          const Vb = Hb * Hb,
-            gb = wb * wb,
-            lb = Mb * Mb,
-            Lb = eb * eb;
-          bb._z = Math.atan2(2 * (Mb * eb + wb * Hb), -gb - lb + Lb + Vb), bb._x = Math.asin(-2 * pb), bb._y = Math.atan2(2 * (wb * Mb + eb * Hb), gb - lb - Lb + Vb), bb._isDirty = !0
+          const Wt = qt * qt,
+            Dt = jt * jt,
+            Qt = bt * bt,
+            Ct = dt * dt;
+          tt._z = Math.atan2(2 * (bt * dt + jt * qt), -Dt - Qt + Ct + Wt), tt._x = Math.asin(-2 * Kt), tt._y = Math.atan2(2 * (jt * bt + dt * qt), Dt - Qt - Ct + Wt), tt._isDirty = !0
         }
-        return bb
+        return tt
       }
-      toAlphaBetaGammaToRef(bb) {
-        const wb = this._z,
-          Mb = this._x,
-          eb = this._y,
-          Hb = this._w,
-          pb = Math.sqrt(Mb * Mb + eb * eb),
-          Vb = Math.sqrt(wb * wb + Hb * Hb),
-          gb = 2 * Math.atan2(pb, Vb),
-          lb = 2 * Math.atan2(wb, Hb),
-          Lb = 2 * Math.atan2(eb, Mb),
-          Ib = (lb + Lb) / 2,
-          Ob = (lb - Lb) / 2;
-        return bb.set(Ob, gb, Ib), bb
+      toAlphaBetaGammaToRef(tt) {
+        const jt = this._z,
+          bt = this._x,
+          dt = this._y,
+          qt = this._w,
+          Kt = Math.sqrt(bt * bt + dt * dt),
+          Wt = Math.sqrt(jt * jt + qt * qt),
+          Dt = 2 * Math.atan2(Kt, Wt),
+          Qt = 2 * Math.atan2(jt, qt),
+          Ct = 2 * Math.atan2(dt, bt),
+          Jt = (Qt + Ct) / 2,
+          Vt = (Qt - Ct) / 2;
+        return tt.set(Vt, Dt, Jt), tt
       }
-      toRotationMatrix(bb) {
-        return Eb.FromQuaternionToRef(this, bb), bb
+      toRotationMatrix(tt) {
+        return nt.FromQuaternionToRef(this, tt), tt
       }
-      fromRotationMatrix(bb) {
-        return Cb.FromRotationMatrixToRef(bb, this), this
+      fromRotationMatrix(tt) {
+        return Tt.FromRotationMatrixToRef(tt, this), this
       }
-      dot(bb) {
-        return this._x * bb._x + this._y * bb._y + this._z * bb._z + this._w * bb._w
+      dot(tt) {
+        return this._x * tt._x + this._y * tt._y + this._z * tt._z + this._w * tt._w
       }
       toAxisAngle() {
-        const bb = Ub.Zero();
+        const tt = pt.Zero();
         return {
-          axis: bb,
-          angle: this.toAxisAngleToRef(bb)
+          axis: tt,
+          angle: this.toAxisAngleToRef(tt)
         }
       }
-      toAxisAngleToRef(bb) {
-        let wb;
-        const Mb = Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z),
-          eb = this._w;
-        return Mb > 0 ? (wb = 2 * Math.atan2(Mb, eb), bb.set(this._x / Mb, this._y / Mb, this._z / Mb)) : (wb = 0, bb.set(1, 0, 0)), wb
+      toAxisAngleToRef(tt) {
+        let jt;
+        const bt = Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z),
+          dt = this._w;
+        return bt > 0 ? (jt = 2 * Math.atan2(bt, dt), tt.set(this._x / bt, this._y / bt, this._z / bt)) : (jt = 0, tt.set(1, 0, 0)), jt
       }
-      static FromRotationMatrix(bb) {
-        const wb = new Cb;
-        return Cb.FromRotationMatrixToRef(bb, wb), wb
+      static FromRotationMatrix(tt) {
+        const jt = new Tt;
+        return Tt.FromRotationMatrixToRef(tt, jt), jt
       }
-      static FromRotationMatrixToRef(bb, wb) {
-        const Mb = bb.m,
-          eb = Mb[0],
-          Hb = Mb[4],
-          pb = Mb[8],
-          Vb = Mb[1],
-          gb = Mb[5],
-          lb = Mb[9],
-          Lb = Mb[2],
-          Ib = Mb[6],
-          Ob = Mb[10],
-          Ub = eb + gb + Ob;
-        let tb;
-        return Ub > 0 ? (tb = .5 / Math.sqrt(Ub + 1), wb._w = .25 / tb, wb._x = (Ib - lb) * tb, wb._y = (pb - Lb) * tb, wb._z = (Vb - Hb) * tb, wb._isDirty = !0) : eb > gb && eb > Ob ? (tb = 2 * Math.sqrt(1 + eb - gb - Ob), wb._w = (Ib - lb) / tb, wb._x = .25 * tb, wb._y = (Hb + Vb) / tb, wb._z = (pb + Lb) / tb, wb._isDirty = !0) : gb > Ob ? (tb = 2 * Math.sqrt(1 + gb - eb - Ob), wb._w = (pb - Lb) / tb, wb._x = (Hb + Vb) / tb, wb._y = .25 * tb, wb._z = (lb + Ib) / tb, wb._isDirty = !0) : (tb = 2 * Math.sqrt(1 + Ob - eb - gb), wb._w = (Vb - Hb) / tb, wb._x = (pb + Lb) / tb, wb._y = (lb + Ib) / tb, wb._z = .25 * tb, wb._isDirty = !0), wb
+      static FromRotationMatrixToRef(tt, jt) {
+        const bt = tt.m,
+          dt = bt[0],
+          qt = bt[4],
+          Kt = bt[8],
+          Wt = bt[1],
+          Dt = bt[5],
+          Qt = bt[9],
+          Ct = bt[2],
+          Jt = bt[6],
+          Vt = bt[10],
+          pt = dt + Dt + Vt;
+        let It;
+        return pt > 0 ? (It = .5 / Math.sqrt(pt + 1), jt._w = .25 / It, jt._x = (Jt - Qt) * It, jt._y = (Kt - Ct) * It, jt._z = (Wt - qt) * It, jt._isDirty = !0) : dt > Dt && dt > Vt ? (It = 2 * Math.sqrt(1 + dt - Dt - Vt), jt._w = (Jt - Qt) / It, jt._x = .25 * It, jt._y = (qt + Wt) / It, jt._z = (Kt + Ct) / It, jt._isDirty = !0) : Dt > Vt ? (It = 2 * Math.sqrt(1 + Dt - dt - Vt), jt._w = (Kt - Ct) / It, jt._x = (qt + Wt) / It, jt._y = .25 * It, jt._z = (Qt + Jt) / It, jt._isDirty = !0) : (It = 2 * Math.sqrt(1 + Vt - dt - Dt), jt._w = (Wt - qt) / It, jt._x = (Kt + Ct) / It, jt._y = (Qt + Jt) / It, jt._z = .25 * It, jt._isDirty = !0), jt
       }
-      static Dot(bb, wb) {
-        return bb._x * wb._x + bb._y * wb._y + bb._z * wb._z + bb._w * wb._w
+      static Dot(tt, jt) {
+        return tt._x * jt._x + tt._y * jt._y + tt._z * jt._z + tt._w * jt._w
       }
-      static AreClose(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .1;
-        const eb = Cb.Dot(bb, wb);
-        return 1 - eb * eb <= Mb
+      static AreClose(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .1;
+        const dt = Tt.Dot(tt, jt);
+        return 1 - dt * dt <= bt
       }
-      static SmoothToRef(bb, wb, Mb, eb, Hb) {
-        let pb = 0 === eb ? 1 : Mb / eb;
-        return pb = (0, gb.Clamp)(pb, 0, 1), Cb.SlerpToRef(bb, wb, pb, Hb), Hb
+      static SmoothToRef(tt, jt, bt, dt, qt) {
+        let Kt = 0 === dt ? 1 : bt / dt;
+        return Kt = (0, Dt.Clamp)(Kt, 0, 1), Tt.SlerpToRef(tt, jt, Kt, qt), qt
       }
       static Zero() {
-        return new Cb(0, 0, 0, 0)
+        return new Tt(0, 0, 0, 0)
       }
-      static Inverse(bb) {
-        return new Cb(-bb._x, -bb._y, -bb._z, bb._w)
+      static Inverse(tt) {
+        return new Tt(-tt._x, -tt._y, -tt._z, tt._w)
       }
-      static InverseToRef(bb, wb) {
-        return wb.set(-bb._x, -bb._y, -bb._z, bb._w), wb
+      static InverseToRef(tt, jt) {
+        return jt.set(-tt._x, -tt._y, -tt._z, tt._w), jt
       }
       static Identity() {
-        return new Cb(0, 0, 0, 1)
+        return new Tt(0, 0, 0, 1)
       }
-      static IsIdentity(bb) {
-        return bb && 0 === bb._x && 0 === bb._y && 0 === bb._z && 1 === bb._w
+      static IsIdentity(tt) {
+        return tt && 0 === tt._x && 0 === tt._y && 0 === tt._z && 1 === tt._w
       }
-      static RotationAxis(bb, wb) {
-        return Cb.RotationAxisToRef(bb, wb, new Cb)
+      static RotationAxis(tt, jt) {
+        return Tt.RotationAxisToRef(tt, jt, new Tt)
       }
-      static RotationAxisToRef(bb, wb, Mb) {
-        Mb._w = Math.cos(wb / 2);
-        const eb = Math.sin(wb / 2) / bb.length();
-        return Mb._x = bb._x * eb, Mb._y = bb._y * eb, Mb._z = bb._z * eb, Mb._isDirty = !0, Mb
+      static RotationAxisToRef(tt, jt, bt) {
+        bt._w = Math.cos(jt / 2);
+        const dt = Math.sin(jt / 2) / tt.length();
+        return bt._x = tt._x * dt, bt._y = tt._y * dt, bt._z = tt._z * dt, bt._isDirty = !0, bt
       }
-      static FromArray(bb, wb) {
-        return wb || (wb = 0), new Cb(bb[wb], bb[wb + 1], bb[wb + 2], bb[wb + 3])
+      static FromArray(tt, jt) {
+        return jt || (jt = 0), new Tt(tt[jt], tt[jt + 1], tt[jt + 2], tt[jt + 3])
       }
-      static FromArrayToRef(bb, wb, Mb) {
-        return Mb._x = bb[wb], Mb._y = bb[wb + 1], Mb._z = bb[wb + 2], Mb._w = bb[wb + 3], Mb._isDirty = !0, Mb
+      static FromArrayToRef(tt, jt, bt) {
+        return bt._x = tt[jt], bt._y = tt[jt + 1], bt._z = tt[jt + 2], bt._w = tt[jt + 3], bt._isDirty = !0, bt
       }
-      static FromFloatsToRef(bb, wb, Mb, eb, Hb) {
-        return Hb.twb(bb, wb, Mb, eb), Hb
+      static FromFloatsToRef(tt, jt, bt, dt, qt) {
+        return qt.ljt(tt, jt, bt, dt), qt
       }
-      static FromEulerAngles(bb, wb, Mb) {
-        const eb = new Cb;
-        return Cb.RotationYawPitchRollToRef(wb, bb, Mb, eb), eb
+      static FromEulerAngles(tt, jt, bt) {
+        const dt = new Tt;
+        return Tt.RotationYawPitchRollToRef(jt, tt, bt, dt), dt
       }
-      static FromEulerAnglesToRef(bb, wb, Mb, eb) {
-        return Cb.RotationYawPitchRollToRef(wb, bb, Mb, eb), eb
+      static FromEulerAnglesToRef(tt, jt, bt, dt) {
+        return Tt.RotationYawPitchRollToRef(jt, tt, bt, dt), dt
       }
-      static FromEulerVector(bb) {
-        const wb = new Cb;
-        return Cb.RotationYawPitchRollToRef(bb._y, bb._x, bb._z, wb), wb
+      static FromEulerVector(tt) {
+        const jt = new Tt;
+        return Tt.RotationYawPitchRollToRef(tt._y, tt._x, tt._z, jt), jt
       }
-      static FromEulerVectorToRef(bb, wb) {
-        return Cb.RotationYawPitchRollToRef(bb._y, bb._x, bb._z, wb), wb
+      static FromEulerVectorToRef(tt, jt) {
+        return Tt.RotationYawPitchRollToRef(tt._y, tt._x, tt._z, jt), jt
       }
-      static FromUnitVectorsToRef(bb, wb, Mb) {
-        let Hb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : eb.e;
-        const pb = Ub.Dot(bb, wb) + 1;
-        return pb < Hb ? Math.abs(bb.x) > Math.abs(bb.z) ? Mb.set(-bb.y, bb.x, 0, 0) : Mb.set(0, -bb.z, bb.y, 0) : (Ub.CrossToRef(bb, wb, Bb.YC[0]), Mb.set(Bb.YC[0].x, Bb.YC[0].y, Bb.YC[0].z, pb)), Mb.normalize()
+      static FromUnitVectorsToRef(tt, jt, bt) {
+        let qt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : dt.b;
+        const Kt = pt.Dot(tt, jt) + 1;
+        return Kt < qt ? Math.abs(tt.x) > Math.abs(tt.z) ? bt.set(-tt.y, tt.x, 0, 0) : bt.set(0, -tt.z, tt.y, 0) : (pt.CrossToRef(tt, jt, rt.sI[0]), bt.set(rt.sI[0].x, rt.sI[0].y, rt.sI[0].z, Kt)), bt.normalize()
       }
-      static RotationYawPitchRoll(bb, wb, Mb) {
-        const eb = new Cb;
-        return Cb.RotationYawPitchRollToRef(bb, wb, Mb, eb), eb
+      static RotationYawPitchRoll(tt, jt, bt) {
+        const dt = new Tt;
+        return Tt.RotationYawPitchRollToRef(tt, jt, bt, dt), dt
       }
-      static RotationYawPitchRollToRef(bb, wb, Mb, eb) {
-        const Hb = .5 * Mb,
-          pb = .5 * wb,
-          Vb = .5 * bb,
-          gb = Math.sin(Hb),
-          lb = Math.cos(Hb),
-          Lb = Math.sin(pb),
-          Ib = Math.cos(pb),
-          Ob = Math.sin(Vb),
-          Ub = Math.cos(Vb);
-        return eb._x = Ub * Lb * lb + Ob * Ib * gb, eb._y = Ob * Ib * lb - Ub * Lb * gb, eb._z = Ub * Ib * gb - Ob * Lb * lb, eb._w = Ub * Ib * lb + Ob * Lb * gb, eb._isDirty = !0, eb
+      static RotationYawPitchRollToRef(tt, jt, bt, dt) {
+        const qt = .5 * bt,
+          Kt = .5 * jt,
+          Wt = .5 * tt,
+          Dt = Math.sin(qt),
+          Qt = Math.cos(qt),
+          Ct = Math.sin(Kt),
+          Jt = Math.cos(Kt),
+          Vt = Math.sin(Wt),
+          pt = Math.cos(Wt);
+        return dt._x = pt * Ct * Qt + Vt * Jt * Dt, dt._y = Vt * Jt * Qt - pt * Ct * Dt, dt._z = pt * Jt * Dt - Vt * Ct * Qt, dt._w = pt * Jt * Qt + Vt * Ct * Dt, dt._isDirty = !0, dt
       }
-      static RotationAlphaBetaGamma(bb, wb, Mb) {
-        const eb = new Cb;
-        return Cb.RotationAlphaBetaGammaToRef(bb, wb, Mb, eb), eb
+      static RotationAlphaBetaGamma(tt, jt, bt) {
+        const dt = new Tt;
+        return Tt.RotationAlphaBetaGammaToRef(tt, jt, bt, dt), dt
       }
-      static RotationAlphaBetaGammaToRef(bb, wb, Mb, eb) {
-        const Hb = .5 * (Mb + bb),
-          pb = .5 * (Mb - bb),
-          Vb = .5 * wb;
-        return eb._x = Math.cos(pb) * Math.sin(Vb), eb._y = Math.sin(pb) * Math.sin(Vb), eb._z = Math.sin(Hb) * Math.cos(Vb), eb._w = Math.cos(Hb) * Math.cos(Vb), eb._isDirty = !0, eb
+      static RotationAlphaBetaGammaToRef(tt, jt, bt, dt) {
+        const qt = .5 * (bt + tt),
+          Kt = .5 * (bt - tt),
+          Wt = .5 * jt;
+        return dt._x = Math.cos(Kt) * Math.sin(Wt), dt._y = Math.sin(Kt) * Math.sin(Wt), dt._z = Math.sin(qt) * Math.cos(Wt), dt._w = Math.cos(qt) * Math.cos(Wt), dt._isDirty = !0, dt
       }
-      static RotationQuaternionFromAxis(bb, wb, Mb) {
-        const eb = new Cb(0, 0, 0, 0);
-        return Cb.RotationQuaternionFromAxisToRef(bb, wb, Mb, eb), eb
+      static RotationQuaternionFromAxis(tt, jt, bt) {
+        const dt = new Tt(0, 0, 0, 0);
+        return Tt.RotationQuaternionFromAxisToRef(tt, jt, bt, dt), dt
       }
-      static RotationQuaternionFromAxisToRef(bb, wb, Mb, eb) {
-        const Hb = Fb.Matrix[0];
-        return bb = bb.normalizeToRef(Fb.YC[0]), wb = wb.normalizeToRef(Fb.YC[1]), Mb = Mb.normalizeToRef(Fb.YC[2]), Eb.FromXYZAxesToRef(bb, wb, Mb, Hb), Cb.FromRotationMatrixToRef(Hb, eb), eb
+      static RotationQuaternionFromAxisToRef(tt, jt, bt, dt) {
+        const qt = ot.Matrix[0];
+        return tt = tt.normalizeToRef(ot.sI[0]), jt = jt.normalizeToRef(ot.sI[1]), bt = bt.normalizeToRef(ot.sI[2]), nt.FromXYZAxesToRef(tt, jt, bt, qt), Tt.FromRotationMatrixToRef(qt, dt), dt
       }
-      static FromLookDirectionLH(bb, wb) {
-        const Mb = new Cb;
-        return Cb.FromLookDirectionLHToRef(bb, wb, Mb), Mb
+      static FromLookDirectionLH(tt, jt) {
+        const bt = new Tt;
+        return Tt.FromLookDirectionLHToRef(tt, jt, bt), bt
       }
-      static FromLookDirectionLHToRef(bb, wb, Mb) {
-        const eb = Fb.Matrix[0];
-        return Eb.LookDirectionLHToRef(bb, wb, eb), Cb.FromRotationMatrixToRef(eb, Mb), Mb
+      static FromLookDirectionLHToRef(tt, jt, bt) {
+        const dt = ot.Matrix[0];
+        return nt.LookDirectionLHToRef(tt, jt, dt), Tt.FromRotationMatrixToRef(dt, bt), bt
       }
-      static FromLookDirectionRH(bb, wb) {
-        const Mb = new Cb;
-        return Cb.FromLookDirectionRHToRef(bb, wb, Mb), Mb
+      static FromLookDirectionRH(tt, jt) {
+        const bt = new Tt;
+        return Tt.FromLookDirectionRHToRef(tt, jt, bt), bt
       }
-      static FromLookDirectionRHToRef(bb, wb, Mb) {
-        const eb = Fb.Matrix[0];
-        return Eb.LookDirectionRHToRef(bb, wb, eb), Cb.FromRotationMatrixToRef(eb, Mb)
+      static FromLookDirectionRHToRef(tt, jt, bt) {
+        const dt = ot.Matrix[0];
+        return nt.LookDirectionRHToRef(tt, jt, dt), Tt.FromRotationMatrixToRef(dt, bt)
       }
-      static Slerp(bb, wb, Mb) {
-        const eb = Cb.Identity();
-        return Cb.SlerpToRef(bb, wb, Mb, eb), eb
+      static Slerp(tt, jt, bt) {
+        const dt = Tt.Identity();
+        return Tt.SlerpToRef(tt, jt, bt, dt), dt
       }
-      static SlerpToRef(bb, wb, Mb, eb) {
-        let Hb, pb, Vb = bb._x * wb._x + bb._y * wb._y + bb._z * wb._z + bb._w * wb._w,
-          gb = !1;
-        if (Vb < 0 && (gb = !0, Vb = -Vb), Vb > .999999) pb = 1 - Mb, Hb = gb ? -Mb : Mb;
+      static SlerpToRef(tt, jt, bt, dt) {
+        let qt, Kt, Wt = tt._x * jt._x + tt._y * jt._y + tt._z * jt._z + tt._w * jt._w,
+          Dt = !1;
+        if (Wt < 0 && (Dt = !0, Wt = -Wt), Wt > .999999) Kt = 1 - bt, qt = Dt ? -bt : bt;
         else {
-          const bb = Math.acos(Vb),
-            wb = 1 / Math.sin(bb);
-          pb = Math.sin((1 - Mb) * bb) * wb, Hb = gb ? -Math.sin(Mb * bb) * wb : Math.sin(Mb * bb) * wb
+          const tt = Math.acos(Wt),
+            jt = 1 / Math.sin(tt);
+          Kt = Math.sin((1 - bt) * tt) * jt, qt = Dt ? -Math.sin(bt * tt) * jt : Math.sin(bt * tt) * jt
         }
-        return eb._x = pb * bb._x + Hb * wb._x, eb._y = pb * bb._y + Hb * wb._y, eb._z = pb * bb._z + Hb * wb._z, eb._w = pb * bb._w + Hb * wb._w, eb._isDirty = !0, eb
+        return dt._x = Kt * tt._x + qt * jt._x, dt._y = Kt * tt._y + qt * jt._y, dt._z = Kt * tt._z + qt * jt._z, dt._w = Kt * tt._w + qt * jt._w, dt._isDirty = !0, dt
       }
-      static Hermite(bb, wb, Mb, eb, Hb) {
-        const pb = Hb * Hb,
-          Vb = Hb * pb,
-          gb = 2 * Vb - 3 * pb + 1,
-          lb = -2 * Vb + 3 * pb,
-          Lb = Vb - 2 * pb + Hb,
-          Ib = Vb - pb,
-          Ob = bb._x * gb + Mb._x * lb + wb._x * Lb + eb._x * Ib,
-          Ub = bb._y * gb + Mb._y * lb + wb._y * Lb + eb._y * Ib,
-          tb = bb._z * gb + Mb._z * lb + wb._z * Lb + eb._z * Ib,
-          Eb = bb._w * gb + Mb._w * lb + wb._w * Lb + eb._w * Ib;
-        return new Cb(Ob, Ub, tb, Eb)
+      static Hermite(tt, jt, bt, dt, qt) {
+        const Kt = qt * qt,
+          Wt = qt * Kt,
+          Dt = 2 * Wt - 3 * Kt + 1,
+          Qt = -2 * Wt + 3 * Kt,
+          Ct = Wt - 2 * Kt + qt,
+          Jt = Wt - Kt,
+          Vt = tt._x * Dt + bt._x * Qt + jt._x * Ct + dt._x * Jt,
+          pt = tt._y * Dt + bt._y * Qt + jt._y * Ct + dt._y * Jt,
+          It = tt._z * Dt + bt._z * Qt + jt._z * Ct + dt._z * Jt,
+          nt = tt._w * Dt + bt._w * Qt + jt._w * Ct + dt._w * Jt;
+        return new Tt(Vt, pt, It, nt)
       }
-      static Hermite1stDerivative(bb, wb, Mb, eb, Hb) {
-        const pb = new Cb;
-        return this.Hermite1stDerivativeToRef(bb, wb, Mb, eb, Hb, pb), pb
+      static Hermite1stDerivative(tt, jt, bt, dt, qt) {
+        const Kt = new Tt;
+        return this.Hermite1stDerivativeToRef(tt, jt, bt, dt, qt, Kt), Kt
       }
-      static Hermite1stDerivativeToRef(bb, wb, Mb, eb, Hb, pb) {
-        const Vb = Hb * Hb;
-        return pb._x = 6 * (Vb - Hb) * bb._x + (3 * Vb - 4 * Hb + 1) * wb._x + 6 * (-Vb + Hb) * Mb._x + (3 * Vb - 2 * Hb) * eb._x, pb._y = 6 * (Vb - Hb) * bb._y + (3 * Vb - 4 * Hb + 1) * wb._y + 6 * (-Vb + Hb) * Mb._y + (3 * Vb - 2 * Hb) * eb._y, pb._z = 6 * (Vb - Hb) * bb._z + (3 * Vb - 4 * Hb + 1) * wb._z + 6 * (-Vb + Hb) * Mb._z + (3 * Vb - 2 * Hb) * eb._z, pb._w = 6 * (Vb - Hb) * bb._w + (3 * Vb - 4 * Hb + 1) * wb._w + 6 * (-Vb + Hb) * Mb._w + (3 * Vb - 2 * Hb) * eb._w, pb._isDirty = !0, pb
+      static Hermite1stDerivativeToRef(tt, jt, bt, dt, qt, Kt) {
+        const Wt = qt * qt;
+        return Kt._x = 6 * (Wt - qt) * tt._x + (3 * Wt - 4 * qt + 1) * jt._x + 6 * (-Wt + qt) * bt._x + (3 * Wt - 2 * qt) * dt._x, Kt._y = 6 * (Wt - qt) * tt._y + (3 * Wt - 4 * qt + 1) * jt._y + 6 * (-Wt + qt) * bt._y + (3 * Wt - 2 * qt) * dt._y, Kt._z = 6 * (Wt - qt) * tt._z + (3 * Wt - 4 * qt + 1) * jt._z + 6 * (-Wt + qt) * bt._z + (3 * Wt - 2 * qt) * dt._z, Kt._w = 6 * (Wt - qt) * tt._w + (3 * Wt - 4 * qt + 1) * jt._w + 6 * (-Wt + qt) * bt._w + (3 * Wt - 2 * qt) * dt._w, Kt._isDirty = !0, Kt
       }
-      static Normalize(bb) {
-        const wb = Cb.Zero();
-        return Cb.NormalizeToRef(bb, wb), wb
+      static Normalize(tt) {
+        const jt = Tt.Zero();
+        return Tt.NormalizeToRef(tt, jt), jt
       }
-      static NormalizeToRef(bb, wb) {
-        return bb.normalizeToRef(wb), wb
+      static NormalizeToRef(tt, jt) {
+        return tt.normalizeToRef(jt), jt
       }
-      static Clamp(bb, wb, Mb) {
-        const eb = new Cb;
-        return Cb.ClampToRef(bb, wb, Mb, eb), eb
+      static Clamp(tt, jt, bt) {
+        const dt = new Tt;
+        return Tt.ClampToRef(tt, jt, bt, dt), dt
       }
-      static ClampToRef(bb, wb, Mb, eb) {
-        return eb.twb((0, gb.Clamp)(bb.x, wb.x, Mb.x), (0, gb.Clamp)(bb.y, wb.y, Mb.y), (0, gb.Clamp)(bb.z, wb.z, Mb.z), (0, gb.Clamp)(bb.w, wb.w, Mb.w))
+      static ClampToRef(tt, jt, bt, dt) {
+        return dt.ljt((0, Dt.Clamp)(tt.x, jt.x, bt.x), (0, Dt.Clamp)(tt.y, jt.y, bt.y), (0, Dt.Clamp)(tt.z, jt.z, bt.z), (0, Dt.Clamp)(tt.w, jt.w, bt.w))
       }
       static Random() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new Cb((0, gb.RandomRange)(bb, wb), (0, gb.RandomRange)(bb, wb), (0, gb.RandomRange)(bb, wb), (0, gb.RandomRange)(bb, wb))
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new Tt((0, Dt.RandomRange)(tt, jt), (0, Dt.RandomRange)(tt, jt), (0, Dt.RandomRange)(tt, jt), (0, Dt.RandomRange)(tt, jt))
       }
       static RandomToRef() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).twb((0, gb.RandomRange)(bb, wb), (0, gb.RandomRange)(bb, wb), (0, gb.RandomRange)(bb, wb), (0, gb.RandomRange)(bb, wb))
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).ljt((0, Dt.RandomRange)(tt, jt), (0, Dt.RandomRange)(tt, jt), (0, Dt.RandomRange)(tt, jt), (0, Dt.RandomRange)(tt, jt))
       }
       static Minimize() {
         throw new ReferenceError("Quaternion.Minimize does not make sense")
@@ -1888,48 +1888,48 @@ export const modules = {
       static Maximize() {
         throw new ReferenceError("Quaternion.Maximize does not make sense")
       }
-      static Distance(bb, wb) {
-        return Math.sqrt(Cb.DistanceSquared(bb, wb))
+      static Distance(tt, jt) {
+        return Math.sqrt(Tt.DistanceSquared(tt, jt))
       }
-      static DistanceSquared(bb, wb) {
-        const Mb = bb.x - wb.x,
-          eb = bb.y - wb.y,
-          Hb = bb.z - wb.z,
-          pb = bb.w - wb.w;
-        return Mb * Mb + eb * eb + Hb * Hb + pb * pb
+      static DistanceSquared(tt, jt) {
+        const bt = tt.x - jt.x,
+          dt = tt.y - jt.y,
+          qt = tt.z - jt.z,
+          Kt = tt.w - jt.w;
+        return bt * bt + dt * dt + qt * qt + Kt * Kt
       }
-      static Center(bb, wb) {
-        return Cb.CenterToRef(bb, wb, Cb.Zero())
+      static Center(tt, jt) {
+        return Tt.CenterToRef(tt, jt, Tt.Zero())
       }
-      static CenterToRef(bb, wb, Mb) {
-        return Mb.twb((bb.x + wb.x) / 2, (bb.y + wb.y) / 2, (bb.z + wb.z) / 2, (bb.w + wb.w) / 2)
+      static CenterToRef(tt, jt, bt) {
+        return bt.ljt((tt.x + jt.x) / 2, (tt.y + jt.y) / 2, (tt.z + jt.z) / 2, (tt.w + jt.w) / 2)
       }
     }
-    Cb._V8PerformanceHack = new Cb(.5, .5, .5, .5);
-    class Eb {
+    Tt._V8PerformanceHack = new Tt(.5, .5, .5, .5);
+    class nt {
       static get Use64Bits() {
-        return pb.c.MatrixUse64Bits
+        return Kt.b.MatrixUse64Bits
       }
       get m() {
         return this._m
       }
       markAsUpdated() {
-        this.updateFlag = lb.i._UpdateFlagSeed++, this._isIdentity = !1, this._isIdentity3x2 = !1, this._isIdentityDirty = !0, this._isIdentity3x2Dirty = !0
+        this.updateFlag = Qt.n._UpdateFlagSeed++, this._isIdentity = !1, this._isIdentity3x2 = !1, this._isIdentityDirty = !0, this._isIdentity3x2Dirty = !0
       }
-      _updateIdentityStatus(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Mb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          eb = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this._isIdentity = bb, this._isIdentity3x2 = bb || Mb, this._isIdentityDirty = !this._isIdentity && wb, this._isIdentity3x2Dirty = !this._isIdentity3x2 && eb
+      _updateIdentityStatus(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          dt = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        this._isIdentity = tt, this._isIdentity3x2 = tt || bt, this._isIdentityDirty = !this._isIdentity && jt, this._isIdentity3x2Dirty = !this._isIdentity3x2 && dt
       }
       constructor() {
-        this._isIdentity = !1, this._isIdentityDirty = !0, this._isIdentity3x2 = !0, this._isIdentity3x2Dirty = !0, this.updateFlag = -1, pb.c.MatrixTrackPrecisionChange && pb.c.MatrixTrackedMatrices.push(this), this._m = new pb.c.MatrixCurrentType(16), this.markAsUpdated()
+        this._isIdentity = !1, this._isIdentityDirty = !0, this._isIdentity3x2 = !0, this._isIdentity3x2Dirty = !0, this.updateFlag = -1, Kt.b.MatrixTrackPrecisionChange && Kt.b.MatrixTrackedMatrices.push(this), this._m = new Kt.b.MatrixCurrentType(16), this.markAsUpdated()
       }
       isIdentity() {
         if (this._isIdentityDirty) {
           this._isIdentityDirty = !1;
-          const bb = this._m;
-          this._isIdentity = 1 === bb[0] && 0 === bb[1] && 0 === bb[2] && 0 === bb[3] && 0 === bb[4] && 1 === bb[5] && 0 === bb[6] && 0 === bb[7] && 0 === bb[8] && 0 === bb[9] && 1 === bb[10] && 0 === bb[11] && 0 === bb[12] && 0 === bb[13] && 0 === bb[14] && 1 === bb[15]
+          const tt = this._m;
+          this._isIdentity = 1 === tt[0] && 0 === tt[1] && 0 === tt[2] && 0 === tt[3] && 0 === tt[4] && 1 === tt[5] && 0 === tt[6] && 0 === tt[7] && 0 === tt[8] && 0 === tt[9] && 1 === tt[10] && 0 === tt[11] && 0 === tt[12] && 0 === tt[13] && 0 === tt[14] && 1 === tt[15]
         }
         return this._isIdentity
       }
@@ -1938,966 +1938,966 @@ export const modules = {
       }
       determinant() {
         if (!0 === this._isIdentity) return 1;
-        const bb = this._m,
-          wb = bb[0],
-          Mb = bb[1],
-          eb = bb[2],
-          Hb = bb[3],
-          pb = bb[4],
-          Vb = bb[5],
-          gb = bb[6],
-          lb = bb[7],
-          Lb = bb[8],
-          Ib = bb[9],
-          Ob = bb[10],
-          Ub = bb[11],
-          tb = bb[12],
-          Cb = bb[13],
-          Eb = bb[14],
-          Fb = bb[15],
-          Bb = Ob * Fb - Eb * Ub,
-          sb = Ib * Fb - Cb * Ub,
-          mb = Ib * Eb - Cb * Ob,
-          hb = Lb * Fb - tb * Ub,
-          zb = Lb * Eb - Ob * tb,
-          Xb = Lb * Cb - tb * Ib;
-        return wb * +(Vb * Bb - gb * sb + lb * mb) + Mb * -(pb * Bb - gb * hb + lb * zb) + eb * +(pb * sb - Vb * hb + lb * Xb) + Hb * -(pb * mb - Vb * zb + gb * Xb)
+        const tt = this._m,
+          jt = tt[0],
+          bt = tt[1],
+          dt = tt[2],
+          qt = tt[3],
+          Kt = tt[4],
+          Wt = tt[5],
+          Dt = tt[6],
+          Qt = tt[7],
+          Ct = tt[8],
+          Jt = tt[9],
+          Vt = tt[10],
+          pt = tt[11],
+          It = tt[12],
+          Tt = tt[13],
+          nt = tt[14],
+          ot = tt[15],
+          rt = Vt * ot - nt * pt,
+          it = Jt * ot - Tt * pt,
+          Rt = Jt * nt - Tt * Vt,
+          zt = Ct * ot - It * pt,
+          lt = Ct * nt - Vt * It,
+          Bt = Ct * Tt - It * Jt;
+        return jt * +(Wt * rt - Dt * it + Qt * Rt) + bt * -(Kt * rt - Dt * zt + Qt * lt) + dt * +(Kt * it - Wt * zt + Qt * Bt) + qt * -(Kt * Rt - Wt * lt + Dt * Bt)
       }
       toString() {
         return `{${this.m[0]}, ${this.m[1]}, ${this.m[2]}, ${this.m[3]}\n${this.m[4]}, ${this.m[5]}, ${this.m[6]}, ${this.m[7]}\n${this.m[8]}, ${this.m[9]}, ${this.m[10]}, ${this.m[11]}\n${this.m[12]}, ${this.m[13]}, ${this.m[14]}, ${this.m[15]}}`
       }
       toArray() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (!bb) return this._m;
-        const Mb = this._m;
-        for (let eb = 0; eb < 16; eb++) bb[wb + eb] = Mb[eb];
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (!tt) return this._m;
+        const bt = this._m;
+        for (let dt = 0; dt < 16; dt++) tt[jt + dt] = bt[dt];
         return this
       }
-      ppb() {
+      RKt() {
         return this._m
       }
-      dI(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return Eb.FromArrayToRef(bb, wb, this)
+      wC(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return nt.FromArrayToRef(tt, jt, this)
       }
-      twb() {
-        for (var bb = arguments.length, wb = new Array(bb), Mb = 0; Mb < bb; Mb++) wb[Mb] = arguments[Mb];
-        return Eb.FromArrayToRef(wb, 0, this)
+      ljt() {
+        for (var tt = arguments.length, jt = new Array(tt), bt = 0; bt < tt; bt++) jt[bt] = arguments[bt];
+        return nt.FromArrayToRef(jt, 0, this)
       }
       set() {
-        const bb = this._m;
-        for (let wb = 0; wb < 16; wb++) bb[wb] = wb < 0 || arguments.length <= wb ? void 0 : arguments[wb];
+        const tt = this._m;
+        for (let jt = 0; jt < 16; jt++) tt[jt] = jt < 0 || arguments.length <= jt ? void 0 : arguments[jt];
         return this.markAsUpdated(), this
       }
-      Jbb(bb) {
-        const wb = this._m;
-        for (let Mb = 0; Mb < 16; Mb++) wb[Mb] = bb;
+      Ett(tt) {
+        const jt = this._m;
+        for (let bt = 0; bt < 16; bt++) jt[bt] = tt;
         return this.markAsUpdated(), this
       }
       invert() {
         return this.invertToRef(this), this
       }
       reset() {
-        return Eb.FromValuesToRef(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, this), this._updateIdentityStatus(!1), this
+        return nt.FromValuesToRef(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, this), this._updateIdentityStatus(!1), this
       }
-      add(bb) {
-        const wb = new Eb;
-        return this.addToRef(bb, wb), wb
+      add(tt) {
+        const jt = new nt;
+        return this.addToRef(tt, jt), jt
       }
-      addToRef(bb, wb) {
-        const Mb = this._m,
-          eb = wb._m,
-          Hb = bb.m;
-        for (let pb = 0; pb < 16; pb++) eb[pb] = Mb[pb] + Hb[pb];
-        return wb.markAsUpdated(), wb
+      addToRef(tt, jt) {
+        const bt = this._m,
+          dt = jt._m,
+          qt = tt.m;
+        for (let Kt = 0; Kt < 16; Kt++) dt[Kt] = bt[Kt] + qt[Kt];
+        return jt.markAsUpdated(), jt
       }
-      addToSelf(bb) {
-        const wb = this._m,
-          Mb = bb.m;
-        return wb[0] += Mb[0], wb[1] += Mb[1], wb[2] += Mb[2], wb[3] += Mb[3], wb[4] += Mb[4], wb[5] += Mb[5], wb[6] += Mb[6], wb[7] += Mb[7], wb[8] += Mb[8], wb[9] += Mb[9], wb[10] += Mb[10], wb[11] += Mb[11], wb[12] += Mb[12], wb[13] += Mb[13], wb[14] += Mb[14], wb[15] += Mb[15], this.markAsUpdated(), this
+      addToSelf(tt) {
+        const jt = this._m,
+          bt = tt.m;
+        return jt[0] += bt[0], jt[1] += bt[1], jt[2] += bt[2], jt[3] += bt[3], jt[4] += bt[4], jt[5] += bt[5], jt[6] += bt[6], jt[7] += bt[7], jt[8] += bt[8], jt[9] += bt[9], jt[10] += bt[10], jt[11] += bt[11], jt[12] += bt[12], jt[13] += bt[13], jt[14] += bt[14], jt[15] += bt[15], this.markAsUpdated(), this
       }
-      addInPlace(bb) {
-        const wb = this._m,
-          Mb = bb.m;
-        for (let eb = 0; eb < 16; eb++) wb[eb] += Mb[eb];
+      addInPlace(tt) {
+        const jt = this._m,
+          bt = tt.m;
+        for (let dt = 0; dt < 16; dt++) jt[dt] += bt[dt];
         return this.markAsUpdated(), this
       }
       addInPlaceFromFloats() {
-        const bb = this._m;
-        for (let wb = 0; wb < 16; wb++) bb[wb] += wb < 0 || arguments.length <= wb ? void 0 : arguments[wb];
+        const tt = this._m;
+        for (let jt = 0; jt < 16; jt++) tt[jt] += jt < 0 || arguments.length <= jt ? void 0 : arguments[jt];
         return this.markAsUpdated(), this
       }
-      subtract(bb) {
-        const wb = this._m,
-          Mb = bb.m;
-        for (let eb = 0; eb < 16; eb++) wb[eb] -= Mb[eb];
+      subtract(tt) {
+        const jt = this._m,
+          bt = tt.m;
+        for (let dt = 0; dt < 16; dt++) jt[dt] -= bt[dt];
         return this.markAsUpdated(), this
       }
-      subtractToRef(bb, wb) {
-        const Mb = this._m,
-          eb = bb.m,
-          Hb = wb._m;
-        for (let pb = 0; pb < 16; pb++) Hb[pb] = Mb[pb] - eb[pb];
-        return wb.markAsUpdated(), wb
+      subtractToRef(tt, jt) {
+        const bt = this._m,
+          dt = tt.m,
+          qt = jt._m;
+        for (let Kt = 0; Kt < 16; Kt++) qt[Kt] = bt[Kt] - dt[Kt];
+        return jt.markAsUpdated(), jt
       }
-      zpb(bb) {
-        const wb = this._m,
-          Mb = bb.m;
-        for (let eb = 0; eb < 16; eb++) wb[eb] -= Mb[eb];
+      GKt(tt) {
+        const jt = this._m,
+          bt = tt.m;
+        for (let dt = 0; dt < 16; dt++) jt[dt] -= bt[dt];
         return this.markAsUpdated(), this
       }
       subtractFromFloats() {
-        for (var bb = arguments.length, wb = new Array(bb), Mb = 0; Mb < bb; Mb++) wb[Mb] = arguments[Mb];
-        return this.subtractFromFloatsToRef(...wb, new Eb)
+        for (var tt = arguments.length, jt = new Array(tt), bt = 0; bt < tt; bt++) jt[bt] = arguments[bt];
+        return this.subtractFromFloatsToRef(...jt, new nt)
       }
       subtractFromFloatsToRef() {
-        for (var bb = arguments.length, wb = new Array(bb), Mb = 0; Mb < bb; Mb++) wb[Mb] = arguments[Mb];
-        const eb = wb.pop(),
-          Hb = this._m,
-          pb = eb._m,
-          Vb = wb;
-        for (let gb = 0; gb < 16; gb++) pb[gb] = Hb[gb] - Vb[gb];
-        return eb.markAsUpdated(), eb
+        for (var tt = arguments.length, jt = new Array(tt), bt = 0; bt < tt; bt++) jt[bt] = arguments[bt];
+        const dt = jt.pop(),
+          qt = this._m,
+          Kt = dt._m,
+          Wt = jt;
+        for (let Dt = 0; Dt < 16; Dt++) Kt[Dt] = qt[Dt] - Wt[Dt];
+        return dt.markAsUpdated(), dt
       }
-      invertToRef(bb) {
-        return !0 === this._isIdentity ? (Eb.IdentityToRef(bb), bb) : ((0, lb.e)(this, bb.ppb()) ? bb.markAsUpdated() : bb.eZ(this), bb)
+      invertToRef(tt) {
+        return !0 === this._isIdentity ? (nt.IdentityToRef(tt), tt) : ((0, Qt.i)(this, tt.RKt()) ? tt.markAsUpdated() : tt.Tm(this), tt)
       }
-      addAtIndex(bb, wb) {
-        return this._m[bb] += wb, this.markAsUpdated(), this
+      addAtIndex(tt, jt) {
+        return this._m[tt] += jt, this.markAsUpdated(), this
       }
-      multiplyAtIndex(bb, wb) {
-        return this._m[bb] *= wb, this.markAsUpdated(), this
+      multiplyAtIndex(tt, jt) {
+        return this._m[tt] *= jt, this.markAsUpdated(), this
       }
-      setTranslationFromFloats(bb, wb, Mb) {
-        return this._m[12] = bb, this._m[13] = wb, this._m[14] = Mb, this.markAsUpdated(), this
+      setTranslationFromFloats(tt, jt, bt) {
+        return this._m[12] = tt, this._m[13] = jt, this._m[14] = bt, this.markAsUpdated(), this
       }
-      addTranslationFromFloats(bb, wb, Mb) {
-        return this._m[12] += bb, this._m[13] += wb, this._m[14] += Mb, this.markAsUpdated(), this
+      addTranslationFromFloats(tt, jt, bt) {
+        return this._m[12] += tt, this._m[13] += jt, this._m[14] += bt, this.markAsUpdated(), this
       }
-      setTranslation(bb) {
-        return this.setTranslationFromFloats(bb._x, bb._y, bb._z)
+      setTranslation(tt) {
+        return this.setTranslationFromFloats(tt._x, tt._y, tt._z)
       }
       getTranslation() {
-        return new Ub(this._m[12], this._m[13], this._m[14])
+        return new pt(this._m[12], this._m[13], this._m[14])
       }
-      getTranslationToRef(bb) {
-        return bb.x = this._m[12], bb.y = this._m[13], bb.z = this._m[14], bb
+      getTranslationToRef(tt) {
+        return tt.x = this._m[12], tt.y = this._m[13], tt.z = this._m[14], tt
       }
       removeRotationAndScaling() {
-        const bb = this.m;
-        return Eb.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, bb[12], bb[13], bb[14], bb[15], this), this._updateIdentityStatus(0 === bb[12] && 0 === bb[13] && 0 === bb[14] && 1 === bb[15]), this
+        const tt = this.m;
+        return nt.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, tt[12], tt[13], tt[14], tt[15], this), this._updateIdentityStatus(0 === tt[12] && 0 === tt[13] && 0 === tt[14] && 1 === tt[15]), this
       }
-      eZ(bb) {
-        bb.copyToArray(this._m);
-        const wb = bb;
-        return this.updateFlag = wb.updateFlag, this._updateIdentityStatus(wb._isIdentity, wb._isIdentityDirty, wb._isIdentity3x2, wb._isIdentity3x2Dirty), this
+      Tm(tt) {
+        tt.copyToArray(this._m);
+        const jt = tt;
+        return this.updateFlag = jt.updateFlag, this._updateIdentityStatus(jt._isIdentity, jt._isIdentityDirty, jt._isIdentity3x2, jt._isIdentity3x2Dirty), this
       }
-      copyToArray(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return (0, lb.c)(this, bb, wb), this
+      copyToArray(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return (0, Qt.e)(this, tt, jt), this
       }
-      multiply(bb) {
-        const wb = new Eb;
-        return this.multiplyToRef(bb, wb), wb
+      multiply(tt) {
+        const jt = new nt;
+        return this.multiplyToRef(tt, jt), jt
       }
-      multiplyInPlace(bb) {
-        const wb = this._m,
-          Mb = bb.m;
-        for (let eb = 0; eb < 16; eb++) wb[eb] *= Mb[eb];
+      multiplyInPlace(tt) {
+        const jt = this._m,
+          bt = tt.m;
+        for (let dt = 0; dt < 16; dt++) jt[dt] *= bt[dt];
         return this.markAsUpdated(), this
       }
       multiplyByFloats() {
-        const bb = this._m;
-        for (let wb = 0; wb < 16; wb++) bb[wb] *= wb < 0 || arguments.length <= wb ? void 0 : arguments[wb];
+        const tt = this._m;
+        for (let jt = 0; jt < 16; jt++) tt[jt] *= jt < 0 || arguments.length <= jt ? void 0 : arguments[jt];
         return this.markAsUpdated(), this
       }
       multiplyByFloatsToRef() {
-        for (var bb = arguments.length, wb = new Array(bb), Mb = 0; Mb < bb; Mb++) wb[Mb] = arguments[Mb];
-        const eb = wb.pop(),
-          Hb = this._m,
-          pb = eb._m,
-          Vb = wb;
-        for (let gb = 0; gb < 16; gb++) pb[gb] = Hb[gb] * Vb[gb];
-        return eb.markAsUpdated(), eb
+        for (var tt = arguments.length, jt = new Array(tt), bt = 0; bt < tt; bt++) jt[bt] = arguments[bt];
+        const dt = jt.pop(),
+          qt = this._m,
+          Kt = dt._m,
+          Wt = jt;
+        for (let Dt = 0; Dt < 16; Dt++) Kt[Dt] = qt[Dt] * Wt[Dt];
+        return dt.markAsUpdated(), dt
       }
-      multiplyToRef(bb, wb) {
-        return this._isIdentity ? (wb.eZ(bb), wb) : bb._isIdentity ? (wb.eZ(this), wb) : (this.multiplyToArray(bb, wb._m, 0), wb.markAsUpdated(), wb)
+      multiplyToRef(tt, jt) {
+        return this._isIdentity ? (jt.Tm(tt), jt) : tt._isIdentity ? (jt.Tm(this), jt) : (this.multiplyToArray(tt, jt._m, 0), jt.markAsUpdated(), jt)
       }
-      multiplyToArray(bb, wb, Mb) {
-        return (0, lb.k)(this, bb, wb, Mb), this
+      multiplyToArray(tt, jt, bt) {
+        return (0, Qt.q)(this, tt, jt, bt), this
       }
-      divide(bb) {
-        return this.divideToRef(bb, new Eb)
+      divide(tt) {
+        return this.divideToRef(tt, new nt)
       }
-      divideToRef(bb, wb) {
-        const Mb = this._m,
-          eb = bb.m,
-          Hb = wb._m;
-        for (let pb = 0; pb < 16; pb++) Hb[pb] = Mb[pb] / eb[pb];
-        return wb.markAsUpdated(), wb
+      divideToRef(tt, jt) {
+        const bt = this._m,
+          dt = tt.m,
+          qt = jt._m;
+        for (let Kt = 0; Kt < 16; Kt++) qt[Kt] = bt[Kt] / dt[Kt];
+        return jt.markAsUpdated(), jt
       }
-      divideInPlace(bb) {
-        const wb = this._m,
-          Mb = bb.m;
-        for (let eb = 0; eb < 16; eb++) wb[eb] /= Mb[eb];
+      divideInPlace(tt) {
+        const jt = this._m,
+          bt = tt.m;
+        for (let dt = 0; dt < 16; dt++) jt[dt] /= bt[dt];
         return this.markAsUpdated(), this
       }
-      minimizeInPlace(bb) {
-        const wb = this._m,
-          Mb = bb.m;
-        for (let eb = 0; eb < 16; eb++) wb[eb] = Math.min(wb[eb], Mb[eb]);
+      minimizeInPlace(tt) {
+        const jt = this._m,
+          bt = tt.m;
+        for (let dt = 0; dt < 16; dt++) jt[dt] = Math.min(jt[dt], bt[dt]);
         return this.markAsUpdated(), this
       }
       minimizeInPlaceFromFloats() {
-        const bb = this._m;
-        for (let wb = 0; wb < 16; wb++) bb[wb] = Math.min(bb[wb], wb < 0 || arguments.length <= wb ? void 0 : arguments[wb]);
+        const tt = this._m;
+        for (let jt = 0; jt < 16; jt++) tt[jt] = Math.min(tt[jt], jt < 0 || arguments.length <= jt ? void 0 : arguments[jt]);
         return this.markAsUpdated(), this
       }
-      maximizeInPlace(bb) {
-        const wb = this._m,
-          Mb = bb.m;
-        for (let eb = 0; eb < 16; eb++) wb[eb] = Math.max(wb[eb], Mb[eb]);
+      maximizeInPlace(tt) {
+        const jt = this._m,
+          bt = tt.m;
+        for (let dt = 0; dt < 16; dt++) jt[dt] = Math.max(jt[dt], bt[dt]);
         return this.markAsUpdated(), this
       }
       maximizeInPlaceFromFloats() {
-        const bb = this._m;
-        for (let wb = 0; wb < 16; wb++) bb[wb] = Math.max(bb[wb], wb < 0 || arguments.length <= wb ? void 0 : arguments[wb]);
+        const tt = this._m;
+        for (let jt = 0; jt < 16; jt++) tt[jt] = Math.max(tt[jt], jt < 0 || arguments.length <= jt ? void 0 : arguments[jt]);
         return this.markAsUpdated(), this
       }
-      oE() {
-        return this.negateToRef(new Eb)
+      kT() {
+        return this.negateToRef(new nt)
       }
       negateInPlace() {
-        const bb = this._m;
-        for (let wb = 0; wb < 16; wb++) bb[wb] = -bb[wb];
+        const tt = this._m;
+        for (let jt = 0; jt < 16; jt++) tt[jt] = -tt[jt];
         return this.markAsUpdated(), this
       }
-      negateToRef(bb) {
-        const wb = this._m,
-          Mb = bb._m;
-        for (let eb = 0; eb < 16; eb++) Mb[eb] = -wb[eb];
-        return bb.markAsUpdated(), bb
+      negateToRef(tt) {
+        const jt = this._m,
+          bt = tt._m;
+        for (let dt = 0; dt < 16; dt++) bt[dt] = -jt[dt];
+        return tt.markAsUpdated(), tt
       }
-      equals(bb) {
-        const wb = bb;
-        if (!wb) return !1;
-        if ((this._isIdentity || wb._isIdentity) && !this._isIdentityDirty && !wb._isIdentityDirty) return this._isIdentity && wb._isIdentity;
-        const Mb = this.m,
-          eb = wb.m;
-        return Mb[0] === eb[0] && Mb[1] === eb[1] && Mb[2] === eb[2] && Mb[3] === eb[3] && Mb[4] === eb[4] && Mb[5] === eb[5] && Mb[6] === eb[6] && Mb[7] === eb[7] && Mb[8] === eb[8] && Mb[9] === eb[9] && Mb[10] === eb[10] && Mb[11] === eb[11] && Mb[12] === eb[12] && Mb[13] === eb[13] && Mb[14] === eb[14] && Mb[15] === eb[15]
+      equals(tt) {
+        const jt = tt;
+        if (!jt) return !1;
+        if ((this._isIdentity || jt._isIdentity) && !this._isIdentityDirty && !jt._isIdentityDirty) return this._isIdentity && jt._isIdentity;
+        const bt = this.m,
+          dt = jt.m;
+        return bt[0] === dt[0] && bt[1] === dt[1] && bt[2] === dt[2] && bt[3] === dt[3] && bt[4] === dt[4] && bt[5] === dt[5] && bt[6] === dt[6] && bt[7] === dt[7] && bt[8] === dt[8] && bt[9] === dt[9] && bt[10] === dt[10] && bt[11] === dt[11] && bt[12] === dt[12] && bt[13] === dt[13] && bt[14] === dt[14] && bt[15] === dt[15]
       }
-      equalsWithEpsilon(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const Mb = this._m,
-          eb = bb.m;
-        for (let Hb = 0; Hb < 16; Hb++)
-          if (!(0, gb.WithinEpsilon)(Mb[Hb], eb[Hb], wb)) return !1;
+      equalsWithEpsilon(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const bt = this._m,
+          dt = tt.m;
+        for (let qt = 0; qt < 16; qt++)
+          if (!(0, Dt.WithinEpsilon)(bt[qt], dt[qt], jt)) return !1;
         return !0
       }
-      Flb() {
-        const bb = this._m;
-        for (let wb = 0; wb < 16; wb++)
-          if (bb[wb] != (wb < 0 || arguments.length <= wb ? void 0 : arguments[wb])) return !1;
+      Aat() {
+        const tt = this._m;
+        for (let jt = 0; jt < 16; jt++)
+          if (tt[jt] != (jt < 0 || arguments.length <= jt ? void 0 : arguments[jt])) return !1;
         return !0
       }
       floor() {
-        return this.floorToRef(new Eb)
+        return this.floorToRef(new nt)
       }
-      floorToRef(bb) {
-        const wb = this._m,
-          Mb = bb._m;
-        for (let eb = 0; eb < 16; eb++) Mb[eb] = Math.floor(wb[eb]);
-        return bb.markAsUpdated(), bb
+      floorToRef(tt) {
+        const jt = this._m,
+          bt = tt._m;
+        for (let dt = 0; dt < 16; dt++) bt[dt] = Math.floor(jt[dt]);
+        return tt.markAsUpdated(), tt
       }
       fract() {
-        return this.fractToRef(new Eb)
+        return this.fractToRef(new nt)
       }
-      fractToRef(bb) {
-        const wb = this._m,
-          Mb = bb._m;
-        for (let eb = 0; eb < 16; eb++) Mb[eb] = wb[eb] - Math.floor(wb[eb]);
-        return bb.markAsUpdated(), bb
+      fractToRef(tt) {
+        const jt = this._m,
+          bt = tt._m;
+        for (let dt = 0; dt < 16; dt++) bt[dt] = jt[dt] - Math.floor(jt[dt]);
+        return tt.markAsUpdated(), tt
       }
       clone() {
-        const bb = new Eb;
-        return bb.eZ(this), bb
+        const tt = new nt;
+        return tt.Tm(this), tt
       }
       getClassName() {
         return "Matrix"
       }
       getHashCode() {
-        let bb = Ib(this._m[0]);
-        for (let wb = 1; wb < 16; wb++) bb = 397 * bb ^ Ib(this._m[wb]);
-        return bb
+        let tt = Jt(this._m[0]);
+        for (let jt = 1; jt < 16; jt++) tt = 397 * tt ^ Jt(this._m[jt]);
+        return tt
       }
-      decomposeToTransformNode(bb) {
-        return bb.rotationQuaternion = bb.rotationQuaternion || new Cb, this.decompose(bb.CO, bb.rotationQuaternion, bb.position)
+      decomposeToTransformNode(tt) {
+        return tt.rotationQuaternion = tt.rotationQuaternion || new Tt, this.decompose(tt.iJ, tt.rotationQuaternion, tt.position)
       }
-      decompose(bb, wb, Mb, eb) {
-        let Hb = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-        if (this._isIdentity) return Mb && Mb.Jbb(0), bb && bb.Jbb(1), wb && wb.twb(0, 0, 0, 1), !0;
-        const pb = this._m;
-        if (Mb && Mb.twb(pb[12], pb[13], pb[14]), (bb = bb || Fb.YC[0]).x = Math.sqrt(pb[0] * pb[0] + pb[1] * pb[1] + pb[2] * pb[2]), bb.y = Math.sqrt(pb[4] * pb[4] + pb[5] * pb[5] + pb[6] * pb[6]), bb.z = Math.sqrt(pb[8] * pb[8] + pb[9] * pb[9] + pb[10] * pb[10]), eb) {
-          const wb = (Hb ? eb.absoluteScaling.x : eb.CO.x) < 0 ? -1 : 1,
-            Mb = (Hb ? eb.absoluteScaling.y : eb.CO.y) < 0 ? -1 : 1,
-            pb = (Hb ? eb.absoluteScaling.z : eb.CO.z) < 0 ? -1 : 1;
-          bb.x *= wb, bb.y *= Mb, bb.z *= pb
-        } else this.determinant() <= 0 && (bb.y *= -1);
-        if (0 === bb._x || 0 === bb._y || 0 === bb._z) return wb && wb.twb(0, 0, 0, 1), !1;
-        if (wb) {
-          const Mb = 1 / bb._x,
-            eb = 1 / bb._y,
-            Hb = 1 / bb._z;
-          Eb.FromValuesToRef(pb[0] * Mb, pb[1] * Mb, pb[2] * Mb, 0, pb[4] * eb, pb[5] * eb, pb[6] * eb, 0, pb[8] * Hb, pb[9] * Hb, pb[10] * Hb, 0, 0, 0, 0, 1, Fb.Matrix[0]), Cb.FromRotationMatrixToRef(Fb.Matrix[0], wb)
+      decompose(tt, jt, bt, dt) {
+        let qt = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+        if (this._isIdentity) return bt && bt.Ett(0), tt && tt.Ett(1), jt && jt.ljt(0, 0, 0, 1), !0;
+        const Kt = this._m;
+        if (bt && bt.ljt(Kt[12], Kt[13], Kt[14]), (tt = tt || ot.sI[0]).x = Math.sqrt(Kt[0] * Kt[0] + Kt[1] * Kt[1] + Kt[2] * Kt[2]), tt.y = Math.sqrt(Kt[4] * Kt[4] + Kt[5] * Kt[5] + Kt[6] * Kt[6]), tt.z = Math.sqrt(Kt[8] * Kt[8] + Kt[9] * Kt[9] + Kt[10] * Kt[10]), dt) {
+          const jt = (qt ? dt.absoluteScaling.x : dt.iJ.x) < 0 ? -1 : 1,
+            bt = (qt ? dt.absoluteScaling.y : dt.iJ.y) < 0 ? -1 : 1,
+            Kt = (qt ? dt.absoluteScaling.z : dt.iJ.z) < 0 ? -1 : 1;
+          tt.x *= jt, tt.y *= bt, tt.z *= Kt
+        } else this.determinant() <= 0 && (tt.y *= -1);
+        if (0 === tt._x || 0 === tt._y || 0 === tt._z) return jt && jt.ljt(0, 0, 0, 1), !1;
+        if (jt) {
+          const bt = 1 / tt._x,
+            dt = 1 / tt._y,
+            qt = 1 / tt._z;
+          nt.FromValuesToRef(Kt[0] * bt, Kt[1] * bt, Kt[2] * bt, 0, Kt[4] * dt, Kt[5] * dt, Kt[6] * dt, 0, Kt[8] * qt, Kt[9] * qt, Kt[10] * qt, 0, 0, 0, 0, 1, ot.Matrix[0]), Tt.FromRotationMatrixToRef(ot.Matrix[0], jt)
         }
         return !0
       }
-      getRow(bb) {
-        if (bb < 0 || bb > 3) return null;
-        const wb = 4 * bb;
-        return new tb(this._m[wb + 0], this._m[wb + 1], this._m[wb + 2], this._m[wb + 3])
+      getRow(tt) {
+        if (tt < 0 || tt > 3) return null;
+        const jt = 4 * tt;
+        return new It(this._m[jt + 0], this._m[jt + 1], this._m[jt + 2], this._m[jt + 3])
       }
-      getRowToRef(bb, wb) {
-        if (bb >= 0 && bb <= 3) {
-          const Mb = 4 * bb;
-          wb.x = this._m[Mb + 0], wb.y = this._m[Mb + 1], wb.z = this._m[Mb + 2], wb.w = this._m[Mb + 3]
+      getRowToRef(tt, jt) {
+        if (tt >= 0 && tt <= 3) {
+          const bt = 4 * tt;
+          jt.x = this._m[bt + 0], jt.y = this._m[bt + 1], jt.z = this._m[bt + 2], jt.w = this._m[bt + 3]
         }
-        return wb
+        return jt
       }
-      setRow(bb, wb) {
-        return this.setRowFromFloats(bb, wb.x, wb.y, wb.z, wb.w)
+      setRow(tt, jt) {
+        return this.setRowFromFloats(tt, jt.x, jt.y, jt.z, jt.w)
       }
       transpose() {
-        const bb = new Eb;
-        return Eb.TransposeToRef(this, bb), bb
+        const tt = new nt;
+        return nt.TransposeToRef(this, tt), tt
       }
-      transposeToRef(bb) {
-        return Eb.TransposeToRef(this, bb), bb
+      transposeToRef(tt) {
+        return nt.TransposeToRef(this, tt), tt
       }
-      setRowFromFloats(bb, wb, Mb, eb, Hb) {
-        if (bb < 0 || bb > 3) return this;
-        const pb = 4 * bb;
-        return this._m[pb + 0] = wb, this._m[pb + 1] = Mb, this._m[pb + 2] = eb, this._m[pb + 3] = Hb, this.markAsUpdated(), this
+      setRowFromFloats(tt, jt, bt, dt, qt) {
+        if (tt < 0 || tt > 3) return this;
+        const Kt = 4 * tt;
+        return this._m[Kt + 0] = jt, this._m[Kt + 1] = bt, this._m[Kt + 2] = dt, this._m[Kt + 3] = qt, this.markAsUpdated(), this
       }
-      scale(bb) {
-        const wb = new Eb;
-        return this.scaleToRef(bb, wb), wb
+      scale(tt) {
+        const jt = new nt;
+        return this.scaleToRef(tt, jt), jt
       }
-      scaleToRef(bb, wb) {
-        for (let Mb = 0; Mb < 16; Mb++) wb._m[Mb] = this._m[Mb] * bb;
-        return wb.markAsUpdated(), wb
+      scaleToRef(tt, jt) {
+        for (let bt = 0; bt < 16; bt++) jt._m[bt] = this._m[bt] * tt;
+        return jt.markAsUpdated(), jt
       }
-      scaleAndAddToRef(bb, wb) {
-        for (let Mb = 0; Mb < 16; Mb++) wb._m[Mb] += this._m[Mb] * bb;
-        return wb.markAsUpdated(), wb
+      scaleAndAddToRef(tt, jt) {
+        for (let bt = 0; bt < 16; bt++) jt._m[bt] += this._m[bt] * tt;
+        return jt.markAsUpdated(), jt
       }
-      scaleInPlace(bb) {
-        const wb = this._m;
-        for (let Mb = 0; Mb < 16; Mb++) wb[Mb] *= bb;
+      scaleInPlace(tt) {
+        const jt = this._m;
+        for (let bt = 0; bt < 16; bt++) jt[bt] *= tt;
         return this.markAsUpdated(), this
       }
-      toNormalMatrix(bb) {
-        const wb = Fb.Matrix[0];
-        this.invertToRef(wb), wb.transposeToRef(bb);
-        const Mb = bb._m;
-        return Eb.FromValuesToRef(Mb[0], Mb[1], Mb[2], 0, Mb[4], Mb[5], Mb[6], 0, Mb[8], Mb[9], Mb[10], 0, 0, 0, 0, 1, bb), bb
+      toNormalMatrix(tt) {
+        const jt = ot.Matrix[0];
+        this.invertToRef(jt), jt.transposeToRef(tt);
+        const bt = tt._m;
+        return nt.FromValuesToRef(bt[0], bt[1], bt[2], 0, bt[4], bt[5], bt[6], 0, bt[8], bt[9], bt[10], 0, 0, 0, 0, 1, tt), tt
       }
       getRotationMatrix() {
-        const bb = new Eb;
-        return this.getRotationMatrixToRef(bb), bb
+        const tt = new nt;
+        return this.getRotationMatrixToRef(tt), tt
       }
-      getRotationMatrixToRef(bb) {
-        const wb = Fb.YC[0];
-        if (!this.decompose(wb)) return Eb.IdentityToRef(bb), bb;
-        const Mb = this._m,
-          eb = 1 / wb._x,
-          Hb = 1 / wb._y,
-          pb = 1 / wb._z;
-        return Eb.FromValuesToRef(Mb[0] * eb, Mb[1] * eb, Mb[2] * eb, 0, Mb[4] * Hb, Mb[5] * Hb, Mb[6] * Hb, 0, Mb[8] * pb, Mb[9] * pb, Mb[10] * pb, 0, 0, 0, 0, 1, bb), bb
+      getRotationMatrixToRef(tt) {
+        const jt = ot.sI[0];
+        if (!this.decompose(jt)) return nt.IdentityToRef(tt), tt;
+        const bt = this._m,
+          dt = 1 / jt._x,
+          qt = 1 / jt._y,
+          Kt = 1 / jt._z;
+        return nt.FromValuesToRef(bt[0] * dt, bt[1] * dt, bt[2] * dt, 0, bt[4] * qt, bt[5] * qt, bt[6] * qt, 0, bt[8] * Kt, bt[9] * Kt, bt[10] * Kt, 0, 0, 0, 0, 1, tt), tt
       }
       toggleModelMatrixHandInPlace() {
-        const bb = this._m;
-        return bb[2] *= -1, bb[6] *= -1, bb[8] *= -1, bb[9] *= -1, bb[14] *= -1, this.markAsUpdated(), this
+        const tt = this._m;
+        return tt[2] *= -1, tt[6] *= -1, tt[8] *= -1, tt[9] *= -1, tt[14] *= -1, this.markAsUpdated(), this
       }
       toggleProjectionMatrixHandInPlace() {
-        const bb = this._m;
-        return bb[8] *= -1, bb[9] *= -1, bb[10] *= -1, bb[11] *= -1, this.markAsUpdated(), this
+        const tt = this._m;
+        return tt[8] *= -1, tt[9] *= -1, tt[10] *= -1, tt[11] *= -1, this.markAsUpdated(), this
       }
       _convertProjectionToHalfZRangeInPlace() {
-        return this.multiplyToRef(sb, this), this
+        return this.multiplyToRef(it, this), this
       }
-      static FromArray(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const Mb = new Eb;
-        return Eb.FromArrayToRef(bb, wb, Mb), Mb
+      static FromArray(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const bt = new nt;
+        return nt.FromArrayToRef(tt, jt, bt), bt
       }
-      static FromArrayToRef(bb, wb, Mb) {
-        for (let eb = 0; eb < 16; eb++) Mb._m[eb] = bb[eb + wb];
-        return Mb.markAsUpdated(), Mb
+      static FromArrayToRef(tt, jt, bt) {
+        for (let dt = 0; dt < 16; dt++) bt._m[dt] = tt[dt + jt];
+        return bt.markAsUpdated(), bt
       }
-      static FromFloat32ArrayToRefScaled(bb, wb, Mb, eb) {
-        return eb._m[0] = bb[0 + wb] * Mb, eb._m[1] = bb[1 + wb] * Mb, eb._m[2] = bb[2 + wb] * Mb, eb._m[3] = bb[3 + wb] * Mb, eb._m[4] = bb[4 + wb] * Mb, eb._m[5] = bb[5 + wb] * Mb, eb._m[6] = bb[6 + wb] * Mb, eb._m[7] = bb[7 + wb] * Mb, eb._m[8] = bb[8 + wb] * Mb, eb._m[9] = bb[9 + wb] * Mb, eb._m[10] = bb[10 + wb] * Mb, eb._m[11] = bb[11 + wb] * Mb, eb._m[12] = bb[12 + wb] * Mb, eb._m[13] = bb[13 + wb] * Mb, eb._m[14] = bb[14 + wb] * Mb, eb._m[15] = bb[15 + wb] * Mb, eb.markAsUpdated(), eb
+      static FromFloat32ArrayToRefScaled(tt, jt, bt, dt) {
+        return dt._m[0] = tt[0 + jt] * bt, dt._m[1] = tt[1 + jt] * bt, dt._m[2] = tt[2 + jt] * bt, dt._m[3] = tt[3 + jt] * bt, dt._m[4] = tt[4 + jt] * bt, dt._m[5] = tt[5 + jt] * bt, dt._m[6] = tt[6 + jt] * bt, dt._m[7] = tt[7 + jt] * bt, dt._m[8] = tt[8 + jt] * bt, dt._m[9] = tt[9 + jt] * bt, dt._m[10] = tt[10 + jt] * bt, dt._m[11] = tt[11 + jt] * bt, dt._m[12] = tt[12 + jt] * bt, dt._m[13] = tt[13 + jt] * bt, dt._m[14] = tt[14 + jt] * bt, dt._m[15] = tt[15 + jt] * bt, dt.markAsUpdated(), dt
       }
       static get IdentityReadOnly() {
-        return Eb._IdentityReadOnly
+        return nt._IdentityReadOnly
       }
-      static FromValuesToRef(bb, wb, Mb, eb, Hb, pb, Vb, gb, lb, Lb, Ib, Ob, Ub, tb, Cb, Eb, Fb) {
-        const Bb = Fb._m;
-        Bb[0] = bb, Bb[1] = wb, Bb[2] = Mb, Bb[3] = eb, Bb[4] = Hb, Bb[5] = pb, Bb[6] = Vb, Bb[7] = gb, Bb[8] = lb, Bb[9] = Lb, Bb[10] = Ib, Bb[11] = Ob, Bb[12] = Ub, Bb[13] = tb, Bb[14] = Cb, Bb[15] = Eb, Fb.markAsUpdated()
+      static FromValuesToRef(tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt, Ct, Jt, Vt, pt, It, Tt, nt, ot) {
+        const rt = ot._m;
+        rt[0] = tt, rt[1] = jt, rt[2] = bt, rt[3] = dt, rt[4] = qt, rt[5] = Kt, rt[6] = Wt, rt[7] = Dt, rt[8] = Qt, rt[9] = Ct, rt[10] = Jt, rt[11] = Vt, rt[12] = pt, rt[13] = It, rt[14] = Tt, rt[15] = nt, ot.markAsUpdated()
       }
-      static FromValues(bb, wb, Mb, eb, Hb, pb, Vb, gb, lb, Lb, Ib, Ob, Ub, tb, Cb, Fb) {
-        const Bb = new Eb,
-          sb = Bb._m;
-        return sb[0] = bb, sb[1] = wb, sb[2] = Mb, sb[3] = eb, sb[4] = Hb, sb[5] = pb, sb[6] = Vb, sb[7] = gb, sb[8] = lb, sb[9] = Lb, sb[10] = Ib, sb[11] = Ob, sb[12] = Ub, sb[13] = tb, sb[14] = Cb, sb[15] = Fb, Bb.markAsUpdated(), Bb
+      static FromValues(tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt, Ct, Jt, Vt, pt, It, Tt, ot) {
+        const rt = new nt,
+          it = rt._m;
+        return it[0] = tt, it[1] = jt, it[2] = bt, it[3] = dt, it[4] = qt, it[5] = Kt, it[6] = Wt, it[7] = Dt, it[8] = Qt, it[9] = Ct, it[10] = Jt, it[11] = Vt, it[12] = pt, it[13] = It, it[14] = Tt, it[15] = ot, rt.markAsUpdated(), rt
       }
-      static Compose(bb, wb, Mb) {
-        const eb = new Eb;
-        return Eb.ComposeToRef(bb, wb, Mb, eb), eb
+      static Compose(tt, jt, bt) {
+        const dt = new nt;
+        return nt.ComposeToRef(tt, jt, bt, dt), dt
       }
-      static ComposeToRef(bb, wb, Mb, eb) {
-        const Hb = eb._m,
-          pb = wb._x,
-          Vb = wb._y,
-          gb = wb._z,
-          lb = wb._w,
-          Lb = pb + pb,
-          Ib = Vb + Vb,
-          Ob = gb + gb,
-          Ub = pb * Lb,
-          tb = pb * Ib,
-          Cb = pb * Ob,
-          Eb = Vb * Ib,
-          Fb = Vb * Ob,
-          Bb = gb * Ob,
-          sb = lb * Lb,
-          mb = lb * Ib,
-          hb = lb * Ob,
-          zb = bb._x,
-          Xb = bb._y,
-          xb = bb._z;
-        return Hb[0] = (1 - (Eb + Bb)) * zb, Hb[1] = (tb + hb) * zb, Hb[2] = (Cb - mb) * zb, Hb[3] = 0, Hb[4] = (tb - hb) * Xb, Hb[5] = (1 - (Ub + Bb)) * Xb, Hb[6] = (Fb + sb) * Xb, Hb[7] = 0, Hb[8] = (Cb + mb) * xb, Hb[9] = (Fb - sb) * xb, Hb[10] = (1 - (Ub + Eb)) * xb, Hb[11] = 0, Hb[12] = Mb._x, Hb[13] = Mb._y, Hb[14] = Mb._z, Hb[15] = 1, eb.markAsUpdated(), eb
+      static ComposeToRef(tt, jt, bt, dt) {
+        const qt = dt._m,
+          Kt = jt._x,
+          Wt = jt._y,
+          Dt = jt._z,
+          Qt = jt._w,
+          Ct = Kt + Kt,
+          Jt = Wt + Wt,
+          Vt = Dt + Dt,
+          pt = Kt * Ct,
+          It = Kt * Jt,
+          Tt = Kt * Vt,
+          nt = Wt * Jt,
+          ot = Wt * Vt,
+          rt = Dt * Vt,
+          it = Qt * Ct,
+          Rt = Qt * Jt,
+          zt = Qt * Vt,
+          lt = tt._x,
+          Bt = tt._y,
+          Yt = tt._z;
+        return qt[0] = (1 - (nt + rt)) * lt, qt[1] = (It + zt) * lt, qt[2] = (Tt - Rt) * lt, qt[3] = 0, qt[4] = (It - zt) * Bt, qt[5] = (1 - (pt + rt)) * Bt, qt[6] = (ot + it) * Bt, qt[7] = 0, qt[8] = (Tt + Rt) * Yt, qt[9] = (ot - it) * Yt, qt[10] = (1 - (pt + nt)) * Yt, qt[11] = 0, qt[12] = bt._x, qt[13] = bt._y, qt[14] = bt._z, qt[15] = 1, dt.markAsUpdated(), dt
       }
       static Identity() {
-        const bb = Eb.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
-        return bb._updateIdentityStatus(!0), bb
+        const tt = nt.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
+        return tt._updateIdentityStatus(!0), tt
       }
-      static IdentityToRef(bb) {
-        return Eb.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, bb), bb._updateIdentityStatus(!0), bb
+      static IdentityToRef(tt) {
+        return nt.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, tt), tt._updateIdentityStatus(!0), tt
       }
       static Zero() {
-        const bb = Eb.FromValues(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
-        return bb._updateIdentityStatus(!1), bb
+        const tt = nt.FromValues(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
+        return tt._updateIdentityStatus(!1), tt
       }
-      static RotationX(bb) {
-        const wb = new Eb;
-        return Eb.RotationXToRef(bb, wb), wb
+      static RotationX(tt) {
+        const jt = new nt;
+        return nt.RotationXToRef(tt, jt), jt
       }
-      static Invert(bb) {
-        const wb = new Eb;
-        return bb.invertToRef(wb), wb
+      static Invert(tt) {
+        const jt = new nt;
+        return tt.invertToRef(jt), jt
       }
-      static RotationXToRef(bb, wb) {
-        const Mb = Math.sin(bb),
-          eb = Math.cos(bb);
-        return Eb.FromValuesToRef(1, 0, 0, 0, 0, eb, Mb, 0, 0, -Mb, eb, 0, 0, 0, 0, 1, wb), wb._updateIdentityStatus(1 === eb && 0 === Mb), wb
+      static RotationXToRef(tt, jt) {
+        const bt = Math.sin(tt),
+          dt = Math.cos(tt);
+        return nt.FromValuesToRef(1, 0, 0, 0, 0, dt, bt, 0, 0, -bt, dt, 0, 0, 0, 0, 1, jt), jt._updateIdentityStatus(1 === dt && 0 === bt), jt
       }
-      static RotationY(bb) {
-        const wb = new Eb;
-        return Eb.RotationYToRef(bb, wb), wb
+      static RotationY(tt) {
+        const jt = new nt;
+        return nt.RotationYToRef(tt, jt), jt
       }
-      static RotationYToRef(bb, wb) {
-        const Mb = Math.sin(bb),
-          eb = Math.cos(bb);
-        return Eb.FromValuesToRef(eb, 0, -Mb, 0, 0, 1, 0, 0, Mb, 0, eb, 0, 0, 0, 0, 1, wb), wb._updateIdentityStatus(1 === eb && 0 === Mb), wb
+      static RotationYToRef(tt, jt) {
+        const bt = Math.sin(tt),
+          dt = Math.cos(tt);
+        return nt.FromValuesToRef(dt, 0, -bt, 0, 0, 1, 0, 0, bt, 0, dt, 0, 0, 0, 0, 1, jt), jt._updateIdentityStatus(1 === dt && 0 === bt), jt
       }
-      static RotationZ(bb) {
-        const wb = new Eb;
-        return Eb.RotationZToRef(bb, wb), wb
+      static RotationZ(tt) {
+        const jt = new nt;
+        return nt.RotationZToRef(tt, jt), jt
       }
-      static RotationZToRef(bb, wb) {
-        const Mb = Math.sin(bb),
-          eb = Math.cos(bb);
-        return Eb.FromValuesToRef(eb, Mb, 0, 0, -Mb, eb, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, wb), wb._updateIdentityStatus(1 === eb && 0 === Mb), wb
+      static RotationZToRef(tt, jt) {
+        const bt = Math.sin(tt),
+          dt = Math.cos(tt);
+        return nt.FromValuesToRef(dt, bt, 0, 0, -bt, dt, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, jt), jt._updateIdentityStatus(1 === dt && 0 === bt), jt
       }
-      static RotationAxis(bb, wb) {
-        const Mb = new Eb;
-        return Eb.RotationAxisToRef(bb, wb, Mb), Mb
+      static RotationAxis(tt, jt) {
+        const bt = new nt;
+        return nt.RotationAxisToRef(tt, jt, bt), bt
       }
-      static RotationAxisToRef(bb, wb, Mb) {
-        const eb = Math.sin(-wb),
-          Hb = Math.cos(-wb),
-          pb = 1 - Hb;
-        bb = bb.normalizeToRef(Fb.YC[0]);
-        const Vb = Mb._m;
-        return Vb[0] = bb._x * bb._x * pb + Hb, Vb[1] = bb._x * bb._y * pb - bb._z * eb, Vb[2] = bb._x * bb._z * pb + bb._y * eb, Vb[3] = 0, Vb[4] = bb._y * bb._x * pb + bb._z * eb, Vb[5] = bb._y * bb._y * pb + Hb, Vb[6] = bb._y * bb._z * pb - bb._x * eb, Vb[7] = 0, Vb[8] = bb._z * bb._x * pb - bb._y * eb, Vb[9] = bb._z * bb._y * pb + bb._x * eb, Vb[10] = bb._z * bb._z * pb + Hb, Vb[11] = 0, Vb[12] = 0, Vb[13] = 0, Vb[14] = 0, Vb[15] = 1, Mb.markAsUpdated(), Mb
+      static RotationAxisToRef(tt, jt, bt) {
+        const dt = Math.sin(-jt),
+          qt = Math.cos(-jt),
+          Kt = 1 - qt;
+        tt = tt.normalizeToRef(ot.sI[0]);
+        const Wt = bt._m;
+        return Wt[0] = tt._x * tt._x * Kt + qt, Wt[1] = tt._x * tt._y * Kt - tt._z * dt, Wt[2] = tt._x * tt._z * Kt + tt._y * dt, Wt[3] = 0, Wt[4] = tt._y * tt._x * Kt + tt._z * dt, Wt[5] = tt._y * tt._y * Kt + qt, Wt[6] = tt._y * tt._z * Kt - tt._x * dt, Wt[7] = 0, Wt[8] = tt._z * tt._x * Kt - tt._y * dt, Wt[9] = tt._z * tt._y * Kt + tt._x * dt, Wt[10] = tt._z * tt._z * Kt + qt, Wt[11] = 0, Wt[12] = 0, Wt[13] = 0, Wt[14] = 0, Wt[15] = 1, bt.markAsUpdated(), bt
       }
-      static RotationAlignToRef(bb, wb, Mb) {
-        let Hb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const pb = Ub.Dot(wb, bb),
-          Vb = Mb._m;
-        if (pb < -1 + eb.e) Vb[0] = -1, Vb[1] = 0, Vb[2] = 0, Vb[3] = 0, Vb[4] = 0, Vb[5] = Hb ? 1 : -1, Vb[6] = 0, Vb[7] = 0, Vb[8] = 0, Vb[9] = 0, Vb[10] = Hb ? -1 : 1, Vb[11] = 0;
+      static RotationAlignToRef(tt, jt, bt) {
+        let qt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const Kt = pt.Dot(jt, tt),
+          Wt = bt._m;
+        if (Kt < -1 + dt.b) Wt[0] = -1, Wt[1] = 0, Wt[2] = 0, Wt[3] = 0, Wt[4] = 0, Wt[5] = qt ? 1 : -1, Wt[6] = 0, Wt[7] = 0, Wt[8] = 0, Wt[9] = 0, Wt[10] = qt ? -1 : 1, Wt[11] = 0;
         else {
-          const Mb = Ub.Cross(wb, bb),
-            eb = 1 / (1 + pb);
-          Vb[0] = Mb._x * Mb._x * eb + pb, Vb[1] = Mb._y * Mb._x * eb - Mb._z, Vb[2] = Mb._z * Mb._x * eb + Mb._y, Vb[3] = 0, Vb[4] = Mb._x * Mb._y * eb + Mb._z, Vb[5] = Mb._y * Mb._y * eb + pb, Vb[6] = Mb._z * Mb._y * eb - Mb._x, Vb[7] = 0, Vb[8] = Mb._x * Mb._z * eb - Mb._y, Vb[9] = Mb._y * Mb._z * eb + Mb._x, Vb[10] = Mb._z * Mb._z * eb + pb, Vb[11] = 0
+          const bt = pt.Cross(jt, tt),
+            dt = 1 / (1 + Kt);
+          Wt[0] = bt._x * bt._x * dt + Kt, Wt[1] = bt._y * bt._x * dt - bt._z, Wt[2] = bt._z * bt._x * dt + bt._y, Wt[3] = 0, Wt[4] = bt._x * bt._y * dt + bt._z, Wt[5] = bt._y * bt._y * dt + Kt, Wt[6] = bt._z * bt._y * dt - bt._x, Wt[7] = 0, Wt[8] = bt._x * bt._z * dt - bt._y, Wt[9] = bt._y * bt._z * dt + bt._x, Wt[10] = bt._z * bt._z * dt + Kt, Wt[11] = 0
         }
-        return Vb[12] = 0, Vb[13] = 0, Vb[14] = 0, Vb[15] = 1, Mb.markAsUpdated(), Mb
+        return Wt[12] = 0, Wt[13] = 0, Wt[14] = 0, Wt[15] = 1, bt.markAsUpdated(), bt
       }
-      static RotationYawPitchRoll(bb, wb, Mb) {
-        const eb = new Eb;
-        return Eb.RotationYawPitchRollToRef(bb, wb, Mb, eb), eb
+      static RotationYawPitchRoll(tt, jt, bt) {
+        const dt = new nt;
+        return nt.RotationYawPitchRollToRef(tt, jt, bt, dt), dt
       }
-      static RotationYawPitchRollToRef(bb, wb, Mb, eb) {
-        return Cb.RotationYawPitchRollToRef(bb, wb, Mb, Fb.Quaternion[0]), Fb.Quaternion[0].toRotationMatrix(eb), eb
+      static RotationYawPitchRollToRef(tt, jt, bt, dt) {
+        return Tt.RotationYawPitchRollToRef(tt, jt, bt, ot.Quaternion[0]), ot.Quaternion[0].toRotationMatrix(dt), dt
       }
-      static Scaling(bb, wb, Mb) {
-        const eb = new Eb;
-        return Eb.ScalingToRef(bb, wb, Mb, eb), eb
+      static Scaling(tt, jt, bt) {
+        const dt = new nt;
+        return nt.ScalingToRef(tt, jt, bt, dt), dt
       }
-      static ScalingToRef(bb, wb, Mb, eb) {
-        return Eb.FromValuesToRef(bb, 0, 0, 0, 0, wb, 0, 0, 0, 0, Mb, 0, 0, 0, 0, 1, eb), eb._updateIdentityStatus(1 === bb && 1 === wb && 1 === Mb), eb
+      static ScalingToRef(tt, jt, bt, dt) {
+        return nt.FromValuesToRef(tt, 0, 0, 0, 0, jt, 0, 0, 0, 0, bt, 0, 0, 0, 0, 1, dt), dt._updateIdentityStatus(1 === tt && 1 === jt && 1 === bt), dt
       }
-      static Translation(bb, wb, Mb) {
-        const eb = new Eb;
-        return Eb.TranslationToRef(bb, wb, Mb, eb), eb
+      static Translation(tt, jt, bt) {
+        const dt = new nt;
+        return nt.TranslationToRef(tt, jt, bt, dt), dt
       }
-      static TranslationToRef(bb, wb, Mb, eb) {
-        return Eb.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, bb, wb, Mb, 1, eb), eb._updateIdentityStatus(0 === bb && 0 === wb && 0 === Mb), eb
+      static TranslationToRef(tt, jt, bt, dt) {
+        return nt.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, tt, jt, bt, 1, dt), dt._updateIdentityStatus(0 === tt && 0 === jt && 0 === bt), dt
       }
-      static Lerp(bb, wb, Mb) {
-        const eb = new Eb;
-        return Eb.LerpToRef(bb, wb, Mb, eb), eb
+      static Lerp(tt, jt, bt) {
+        const dt = new nt;
+        return nt.LerpToRef(tt, jt, bt, dt), dt
       }
-      static LerpToRef(bb, wb, Mb, eb) {
-        const Hb = eb._m,
-          pb = bb.m,
-          Vb = wb.m;
-        for (let gb = 0; gb < 16; gb++) Hb[gb] = pb[gb] * (1 - Mb) + Vb[gb] * Mb;
-        return eb.markAsUpdated(), eb
+      static LerpToRef(tt, jt, bt, dt) {
+        const qt = dt._m,
+          Kt = tt.m,
+          Wt = jt.m;
+        for (let Dt = 0; Dt < 16; Dt++) qt[Dt] = Kt[Dt] * (1 - bt) + Wt[Dt] * bt;
+        return dt.markAsUpdated(), dt
       }
-      static DecomposeLerp(bb, wb, Mb) {
-        const eb = new Eb;
-        return Eb.DecomposeLerpToRef(bb, wb, Mb, eb), eb
+      static DecomposeLerp(tt, jt, bt) {
+        const dt = new nt;
+        return nt.DecomposeLerpToRef(tt, jt, bt, dt), dt
       }
-      static DecomposeLerpToRef(bb, wb, Mb, eb) {
-        const Hb = Fb.YC[0],
-          pb = Fb.Quaternion[0],
-          Vb = Fb.YC[1];
-        bb.decompose(Hb, pb, Vb);
-        const gb = Fb.YC[2],
-          lb = Fb.Quaternion[1],
-          Lb = Fb.YC[3];
-        wb.decompose(gb, lb, Lb);
-        const Ib = Fb.YC[4];
-        Ub.LerpToRef(Hb, gb, Mb, Ib);
-        const Ob = Fb.Quaternion[2];
-        Cb.SlerpToRef(pb, lb, Mb, Ob);
-        const tb = Fb.YC[5];
-        return Ub.LerpToRef(Vb, Lb, Mb, tb), Eb.ComposeToRef(Ib, Ob, tb, eb), eb
+      static DecomposeLerpToRef(tt, jt, bt, dt) {
+        const qt = ot.sI[0],
+          Kt = ot.Quaternion[0],
+          Wt = ot.sI[1];
+        tt.decompose(qt, Kt, Wt);
+        const Dt = ot.sI[2],
+          Qt = ot.Quaternion[1],
+          Ct = ot.sI[3];
+        jt.decompose(Dt, Qt, Ct);
+        const Jt = ot.sI[4];
+        pt.LerpToRef(qt, Dt, bt, Jt);
+        const Vt = ot.Quaternion[2];
+        Tt.SlerpToRef(Kt, Qt, bt, Vt);
+        const It = ot.sI[5];
+        return pt.LerpToRef(Wt, Ct, bt, It), nt.ComposeToRef(Jt, Vt, It, dt), dt
       }
-      static LookAtLH(bb, wb, Mb) {
-        const eb = new Eb;
-        return Eb.LookAtLHToRef(bb, wb, Mb, eb), eb
+      static LookAtLH(tt, jt, bt) {
+        const dt = new nt;
+        return nt.LookAtLHToRef(tt, jt, bt, dt), dt
       }
-      static LookAtLHToRef(bb, wb, Mb, eb) {
-        const Hb = Fb.YC[0],
-          pb = Fb.YC[1],
-          Vb = Fb.YC[2];
-        wb.subtractToRef(bb, Vb), Vb.normalize(), Ub.CrossToRef(Mb, Vb, Hb);
-        const gb = Hb.lengthSquared();
-        0 === gb ? Hb.x = 1 : Hb.normalizeFromLength(Math.sqrt(gb)), Ub.CrossToRef(Vb, Hb, pb), pb.normalize();
-        const lb = -Ub.Dot(Hb, bb),
-          Lb = -Ub.Dot(pb, bb),
-          Ib = -Ub.Dot(Vb, bb);
-        return Eb.FromValuesToRef(Hb._x, pb._x, Vb._x, 0, Hb._y, pb._y, Vb._y, 0, Hb._z, pb._z, Vb._z, 0, lb, Lb, Ib, 1, eb), eb
+      static LookAtLHToRef(tt, jt, bt, dt) {
+        const qt = ot.sI[0],
+          Kt = ot.sI[1],
+          Wt = ot.sI[2];
+        jt.subtractToRef(tt, Wt), Wt.normalize(), pt.CrossToRef(bt, Wt, qt);
+        const Dt = qt.lengthSquared();
+        0 === Dt ? qt.x = 1 : qt.normalizeFromLength(Math.sqrt(Dt)), pt.CrossToRef(Wt, qt, Kt), Kt.normalize();
+        const Qt = -pt.Dot(qt, tt),
+          Ct = -pt.Dot(Kt, tt),
+          Jt = -pt.Dot(Wt, tt);
+        return nt.FromValuesToRef(qt._x, Kt._x, Wt._x, 0, qt._y, Kt._y, Wt._y, 0, qt._z, Kt._z, Wt._z, 0, Qt, Ct, Jt, 1, dt), dt
       }
-      static LookAtRH(bb, wb, Mb) {
-        const eb = new Eb;
-        return Eb.LookAtRHToRef(bb, wb, Mb, eb), eb
+      static LookAtRH(tt, jt, bt) {
+        const dt = new nt;
+        return nt.LookAtRHToRef(tt, jt, bt, dt), dt
       }
-      static LookAtRHToRef(bb, wb, Mb, eb) {
-        const Hb = Fb.YC[0],
-          pb = Fb.YC[1],
-          Vb = Fb.YC[2];
-        bb.subtractToRef(wb, Vb), Vb.normalize(), Ub.CrossToRef(Mb, Vb, Hb);
-        const gb = Hb.lengthSquared();
-        0 === gb ? Hb.x = 1 : Hb.normalizeFromLength(Math.sqrt(gb)), Ub.CrossToRef(Vb, Hb, pb), pb.normalize();
-        const lb = -Ub.Dot(Hb, bb),
-          Lb = -Ub.Dot(pb, bb),
-          Ib = -Ub.Dot(Vb, bb);
-        return Eb.FromValuesToRef(Hb._x, pb._x, Vb._x, 0, Hb._y, pb._y, Vb._y, 0, Hb._z, pb._z, Vb._z, 0, lb, Lb, Ib, 1, eb), eb
+      static LookAtRHToRef(tt, jt, bt, dt) {
+        const qt = ot.sI[0],
+          Kt = ot.sI[1],
+          Wt = ot.sI[2];
+        tt.subtractToRef(jt, Wt), Wt.normalize(), pt.CrossToRef(bt, Wt, qt);
+        const Dt = qt.lengthSquared();
+        0 === Dt ? qt.x = 1 : qt.normalizeFromLength(Math.sqrt(Dt)), pt.CrossToRef(Wt, qt, Kt), Kt.normalize();
+        const Qt = -pt.Dot(qt, tt),
+          Ct = -pt.Dot(Kt, tt),
+          Jt = -pt.Dot(Wt, tt);
+        return nt.FromValuesToRef(qt._x, Kt._x, Wt._x, 0, qt._y, Kt._y, Wt._y, 0, qt._z, Kt._z, Wt._z, 0, Qt, Ct, Jt, 1, dt), dt
       }
-      static LookDirectionLH(bb, wb) {
-        const Mb = new Eb;
-        return Eb.LookDirectionLHToRef(bb, wb, Mb), Mb
+      static LookDirectionLH(tt, jt) {
+        const bt = new nt;
+        return nt.LookDirectionLHToRef(tt, jt, bt), bt
       }
-      static LookDirectionLHToRef(bb, wb, Mb) {
-        const eb = Fb.YC[0];
-        eb.eZ(bb), eb.scaleInPlace(-1);
-        const Hb = Fb.YC[1];
-        return Ub.CrossToRef(wb, eb, Hb), Eb.FromValuesToRef(Hb._x, Hb._y, Hb._z, 0, wb._x, wb._y, wb._z, 0, eb._x, eb._y, eb._z, 0, 0, 0, 0, 1, Mb), Mb
+      static LookDirectionLHToRef(tt, jt, bt) {
+        const dt = ot.sI[0];
+        dt.Tm(tt), dt.scaleInPlace(-1);
+        const qt = ot.sI[1];
+        return pt.CrossToRef(jt, dt, qt), nt.FromValuesToRef(qt._x, qt._y, qt._z, 0, jt._x, jt._y, jt._z, 0, dt._x, dt._y, dt._z, 0, 0, 0, 0, 1, bt), bt
       }
-      static LookDirectionRH(bb, wb) {
-        const Mb = new Eb;
-        return Eb.LookDirectionRHToRef(bb, wb, Mb), Mb
+      static LookDirectionRH(tt, jt) {
+        const bt = new nt;
+        return nt.LookDirectionRHToRef(tt, jt, bt), bt
       }
-      static LookDirectionRHToRef(bb, wb, Mb) {
-        const eb = Fb.YC[2];
-        return Ub.CrossToRef(wb, bb, eb), Eb.FromValuesToRef(eb._x, eb._y, eb._z, 0, wb._x, wb._y, wb._z, 0, bb._x, bb._y, bb._z, 0, 0, 0, 0, 1, Mb), Mb
+      static LookDirectionRHToRef(tt, jt, bt) {
+        const dt = ot.sI[2];
+        return pt.CrossToRef(jt, tt, dt), nt.FromValuesToRef(dt._x, dt._y, dt._z, 0, jt._x, jt._y, jt._z, 0, tt._x, tt._y, tt._z, 0, 0, 0, 0, 1, bt), bt
       }
-      static OrthoLH(bb, wb, Mb, eb, Hb) {
-        const pb = new Eb;
-        return Eb.OrthoLHToRef(bb, wb, Mb, eb, pb, Hb), pb
+      static OrthoLH(tt, jt, bt, dt, qt) {
+        const Kt = new nt;
+        return nt.OrthoLHToRef(tt, jt, bt, dt, Kt, qt), Kt
       }
-      static OrthoLHToRef(bb, wb, Mb, eb, Hb, pb) {
-        const Vb = 2 / bb,
-          gb = 2 / wb,
-          lb = 2 / (eb - Mb),
-          Lb = -(eb + Mb) / (eb - Mb);
-        return Eb.FromValuesToRef(Vb, 0, 0, 0, 0, gb, 0, 0, 0, 0, lb, 0, 0, 0, Lb, 1, Hb), pb && Hb.multiplyToRef(sb, Hb), Hb._updateIdentityStatus(1 === Vb && 1 === gb && 1 === lb && 0 === Lb), Hb
+      static OrthoLHToRef(tt, jt, bt, dt, qt, Kt) {
+        const Wt = 2 / tt,
+          Dt = 2 / jt,
+          Qt = 2 / (dt - bt),
+          Ct = -(dt + bt) / (dt - bt);
+        return nt.FromValuesToRef(Wt, 0, 0, 0, 0, Dt, 0, 0, 0, 0, Qt, 0, 0, 0, Ct, 1, qt), Kt && qt.multiplyToRef(it, qt), qt._updateIdentityStatus(1 === Wt && 1 === Dt && 1 === Qt && 0 === Ct), qt
       }
-      static OrthoOffCenterLH(bb, wb, Mb, eb, Hb, pb, Vb) {
-        const gb = new Eb;
-        return Eb.OrthoOffCenterLHToRef(bb, wb, Mb, eb, Hb, pb, gb, Vb), gb
+      static OrthoOffCenterLH(tt, jt, bt, dt, qt, Kt, Wt) {
+        const Dt = new nt;
+        return nt.OrthoOffCenterLHToRef(tt, jt, bt, dt, qt, Kt, Dt, Wt), Dt
       }
-      static OrthoOffCenterLHToRef(bb, wb, Mb, eb, Hb, pb, Vb, gb) {
-        const lb = 2 / (wb - bb),
-          Lb = 2 / (eb - Mb),
-          Ib = 2 / (pb - Hb),
-          Ob = -(pb + Hb) / (pb - Hb),
-          Ub = (bb + wb) / (bb - wb),
-          tb = (eb + Mb) / (Mb - eb);
-        return Eb.FromValuesToRef(lb, 0, 0, 0, 0, Lb, 0, 0, 0, 0, Ib, 0, Ub, tb, Ob, 1, Vb), gb && Vb.multiplyToRef(sb, Vb), Vb.markAsUpdated(), Vb
+      static OrthoOffCenterLHToRef(tt, jt, bt, dt, qt, Kt, Wt, Dt) {
+        const Qt = 2 / (jt - tt),
+          Ct = 2 / (dt - bt),
+          Jt = 2 / (Kt - qt),
+          Vt = -(Kt + qt) / (Kt - qt),
+          pt = (tt + jt) / (tt - jt),
+          It = (dt + bt) / (bt - dt);
+        return nt.FromValuesToRef(Qt, 0, 0, 0, 0, Ct, 0, 0, 0, 0, Jt, 0, pt, It, Vt, 1, Wt), Dt && Wt.multiplyToRef(it, Wt), Wt.markAsUpdated(), Wt
       }
-      static ObliqueOffCenterLHToRef(bb, wb, Mb, eb, Hb, pb, Vb, gb, lb, Lb, Ib) {
-        const Ob = -Vb * Math.cos(gb),
-          Ub = -Vb * Math.sin(gb);
-        return Eb.TranslationToRef(0, 0, -lb, Fb.Matrix[1]), Eb.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, Ob, Ub, 1, 0, 0, 0, 0, 1, Fb.Matrix[0]), Fb.Matrix[1].multiplyToRef(Fb.Matrix[0], Fb.Matrix[0]), Eb.TranslationToRef(0, 0, lb, Fb.Matrix[1]), Fb.Matrix[0].multiplyToRef(Fb.Matrix[1], Fb.Matrix[0]), Eb.OrthoOffCenterLHToRef(bb, wb, Mb, eb, Hb, pb, Lb, Ib), Fb.Matrix[0].multiplyToRef(Lb, Lb), Lb
+      static ObliqueOffCenterLHToRef(tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt, Ct, Jt) {
+        const Vt = -Wt * Math.cos(Dt),
+          pt = -Wt * Math.sin(Dt);
+        return nt.TranslationToRef(0, 0, -Qt, ot.Matrix[1]), nt.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, Vt, pt, 1, 0, 0, 0, 0, 1, ot.Matrix[0]), ot.Matrix[1].multiplyToRef(ot.Matrix[0], ot.Matrix[0]), nt.TranslationToRef(0, 0, Qt, ot.Matrix[1]), ot.Matrix[0].multiplyToRef(ot.Matrix[1], ot.Matrix[0]), nt.OrthoOffCenterLHToRef(tt, jt, bt, dt, qt, Kt, Ct, Jt), ot.Matrix[0].multiplyToRef(Ct, Ct), Ct
       }
-      static OrthoOffCenterRH(bb, wb, Mb, eb, Hb, pb, Vb) {
-        const gb = new Eb;
-        return Eb.OrthoOffCenterRHToRef(bb, wb, Mb, eb, Hb, pb, gb, Vb), gb
+      static OrthoOffCenterRH(tt, jt, bt, dt, qt, Kt, Wt) {
+        const Dt = new nt;
+        return nt.OrthoOffCenterRHToRef(tt, jt, bt, dt, qt, Kt, Dt, Wt), Dt
       }
-      static OrthoOffCenterRHToRef(bb, wb, Mb, eb, Hb, pb, Vb, gb) {
-        return Eb.OrthoOffCenterLHToRef(bb, wb, Mb, eb, Hb, pb, Vb, gb), Vb._m[10] *= -1, Vb
+      static OrthoOffCenterRHToRef(tt, jt, bt, dt, qt, Kt, Wt, Dt) {
+        return nt.OrthoOffCenterLHToRef(tt, jt, bt, dt, qt, Kt, Wt, Dt), Wt._m[10] *= -1, Wt
       }
-      static ObliqueOffCenterRHToRef(bb, wb, Mb, eb, Hb, pb, Vb, gb, lb, Lb, Ib) {
-        const Ob = Vb * Math.cos(gb),
-          Ub = Vb * Math.sin(gb);
-        return Eb.TranslationToRef(0, 0, lb, Fb.Matrix[1]), Eb.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, Ob, Ub, 1, 0, 0, 0, 0, 1, Fb.Matrix[0]), Fb.Matrix[1].multiplyToRef(Fb.Matrix[0], Fb.Matrix[0]), Eb.TranslationToRef(0, 0, -lb, Fb.Matrix[1]), Fb.Matrix[0].multiplyToRef(Fb.Matrix[1], Fb.Matrix[0]), Eb.OrthoOffCenterRHToRef(bb, wb, Mb, eb, Hb, pb, Lb, Ib), Fb.Matrix[0].multiplyToRef(Lb, Lb), Lb
+      static ObliqueOffCenterRHToRef(tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt, Ct, Jt) {
+        const Vt = Wt * Math.cos(Dt),
+          pt = Wt * Math.sin(Dt);
+        return nt.TranslationToRef(0, 0, Qt, ot.Matrix[1]), nt.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, Vt, pt, 1, 0, 0, 0, 0, 1, ot.Matrix[0]), ot.Matrix[1].multiplyToRef(ot.Matrix[0], ot.Matrix[0]), nt.TranslationToRef(0, 0, -Qt, ot.Matrix[1]), ot.Matrix[0].multiplyToRef(ot.Matrix[1], ot.Matrix[0]), nt.OrthoOffCenterRHToRef(tt, jt, bt, dt, qt, Kt, Ct, Jt), ot.Matrix[0].multiplyToRef(Ct, Ct), Ct
       }
-      static PerspectiveLH(bb, wb, Mb, eb, Hb) {
-        let pb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        const Vb = new Eb,
-          gb = 2 * Mb / bb,
-          lb = 2 * Mb / wb,
-          Lb = (eb + Mb) / (eb - Mb),
-          Ib = -2 * eb * Mb / (eb - Mb),
-          Ob = Math.tan(pb);
-        return Eb.FromValuesToRef(gb, 0, 0, 0, 0, lb, 0, Ob, 0, 0, Lb, 1, 0, 0, Ib, 0, Vb), Hb && Vb.multiplyToRef(sb, Vb), Vb._updateIdentityStatus(!1), Vb
+      static PerspectiveLH(tt, jt, bt, dt, qt) {
+        let Kt = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const Wt = new nt,
+          Dt = 2 * bt / tt,
+          Qt = 2 * bt / jt,
+          Ct = (dt + bt) / (dt - bt),
+          Jt = -2 * dt * bt / (dt - bt),
+          Vt = Math.tan(Kt);
+        return nt.FromValuesToRef(Dt, 0, 0, 0, 0, Qt, 0, Vt, 0, 0, Ct, 1, 0, 0, Jt, 0, Wt), qt && Wt.multiplyToRef(it, Wt), Wt._updateIdentityStatus(!1), Wt
       }
-      static PerspectiveFovLH(bb, wb, Mb, eb, Hb) {
-        let pb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          Vb = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const gb = new Eb;
-        return Eb.PerspectiveFovLHToRef(bb, wb, Mb, eb, gb, !0, Hb, pb, Vb), gb
+      static PerspectiveFovLH(tt, jt, bt, dt, qt) {
+        let Kt = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          Wt = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        const Dt = new nt;
+        return nt.PerspectiveFovLHToRef(tt, jt, bt, dt, Dt, !0, qt, Kt, Wt), Dt
       }
-      static PerspectiveFovLHToRef(bb, wb, Mb, eb, Hb) {
-        let pb = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          Vb = arguments.length > 6 ? arguments[6] : void 0,
-          gb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          lb = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const Lb = Mb,
-          Ib = eb,
-          Ob = 1 / Math.tan(.5 * bb),
-          Ub = pb ? Ob / wb : Ob,
-          tb = pb ? Ob : Ob * wb,
-          Cb = lb && 0 === Lb ? -1 : 0 !== Ib ? (Ib + Lb) / (Ib - Lb) : 1,
-          Fb = lb && 0 === Lb ? 2 * Ib : 0 !== Ib ? -2 * Ib * Lb / (Ib - Lb) : -2 * Lb,
-          Bb = Math.tan(gb);
-        return Eb.FromValuesToRef(Ub, 0, 0, 0, 0, tb, 0, Bb, 0, 0, Cb, 1, 0, 0, Fb, 0, Hb), Vb && Hb.multiplyToRef(sb, Hb), Hb._updateIdentityStatus(!1), Hb
+      static PerspectiveFovLHToRef(tt, jt, bt, dt, qt) {
+        let Kt = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Wt = arguments.length > 6 ? arguments[6] : void 0,
+          Dt = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
+          Qt = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+        const Ct = bt,
+          Jt = dt,
+          Vt = 1 / Math.tan(.5 * tt),
+          pt = Kt ? Vt / jt : Vt,
+          It = Kt ? Vt : Vt * jt,
+          Tt = Qt && 0 === Ct ? -1 : 0 !== Jt ? (Jt + Ct) / (Jt - Ct) : 1,
+          ot = Qt && 0 === Ct ? 2 * Jt : 0 !== Jt ? -2 * Jt * Ct / (Jt - Ct) : -2 * Ct,
+          rt = Math.tan(Dt);
+        return nt.FromValuesToRef(pt, 0, 0, 0, 0, It, 0, rt, 0, 0, Tt, 1, 0, 0, ot, 0, qt), Wt && qt.multiplyToRef(it, qt), qt._updateIdentityStatus(!1), qt
       }
-      static PerspectiveFovReverseLHToRef(bb, wb, Mb, eb, Hb) {
-        let pb = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          Vb = arguments.length > 6 ? arguments[6] : void 0,
-          gb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
-        const lb = 1 / Math.tan(.5 * bb),
-          Lb = pb ? lb / wb : lb,
-          Ib = pb ? lb : lb * wb,
-          Ob = Math.tan(gb);
-        return Eb.FromValuesToRef(Lb, 0, 0, 0, 0, Ib, 0, Ob, 0, 0, -Mb, 1, 0, 0, 1, 0, Hb), Vb && Hb.multiplyToRef(sb, Hb), Hb._updateIdentityStatus(!1), Hb
+      static PerspectiveFovReverseLHToRef(tt, jt, bt, dt, qt) {
+        let Kt = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Wt = arguments.length > 6 ? arguments[6] : void 0,
+          Dt = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
+        const Qt = 1 / Math.tan(.5 * tt),
+          Ct = Kt ? Qt / jt : Qt,
+          Jt = Kt ? Qt : Qt * jt,
+          Vt = Math.tan(Dt);
+        return nt.FromValuesToRef(Ct, 0, 0, 0, 0, Jt, 0, Vt, 0, 0, -bt, 1, 0, 0, 1, 0, qt), Wt && qt.multiplyToRef(it, qt), qt._updateIdentityStatus(!1), qt
       }
-      static PerspectiveFovRH(bb, wb, Mb, eb, Hb) {
-        let pb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          Vb = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const gb = new Eb;
-        return Eb.PerspectiveFovRHToRef(bb, wb, Mb, eb, gb, !0, Hb, pb, Vb), gb
+      static PerspectiveFovRH(tt, jt, bt, dt, qt) {
+        let Kt = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          Wt = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        const Dt = new nt;
+        return nt.PerspectiveFovRHToRef(tt, jt, bt, dt, Dt, !0, qt, Kt, Wt), Dt
       }
-      static PerspectiveFovRHToRef(bb, wb, Mb, eb, Hb) {
-        let pb = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          Vb = arguments.length > 6 ? arguments[6] : void 0,
-          gb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          lb = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const Lb = Mb,
-          Ib = eb,
-          Ob = 1 / Math.tan(.5 * bb),
-          Ub = pb ? Ob / wb : Ob,
-          tb = pb ? Ob : Ob * wb,
-          Cb = lb && 0 === Lb ? 1 : 0 !== Ib ? -(Ib + Lb) / (Ib - Lb) : -1,
-          Fb = lb && 0 === Lb ? 2 * Ib : 0 !== Ib ? -2 * Ib * Lb / (Ib - Lb) : -2 * Lb,
-          Bb = Math.tan(gb);
-        return Eb.FromValuesToRef(Ub, 0, 0, 0, 0, tb, 0, Bb, 0, 0, Cb, -1, 0, 0, Fb, 0, Hb), Vb && Hb.multiplyToRef(sb, Hb), Hb._updateIdentityStatus(!1), Hb
+      static PerspectiveFovRHToRef(tt, jt, bt, dt, qt) {
+        let Kt = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Wt = arguments.length > 6 ? arguments[6] : void 0,
+          Dt = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
+          Qt = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+        const Ct = bt,
+          Jt = dt,
+          Vt = 1 / Math.tan(.5 * tt),
+          pt = Kt ? Vt / jt : Vt,
+          It = Kt ? Vt : Vt * jt,
+          Tt = Qt && 0 === Ct ? 1 : 0 !== Jt ? -(Jt + Ct) / (Jt - Ct) : -1,
+          ot = Qt && 0 === Ct ? 2 * Jt : 0 !== Jt ? -2 * Jt * Ct / (Jt - Ct) : -2 * Ct,
+          rt = Math.tan(Dt);
+        return nt.FromValuesToRef(pt, 0, 0, 0, 0, It, 0, rt, 0, 0, Tt, -1, 0, 0, ot, 0, qt), Wt && qt.multiplyToRef(it, qt), qt._updateIdentityStatus(!1), qt
       }
-      static PerspectiveFovReverseRHToRef(bb, wb, Mb, eb, Hb) {
-        let pb = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          Vb = arguments.length > 6 ? arguments[6] : void 0,
-          gb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
-        const lb = 1 / Math.tan(.5 * bb),
-          Lb = pb ? lb / wb : lb,
-          Ib = pb ? lb : lb * wb,
-          Ob = Math.tan(gb);
-        return Eb.FromValuesToRef(Lb, 0, 0, 0, 0, Ib, 0, Ob, 0, 0, -Mb, -1, 0, 0, -1, 0, Hb), Vb && Hb.multiplyToRef(sb, Hb), Hb._updateIdentityStatus(!1), Hb
+      static PerspectiveFovReverseRHToRef(tt, jt, bt, dt, qt) {
+        let Kt = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Wt = arguments.length > 6 ? arguments[6] : void 0,
+          Dt = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
+        const Qt = 1 / Math.tan(.5 * tt),
+          Ct = Kt ? Qt / jt : Qt,
+          Jt = Kt ? Qt : Qt * jt,
+          Vt = Math.tan(Dt);
+        return nt.FromValuesToRef(Ct, 0, 0, 0, 0, Jt, 0, Vt, 0, 0, -bt, -1, 0, 0, -1, 0, qt), Wt && qt.multiplyToRef(it, qt), qt._updateIdentityStatus(!1), qt
       }
-      static GetFinalMatrix(bb, wb, Mb, eb, Hb, pb) {
-        const Vb = bb.width,
-          gb = bb.height,
-          lb = bb.x,
-          Lb = bb.y,
-          Ib = Eb.FromValues(Vb / 2, 0, 0, 0, 0, -gb / 2, 0, 0, 0, 0, pb - Hb, 0, lb + Vb / 2, gb / 2 + Lb, Hb, 1),
-          Ob = new Eb;
-        return wb.multiplyToRef(Mb, Ob), Ob.multiplyToRef(eb, Ob), Ob.multiplyToRef(Ib, Ob)
+      static GetFinalMatrix(tt, jt, bt, dt, qt, Kt) {
+        const Wt = tt.width,
+          Dt = tt.height,
+          Qt = tt.x,
+          Ct = tt.y,
+          Jt = nt.FromValues(Wt / 2, 0, 0, 0, 0, -Dt / 2, 0, 0, 0, 0, Kt - qt, 0, Qt + Wt / 2, Dt / 2 + Ct, qt, 1),
+          Vt = new nt;
+        return jt.multiplyToRef(bt, Vt), Vt.multiplyToRef(dt, Vt), Vt.multiplyToRef(Jt, Vt)
       }
-      static GetAsMatrix2x2(bb) {
-        const wb = bb.m,
-          Mb = [wb[0], wb[1], wb[4], wb[5]];
-        return pb.c.MatrixUse64Bits ? Mb : new Float32Array(Mb)
+      static GetAsMatrix2x2(tt) {
+        const jt = tt.m,
+          bt = [jt[0], jt[1], jt[4], jt[5]];
+        return Kt.b.MatrixUse64Bits ? bt : new Float32Array(bt)
       }
-      static GetAsMatrix3x3(bb) {
-        const wb = bb.m,
-          Mb = [wb[0], wb[1], wb[2], wb[4], wb[5], wb[6], wb[8], wb[9], wb[10]];
-        return pb.c.MatrixUse64Bits ? Mb : new Float32Array(Mb)
+      static GetAsMatrix3x3(tt) {
+        const jt = tt.m,
+          bt = [jt[0], jt[1], jt[2], jt[4], jt[5], jt[6], jt[8], jt[9], jt[10]];
+        return Kt.b.MatrixUse64Bits ? bt : new Float32Array(bt)
       }
-      static Transpose(bb) {
-        const wb = new Eb;
-        return Eb.TransposeToRef(bb, wb), wb
+      static Transpose(tt) {
+        const jt = new nt;
+        return nt.TransposeToRef(tt, jt), jt
       }
-      static TransposeToRef(bb, wb) {
-        const Mb = bb.m,
-          eb = Mb[0],
-          Hb = Mb[4],
-          pb = Mb[8],
-          Vb = Mb[12],
-          gb = Mb[1],
-          lb = Mb[5],
-          Lb = Mb[9],
-          Ib = Mb[13],
-          Ob = Mb[2],
-          Ub = Mb[6],
-          tb = Mb[10],
-          Cb = Mb[14],
-          Eb = Mb[3],
-          Fb = Mb[7],
-          Bb = Mb[11],
-          sb = Mb[15],
-          mb = wb._m;
-        return mb[0] = eb, mb[1] = Hb, mb[2] = pb, mb[3] = Vb, mb[4] = gb, mb[5] = lb, mb[6] = Lb, mb[7] = Ib, mb[8] = Ob, mb[9] = Ub, mb[10] = tb, mb[11] = Cb, mb[12] = Eb, mb[13] = Fb, mb[14] = Bb, mb[15] = sb, wb.markAsUpdated(), wb._updateIdentityStatus(bb._isIdentity, bb._isIdentityDirty), wb
+      static TransposeToRef(tt, jt) {
+        const bt = tt.m,
+          dt = bt[0],
+          qt = bt[4],
+          Kt = bt[8],
+          Wt = bt[12],
+          Dt = bt[1],
+          Qt = bt[5],
+          Ct = bt[9],
+          Jt = bt[13],
+          Vt = bt[2],
+          pt = bt[6],
+          It = bt[10],
+          Tt = bt[14],
+          nt = bt[3],
+          ot = bt[7],
+          rt = bt[11],
+          it = bt[15],
+          Rt = jt._m;
+        return Rt[0] = dt, Rt[1] = qt, Rt[2] = Kt, Rt[3] = Wt, Rt[4] = Dt, Rt[5] = Qt, Rt[6] = Ct, Rt[7] = Jt, Rt[8] = Vt, Rt[9] = pt, Rt[10] = It, Rt[11] = Tt, Rt[12] = nt, Rt[13] = ot, Rt[14] = rt, Rt[15] = it, jt.markAsUpdated(), jt._updateIdentityStatus(tt._isIdentity, tt._isIdentityDirty), jt
       }
-      static Reflection(bb) {
-        const wb = new Eb;
-        return Eb.ReflectionToRef(bb, wb), wb
+      static Reflection(tt) {
+        const jt = new nt;
+        return nt.ReflectionToRef(tt, jt), jt
       }
-      static ReflectionToRef(bb, wb) {
-        bb.normalize();
-        const Mb = bb.normal.x,
-          eb = bb.normal.y,
-          Hb = bb.normal.z,
-          pb = -2 * Mb,
-          Vb = -2 * eb,
-          gb = -2 * Hb;
-        return Eb.FromValuesToRef(pb * Mb + 1, Vb * Mb, gb * Mb, 0, pb * eb, Vb * eb + 1, gb * eb, 0, pb * Hb, Vb * Hb, gb * Hb + 1, 0, pb * bb.d, Vb * bb.d, gb * bb.d, 1, wb), wb
+      static ReflectionToRef(tt, jt) {
+        tt.normalize();
+        const bt = tt.normal.x,
+          dt = tt.normal.y,
+          qt = tt.normal.z,
+          Kt = -2 * bt,
+          Wt = -2 * dt,
+          Dt = -2 * qt;
+        return nt.FromValuesToRef(Kt * bt + 1, Wt * bt, Dt * bt, 0, Kt * dt, Wt * dt + 1, Dt * dt, 0, Kt * qt, Wt * qt, Dt * qt + 1, 0, Kt * tt.d, Wt * tt.d, Dt * tt.d, 1, jt), jt
       }
-      static FromXYZAxesToRef(bb, wb, Mb, eb) {
-        return Eb.FromValuesToRef(bb._x, bb._y, bb._z, 0, wb._x, wb._y, wb._z, 0, Mb._x, Mb._y, Mb._z, 0, 0, 0, 0, 1, eb), eb
+      static FromXYZAxesToRef(tt, jt, bt, dt) {
+        return nt.FromValuesToRef(tt._x, tt._y, tt._z, 0, jt._x, jt._y, jt._z, 0, bt._x, bt._y, bt._z, 0, 0, 0, 0, 1, dt), dt
       }
-      static FromQuaternionToRef(bb, wb) {
-        const Mb = bb._x * bb._x,
-          eb = bb._y * bb._y,
-          Hb = bb._z * bb._z,
-          pb = bb._x * bb._y,
-          Vb = bb._z * bb._w,
-          gb = bb._z * bb._x,
-          lb = bb._y * bb._w,
-          Lb = bb._y * bb._z,
-          Ib = bb._x * bb._w;
-        return wb._m[0] = 1 - 2 * (eb + Hb), wb._m[1] = 2 * (pb + Vb), wb._m[2] = 2 * (gb - lb), wb._m[3] = 0, wb._m[4] = 2 * (pb - Vb), wb._m[5] = 1 - 2 * (Hb + Mb), wb._m[6] = 2 * (Lb + Ib), wb._m[7] = 0, wb._m[8] = 2 * (gb + lb), wb._m[9] = 2 * (Lb - Ib), wb._m[10] = 1 - 2 * (eb + Mb), wb._m[11] = 0, wb._m[12] = 0, wb._m[13] = 0, wb._m[14] = 0, wb._m[15] = 1, wb.markAsUpdated(), wb
+      static FromQuaternionToRef(tt, jt) {
+        const bt = tt._x * tt._x,
+          dt = tt._y * tt._y,
+          qt = tt._z * tt._z,
+          Kt = tt._x * tt._y,
+          Wt = tt._z * tt._w,
+          Dt = tt._z * tt._x,
+          Qt = tt._y * tt._w,
+          Ct = tt._y * tt._z,
+          Jt = tt._x * tt._w;
+        return jt._m[0] = 1 - 2 * (dt + qt), jt._m[1] = 2 * (Kt + Wt), jt._m[2] = 2 * (Dt - Qt), jt._m[3] = 0, jt._m[4] = 2 * (Kt - Wt), jt._m[5] = 1 - 2 * (qt + bt), jt._m[6] = 2 * (Ct + Jt), jt._m[7] = 0, jt._m[8] = 2 * (Dt + Qt), jt._m[9] = 2 * (Ct - Jt), jt._m[10] = 1 - 2 * (dt + bt), jt._m[11] = 0, jt._m[12] = 0, jt._m[13] = 0, jt._m[14] = 0, jt._m[15] = 1, jt.markAsUpdated(), jt
       }
     }
-    Eb._IdentityReadOnly = Eb.Identity();
-    class Fb {}
-    Fb.YC = (0, Hb.f)(11, Ub.Zero), Fb.Matrix = (0, Hb.f)(2, Eb.Identity), Fb.Quaternion = (0, Hb.f)(3, Cb.Zero);
-    class Bb {}
-    Bb.Vector2 = (0, Hb.f)(3, Ob.Zero), Bb.YC = (0, Hb.f)(13, Ub.Zero), Bb.Vector4 = (0, Hb.f)(3, tb.Zero), Bb.Quaternion = (0, Hb.f)(3, Cb.Zero), Bb.Matrix = (0, Hb.f)(8, Eb.Identity);
-    const sb = Eb.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, .5, 0, 0, 0, .5, 1);
-    let mb = !1;
+    nt._IdentityReadOnly = nt.Identity();
+    class ot {}
+    ot.sI = (0, qt.g)(11, pt.Zero), ot.Matrix = (0, qt.g)(2, nt.Identity), ot.Quaternion = (0, qt.g)(3, Tt.Zero);
+    class rt {}
+    rt.Vector2 = (0, qt.g)(3, Vt.Zero), rt.sI = (0, qt.g)(13, pt.Zero), rt.Vector4 = (0, qt.g)(3, It.Zero), rt.Quaternion = (0, qt.g)(3, Tt.Zero), rt.Matrix = (0, qt.g)(8, nt.Identity);
+    const it = nt.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, .5, 0, 0, 0, .5, 1);
+    let Rt = !1;
 
-    function hb() {
-      mb || (mb = !0, Object.defineProperties(Ob.prototype, {
+    function zt() {
+      Rt || (Rt = !0, Object.defineProperties(Vt.prototype, {
         dimension: {
           value: [2]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(Ub.prototype, {
+      }), Object.defineProperties(pt.prototype, {
         dimension: {
           value: [3]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(tb.prototype, {
+      }), Object.defineProperties(It.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(Cb.prototype, {
+      }), Object.defineProperties(Tt.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(Eb.prototype, {
+      }), Object.defineProperties(nt.prototype, {
         dimension: {
           value: [4, 4]
         },
         rank: {
           value: 2
         }
-      }), (0, Lb.e)("BABYLON.Vector2", Ob), (0, Lb.e)("BABYLON.Vector3", Ub), (0, Lb.e)("BABYLON.Vector4", tb), (0, Lb.e)("BABYLON.Matrix", Eb))
+      }), (0, Ct.g)("BABYLON.Vector2", Vt), (0, Ct.g)("BABYLON.Vector3", pt), (0, Ct.g)("BABYLON.Vector4", It), (0, Ct.g)("BABYLON.Matrix", nt))
     }
   },
-  38318: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Vb
+  38578: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Wt
     });
-    const eb = "undefined" !== typeof WeakRef;
-    class Hb {
-      constructor(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Mb = arguments.length > 2 ? arguments[2] : void 0,
-          eb = arguments.length > 3 ? arguments[3] : void 0;
-        this.initialize(bb, wb, Mb, eb)
+    const dt = "undefined" !== typeof WeakRef;
+    class qt {
+      constructor(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bt = arguments.length > 2 ? arguments[2] : void 0,
+          dt = arguments.length > 3 ? arguments[3] : void 0;
+        this.initialize(tt, jt, bt, dt)
       }
-      initialize(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Mb = arguments.length > 2 ? arguments[2] : void 0,
-          eb = arguments.length > 3 ? arguments[3] : void 0;
-        return this.mask = bb, this.skipNextObservers = wb, this.target = Mb, this.currentTarget = eb, this
+      initialize(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bt = arguments.length > 2 ? arguments[2] : void 0,
+          dt = arguments.length > 3 ? arguments[3] : void 0;
+        return this.mask = tt, this.skipNextObservers = jt, this.target = bt, this.currentTarget = dt, this
       }
     }
-    class pb {
-      constructor(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.callback = bb, this.mask = wb, this.scope = Mb, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
+    class Kt {
+      constructor(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        this.callback = tt, this.mask = jt, this.scope = bt, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
       }
       remove() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._remove && this._remove(bb)
+        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._remove && this._remove(tt)
       }
     }
-    class Vb {
-      static FromPromise(bb, wb) {
-        const Mb = new Vb;
-        return bb.then((bb => {
-          Mb.notifyObservers(bb)
-        })).catch((bb => {
-          if (!wb) throw bb;
-          wb.notifyObservers(bb)
-        })), Mb
+    class Wt {
+      static FromPromise(tt, jt) {
+        const bt = new Wt;
+        return tt.then((tt => {
+          bt.notifyObservers(tt)
+        })).catch((tt => {
+          if (!jt) throw tt;
+          jt.notifyObservers(tt)
+        })), bt
       }
       get observers() {
         return this._observers
       }
-      constructor(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.notifyIfTriggered = wb, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new Hb(0), bb && (this._onObserverAdded = bb)
+      constructor(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.notifyIfTriggered = jt, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new qt(0), tt && (this._onObserverAdded = tt)
       }
-      add(bb) {
-        let wb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          Mb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (!bb) return null;
-        const Hb = new pb(bb, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
-        Hb.unregisterOnNextCall = Mb, wb ? this._observers.unshift(Hb) : this._observers.push(Hb), this._onObserverAdded && this._onObserverAdded(Hb), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(Hb, this._lastNotifiedValue);
-        const Vb = eb ? new WeakRef(this) : {
+      add(tt) {
+        let jt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          bt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (!tt) return null;
+        const qt = new Kt(tt, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
+        qt.unregisterOnNextCall = bt, jt ? this._observers.unshift(qt) : this._observers.push(qt), this._onObserverAdded && this._onObserverAdded(qt), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(qt, this._lastNotifiedValue);
+        const Wt = dt ? new WeakRef(this) : {
           deref: () => this
         };
-        return Hb._remove = function() {
-          let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          const wb = Vb.deref();
-          wb && (bb ? wb.remove(Hb) : wb._remove(Hb))
-        }, Hb
+        return qt._remove = function() {
+          let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          const jt = Wt.deref();
+          jt && (tt ? jt.remove(qt) : jt._remove(qt))
+        }, qt
       }
-      addOnce(bb) {
-        return this.add(bb, void 0, void 0, void 0, !0)
+      addOnce(tt) {
+        return this.add(tt, void 0, void 0, void 0, !0)
       }
-      remove(bb) {
-        if (!bb) return !1;
-        bb._remove = null;
-        return -1 !== this._observers.indexOf(bb) && (this._deferUnregister(bb), !0)
+      remove(tt) {
+        if (!tt) return !1;
+        tt._remove = null;
+        return -1 !== this._observers.indexOf(tt) && (this._deferUnregister(tt), !0)
       }
-      removeCallback(bb, wb) {
-        for (let Mb = 0; Mb < this._observers.length; Mb++) {
-          const eb = this._observers[Mb];
-          if (!eb._willBeUnregistered && (eb.callback === bb && (!wb || wb === eb.scope))) return this._deferUnregister(eb), !0
+      removeCallback(tt, jt) {
+        for (let bt = 0; bt < this._observers.length; bt++) {
+          const dt = this._observers[bt];
+          if (!dt._willBeUnregistered && (dt.callback === tt && (!jt || jt === dt.scope))) return this._deferUnregister(dt), !0
         }
         return !1
       }
-      _deferUnregister(bb) {
-        bb._willBeUnregistered || (this._numObserversMarkedAsDeleted++, bb.unregisterOnNextCall = !1, bb._willBeUnregistered = !0, setTimeout((() => {
-          this._remove(bb)
+      _deferUnregister(tt) {
+        tt._willBeUnregistered || (this._numObserversMarkedAsDeleted++, tt.unregisterOnNextCall = !1, tt._willBeUnregistered = !0, setTimeout((() => {
+          this._remove(tt)
         }), 0))
       }
-      _remove(bb) {
-        let wb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!bb) return !1;
-        const Mb = this._observers.indexOf(bb);
-        return -1 !== Mb && (wb && this._numObserversMarkedAsDeleted--, this._observers.splice(Mb, 1), !0)
+      _remove(tt) {
+        let jt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!tt) return !1;
+        const bt = this._observers.indexOf(tt);
+        return -1 !== bt && (jt && this._numObserversMarkedAsDeleted--, this._observers.splice(bt, 1), !0)
       }
-      makeObserverTopPriority(bb) {
-        this._remove(bb, !1), this._observers.unshift(bb)
+      makeObserverTopPriority(tt) {
+        this._remove(tt, !1), this._observers.unshift(tt)
       }
-      makeObserverBottomPriority(bb) {
-        this._remove(bb, !1), this._observers.push(bb)
+      makeObserverBottomPriority(tt) {
+        this._remove(tt, !1), this._observers.push(tt)
       }
-      notifyObservers(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          Mb = arguments.length > 2 ? arguments[2] : void 0,
-          eb = arguments.length > 3 ? arguments[3] : void 0,
-          Hb = arguments.length > 4 ? arguments[4] : void 0;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = bb), !this._observers.length) return !0;
-        const pb = this._eventState;
-        pb.mask = wb, pb.target = Mb, pb.currentTarget = eb, pb.skipNextObservers = !1, pb.lastReturnValue = bb, pb.userInfo = Hb;
-        for (const Vb of this._observers)
-          if (!Vb._willBeUnregistered && (Vb.mask & wb && (Vb.unregisterOnNextCall && this._deferUnregister(Vb), Vb.scope ? pb.lastReturnValue = Vb.callback.apply(Vb.scope, [bb, pb]) : pb.lastReturnValue = Vb.callback(bb, pb)), pb.skipNextObservers)) return !1;
+      notifyObservers(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          bt = arguments.length > 2 ? arguments[2] : void 0,
+          dt = arguments.length > 3 ? arguments[3] : void 0,
+          qt = arguments.length > 4 ? arguments[4] : void 0;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = tt), !this._observers.length) return !0;
+        const Kt = this._eventState;
+        Kt.mask = jt, Kt.target = bt, Kt.currentTarget = dt, Kt.skipNextObservers = !1, Kt.lastReturnValue = tt, Kt.userInfo = qt;
+        for (const Wt of this._observers)
+          if (!Wt._willBeUnregistered && (Wt.mask & jt && (Wt.unregisterOnNextCall && this._deferUnregister(Wt), Wt.scope ? Kt.lastReturnValue = Wt.callback.apply(Wt.scope, [tt, Kt]) : Kt.lastReturnValue = Wt.callback(tt, Kt)), Kt.skipNextObservers)) return !1;
         return !0
       }
-      notifyObserver(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = wb), bb._willBeUnregistered) return;
-        const eb = this._eventState;
-        eb.mask = Mb, eb.skipNextObservers = !1, bb.unregisterOnNextCall && this._deferUnregister(bb), bb.callback(wb, eb)
+      notifyObserver(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = jt), tt._willBeUnregistered) return;
+        const dt = this._eventState;
+        dt.mask = bt, dt.skipNextObservers = !1, tt.unregisterOnNextCall && this._deferUnregister(tt), tt.callback(jt, dt)
       }
       hasObservers() {
         return this._observers.length - this._numObserversMarkedAsDeleted > 0
       }
       clear() {
         for (; this._observers.length;) {
-          const bb = this._observers.pop();
-          bb && (bb._remove = null)
+          const tt = this._observers.pop();
+          tt && (tt._remove = null)
         }
         this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
       }
@@ -2905,17 +2905,17 @@ export const modules = {
         this._hasNotified = !1, this._lastNotifiedValue = void 0
       }
       clone() {
-        const bb = new Vb;
-        return bb._observers = this._observers.slice(0), bb
+        const tt = new Wt;
+        return tt._observers = this._observers.slice(0), tt
       }
       hasSpecificMask() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
-        for (const wb of this._observers)
-          if (wb.mask & bb || wb.mask === bb) return !0;
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
+        for (const jt of this._observers)
+          if (jt.mask & tt || jt.mask === tt) return !0;
         return !1
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

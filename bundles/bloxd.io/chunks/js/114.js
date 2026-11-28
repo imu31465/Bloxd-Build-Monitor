@@ -1,341 +1,341 @@
 export const id = 114;
 export const ids = [114];
 export const modules = {
-  5776: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      default: () => ab
+  5655: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      default: () => Xt
     });
-    var eb = Mb(64),
-      Hb = Mb(1696),
-      pb = Mb(382),
-      Vb = Mb(1309),
-      gb = Mb(1799),
-      lb = Mb(1333),
-      Lb = Mb(1720),
-      Ib = Mb(1677),
-      Ob = Mb(3872);
-    const Ub = {
+    var dt = bt(44),
+      qt = bt(1616),
+      Kt = bt(348),
+      Wt = bt(1256),
+      Dt = bt(1720),
+      Qt = bt(1295),
+      Ct = bt(1639),
+      Jt = bt(1590),
+      Vt = bt(3750);
+    const pt = {
       retries: 2,
       minTimeout: 2e3
     };
-    var tb = Mb(1168),
-      Cb = Mb(1793),
-      Eb = Mb(1179),
-      Fb = Mb(2116),
-      Bb = Mb(1259),
-      sb = Mb(1301),
-      mb = Mb(4881),
-      hb = Mb(1468),
-      zb = Mb(1616),
-      Xb = Mb(1686),
-      xb = Mb(3813),
-      jb = Mb(3826),
-      Kb = Mb(5783),
-      rb = Mb(3121),
-      Rb = Mb(1159),
-      Db = Mb.n(Rb),
-      cb = Mb(1475),
-      Yb = Mb(5789),
-      Zb = Mb(26),
-      fb = Mb(2142),
-      Ab = Mb(5011),
-      Wb = Mb(2218),
-      Jb = Mb(4985),
-      Sb = Mb(110),
-      Nb = Mb(5405),
-      vb = Mb(1364);
-    const Qb = [Kb];
+    var It = bt(1122),
+      Tt = bt(1716),
+      nt = bt(1136),
+      ot = bt(2037),
+      rt = bt(1204),
+      it = bt(1246),
+      Rt = bt(4743),
+      zt = bt(1427),
+      lt = bt(1545),
+      Bt = bt(1600),
+      Yt = bt(3697),
+      Nt = bt(3708),
+      vt = bt(5661),
+      Ot = bt(3007),
+      St = bt(1116),
+      Mt = bt.n(St),
+      Ht = bt(1434),
+      ct = bt(5668),
+      st = bt(16),
+      mt = bt(2063),
+      et = bt(4880),
+      Ut = bt(2156),
+      Gt = bt(4856),
+      xt = bt(75),
+      ht = bt(5295),
+      Zt = bt(1317);
+    const Pt = [vt];
 
-    function Gb(bb) {
+    function ut(tt) {
       let {
-        icon: wb,
-        label: Mb,
-        value: eb
-      } = bb;
-      return (0, vb.jsxs)("div", {
+        icon: jt,
+        label: bt,
+        value: dt
+      } = tt;
+      return (0, Zt.jsxs)("div", {
         className: "PlayerProfileStat",
-        children: [(0, vb.jsx)(cb.b, {
-          name: wb,
+        children: [(0, Zt.jsx)(Ht.d, {
+          name: jt,
           className: "PlayerProfileStatIcon"
-        }), (0, vb.jsxs)("div", {
+        }), (0, Zt.jsxs)("div", {
           className: "PlayerProfileStatText",
-          children: [(0, vb.jsx)("div", {
+          children: [(0, Zt.jsx)("div", {
             className: "PlayerProfileStatLabel SmallTextLight",
-            children: Mb
-          }), (0, vb.jsx)("div", {
+            children: bt
+          }), (0, Zt.jsx)("div", {
             className: "PlayerProfileStatValue",
-            children: eb
+            children: dt
           })]
         })]
       })
     }
 
-    function qb(bb) {
+    function gt(tt) {
       let {
-        profile: wb
-      } = bb;
+        profile: jt
+      } = tt;
       const {
-        t: Mb,
-        selectedLanguage: eb
-      } = (0, Bb.C)();
-      let Hb = Mb("homePage:profileUnknown");
-      if (wb.lastOnline) {
-        const bb = (0, Bb.l)(eb.code, "homePage:profileTimeAgo");
-        Hb = Mb("homePage:profileTimeAgo", {
-          time: (0, pb.ib)(bb, wb.lastOnline, Date.now())
+        t: bt,
+        selectedLanguage: dt
+      } = (0, rt.J)();
+      let qt = bt("homePage:profileUnknown");
+      if (jt.lastOnline) {
+        const tt = (0, rt.r)(dt.code, "homePage:profileTimeAgo");
+        qt = bt("homePage:profileTimeAgo", {
+          time: (0, Kt.eb)(tt, jt.lastOnline, Date.now())
         })
       }
-      let Vb = Mb("homePage:profileUnknown");
-      return wb.accountCreatedAt && (Vb = new Date(wb.accountCreatedAt).toLocaleDateString(void 0, {
+      let Wt = bt("homePage:profileUnknown");
+      return jt.accountCreatedAt && (Wt = new Date(jt.accountCreatedAt).toLocaleDateString(void 0, {
         year: "numeric",
         month: "short",
         day: "numeric"
-      })), (0, vb.jsxs)("div", {
+      })), (0, Zt.jsxs)("div", {
         className: "PlayerProfileStats",
-        children: [(0, vb.jsx)(Gb, {
+        children: [(0, Zt.jsx)(ut, {
           icon: "hourglass",
-          label: Mb("homePage:profileTimePlayed"),
-          value: (0, Ab.c)(wb.totalPlayMinutes)
-        }), (0, vb.jsx)(Gb, {
+          label: bt("homePage:profileTimePlayed"),
+          value: (0, et.e)(jt.totalPlayMinutes)
+        }), (0, Zt.jsx)(ut, {
           icon: "wifi",
-          label: Mb("homePage:profileLastOnline"),
-          value: Hb
-        }), (0, vb.jsx)(Gb, {
+          label: bt("homePage:profileLastOnline"),
+          value: qt
+        }), (0, Zt.jsx)(ut, {
           icon: "calendar",
-          label: Mb("homePage:profileJoined"),
-          value: Vb
+          label: bt("homePage:profileJoined"),
+          value: Wt
         })]
       })
     }
 
-    function ab() {
+    function Xt() {
       const {
-        t: bb
-      } = (0, Bb.C)(), wb = (0, Xb.useNavigatePreserveSearch)(), Mb = (0, tb.h)(), {
-        playerName: Kb,
-        playerUrlName: Rb
-      } = (0, Hb.E)(), Ab = (0, Hb.v)(), Gb = (0, Vb.e)(Ab.pathname), ab = Gb && ("urlId" in Gb ? `urlId:${Gb.urlId}` : `name:${Gb.lowerCaseName}`), ib = (0, eb.useRef)(ab);
-      ib.current = ab;
+        t: tt
+      } = (0, rt.J)(), jt = (0, Bt.useNavigatePreserveSearch)(), bt = (0, It.g)(), {
+        playerName: vt,
+        playerUrlName: St
+      } = (0, qt.C)(), et = (0, qt.r)(), ut = (0, Wt.f)(et.pathname), Xt = ut && ("urlId" in ut ? `urlId:${ut.urlId}` : `name:${ut.lowerCaseName}`), Et = (0, dt.useRef)(Xt);
+      Et.current = Xt;
       const {
-        userContext: ub,
-        isUserContextUpdating: db
-      } = (0, Eb.e)(), Pb = (0, eb.useRef)(null), nb = (0, eb.useRef)(null), yb = (0, eb.useRef)(null), ob = (0, eb.useRef)(!1), Tb = (0, eb.useRef)((0, pb.jc)(Qb)), [kb, bw] = (0, eb.useState)((() => {
-        const bb = Gb && jb.d.peek(ub, Gb);
-        return bb ? {
+        userContext: Ft,
+        isUserContextUpdating: yt
+      } = (0, nt.d)(), Lt = (0, dt.useRef)(null), kt = (0, dt.useRef)(null), ft = (0, dt.useRef)(null), wt = (0, dt.useRef)(!1), At = (0, dt.useRef)((0, Kt.hc)(Pt)), [tj, jj] = (0, dt.useState)((() => {
+        const tt = ut && Nt.c.peek(Ft, ut);
+        return tt ? {
           status: "loaded",
-          profile: bb,
-          playerKey: ab
+          profile: tt,
+          playerKey: Xt
         } : {
           status: "loading"
         }
-      })), [ww, Mw] = (0, eb.useState)(0);
-      (0, eb.useEffect)(xb.i, []), (0, eb.useEffect)((() => {
-        fb.gameBridge.send("leaveGame", {
+      })), [bj, dj] = (0, dt.useState)(0);
+      (0, dt.useEffect)(Yt.f, []), (0, dt.useEffect)((() => {
+        mt.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), Zb.c.set({
+        }), st.e.set({
           gameState: "landingPage",
           openEverythingMenuName: null,
           openInGameMenuName: null
         })
-      }), [Ab.key]);
-      const ew = () => {
-        const bb = (0, Xb.getPreviousLocation)();
-        null === bb || bb.startsWith("/play") ? (0, Xb.navigateToHomePage)() : wb(-1)
+      }), [et.key]);
+      const qj = () => {
+        const tt = (0, Bt.getPreviousLocation)();
+        null === tt || tt.startsWith("/play") ? (0, Bt.navigateToHomePage)() : jt(-1)
       };
-      (0, Nb.e)(ew), (0, eb.useEffect)((() => {
-        var bb;
-        if (db) return;
-        if (!Gb) return void bw({
+      (0, ht.b)(qj), (0, dt.useEffect)((() => {
+        var tt;
+        if (yt) return;
+        if (!ut) return void jj({
           status: "notFound",
-          playerKey: ab
+          playerKey: Xt
         });
-        const wb = "urlId" in Gb && (null === (bb = nb.current) || void 0 === bb ? void 0 : bb.urlId) === Gb.urlId && yb.current === ub;
-        if (wb && ob.current) return;
-        const Mb = wb ? null : jb.d.peek(ub, Gb);
-        let eb = !1;
-        const Hb = bb => "loaded" === bb.status && (bb.playerKey === ab || "urlId" in Gb && bb.profile.urlId === Gb.urlId);
-        return Mb ? (yb.current = ub, ob.current = !1, bw({
+        const jt = "urlId" in ut && (null === (tt = kt.current) || void 0 === tt ? void 0 : tt.urlId) === ut.urlId && ft.current === Ft;
+        if (jt && wt.current) return;
+        const bt = jt ? null : Nt.c.peek(Ft, ut);
+        let dt = !1;
+        const qt = tt => "loaded" === tt.status && (tt.playerKey === Xt || "urlId" in ut && tt.profile.urlId === ut.urlId);
+        return bt ? (ft.current = Ft, wt.current = !1, jj({
           status: "loaded",
-          profile: Mb,
-          playerKey: ab
-        }), jb.d.invalidate(Gb)) : bw((bb => Hb(bb) ? bb : {
+          profile: bt,
+          playerKey: Xt
+        }), Nt.c.invalidate(ut)) : jj((tt => qt(tt) ? tt : {
           status: "loading"
-        })), async function(bb, wb) {
-          if ("lowerCaseName" in wb && wb.lowerCaseName.length > lb.g) return {
+        })), async function(tt, jt) {
+          if ("lowerCaseName" in jt && jt.lowerCaseName.length > Qt.f) return {
             status: "notFound"
           };
           try {
             return {
               status: "loaded",
-              profile: await Ib.e.getPlayerProfile(bb, wb, Ub)
+              profile: await Jt.c.getPlayerProfile(tt, jt, pt)
             }
-          } catch (Mb) {
-            return (0, Ob.e)(Mb) ? {
+          } catch (bt) {
+            return (0, Vt.e)(bt) ? {
               status: "notFound"
-            } : (console.error("Failed to load user profile", Mb), {
+            } : (console.error("Failed to load user profile", bt), {
               status: "failed"
             })
           }
-        }(ub, Gb).then((bb => {
-          eb || ("loaded" === bb.status && (yb.current = ub, ob.current = !0), bw((wb => "failed" === bb.status && Hb(wb) ? wb : {
-            ...bb,
-            playerKey: ab
+        }(Ft, ut).then((tt => {
+          dt || ("loaded" === tt.status && (ft.current = Ft, wt.current = !0), jj((jt => "failed" === tt.status && qt(jt) ? jt : {
+            ...tt,
+            playerKey: Xt
           })))
         })), () => {
-          eb = !0
+          dt = !0
         }
-      }), [db, ab, ub, ww]);
-      const Hw = "loading" === kb.status || kb.playerKey === ab || "loaded" === kb.status && !!Gb && "urlId" in Gb && kb.profile.urlId === Gb.urlId ? kb : {
+      }), [yt, Xt, Ft, bj]);
+      const Kj = "loading" === tj.status || tj.playerKey === Xt || "loaded" === tj.status && !!ut && "urlId" in ut && tj.profile.urlId === ut.urlId ? tj : {
           status: "loading"
         },
-        pw = "loaded" === Hw.status ? Hw.profile : null,
-        Vw = "loading" === Hw.status ? null : function(bb) {
-          if ("loaded" === bb.status) {
+        Wj = "loaded" === Kj.status ? Kj.profile : null,
+        Dj = "loading" === Kj.status ? null : function(tt) {
+          if ("loaded" === tt.status) {
             const {
-              profile: wb
-            } = bb;
-            return (0, Lb.L)({
-              urlId: wb.urlId,
-              name: wb.player.name,
-              ranks: wb.player.ranks,
-              socialLinks: wb.socialLinks
+              profile: jt
+            } = tt;
+            return (0, Ct.K)({
+              urlId: jt.urlId,
+              name: jt.player.name,
+              ranks: jt.player.ranks,
+              socialLinks: jt.socialLinks
             })
           }
-          return "notFound" === bb.status ? (0, Lb._)() : null
-        }(Hw),
-        gw = null !== pw && void 0 !== pw && pw.urlId ? (0, Vb.g)({
-          urlId: pw.urlId,
-          name: pw.player.name
+          return "notFound" === tt.status ? (0, Ct.S)() : null
+        }(Kj),
+        aj = null !== Wj && void 0 !== Wj && Wj.urlId ? (0, Wt.g)({
+          urlId: Wj.urlId,
+          name: Wj.player.name
         }) : null;
-      (0, Cb.d)(gw);
-      const lw = null !== pw && void 0 !== pw && pw.player.cosmetics.profileEffect ? rb.h[pw.player.cosmetics.profileEffect] : void 0,
-        Lw = null !== pw && !db && ub.getPlayerName().toLowerCase() === pw.player.name.toLowerCase(),
-        Iw = (0, Wb.e)(null === pw || void 0 === pw ? void 0 : pw.player.name),
-        Ow = Lw && ub.playerHasRank("youtuber");
-      nb.current = pw;
-      const Uw = (0, eb.useCallback)((() => {
-          Gb && (jb.d.invalidate(Gb), jb.d.get(ub, Gb).then((bb => {
-            ib.current === ab && (ob.current = !0, bw({
+      (0, Tt.i)(aj);
+      const Qj = null !== Wj && void 0 !== Wj && Wj.player.cosmetics.profileEffect ? Ot.e[Wj.player.cosmetics.profileEffect] : void 0,
+        Cj = null !== Wj && !yt && Ft.getPlayerName().toLowerCase() === Wj.player.name.toLowerCase(),
+        Jj = (0, Ut.b)(null === Wj || void 0 === Wj ? void 0 : Wj.player.name),
+        Vj = Cj && Ft.playerHasRank("youtuber");
+      kt.current = Wj;
+      const pj = (0, dt.useCallback)((() => {
+          ut && (Nt.c.invalidate(ut), Nt.c.get(Ft, ut).then((tt => {
+            Et.current === Xt && (wt.current = !0, jj({
               status: "loaded",
-              profile: bb,
-              playerKey: ab
+              profile: tt,
+              playerKey: Xt
             }))
-          })).catch((bb => {
-            console.error("Failed to refresh user profile", bb)
+          })).catch((tt => {
+            console.error("Failed to refresh user profile", tt)
           })))
-        }), [ab, ub]),
-        tw = (0, eb.useCallback)((() => {
-          var bb;
-          const wb = nb.current;
-          return !(!wb || null === (bb = Pb.current) || void 0 === bb || !bb.isReady()) && (Pb.current.setAllCosmetics(wb.player.cosmetics), !0)
+        }), [Xt, Ft]),
+        Ij = (0, dt.useCallback)((() => {
+          var tt;
+          const jt = kt.current;
+          return !(!jt || null === (tt = Lt.current) || void 0 === tt || !tt.isReady()) && (Lt.current.setAllCosmetics(jt.player.cosmetics), !0)
         }), []);
-      return (0, eb.useEffect)((() => {
-        if (!pw) return;
-        let bb, wb = !1;
-        const Mb = () => {
-          wb || tw() || (bb = setTimeout(Mb, 100))
+      return (0, dt.useEffect)((() => {
+        if (!Wj) return;
+        let tt, jt = !1;
+        const bt = () => {
+          jt || Ij() || (tt = setTimeout(bt, 100))
         };
-        return Mb(), () => {
-          wb = !0, clearTimeout(bb)
+        return bt(), () => {
+          jt = !0, clearTimeout(tt)
         }
-      }), [pw, tw]), (0, vb.jsxs)("div", {
-        className: Db()("PlayerProfile", {
-          PlayerProfilePortrait: Mb
+      }), [Wj, Ij]), (0, Zt.jsxs)("div", {
+        className: Mt()("PlayerProfile", {
+          PlayerProfilePortrait: bt
         }),
-        children: [Vw && (0, vb.jsx)(gb.d, {
-          meta: Vw
-        }), (0, vb.jsxs)("div", {
+        children: [Dj && (0, Zt.jsx)(Dt.d, {
+          meta: Dj
+        }), (0, Zt.jsxs)("div", {
           className: "PlayerProfileBackgroundContainer",
-          children: [lw && (0, vb.jsx)(lw, {}), !lw && (0, vb.jsx)("div", {
+          children: [Qj && (0, Zt.jsx)(Qj, {}), !Qj && (0, Zt.jsx)("div", {
             className: "PlayerProfileBackground",
             style: {
-              backgroundImage: `url(${Tb.current})`
+              backgroundImage: `url(${At.current})`
             }
           })]
-        }), (0, vb.jsxs)("div", {
+        }), (0, Zt.jsxs)("div", {
           className: "PlayerProfileHeader",
-          children: [(0, vb.jsx)(zb.b, {
-            onClick: ew,
-            children: bb("general:back")
-          }), pw && !db && !Lw && Sb.featureFlags.useSocialFeatures && (0, vb.jsx)("div", {
+          children: [(0, Zt.jsx)(lt.d, {
+            onClick: qj,
+            children: tt("general:back")
+          }), Wj && !yt && !Cj && xt.featureFlags.useSocialFeatures && (0, Zt.jsx)("div", {
             className: "PlayerProfileExclusionActions",
-            children: (0, vb.jsx)(Jb.c, {
-              playerName: pw.player.name,
+            children: (0, Zt.jsx)(Gt.d, {
+              playerName: Wj.player.name,
               className: "SmallTextLight"
             })
           })]
-        }), "loading" === Hw.status && (0, vb.jsx)("div", {
+        }), "loading" === Kj.status && (0, Zt.jsx)("div", {
           className: "PlayerProfileCentredMessage",
-          children: (0, vb.jsx)(hb.c, {})
-        }), ("notFound" === Hw.status || "failed" === Hw.status) && (0, vb.jsxs)("div", {
+          children: (0, Zt.jsx)(zt.b, {})
+        }), ("notFound" === Kj.status || "failed" === Kj.status) && (0, Zt.jsxs)("div", {
           className: "PlayerProfileCentredMessage PlayerProfileError",
-          children: [(0, vb.jsx)(cb.b, {
+          children: [(0, Zt.jsx)(Ht.d, {
             name: "face-dizzy"
-          }), (0, vb.jsx)("div", {
+          }), (0, Zt.jsx)("div", {
             className: "PlayerProfileErrorText",
-            children: "notFound" === Hw.status ? bb("socialBar:playerNotFound", {
-              playerName: null !== Rb && void 0 !== Rb ? Rb : Kb
-            }) : bb("playerProfile:loadFailed")
-          }), "failed" === Hw.status && (0, vb.jsx)(zb.f, {
+            children: "notFound" === Kj.status ? tt("socialBar:playerNotFound", {
+              playerName: null !== St && void 0 !== St ? St : vt
+            }) : tt("playerProfile:loadFailed")
+          }), "failed" === Kj.status && (0, Zt.jsx)(lt.f, {
             onClick: () => {
-              Mw((bb => bb + 1))
+              dj((tt => tt + 1))
             },
-            children: bb("general:tryAgain")
+            children: tt("general:tryAgain")
           })]
-        }), pw && (0, vb.jsxs)("div", {
+        }), Wj && (0, Zt.jsxs)("div", {
           className: "PlayerProfileContent",
-          children: [(0, vb.jsxs)("div", {
+          children: [(0, Zt.jsxs)("div", {
             className: "PlayerProfileLeft",
-            children: [(0, vb.jsx)("div", {
+            children: [(0, Zt.jsx)("div", {
               className: "PlayerProfileName FullyFancyText",
-              children: (0, vb.jsx)(Fb.d, {
-                text: (0, sb.r)(pw.player.ranks, pw.player.name, pw.player.nameColour),
-                friendBadgeFor: Iw ? pw.player.name : void 0
+              children: (0, Zt.jsx)(ot.b, {
+                text: (0, it.v)(Wj.player.ranks, Wj.player.name, Wj.player.nameColour),
+                friendBadgeFor: Jj ? Wj.player.name : void 0
               })
-            }), (0, vb.jsx)("div", {
+            }), (0, Zt.jsx)("div", {
               className: "PlayerProfileModel",
-              children: (0, vb.jsx)(eb.Suspense, {
-                fallback: (0, vb.jsx)("div", {
+              children: (0, Zt.jsx)(dt.Suspense, {
+                fallback: (0, Zt.jsx)("div", {
                   className: "PlayerProfileModelLoading",
-                  children: (0, vb.jsx)(hb.c, {})
+                  children: (0, Zt.jsx)(zt.b, {})
                 }),
-                children: (0, vb.jsx)(xb.e, {
-                  ref: Pb,
+                children: (0, Zt.jsx)(Yt.b, {
+                  ref: Lt,
                   onReady: () => {
-                    tw()
+                    Ij()
                   }
                 })
               })
             })]
-          }), (0, vb.jsxs)("div", {
+          }), (0, Zt.jsxs)("div", {
             className: "PlayerProfileRight",
-            children: [(0, vb.jsx)(qb, {
-              profile: pw
-            }), (pw.socialLinks.length > 0 || Ow) && (0, vb.jsx)(Yb.c, {
-              socialLinks: pw.socialLinks,
-              editable: Ow,
-              userContext: ub,
-              onLinksUpdated: Uw
-            }), (0, vb.jsxs)("div", {
+            children: [(0, Zt.jsx)(gt, {
+              profile: Wj
+            }), (Wj.socialLinks.length > 0 || Vj) && (0, Zt.jsx)(ct.b, {
+              socialLinks: Wj.socialLinks,
+              editable: Vj,
+              userContext: Ft,
+              onLinksUpdated: pj
+            }), (0, Zt.jsxs)("div", {
               className: "PlayerProfileGames",
-              children: [(0, vb.jsx)("div", {
+              children: [(0, Zt.jsx)("div", {
                 className: "PlayerProfileGamesTitle SmallTextBold",
-                children: bb("homePage:profileReleasedGames")
-              }), 0 === pw.releasedGames.length && (0, vb.jsx)("div", {
+                children: tt("homePage:profileReleasedGames")
+              }), 0 === Wj.releasedGames.length && (0, Zt.jsx)("div", {
                 className: "PlayerProfileNoGames",
-                children: bb("homePage:profileNoReleasedGames")
-              }), pw.releasedGames.length > 0 && (0, vb.jsx)("div", {
+                children: tt("homePage:profileNoReleasedGames")
+              }), Wj.releasedGames.length > 0 && (0, Zt.jsx)("div", {
                 className: "PlayerProfileGamesGrid",
-                children: pw.releasedGames.map((bb => (0, vb.jsx)(mb.f, {
+                children: Wj.releasedGames.map((tt => (0, Zt.jsx)(Rt.d, {
                   source: {
                     type: "preview",
-                    preview: bb
+                    preview: tt
                   },
                   gameWidth: "100%",
                   useLongRatio: !0,
                   hideFavourites: !0,
                   entrySource: "other"
-                }, bb.schematicId)))
+                }, tt.schematicId)))
               })]
             })]
           })]
@@ -343,21 +343,21 @@ export const modules = {
       })
     }
   },
-  5789: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Fb
+  5668: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => ot
     });
-    var eb = Mb(1159),
-      Hb = Mb.n(eb),
-      pb = Mb(5480),
-      Vb = Mb(1259),
-      gb = Mb(1475),
-      lb = Mb(1616),
-      Lb = Mb(1677),
-      Ib = Mb(1504),
-      Ob = Mb(3666),
-      Ub = Mb(1364);
-    const tb = {
+    var dt = bt(1116),
+      qt = bt.n(dt),
+      Kt = bt(5374),
+      Wt = bt(1204),
+      Dt = bt(1434),
+      Qt = bt(1545),
+      Ct = bt(1590),
+      Jt = bt(1461),
+      Vt = bt(3534),
+      pt = bt(1317);
+    const It = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -385,163 +385,163 @@ export const modules = {
       }
     };
 
-    function Cb(bb) {
+    function Tt(tt) {
       let {
-        platform: wb
-      } = bb;
-      const Mb = "youtube" === wb;
-      return (0, Ub.jsxs)("span", {
-        className: Hb()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: Mb
+        platform: jt
+      } = tt;
+      const bt = "youtube" === jt;
+      return (0, pt.jsxs)("span", {
+        className: qt()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: bt
         }),
-        children: [Mb && (0, Ub.jsx)(Ob.e, {
+        children: [bt && (0, pt.jsx)(Vt.b, {
           variant: "white"
-        }), !Mb && (0, Ub.jsx)(gb.b, {
-          name: tb[wb].icon,
+        }), !bt && (0, pt.jsx)(Dt.d, {
+          name: It[jt].icon,
           kit: "brands"
         })]
       })
     }
 
-    function Eb(bb) {
+    function nt(tt) {
       let {
-        platform: wb,
-        link: Mb,
-        editable: eb,
-        userContext: Hb,
-        onLinksUpdated: Ob
-      } = bb;
+        platform: jt,
+        link: bt,
+        editable: dt,
+        userContext: qt,
+        onLinksUpdated: Vt
+      } = tt;
       const {
-        t: Eb
-      } = (0, Vb.C)(), Fb = tb[wb];
-      if (!Mb && !eb) return null;
+        t: nt
+      } = (0, Wt.J)(), ot = It[jt];
+      if (!bt && !dt) return null;
 
-      function Bb() {
-        var bb;
-        if (!Hb || !Ob) return;
-        Ib.NotificationProvider.showInputPopup({
+      function rt() {
+        var tt;
+        if (!qt || !Vt) return;
+        Jt.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: Fb.name
+              platform: ot.name
             }
           },
-          prefixText: pb.B[wb],
+          prefixText: Kt.s[jt],
           placeholderText: "playBloxd",
-          initialValue: null !== (bb = null === Mb || void 0 === Mb ? void 0 : Mb.handle) && void 0 !== bb ? bb : "",
+          initialValue: null !== (tt = null === bt || void 0 === bt ? void 0 : bt.handle) && void 0 !== tt ? tt : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: Mb ? "general:remove" : void 0
-        }).getResult().then((async bb => {
-          if ("notificationTornDown" !== bb && null !== bb) try {
-            "submit" === bb.type ? await Lb.e.setSocialLink(Hb, wb, bb.value) : await Lb.e.clearSocialLink(Hb, wb), Ob()
-          } catch (Mb) {
-            console.error("Failed to update social link", Mb), Ib.NotificationProvider.showAlertPopup({
-              title: Mb.errorMessageForUser,
+          secondaryButtonText: bt ? "general:remove" : void 0
+        }).getResult().then((async tt => {
+          if ("notificationTornDown" !== tt && null !== tt) try {
+            "submit" === tt.type ? await Ct.c.setSocialLink(qt, jt, tt.value) : await Ct.c.clearSocialLink(qt, jt), Vt()
+          } catch (bt) {
+            console.error("Failed to update social link", bt), Jt.NotificationProvider.showAlertPopup({
+              title: bt.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (Mb) {
-        const bb = `@${Mb.handle}`;
-        return (0, Ub.jsxs)("a", {
+      if (bt) {
+        const tt = `@${bt.handle}`;
+        return (0, pt.jsxs)("a", {
           className: "PlayerProfileSocialLink",
           style: {
-            background: Fb.color
+            background: ot.color
           },
-          href: Mb.profileUrl,
+          href: bt.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, Ub.jsxs)("div", {
+          children: [(0, pt.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, Ub.jsx)(Cb, {
-              platform: wb
-            }), (0, Ub.jsx)("span", {
+            children: [(0, pt.jsx)(Tt, {
+              platform: jt
+            }), (0, pt.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, Ub.jsx)("span", {
+              children: (0, pt.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: bb
+                children: tt
               })
             })]
-          }), eb && (0, Ub.jsx)("button", {
+          }), dt && (0, pt.jsx)("button", {
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, lb.bb)({
+            ...(0, Qt.V)({
               stopPropagation: !0
             }),
-            onClick: bb => {
-              bb.stopPropagation(), bb.preventDefault(), Bb()
+            onClick: tt => {
+              tt.stopPropagation(), tt.preventDefault(), rt()
             },
-            children: (0, Ub.jsx)(gb.b, {
+            children: (0, pt.jsx)(Dt.d, {
               name: "pen-to-square"
             })
-          }), !eb && (0, Ub.jsx)("span", {
+          }), !dt && (0, pt.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, Ub.jsx)(gb.b, {
+            children: (0, pt.jsx)(Dt.d, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, Ub.jsxs)("button", {
+      return (0, pt.jsxs)("button", {
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          background: Fb.color
+          background: ot.color
         },
-        ...(0, lb.bb)(),
+        ...(0, Qt.V)(),
         onClick: () => {
-          Bb()
+          rt()
         },
-        children: [(0, Ub.jsx)(Cb, {
-          platform: wb
-        }), (0, Ub.jsxs)("span", {
+        children: [(0, pt.jsx)(Tt, {
+          platform: jt
+        }), (0, pt.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, Ub.jsx)("span", {
+          children: [(0, pt.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: Fb.name
-          }), (0, Ub.jsx)("span", {
+            children: ot.name
+          }), (0, pt.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: Eb("homePage:profileSocialLinkAdd")
+            children: nt("homePage:profileSocialLinkAdd")
           })]
-        }), (0, Ub.jsx)("span", {
+        }), (0, pt.jsx)("span", {
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, Ub.jsx)(gb.b, {
+          children: (0, pt.jsx)(Dt.d, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function Fb(bb) {
+    function ot(tt) {
       let {
-        socialLinks: wb,
-        editable: Mb = !1,
-        userContext: eb,
-        onLinksUpdated: Hb
-      } = bb;
-      if (!Mb && 0 === wb.length) return null;
-      const Vb = new Map(wb.map((bb => [bb.platform, bb]))),
-        gb = Mb ? pb.y : wb.map((bb => bb.platform));
-      return (0, Ub.jsx)("div", {
+        socialLinks: jt,
+        editable: bt = !1,
+        userContext: dt,
+        onLinksUpdated: qt
+      } = tt;
+      if (!bt && 0 === jt.length) return null;
+      const Wt = new Map(jt.map((tt => [tt.platform, tt]))),
+        Dt = bt ? Kt.q : jt.map((tt => tt.platform));
+      return (0, pt.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, Ub.jsx)("div", {
+        children: (0, pt.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: gb.map((bb => (0, Ub.jsx)(Eb, {
-            platform: bb,
-            link: Vb.get(bb),
-            editable: Mb,
-            userContext: eb,
-            onLinksUpdated: Hb
-          }, bb)))
+          children: Dt.map((tt => (0, pt.jsx)(nt, {
+            platform: tt,
+            link: Wt.get(tt),
+            editable: bt,
+            userContext: dt,
+            onLinksUpdated: qt
+          }, tt)))
         })
       })
     }
   },
-  5783: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
+  5661: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

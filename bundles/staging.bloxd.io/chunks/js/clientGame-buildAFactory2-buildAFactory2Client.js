@@ -1,187 +1,187 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  37898: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Fb,
-      d: () => Bb,
-      e: () => Ub,
-      g: () => Ob
+  38134: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => ot,
+      f: () => rt,
+      j: () => pt,
+      m: () => Vt
     });
-    var eb = Mb(35320),
-      Hb = Mb(3531),
-      pb = Mb(3538),
-      Vb = Mb(10064),
-      gb = Mb(1611),
-      lb = Mb(64),
-      Lb = Mb(81),
-      Ib = Mb(1364);
+    var dt = bt(35445),
+      qt = bt(3398),
+      Kt = bt(3406),
+      Wt = bt(9865),
+      Dt = bt(1539),
+      Qt = bt(44),
+      Ct = bt(64),
+      Jt = bt(1317);
 
-    function Ob() {
-      var bb;
-      return (0, gb.h)(Hb.e, (0, Hb.x)()), (0, Ib.jsx)(Ib.Fragment, {
-        children: null === (bb = (0, Hb.x)()) || void 0 === bb ? void 0 : bb.content
+    function Vt() {
+      var tt;
+      return (0, Dt.j)(qt.g, (0, qt.y)()), (0, Jt.jsx)(Jt.Fragment, {
+        children: null === (tt = (0, qt.y)()) || void 0 === tt ? void 0 : tt.content
       })
     }
 
-    function Ub(bb) {
-      var wb;
+    function pt(tt) {
+      var jt;
       let {
-        show: Mb
-      } = bb;
-      (0, gb.h)(Hb.e, (0, Hb.x)());
-      const Lb = null === (wb = (0, Hb.x)()) || void 0 === wb ? void 0 : wb.menu;
-      return (0, lb.useEffect)((() => {
-        var bb;
-        Mb || (null === Lb || void 0 === Lb || null === (bb = Lb.onClose) || void 0 === bb || bb.call(Lb), (0, pb.l)())
-      }), [Mb, Lb]), (0, lb.useEffect)((() => Mb ? (0, Vb.g)(pb.u, pb.g) : void 0), [Mb]), (0, Ib.jsx)(eb.c, {
-        showing: Mb,
+        show: bt
+      } = tt;
+      (0, Dt.j)(qt.g, (0, qt.y)());
+      const Ct = null === (jt = (0, qt.y)()) || void 0 === jt ? void 0 : jt.menu;
+      return (0, Qt.useEffect)((() => {
+        var tt;
+        bt || (null === Ct || void 0 === Ct || null === (tt = Ct.onClose) || void 0 === tt || tt.call(Ct), (0, Kt.p)())
+      }), [bt, Ct]), (0, Qt.useEffect)((() => bt ? (0, Wt.g)(Kt.y, Kt.h) : void 0), [bt]), (0, Jt.jsx)(dt.c, {
+        showing: bt,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Lb || void 0 === Lb ? void 0 : Lb.content
+        children: null === Ct || void 0 === Ct ? void 0 : Ct.content
       })
     }
-    const tb = new Map,
-      Cb = new Set;
+    const It = new Map,
+      Tt = new Set;
 
-    function Eb(bb, wb) {
-      wb ? tb.set(bb, wb) : tb.delete(bb);
-      for (const Mb of Cb) Mb()
+    function nt(tt, jt) {
+      jt ? It.set(tt, jt) : It.delete(tt);
+      for (const bt of Tt) bt()
     }
 
-    function Fb(bb) {
+    function ot(tt) {
       let {
-        placement: wb = "bottom"
-      } = bb;
-      const Mb = (0, lb.useRef)(null);
-      return (0, lb.useLayoutEffect)((() => {
-        const bb = Mb.current;
-        return Eb(wb, bb), () => {
-          tb.get(wb) === bb && Eb(wb, null)
+        placement: jt = "bottom"
+      } = tt;
+      const bt = (0, Qt.useRef)(null);
+      return (0, Qt.useLayoutEffect)((() => {
+        const tt = bt.current;
+        return nt(jt, tt), () => {
+          It.get(jt) === tt && nt(jt, null)
         }
-      }), [wb]), (0, Ib.jsx)("div", {
-        ref: Mb,
-        id: `clientGameHud-${wb}`,
+      }), [jt]), (0, Jt.jsx)("div", {
+        ref: bt,
+        id: `clientGameHud-${jt}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Bb(bb) {
+    function rt(tt) {
       let {
-        children: wb,
-        placement: Mb = "bottom"
-      } = bb;
-      const [eb, Hb] = (0, lb.useState)((() => {
-        var bb;
-        return null !== (bb = tb.get(Mb)) && void 0 !== bb ? bb : null
+        children: jt,
+        placement: bt = "bottom"
+      } = tt;
+      const [dt, qt] = (0, Qt.useState)((() => {
+        var tt;
+        return null !== (tt = It.get(bt)) && void 0 !== tt ? tt : null
       }));
-      return (0, lb.useEffect)((() => {
-        const bb = () => {
-          var bb;
-          Hb(null !== (bb = tb.get(Mb)) && void 0 !== bb ? bb : null)
+      return (0, Qt.useEffect)((() => {
+        const tt = () => {
+          var tt;
+          qt(null !== (tt = It.get(bt)) && void 0 !== tt ? tt : null)
         };
-        return Cb.add(bb), bb(), () => {
-          Cb.delete(bb)
+        return Tt.add(tt), tt(), () => {
+          Tt.delete(tt)
         }
-      }), [Mb]), eb ? (0, Lb.createPortal)(wb, eb) : null
+      }), [bt]), dt ? (0, Ct.createPortal)(jt, dt) : null
     }
   },
-  35320: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => pb
+  35445: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Kt
     });
-    var eb = Mb(5387),
-      Hb = Mb(5395);
+    var dt = bt(5287),
+      qt = bt(5289);
 
-    function pb(bb) {
+    function Kt(tt) {
       let {
-        children: wb,
-        showing: Mb,
-        globallyUniqueKey: pb,
-        alwaysMountChildren: Vb = !1,
-        doGameplayStartStopOnShow: gb = !0,
-        keepsMovement: lb = !1
-      } = bb;
-      return (0, Hb.d)(!0, Mb, pb, lb), (0, eb.b)(gb, Mb), Mb || Vb ? wb : null
+        children: jt,
+        showing: bt,
+        globallyUniqueKey: Kt,
+        alwaysMountChildren: Wt = !1,
+        doGameplayStartStopOnShow: Dt = !0,
+        keepsMovement: Qt = !1
+      } = tt;
+      return (0, qt.c)(!0, bt, Kt, Qt), (0, dt.e)(Dt, bt), bt || Wt ? jt : null
     }
   },
-  10064: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => pb,
-      g: () => Hb
+  9865: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Kt,
+      g: () => qt
     });
-    let eb = null;
-    const Hb = function(bb) {
-        const wb = {
-          cycle: bb,
+    let dt = null;
+    const qt = function(tt) {
+        const jt = {
+          cycle: tt,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return eb = wb, () => {
-          eb === wb && (eb = null)
+        return dt = jt, () => {
+          dt === jt && (dt = null)
         }
       },
-      pb = () => {
-        var bb;
-        return null !== (bb = eb) && void 0 !== bb && bb.canCycle() ? eb.cycle : null
+      Kt = () => {
+        var tt;
+        return null !== (tt = dt) && void 0 !== tt && tt.canCycle() ? dt.cycle : null
       }
   },
-  38047: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Hb,
-      f: () => pb
+  38274: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => qt,
+      e: () => Kt
     });
-    const eb = new Map;
+    const dt = new Map;
 
-    function Hb(bb) {
-      var wb;
-      return null === bb ? null : null !== (wb = eb.get(bb)) && void 0 !== wb ? wb : null
+    function qt(tt) {
+      var jt;
+      return null === tt ? null : null !== (jt = dt.get(tt)) && void 0 !== jt ? jt : null
     }
 
-    function pb(bb, wb) {
-      return eb.set(bb, wb), () => {
-        eb.get(bb) === wb && eb.delete(bb)
+    function Kt(tt, jt) {
+      return dt.set(tt, jt), () => {
+        dt.get(tt) === jt && dt.delete(tt)
       }
     }
   },
-  39637: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      A: () => tb,
-      B: () => Xb,
-      E: () => jb,
-      I: () => zb,
-      J: () => hb,
-      M: () => Ub,
-      Q: () => Eb,
-      R: () => Bb,
-      T: () => Hb,
-      c: () => Ib,
-      g: () => lb,
-      i: () => mb,
-      l: () => Lb,
-      o: () => gb,
-      q: () => Vb,
-      u: () => pb,
-      w: () => xb
+  39880: (tt, jt, bt) => {
+    bt.d(jt, {
+      B: () => Bt,
+      E: () => Nt,
+      H: () => lt,
+      J: () => zt,
+      K: () => pt,
+      L: () => nt,
+      M: () => rt,
+      P: () => qt,
+      d: () => Jt,
+      g: () => Qt,
+      k: () => Rt,
+      n: () => Ct,
+      p: () => Dt,
+      r: () => Wt,
+      t: () => Kt,
+      x: () => Yt,
+      z: () => It
     });
-    var eb = Mb(5953);
+    var dt = bt(5835);
 
-    function Hb(bb) {
-      return Math.floor(bb).toLocaleString("en-US")
+    function qt(tt) {
+      return Math.floor(tt).toLocaleString("en-US")
     }
-    const pb = 2e3,
-      Vb = .005,
-      gb = .001,
-      lb = 2,
-      Lb = "Fluid Tank",
-      Ib = "Coolant Mixer",
-      Ob = 144;
+    const Kt = 2e3,
+      Wt = .005,
+      Dt = .001,
+      Qt = 2,
+      Ct = "Fluid Tank",
+      Jt = "Coolant Mixer",
+      Vt = 144;
 
-    function Ub(bb) {
-      const wb = bb.split("|")[0];
-      return (0, eb.j)(wb) ? wb === eb.e ? "cryo" : "water" : null
+    function pt(tt) {
+      const jt = tt.split("|")[0];
+      return (0, dt.i)(jt) ? jt === dt.c ? "cryo" : "water" : null
     }
-    const tb = [
+    const It = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -189,43 +189,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      Cb = 63;
+      Tt = 63;
 
-    function Eb(bb) {
-      let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const Mb = wb ? function(bb, wb, Mb) {
-        const eb = tb.findIndex((eb => {
-          let [Hb, pb, Vb] = eb;
-          return Hb === bb && pb === wb && Vb === Mb
+    function nt(tt) {
+      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const bt = jt ? function(tt, jt, bt) {
+        const dt = It.findIndex((dt => {
+          let [qt, Kt, Wt] = dt;
+          return qt === tt && Kt === jt && Wt === bt
         }));
-        return eb < 0 ? 0 : 1 << eb
-      }(wb[0], wb[1], wb[2]) : 0;
-      return "maker" === bb ? {
-        kind: bb,
-        faces: Mb
-      } : "user" === bb ? {
-        kind: bb,
-        faces: Cb & ~Mb
+        return dt < 0 ? 0 : 1 << dt
+      }(jt[0], jt[1], jt[2]) : 0;
+      return "maker" === tt ? {
+        kind: tt,
+        faces: bt
+      } : "user" === tt ? {
+        kind: tt,
+        faces: Tt & ~bt
       } : {
-        kind: bb,
-        faces: Cb
+        kind: tt,
+        faces: Tt
       }
     }
 
-    function Fb(bb) {
-      return "pipe" === bb || "tank" === bb || "maker" === bb
+    function ot(tt) {
+      return "pipe" === tt || "tank" === tt || "maker" === tt
     }
 
-    function Bb(bb, wb, Mb) {
-      return 0 !== (bb.faces & 1 << Mb) && 0 !== (wb.faces & 1 << (1 ^ Mb)) && (Fb(bb.kind) || Fb(wb.kind))
+    function rt(tt, jt, bt) {
+      return 0 !== (tt.faces & 1 << bt) && 0 !== (jt.faces & 1 << (1 ^ bt)) && (ot(tt.kind) || ot(jt.kind))
     }
-    const sb = (bb, wb, Mb, eb) => ({
-        input: bb,
-        inputAmount: eb,
-        output: wb,
-        outputAmount: Mb
+    const it = (tt, jt, bt, dt) => ({
+        input: tt,
+        inputAmount: dt,
+        output: jt,
+        outputAmount: bt
       }),
-      mb = {
+      Rt = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -244,7 +244,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [sb("Uranium Grit", "Uranium Pellet", 1, 12), sb("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [it("Uranium Grit", "Uranium Pellet", 1, 12), it("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -265,57 +265,57 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [sb("Biomass", "", 0, 1)],
+          recipes: [it("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: Ob,
+          cryoMade: Vt,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function hb(bb, wb) {
-      return 1e3 * (null !== wb && void 0 !== wb ? wb : 0) / bb.opMs
+    function zt(tt, jt) {
+      return 1e3 * (null !== jt && void 0 !== jt ? jt : 0) / tt.opMs
     }
 
-    function zb(bb) {
-      let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const Mb = hb(mb["Coolant Mixer"], Ob) * wb;
-      return bb <= 0 ? 0 : Math.ceil(bb / Mb - 1e-9)
+    function lt(tt) {
+      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const bt = zt(Rt["Coolant Mixer"], Vt) * jt;
+      return tt <= 0 ? 0 : Math.ceil(tt / bt - 1e-9)
     }
-    const Xb = "baf2Water",
-      xb = "baf2waterclose",
-      jb = "baf2wateropen"
+    const Bt = "baf2Water",
+      Yt = "baf2waterclose",
+      Nt = "baf2wateropen"
   },
-  39635: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Kb,
-      f: () => hb,
-      j: () => mb
+  39875: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => vt,
+      i: () => zt,
+      l: () => Rt
     });
-    var eb = Mb(5868),
-      Hb = Mb(5890),
-      pb = Mb(5953),
-      Vb = Mb(39637),
-      gb = Mb(5945);
-    const lb = (0, Vb.Q)("pipe"),
-      Lb = (0, Vb.Q)("tank"),
-      Ib = (0, Vb.Q)("port"),
-      Ob = "Reactor Port";
+    var dt = bt(5751),
+      qt = bt(5770),
+      Kt = bt(5835),
+      Wt = bt(39880),
+      Dt = bt(5830);
+    const Qt = (0, Wt.L)("pipe"),
+      Ct = (0, Wt.L)("tank"),
+      Jt = (0, Wt.L)("port"),
+      Vt = "Reactor Port";
 
-    function Ub(bb, wb, Mb) {
-      const eb = new Set([pb.f, pb.e, Ob, ...wb, ...Mb, ...bb ? [Vb.l] : []]);
+    function pt(tt, jt, bt) {
+      const dt = new Set([Kt.d, Kt.c, Vt, ...jt, ...bt, ...tt ? [Wt.n] : []]);
       return {
-        makers: new Set(wb),
-        roots: eb
+        makers: new Set(jt),
+        roots: dt
       }
     }
-    const tb = {
-        water: Ub(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Vb.c]),
-        cryo: Ub(!1, [Vb.c], [])
+    const It = {
+        water: pt(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Wt.d]),
+        cryo: pt(!1, [Wt.d], [])
       },
-      Cb = new Set([...tb.water.roots, ...tb.cryo.roots]),
-      Eb = {
+      Tt = new Set([...It.water.roots, ...It.cryo.roots]),
+      nt = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -323,120 +323,120 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      Fb = Hb.g.map((bb => Eb[bb])),
-      Bb = Fb.map((bb => {
-        let [wb, Mb, eb] = bb;
-        return Vb.A.findIndex((bb => {
-          let [Hb, pb, Vb] = bb;
-          return Hb === wb && pb === Mb && Vb === eb
+      ot = qt.d.map((tt => nt[tt])),
+      rt = ot.map((tt => {
+        let [jt, bt, dt] = tt;
+        return Wt.z.findIndex((tt => {
+          let [qt, Kt, Wt] = tt;
+          return qt === jt && Kt === bt && Wt === dt
         }))
       }));
 
-    function sb(bb) {
-      let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const Mb = eb.g[bb],
-        Hb = null === Mb || void 0 === Mb ? void 0 : Mb.meta.rootName,
-        Ub = tb[wb];
-      if (!Hb || !Ub.roots.has(Hb)) return null;
-      if ((0, pb.j)(Hb)) return (0, Vb.M)(Mb.name) === wb ? lb : null;
-      if (Hb === Vb.l) return Lb;
-      if (Hb === Ob) return Mb.name.endsWith("|Water") ? Ib : null;
-      const [Cb, Eb] = gb.d[(Mb.meta.rot || 1) - 1];
-      return (0, Vb.Q)(Ub.makers.has(Hb) ? "maker" : "user", [-Cb, 0, -Eb])
+    function it(tt) {
+      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const bt = dt.h[tt],
+        qt = null === bt || void 0 === bt ? void 0 : bt.meta.rootName,
+        pt = It[jt];
+      if (!qt || !pt.roots.has(qt)) return null;
+      if ((0, Kt.i)(qt)) return (0, Wt.K)(bt.name) === jt ? Qt : null;
+      if (qt === Wt.n) return Ct;
+      if (qt === Vt) return bt.name.endsWith("|Water") ? Jt : null;
+      const [Tt, nt] = Dt.f[(bt.meta.rot || 1) - 1];
+      return (0, Wt.L)(pt.makers.has(qt) ? "maker" : "user", [-Tt, 0, -nt])
     }
 
-    function mb(bb, wb, Mb, Hb) {
-      let pb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function Rt(tt, jt, bt, qt) {
+      let Kt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: gb
-      } = tb[pb];
-      return Fb.some(((Lb, Ib) => {
-        var Ob, Ub;
-        let [tb, Cb, Eb] = Lb;
-        const Fb = bb(wb + tb, Mb + Cb, Hb + Eb),
-          mb = sb(Fb, pb);
-        return null !== mb && gb.has(null !== (Ob = null === (Ub = eb.g[Fb]) || void 0 === Ub ? void 0 : Ub.meta.rootName) && void 0 !== Ob ? Ob : "") && !(0, Vb.R)(lb, mb, Bb[Ib])
+        makers: Dt
+      } = It[Kt];
+      return ot.some(((Ct, Jt) => {
+        var Vt, pt;
+        let [It, Tt, nt] = Ct;
+        const ot = tt(jt + It, bt + Tt, qt + nt),
+          Rt = it(ot, Kt);
+        return null !== Rt && Dt.has(null !== (Vt = null === (pt = dt.h[ot]) || void 0 === pt ? void 0 : pt.meta.rootName) && void 0 !== Vt ? Vt : "") && !(0, Wt.M)(Qt, Rt, rt[Jt])
       }))
     }
 
-    function hb(bb) {
-      const wb = eb.g[bb];
-      return wb ? (0, Vb.M)(wb.name) : null
+    function zt(tt) {
+      const jt = dt.h[tt];
+      return jt ? (0, Wt.K)(jt.name) : null
     }
-    let zb = null;
+    let lt = null;
 
-    function Xb(bb) {
-      if (!zb) {
-        zb = new Map;
-        for (const bb of ["water", "cryo"])
-          for (let wb = 0; wb < 64; wb++)
-            for (const Mb of [!1, !0]) zb.set((0, pb.l)(bb, wb, Mb), {
-              ht: bb,
-              mask: wb,
-              full: Mb
+    function Bt(tt) {
+      if (!lt) {
+        lt = new Map;
+        for (const tt of ["water", "cryo"])
+          for (let jt = 0; jt < 64; jt++)
+            for (const bt of [!1, !0]) lt.set((0, Kt.l)(tt, jt, bt), {
+              zp: tt,
+              mask: jt,
+              full: bt
             })
       }
-      return zb.get(bb)
+      return lt.get(tt)
     }
-    const xb = new Map(Array.from({
-      length: pb.h + 1
-    }, ((bb, wb) => [(0, pb.n)(wb), wb])));
+    const Yt = new Map(Array.from({
+      length: Kt.h + 1
+    }, ((tt, jt) => [(0, Kt.o)(jt), jt])));
 
-    function jb(bb, wb, Mb, Hb, pb, Vb) {
-      return Fb.some(((gb, lb) => {
-        var Lb, Ib, Ob;
-        let [Ub, tb, Cb] = gb;
-        if (0 === (Vb >> lb & 1)) return !1;
-        const Eb = null !== (Lb = null === (Ib = eb.g[bb(wb + Ub, Mb + tb, Hb + Cb)]) || void 0 === Ib ? void 0 : Ib.name) && void 0 !== Lb ? Lb : "",
-          Fb = Xb(Eb);
-        return Fb ? Fb.ht === pb && Fb.full : (null !== (Ob = function(bb) {
-          var wb;
-          return null !== (wb = xb.get(bb)) && void 0 !== wb ? wb : null
-        }(Eb)) && void 0 !== Ob ? Ob : 0) > 0
+    function Nt(tt, jt, bt, qt, Kt, Wt) {
+      return ot.some(((Dt, Qt) => {
+        var Ct, Jt, Vt;
+        let [pt, It, Tt] = Dt;
+        if (0 === (Wt >> Qt & 1)) return !1;
+        const nt = null !== (Ct = null === (Jt = dt.h[tt(jt + pt, bt + It, qt + Tt)]) || void 0 === Jt ? void 0 : Jt.name) && void 0 !== Ct ? Ct : "",
+          ot = Bt(nt);
+        return ot ? ot.zp === Kt && ot.full : (null !== (Vt = function(tt) {
+          var jt;
+          return null !== (jt = Yt.get(tt)) && void 0 !== jt ? jt : null
+        }(nt)) && void 0 !== Vt ? Vt : 0) > 0
       }))
     }
-    class Kb {
+    class vt {
       constructor() {
-        this.reshapeOffsets = Fb
+        this.reshapeOffsets = ot
       }
-      handles(bb) {
-        return null !== hb(bb)
+      handles(tt) {
+        return null !== zt(tt)
       }
-      affects(bb) {
-        var wb, Mb;
-        return Cb.has(null !== (wb = null === (Mb = eb.g[bb]) || void 0 === Mb ? void 0 : Mb.meta.rootName) && void 0 !== wb ? wb : "")
+      affects(tt) {
+        var jt, bt;
+        return Tt.has(null !== (jt = null === (bt = dt.h[tt]) || void 0 === bt ? void 0 : bt.meta.rootName) && void 0 !== jt ? jt : "")
       }
-      placedBy(bb) {
-        var wb;
-        return (null === (wb = eb.g[bb]) || void 0 === wb ? void 0 : wb.meta.rootName) === pb.e ? pb.f : null
+      placedBy(tt) {
+        var jt;
+        return (null === (jt = dt.h[tt]) || void 0 === jt ? void 0 : jt.meta.rootName) === Kt.c ? Kt.d : null
       }
-      shape(bb, wb, Mb, Hb, gb, Lb) {
-        var Ib, Ob, Ub;
-        const tb = null !== (Ib = null === (Ob = eb.g[gb]) || void 0 === Ob ? void 0 : Ob.name) && void 0 !== Ib ? Ib : "",
-          Cb = Lb || tb !== pb.f ? null !== (Ub = (0, Vb.M)(tb)) && void 0 !== Ub ? Ub : "water" : function(bb, wb, Mb, eb) {
-            return Fb.some(((Hb, pb) => {
-              let [gb, Lb, Ib] = Hb;
-              const Ob = sb(bb(wb + gb, Mb + Lb, eb + Ib), "cryo");
-              return null !== Ob && "port" !== Ob.kind && (0, Vb.R)(lb, Ob, Bb[pb])
+      shape(tt, jt, bt, qt, Dt, Ct) {
+        var Jt, Vt, pt;
+        const It = null !== (Jt = null === (Vt = dt.h[Dt]) || void 0 === Vt ? void 0 : Vt.name) && void 0 !== Jt ? Jt : "",
+          Tt = Ct || It !== Kt.d ? null !== (pt = (0, Wt.K)(It)) && void 0 !== pt ? pt : "water" : function(tt, jt, bt, dt) {
+            return ot.some(((qt, Kt) => {
+              let [Dt, Ct, Jt] = qt;
+              const Vt = it(tt(jt + Dt, bt + Ct, dt + Jt), "cryo");
+              return null !== Vt && "port" !== Vt.kind && (0, Wt.M)(Qt, Vt, rt[Kt])
             })) ? "cryo" : "water"
-          }(bb, wb, Mb, Hb),
-          Eb = function(bb, wb, Mb, eb) {
-            let Hb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              pb = 0;
-            return Fb.forEach(((gb, Lb) => {
-              let [Ib, Ob, Ub] = gb;
-              const tb = sb(bb(wb + Ib, Mb + Ob, eb + Ub), Hb);
-              tb && (0, Vb.R)(lb, tb, Bb[Lb]) && (pb |= 1 << Lb)
-            })), pb
-          }(bb, wb, Mb, Hb, Cb),
-          mb = Lb ? function(bb) {
-            var wb;
-            return !0 === (null === (wb = Xb(bb)) || void 0 === wb ? void 0 : wb.full)
-          }(tb) : jb(bb, wb, Mb, Hb, Cb, Eb);
-        return (0, eb.i)((0, pb.l)(Cb, Eb, mb))
+          }(tt, jt, bt, qt),
+          nt = function(tt, jt, bt, dt) {
+            let qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              Kt = 0;
+            return ot.forEach(((Dt, Ct) => {
+              let [Jt, Vt, pt] = Dt;
+              const It = it(tt(jt + Jt, bt + Vt, dt + pt), qt);
+              It && (0, Wt.M)(Qt, It, rt[Ct]) && (Kt |= 1 << Ct)
+            })), Kt
+          }(tt, jt, bt, qt, Tt),
+          Rt = Ct ? function(tt) {
+            var jt;
+            return !0 === (null === (jt = Bt(tt)) || void 0 === jt ? void 0 : jt.full)
+          }(It) : Nt(tt, jt, bt, qt, Tt, nt);
+        return (0, dt.j)((0, Kt.l)(Tt, nt, Rt))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

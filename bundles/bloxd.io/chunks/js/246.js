@@ -1,22 +1,22 @@
 export const id = 246;
 export const ids = [246];
 export const modules = {
-  37512: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => gb
+  37682: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Dt
     });
-    var eb = Mb(1301);
+    var dt = bt(1246);
 
-    function Hb(bb) {
-      const wb = /(\d*\.?\d+)px/.exec(bb);
-      return wb ? Number(wb[1]) : null
+    function qt(tt) {
+      const jt = /(\d*\.?\d+)px/.exec(tt);
+      return jt ? Number(jt[1]) : null
     }
 
-    function pb(bb) {
-      return bb.split(/[\s,]+/).pop()
+    function Kt(tt) {
+      return tt.split(/[\s,]+/).pop()
     }
-    let Vb = !1;
-    const gb = {
+    let Wt = !1;
+    const Dt = {
       debug: !1,
       align: "center",
       vAlign: "middle",
@@ -27,380 +27,380 @@ export const modules = {
       font: "Arial",
       lineHeight: null,
       justify: !1,
-      drawText: function(bb, wb, eb, gb, lb, Lb) {
-        if (lb <= 0 || Lb <= 0 || this.fontSize <= 0) return {
+      drawText: function(tt, jt, dt, Dt, Qt, Ct) {
+        if (Qt <= 0 || Ct <= 0 || this.fontSize <= 0) return {
           height: 0
         };
         const {
-          fontStyle: Ib,
-          fontVariant: Ob,
-          fontWeight: Ub,
-          fontSize: tb,
-          font: Cb
-        } = this, Eb = [Ib, Ob, Ub, `${tb}px`, Cb].filter(Boolean).join(" "), Fb = [
-          [Ub, `${tb}px`, pb(Cb)].filter(Boolean).join(" "), `${tb}px sans-serif`
-        ], Bb = bb.font, sb = function(bb, wb, Mb) {
-          for (const eb of wb) {
-            bb.font = eb;
-            const wb = Hb(bb.font),
-              Vb = pb(eb);
-            if (null !== wb && Math.abs(wb - Mb) <= .5 && bb.font.toLowerCase().includes(Vb.toLowerCase())) return eb
+          fontStyle: Jt,
+          fontVariant: Vt,
+          fontWeight: pt,
+          fontSize: It,
+          font: Tt
+        } = this, nt = [Jt, Vt, pt, `${It}px`, Tt].filter(Boolean).join(" "), ot = [
+          [pt, `${It}px`, Kt(Tt)].filter(Boolean).join(" "), `${It}px sans-serif`
+        ], rt = tt.font, it = function(tt, jt, bt) {
+          for (const dt of jt) {
+            tt.font = dt;
+            const jt = qt(tt.font),
+              Wt = Kt(dt);
+            if (null !== jt && Math.abs(jt - bt) <= .5 && tt.font.toLowerCase().includes(Wt.toLowerCase())) return dt
           }
           return null
-        }(bb, [Eb, ...Fb], tb);
-        sb !== Eb && function(bb, wb, eb) {
-          Vb || (Vb = !0, Promise.resolve().then((() => Mb(1400))).then((Mb => {
+        }(tt, [nt, ...ot], It);
+        it !== nt && function(tt, jt, dt) {
+          Wt || (Wt = !0, Promise.resolve().then((() => bt(1344))).then((bt => {
             let {
-              mE: Hb
-            } = Mb;
-            Hb(new Error("A canvas didn't take canvasTxt's font"), {
-              font: bb,
-              nI: wb,
-              drawnWith: null !== eb && void 0 !== eb ? eb : "the kept font, scaled"
+              zT: qt
+            } = bt;
+            qt(new Error("A canvas didn't take canvasTxt's font"), {
+              font: tt,
+              tJ: jt,
+              drawnWith: null !== dt && void 0 !== dt ? dt : "the kept font, scaled"
             })
           })).catch((() => {})))
-        }(Eb, Bb, sb);
-        const mb = Hb(bb.font);
-        if (null === sb && null !== mb && mb > 0) {
-          const Mb = tb / mb;
-          bb.save();
+        }(nt, rt, it);
+        const Rt = qt(tt.font);
+        if (null === it && null !== Rt && Rt > 0) {
+          const bt = It / Rt;
+          tt.save();
           try {
-            return bb.scale(Mb, Mb), {
-              height: this.drawLines(bb, wb, eb / Mb, gb / Mb, lb / Mb, Lb / Mb, mb).height * Mb
+            return tt.scale(bt, bt), {
+              height: this.drawLines(tt, jt, dt / bt, Dt / bt, Qt / bt, Ct / bt, Rt).height * bt
             }
           } finally {
-            bb.restore()
+            tt.restore()
           }
         }
-        return this.drawLines(bb, wb, eb, gb, lb, Lb, tb)
+        return this.drawLines(tt, jt, dt, Dt, Qt, Ct, It)
       },
-      drawLines: function(bb, wb, Mb, Hb, pb, Vb, gb) {
-        const lb = Mb + pb,
-          Lb = Hb + Vb;
-        let Ib, Ob = Hb + Vb / 2 + gb / 2;
-        "right" === this.align ? (Ib = lb, bb.textAlign = "right") : "left" === this.align ? (Ib = Mb, bb.textAlign = "left") : (Ib = Mb + pb / 2, bb.textAlign = "center");
-        for (const eb of wb) {
-          bb.measureText(eb).width >= pb && (wb = wb.replace(eb, ""))
+      drawLines: function(tt, jt, bt, qt, Kt, Wt, Dt) {
+        const Qt = bt + Kt,
+          Ct = qt + Wt;
+        let Jt, Vt = qt + Wt / 2 + Dt / 2;
+        "right" === this.align ? (Jt = Qt, tt.textAlign = "right") : "left" === this.align ? (Jt = bt, tt.textAlign = "left") : (Jt = bt + Kt / 2, tt.textAlign = "center");
+        for (const dt of jt) {
+          tt.measureText(dt).width >= Kt && (jt = jt.replace(dt, ""))
         }
-        wb = (0, eb.O)(wb);
-        const Ub = [],
-          tb = wb.split("\n"),
-          Cb = this.justify ? bb.measureText("\u200a").width : 0;
-        tb.forEach((wb => {
-          let Mb = bb.measureText(wb).width;
-          if (Mb <= pb) Ub.push(wb);
+        jt = (0, dt.P)(jt);
+        const pt = [],
+          It = jt.split("\n"),
+          Tt = this.justify ? tt.measureText("\u200a").width : 0;
+        It.forEach((jt => {
+          let bt = tt.measureText(jt).width;
+          if (bt <= Kt) pt.push(jt);
           else {
-            let eb = wb;
-            const Hb = pb;
-            let Vb, gb, lb;
-            for (Mb = bb.measureText(eb).width; Mb > Hb;) {
-              for (Vb = 0, gb = 0, lb = ""; gb < Hb;) Vb++, lb = eb.substr(0, Vb), gb = bb.measureText(lb).width;
-              Vb--, lb = lb.substr(0, Vb);
-              const wb = Vb;
-              if (" " !== eb.substr(Vb, 1)) {
+            let dt = jt;
+            const qt = Kt;
+            let Wt, Dt, Qt;
+            for (bt = tt.measureText(dt).width; bt > qt;) {
+              for (Wt = 0, Dt = 0, Qt = ""; Dt < qt;) Wt++, Qt = dt.substr(0, Wt), Dt = tt.measureText(Qt).width;
+              Wt--, Qt = Qt.substr(0, Wt);
+              const jt = Wt;
+              if (" " !== dt.substr(Wt, 1)) {
                 for (;
-                  " " !== eb.substr(Vb, 1) && 0 !== Vb;) Vb--;
-                0 === Vb && (Vb = wb), lb = eb.substr(0, Vb)
+                  " " !== dt.substr(Wt, 1) && 0 !== Wt;) Wt--;
+                0 === Wt && (Wt = jt), Qt = dt.substr(0, Wt)
               }
-              lb = this.justify ? this.justifyLine(bb, lb, Cb, "\u200a", pb) : lb, eb = eb.substr(Vb), Mb = bb.measureText(eb).width, Ub.push(lb)
+              Qt = this.justify ? this.justifyLine(tt, Qt, Tt, "\u200a", Kt) : Qt, dt = dt.substr(Wt), bt = tt.measureText(dt).width, pt.push(Qt)
             }
-            Mb > 0 && Ub.push(eb)
+            bt > 0 && pt.push(dt)
           }
         }));
-        const Eb = this.lineHeight ? this.lineHeight : this.getTextHeight(bb, wb),
-          Fb = Eb * (Ub.length - 1),
-          Bb = Fb / 2;
-        let sb = Hb;
-        "top" === this.vAlign ? Ob = Hb + gb : "bottom" === this.vAlign ? (Ob = Lb - Fb, sb = Lb) : (sb = Hb + Vb / 2, Ob -= Bb), Ub.forEach((wb => {
-          wb = wb.trim(), bb.fillText(wb, Ib, Ob), Ob += Eb
-        })), this.debug && (bb.lineWidth = 3, bb.strokeStyle = "#00909e", bb.strokeRect(Mb, Hb, pb, Vb), bb.lineWidth = 2, bb.strokeStyle = "#f6d743", bb.beginPath(), bb.moveTo(Ib, Hb), bb.lineTo(Ib, Lb), bb.stroke(), bb.strokeStyle = "#ff6363", bb.beginPath(), bb.moveTo(Mb, sb), bb.lineTo(lb, sb), bb.stroke());
+        const nt = this.lineHeight ? this.lineHeight : this.getTextHeight(tt, jt),
+          ot = nt * (pt.length - 1),
+          rt = ot / 2;
+        let it = qt;
+        "top" === this.vAlign ? Vt = qt + Dt : "bottom" === this.vAlign ? (Vt = Ct - ot, it = Ct) : (it = qt + Wt / 2, Vt -= rt), pt.forEach((jt => {
+          jt = jt.trim(), tt.fillText(jt, Jt, Vt), Vt += nt
+        })), this.debug && (tt.lineWidth = 3, tt.strokeStyle = "#00909e", tt.strokeRect(bt, qt, Kt, Wt), tt.lineWidth = 2, tt.strokeStyle = "#f6d743", tt.beginPath(), tt.moveTo(Jt, qt), tt.lineTo(Jt, Ct), tt.stroke(), tt.strokeStyle = "#ff6363", tt.beginPath(), tt.moveTo(bt, it), tt.lineTo(Qt, it), tt.stroke());
         return {
-          height: Fb + Eb
+          height: ot + nt
         }
       },
-      getTextHeight: function(bb, wb) {
-        const Mb = bb.textBaseline;
-        bb.textBaseline = "bottom";
+      getTextHeight: function(tt, jt) {
+        const bt = tt.textBaseline;
+        tt.textBaseline = "bottom";
         const {
-          actualBoundingBoxAscent: eb
-        } = bb.measureText(wb);
-        return bb.textBaseline = Mb, eb
+          actualBoundingBoxAscent: dt
+        } = tt.measureText(jt);
+        return tt.textBaseline = bt, dt
       },
-      justifyLine: function(bb, wb, Mb, eb, Hb) {
-        const pb = wb.trim(),
-          Vb = bb.measureText(pb).width,
-          gb = pb.split(/\s+/).length - 1,
-          lb = Math.floor((Hb - Vb) / Mb);
-        if (gb <= 0 || lb <= 0) return pb;
-        const Lb = Math.floor(lb / gb);
-        let Ib = lb - gb * Lb,
-          Ob = [];
-        for (let Ub = 0; Ub < Lb; Ub++) Ob.push(eb);
-        Ob = Ob.join("");
-        return pb.replace(/\s+/g, (bb => {
-          const wb = Ib > 0 ? Ob + eb : Ob;
-          return Ib--, bb + wb
+      justifyLine: function(tt, jt, bt, dt, qt) {
+        const Kt = jt.trim(),
+          Wt = tt.measureText(Kt).width,
+          Dt = Kt.split(/\s+/).length - 1,
+          Qt = Math.floor((qt - Wt) / bt);
+        if (Dt <= 0 || Qt <= 0) return Kt;
+        const Ct = Math.floor(Qt / Dt);
+        let Jt = Qt - Dt * Ct,
+          Vt = [];
+        for (let pt = 0; pt < Ct; pt++) Vt.push(dt);
+        Vt = Vt.join("");
+        return Kt.replace(/\s+/g, (tt => {
+          const jt = Jt > 0 ? Vt + dt : Vt;
+          return Jt--, tt + jt
         }))
       }
     }
   },
-  37523: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Eb,
-      f: () => Cb,
-      i: () => Ub,
-      j: () => Ib,
-      k: () => Ob
+  37695: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => nt,
+      g: () => Tt,
+      k: () => pt,
+      m: () => Jt,
+      o: () => Vt
     });
-    var eb = Mb(3059),
-      Hb = Mb(382);
-    const pb = 1024,
-      Vb = 1536,
-      gb = 2 * eb.j + 1,
-      lb = new Intl.NumberFormat("en", {
+    var dt = bt(2957),
+      qt = bt(348);
+    const Kt = 1024,
+      Wt = 1536,
+      Dt = 2 * dt.m + 1,
+      Qt = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      Lb = 1.5;
+      Ct = 1.5;
 
-    function Ib(bb, wb, Mb) {
-      if ("string" !== typeof bb) return wb;
+    function Jt(tt, jt, bt) {
+      if ("string" !== typeof tt) return jt;
       try {
-        const Mb = JSON.parse(bb);
-        return Mb && "object" === typeof Mb ? Mb : wb
-      } catch (eb) {
-        return void 0 !== Mb && console.error(`Couldn't parse ${Mb}`, eb), wb
+        const bt = JSON.parse(tt);
+        return bt && "object" === typeof bt ? bt : jt
+      } catch (dt) {
+        return void 0 !== bt && console.error(`Couldn't parse ${bt}`, dt), jt
       }
     }
 
-    function Ob(bb) {
-      return Ib(bb, null, "a leaderboard's rows")
+    function Vt(tt) {
+      return Jt(tt, null, "a leaderboard's rows")
     }
 
-    function Ub(bb, wb) {
-      var Mb, eb;
-      return null !== wb && void 0 !== wb ? wb : {
-        status: null !== (Mb = bb.status) && void 0 !== Mb ? Mb : "loading",
-        entries: null !== (eb = bb.entries) && void 0 !== eb ? eb : []
+    function pt(tt, jt) {
+      var bt, dt;
+      return null !== jt && void 0 !== jt ? jt : {
+        status: null !== (bt = tt.status) && void 0 !== bt ? bt : "loading",
+        entries: null !== (dt = tt.entries) && void 0 !== dt ? dt : []
       }
     }
 
-    function tb(bb, wb) {
-      return "number" === typeof bb && Number.isFinite(bb) && bb > 0 ? bb : wb
+    function It(tt, jt) {
+      return "number" === typeof tt && Number.isFinite(tt) && tt > 0 ? tt : jt
     }
 
-    function Cb(bb, wb) {
-      const Mb = tb(bb.size, 1);
-      let eb = tb(bb.width, tb(2.5 * Mb, 2.5)),
-        Hb = tb(bb.height, tb(3.75 * Mb, 3.75));
-      Number.isFinite(pb * Hb / eb) && Number.isFinite(Vb * eb / Hb) || (eb = 2.5, Hb = 3.75);
-      const gb = Hb / eb,
-        lb = Math.max(1, Math.min(pb, wb / gb));
+    function Tt(tt, jt) {
+      const bt = It(tt.size, 1);
+      let dt = It(tt.width, It(2.5 * bt, 2.5)),
+        qt = It(tt.height, It(3.75 * bt, 3.75));
+      Number.isFinite(Kt * qt / dt) && Number.isFinite(Wt * dt / qt) || (dt = 2.5, qt = 3.75);
+      const Dt = qt / dt,
+        Qt = Math.max(1, Math.min(Kt, jt / Dt));
       return {
-        width: eb,
-        height: Hb,
-        layoutWidth: Math.max(pb, Vb / gb),
-        layoutHeight: Math.max(Vb, pb * gb),
-        pixelWidth: Math.round(lb),
-        pixelHeight: Math.round(Math.max(1, Math.min(wb, lb * gb)))
+        width: dt,
+        height: qt,
+        layoutWidth: Math.max(Kt, Wt / Dt),
+        layoutHeight: Math.max(Wt, Kt * Dt),
+        pixelWidth: Math.round(Qt),
+        pixelHeight: Math.round(Math.max(1, Math.min(jt, Qt * Dt)))
       }
     }
 
-    function Eb(bb, wb, Mb, Vb, Ib, Ob) {
-      bb.setTransform(1, 0, 0, 1, 0, 0), bb.fillStyle = Hb.O.defaultNameTagBackground, bb.fillRect(0, 0, wb, Mb), bb.scale(wb / Vb.layoutWidth, Mb / Vb.layoutHeight), bb.translate((Vb.layoutWidth - pb) / 2, 0),
-        function(bb, wb, Mb, pb) {
-          var Vb, Ib, Ob, Ub;
+    function nt(tt, jt, bt, Wt, Jt, Vt) {
+      tt.setTransform(1, 0, 0, 1, 0, 0), tt.fillStyle = qt.M.defaultNameTagBackground, tt.fillRect(0, 0, jt, bt), tt.scale(jt / Wt.layoutWidth, bt / Wt.layoutHeight), tt.translate((Wt.layoutWidth - Kt) / 2, 0),
+        function(tt, jt, bt, Kt) {
+          var Wt, Jt, Vt, pt;
           const {
-            top: tb,
-            around: Cb,
-            showPlayerText: Eb,
-            localPlayerDbId: sb
-          } = Mb, {
-            whiteUiText: mb,
-            grayUiText: hb,
-            yellowUiText: zb
-          } = Hb.O;
-          bb.textBaseline = "middle";
-          const Xb = function(wb, Mb, eb, Hb, pb, Vb) {
-              let gb = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              bb.font = `bold ${Hb}px 'Jetbrains Mono', monospace`, bb.fillStyle = pb, bb.textAlign = gb;
-              let lb = wb.replace(/[\r\n\t]/g, " ");
-              if (bb.measureText(lb).width > Vb) {
-                for (; lb.length > 0 && bb.measureText(`${lb}\u2026`).width > Vb;) lb = lb.slice(0, -1);
-                lb += "\u2026"
+            top: It,
+            around: Tt,
+            showPlayerText: nt,
+            localPlayerDbId: it
+          } = bt, {
+            whiteUiText: Rt,
+            grayUiText: zt,
+            yellowUiText: lt
+          } = qt.M;
+          tt.textBaseline = "middle";
+          const Bt = function(jt, bt, dt, qt, Kt, Wt) {
+              let Dt = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              tt.font = `bold ${qt}px 'Jetbrains Mono', monospace`, tt.fillStyle = Kt, tt.textAlign = Dt;
+              let Qt = jt.replace(/[\r\n\t]/g, " ");
+              if (tt.measureText(Qt).width > Wt) {
+                for (; Qt.length > 0 && tt.measureText(`${Qt}\u2026`).width > Wt;) Qt = Qt.slice(0, -1);
+                Qt += "\u2026"
               }
-              bb.fillText(lb, Mb, eb)
+              tt.fillText(Qt, bt, dt)
             },
-            xb = wb => {
-              bb.fillStyle = mb, bb.globalAlpha = .15, bb.fillRect(24, wb, 976, 2), bb.globalAlpha = 1
+            Yt = jt => {
+              tt.fillStyle = Rt, tt.globalAlpha = .15, tt.fillRect(24, jt, 976, 2), tt.globalAlpha = 1
             },
-            jb = null === sb ? null : (0, Hb.xc)(sb),
-            Kb = bb => null !== jb && bb.playerHash === jb,
-            rb = Fb(tb.entries, eb.m),
-            Rb = "ready" === tb.status && rb.length > 0,
-            Db = null === Cb ? [] : Fb(Cb.entries, gb),
-            cb = rb.some(Kb),
-            Yb = null === Cb ? null : function(bb) {
-              const wb = bb;
-              if (!wb || !Number.isFinite(wb.rank) || !Number.isFinite(wb.tied) || !Number.isFinite(wb.total)) return null;
-              return wb
-            }(Cb.standing),
-            Zb = Db.find(Kb),
-            fb = rb.find(Kb),
-            Ab = null === Yb || void 0 === Zb ? null : {
-              value: Zb.value,
-              rank: Yb.rank
+            Nt = null === it ? null : (0, qt.xc)(it),
+            vt = tt => null !== Nt && tt.playerHash === Nt,
+            Ot = ot(It.entries, dt.n),
+            St = "ready" === It.status && Ot.length > 0,
+            Mt = null === Tt ? [] : ot(Tt.entries, Dt),
+            Ht = Ot.some(vt),
+            ct = null === Tt ? null : function(tt) {
+              const jt = tt;
+              if (!jt || !Number.isFinite(jt.rank) || !Number.isFinite(jt.tied) || !Number.isFinite(jt.total)) return null;
+              return jt
+            }(Tt.standing),
+            st = Mt.find(vt),
+            mt = Ot.find(vt),
+            et = null === ct || void 0 === st ? null : {
+              value: st.value,
+              rank: ct.rank
             },
-            Wb = Bb(rb, void 0 === fb || fb.value === (null === Ab || void 0 === Ab ? void 0 : Ab.value) ? Ab : null),
-            Jb = Bb(Db, Ab),
-            Sb = (bb, wb) => {
-              const Mb = bb.findIndex(Kb);
-              return Mb >= 0 ? wb[Mb] : null
+            Ut = rt(Ot, void 0 === mt || mt.value === (null === et || void 0 === et ? void 0 : et.value) ? et : null),
+            Gt = rt(Mt, et),
+            xt = (tt, jt) => {
+              const bt = tt.findIndex(vt);
+              return bt >= 0 ? jt[bt] : null
             },
-            Nb = null !== (Vb = null !== (Ib = null === Yb || void 0 === Yb ? void 0 : Yb.rank) && void 0 !== Ib ? Ib : Sb(Db, Jb)) && void 0 !== Vb ? Vb : Sb(rb, Wb);
-          bb.font = "bold 34px 'Jetbrains Mono', monospace";
-          const vb = [...Rb ? Wb : [], ...cb ? [] : Jb],
-            Qb = Math.min(280, Math.max(0, ...vb.map((wb => bb.measureText(lb.format(wb)).width)))),
-            Gb = Qb <= 80,
-            qb = Gb ? 80 : 32 + Qb,
-            ab = Gb ? 148 : qb + 28,
-            ib = 660 - ab;
-          Xb(`TOP ${eb.m}  /  ALL TIME`, 24, 52, 28, hb, 976), Xb(Eb ? String(null !== (Ob = wb.title) && void 0 !== Ob ? Ob : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, mb, 976), Xb("RANK", 32, 174, 28, hb, ab - 40), Xb("PLAYER", ab, 174, 28, hb, ib), Xb(Eb ? String(null !== (Ub = wb.scoreLabel) && void 0 !== Ub ? Ub : "Score").slice(0, 24) : "Score", 992, 174, 28, hb, 304, "right"), xb(202);
-          const ub = (pb - 232) / (eb.m + Lb + gb),
-            db = 208 + eb.m * ub,
-            Pb = db + Lb * ub,
-            nb = (wb, Mb, eb, Hb) => {
-              const pb = Kb(wb);
-              bb.fillStyle = pb ? zb : mb, bb.globalAlpha = pb ? .15 : Hb ? .035 : 0, bb.fillRect(24, eb - ub / 2 + 1, 976, ub - 2), bb.globalAlpha = 1;
-              const Vb = pb ? zb : mb;
-              Xb(lb.format(Mb), qb, eb, 34, Vb, Gb ? 80 : Qb, Gb ? "center" : "right"), Xb(Eb ? String(wb.name).slice(0, 64) : "Player", ab, eb, 34, Vb, ib);
-              const gb = lb.format(wb.value);
-              Xb(bb.measureText(gb).width > 304 ? wb.value.toExponential(6) : gb, 992, eb, 34, Vb, 304, "right")
+            ht = null !== (Wt = null !== (Jt = null === ct || void 0 === ct ? void 0 : ct.rank) && void 0 !== Jt ? Jt : xt(Mt, Gt)) && void 0 !== Wt ? Wt : xt(Ot, Ut);
+          tt.font = "bold 34px 'Jetbrains Mono', monospace";
+          const Zt = [...St ? Ut : [], ...Ht ? [] : Gt],
+            Pt = Math.min(280, Math.max(0, ...Zt.map((jt => tt.measureText(Qt.format(jt)).width)))),
+            ut = Pt <= 80,
+            gt = ut ? 80 : 32 + Pt,
+            Xt = ut ? 148 : gt + 28,
+            Et = 660 - Xt;
+          Bt(`TOP ${dt.n}  /  ALL TIME`, 24, 52, 28, zt, 976), Bt(nt ? String(null !== (Vt = jt.title) && void 0 !== Vt ? Vt : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, Rt, 976), Bt("RANK", 32, 174, 28, zt, Xt - 40), Bt("PLAYER", Xt, 174, 28, zt, Et), Bt(nt ? String(null !== (pt = jt.scoreLabel) && void 0 !== pt ? pt : "Score").slice(0, 24) : "Score", 992, 174, 28, zt, 304, "right"), Yt(202);
+          const Ft = (Kt - 232) / (dt.n + Ct + Dt),
+            yt = 208 + dt.n * Ft,
+            Lt = yt + Ct * Ft,
+            kt = (jt, bt, dt, qt) => {
+              const Kt = vt(jt);
+              tt.fillStyle = Kt ? lt : Rt, tt.globalAlpha = Kt ? .15 : qt ? .035 : 0, tt.fillRect(24, dt - Ft / 2 + 1, 976, Ft - 2), tt.globalAlpha = 1;
+              const Wt = Kt ? lt : Rt;
+              Bt(Qt.format(bt), gt, dt, 34, Wt, ut ? 80 : Pt, ut ? "center" : "right"), Bt(nt ? String(jt.name).slice(0, 64) : "Player", Xt, dt, 34, Wt, Et);
+              const Dt = Qt.format(jt.value);
+              Bt(tt.measureText(Dt).width > 304 ? jt.value.toExponential(6) : Dt, 992, dt, 34, Wt, 304, "right")
             };
-          if (Rb)
-            for (const [eb, Hb] of rb.entries()) nb(Hb, Wb[eb], 208 + (eb + .5) * ub, eb % 2 === 0);
+          if (St)
+            for (const [dt, qt] of Ot.entries()) kt(qt, Ut[dt], 208 + (dt + .5) * Ft, dt % 2 === 0);
           else {
-            const bb = "error" === tb.status,
-              wb = bb ? "Couldn't load leaderboard" : "ready" === tb.status ? "No scores yet" : "Loading leaderboard\u2026",
-              Mb = bb ? "Trying again shortly" : "ready" === tb.status ? "Be the first on the board!" : "Fetching the top players",
-              eb = (208 + db) / 2;
-            Xb(wb, 512, eb - 28, 40, bb ? Hb.O.redUiText : mb, 960, "center"), Xb(Mb, 512, eb + 27, 30, hb, 960, "center")
+            const tt = "error" === It.status,
+              jt = tt ? "Couldn't load leaderboard" : "ready" === It.status ? "No scores yet" : "Loading leaderboard\u2026",
+              bt = tt ? "Trying again shortly" : "ready" === It.status ? "Be the first on the board!" : "Fetching the top players",
+              dt = (208 + yt) / 2;
+            Bt(jt, 512, dt - 28, 40, tt ? qt.M.redUiText : Rt, 960, "center"), Bt(bt, 512, dt + 27, 30, zt, 960, "center")
           }
-          const yb = db + Lb * ub / 2;
-          if (null === Nb) xb(yb);
+          const ft = yt + Ct * Ft / 2;
+          if (null === ht) Yt(ft);
           else {
-            const wb = null === Yb ? 0 : Yb.tied - 1,
-              Mb = `YOUR RANK #${lb.format(Nb)}${null===Yb?"":` of ${lb.format(Yb.total)}`}`;
-            bb.font = "bold 36px 'Jetbrains Mono', monospace";
-            const eb = Math.max(20, Math.min(36, Math.floor(34560 / bb.measureText(Mb).width)));
-            Xb(Mb, 512, yb - (wb > 0 ? 15 : 0), eb, zb, 960, "center"), wb > 0 && Xb(`Tied with ${lb.format(wb)} other${1===wb?"":"s"}`, 512, yb + 24, 24, hb, 960, "center")
+            const jt = null === ct ? 0 : ct.tied - 1,
+              bt = `YOUR RANK #${Qt.format(ht)}${null===ct?"":` of ${Qt.format(ct.total)}`}`;
+            tt.font = "bold 36px 'Jetbrains Mono', monospace";
+            const dt = Math.max(20, Math.min(36, Math.floor(34560 / tt.measureText(bt).width)));
+            Bt(bt, 512, ft - (jt > 0 ? 15 : 0), dt, lt, 960, "center"), jt > 0 && Bt(`Tied with ${Qt.format(jt)} other${1===jt?"":"s"}`, 512, ft + 24, 24, zt, 960, "center")
           }
-          if (null === Cb) return;
-          const ob = Pb + gb * ub / 2;
-          if (cb) Xb(`You're in the top ${eb.m}!`, 512, ob, 40, zb, 960, "center");
-          else if (0 === Db.length) Xb("You're not on this board yet", 512, ob, 34, hb, 960, "center");
+          if (null === Tt) return;
+          const wt = Lt + Dt * Ft / 2;
+          if (Ht) Bt(`You're in the top ${dt.n}!`, 512, wt, 40, lt, 960, "center");
+          else if (0 === Mt.length) Bt("You're not on this board yet", 512, wt, 34, zt, 960, "center");
           else
-            for (const [eb, Hb] of Db.entries()) nb(Hb, Jb[eb], Pb + (eb + .5) * ub, eb % 2 === 0)
-        }(bb, Ib, Ob, Vb.layoutHeight)
+            for (const [dt, qt] of Mt.entries()) kt(qt, Gt[dt], Lt + (dt + .5) * Ft, dt % 2 === 0)
+        }(tt, Jt, Vt, Wt.layoutHeight)
     }
 
-    function Fb(bb, wb) {
-      return Array.isArray(bb) ? bb.slice(0, wb).filter((bb => bb && Number.isFinite(bb.rank) && Number.isFinite(bb.value))) : []
+    function ot(tt, jt) {
+      return Array.isArray(tt) ? tt.slice(0, jt).filter((tt => tt && Number.isFinite(tt.rank) && Number.isFinite(tt.value))) : []
     }
 
-    function Bb(bb, wb) {
-      const Mb = [];
-      let eb = !1;
-      return bb.forEach(((Hb, pb) => {
-        if (null !== wb && Hb.value === wb.value) return void Mb.push(wb.rank);
-        const Vb = pb > 0 && Hb.value === bb[pb - 1].value;
-        Vb || (eb = 0 === pb && 1 !== Hb.rank), Mb.push(Vb && !eb ? Mb[pb - 1] : Hb.rank)
-      })), Mb
+    function rt(tt, jt) {
+      const bt = [];
+      let dt = !1;
+      return tt.forEach(((qt, Kt) => {
+        if (null !== jt && qt.value === jt.value) return void bt.push(jt.rank);
+        const Wt = Kt > 0 && qt.value === tt[Kt - 1].value;
+        Wt || (dt = 0 === Kt && 1 !== qt.rank), bt.push(Wt && !dt ? bt[Kt - 1] : qt.rank)
+      })), bt
     }
   },
-  37457: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Hb,
-      e: () => pb
+  37620: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => qt,
+      i: () => Kt
     });
-    const eb = 32;
+    const dt = 32;
 
-    function Hb(bb) {
-      return Array.from(bb).length
+    function qt(tt) {
+      return Array.from(tt).length
     }
 
-    function pb(bb) {
-      const wb = [""];
-      let Mb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        Hb = "";
-      const pb = () => {
-        wb.push(""), Mb = 0, Hb = ""
+    function Kt(tt) {
+      const jt = [""];
+      let bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        qt = "";
+      const Kt = () => {
+        jt.push(""), bt = 0, qt = ""
       };
-      for (const Vb of bb.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(Vb)) pb();
-        else if (/^\s+$/.test(Vb)) Hb += Vb;
-      else if (Vb.length > 0) {
-        const bb = Array.from(Vb);
-        Mb > 0 && Mb + Hb.length + bb.length > eb && pb(), wb[wb.length - 1] += Hb, Mb += Hb.length, Hb = "";
-        for (const Hb of bb) Mb >= eb && pb(), wb[wb.length - 1] += Hb, Mb++
+      for (const Wt of tt.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(Wt)) Kt();
+        else if (/^\s+$/.test(Wt)) qt += Wt;
+      else if (Wt.length > 0) {
+        const tt = Array.from(Wt);
+        bt > 0 && bt + qt.length + tt.length > dt && Kt(), jt[jt.length - 1] += qt, bt += qt.length, qt = "";
+        for (const qt of tt) bt >= dt && Kt(), jt[jt.length - 1] += qt, bt++
       }
-      return wb[wb.length - 1] += Hb, wb
+      return jt[jt.length - 1] += qt, jt
     }
   },
-  37471: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Xb,
-      e: () => Rb,
-      h: () => Db,
-      j: () => cb
+  37638: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Bt,
+      g: () => St,
+      k: () => Mt,
+      n: () => Ht
     });
-    var eb = Mb(37475),
-      Hb = Mb(8107),
-      pb = Mb(8175),
-      Vb = Mb(37478),
-      gb = Mb(37480),
-      lb = Mb(37486),
-      Lb = Mb(8465),
-      Ib = Mb(8583),
-      Ob = Mb(37490),
-      Ub = Mb(8793),
-      tb = Mb(7982),
-      Cb = Mb(9065),
-      Eb = Mb(37496),
-      Fb = Mb(37503),
-      Bb = Mb(9091),
-      sb = Mb(37507),
-      mb = Mb(37509),
-      hb = Mb(382);
-    const zb = {
-        redTeam: pb.c,
-        blueTeam: Fb.h,
-        greenTeam: mb.e,
-        yellowTeam: Bb.d,
-        cyanTeam: lb.g,
-        whiteTeam: tb.faPlus,
-        pinkTeam: Ib.g,
-        grayTeam: Ob.d,
-        blackTeam: Eb.e,
-        orangeTeam: sb.h,
-        lilacTeam: Vb.d,
-        purpleTeam: Ub.g,
-        magentaTeam: gb.f,
-        brownTeam: eb.f,
-        limeTeam: Hb.faBolt,
-        lightGrayTeam: Lb.e,
-        lightBlueTeam: Cb.d
+    var dt = bt(37641),
+      qt = bt(7890),
+      Kt = bt(7972),
+      Wt = bt(37644),
+      Dt = bt(37646),
+      Qt = bt(37650),
+      Ct = bt(8296),
+      Jt = bt(8413),
+      Vt = bt(37657),
+      pt = bt(8615),
+      It = bt(7752),
+      Tt = bt(8865),
+      nt = bt(37660),
+      ot = bt(37666),
+      rt = bt(8904),
+      it = bt(37668),
+      Rt = bt(37674),
+      zt = bt(348);
+    const lt = {
+        redTeam: Kt.f,
+        blueTeam: ot.i,
+        greenTeam: Rt.e,
+        yellowTeam: rt.f,
+        cyanTeam: Qt.f,
+        whiteTeam: It.faPlus,
+        pinkTeam: Jt.e,
+        grayTeam: Vt.f,
+        blackTeam: nt.e,
+        orangeTeam: it.f,
+        lilacTeam: Wt.g,
+        purpleTeam: pt.f,
+        magentaTeam: Dt.g,
+        brownTeam: dt.d,
+        limeTeam: qt.faBolt,
+        lightGrayTeam: Ct.i,
+        lightBlueTeam: Tt.f
       },
-      Xb = Object.fromEntries(Object.values(zb).map((bb => [xb(bb), bb])));
+      Bt = Object.fromEntries(Object.values(lt).map((tt => [Yt(tt), tt])));
 
-    function xb(bb) {
-      return `team-${bb.iconName}`
+    function Yt(tt) {
+      return `team-${tt.iconName}`
     }
-    const jb = new Map;
-    for (const [Yb, Zb] of Object.entries(zb)) {
-      const bb = xb(Zb),
-        wb = hb.O[Yb];
-      wb && jb.set(wb.toLowerCase(), {
-        icon: bb,
+    const Nt = new Map;
+    for (const [ct, st] of Object.entries(lt)) {
+      const tt = Yt(st),
+        jt = zt.M[ct];
+      jt && Nt.set(jt.toLowerCase(), {
+        icon: tt,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -410,46 +410,46 @@ export const modules = {
         visible: !0
       })
     }
-    let Kb = !1;
-    const rb = new Set;
+    let vt = !1;
+    const Ot = new Set;
 
-    function Rb(bb) {
-      if (bb !== Kb) {
-        Kb = bb;
-        for (const bb of rb) bb()
+    function St(tt) {
+      if (tt !== vt) {
+        vt = tt;
+        for (const tt of Ot) tt()
       }
     }
 
-    function Db(bb) {
-      var wb;
-      return "string" === typeof bb && Kb && null !== (wb = jb.get(bb.toLowerCase())) && void 0 !== wb ? wb : null
+    function Mt(tt) {
+      var jt;
+      return "string" === typeof tt && vt && null !== (jt = Nt.get(tt.toLowerCase())) && void 0 !== jt ? jt : null
     }
 
-    function cb(bb) {
-      return rb.add(bb), () => {
-        rb.delete(bb)
+    function Ht(tt) {
+      return Ot.add(tt), () => {
+        Ot.delete(tt)
       }
     }
   },
-  37519: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      A: () => Ib,
-      E: () => Ob,
-      F: () => Eb,
-      J: () => Fb,
-      N: () => Bb,
-      P: () => mb,
-      e: () => Hb,
-      f: () => tb,
-      j: () => Vb,
-      n: () => Cb,
-      q: () => sb,
-      u: () => Ub,
-      w: () => hb,
-      z: () => pb
+  37689: (tt, jt, bt) => {
+    bt.d(jt, {
+      A: () => Kt,
+      B: () => Jt,
+      E: () => Vt,
+      H: () => nt,
+      K: () => ot,
+      L: () => rt,
+      N: () => Rt,
+      c: () => qt,
+      g: () => It,
+      j: () => Wt,
+      m: () => Tt,
+      p: () => it,
+      t: () => pt,
+      x: () => zt
     });
-    var eb = Mb(2107);
-    const Hb = [{
+    var dt = bt(2031);
+    const qt = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -466,68 +466,68 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function pb(bb) {
-      return (0, eb.w)(bb.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function Kt(tt) {
+      return (0, dt.s)(tt.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function Vb(bb, wb) {
+    function Wt(tt, jt) {
       const {
-        numLines: Mb,
-        charsPerLine: eb
-      } = Hb[wb];
-      return zb(bb, Mb, eb, !1)
+        numLines: bt,
+        charsPerLine: dt
+      } = qt[jt];
+      return lt(tt, bt, dt, !1)
     }
-    const gb = 7 / 8,
-      lb = .25,
-      Lb = 8;
+    const Dt = 7 / 8,
+      Qt = .25,
+      Ct = 8;
 
-    function Ib(bb, wb) {
+    function Jt(tt, jt) {
       return {
-        width: Math.min(bb, Lb) - 2 * lb,
-        height: Math.min(wb, Lb) - 2 * lb
+        width: Math.min(tt, Ct) - 2 * Qt,
+        height: Math.min(jt, Ct) - 2 * Qt
       }
     }
 
-    function Ob(bb, wb, Mb) {
-      const eb = Ib(bb, wb),
+    function Vt(tt, jt, bt) {
+      const dt = Jt(tt, jt),
         {
-          numLines: pb,
-          charsPerLine: Vb
-        } = Hb[Mb];
+          numLines: Kt,
+          charsPerLine: Wt
+        } = qt[bt];
       return {
-        numLines: Math.max(1, Math.floor(pb / gb * eb.height)),
-        charsPerLine: Math.max(1, Math.floor(Vb * eb.width))
+        numLines: Math.max(1, Math.floor(Kt / Dt * dt.height)),
+        charsPerLine: Math.max(1, Math.floor(Wt * dt.width))
       }
     }
 
-    function Ub(bb, wb, Mb, eb) {
+    function pt(tt, jt, bt, dt) {
       const {
-        numLines: Hb,
-        charsPerLine: pb
-      } = Ob(Mb, eb, wb);
-      return zb(bb, Hb, pb, !1)
+        numLines: qt,
+        charsPerLine: Kt
+      } = Vt(bt, dt, jt);
+      return lt(tt, qt, Kt, !1)
     }
-    const tb = 32e3;
+    const It = 32e3;
 
-    function Cb(bb) {
-      return bb.slice(0, tb)
+    function Tt(tt) {
+      return tt.slice(0, It)
     }
-    const Eb = 512e3,
-      Fb = 64,
-      Bb = Eb;
+    const nt = 512e3,
+      ot = 64,
+      rt = nt;
 
-    function sb(bb, wb) {
-      const Mb = Math.max(0, Bb - wb),
-        eb = Math.min(Eb, Mb);
-      return bb.slice(0, eb)
+    function it(tt, jt) {
+      const bt = Math.max(0, rt - jt),
+        dt = Math.min(nt, bt);
+      return tt.slice(0, dt)
     }
-    const mb = {
+    const Rt = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      UI: {
+      IC: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -539,25 +539,25 @@ export const modules = {
       }
     };
 
-    function hb(bb, wb) {
+    function zt(tt, jt) {
       const {
-        numLines: Mb,
-        charsPerLine: eb
-      } = mb[wb];
-      return zb(bb, Mb, eb, !1)
+        numLines: bt,
+        charsPerLine: dt
+      } = Rt[jt];
+      return lt(tt, bt, dt, !1)
     }
 
-    function zb(bb, wb, Mb, eb, Hb) {
-      (Hb || eb) && (bb = bb.slice(0, null !== Hb && void 0 !== Hb ? Hb : wb * Mb));
-      const pb = bb.split("\n");
-      if (pb.length > wb && pb.splice(wb, pb.length - wb), !eb)
-        for (let Vb = 0; Vb < pb.length; Vb++) {
-          const bb = pb[Vb];
-          bb.length > Mb && (pb[Vb] = bb.substring(0, Mb), pb.length < wb && pb.splice(Vb + 1, 0, bb.substring(Mb)))
+    function lt(tt, jt, bt, dt, qt) {
+      (qt || dt) && (tt = tt.slice(0, null !== qt && void 0 !== qt ? qt : jt * bt));
+      const Kt = tt.split("\n");
+      if (Kt.length > jt && Kt.splice(jt, Kt.length - jt), !dt)
+        for (let Wt = 0; Wt < Kt.length; Wt++) {
+          const tt = Kt[Wt];
+          tt.length > bt && (Kt[Wt] = tt.substring(0, bt), Kt.length < jt && Kt.splice(Wt + 1, 0, tt.substring(bt)))
         }
-      return pb.join("\n")
+      return Kt.join("\n")
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

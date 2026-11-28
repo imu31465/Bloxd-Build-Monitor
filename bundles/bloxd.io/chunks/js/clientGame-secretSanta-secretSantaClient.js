@@ -1,221 +1,221 @@
 export const id = 28;
 export const ids = [28];
 export const modules = {
-  37898: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Fb,
-      d: () => Bb,
-      e: () => Ub,
-      g: () => Ob
+  38134: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => ot,
+      f: () => rt,
+      j: () => pt,
+      m: () => Vt
     });
-    var eb = Mb(35320),
-      Hb = Mb(3531),
-      pb = Mb(3538),
-      Vb = Mb(10064),
-      gb = Mb(1611),
-      lb = Mb(64),
-      Lb = Mb(81),
-      Ib = Mb(1364);
+    var dt = bt(35445),
+      qt = bt(3398),
+      Kt = bt(3406),
+      Wt = bt(9865),
+      Dt = bt(1539),
+      Qt = bt(44),
+      Ct = bt(64),
+      Jt = bt(1317);
 
-    function Ob() {
-      var bb;
-      return (0, gb.h)(Hb.e, (0, Hb.x)()), (0, Ib.jsx)(Ib.Fragment, {
-        children: null === (bb = (0, Hb.x)()) || void 0 === bb ? void 0 : bb.content
+    function Vt() {
+      var tt;
+      return (0, Dt.j)(qt.g, (0, qt.y)()), (0, Jt.jsx)(Jt.Fragment, {
+        children: null === (tt = (0, qt.y)()) || void 0 === tt ? void 0 : tt.content
       })
     }
 
-    function Ub(bb) {
-      var wb;
+    function pt(tt) {
+      var jt;
       let {
-        show: Mb
-      } = bb;
-      (0, gb.h)(Hb.e, (0, Hb.x)());
-      const Lb = null === (wb = (0, Hb.x)()) || void 0 === wb ? void 0 : wb.menu;
-      return (0, lb.useEffect)((() => {
-        var bb;
-        Mb || (null === Lb || void 0 === Lb || null === (bb = Lb.onClose) || void 0 === bb || bb.call(Lb), (0, pb.l)())
-      }), [Mb, Lb]), (0, lb.useEffect)((() => Mb ? (0, Vb.g)(pb.u, pb.g) : void 0), [Mb]), (0, Ib.jsx)(eb.c, {
-        showing: Mb,
+        show: bt
+      } = tt;
+      (0, Dt.j)(qt.g, (0, qt.y)());
+      const Ct = null === (jt = (0, qt.y)()) || void 0 === jt ? void 0 : jt.menu;
+      return (0, Qt.useEffect)((() => {
+        var tt;
+        bt || (null === Ct || void 0 === Ct || null === (tt = Ct.onClose) || void 0 === tt || tt.call(Ct), (0, Kt.p)())
+      }), [bt, Ct]), (0, Qt.useEffect)((() => bt ? (0, Wt.g)(Kt.y, Kt.h) : void 0), [bt]), (0, Jt.jsx)(dt.c, {
+        showing: bt,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Lb || void 0 === Lb ? void 0 : Lb.content
+        children: null === Ct || void 0 === Ct ? void 0 : Ct.content
       })
     }
-    const tb = new Map,
-      Cb = new Set;
+    const It = new Map,
+      Tt = new Set;
 
-    function Eb(bb, wb) {
-      wb ? tb.set(bb, wb) : tb.delete(bb);
-      for (const Mb of Cb) Mb()
+    function nt(tt, jt) {
+      jt ? It.set(tt, jt) : It.delete(tt);
+      for (const bt of Tt) bt()
     }
 
-    function Fb(bb) {
+    function ot(tt) {
       let {
-        placement: wb = "bottom"
-      } = bb;
-      const Mb = (0, lb.useRef)(null);
-      return (0, lb.useLayoutEffect)((() => {
-        const bb = Mb.current;
-        return Eb(wb, bb), () => {
-          tb.get(wb) === bb && Eb(wb, null)
+        placement: jt = "bottom"
+      } = tt;
+      const bt = (0, Qt.useRef)(null);
+      return (0, Qt.useLayoutEffect)((() => {
+        const tt = bt.current;
+        return nt(jt, tt), () => {
+          It.get(jt) === tt && nt(jt, null)
         }
-      }), [wb]), (0, Ib.jsx)("div", {
-        ref: Mb,
-        id: `clientGameHud-${wb}`,
+      }), [jt]), (0, Jt.jsx)("div", {
+        ref: bt,
+        id: `clientGameHud-${jt}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Bb(bb) {
+    function rt(tt) {
       let {
-        children: wb,
-        placement: Mb = "bottom"
-      } = bb;
-      const [eb, Hb] = (0, lb.useState)((() => {
-        var bb;
-        return null !== (bb = tb.get(Mb)) && void 0 !== bb ? bb : null
+        children: jt,
+        placement: bt = "bottom"
+      } = tt;
+      const [dt, qt] = (0, Qt.useState)((() => {
+        var tt;
+        return null !== (tt = It.get(bt)) && void 0 !== tt ? tt : null
       }));
-      return (0, lb.useEffect)((() => {
-        const bb = () => {
-          var bb;
-          Hb(null !== (bb = tb.get(Mb)) && void 0 !== bb ? bb : null)
+      return (0, Qt.useEffect)((() => {
+        const tt = () => {
+          var tt;
+          qt(null !== (tt = It.get(bt)) && void 0 !== tt ? tt : null)
         };
-        return Cb.add(bb), bb(), () => {
-          Cb.delete(bb)
+        return Tt.add(tt), tt(), () => {
+          Tt.delete(tt)
         }
-      }), [Mb]), eb ? (0, Lb.createPortal)(wb, eb) : null
+      }), [bt]), dt ? (0, Ct.createPortal)(jt, dt) : null
     }
   },
-  37795: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Rb,
-      h: () => jb,
-      j: () => Kb,
-      k: () => Xb,
-      m: () => xb
+  38025: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => St,
+      f: () => Nt,
+      h: () => vt,
+      k: () => Bt,
+      l: () => Yt
     });
-    var eb = Mb(64),
-      Hb = Mb(1159),
-      pb = Mb.n(Hb),
-      Vb = Mb(4472),
-      gb = Mb(366),
-      lb = Mb(3503),
-      Lb = Mb(29),
-      Ib = Mb(2167),
-      Ob = Mb(43),
-      Ub = Mb(2183),
-      tb = Mb(26),
-      Cb = Mb(2190),
-      Eb = Mb(1549),
-      Fb = Mb(10155),
-      Bb = Mb(2210),
-      sb = Mb(1259),
-      mb = Mb(37797),
-      hb = Mb(1364);
-    const zb = 7e3;
+    var dt = bt(44),
+      qt = bt(1116),
+      Kt = bt.n(qt),
+      Wt = bt(4334),
+      Dt = bt(331),
+      Qt = bt(3364),
+      Ct = bt(19),
+      Jt = bt(2085),
+      Vt = bt(27),
+      pt = bt(2098),
+      It = bt(16),
+      Tt = bt(2110),
+      nt = bt(1490),
+      ot = bt(9989),
+      rt = bt(2134),
+      it = bt(1204),
+      Rt = bt(38029),
+      zt = bt(1317);
+    const lt = 7e3;
 
-    function Xb() {
+    function Bt() {
       const {
-        loadingOverlayVisible: bb,
-        openInGameMenuName: wb,
-        openEverythingMenuName: Mb
-      } = (0, tb.o)(["loadingOverlayVisible", "openInGameMenuName", "openEverythingMenuName"]);
-      return bb || null !== wb || null !== Mb
+        loadingOverlayVisible: tt,
+        openInGameMenuName: jt,
+        openEverythingMenuName: bt
+      } = (0, It.m)(["loadingOverlayVisible", "openInGameMenuName", "openEverythingMenuName"]);
+      return tt || null !== jt || null !== bt
     }
 
-    function xb(bb, wb, Mb) {
-      const Hb = (0, eb.useRef)(Mb);
-      Hb.current = Mb;
-      const pb = (0, eb.useRef)({
-        card: bb,
+    function Yt(tt, jt, bt) {
+      const qt = (0, dt.useRef)(bt);
+      qt.current = bt;
+      const Kt = (0, dt.useRef)({
+        card: tt,
         ms: 0
       });
-      (0, eb.useEffect)((() => {
-        if (wb || null === bb) return;
-        pb.current.card !== bb && (pb.current = {
-          card: bb,
+      (0, dt.useEffect)((() => {
+        if (jt || null === tt) return;
+        Kt.current.card !== tt && (Kt.current = {
+          card: tt,
           ms: 0
         });
-        const Mb = pb.current,
-          eb = performance.now(),
-          Vb = setTimeout((() => {
-            Hb.current()
-          }), zb - Mb.ms);
+        const bt = Kt.current,
+          dt = performance.now(),
+          Wt = setTimeout((() => {
+            qt.current()
+          }), lt - bt.ms);
         return () => {
-          clearTimeout(Vb), Mb.ms += performance.now() - eb
+          clearTimeout(Wt), bt.ms += performance.now() - dt
         }
-      }), [wb, bb])
+      }), [jt, tt])
     }
-    const jb = (0, eb.memo)((function() {
+    const Nt = (0, dt.memo)((function() {
       const {
-        isTouchScreen: bb
-      } = (0, tb.o)(["isTouchScreen"]), wb = (0, Eb.z)();
-      (0, Vb.c)();
-      const Mb = (0, lb.k)("showBasicMovementControls"),
-        [Hb, Ib] = (0, eb.useState)("movement"),
-        Ub = "movement" === Hb,
-        Cb = wb && !1 !== Mb;
-      (0, eb.useEffect)((() => {
-        "padActions" !== Hb || Cb || Ib("done")
-      }), [Hb, Cb]);
-      const Fb = Xb();
-      xb("done" === Hb ? null : Hb, Fb, (() => {
-        Ib("movement" === Hb && (0, Eb.j)() ? "padActions" : "done")
+        isTouchScreen: tt
+      } = (0, It.m)(["isTouchScreen"]), jt = (0, nt.v)();
+      (0, Wt.c)();
+      const bt = (0, Qt.h)("showBasicMovementControls"),
+        [qt, Jt] = (0, dt.useState)("movement"),
+        pt = "movement" === qt,
+        Tt = jt && !1 !== bt;
+      (0, dt.useEffect)((() => {
+        "padActions" !== qt || Tt || Jt("done")
+      }), [qt, Tt]);
+      const ot = Bt();
+      Yt("done" === qt ? null : qt, ot, (() => {
+        Jt("movement" === qt && (0, nt.i)() ? "padActions" : "done")
       }));
-      const Bb = Ob.i.getItem(gb.Jb) > 2,
-        sb = (!bb || wb) && Ub && !1 !== Mb,
-        zb = "padActions" === Hb && Cb,
-        jb = (0, eb.useRef)(null);
-      (0, mb.f)(!Bb && !Fb && sb, jb), (0, mb.f)(!Bb && !Fb && zb);
-      const cb = !Bb && sb;
-      return (0, eb.useEffect)((() => {
-        cb && !Fb && Lb.k.iI("controlsTutorialShown", "movement")
-      }), [cb, Fb]), Bb ? (0, hb.jsx)(Db, {
+      const rt = Vt.f.getItem(Dt.Rb) > 2,
+        it = (!tt || jt) && pt && !1 !== bt,
+        lt = "padActions" === qt && Tt,
+        Nt = (0, dt.useRef)(null);
+      (0, Rt.e)(!rt && !ot && it, Nt), (0, Rt.e)(!rt && !ot && lt);
+      const Ht = !rt && it;
+      return (0, dt.useEffect)((() => {
+        Ht && !ot && Ct.k.kC("controlsTutorialShown", "movement")
+      }), [Ht, ot]), rt ? (0, zt.jsx)(Mt, {
         showingMovementControls: !1
-      }) : (0, hb.jsxs)(hb.Fragment, {
-        children: [sb ? (0, hb.jsxs)("div", {
-          ref: jb,
-          className: pb()("ControlsTutorialDiv", {
-            Covered: Fb
+      }) : (0, zt.jsxs)(zt.Fragment, {
+        children: [it ? (0, zt.jsxs)("div", {
+          ref: Nt,
+          className: Kt()("ControlsTutorialDiv", {
+            Covered: ot
           }),
-          children: [(0, hb.jsx)(Kb, {}), (0, hb.jsx)(Rb, {
+          children: [(0, zt.jsx)(vt, {}), (0, zt.jsx)(St, {
             header: "Sprint",
             noaAction: "sprint"
-          }), (0, hb.jsx)(Rb, {
+          }), (0, zt.jsx)(St, {
             header: "Jump",
             noaAction: "jump"
           })]
-        }) : null, zb && (0, hb.jsx)(rb, {
-          covered: Fb
-        }), (0, hb.jsx)(Db, {
-          showingMovementControls: "done" !== Hb
+        }) : null, lt && (0, zt.jsx)(Ot, {
+          covered: ot
+        }), (0, zt.jsx)(Mt, {
+          showingMovementControls: "done" !== qt
         })]
       })
     }));
 
-    function Kb() {
-      const bb = (0, Eb.z)();
-      return (0, hb.jsxs)("div", {
+    function vt() {
+      const tt = (0, nt.v)();
+      return (0, zt.jsxs)("div", {
         className: "KeyControlDiv",
-        children: [(0, hb.jsx)("div", {
+        children: [(0, zt.jsx)("div", {
           className: "KeyHeader",
           children: "Move"
-        }), bb && (0, hb.jsx)(Cb.e, {
+        }), tt && (0, zt.jsx)(Tt.c, {
           noaAction: "forward"
-        }), !bb && (0, hb.jsxs)(hb.Fragment, {
-          children: [(0, hb.jsx)("div", {
+        }), !tt && (0, zt.jsxs)(zt.Fragment, {
+          children: [(0, zt.jsx)("div", {
             className: "WasdKeysTopRow",
-            children: (0, hb.jsx)(Cb.e, {
+            children: (0, zt.jsx)(Tt.c, {
               noaAction: "forward"
             })
-          }), (0, hb.jsxs)("div", {
+          }), (0, zt.jsxs)("div", {
             className: "WasdKeysBottomRow",
-            children: [(0, hb.jsx)(Cb.e, {
+            children: [(0, zt.jsx)(Tt.c, {
               noaAction: "left"
-            }), (0, hb.jsx)(Cb.e, {
+            }), (0, zt.jsx)(Tt.c, {
               noaAction: "backward"
-            }), (0, hb.jsx)(Cb.e, {
+            }), (0, zt.jsx)(Tt.c, {
               noaAction: "right"
             })]
           })]
@@ -223,367 +223,367 @@ export const modules = {
       })
     }
 
-    function rb(bb) {
+    function Ot(tt) {
       let {
-        covered: wb
-      } = bb;
+        covered: jt
+      } = tt;
       const {
-        t: Mb
-      } = (0, sb.C)(), eb = (0, lb.k)("useInventory");
-      return (0, hb.jsxs)("div", {
-        className: pb()("ControlsTutorialDiv", {
-          Covered: wb
+        t: bt
+      } = (0, it.J)(), dt = (0, Qt.h)("useInventory");
+      return (0, zt.jsxs)("div", {
+        className: Kt()("ControlsTutorialDiv", {
+          Covered: jt
         }),
-        children: [(0, hb.jsx)(Rb, {
-          header: Mb("controller:tutorialMine"),
+        children: [(0, zt.jsx)(St, {
+          header: bt("controller:tutorialMine"),
           noaAction: "primary-fire"
-        }), (0, hb.jsx)(Rb, {
-          header: Mb("controller:tutorialPlace"),
+        }), (0, zt.jsx)(St, {
+          header: bt("controller:tutorialPlace"),
           noaAction: "alt-fire"
-        }), !1 !== eb && (0, hb.jsx)(Rb, {
-          header: Mb("controller:tutorialInventory"),
+        }), !1 !== dt && (0, zt.jsx)(St, {
+          header: bt("controller:tutorialInventory"),
           noaAction: "OpenInventory"
-        }), (0, hb.jsx)(Rb, {
-          header: Mb("controller:tutorialPause"),
+        }), (0, zt.jsx)(St, {
+          header: bt("controller:tutorialPause"),
           noaAction: "OpenSettings"
         })]
       })
     }
 
-    function Rb(bb) {
+    function St(tt) {
       let {
-        header: wb,
-        noaAction: Mb
-      } = bb;
-      return (0, hb.jsxs)("div", {
+        header: jt,
+        noaAction: bt
+      } = tt;
+      return (0, zt.jsxs)("div", {
         className: "KeyControlDiv",
-        children: [(0, hb.jsx)("div", {
+        children: [(0, zt.jsx)("div", {
           className: "KeyHeader",
-          children: wb
-        }), (0, hb.jsx)(Cb.e, {
-          noaAction: Mb
+          children: jt
+        }), (0, zt.jsx)(Tt.c, {
+          noaAction: bt
         })]
       })
     }
 
-    function Db(bb) {
+    function Mt(tt) {
       let {
-        showingMovementControls: wb
-      } = bb;
+        showingMovementControls: jt
+      } = tt;
       const {
-        isTouchScreen: Mb
-      } = (0, tb.o)(["isTouchScreen"]), Hb = (0, Eb.z)(), pb = (0, Bb.d)("OpenShop"), [Vb, gb] = (0, eb.useState)(!1), Cb = `SeenShopControls|${(0,Ub.e)("connectedGame",(bb=>bb.gameNameWithVariation))}`, sb = () => (!(0, Eb.j)() || null !== (0, Fb.c)("OpenShop")) && !Ob.i.getItem(Cb) && Ib.c.get("shopInfo") && !wb, mb = () => (gb(!0), Ob.i.setItem(Cb, !0), (0, Eb.j)() || Lb.k.iI("showShopTouchTutorial"), setTimeout((() => {
-        gb(!1)
+        isTouchScreen: bt
+      } = (0, It.m)(["isTouchScreen"]), qt = (0, nt.v)(), Kt = (0, rt.d)("OpenShop"), [Wt, Dt] = (0, dt.useState)(!1), Tt = `SeenShopControls|${(0,pt.f)("connectedGame",(tt=>tt.gameNameWithVariation))}`, it = () => (!(0, nt.i)() || null !== (0, ot.d)("OpenShop")) && !Vt.f.getItem(Tt) && Jt.e.get("shopInfo") && !jt, Rt = () => (Dt(!0), Vt.f.setItem(Tt, !0), (0, nt.i)() || Ct.k.kC("showShopTouchTutorial"), setTimeout((() => {
+        Dt(!1)
       }), 7e3));
-      (0, eb.useEffect)((() => {
-        let bb;
-        const wb = Lb.k.subscribe("showShopTutorial", (() => {
-          sb() && (bb = mb())
+      (0, dt.useEffect)((() => {
+        let tt;
+        const jt = Ct.k.subscribe("showShopTutorial", (() => {
+          it() && (tt = Rt())
         }));
         return () => {
-          clearTimeout(bb), Lb.k.unsubscribe(wb)
+          clearTimeout(tt), Ct.k.unsubscribe(jt)
         }
-      }), [wb]);
-      const zb = (0, eb.useRef)();
-      return (0, lb.h)("currencyAmounts", (bb => {
-        if (sb()) {
-          let Mb = !1;
-          const eb = Ib.c.get("shopInfo");
-          for (const Hb in eb) {
-            for (const pb in eb[Hb].items) {
-              var wb;
-              const Vb = eb[Hb].items[pb];
-              if (void 0 !== Vb.currency && bb[Vb.currency] && Vb.cost <= bb[Vb.currency].amount && (null === (wb = Vb.hidden) || void 0 === wb || !wb)) {
-                Mb = !0;
+      }), [jt]);
+      const lt = (0, dt.useRef)();
+      return (0, Qt.g)("currencyAmounts", (tt => {
+        if (it()) {
+          let bt = !1;
+          const dt = Jt.e.get("shopInfo");
+          for (const qt in dt) {
+            for (const Kt in dt[qt].items) {
+              var jt;
+              const Wt = dt[qt].items[Kt];
+              if (void 0 !== Wt.currency && tt[Wt.currency] && Wt.cost <= tt[Wt.currency].amount && (null === (jt = Wt.hidden) || void 0 === jt || !jt)) {
+                bt = !0;
                 break
               }
             }
-            if (Mb) break
+            if (bt) break
           }
-          Mb && (zb.current = mb())
+          bt && (lt.current = Rt())
         }
-      })), (0, eb.useEffect)((() => () => {
-        clearTimeout(zb.current)
-      }), [wb]), !Vb || Hb && !pb ? null : (0, hb.jsx)("div", {
+      })), (0, dt.useEffect)((() => () => {
+        clearTimeout(lt.current)
+      }), [jt]), !Wt || qt && !Kt ? null : (0, zt.jsx)("div", {
         className: "ControlsTutorialDiv",
-        children: Mb && !Hb ? null : (0, hb.jsx)(Rb, {
+        children: bt && !qt ? null : (0, zt.jsx)(St, {
           header: "Shop",
           noaAction: "OpenShop"
         })
       })
     }
   },
-  35320: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => pb
+  35445: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Kt
     });
-    var eb = Mb(5387),
-      Hb = Mb(5395);
+    var dt = bt(5287),
+      qt = bt(5289);
 
-    function pb(bb) {
+    function Kt(tt) {
       let {
-        children: wb,
-        showing: Mb,
-        globallyUniqueKey: pb,
-        alwaysMountChildren: Vb = !1,
-        doGameplayStartStopOnShow: gb = !0,
-        keepsMovement: lb = !1
-      } = bb;
-      return (0, Hb.d)(!0, Mb, pb, lb), (0, eb.b)(gb, Mb), Mb || Vb ? wb : null
+        children: jt,
+        showing: bt,
+        globallyUniqueKey: Kt,
+        alwaysMountChildren: Wt = !1,
+        doGameplayStartStopOnShow: Dt = !0,
+        keepsMovement: Qt = !1
+      } = tt;
+      return (0, qt.c)(!0, bt, Kt, Qt), (0, dt.e)(Dt, bt), bt || Wt ? jt : null
     }
   },
-  37797: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => lb,
-      f: () => gb,
-      i: () => Lb
+  38029: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Qt,
+      e: () => Dt,
+      h: () => Ct
     });
-    var eb = Mb(64);
-    const Hb = new Set,
-      pb = new Set;
+    var dt = bt(44);
+    const qt = new Set,
+      Kt = new Set;
 
-    function Vb() {
-      for (const bb of pb) bb()
+    function Wt() {
+      for (const tt of Kt) tt()
     }
 
-    function gb(bb) {
-      let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      (0, eb.useEffect)((() => bb ? function() {
-        const bb = {
+    function Dt(tt) {
+      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      (0, dt.useEffect)((() => tt ? function() {
+        const tt = {
           element: arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null
         };
-        return Hb.add(bb), Vb(), () => {
-          Hb.delete(bb) && Vb()
+        return qt.add(tt), Wt(), () => {
+          qt.delete(tt) && Wt()
         }
-      }(wb) : void 0), [bb, wb]), (0, eb.useEffect)((() => {
-        bb && Vb()
-      }), [bb, Mb])
+      }(jt) : void 0), [tt, jt]), (0, dt.useEffect)((() => {
+        tt && Wt()
+      }), [tt, bt])
     }
 
-    function lb() {
-      const bb = [];
+    function Qt() {
+      const tt = [];
       for (const {
-          element: Mb
+          element: bt
         }
-        of Hb) {
-        var wb;
-        if (null === Mb) return {
+        of qt) {
+        var jt;
+        if (null === bt) return {
           anywhere: !0,
           boxes: []
         };
-        const eb = null === (wb = Mb.current) || void 0 === wb ? void 0 : wb.getBoundingClientRect();
-        eb && eb.width > 0 && bb.push(eb)
+        const dt = null === (jt = bt.current) || void 0 === jt ? void 0 : jt.getBoundingClientRect();
+        dt && dt.width > 0 && tt.push(dt)
       }
       return {
         anywhere: !1,
-        boxes: bb
+        boxes: tt
       }
     }
 
-    function Lb(bb) {
-      return pb.add(bb), () => {
-        pb.delete(bb)
+    function Ct(tt) {
+      return Kt.add(tt), () => {
+        Kt.delete(tt)
       }
     }
   },
-  37956: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => gb,
-      i: () => lb,
-      k: () => Lb,
-      o: () => Ib,
-      s: () => Cb
+  38187: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Dt,
+      g: () => Qt,
+      h: () => Ct,
+      i: () => Jt,
+      m: () => Tt
     });
-    var eb = Mb(64),
-      Hb = Mb(4472),
-      pb = Mb(3642),
-      Vb = Mb(29);
-    const gb = 8,
-      lb = "InGameHeaderContainer",
-      Lb = "TopRightElements";
+    var dt = bt(44),
+      qt = bt(4334),
+      Kt = bt(3518),
+      Wt = bt(19);
+    const Dt = 8,
+      Qt = "InGameHeaderContainer",
+      Ct = "TopRightElements";
 
-    function Ib(bb) {
-      const [wb] = (0, Hb.c)(), [Mb, pb] = (0, eb.useState)(!1);
-      return (0, eb.useLayoutEffect)((() => {
-        if (!bb) return;
-        const wb = document.querySelector(`.${lb}`),
-          Mb = document.querySelector(`.${Lb}`),
-          eb = () => {
-            const eb = bb.getBoundingClientRect(),
-              Hb = wb ? wb.getBoundingClientRect().right : 0,
-              Vb = Mb ? Mb.getBoundingClientRect().left : window.innerWidth,
-              lb = eb.left < Hb + gb,
-              Lb = eb.right > Vb - gb;
-            pb(lb || Lb)
+    function Jt(tt) {
+      const [jt] = (0, qt.c)(), [bt, Kt] = (0, dt.useState)(!1);
+      return (0, dt.useLayoutEffect)((() => {
+        if (!tt) return;
+        const jt = document.querySelector(`.${Qt}`),
+          bt = document.querySelector(`.${Ct}`),
+          dt = () => {
+            const dt = tt.getBoundingClientRect(),
+              qt = jt ? jt.getBoundingClientRect().right : 0,
+              Wt = bt ? bt.getBoundingClientRect().left : window.innerWidth,
+              Qt = dt.left < qt + Dt,
+              Ct = dt.right > Wt - Dt;
+            Kt(Qt || Ct)
           };
-        eb();
-        const Hb = new ResizeObserver(eb);
-        return Hb.observe(bb), wb && Hb.observe(wb), Mb && Hb.observe(Mb), () => {
-          Hb.disconnect()
+        dt();
+        const qt = new ResizeObserver(dt);
+        return qt.observe(tt), jt && qt.observe(jt), bt && qt.observe(bt), () => {
+          qt.disconnect()
         }
-      }), [bb, wb]), Mb
+      }), [tt, jt]), bt
     }
-    const Ob = `.InGameUi .${lb}`,
-      Ub = [Ob, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      tb = 1e3;
+    const Vt = `.InGameUi .${Qt}`,
+      pt = [Vt, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      It = 1e3;
 
-    function Cb(bb) {
-      let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb,
-        Mb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [Hb, lb] = (0, eb.useState)(null);
-      return (0, eb.useLayoutEffect)((() => {
-        if (!bb) return;
-        const eb = new ResizeObserver((() => {
-          Lb()
+    function Tt(tt) {
+      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tt,
+        bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [qt, Qt] = (0, dt.useState)(null);
+      return (0, dt.useLayoutEffect)((() => {
+        if (!tt) return;
+        const dt = new ResizeObserver((() => {
+          Ct()
         }));
-        eb.observe(bb), wb && wb !== bb && eb.observe(wb);
-        let Hb = [];
+        dt.observe(tt), jt && jt !== tt && dt.observe(jt);
+        let qt = [];
 
-        function Lb() {
-          var pb, Vb, Lb;
-          const Ib = bb.getBoundingClientRect(),
-            tb = function() {
-              const bb = Ub.map((bb => document.querySelector(bb))).filter((bb => null !== bb));
-              for (const wb of bb) Hb.includes(wb) || eb.observe(wb);
-              for (const wb of Hb) bb.includes(wb) || eb.unobserve(wb);
-              return Hb = bb, bb
+        function Ct() {
+          var Kt, Wt, Ct;
+          const Jt = tt.getBoundingClientRect(),
+            It = function() {
+              const tt = pt.map((tt => document.querySelector(tt))).filter((tt => null !== tt));
+              for (const jt of tt) qt.includes(jt) || dt.observe(jt);
+              for (const jt of qt) tt.includes(jt) || dt.unobserve(jt);
+              return qt = tt, tt
             }(),
-            Cb = tb.filter((bb => {
-              const wb = bb.getBoundingClientRect();
-              return wb.width > 0 && wb.height > 0 && Ib.left < wb.right + gb && Ib.right > wb.left - gb
+            Tt = It.filter((tt => {
+              const jt = tt.getBoundingClientRect();
+              return jt.width > 0 && jt.height > 0 && Jt.left < jt.right + Dt && Jt.right > jt.left - Dt
             }));
-          if (0 === Cb.length && !Mb) return void lb(null);
-          const Eb = tb.find((bb => bb.matches(Ob))),
-            Fb = Math.max(null !== (pb = null === Eb || void 0 === Eb ? void 0 : Eb.getBoundingClientRect().bottom) && void 0 !== pb ? pb : 0, ...Cb.map((bb => bb.getBoundingClientRect().bottom))),
-            Bb = null !== (Vb = null === wb || void 0 === wb || null === (Lb = wb.offsetParent) || void 0 === Lb ? void 0 : Lb.getBoundingClientRect().top) && void 0 !== Vb ? Vb : 0;
-          lb(Math.ceil(Fb + gb / 2) - Math.round(Bb))
+          if (0 === Tt.length && !bt) return void Qt(null);
+          const nt = It.find((tt => tt.matches(Vt))),
+            ot = Math.max(null !== (Kt = null === nt || void 0 === nt ? void 0 : nt.getBoundingClientRect().bottom) && void 0 !== Kt ? Kt : 0, ...Tt.map((tt => tt.getBoundingClientRect().bottom))),
+            rt = null !== (Wt = null === jt || void 0 === jt || null === (Ct = jt.offsetParent) || void 0 === Ct ? void 0 : Ct.getBoundingClientRect().top) && void 0 !== Wt ? Wt : 0;
+          Qt(Math.ceil(ot + Dt / 2) - Math.round(rt))
         }
-        const Ib = setInterval(Lb, tb);
-        Lb(), window.addEventListener("resize", Lb);
-        const Cb = (0, Vb.o)(pb.e, Lb);
+        const Jt = setInterval(Ct, It);
+        Ct(), window.addEventListener("resize", Ct);
+        const Tt = (0, Wt.o)(Kt.g, Ct);
         return () => {
-          eb.disconnect(), clearInterval(Ib), window.removeEventListener("resize", Lb), Cb()
+          dt.disconnect(), clearInterval(Jt), window.removeEventListener("resize", Ct), Tt()
         }
-      }), [bb, wb, Mb]), Hb
+      }), [tt, jt, bt]), qt
     }
   },
-  37923: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Vb,
-      e: () => Hb,
-      i: () => pb
+  38140: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Wt,
+      e: () => qt,
+      h: () => Kt
     });
-    var eb = Mb(64);
+    var dt = bt(44);
 
-    function Hb(bb) {
-      return gb(bb, lb)
+    function qt(tt) {
+      return Dt(tt, Qt)
     }
 
-    function pb(bb) {
-      return gb(bb, Lb)
+    function Kt(tt) {
+      return Dt(tt, Ct)
     }
 
-    function Vb(bb) {
-      return `${Math.floor(bb/60)}:${String(bb%60).padStart(2,"0")}`
+    function Wt(tt) {
+      return `${Math.floor(tt/60)}:${String(tt%60).padStart(2,"0")}`
     }
 
-    function gb(bb, wb) {
-      const [, Mb] = (0, eb.useState)(null);
-      return (0, eb.useEffect)((() => {
-        if (0 === bb) return;
-        const eb = window.setInterval((() => {
-          const eb = wb(bb);
-          Mb((wb => (null === wb || void 0 === wb ? void 0 : wb.endsAt) === bb && wb.value === eb ? wb : {
-            endsAt: bb,
-            value: eb
+    function Dt(tt, jt) {
+      const [, bt] = (0, dt.useState)(null);
+      return (0, dt.useEffect)((() => {
+        if (0 === tt) return;
+        const dt = window.setInterval((() => {
+          const dt = jt(tt);
+          bt((jt => (null === jt || void 0 === jt ? void 0 : jt.endsAt) === tt && jt.value === dt ? jt : {
+            endsAt: tt,
+            value: dt
           }))
         }), 250);
         return () => {
-          window.clearInterval(eb)
+          window.clearInterval(dt)
         }
-      }), [bb, wb]), wb(bb)
+      }), [tt, jt]), jt(tt)
     }
 
-    function lb(bb) {
-      return (bb - performance.now()) / 1e3
+    function Qt(tt) {
+      return (tt - performance.now()) / 1e3
     }
 
-    function Lb(bb) {
-      return Math.max(0, Math.ceil(lb(bb)))
+    function Ct(tt) {
+      return Math.max(0, Math.ceil(Qt(tt)))
     }
   },
-  10155: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => gb,
-      e: () => Lb,
-      i: () => Ob,
-      j: () => Ib,
-      m: () => lb,
-      p: () => tb
+  9989: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Dt,
+      f: () => Ct,
+      h: () => Vt,
+      j: () => Jt,
+      l: () => Qt,
+      n: () => It
     });
-    var eb = Mb(29),
-      Hb = Mb(2212),
-      pb = Mb(1567),
-      Vb = Mb(1549);
-    const gb = bb => {
-        var wb, Mb;
-        return (0, Vb.j)() && null !== (wb = null === (Mb = (0, pb.e)()) || void 0 === Mb ? void 0 : Mb.getGlyphForNoaAction(bb)) && void 0 !== wb ? wb : null
+    var dt = bt(19),
+      qt = bt(2141),
+      Kt = bt(1511),
+      Wt = bt(1490);
+    const Dt = tt => {
+        var jt, bt;
+        return (0, Wt.i)() && null !== (jt = null === (bt = (0, Kt.g)()) || void 0 === bt ? void 0 : bt.getGlyphForNoaAction(tt)) && void 0 !== jt ? jt : null
       },
-      lb = "controllerGlyph:",
-      Lb = bb => {
-        var wb, Mb;
-        return null !== (wb = null === (Mb = (0, pb.e)()) || void 0 === Mb ? void 0 : Mb.getPadGlyphIconName(bb)) && void 0 !== wb ? wb : `${lb}xbox/${bb}`
+      Qt = "controllerGlyph:",
+      Ct = tt => {
+        var jt, bt;
+        return null !== (jt = null === (bt = (0, Kt.g)()) || void 0 === bt ? void 0 : bt.getPadGlyphIconName(tt)) && void 0 !== jt ? jt : `${Qt}xbox/${tt}`
       },
-      Ib = bb => bb.startsWith(lb),
-      Ob = bb => {
-        var wb, Mb;
-        return Ib(bb) && null !== (wb = null === (Mb = (0, pb.e)()) || void 0 === Mb ? void 0 : Mb.getPadGlyphIconUrl(bb)) && void 0 !== wb ? wb : null
+      Jt = tt => tt.startsWith(Qt),
+      Vt = tt => {
+        var jt, bt;
+        return Jt(tt) && null !== (jt = null === (bt = (0, Kt.g)()) || void 0 === bt ? void 0 : bt.getPadGlyphIconUrl(tt)) && void 0 !== jt ? jt : null
       },
-      Ub = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", Vb.b, Hb.f, Hb.d],
-      tb = bb => {
-        const wb = Ub.map((wb => eb.k.subscribe(wb, bb)));
+      pt = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", Wt.d, qt.d, qt.b],
+      It = tt => {
+        const jt = pt.map((jt => dt.k.subscribe(jt, tt)));
         return () => {
-          for (const bb of wb) eb.k.unsubscribe(bb)
+          for (const tt of jt) dt.k.unsubscribe(tt)
         }
       }
   },
-  10064: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => pb,
-      g: () => Hb
+  9865: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Kt,
+      g: () => qt
     });
-    let eb = null;
-    const Hb = function(bb) {
-        const wb = {
-          cycle: bb,
+    let dt = null;
+    const qt = function(tt) {
+        const jt = {
+          cycle: tt,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return eb = wb, () => {
-          eb === wb && (eb = null)
+        return dt = jt, () => {
+          dt === jt && (dt = null)
         }
       },
-      pb = () => {
-        var bb;
-        return null !== (bb = eb) && void 0 !== bb && bb.canCycle() ? eb.cycle : null
+      Kt = () => {
+        var tt;
+        return null !== (tt = dt) && void 0 !== tt && tt.canCycle() ? dt.cycle : null
       }
   },
-  39819: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Vb
+  40043: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Wt
     });
-    const eb = 4,
-      Hb = 12e3,
-      pb = 1e3;
-    class Vb {
+    const dt = 4,
+      qt = 12e3,
+      Kt = 1e3;
+    class Wt {
       constructor() {
         let {
-          limit: bb = eb,
-          windowMs: wb = Hb,
-          spacingMs: Mb = pb,
-          now: Vb = Date.now
+          limit: tt = dt,
+          windowMs: jt = qt,
+          spacingMs: bt = Kt,
+          now: Wt = Date.now
         } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = bb, this.windowMs = wb, this.spacingMs = Mb, this.now = Vb
+        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = tt, this.windowMs = jt, this.spacingMs = bt, this.now = Wt
       }
       isPacing() {
         return !this.canSendPriority() || this.isPriorityWaiting()
@@ -592,98 +592,98 @@ export const modules = {
         return this.prune(), this.sent.length < this.limit && this.now() - this.lastSentAt >= this.spacingMs
       }
       tryStart() {
-        for (const bb of this.priority) bb.flush();
+        for (const tt of this.priority) tt.flush();
         return !this.isPacing() && (this.start(), !0)
       }
       start() {
         this.prune();
-        const bb = this.now();
-        this.sent.push(bb), this.lastSentAt = bb, this.schedule(), this.notify()
+        const tt = this.now();
+        this.sent.push(tt), this.lastSentAt = tt, this.schedule(), this.notify()
       }
-      addPriority(bb) {
-        return this.priority.add(bb), () => {
-          this.priority.delete(bb)
+      addPriority(tt) {
+        return this.priority.add(tt), () => {
+          this.priority.delete(tt)
         }
       }
-      subscribe(bb) {
-        return this.listeners.add(bb), () => {
-          this.listeners.delete(bb)
+      subscribe(tt) {
+        return this.listeners.add(tt), () => {
+          this.listeners.delete(tt)
         }
       }
       dispose() {
         this.clearTimer(), this.sent = [], this.listeners.clear(), this.priority.clear()
       }
       isPriorityWaiting() {
-        for (const bb of this.priority)
-          if (bb.waiting()) return !0;
+        for (const tt of this.priority)
+          if (tt.waiting()) return !0;
         return !1
       }
       prune() {
-        const bb = this.now() - this.windowMs;
-        for (; this.sent.length > 0 && this.sent[0] <= bb;) this.sent.shift()
+        const tt = this.now() - this.windowMs;
+        for (; this.sent.length > 0 && this.sent[0] <= tt;) this.sent.shift()
       }
       schedule() {
         this.clearTimer();
-        const bb = this.now(),
-          wb = this.lastSentAt + this.spacingMs,
-          Mb = Math.min(wb > bb ? wb : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
-        Mb !== 1 / 0 && (this.timer = setTimeout((() => {
+        const tt = this.now(),
+          jt = this.lastSentAt + this.spacingMs,
+          bt = Math.min(jt > tt ? jt : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
+        bt !== 1 / 0 && (this.timer = setTimeout((() => {
           this.timer = null, this.prune(), this.schedule(), this.notify()
-        }), Math.max(0, Mb - bb)))
+        }), Math.max(0, bt - tt)))
       }
       notify() {
-        for (const bb of this.listeners) bb()
+        for (const tt of this.listeners) tt()
       }
       clearTimer() {
         null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
     }
   },
-  41004: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      default: () => RM
+  41123: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      default: () => Ob
     });
-    var eb = Mb(225);
-    const Hb = ["gingerbreadLane", "toyRow", "iceRink", "carousel", "greatTree", "cocoaCorner", "lanternWalk", "marketGate", "santasGrotto"];
-    var pb = Mb(64),
-      Vb = Mb(3531),
-      gb = Mb(1159),
-      lb = Mb.n(gb),
-      Lb = Mb(26),
-      Ib = Mb(1549),
-      Ob = Mb(43),
-      Ub = Mb(1259),
-      tb = Mb(37795),
-      Cb = Mb(1611),
-      Eb = Mb(29);
-    var Fb = Mb(39776),
-      Bb = Mb(39767);
-    const sb = 2 * Math.PI * 17;
+    var dt = bt(182);
+    const qt = ["gingerbreadLane", "toyRow", "iceRink", "carousel", "greatTree", "cocoaCorner", "lanternWalk", "marketGate", "santasGrotto"];
+    var Kt = bt(44),
+      Wt = bt(3398),
+      Dt = bt(1116),
+      Qt = bt.n(Dt),
+      Ct = bt(16),
+      Jt = bt(1490),
+      Vt = bt(27),
+      pt = bt(1204),
+      It = bt(38025),
+      Tt = bt(1539),
+      nt = bt(19);
+    var ot = bt(40003),
+      rt = bt(40001);
+    const it = 2 * Math.PI * 17;
 
-    function mb(bb, wb, Mb) {
+    function Rt(tt, jt, bt) {
       const {
-        santaMarketMinX: eb,
-        santaMarketMinZ: Hb,
-        santaMarketSize: pb
-      } = bb;
-      return (0, Bb.c)(wb, Mb, {
-        mapMinX: eb,
-        mapMaxX: eb + pb,
-        mapMinZ: Hb,
-        mapMaxZ: Hb + pb
+        santaMarketMinX: dt,
+        santaMarketMinZ: qt,
+        santaMarketSize: Kt
+      } = tt;
+      return (0, rt.c)(jt, bt, {
+        mapMinX: dt,
+        mapMaxX: dt + Kt,
+        mapMinZ: qt,
+        mapMaxZ: qt + Kt
       })
     }
 
-    function hb(bb, wb, Mb) {
-      return function(bb, wb, Mb, eb, Hb) {
-        const pb = Mb / 3,
-          Vb = bb => Math.min(2, Math.max(0, Math.floor(bb / pb)));
-        return 3 * Vb(Hb - wb) + 2 - Vb(eb - bb)
-      }(bb.santaMarketMinX, bb.santaMarketMinZ, bb.santaMarketSize, wb, Mb)
+    function zt(tt, jt, bt) {
+      return function(tt, jt, bt, dt, qt) {
+        const Kt = bt / 3,
+          Wt = tt => Math.min(2, Math.max(0, Math.floor(tt / Kt)));
+        return 3 * Wt(qt - jt) + 2 - Wt(dt - tt)
+      }(tt.santaMarketMinX, tt.santaMarketMinZ, tt.santaMarketSize, jt, bt)
     }
-    const zb = "secretSantaDistrictEntered",
-      Xb = "data-here";
-    class xb {
+    const lt = "secretSantaDistrictEntered",
+      Bt = "data-here";
+    class Yt {
       constructor() {
         this.here = -1, this.lastLeft = 0, this.lastTop = 0, this.lastAt = 0, this.drawnHere = -1, this.drawnCell = null, this.bannerAt = [], this.banner = null, this.bannerSeq = 0
       }
@@ -696,137 +696,137 @@ export const modules = {
       getBanner() {
         return this.banner && performance.now() - this.banner.at < 2200 ? this.banner : null
       }
-      update(bb, wb, Mb, eb, Hb) {
-        const pb = performance.now(),
-          Vb = 100 / bb.santaMarketSize,
-          gb = 4 + .008 * Math.min(1e3, pb - this.lastAt),
-          lb = Math.hypot(wb - this.lastLeft, Mb - this.lastTop) > gb * Vb;
-        this.lastLeft = wb, this.lastTop = Mb, this.lastAt = pb;
-        const Lb = lb ? -1 : this.here,
-          Ib = function(bb, wb, Mb, eb, Hb) {
-            if (bb >= 0) {
-              const wb = 100 / 3,
-                pb = bb % 3 * wb,
-                Vb = Math.floor(bb / 3) * wb;
-              if (Mb >= pb - Hb && Mb <= pb + wb + Hb && eb >= Vb - Hb && eb <= Vb + wb + Hb) return bb
+      update(tt, jt, bt, dt, qt) {
+        const Kt = performance.now(),
+          Wt = 100 / tt.santaMarketSize,
+          Dt = 4 + .008 * Math.min(1e3, Kt - this.lastAt),
+          Qt = Math.hypot(jt - this.lastLeft, bt - this.lastTop) > Dt * Wt;
+        this.lastLeft = jt, this.lastTop = bt, this.lastAt = Kt;
+        const Ct = Qt ? -1 : this.here,
+          Jt = function(tt, jt, bt, dt, qt) {
+            if (tt >= 0) {
+              const jt = 100 / 3,
+                Kt = tt % 3 * jt,
+                Wt = Math.floor(tt / 3) * jt;
+              if (bt >= Kt - qt && bt <= Kt + jt + qt && dt >= Wt - qt && dt <= Wt + jt + qt) return tt
             }
-            return wb
-          }(Lb, eb, wb, Mb, 1.5 * Vb);
-        if (Ib !== this.here) {
-          var Ob, Ub;
-          this.here = Ib;
-          const wb = bb.santaMarketDistricts[Ib];
-          Lb >= 0 && pb - (null !== (Ob = this.bannerAt[Ib]) && void 0 !== Ob ? Ob : -1 / 0) >= 8e3 ? (this.bannerAt[Ib] = pb, this.bannerSeq++, this.setBanner({
-            key: wb,
+            return jt
+          }(Ct, dt, jt, bt, 1.5 * Wt);
+        if (Jt !== this.here) {
+          var Vt, pt;
+          this.here = Jt;
+          const jt = tt.santaMarketDistricts[Jt];
+          Ct >= 0 && Kt - (null !== (Vt = this.bannerAt[Jt]) && void 0 !== Vt ? Vt : -1 / 0) >= 8e3 ? (this.bannerAt[Jt] = Kt, this.bannerSeq++, this.setBanner({
+            key: jt,
             seq: this.bannerSeq,
-            at: pb
-          })) : (null === (Ub = this.getBanner()) || void 0 === Ub ? void 0 : Ub.key) !== wb && this.setBanner(null)
+            at: Kt
+          })) : (null === (pt = this.getBanner()) || void 0 === pt ? void 0 : pt.key) !== jt && this.setBanner(null)
         }
-        var tb, Cb;
-        this.here !== this.drawnHere && (null === (tb = this.drawnCell) || void 0 === tb || tb.removeAttribute(Xb), this.drawnCell = Hb.querySelector(`[data-district="${this.here}"]`), null === (Cb = this.drawnCell) || void 0 === Cb || Cb.setAttribute(Xb, ""), this.drawnHere = this.here)
+        var It, Tt;
+        this.here !== this.drawnHere && (null === (It = this.drawnCell) || void 0 === It || It.removeAttribute(Bt), this.drawnCell = qt.querySelector(`[data-district="${this.here}"]`), null === (Tt = this.drawnCell) || void 0 === Tt || Tt.setAttribute(Bt, ""), this.drawnHere = this.here)
       }
       dispose() {
         this.unbind(), this.reset()
       }
-      setBanner(bb) {
-        null === bb && null === this.banner || (this.banner = bb, Eb.k.iI(zb, bb))
+      setBanner(tt) {
+        null === tt && null === this.banner || (this.banner = tt, nt.k.kC(lt, tt))
       }
     }
-    class jb {
-      constructor(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.at = bb, this.minSpanMs = wb, this.element = null, this.animation = null
+    class Nt {
+      constructor(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.at = tt, this.minSpanMs = jt, this.element = null, this.animation = null
       }
-      bind(bb, wb, Mb) {
-        this.element = bb, this.run(wb, Mb)
+      bind(tt, jt, bt) {
+        this.element = tt, this.run(jt, bt)
       }
-      run(bb) {
-        var wb;
-        let Mb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e4;
-        if (null === (wb = this.animation) || void 0 === wb || wb.cancel(), this.animation = null, !this.element || null === bb) return;
-        const eb = Math.max(1, Mb, this.minSpanMs),
-          Hb = eb - Mb,
-          pb = bb => Math.max(0, Math.min(1, bb / eb));
-        this.animation = this.element.animate([this.at(pb(Math.max(0, bb) + Hb)), this.at(pb(Hb))], {
-          duration: Math.max(1, bb),
+      run(tt) {
+        var jt;
+        let bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e4;
+        if (null === (jt = this.animation) || void 0 === jt || jt.cancel(), this.animation = null, !this.element || null === tt) return;
+        const dt = Math.max(1, bt, this.minSpanMs),
+          qt = dt - bt,
+          Kt = tt => Math.max(0, Math.min(1, tt / dt));
+        this.animation = this.element.animate([this.at(Kt(Math.max(0, tt) + qt)), this.at(Kt(qt))], {
+          duration: Math.max(1, tt),
           fill: "forwards"
         })
       }
     }
 
-    function Kb() {
-      return new jb((bb => ({
-        opacity: .5 + .5 * bb
+    function vt() {
+      return new Nt((tt => ({
+        opacity: .5 + .5 * tt
       })), 5e3)
     }
-    class rb {
+    class Ot {
       constructor() {
         this.state = "idle", this.ownRing = !1, this.faded = !1, this.lastPressAt = -1 / 0, this.predictedAt = 0, this.timedOutPressAt = null, this.cooldownUntil = 0, this.averageRoundTrip = null, this.recentRoundTrips = []
       }
-      press(bb, wb, Mb) {
-        var eb, Hb;
-        this.forgetOldRoundTrips(bb);
-        const pb = bb - this.lastPressAt;
-        if (this.lastPressAt = bb, pb < this.quietMs() || this.awaitingTimedOut(bb) || "idle" !== this.state || Mb || bb < this.cooldownUntil || null === wb) return 0;
-        const Vb = Math.max(0, wb.awaySpeed) * ((null !== (eb = this.averageRoundTrip) && void 0 !== eb ? eb : 300) / 1e3);
-        return wb.distance + Vb > 3.5 ? 0 : (this.state = "predicted", this.predictedAt = bb, this.ownRing = !0, this.faded = !1, 500 + (null !== (Hb = this.averageRoundTrip) && void 0 !== Hb ? Hb : 0))
+      press(tt, jt, bt) {
+        var dt, qt;
+        this.forgetOldRoundTrips(tt);
+        const Kt = tt - this.lastPressAt;
+        if (this.lastPressAt = tt, Kt < this.quietMs() || this.awaitingTimedOut(tt) || "idle" !== this.state || bt || tt < this.cooldownUntil || null === jt) return 0;
+        const Wt = Math.max(0, jt.awaySpeed) * ((null !== (dt = this.averageRoundTrip) && void 0 !== dt ? dt : 300) / 1e3);
+        return jt.distance + Wt > 3.5 ? 0 : (this.state = "predicted", this.predictedAt = tt, this.ownRing = !0, this.faded = !1, 500 + (null !== (qt = this.averageRoundTrip) && void 0 !== qt ? qt : 0))
       }
-      turnedAway(bb, wb, Mb) {
-        if (!this.mayTurnAway(bb)) return !1;
-        const eb = 4.6 * (this.averageRoundTrip + 150) / 1e3;
-        return !(wb <= 40 + (eb >= Mb ? 180 : 180 * Math.asin(eb / Mb) / Math.PI) && Mb <= 5 + Math.max(.5, eb)) && (this.faded = !0, !0)
+      turnedAway(tt, jt, bt) {
+        if (!this.mayTurnAway(tt)) return !1;
+        const dt = 4.6 * (this.averageRoundTrip + 150) / 1e3;
+        return !(jt <= 40 + (dt >= bt ? 180 : 180 * Math.asin(dt / bt) / Math.PI) && bt <= 5 + Math.max(.5, dt)) && (this.faded = !0, !0)
       }
-      mayTurnAway(bb) {
-        return null !== this.averageRoundTrip && "idle" !== this.state && this.ownRing && !this.faded && bb - this.predictedAt <= 350
+      mayTurnAway(tt) {
+        return null !== this.averageRoundTrip && "idle" !== this.state && this.ownRing && !this.faded && tt - this.predictedAt <= 350
       }
-      EO(bb, wb, Mb) {
-        const eb = wb > 0 || !Mb,
-          Hb = "predicted" === this.state;
-        return Mb && (this.cooldownUntil = bb + 1e3), eb && Hb ? this.learnRoundTrip(bb, bb - this.predictedAt) : eb && this.awaitingTimedOut(bb) && (this.timedOutPressAt = null), wb > 0 ? (this.state = "confirmed", Hb ? null : (this.ownRing = !1, this.faded = !1, {
+      RJ(tt, jt, bt) {
+        const dt = jt > 0 || !bt,
+          qt = "predicted" === this.state;
+        return bt && (this.cooldownUntil = tt + 1e3), dt && qt ? this.learnRoundTrip(tt, tt - this.predictedAt) : dt && this.awaitingTimedOut(tt) && (this.timedOutPressAt = null), jt > 0 ? (this.state = "confirmed", qt ? null : (this.ownRing = !1, this.faded = !1, {
           kind: "start",
-          ms: wb
-        })) : "idle" === this.state ? null : (this.state = "idle", this.faded && !Mb ? null : {
+          ms: jt
+        })) : "idle" === this.state ? null : (this.state = "idle", this.faded && !bt ? null : {
           kind: "end",
-          done: Mb
+          done: bt
         })
       }
-      expired(bb) {
-        var wb;
-        return !("predicted" !== this.state || bb - this.predictedAt < 1200 + (null !== (wb = this.averageRoundTrip) && void 0 !== wb ? wb : 0)) && (this.state = "idle", this.timedOutPressAt = this.predictedAt, this.learnRoundTrip(bb, bb - this.predictedAt), !this.faded)
+      expired(tt) {
+        var jt;
+        return !("predicted" !== this.state || tt - this.predictedAt < 1200 + (null !== (jt = this.averageRoundTrip) && void 0 !== jt ? jt : 0)) && (this.state = "idle", this.timedOutPressAt = this.predictedAt, this.learnRoundTrip(tt, tt - this.predictedAt), !this.faded)
       }
       stop() {
         this.state = "idle", this.cooldownUntil = 0, this.timedOutPressAt = null
       }
       quietMs() {
-        var bb;
-        const wb = this.recentRoundTrips.reduce(((bb, wb) => {
+        var tt;
+        const jt = this.recentRoundTrips.reduce(((tt, jt) => {
           let {
-            ms: Mb
-          } = wb;
-          return Math.max(bb, Mb)
-        }), null !== (bb = this.averageRoundTrip) && void 0 !== bb ? bb : 0);
-        return Math.max(300, wb > 0 ? 1.5 * wb + 300 : 1e3)
+            ms: bt
+          } = jt;
+          return Math.max(tt, bt)
+        }), null !== (tt = this.averageRoundTrip) && void 0 !== tt ? tt : 0);
+        return Math.max(300, jt > 0 ? 1.5 * jt + 300 : 1e3)
       }
-      awaitingTimedOut(bb) {
-        return null !== this.timedOutPressAt && bb - this.timedOutPressAt >= 3500 && (this.timedOutPressAt = null), null !== this.timedOutPressAt
+      awaitingTimedOut(tt) {
+        return null !== this.timedOutPressAt && tt - this.timedOutPressAt >= 3500 && (this.timedOutPressAt = null), null !== this.timedOutPressAt
       }
-      forgetOldRoundTrips(bb) {
-        for (; this.recentRoundTrips.length > 0 && bb - this.recentRoundTrips[0].at > 3e4;) this.recentRoundTrips.shift()
+      forgetOldRoundTrips(tt) {
+        for (; this.recentRoundTrips.length > 0 && tt - this.recentRoundTrips[0].at > 3e4;) this.recentRoundTrips.shift()
       }
-      learnRoundTrip(bb, wb) {
-        const Mb = Math.min(2e3, Math.max(0, wb));
-        this.averageRoundTrip = null === this.averageRoundTrip ? Mb : this.averageRoundTrip + .3 * (Mb - this.averageRoundTrip), this.recentRoundTrips.push({
-          at: bb,
-          ms: Mb
+      learnRoundTrip(tt, jt) {
+        const bt = Math.min(2e3, Math.max(0, jt));
+        this.averageRoundTrip = null === this.averageRoundTrip ? bt : this.averageRoundTrip + .3 * (bt - this.averageRoundTrip), this.recentRoundTrips.push({
+          at: tt,
+          ms: bt
         })
       }
     }
-    const Rb = "secretSantaHudChanged",
-      Db = "SecretSantaHudShown",
-      cb = "SecretSantaMatchOrFinish",
-      Yb = "SecretSantaNaughtyLock",
-      Zb = ["Wrapping", "Naughty", "Cancelled"],
-      fb = {
+    const St = "secretSantaHudChanged",
+      Mt = "SecretSantaHudShown",
+      Ht = "SecretSantaMatchOrFinish",
+      ct = "SecretSantaNaughtyLock",
+      st = ["Wrapping", "Naughty", "Cancelled"],
+      mt = {
         shown: !1,
         market: null,
         hint: null,
@@ -838,93 +838,93 @@ export const modules = {
         pulse: 0,
         bells: 0
       };
-    class Ab {
-      constructor(bb) {
-        this.onWrapStart = bb, this.view = fb, this.endTimer = null, this.finishEndTimer = null, this.map = null, this.arrow = null, this.countdown = new jb((bb => ({
-          strokeDashoffset: 1 - bb
-        }))), this.targetGlow = Kb(), this.circleFade = Kb(), this.targetFreshAt = 0, this.ring = null, this.ringFill = null, this.ringAnimation = null, this.ringEndAnimation = null, this.flash = null, this.flashAnimation = null, this.wrap = new rb, this.district = new xb, this.drawnArrow = "", this.drawnInCircle = !1, this.bindMap = bb => {
-          this.map = bb, this.drawnInCircle = !1, this.district.unbind()
-        }, this.bindArrow = bb => {
-          this.arrow = bb, this.drawnArrow = ""
-        }, this.bindCountdown = bb => {
-          this.countdown.bind(bb, this.hintMsLeft())
-        }, this.bindTargetGlow = bb => {
-          this.targetGlow.bind(bb, this.hintMsLeft(), this.targetFadeMs())
-        }, this.bindCircleFade = bb => {
-          this.circleFade.bind(bb, this.hintMsLeft(), this.targetFadeMs())
-        }, this.bindRing = bb => {
-          var wb;
-          this.stopRing(), this.ring = bb, this.ringFill = null !== (wb = null === bb || void 0 === bb ? void 0 : bb.querySelector(".SecretSantaRingFill")) && void 0 !== wb ? wb : null;
-          const Mb = this.view.naughtyEndsAt - performance.now();
-          bb && Mb > 0 && this.runRing("Naughty", Mb)
-        }, this.bindFlash = bb => {
-          var wb;
-          null === (wb = this.flashAnimation) || void 0 === wb || wb.cancel(), this.flashAnimation = null, this.flash = bb
+    class et {
+      constructor(tt) {
+        this.onWrapStart = tt, this.view = mt, this.endTimer = null, this.finishEndTimer = null, this.map = null, this.arrow = null, this.countdown = new Nt((tt => ({
+          strokeDashoffset: 1 - tt
+        }))), this.targetGlow = vt(), this.circleFade = vt(), this.targetFreshAt = 0, this.ring = null, this.ringFill = null, this.ringAnimation = null, this.ringEndAnimation = null, this.flash = null, this.flashAnimation = null, this.wrap = new Ot, this.district = new Yt, this.drawnArrow = "", this.drawnInCircle = !1, this.bindMap = tt => {
+          this.map = tt, this.drawnInCircle = !1, this.district.unbind()
+        }, this.bindArrow = tt => {
+          this.arrow = tt, this.drawnArrow = ""
+        }, this.bindCountdown = tt => {
+          this.countdown.bind(tt, this.hintMsLeft())
+        }, this.bindTargetGlow = tt => {
+          this.targetGlow.bind(tt, this.hintMsLeft(), this.targetFadeMs())
+        }, this.bindCircleFade = tt => {
+          this.circleFade.bind(tt, this.hintMsLeft(), this.targetFadeMs())
+        }, this.bindRing = tt => {
+          var jt;
+          this.stopRing(), this.ring = tt, this.ringFill = null !== (jt = null === tt || void 0 === tt ? void 0 : tt.querySelector(".SecretSantaRingFill")) && void 0 !== jt ? jt : null;
+          const bt = this.view.naughtyEndsAt - performance.now();
+          tt && bt > 0 && this.runRing("Naughty", bt)
+        }, this.bindFlash = tt => {
+          var jt;
+          null === (jt = this.flashAnimation) || void 0 === jt || jt.cancel(), this.flashAnimation = null, this.flash = tt
         }
       }
       getView() {
         return this.view
       }
-      receiveMarket(bb) {
-        this.district.reset(), this.iI({
+      receiveMarket(tt) {
+        this.district.reset(), this.kC({
           ...this.view,
-          market: bb,
+          market: tt,
           bells: 0
         })
       }
-      receiveBells(bb) {
-        bb !== this.view.bells && this.iI({
+      receiveBells(tt) {
+        tt !== this.view.bells && this.kC({
           ...this.view,
-          bells: bb
+          bells: tt
         })
       }
-      receiveHint(bb) {
-        const wb = this.view.hint,
-          Mb = Wb(this.view.nextHintAt, performance.now() + bb.santaHintNextInMs, 1e3),
-          eb = Mb > this.view.nextHintAt,
-          Hb = !wb || wb.santaHintContract !== bb.santaHintContract || wb.santaHintDistrict !== bb.santaHintDistrict || wb.santaHintCircleX !== bb.santaHintCircleX || wb.santaHintCircleZ !== bb.santaHintCircleZ,
-          pb = "hunting" === bb.santaHintState && (eb || Hb) ? this.view.pulse + 1 : this.view.pulse;
-        pb !== this.view.pulse && (this.targetFreshAt = performance.now()), this.iI({
+      receiveHint(tt) {
+        const jt = this.view.hint,
+          bt = Ut(this.view.nextHintAt, performance.now() + tt.santaHintNextInMs, 1e3),
+          dt = bt > this.view.nextHintAt,
+          qt = !jt || jt.santaHintContract !== tt.santaHintContract || jt.santaHintDistrict !== tt.santaHintDistrict || jt.santaHintCircleX !== tt.santaHintCircleX || jt.santaHintCircleZ !== tt.santaHintCircleZ,
+          Kt = "hunting" === tt.santaHintState && (dt || qt) ? this.view.pulse + 1 : this.view.pulse;
+        Kt !== this.view.pulse && (this.targetFreshAt = performance.now()), this.kC({
           ...this.view,
-          hint: bb,
-          nextHintAt: Mb,
-          pulse: pb
+          hint: tt,
+          nextHintAt: bt,
+          pulse: Kt
         }), this.restartCountdown()
       }
-      receiveStatus(bb) {
-        var wb, Mb;
-        const eb = performance.now(),
-          Hb = Wb(this.view.endsAt, eb + bb.santaStatusMsLeft),
-          pb = bb.santaStatusNaughtyMs > 0 ? Wb(this.view.naughtyEndsAt, eb + bb.santaStatusNaughtyMs) : 0,
-          Vb = 0 !== pb && 0 === this.view.naughtyEndsAt,
-          gb = null !== (wb = bb.santaStatusTreeLitInMs) && void 0 !== wb ? wb : null,
-          lb = null === gb ? 0 : Wb(this.view.treeLitAt, eb + gb);
-        this.iI({
+      receiveStatus(tt) {
+        var jt, bt;
+        const dt = performance.now(),
+          qt = Ut(this.view.endsAt, dt + tt.santaStatusMsLeft),
+          Kt = tt.santaStatusNaughtyMs > 0 ? Ut(this.view.naughtyEndsAt, dt + tt.santaStatusNaughtyMs) : 0,
+          Wt = 0 !== Kt && 0 === this.view.naughtyEndsAt,
+          Dt = null !== (jt = tt.santaStatusTreeLitInMs) && void 0 !== jt ? jt : null,
+          Qt = null === Dt ? 0 : Ut(this.view.treeLitAt, dt + Dt);
+        this.kC({
           ...this.view,
-          status: bb,
-          endsAt: Hb,
-          naughtyEndsAt: pb,
-          treeLitAt: lb,
-          shown: bb.santaStatusMsLeft > 0
-        }), this.scheduleEnd(Hb - eb), Vb ? this.runRing("Naughty", bb.santaStatusNaughtyMs) : 0 === pb && null !== (Mb = this.ring) && void 0 !== Mb && Mb.classList.contains("Naughty") && this.stopRing()
+          status: tt,
+          endsAt: qt,
+          naughtyEndsAt: Kt,
+          treeLitAt: Qt,
+          shown: tt.santaStatusMsLeft > 0
+        }), this.scheduleEnd(qt - dt), Wt ? this.runRing("Naughty", tt.santaStatusNaughtyMs) : 0 === Kt && null !== (bt = this.ring) && void 0 !== bt && bt.classList.contains("Naughty") && this.stopRing()
       }
-      pressGift(bb, wb) {
+      pressGift(tt, jt) {
         if (!this.view.shown) return !1;
-        const Mb = this.wrap.press(bb, wb, this.view.naughtyEndsAt > bb);
-        return Mb > 0 && this.startWrapRing(Math.max(1, Mb - (performance.now() - bb))), Mb > 0
+        const bt = this.wrap.press(tt, jt, this.view.naughtyEndsAt > tt);
+        return bt > 0 && this.startWrapRing(Math.max(1, bt - (performance.now() - tt))), bt > 0
       }
-      aimAtWrap(bb, wb) {
-        const Mb = performance.now();
-        return this.wrap.turnedAway(Mb, bb, wb) && this.endWrapRing(!1), this.wrap.mayTurnAway(Mb)
+      aimAtWrap(tt, jt) {
+        const bt = performance.now();
+        return this.wrap.turnedAway(bt, tt, jt) && this.endWrapRing(!1), this.wrap.mayTurnAway(bt)
       }
-      receiveWrap(bb, wb) {
-        const Mb = this.wrap.EO(performance.now(), bb, wb);
-        "start" === (null === Mb || void 0 === Mb ? void 0 : Mb.kind) ? this.startWrapRing(Mb.ms): "end" === (null === Mb || void 0 === Mb ? void 0 : Mb.kind) && (Mb.done && this.ring && !this.ring.classList.contains("Wrapping") && this.runRing("Wrapping", 1), this.endWrapRing(Mb.done))
+      receiveWrap(tt, jt) {
+        const bt = this.wrap.RJ(performance.now(), tt, jt);
+        "start" === (null === bt || void 0 === bt ? void 0 : bt.kind) ? this.startWrapRing(bt.ms): "end" === (null === bt || void 0 === bt ? void 0 : bt.kind) && (bt.done && this.ring && !this.ring.classList.contains("Wrapping") && this.runRing("Wrapping", 1), this.endWrapRing(bt.done))
       }
       snowBlink() {
-        var bb, wb, Mb;
-        null === (bb = this.flashAnimation) || void 0 === bb || bb.cancel();
-        this.flashAnimation = null !== (wb = null === (Mb = this.flash) || void 0 === Mb ? void 0 : Mb.animate([{
+        var tt, jt, bt;
+        null === (tt = this.flashAnimation) || void 0 === tt || tt.cancel();
+        this.flashAnimation = null !== (jt = null === (bt = this.flash) || void 0 === bt ? void 0 : bt.animate([{
           opacity: 1
         }, {
           opacity: 1,
@@ -934,41 +934,41 @@ export const modules = {
           opacity: 0
         }], {
           duration: 500
-        })) && void 0 !== wb ? wb : null
+        })) && void 0 !== jt ? jt : null
       }
-      frame(bb, wb) {
+      frame(tt, jt) {
         this.wrap.expired(performance.now()) && this.endWrapRing(!1);
         const {
-          market: Mb,
-          hint: eb
+          market: bt,
+          hint: dt
         } = this.view;
-        if (!this.view.shown || !Mb || !wb || !this.arrow || !this.map) return;
-        const [Hb, pb] = mb(Mb, wb[0], wb[2]), Vb = Math.min(100, Math.max(0, Hb)), gb = Math.min(100, Math.max(0, pb)), lb = Math.min(95, Math.max(5, Vb)), Lb = Math.min(95, Math.max(5, gb)), Ib = Math.round(180 * function(bb) {
-          return bb - Fb.d
-        }(bb) / Math.PI), Ob = `${lb.toFixed(1)}% ${Lb.toFixed(1)}% ${Ib}`;
-        Ob !== this.drawnArrow && (this.drawnArrow = Ob, this.arrow.style.left = `${lb.toFixed(1)}%`, this.arrow.style.top = `${Lb.toFixed(1)}%`, this.arrow.style.transform = `translate(-50%, -50%) rotate(${Ib}deg)`), this.district.update(Mb, Vb, gb, hb(Mb, wb[0], wb[2]), this.map);
-        const Ub = "hunting" === (null === eb || void 0 === eb ? void 0 : eb.santaHintState) ? eb : null,
-          tb = null !== Ub && function(bb, wb) {
-            let [Mb, , eb] = wb;
+        if (!this.view.shown || !bt || !jt || !this.arrow || !this.map) return;
+        const [qt, Kt] = Rt(bt, jt[0], jt[2]), Wt = Math.min(100, Math.max(0, qt)), Dt = Math.min(100, Math.max(0, Kt)), Qt = Math.min(95, Math.max(5, Wt)), Ct = Math.min(95, Math.max(5, Dt)), Jt = Math.round(180 * function(tt) {
+          return tt - ot.e
+        }(tt) / Math.PI), Vt = `${Qt.toFixed(1)}% ${Ct.toFixed(1)}% ${Jt}`;
+        Vt !== this.drawnArrow && (this.drawnArrow = Vt, this.arrow.style.left = `${Qt.toFixed(1)}%`, this.arrow.style.top = `${Ct.toFixed(1)}%`, this.arrow.style.transform = `translate(-50%, -50%) rotate(${Jt}deg)`), this.district.update(bt, Wt, Dt, zt(bt, jt[0], jt[2]), this.map);
+        const pt = "hunting" === (null === dt || void 0 === dt ? void 0 : dt.santaHintState) ? dt : null,
+          It = null !== pt && function(tt, jt) {
+            let [bt, , dt] = jt;
             const {
-              santaHintCircleX: Hb,
-              santaHintCircleZ: pb,
-              santaHintCircleR: Vb
-            } = bb;
-            return null !== Hb && null !== pb && Vb > 0 && Math.hypot(Mb - Hb, eb - pb) <= Vb
-          }(Ub, wb);
-        tb !== this.drawnInCircle && (this.drawnInCircle = tb, this.map.toggleAttribute("data-in-circle", tb))
+              santaHintCircleX: qt,
+              santaHintCircleZ: Kt,
+              santaHintCircleR: Wt
+            } = tt;
+            return null !== qt && null !== Kt && Wt > 0 && Math.hypot(bt - qt, dt - Kt) <= Wt
+          }(pt, jt);
+        It !== this.drawnInCircle && (this.drawnInCircle = It, this.map.toggleAttribute("data-in-circle", It))
       }
       dispose() {
-        var bb;
-        null !== this.endTimer && (window.clearTimeout(this.endTimer), this.endTimer = null), this.clearFinishEnd(), document.body.classList.remove(cb), this.countdown.bind(null, null), this.targetGlow.bind(null, null), this.circleFade.bind(null, null), this.stopRing(), null === (bb = this.flashAnimation) || void 0 === bb || bb.cancel(), this.flashAnimation = null, this.map = this.arrow = this.ring = this.flash = null, this.ringFill = null, this.district.dispose(), document.body.classList.remove(Db, Yb), this.view = fb
+        var tt;
+        null !== this.endTimer && (window.clearTimeout(this.endTimer), this.endTimer = null), this.clearFinishEnd(), document.body.classList.remove(Ht), this.countdown.bind(null, null), this.targetGlow.bind(null, null), this.circleFade.bind(null, null), this.stopRing(), null === (tt = this.flashAnimation) || void 0 === tt || tt.cancel(), this.flashAnimation = null, this.map = this.arrow = this.ring = this.flash = null, this.ringFill = null, this.district.dispose(), document.body.classList.remove(Mt, ct), this.view = mt
       }
-      iI(bb) {
-        this.view = bb, document.body.classList.toggle(Db, bb.shown), document.body.classList.toggle(Yb, bb.shown && 0 !== bb.naughtyEndsAt), bb.shown && (this.clearFinishEnd(), document.body.classList.add(cb)), Eb.k.iI(Rb, bb, !0)
+      kC(tt) {
+        this.view = tt, document.body.classList.toggle(Mt, tt.shown), document.body.classList.toggle(ct, tt.shown && 0 !== tt.naughtyEndsAt), tt.shown && (this.clearFinishEnd(), document.body.classList.add(Ht)), nt.k.kC(St, tt, !0)
       }
-      scheduleEnd(bb) {
+      scheduleEnd(tt) {
         null !== this.endTimer && window.clearTimeout(this.endTimer), this.endTimer = window.setTimeout((() => {
-          this.endTimer = null, this.wrap.stop(), this.iI({
+          this.endTimer = null, this.wrap.stop(), this.kC({
             ...this.view,
             shown: !1,
             endsAt: 0,
@@ -976,9 +976,9 @@ export const modules = {
             treeLitAt: 0,
             bells: 0
           }), this.stopRing(), this.clearFinishEnd(), this.finishEndTimer = window.setTimeout((() => {
-            this.finishEndTimer = null, document.body.classList.remove(cb)
+            this.finishEndTimer = null, document.body.classList.remove(Ht)
           }), 13e3)
-        }), bb)
+        }), tt)
       }
       clearFinishEnd() {
         null !== this.finishEndTimer && (window.clearTimeout(this.finishEndTimer), this.finishEndTimer = null)
@@ -987,166 +987,166 @@ export const modules = {
         return this.view.nextHintAt - this.targetFreshAt
       }
       hintMsLeft() {
-        var bb;
-        return "hunting" === (null === (bb = this.view.hint) || void 0 === bb ? void 0 : bb.santaHintState) ? this.view.nextHintAt - performance.now() : null
+        var tt;
+        return "hunting" === (null === (tt = this.view.hint) || void 0 === tt ? void 0 : tt.santaHintState) ? this.view.nextHintAt - performance.now() : null
       }
       restartCountdown() {
-        const bb = this.hintMsLeft();
-        this.countdown.run(bb), this.targetGlow.run(bb, this.targetFadeMs()), this.circleFade.run(bb, this.targetFadeMs())
+        const tt = this.hintMsLeft();
+        this.countdown.run(tt), this.targetGlow.run(tt, this.targetFadeMs()), this.circleFade.run(tt, this.targetFadeMs())
       }
-      runRing(bb, wb) {
+      runRing(tt, jt) {
         if (this.stopRing(), !this.ring || !this.ringFill) return;
-        this.ring.classList.add(bb);
-        const [Mb, eb] = "Wrapping" === bb ? [sb, 0] : [0, sb], Hb = [{
-          strokeDashoffset: Mb
+        this.ring.classList.add(tt);
+        const [bt, dt] = "Wrapping" === tt ? [it, 0] : [0, it], qt = [{
+          strokeDashoffset: bt
         }, {
-          strokeDashoffset: eb
-        }], pb = this.ringFill.animate(Hb, {
-          duration: wb,
+          strokeDashoffset: dt
+        }], Kt = this.ringFill.animate(qt, {
+          duration: jt,
           fill: "forwards"
         });
-        this.ringAnimation = pb, "Naughty" === bb && (pb.onfinish = () => {
-          this.ringAnimation === pb && this.stopRing()
+        this.ringAnimation = Kt, "Naughty" === tt && (Kt.onfinish = () => {
+          this.ringAnimation === Kt && this.stopRing()
         })
       }
-      startWrapRing(bb) {
-        this.runRing("Wrapping", bb), this.onWrapStart()
+      startWrapRing(tt) {
+        this.runRing("Wrapping", tt), this.onWrapStart()
       }
-      endWrapRing(bb) {
-        const wb = this.ring;
-        if (null === wb || void 0 === wb || !wb.classList.contains("Wrapping")) return;
-        var Mb, eb;
-        bb ? null === (Mb = this.ringAnimation) || void 0 === Mb || Mb.finish() : null === (eb = this.ringAnimation) || void 0 === eb || eb.pause();
-        wb.classList.toggle("Cancelled", !bb);
-        const Hb = wb.animate([{
+      endWrapRing(tt) {
+        const jt = this.ring;
+        if (null === jt || void 0 === jt || !jt.classList.contains("Wrapping")) return;
+        var bt, dt;
+        tt ? null === (bt = this.ringAnimation) || void 0 === bt || bt.finish() : null === (dt = this.ringAnimation) || void 0 === dt || dt.pause();
+        jt.classList.toggle("Cancelled", !tt);
+        const qt = jt.animate([{
           opacity: 1,
           scale: 1
         }, {
           opacity: 0,
-          scale: bb ? 1.6 : .8
+          scale: tt ? 1.6 : .8
         }], {
-          duration: bb ? 350 : 300,
-          easing: bb ? "ease-out" : "ease-in",
+          duration: tt ? 350 : 300,
+          easing: tt ? "ease-out" : "ease-in",
           fill: "forwards"
         });
-        this.ringEndAnimation = Hb, Hb.onfinish = () => {
-          this.ringEndAnimation === Hb && this.stopRing()
+        this.ringEndAnimation = qt, qt.onfinish = () => {
+          this.ringEndAnimation === qt && this.stopRing()
         }
       }
       stopRing() {
-        var bb, wb, Mb;
-        null === (bb = this.ringAnimation) || void 0 === bb || bb.cancel(), null === (wb = this.ringEndAnimation) || void 0 === wb || wb.cancel(), this.ringAnimation = this.ringEndAnimation = null, null === (Mb = this.ring) || void 0 === Mb || Mb.classList.remove(...Zb)
+        var tt, jt, bt;
+        null === (tt = this.ringAnimation) || void 0 === tt || tt.cancel(), null === (jt = this.ringEndAnimation) || void 0 === jt || jt.cancel(), this.ringAnimation = this.ringEndAnimation = null, null === (bt = this.ring) || void 0 === bt || bt.classList.remove(...st)
       }
     }
 
-    function Wb(bb, wb) {
-      return 0 === bb || wb - bb > (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 5e3) ? wb : Math.min(bb, wb)
+    function Ut(tt, jt) {
+      return 0 === tt || jt - tt > (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 5e3) ? jt : Math.min(tt, jt)
     }
-    var Jb = Mb(1364);
-    const Sb = "secretSantaControlsShown",
-      Nb = (0, pb.memo)((function(bb) {
+    var Gt = bt(1317);
+    const xt = "secretSantaControlsShown",
+      ht = (0, Kt.memo)((function(tt) {
         let {
-          controller: wb
-        } = bb;
+          controller: jt
+        } = tt;
         const {
-          isTouchScreen: Mb
-        } = (0, Lb.o)(["isTouchScreen"]), eb = (0, Ib.z)(), {
-          t: Hb
-        } = (0, Ub.C)(), Vb = (0, Cb.h)(Rb, wb.getView()).shown, gb = (0, tb.k)(), [Eb] = (0, pb.useState)((() => {
-          var bb;
-          return null !== (bb = Ob.i.getItem(Sb)) && void 0 !== bb ? bb : 0
-        })), [Fb, Bb] = (0, pb.useState)(Eb >= 2), [sb, mb] = (0, pb.useState)(!1), hb = (0, pb.useRef)(!1), zb = !Fb && sb && Vb && (!Mb || eb);
-        return (0, pb.useEffect)((() => {
-          if (!Vb || sb || Fb) return;
-          const bb = setTimeout((() => {
-            mb(!0)
+          isTouchScreen: bt
+        } = (0, Ct.m)(["isTouchScreen"]), dt = (0, Jt.v)(), {
+          t: qt
+        } = (0, pt.J)(), Wt = (0, Tt.j)(St, jt.getView()).shown, Dt = (0, It.k)(), [nt] = (0, Kt.useState)((() => {
+          var tt;
+          return null !== (tt = Vt.f.getItem(xt)) && void 0 !== tt ? tt : 0
+        })), [ot, rt] = (0, Kt.useState)(nt >= 2), [it, Rt] = (0, Kt.useState)(!1), zt = (0, Kt.useRef)(!1), lt = !ot && it && Wt && (!bt || dt);
+        return (0, Kt.useEffect)((() => {
+          if (!Wt || it || ot) return;
+          const tt = setTimeout((() => {
+            Rt(!0)
           }), 15500);
           return () => {
-            clearTimeout(bb)
+            clearTimeout(tt)
           }
-        }), [Vb, sb, Fb]), (0, pb.useEffect)((() => {
-          !zb || gb || hb.current || (hb.current = !0, Ob.i.setItem(Sb, Eb + 1))
-        }), [zb, gb, Eb]), (0, tb.m)(zb ? "secretSanta" : null, gb, (() => {
-          Bb(!0)
-        })), zb ? (0, Jb.jsxs)("div", {
-          className: lb()("ControlsTutorialDiv", {
-            Covered: gb
+        }), [Wt, it, ot]), (0, Kt.useEffect)((() => {
+          !lt || Dt || zt.current || (zt.current = !0, Vt.f.setItem(xt, nt + 1))
+        }), [lt, Dt, nt]), (0, It.l)(lt ? "secretSanta" : null, Dt, (() => {
+          rt(!0)
+        })), lt ? (0, Gt.jsxs)("div", {
+          className: Qt()("ControlsTutorialDiv", {
+            Covered: Dt
           }),
-          children: [(0, Jb.jsx)(tb.j, {}), (0, Jb.jsx)(tb.d, {
+          children: [(0, Gt.jsx)(It.h, {}), (0, Gt.jsx)(It.e, {
             header: "Jump",
             noaAction: "jump"
-          }), (0, Jb.jsx)(tb.d, {
-            header: Hb("secretSantaHud:givePresent"),
+          }), (0, Gt.jsx)(It.e, {
+            header: qt("secretSantaHud:givePresent"),
             noaAction: "alt-fire"
-          }), eb && (0, Jb.jsx)(tb.d, {
-            header: Hb("controller:tutorialPause"),
+          }), dt && (0, Gt.jsx)(It.e, {
+            header: qt("controller:tutorialPause"),
             noaAction: "OpenSettings"
           })]
         }) : null
       }));
-    var vb = Mb(37898),
-      Qb = Mb(4792),
-      Gb = Mb(37956),
-      qb = Mb(1168),
-      ab = Mb(1475),
-      ib = Mb(37923);
-    const ub = (0, pb.memo)((function(bb) {
+    var Zt = bt(38134),
+      Pt = bt(4656),
+      ut = bt(38187),
+      gt = bt(1122),
+      Xt = bt(1434),
+      Et = bt(38140);
+    const Ft = (0, Kt.memo)((function(tt) {
       let {
-        controller: wb,
-        naughtyEndsAt: Mb
-      } = bb;
-      return (0, Jb.jsxs)("div", {
-        ref: wb.bindRing,
+        controller: jt,
+        naughtyEndsAt: bt
+      } = tt;
+      return (0, Gt.jsxs)("div", {
+        ref: jt.bindRing,
         className: "SecretSantaRing",
-        children: [(0, Jb.jsxs)("svg", {
+        children: [(0, Gt.jsxs)("svg", {
           viewBox: "0 0 40 40",
           "aria-hidden": "true",
-          children: [(0, Jb.jsx)("circle", {
+          children: [(0, Gt.jsx)("circle", {
             className: "SecretSantaRingTrack",
             cx: "20",
             cy: "20",
             r: 17
-          }), (0, Jb.jsx)("circle", {
+          }), (0, Gt.jsx)("circle", {
             className: "SecretSantaRingFill",
             cx: "20",
             cy: "20",
             r: 17,
             style: {
-              strokeDasharray: sb,
-              strokeDashoffset: sb
+              strokeDasharray: it,
+              strokeDashoffset: it
             }
           })]
-        }), Mb > 0 && (0, Jb.jsx)(db, {
-          endsAt: Mb
+        }), bt > 0 && (0, Gt.jsx)(yt, {
+          endsAt: bt
         })]
       })
     }));
 
-    function db(bb) {
+    function yt(tt) {
       let {
-        endsAt: wb
-      } = bb;
+        endsAt: jt
+      } = tt;
       const {
-        t: Mb
-      } = (0, Ub.C)(), eb = (0, ib.i)(wb);
-      return eb <= 0 ? null : (0, Jb.jsxs)("div", {
+        t: bt
+      } = (0, pt.J)(), dt = (0, Et.h)(jt);
+      return dt <= 0 ? null : (0, Gt.jsxs)("div", {
         className: "SecretSantaNaughty SmallTextBold",
-        children: [(0, Jb.jsxs)("span", {
+        children: [(0, Gt.jsxs)("span", {
           className: "SecretSantaNaughtyTitle",
-          children: [(0, Jb.jsx)(ab.b, {
+          children: [(0, Gt.jsx)(Xt.d, {
             name: "ban",
             "aria-hidden": "true"
-          }), " ", Mb("secretSantaHud:naughty")]
-        }), (0, Jb.jsx)("span", {
-          children: Mb("secretSantaHud:naughtyWait", {
-            seconds: eb
+          }), " ", bt("secretSantaHud:naughty")]
+        }), (0, Gt.jsx)("span", {
+          children: bt("secretSantaHud:naughtyWait", {
+            seconds: dt
           })
         })]
       })
     }
-    const Pb = "user-magnifying-glass",
-      nb = "tree-christmas",
-      yb = {
+    const Lt = "user-magnifying-glass",
+      kt = "tree-christmas",
+      ft = {
         gingerbreadLane: "gingerbread-man",
         toyRow: "teddy-bear",
         iceRink: "ice-skate",
@@ -1158,233 +1158,233 @@ export const modules = {
         santasGrotto: "hat-santa"
       };
 
-    function ob(bb) {
-      return bb && yb[bb] || "snowflake"
+    function wt(tt) {
+      return tt && ft[tt] || "snowflake"
     }
-    const Tb = "SecretSantaDistrictBanner",
-      kb = {
+    const At = "SecretSantaDistrictBanner",
+      tj = {
         animationDuration: "2200ms"
       },
-      bw = (0, pb.memo)((function(bb) {
+      jj = (0, Kt.memo)((function(tt) {
         let {
-          controller: wb
-        } = bb;
+          controller: jt
+        } = tt;
         const {
-          t: Mb
-        } = (0, Ub.C)(), eb = (0, Cb.h)(zb, wb.district.getBanner());
-        return eb ? (0, Jb.jsxs)("div", {
-          className: lb()(Tb, `District-${eb.key}`),
-          style: kb,
-          children: [(0, Jb.jsx)("span", {
+          t: bt
+        } = (0, pt.J)(), dt = (0, Tt.j)(lt, jt.district.getBanner());
+        return dt ? (0, Gt.jsxs)("div", {
+          className: Qt()(At, `District-${dt.key}`),
+          style: tj,
+          children: [(0, Gt.jsx)("span", {
             className: "SecretSantaDistrictBannerIcon",
-            children: (0, Jb.jsx)(ab.b, {
-              name: ob(eb.key)
+            children: (0, Gt.jsx)(Xt.d, {
+              name: wt(dt.key)
             })
-          }), Mb(`secretSantaHud:district_${eb.key}`)]
-        }, eb.seq) : null
+          }), bt(`secretSantaHud:district_${dt.key}`)]
+        }, dt.seq) : null
       }));
-    var ww = Mb(2183),
-      Mw = Mb(1329);
-    const ew = "\x01",
-      Hw = "\x02";
+    var bj = bt(2098),
+      dj = bt(1290);
+    const qj = "\x01",
+      Kj = "\x02";
 
-    function pw(bb) {
+    function Wj(tt) {
       let {
-        scarf: wb,
-        className: Mb
-      } = bb;
+        scarf: jt,
+        className: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Ub.C)();
-      return (0, Jb.jsxs)("span", {
-        className: lb()("SecretSantaScarf", `Scarf-${wb}`, Mb),
-        children: [(0, Jb.jsx)("span", {
+        t: dt
+      } = (0, pt.J)();
+      return (0, Gt.jsxs)("span", {
+        className: Qt()("SecretSantaScarf", `Scarf-${jt}`, bt),
+        children: [(0, Gt.jsx)("span", {
           className: "SecretSantaScarfSwatch"
-        }), eb(`secretSantaHud:scarfName_${wb}`)]
+        }), dt(`secretSantaHud:scarfName_${jt}`)]
       })
     }
-    const Vw = {
+    const Dj = {
       santa: "hat-santa",
       elf: "hat-wizard",
       bobble: "hat-winter",
       antlers: "deer"
     };
 
-    function gw(bb) {
+    function aj(tt) {
       let {
-        hat: wb,
-        className: Mb
-      } = bb;
+        hat: jt,
+        className: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Ub.C)();
-      return (0, Jb.jsxs)("span", {
-        className: lb()("SecretSantaHat", `Hat-${wb}`, Mb),
-        children: [(0, Jb.jsx)(ab.b, {
-          name: Vw[wb]
-        }), " ", eb(`secretSantaHud:hatName_${wb}`)]
+        t: dt
+      } = (0, pt.J)();
+      return (0, Gt.jsxs)("span", {
+        className: Qt()("SecretSantaHat", `Hat-${jt}`, bt),
+        children: [(0, Gt.jsx)(Xt.d, {
+          name: Dj[jt]
+        }), " ", dt(`secretSantaHud:hatName_${jt}`)]
       })
     }
 
-    function lw(bb) {
+    function Qj(tt) {
       let {
-        scarf: wb,
-        hat: Mb
-      } = bb;
+        scarf: jt,
+        hat: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Ub.C)();
-      return (0, Jb.jsx)(Jb.Fragment, {
-        children: Lw(eb("secretSantaHud:lookName", {
-          scarf: ew,
-          hat: Hw
-        }), (0, Jb.jsx)(pw, {
-          scarf: wb
-        }), (0, Jb.jsx)(gw, {
-          hat: Mb
+        t: dt
+      } = (0, pt.J)();
+      return (0, Gt.jsx)(Gt.Fragment, {
+        children: Cj(dt("secretSantaHud:lookName", {
+          scarf: qj,
+          hat: Kj
+        }), (0, Gt.jsx)(Wj, {
+          scarf: jt
+        }), (0, Gt.jsx)(aj, {
+          hat: bt
         }))
       })
     }
 
-    function Lw(bb) {
-      for (var wb = arguments.length, Mb = new Array(wb > 1 ? wb - 1 : 0), eb = 1; eb < wb; eb++) Mb[eb - 1] = arguments[eb];
-      const Hb = [];
-      return bb.split(ew).forEach(((bb, wb) => {
-        wb > 0 && Hb.push(Mb[0]), bb.split(Hw).forEach(((bb, wb) => {
-          wb > 0 && Hb.push(Mb[1]), Hb.push(bb)
+    function Cj(tt) {
+      for (var jt = arguments.length, bt = new Array(jt > 1 ? jt - 1 : 0), dt = 1; dt < jt; dt++) bt[dt - 1] = arguments[dt];
+      const qt = [];
+      return tt.split(qj).forEach(((tt, jt) => {
+        jt > 0 && qt.push(bt[0]), tt.split(Kj).forEach(((tt, jt) => {
+          jt > 0 && qt.push(bt[1]), qt.push(tt)
         }))
-      })), Hb.map(((bb, wb) => (0, Jb.jsx)(pb.Fragment, {
-        children: bb
-      }, wb)))
+      })), qt.map(((tt, jt) => (0, Gt.jsx)(Kt.Fragment, {
+        children: tt
+      }, jt)))
     }
-    const Iw = {
+    const Jj = {
         circle: {
-          icon: Pb,
+          icon: Lt,
           text: "secretSantaHud:circleNote"
         },
         lit: {
-          icon: nb,
+          icon: kt,
           text: "secretSantaHud:targetLit"
         }
       },
-      Ow = (0, pb.memo)((function(bb) {
-        var wb, Mb, eb;
+      Vj = (0, Kt.memo)((function(tt) {
+        var jt, bt, dt;
         let {
-          controller: Hb,
-          market: Vb,
-          hint: gb,
-          nextHintAt: Lb,
-          pulse: Ib
-        } = bb;
+          controller: qt,
+          market: Wt,
+          hint: Dt,
+          nextHintAt: Ct,
+          pulse: Jt
+        } = tt;
         const {
-          t: Ob
-        } = (0, Ub.C)(), tb = (0, ww.h)("hiddenPlayerNames"), Cb = null !== (wb = null === gb || void 0 === gb ? void 0 : gb.santaHintState) && void 0 !== wb ? wb : "none", Eb = null !== (Mb = null === gb || void 0 === gb ? void 0 : gb.santaHintTargetName) && void 0 !== Mb ? Mb : null, Fb = null !== Eb && (0, Jb.jsx)("span", {
+          t: Vt
+        } = (0, pt.J)(), It = (0, bj.g)("hiddenPlayerNames"), Tt = null !== (jt = null === Dt || void 0 === Dt ? void 0 : Dt.santaHintState) && void 0 !== jt ? jt : "none", nt = null !== (bt = null === Dt || void 0 === Dt ? void 0 : Dt.santaHintTargetName) && void 0 !== bt ? bt : null, ot = null !== nt && (0, Gt.jsx)("span", {
           className: "SecretSantaTargetName",
-          children: (0, Mw.c)(Eb, tb)
-        }), Bb = "hunting" === Cb && null !== gb, sb = Bb && !0 === gb.santaHintTreeLit, mb = function(bb, wb) {
-          const [Mb, eb] = (0, pb.useState)(null);
-          wb && (null === Mb || void 0 === Mb ? void 0 : Mb.contract) !== bb && eb({
-            contract: bb,
+          children: (0, dj.g)(nt, It)
+        }), rt = "hunting" === Tt && null !== Dt, it = rt && !0 === Dt.santaHintTreeLit, Rt = function(tt, jt) {
+          const [bt, dt] = (0, Kt.useState)(null);
+          jt && (null === bt || void 0 === bt ? void 0 : bt.contract) !== tt && dt({
+            contract: tt,
             until: performance.now() + 8e3
           });
-          const Hb = (null === Mb || void 0 === Mb ? void 0 : Mb.contract) === bb ? Mb.until : 0,
-            Vb = (0, ib.i)(Hb);
-          0 !== Hb && 0 === Vb && eb({
-            contract: bb,
+          const qt = (null === bt || void 0 === bt ? void 0 : bt.contract) === tt ? bt.until : 0,
+            Wt = (0, Et.h)(qt);
+          0 !== qt && 0 === Wt && dt({
+            contract: tt,
             until: 0
           });
-          return wb && Vb > 0
-        }(null !== (eb = null === gb || void 0 === gb ? void 0 : gb.santaHintContract) && void 0 !== eb ? eb : 0, Bb && gb.santaHintCircleR > 0 && !sb);
-        let hb, zb = `${Cb}-${null!==Eb&&void 0!==Eb?Eb:""}`;
-        if (gb && "none" !== Cb && Fb)
-          if ("lost" === Cb) hb = (0, Jb.jsxs)(Jb.Fragment, {
-            children: [(0, Jb.jsx)(ab.b, {
+          return jt && Wt > 0
+        }(null !== (dt = null === Dt || void 0 === Dt ? void 0 : Dt.santaHintContract) && void 0 !== dt ? dt : 0, rt && Dt.santaHintCircleR > 0 && !it);
+        let zt, lt = `${Tt}-${null!==nt&&void 0!==nt?nt:""}`;
+        if (Dt && "none" !== Tt && ot)
+          if ("lost" === Tt) zt = (0, Gt.jsxs)(Gt.Fragment, {
+            children: [(0, Gt.jsx)(Xt.d, {
               name: "snowflake",
               className: "SecretSantaLostLineIcon"
-            }), " ", Lw(Ob("secretSantaHud:lostLine", {
-              name: ew
-            }), Fb)]
+            }), " ", Cj(Vt("secretSantaHud:lostLine", {
+              name: qj
+            }), ot)]
           });
-          else if (null !== gb.santaHintScarf) {
-          var Xb, xb;
-          zb += `-scarf-${gb.santaHintScarf}-${null!==(Xb=gb.santaHintHat)&&void 0!==Xb?Xb:""}`, hb = Lw(Ob("secretSantaHud:lookingFor", {
-            name: ew,
-            clue: Hw
-          }), Fb, (0, Jb.jsx)(tw, {
-            scarf: gb.santaHintScarf,
-            hat: null !== (xb = gb.santaHintHat) && void 0 !== xb ? xb : null
+          else if (null !== Dt.santaHintScarf) {
+          var Bt, Yt;
+          lt += `-scarf-${Dt.santaHintScarf}-${null!==(Bt=Dt.santaHintHat)&&void 0!==Bt?Bt:""}`, zt = Cj(Vt("secretSantaHud:lookingFor", {
+            name: qj,
+            clue: Kj
+          }), ot, (0, Gt.jsx)(Ij, {
+            scarf: Dt.santaHintScarf,
+            hat: null !== (Yt = Dt.santaHintHat) && void 0 !== Yt ? Yt : null
           }))
         } else {
-          const bb = null === Vb || void 0 === Vb ? void 0 : Vb.santaMarketDistricts[gb.santaHintDistrict];
-          zb += `-district-${null!==bb&&void 0!==bb?bb:"?"}`, hb = Lw(Ob("secretSantaHud:findIn", {
-            name: ew,
-            district: Hw
-          }), Fb, (0, Jb.jsxs)("span", {
-            className: lb()("SecretSantaClueChip", "SecretSantaDistrictName", void 0 !== bb && `District-${bb}`),
-            children: [(0, Jb.jsx)(ab.b, {
-              name: ob(bb)
-            }), " ", void 0 !== bb ? Ob(`secretSantaHud:district_${bb}`) : "?"]
+          const tt = null === Wt || void 0 === Wt ? void 0 : Wt.santaMarketDistricts[Dt.santaHintDistrict];
+          lt += `-district-${null!==tt&&void 0!==tt?tt:"?"}`, zt = Cj(Vt("secretSantaHud:findIn", {
+            name: qj,
+            district: Kj
+          }), ot, (0, Gt.jsxs)("span", {
+            className: Qt()("SecretSantaClueChip", "SecretSantaDistrictName", void 0 !== tt && `District-${tt}`),
+            children: [(0, Gt.jsx)(Xt.d, {
+              name: wt(tt)
+            }), " ", void 0 !== tt ? Vt(`secretSantaHud:district_${tt}`) : "?"]
           }))
-        } else hb = Ob("secretSantaHud:finding");
-        const [jb, Kb] = (0, pb.useState)({
-          key: zb,
-          pulse: Ib
+        } else zt = Vt("secretSantaHud:finding");
+        const [Nt, vt] = (0, Kt.useState)({
+          key: lt,
+          pulse: Jt
         });
-        jb.key !== zb && Kb({
-          key: zb,
-          pulse: Ib
+        Nt.key !== lt && vt({
+          key: lt,
+          pulse: Jt
         });
-        const rb = jb.key === zb && Ib !== jb.pulse;
-        return (0, Jb.jsxs)("div", {
-          className: lb()("SecretSantaTarget", `State-${Cb}`),
-          children: [hb, "hunting" === Cb && (0, Jb.jsxs)(Jb.Fragment, {
-            children: [(0, Jb.jsx)(Uw, {
-              controller: Hb,
-              nextHintAt: Lb,
-              note: sb ? "lit" : mb ? "circle" : null
-            }), rb && (0, Jb.jsx)("div", {
+        const Ot = Nt.key === lt && Jt !== Nt.pulse;
+        return (0, Gt.jsxs)("div", {
+          className: Qt()("SecretSantaTarget", `State-${Tt}`),
+          children: [zt, "hunting" === Tt && (0, Gt.jsxs)(Gt.Fragment, {
+            children: [(0, Gt.jsx)(pj, {
+              controller: qt,
+              nextHintAt: Ct,
+              note: it ? "lit" : Rt ? "circle" : null
+            }), Ot && (0, Gt.jsx)("div", {
               className: "SecretSantaClueFlash",
               "aria-hidden": "true"
-            }, Ib)]
+            }, Jt)]
           })]
-        }, zb)
+        }, lt)
       }));
 
-    function Uw(bb) {
+    function pj(tt) {
       let {
-        controller: wb,
-        nextHintAt: Mb,
-        note: eb
-      } = bb;
+        controller: jt,
+        nextHintAt: bt,
+        note: dt
+      } = tt;
       const {
-        t: Hb
-      } = (0, Ub.C)(), Vb = (0, ib.i)(Mb), [gb, lb] = (0, pb.useState)(null), [Lb, Ib] = (0, pb.useState)(null);
-      (0, pb.useLayoutEffect)((() => {
-        if (!gb) return;
-        const bb = () => {
-          const bb = gb.offsetWidth,
-            wb = gb.offsetHeight;
-          Ib((Mb => Mb && Mb.width === bb && Mb.height === wb ? Mb : {
-            width: bb,
-            height: wb
+        t: qt
+      } = (0, pt.J)(), Wt = (0, Et.h)(bt), [Dt, Qt] = (0, Kt.useState)(null), [Ct, Jt] = (0, Kt.useState)(null);
+      (0, Kt.useLayoutEffect)((() => {
+        if (!Dt) return;
+        const tt = () => {
+          const tt = Dt.offsetWidth,
+            jt = Dt.offsetHeight;
+          Jt((bt => bt && bt.width === tt && bt.height === jt ? bt : {
+            width: tt,
+            height: jt
           }))
         };
-        bb();
-        const wb = new ResizeObserver(bb);
-        return wb.observe(gb), () => {
-          wb.disconnect()
+        tt();
+        const jt = new ResizeObserver(tt);
+        return jt.observe(Dt), () => {
+          jt.disconnect()
         }
-      }), [gb]);
-      return (0, Jb.jsxs)(Jb.Fragment, {
-        children: [(0, Jb.jsx)("div", {
-          ref: lb,
+      }), [Dt]);
+      return (0, Gt.jsxs)(Gt.Fragment, {
+        children: [(0, Gt.jsx)("div", {
+          ref: Qt,
           className: "SecretSantaClueCountdown",
           "aria-hidden": "true",
-          children: Lb && Lb.width > 8 && Lb.height > 8 && (0, Jb.jsx)("svg", {
-            viewBox: `0 0 ${Lb.width} ${Lb.height}`,
-            children: (0, Jb.jsx)("path", {
-              ref: wb.bindCountdown,
-              d: `M${Lb.width/2} 2H${Lb.width-2}V${Lb.height-2}H2V2Z`,
+          children: Ct && Ct.width > 8 && Ct.height > 8 && (0, Gt.jsx)("svg", {
+            viewBox: `0 0 ${Ct.width} ${Ct.height}`,
+            children: (0, Gt.jsx)("path", {
+              ref: jt.bindCountdown,
+              d: `M${Ct.width/2} 2H${Ct.width-2}V${Ct.height-2}H2V2Z`,
               pathLength: 1,
               strokeWidth: 4,
               style: {
@@ -1393,202 +1393,202 @@ export const modules = {
               }
             })
           })
-        }), null === eb ? (0, Jb.jsxs)("div", {
+        }), null === dt ? (0, Gt.jsxs)("div", {
           className: "SecretSantaClueTimer",
-          children: [(0, Jb.jsx)(ab.b, {
+          children: [(0, Gt.jsx)(Xt.d, {
             name: "arrows-rotate"
-          }), " ", Hb("secretSantaHud:mapUpdateIn", {
-            seconds: Math.max(1, Vb)
+          }), " ", qt("secretSantaHud:mapUpdateIn", {
+            seconds: Math.max(1, Wt)
           })]
-        }) : (0, Jb.jsx)(Cw, {
-          kind: eb
-        }, eb)]
+        }) : (0, Gt.jsx)(Tj, {
+          kind: dt
+        }, dt)]
       })
     }
 
-    function tw(bb) {
+    function Ij(tt) {
       let {
-        scarf: wb,
-        hat: Mb
-      } = bb;
-      return (0, Jb.jsxs)(Jb.Fragment, {
-        children: [(0, Jb.jsx)(pw, {
-          scarf: wb,
+        scarf: jt,
+        hat: bt
+      } = tt;
+      return (0, Gt.jsxs)(Gt.Fragment, {
+        children: [(0, Gt.jsx)(Wj, {
+          scarf: jt,
           className: "SecretSantaClueChip"
-        }), null !== Mb && (0, Jb.jsxs)(Jb.Fragment, {
-          children: [(0, Jb.jsx)("span", {
+        }), null !== bt && (0, Gt.jsxs)(Gt.Fragment, {
+          children: [(0, Gt.jsx)("span", {
             className: "SecretSantaClueJoin",
             children: "+"
-          }), (0, Jb.jsx)(gw, {
-            hat: Mb,
+          }), (0, Gt.jsx)(aj, {
+            hat: bt,
             className: "SecretSantaClueChip"
           })]
         })]
       })
     }
 
-    function Cw(bb) {
+    function Tj(tt) {
       let {
-        kind: wb
-      } = bb;
+        kind: jt
+      } = tt;
       const {
-        t: Mb
-      } = (0, Ub.C)(), {
-        icon: eb,
-        text: Hb
-      } = Iw[wb];
-      return (0, Jb.jsxs)("div", {
-        className: lb()("SecretSantaClueTimer", "SecretSantaClueNote", `Note-${wb}`),
-        children: [(0, Jb.jsx)("span", {
+        t: bt
+      } = (0, pt.J)(), {
+        icon: dt,
+        text: qt
+      } = Jj[jt];
+      return (0, Gt.jsxs)("div", {
+        className: Qt()("SecretSantaClueTimer", "SecretSantaClueNote", `Note-${jt}`),
+        children: [(0, Gt.jsx)("span", {
           className: "SecretSantaClueNoteIcon",
-          children: (0, Jb.jsx)(ab.b, {
-            name: eb
+          children: (0, Gt.jsx)(Xt.d, {
+            name: dt
           })
-        }), " ", Mb(Hb)]
+        }), " ", bt(qt)]
       })
     }
 
-    function Ew(bb) {
+    function nj(tt) {
       let {
-        litAt: wb,
-        hunters: Mb
-      } = bb;
+        litAt: jt,
+        hunters: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Ub.C)(), Hb = (0, ib.i)(wb);
-      return (0, Jb.jsxs)("span", {
-        className: lb()("SecretSantaHuntedBanner", "SecretSantaTreeLights", {
-          Lit: Hb <= 0
+        t: dt
+      } = (0, pt.J)(), qt = (0, Et.h)(jt);
+      return (0, Gt.jsxs)("span", {
+        className: Qt()("SecretSantaHuntedBanner", "SecretSantaTreeLights", {
+          Lit: qt <= 0
         }),
-        children: [(0, Jb.jsx)("span", {
+        children: [(0, Gt.jsx)("span", {
           className: "SecretSantaTreeLightsIcon",
-          children: (0, Jb.jsx)(ab.b, {
-            name: nb
+          children: (0, Gt.jsx)(Xt.d, {
+            name: kt
           })
-        }), " ", Hb > 0 ? eb("secretSantaHud:treeLightsOn", {
-          seconds: Hb
-        }) : eb(Mb > 1 ? "secretSantaHud:treeLit2" : "secretSantaHud:treeLit")]
+        }), " ", qt > 0 ? dt("secretSantaHud:treeLightsOn", {
+          seconds: qt
+        }) : dt(bt > 1 ? "secretSantaHud:treeLit2" : "secretSantaHud:treeLit")]
       })
     }
 
-    function Fw(bb) {
+    function oj(tt) {
       let {
-        on: wb
-      } = bb;
-      return (0, Jb.jsx)("span", {
-        className: lb()("SecretSantaTreeLightString", {
-          On: wb
+        on: jt
+      } = tt;
+      return (0, Gt.jsx)("span", {
+        className: Qt()("SecretSantaTreeLightString", {
+          On: jt
         }),
         "aria-hidden": "true"
       })
     }
-    const Bw = (0, pb.memo)((function(bb) {
-      var wb, Mb;
+    const rj = (0, Kt.memo)((function(tt) {
+      var jt, bt;
       let {
-        controller: eb,
-        market: pb,
-        hint: Vb,
-        pulse: gb,
-        treeLightsOn: Lb
-      } = bb;
+        controller: dt,
+        market: Kt,
+        hint: Wt,
+        pulse: Dt,
+        treeLightsOn: Ct
+      } = tt;
       const {
-        t: Ib
-      } = (0, Ub.C)(), Ob = null !== (wb = null === Vb || void 0 === Vb ? void 0 : Vb.santaHintState) && void 0 !== wb ? wb : "none", tb = "hunting" === Ob && Vb ? Vb.santaHintDistrict : -1, Cb = null !== (Mb = null === pb || void 0 === pb ? void 0 : pb.santaMarketDistricts) && void 0 !== Mb ? Mb : Hb, Eb = "hunting" === Ob && pb && Vb ? function(bb, wb) {
+        t: Jt
+      } = (0, pt.J)(), Vt = null !== (jt = null === Wt || void 0 === Wt ? void 0 : Wt.santaHintState) && void 0 !== jt ? jt : "none", It = "hunting" === Vt && Wt ? Wt.santaHintDistrict : -1, Tt = null !== (bt = null === Kt || void 0 === Kt ? void 0 : Kt.santaMarketDistricts) && void 0 !== bt ? bt : qt, nt = "hunting" === Vt && Kt && Wt ? function(tt, jt) {
         const {
-          santaHintCircleX: Mb,
-          santaHintCircleZ: eb,
-          santaHintCircleR: Hb,
-          santaHintContract: pb
-        } = wb;
-        if (null === Mb || null === eb || Hb <= 0) return null;
-        const [Vb, gb] = mb(bb, Mb, eb), lb = 200 * Hb / bb.santaMarketSize, Lb = sw(Vb), Ib = Math.sqrt(Math.max(0, (lb / 2) ** 2 - (Lb - Vb) ** 2)), Ob = sw(gb - Ib >= 9 ? gb - Ib : gb + Ib);
+          santaHintCircleX: bt,
+          santaHintCircleZ: dt,
+          santaHintCircleR: qt,
+          santaHintContract: Kt
+        } = jt;
+        if (null === bt || null === dt || qt <= 0) return null;
+        const [Wt, Dt] = Rt(tt, bt, dt), Qt = 200 * qt / tt.santaMarketSize, Ct = ij(Wt), Jt = Math.sqrt(Math.max(0, (Qt / 2) ** 2 - (Ct - Wt) ** 2)), Vt = ij(Dt - Jt >= 9 ? Dt - Jt : Dt + Jt);
         return {
-          left: Vb,
-          top: gb,
-          size: lb,
-          contract: pb,
-          badgeLeft: Lb,
-          badgeTop: Ob
+          left: Wt,
+          top: Dt,
+          size: Qt,
+          contract: Kt,
+          badgeLeft: Ct,
+          badgeTop: Vt
         }
-      }(pb, Vb) : null;
-      return (0, Jb.jsxs)("div", {
-        ref: eb.bindMap,
-        className: lb()("SecretSantaMinimap", `State-${Ob}`, {
-          WithCircle: null !== Eb
+      }(Kt, Wt) : null;
+      return (0, Gt.jsxs)("div", {
+        ref: dt.bindMap,
+        className: Qt()("SecretSantaMinimap", `State-${Vt}`, {
+          WithCircle: null !== nt
         }),
-        children: [(0, Jb.jsx)("img", {
+        children: [(0, Gt.jsx)("img", {
           className: "SecretSantaMinimapTerrain",
           src: "data:image/png;base64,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",
           alt: "",
           draggable: !1
-        }), (0, Jb.jsx)("div", {
+        }), (0, Gt.jsx)("div", {
           className: "SecretSantaMinimapGrid",
-          children: Cb.map(((bb, wb) => (0, Jb.jsxs)("div", {
-            className: lb()("SecretSantaDistrict", `District-${bb}`, {
-              Target: wb === tb
+          children: Tt.map(((tt, jt) => (0, Gt.jsxs)("div", {
+            className: Qt()("SecretSantaDistrict", `District-${tt}`, {
+              Target: jt === It
             }),
-            "data-district": wb,
-            children: [(0, Jb.jsx)("span", {
+            "data-district": jt,
+            children: [(0, Gt.jsx)("span", {
               className: "SecretSantaDistrictIcon",
-              children: (0, Jb.jsx)(ab.b, {
-                name: ob(bb)
+              children: (0, Gt.jsx)(Xt.d, {
+                name: wt(tt)
               })
-            }), (0, Jb.jsx)("span", {
+            }), (0, Gt.jsx)("span", {
               className: "SecretSantaDistrictLabel",
-              children: Ib(`secretSantaHud:district_${bb}`)
-            }), "greatTree" === bb && (0, Jb.jsx)(Fw, {
-              on: Lb
+              children: Jt(`secretSantaHud:district_${tt}`)
+            }), "greatTree" === tt && (0, Gt.jsx)(oj, {
+              on: Ct
             })]
-          }, bb)))
-        }), tb >= 0 && (0, Jb.jsxs)("div", {
+          }, tt)))
+        }), It >= 0 && (0, Gt.jsxs)("div", {
           className: "SecretSantaTargetCell",
           style: {
-            left: tb % 3 * (100 / 3) + "%",
-            top: Math.floor(tb / 3) * (100 / 3) + "%"
+            left: It % 3 * (100 / 3) + "%",
+            top: Math.floor(It / 3) * (100 / 3) + "%"
           },
-          children: [(0, Jb.jsx)("div", {
-            ref: eb.bindTargetGlow,
+          children: [(0, Gt.jsx)("div", {
+            ref: dt.bindTargetGlow,
             className: "SecretSantaTargetGlow"
-          }), (0, Jb.jsx)("div", {
+          }), (0, Gt.jsx)("div", {
             className: "SecretSantaDistrictPulse"
-          }, gb)]
-        }), Eb && (0, Jb.jsxs)("div", {
-          ref: eb.bindCircleFade,
+          }, Dt)]
+        }), nt && (0, Gt.jsxs)("div", {
+          ref: dt.bindCircleFade,
           className: "SecretSantaCircleClip",
-          children: [(0, Jb.jsx)("div", {
+          children: [(0, Gt.jsx)("div", {
             className: "SecretSantaCircle",
             style: {
-              left: `${Eb.left}%`,
-              top: `${Eb.top}%`,
-              width: `${Eb.size}%`,
-              height: `${Eb.size}%`
+              left: `${nt.left}%`,
+              top: `${nt.top}%`,
+              width: `${nt.size}%`,
+              height: `${nt.size}%`
             }
-          }, Eb.contract), (0, Jb.jsx)("span", {
+          }, nt.contract), (0, Gt.jsx)("span", {
             className: "SecretSantaCircleBadge",
             style: {
-              left: `${Eb.badgeLeft}%`,
-              top: `${Eb.badgeTop}%`
+              left: `${nt.badgeLeft}%`,
+              top: `${nt.badgeTop}%`
             },
-            children: (0, Jb.jsx)(ab.b, {
-              name: Pb
+            children: (0, Gt.jsx)(Xt.d, {
+              name: Lt
             })
-          }, `badge-${Eb.contract}`)]
-        }), (0, Jb.jsx)("div", {
+          }, `badge-${nt.contract}`)]
+        }), (0, Gt.jsx)("div", {
           className: "SecretSantaMinimapArrowClip",
-          children: (0, Jb.jsx)("div", {
-            ref: eb.bindArrow,
+          children: (0, Gt.jsx)("div", {
+            ref: dt.bindArrow,
             className: "SecretSantaMinimapArrow",
-            children: (0, Jb.jsxs)("svg", {
+            children: (0, Gt.jsxs)("svg", {
               viewBox: "0 2 20 20",
-              children: [(0, Jb.jsx)("path", {
+              children: [(0, Gt.jsx)("path", {
                 className: "SecretSantaMinimapArrowBody",
                 d: "M10 1.5 14.2 6.4H5.8Z"
-              }), (0, Jb.jsx)("circle", {
+              }), (0, Gt.jsx)("circle", {
                 className: "SecretSantaMinimapArrowBody",
                 cx: "10",
                 cy: "12",
                 r: "5"
-              }), (0, Jb.jsx)("circle", {
+              }), (0, Gt.jsx)("circle", {
                 className: "SecretSantaMinimapArrowDot",
                 cx: "10",
                 cy: "12",
@@ -1596,382 +1596,382 @@ export const modules = {
               })]
             })
           })
-        }), "lost" === Ob && (0, Jb.jsxs)("div", {
+        }), "lost" === Vt && (0, Gt.jsxs)("div", {
           className: "SecretSantaLost",
-          children: [(0, Jb.jsx)("span", {
+          children: [(0, Gt.jsx)("span", {
             className: "SecretSantaLostIcon",
-            children: (0, Jb.jsx)(ab.b, {
+            children: (0, Gt.jsx)(Xt.d, {
               name: "snowflake"
             })
-          }), (0, Jb.jsx)("span", {
+          }), (0, Gt.jsx)("span", {
             className: "SmallTextBold",
-            children: Ib("secretSantaHud:lost")
+            children: Jt("secretSantaHud:lost")
           })]
         })]
       })
     }));
 
-    function sw(bb) {
-      return Math.min(91, Math.max(9, bb))
+    function ij(tt) {
+      return Math.min(91, Math.max(9, tt))
     }
 
-    function mw(bb) {
+    function Rj(tt) {
       let {
-        bells: wb
-      } = bb;
-      return (0, Jb.jsx)("div", {
-        className: lb()("SecretSantaFrost", `Bells-${wb}`),
+        bells: jt
+      } = tt;
+      return (0, Gt.jsx)("div", {
+        className: Qt()("SecretSantaFrost", `Bells-${jt}`),
         "aria-hidden": "true",
-        children: (0, Jb.jsx)("div", {
+        children: (0, Gt.jsx)("div", {
           className: "SecretSantaFrostPulse"
         })
       })
     }
 
-    function hw(bb) {
+    function zj(tt) {
       let {
-        bells: wb
-      } = bb;
+        bells: jt
+      } = tt;
       const {
-        t: Mb
-      } = (0, Ub.C)();
-      return (0, Jb.jsxs)("span", {
-        className: lb()("SecretSantaHuntedBanner", "SecretSantaClose", `Bells-${wb}`),
-        children: [(0, Jb.jsx)("span", {
+        t: bt
+      } = (0, pt.J)();
+      return (0, Gt.jsxs)("span", {
+        className: Qt()("SecretSantaHuntedBanner", "SecretSantaClose", `Bells-${jt}`),
+        children: [(0, Gt.jsx)("span", {
           className: "SecretSantaBell",
-          children: (0, Jb.jsx)(ab.b, {
+          children: (0, Gt.jsx)(Xt.d, {
             name: "bell"
           })
-        }), " ", Mb(2 === wb ? "secretSantaHud:santaClose" : "secretSantaHud:santaNear")]
+        }), " ", bt(2 === jt ? "secretSantaHud:santaClose" : "secretSantaHud:santaNear")]
       })
     }
 
-    function zw(bb) {
+    function lj(tt) {
       let {
-        controller: wb
-      } = bb;
-      const Mb = (0, Cb.h)(Rb, wb.getView());
-      return (0, Jb.jsxs)(Jb.Fragment, {
-        children: [Mb.shown && (0, Jb.jsx)(mw, {
-          bells: Mb.bells
-        }), (0, Jb.jsx)("div", {
-          ref: wb.bindFlash,
+        controller: jt
+      } = tt;
+      const bt = (0, Tt.j)(St, jt.getView());
+      return (0, Gt.jsxs)(Gt.Fragment, {
+        children: [bt.shown && (0, Gt.jsx)(Rj, {
+          bells: bt.bells
+        }), (0, Gt.jsx)("div", {
+          ref: jt.bindFlash,
           className: "SecretSantaFlash",
           "aria-hidden": "true"
-        }), (0, Jb.jsx)(ub, {
-          controller: wb,
-          naughtyEndsAt: Mb.naughtyEndsAt
-        }), Mb.shown && (0, Jb.jsxs)(Jb.Fragment, {
-          children: [(0, Jb.jsx)(Rw, {
-            controller: wb,
-            status: Mb.status,
-            endsAt: Mb.endsAt,
-            bells: Mb.bells,
-            treeLitAt: Mb.treeLitAt
-          }), (0, Jb.jsx)(Xw, {
-            controller: wb,
-            market: Mb.market,
-            hint: Mb.hint,
-            pulse: Mb.pulse,
-            treeLightsOn: 0 !== Mb.treeLitAt
-          }), (0, Jb.jsx)(vb.d, {
-            children: (0, Jb.jsx)(Ow, {
-              controller: wb,
-              market: Mb.market,
-              hint: Mb.hint,
-              nextHintAt: Mb.nextHintAt,
-              pulse: Mb.pulse
+        }), (0, Gt.jsx)(Ft, {
+          controller: jt,
+          naughtyEndsAt: bt.naughtyEndsAt
+        }), bt.shown && (0, Gt.jsxs)(Gt.Fragment, {
+          children: [(0, Gt.jsx)(Sj, {
+            controller: jt,
+            status: bt.status,
+            endsAt: bt.endsAt,
+            bells: bt.bells,
+            treeLitAt: bt.treeLitAt
+          }), (0, Gt.jsx)(Bj, {
+            controller: jt,
+            market: bt.market,
+            hint: bt.hint,
+            pulse: bt.pulse,
+            treeLightsOn: 0 !== bt.treeLitAt
+          }), (0, Gt.jsx)(Zt.f, {
+            children: (0, Gt.jsx)(Vj, {
+              controller: jt,
+              market: bt.market,
+              hint: bt.hint,
+              nextHintAt: bt.nextHintAt,
+              pulse: bt.pulse
             })
           })]
         })]
       })
     }
 
-    function Xw(bb) {
+    function Bj(tt) {
       let {
-        controller: wb,
-        market: Mb,
-        hint: eb,
-        pulse: Hb,
-        treeLightsOn: Vb
-      } = bb;
-      const [gb, lb] = (0, pb.useState)(null);
-      return (0, Qb.o)(gb, xw), (0, Jb.jsx)("div", {
-        ref: lb,
+        controller: jt,
+        market: bt,
+        hint: dt,
+        pulse: qt,
+        treeLightsOn: Wt
+      } = tt;
+      const [Dt, Qt] = (0, Kt.useState)(null);
+      return (0, Pt.q)(Dt, Yj), (0, Gt.jsx)("div", {
+        ref: Qt,
         className: "SecretSantaMapPanel",
-        children: (0, Jb.jsx)(Bw, {
-          controller: wb,
-          market: Mb,
-          hint: eb,
-          pulse: Hb,
-          treeLightsOn: Vb
+        children: (0, Gt.jsx)(rj, {
+          controller: jt,
+          market: bt,
+          hint: dt,
+          pulse: qt,
+          treeLightsOn: Wt
         })
       })
     }
 
-    function xw(bb) {
-      const wb = () => {
-        const wb = bb.getBoundingClientRect();
-        let Mb = 0;
-        for (const bb of rw()) bb.left < wb.right && bb.right > wb.left && (Mb = Math.max(Mb, bb.bottom));
-        const eb = (0, Qb.h)(wb.left, wb.right, Mb);
-        jw(bb, "--ss-map-top", Mb + 6), jw(bb, "--ss-map-bottom", null === eb ? null : (0, Qb.e)(bb) - eb + 6)
+    function Yj(tt) {
+      const jt = () => {
+        const jt = tt.getBoundingClientRect();
+        let bt = 0;
+        for (const tt of Oj()) tt.left < jt.right && tt.right > jt.left && (bt = Math.max(bt, tt.bottom));
+        const dt = (0, Pt.j)(jt.left, jt.right, bt);
+        Nj(tt, "--ss-map-top", bt + 6), Nj(tt, "--ss-map-bottom", null === dt ? null : (0, Pt.i)(tt) - dt + 6)
       };
-      wb();
-      const Mb = Kw(wb);
+      jt();
+      const bt = vj(jt);
       return {
-        layout: wb,
+        layout: jt,
         clear: () => {
-          Mb(), bb.style.removeProperty("--ss-map-top"), bb.style.removeProperty("--ss-map-bottom")
+          bt(), tt.style.removeProperty("--ss-map-top"), tt.style.removeProperty("--ss-map-bottom")
         }
       }
     }
 
-    function jw(bb, wb, Mb) {
-      const eb = null === Mb ? "" : `${Math.ceil(Mb)}px`;
-      bb.style.getPropertyValue(wb) !== eb && bb.style.setProperty(wb, eb)
+    function Nj(tt, jt, bt) {
+      const dt = null === bt ? "" : `${Math.ceil(bt)}px`;
+      tt.style.getPropertyValue(jt) !== dt && tt.style.setProperty(jt, dt)
     }
 
-    function Kw(bb) {
-      const wb = document.querySelector(`.${Gb.k}`),
-        Mb = new ResizeObserver(bb);
-      for (const pb of [document.querySelector(`.${Gb.i}`), wb]) pb && Mb.observe(pb);
-      const eb = new MutationObserver(bb),
-        Hb = null === wb || void 0 === wb ? void 0 : wb.querySelector(".TopRightElementsRight");
-      return Hb && eb.observe(Hb, {
+    function vj(tt) {
+      const jt = document.querySelector(`.${ut.h}`),
+        bt = new ResizeObserver(tt);
+      for (const Kt of [document.querySelector(`.${ut.g}`), jt]) Kt && bt.observe(Kt);
+      const dt = new MutationObserver(tt),
+        qt = null === jt || void 0 === jt ? void 0 : jt.querySelector(".TopRightElementsRight");
+      return qt && dt.observe(qt, {
         childList: !0,
         subtree: !0,
         characterData: !0
       }), () => {
-        Mb.disconnect(), eb.disconnect()
+        bt.disconnect(), dt.disconnect()
       }
     }
 
-    function rw() {
-      const bb = `.${Gb.k}`,
-        wb = document.querySelectorAll(`.${Gb.i}, ${bb} .TopRightIcon:not(.TopRightTray *), ${bb} .CondensedSocialBarInner`);
-      return Array.from(wb, (bb => bb.getBoundingClientRect())).filter((bb => bb.width > 0 && bb.height > 0))
+    function Oj() {
+      const tt = `.${ut.h}`,
+        jt = document.querySelectorAll(`.${ut.g}, ${tt} .TopRightIcon:not(.TopRightTray *), ${tt} .CondensedSocialBarInner`);
+      return Array.from(jt, (tt => tt.getBoundingClientRect())).filter((tt => tt.width > 0 && tt.height > 0))
     }
-    const Rw = (0, pb.memo)((function(bb) {
+    const Sj = (0, Kt.memo)((function(tt) {
       let {
-        controller: wb,
-        status: Mb,
-        endsAt: eb,
-        bells: Hb,
-        treeLitAt: Vb
-      } = bb;
+        controller: jt,
+        status: bt,
+        endsAt: dt,
+        bells: qt,
+        treeLitAt: Wt
+      } = tt;
       const {
-        t: gb
-      } = (0, Ub.C)(), [lb, Lb] = (0, pb.useState)(null);
-      return function(bb) {
-        (0, pb.useLayoutEffect)((() => {
-          if (!bb) return;
-          const wb = document.documentElement;
-          let Mb = 0,
-            eb = window.innerWidth;
-          const Hb = () => {
-              bb.style.removeProperty("top");
-              const eb = rw(),
-                Hb = Array.from(bb.children).filter((bb => bb instanceof HTMLElement && !bb.classList.contains(Tb))),
-                pb = bb.getBoundingClientRect(),
-                Vb = Hb.map((bb => {
-                  const wb = pb.left + bb.offsetLeft,
-                    Mb = pb.top + bb.offsetTop;
+        t: Dt
+      } = (0, pt.J)(), [Qt, Ct] = (0, Kt.useState)(null);
+      return function(tt) {
+        (0, Kt.useLayoutEffect)((() => {
+          if (!tt) return;
+          const jt = document.documentElement;
+          let bt = 0,
+            dt = window.innerWidth;
+          const qt = () => {
+              tt.style.removeProperty("top");
+              const dt = Oj(),
+                qt = Array.from(tt.children).filter((tt => tt instanceof HTMLElement && !tt.classList.contains(At))),
+                Kt = tt.getBoundingClientRect(),
+                Wt = qt.map((tt => {
+                  const jt = Kt.left + tt.offsetLeft,
+                    bt = Kt.top + tt.offsetTop;
                   return {
-                    left: wb,
-                    right: wb + bb.offsetWidth,
-                    top: Mb,
-                    bottom: Mb + bb.offsetHeight
+                    left: jt,
+                    right: jt + tt.offsetWidth,
+                    top: bt,
+                    bottom: bt + tt.offsetHeight
                   }
                 }));
-              let gb = 0;
-              for (let bb = 0; bb < eb.length; bb++) {
-                let bb = gb;
-                for (const wb of Vb)
-                  for (const Mb of eb) {
-                    wb.left < Mb.right + Gb.e && wb.right > Mb.left - Gb.e && wb.top + gb < Mb.bottom + 4 && wb.bottom + gb > Mb.top && (bb = Math.max(bb, Math.ceil(Mb.bottom + 4 - wb.top)))
+              let Dt = 0;
+              for (let tt = 0; tt < dt.length; tt++) {
+                let tt = Dt;
+                for (const jt of Wt)
+                  for (const bt of dt) {
+                    jt.left < bt.right + ut.c && jt.right > bt.left - ut.c && jt.top + Dt < bt.bottom + 4 && jt.bottom + Dt > bt.top && (tt = Math.max(tt, Math.ceil(bt.bottom + 4 - jt.top)))
                   }
-                if (bb === gb) break;
-                gb = bb
+                if (tt === Dt) break;
+                Dt = tt
               }
-              gb > 0 && (bb.style.top = `${bb.getBoundingClientRect().top+gb}px`);
-              const lb = Math.max(0, ...Vb.map((bb => bb.bottom - pb.top)));
-              (0, qb.g)(window.innerWidth, window.innerHeight) && !document.querySelector(".Chat.Chatting") && (Mb = Math.max(Mb, Math.ceil(bb.getBoundingClientRect().top + lb)), wb.style.setProperty("--ss-top-bar-bottom", `${Mb}px`))
+              Dt > 0 && (tt.style.top = `${tt.getBoundingClientRect().top+Dt}px`);
+              const Qt = Math.max(0, ...Wt.map((tt => tt.bottom - Kt.top)));
+              (0, gt.d)(window.innerWidth, window.innerHeight) && !document.querySelector(".Chat.Chatting") && (bt = Math.max(bt, Math.ceil(tt.getBoundingClientRect().top + Qt)), jt.style.setProperty("--ss-top-bar-bottom", `${bt}px`))
             },
-            pb = () => {
-              window.innerWidth !== eb && (eb = window.innerWidth, Mb = 0), Hb()
+            Kt = () => {
+              window.innerWidth !== dt && (dt = window.innerWidth, bt = 0), qt()
             };
-          Hb();
-          const Vb = new ResizeObserver(Hb);
-          Vb.observe(bb);
-          const gb = Kw(Hb),
-            lb = new MutationObserver((bb => {
-              bb.some((bb => {
-                const wb = bb.target instanceof Element ? bb.target : bb.target.parentElement;
-                return !(null !== wb && void 0 !== wb && wb.closest(".SecretSantaClock"))
-              })) && Hb()
+          qt();
+          const Wt = new ResizeObserver(qt);
+          Wt.observe(tt);
+          const Dt = vj(qt),
+            Qt = new MutationObserver((tt => {
+              tt.some((tt => {
+                const jt = tt.target instanceof Element ? tt.target : tt.target.parentElement;
+                return !(null !== jt && void 0 !== jt && jt.closest(".SecretSantaClock"))
+              })) && qt()
             }));
-          lb.observe(bb, {
+          Qt.observe(tt, {
             childList: !0,
             subtree: !0,
             characterData: !0
           });
-          const Lb = new MutationObserver((bb => {
-              bb.some((bb => bb.target instanceof Element && bb.target.classList.contains("Chat"))) && Hb()
+          const Ct = new MutationObserver((tt => {
+              tt.some((tt => tt.target instanceof Element && tt.target.classList.contains("Chat"))) && qt()
             })),
-            Ib = document.querySelector(".TopLeftElements");
-          return Ib && Lb.observe(Ib, {
+            Jt = document.querySelector(".TopLeftElements");
+          return Jt && Ct.observe(Jt, {
             attributes: !0,
             attributeFilter: ["class"],
             subtree: !0
-          }), window.addEventListener("resize", pb), () => {
-            Vb.disconnect(), gb(), lb.disconnect(), Lb.disconnect(), window.removeEventListener("resize", pb), wb.style.removeProperty("--ss-top-bar-bottom")
+          }), window.addEventListener("resize", Kt), () => {
+            Wt.disconnect(), Dt(), Qt.disconnect(), Ct.disconnect(), window.removeEventListener("resize", Kt), jt.style.removeProperty("--ss-top-bar-bottom")
           }
-        }), [bb])
-      }(lb), (0, Jb.jsxs)("div", {
-        ref: Lb,
+        }), [tt])
+      }(Qt), (0, Gt.jsxs)("div", {
+        ref: Ct,
         className: "SecretSantaTop",
-        children: [(0, Jb.jsxs)("div", {
+        children: [(0, Gt.jsxs)("div", {
           className: "SecretSantaTopBar",
-          children: [(0, Jb.jsx)(Dw, {
-            endsAt: eb
-          }), Mb && (0, Jb.jsxs)("span", {
+          children: [(0, Gt.jsx)(Mj, {
+            endsAt: dt
+          }), bt && (0, Gt.jsxs)("span", {
             className: "SecretSantaScore",
-            children: [(0, Jb.jsxs)("span", {
+            children: [(0, Gt.jsxs)("span", {
               className: "SecretSantaPoints",
-              children: [(0, Jb.jsx)(ab.b, {
+              children: [(0, Gt.jsx)(Xt.d, {
                 name: "star"
-              }), " ", Mb.santaStatusPoints]
-            }, Mb.santaStatusPoints), (0, Jb.jsx)("span", {
+              }), " ", bt.santaStatusPoints]
+            }, bt.santaStatusPoints), (0, Gt.jsx)("span", {
               className: "SecretSantaRank",
-              children: gb("secretSantaHud:rank", {
-                rank: Mb.santaStatusRank,
-                players: Mb.santaStatusPlayers
+              children: Dt("secretSantaHud:rank", {
+                rank: bt.santaStatusRank,
+                players: bt.santaStatusPlayers
               })
             })]
           })]
-        }), Mb && (0, Jb.jsx)(Yw, {
-          status: Mb,
-          bells: Hb,
-          treeLitAt: Vb
-        }), (0, Jb.jsx)(bw, {
-          controller: wb
+        }), bt && (0, Gt.jsx)(Hj, {
+          status: bt,
+          bells: qt,
+          treeLitAt: Wt
+        }), (0, Gt.jsx)(jj, {
+          controller: jt
         })]
       })
     }));
 
-    function Dw(bb) {
+    function Mj(tt) {
       let {
-        endsAt: wb
-      } = bb;
-      const Mb = (0, ib.i)(wb);
-      return 0 === wb ? (0, Jb.jsx)("span", {
+        endsAt: jt
+      } = tt;
+      const bt = (0, Et.h)(jt);
+      return 0 === jt ? (0, Gt.jsx)("span", {
         className: "SecretSantaClock"
-      }) : (0, Jb.jsxs)("span", {
-        className: lb()("SecretSantaClock", {
-          Urgent: Mb <= 30
+      }) : (0, Gt.jsxs)("span", {
+        className: Qt()("SecretSantaClock", {
+          Urgent: bt <= 30
         }),
-        children: [(0, Jb.jsx)(ab.b, {
+        children: [(0, Gt.jsx)(Xt.d, {
           name: "stopwatch",
           className: "SecretSantaClockIcon",
           "aria-hidden": "true"
-        }), (0, ib.b)(Mb)]
+        }), (0, Et.d)(bt)]
       })
     }
-    const Yw = (0, pb.memo)((function(bb) {
+    const Hj = (0, Kt.memo)((function(tt) {
       let {
-        status: wb,
-        bells: Mb,
-        treeLitAt: eb
-      } = bb;
+        status: jt,
+        bells: bt,
+        treeLitAt: dt
+      } = tt;
       const {
-        t: Hb
-      } = (0, Ub.C)(), pb = Math.min(2, Math.max(0, wb.santaStatusHunters)), Vb = wb.santaStatusScarf, gb = (0, Jb.jsx)(lw, {
-        scarf: Vb,
-        hat: wb.santaStatusHat
+        t: qt
+      } = (0, pt.J)(), Kt = Math.min(2, Math.max(0, jt.santaStatusHunters)), Wt = jt.santaStatusScarf, Dt = (0, Gt.jsx)(Qj, {
+        scarf: Wt,
+        hat: jt.santaStatusHat
       });
-      let lb = (0, Jb.jsx)("span", {
-        children: Lw(Hb("secretSantaHud:youWearLook", {
-          look: ew
-        }), gb)
+      let Qt = (0, Gt.jsx)("span", {
+        children: Cj(qt("secretSantaHud:youWearLook", {
+          look: qj
+        }), Dt)
       });
-      if (wb.santaStatusKnown) {
-        const bb = wb.santaStatusHatKnown ? Lw(Hb("secretSantaHud:spottedLook", {
-          look: ew
-        }), gb) : Lw(Hb("secretSantaHud:spottedScarf", {
-          scarf: ew
-        }), (0, Jb.jsx)(pw, {
-          scarf: Vb
+      if (jt.santaStatusKnown) {
+        const tt = jt.santaStatusHatKnown ? Cj(qt("secretSantaHud:spottedLook", {
+          look: qj
+        }), Dt) : Cj(qt("secretSantaHud:spottedScarf", {
+          scarf: qj
+        }), (0, Gt.jsx)(Wj, {
+          scarf: Wt
         }));
-        lb = (0, Jb.jsxs)("span", {
+        Qt = (0, Gt.jsxs)("span", {
           className: "SecretSantaSpotted",
-          children: [(0, Jb.jsx)(ab.b, {
+          children: [(0, Gt.jsx)(Xt.d, {
             name: "eye"
-          }), " ", bb]
+          }), " ", tt]
         })
       }
-      let Lb = null;
-      return 0 !== eb ? Lb = (0, Jb.jsx)(Ew, {
-        litAt: eb,
-        hunters: pb
-      }) : 0 !== Mb ? Lb = (0, Jb.jsx)(hw, {
-        bells: Mb
-      }) : pb > 0 && (Lb = (0, Jb.jsxs)("span", {
+      let Ct = null;
+      return 0 !== dt ? Ct = (0, Gt.jsx)(nj, {
+        litAt: dt,
+        hunters: Kt
+      }) : 0 !== bt ? Ct = (0, Gt.jsx)(zj, {
+        bells: bt
+      }) : Kt > 0 && (Ct = (0, Gt.jsxs)("span", {
         className: "SecretSantaHuntedBanner",
-        children: [(0, Jb.jsx)(ab.b, {
+        children: [(0, Gt.jsx)(Xt.d, {
           name: "eyes",
           "aria-hidden": "true"
-        }), " ", Hb(1 === pb ? "secretSantaHud:hunters1" : "secretSantaHud:hunters2")]
-      })), (0, Jb.jsxs)("div", {
+        }), " ", qt(1 === Kt ? "secretSantaHud:hunters1" : "secretSantaHud:hunters2")]
+      })), (0, Gt.jsxs)("div", {
         className: "SecretSantaYouTab",
-        children: [Lb, lb]
-      }, pb)
+        children: [Ct, Qt]
+      }, Kt)
     }));
-    var Zw = Mb(3059);
-    const fw = [226, 36, 52],
-      Aw = [246, 250, 255],
-      Ww = [168, 214, 255],
-      Jw = [24, 24, 28],
-      Sw = [44, 44, 50],
-      Nw = [112, 112, 122],
-      vw = [255, 112, 36];
+    var cj = bt(2957);
+    const sj = [226, 36, 52],
+      mj = [246, 250, 255],
+      ej = [168, 214, 255],
+      Uj = [24, 24, 28],
+      Gj = [44, 44, 50],
+      xj = [112, 112, 122],
+      hj = [255, 112, 36];
 
-    function Qw(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+    function Zj(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
       return [{
         timeFraction: 0,
-        minColor: [bb[0], bb[1], bb[2], Mb],
-        maxColor: [wb[0], wb[1], wb[2], Mb]
+        minColor: [tt[0], tt[1], tt[2], bt],
+        maxColor: [jt[0], jt[1], jt[2], bt]
       }, {
         timeFraction: 1,
-        minColor: [bb[0], bb[1], bb[2], 0],
-        maxColor: [wb[0], wb[1], wb[2], 0]
+        minColor: [tt[0], tt[1], tt[2], 0],
+        maxColor: [jt[0], jt[1], jt[2], 0]
       }]
     }
 
-    function Gw(bb, wb, Mb) {
-      let [eb, Hb, pb] = bb;
+    function Pj(tt, jt, bt) {
+      let [dt, qt, Kt] = tt;
       return {
-        pos1: [eb - wb, Hb, pb - wb],
-        pos2: [eb + wb, Hb + Mb, pb + wb]
+        pos1: [dt - jt, qt, Kt - jt],
+        pos2: [dt + jt, qt + bt, Kt + jt]
       }
     }
 
-    function qw(bb) {
-      let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const Mb = .45 * wb;
+    function uj(tt) {
+      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const bt = .45 * jt;
       return [{
         texture: "square_particle",
-        ...Gw(bb, Mb, 1.4 * wb),
+        ...Pj(tt, bt, 1.4 * jt),
         dir1: [-.7, .5, -.7],
         dir2: [.7, 1.4, .7],
         minEmitPower: .5,
         maxEmitPower: 1,
         minLifeTime: .8,
         maxLifeTime: 1.4,
-        minSize: .18 * wb,
-        maxSize: .34 * wb,
-        manualEmitCount: Math.round(26 * wb),
+        minSize: .18 * jt,
+        maxSize: .34 * jt,
+        manualEmitCount: Math.round(26 * jt),
         gravity: [0, .6, 0],
         velocityGradients: [{
           timeFraction: 0,
@@ -1982,12 +1982,12 @@ export const modules = {
           factor: .2,
           factor2: .3
         }],
-        colorGradients: Qw(Sw, Nw, .95),
+        colorGradients: Zj(Gj, xj, .95),
         hideDist: 48,
-        blendMode: Zw.d.Standard
+        blendMode: cj.f.Standard
       }, {
         texture: "square_particle",
-        ...Gw(bb, .6 * Mb, 1.2 * wb),
+        ...Pj(tt, .6 * bt, 1.2 * jt),
         dir1: [-1.4, 1.2, -1.4],
         dir2: [1.4, 2.6, 1.4],
         minEmitPower: 1.2,
@@ -1996,7 +1996,7 @@ export const modules = {
         maxLifeTime: 1,
         minSize: .1,
         maxSize: .18,
-        manualEmitCount: Math.round(14 * wb),
+        manualEmitCount: Math.round(14 * jt),
         gravity: [0, -14, 0],
         velocityGradients: [{
           timeFraction: 0,
@@ -2005,18 +2005,18 @@ export const modules = {
         }],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [Jw[0], Jw[1], Jw[2], 1],
+          minColor: [Uj[0], Uj[1], Uj[2], 1],
           maxColor: [58, 52, 48, 1]
         }, {
           timeFraction: 1,
-          minColor: [Jw[0], Jw[1], Jw[2], 1],
+          minColor: [Uj[0], Uj[1], Uj[2], 1],
           maxColor: [58, 52, 48, 1]
         }],
         hideDist: 48,
-        blendMode: Zw.d.Standard
+        blendMode: cj.f.Standard
       }, {
         texture: "glint",
-        ...Gw(bb, .7 * Mb, 1.2 * wb),
+        ...Pj(tt, .7 * bt, 1.2 * jt),
         dir1: [-.8, .8, -.8],
         dir2: [.8, 2, .8],
         minEmitPower: .6,
@@ -2025,23 +2025,23 @@ export const modules = {
         maxLifeTime: .8,
         minSize: .06,
         maxSize: .14,
-        manualEmitCount: Math.round(6 * wb),
+        manualEmitCount: Math.round(6 * jt),
         gravity: [0, 1, 0],
         velocityGradients: [{
           timeFraction: 0,
           factor: 1,
           factor2: 1
         }],
-        colorGradients: Qw(vw, fw),
+        colorGradients: Zj(hj, sj),
         hideDist: 48,
-        blendMode: Zw.d.Add
+        blendMode: cj.f.Add
       }]
     }
 
-    function aw(bb, wb) {
+    function gj(tt, jt) {
       return {
         texture: "glint",
-        ...Gw(bb, .9, 1.9),
+        ...Pj(tt, .9, 1.9),
         dir1: [-.5, .6, -.5],
         dir2: [.5, 1.6, .5],
         minEmitPower: .6,
@@ -2050,41 +2050,41 @@ export const modules = {
         maxLifeTime: 1.5,
         minSize: .05,
         maxSize: .13,
-        manualEmitCount: wb,
+        manualEmitCount: jt,
         gravity: [0, .4, 0],
         velocityGradients: [{
           timeFraction: 0,
           factor: 1,
           factor2: 1
         }],
-        colorGradients: Qw(Aw, Ww),
+        colorGradients: Zj(mj, ej),
         hideDist: 16,
-        blendMode: Zw.d.Add
+        blendMode: cj.f.Add
       }
     }
-    var iw = Mb(110);
-    const uw = "harp_pling",
-      dw = "cloth1",
-      Pw = [
+    var Xj = bt(75);
+    const Ej = "harp_pling",
+      Fj = "cloth1",
+      yj = [
         [0, .55, 1],
         [110, .55, 1.5]
       ],
-      nw = [
+      Lj = [
         [0, .5, 1],
         [85, .5, 1.26],
         [170, .5, 1.5],
         [255, .45, 2]
       ],
-      yw = [
+      kj = [
         [0, .5, 1.5],
         [85, .45, 2]
       ],
-      ow = [
+      fj = [
         [0, .4, .75],
         [170, .4, .63]
       ],
-      Tw = "keysJingle",
-      kw = [
+      wj = "keysJingle",
+      Aj = [
         [],
         [
           [.45, 1]
@@ -2095,15 +2095,15 @@ export const modules = {
         ]
       ];
 
-    function bM(bb, wb) {
-      return 1 === wb ? bb : {
-        ...bb,
-        manualEmitCount: Math.max(1, Math.round(bb.manualEmitCount * wb))
+    function tb(tt, jt) {
+      return 1 === jt ? tt : {
+        ...tt,
+        manualEmitCount: Math.max(1, Math.round(tt.manualEmitCount * jt))
       }
     }
-    class wM {
-      constructor(bb, wb) {
-        this.api = bb, this.localPlayerId = wb, this.layers = [{
+    class jb {
+      constructor(tt, jt) {
+        this.api = tt, this.localPlayerId = jt, this.layers = [{
           sound: null,
           volume: 0,
           target: 0,
@@ -2113,262 +2113,262 @@ export const modules = {
           volume: 0,
           target: 0,
           rate: 1
-        }], this.timers = new Set, this.camera = [0, 0, 0], this.look = [0, 0, 1], this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.lastFrameAt = 0, this.particleShare = (0, iw.isMobile)() ? .6 : 1, bb.preloadSounds([uw, Tw, dw])
+        }], this.timers = new Set, this.camera = [0, 0, 0], this.look = [0, 0, 1], this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.lastFrameAt = 0, this.particleShare = (0, Xj.isMobile)() ? .6 : 1, tt.preloadSounds([Ej, wj, Fj])
       }
       reset() {
         this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.setBells(0)
       }
-      receiveHint(bb) {
-        const wb = this.hint;
-        this.hint = bb, "none" !== bb.santaHintState && (wb && wb.santaHintContract === bb.santaHintContract ? null === wb.santaHintScarf && null !== bb.santaHintScarf ? this.play(nw) : null === wb.santaHintHat && null !== bb.santaHintHat && this.play(yw) : this.play(Pw))
+      receiveHint(tt) {
+        const jt = this.hint;
+        this.hint = tt, "none" !== tt.santaHintState && (jt && jt.santaHintContract === tt.santaHintContract ? null === jt.santaHintScarf && null !== tt.santaHintScarf ? this.play(Lj) : null === jt.santaHintHat && null !== tt.santaHintHat && this.play(kj) : this.play(yj))
       }
-      receiveStatus(bb) {
-        (bb.santaStatusKnown && !this.spotted || bb.santaStatusHatKnown && !this.hatSpotted) && this.play(ow), this.spotted = bb.santaStatusKnown, this.hatSpotted = bb.santaStatusHatKnown
+      receiveStatus(tt) {
+        (tt.santaStatusKnown && !this.spotted || tt.santaStatusHatKnown && !this.hatSpotted) && this.play(fj), this.spotted = tt.santaStatusKnown, this.hatSpotted = tt.santaStatusHatKnown
       }
       wrapStarted() {
-        this.api.playSound(this.localPlayerId, dw, .5, 1.2)
+        this.api.playSound(this.localPlayerId, Fj, .5, 1.2)
       }
-      setBells(bb) {
-        const wb = kw[bb];
-        this.layers.forEach(((bb, Mb) => {
-          var eb;
-          const [Hb, pb] = null !== (eb = wb[Mb]) && void 0 !== eb ? eb : [0, bb.rate];
-          var Vb;
-          (0 === Hb && bb.target > 0 && bb.sound && this.stopLater(bb), bb.target = Hb, Hb > 0 && pb !== bb.rate) && (bb.rate = pb, null === (Vb = bb.sound) || void 0 === Vb || Vb.rate(pb))
+      setBells(tt) {
+        const jt = Aj[tt];
+        this.layers.forEach(((tt, bt) => {
+          var dt;
+          const [qt, Kt] = null !== (dt = jt[bt]) && void 0 !== dt ? dt : [0, tt.rate];
+          var Wt;
+          (0 === qt && tt.target > 0 && tt.sound && this.stopLater(tt), tt.target = qt, qt > 0 && Kt !== tt.rate) && (tt.rate = Kt, null === (Wt = tt.sound) || void 0 === Wt || Wt.rate(Kt))
         }))
       }
-      receiveFx(bb) {
+      receiveFx(tt) {
         let {
-          santaFxKind: wb,
-          santaFxAt: Mb
-        } = bb;
+          santaFxKind: jt,
+          santaFxAt: bt
+        } = tt;
         if (this.api.particlesEnabled())
-          if ("caughtSanta" === wb) Mb && this.burst(qw(Mb));
-          else if ("toTunnel" === wb) this.later(300, (() => {
-          const [bb, wb, Mb] = this.ahead();
-          this.burst([aw([bb, wb - 1, Mb], 36)])
+          if ("caughtSanta" === jt) bt && this.burst(uj(bt));
+          else if ("toTunnel" === jt) this.later(300, (() => {
+          const [tt, jt, bt] = this.ahead();
+          this.burst([gj([tt, jt - 1, bt], 36)])
         }));
         else {
-          const [bb, wb, Mb] = this.ahead();
-          this.burst(qw([bb, wb - .6, Mb], .8))
+          const [tt, jt, bt] = this.ahead();
+          this.burst(uj([tt, jt - .6, bt], .8))
         }
       }
-      frame(bb) {
+      frame(tt) {
         const {
-          cameraPosition: wb,
-          cameraDirection: Mb
-        } = bb;
-        this.camera[0] = wb[0], this.camera[1] = wb[1], this.camera[2] = wb[2], this.look[0] = Mb[0], this.look[1] = Mb[1], this.look[2] = Mb[2];
-        const eb = performance.now(),
-          Hb = Math.min(.1, (eb - (this.lastFrameAt || eb)) / 1e3);
-        this.lastFrameAt = eb;
-        for (const Vb of this.layers) {
-          if (0 === Vb.volume && 0 === Vb.target && !Vb.sound) continue;
-          Vb.target > 0 && !Vb.sound && (Vb.sound = this.api.playSound(this.localPlayerId, Tw, 0, Vb.rate, void 0, !0));
-          const bb = (Vb.target > Vb.volume ? 3 : 1.2) * Hb;
-          var pb;
-          if (Vb.volume = Vb.target > Vb.volume ? Math.min(Vb.target, Vb.volume + bb) : Math.max(Vb.target, Vb.volume - bb), Vb.volume <= 0 && 0 === Vb.target) this.silence(Vb);
-          else null === (pb = Vb.sound) || void 0 === pb || pb.setRelativeVolume(Vb.volume)
+          cameraPosition: jt,
+          cameraDirection: bt
+        } = tt;
+        this.camera[0] = jt[0], this.camera[1] = jt[1], this.camera[2] = jt[2], this.look[0] = bt[0], this.look[1] = bt[1], this.look[2] = bt[2];
+        const dt = performance.now(),
+          qt = Math.min(.1, (dt - (this.lastFrameAt || dt)) / 1e3);
+        this.lastFrameAt = dt;
+        for (const Wt of this.layers) {
+          if (0 === Wt.volume && 0 === Wt.target && !Wt.sound) continue;
+          Wt.target > 0 && !Wt.sound && (Wt.sound = this.api.playSound(this.localPlayerId, wj, 0, Wt.rate, void 0, !0));
+          const tt = (Wt.target > Wt.volume ? 3 : 1.2) * qt;
+          var Kt;
+          if (Wt.volume = Wt.target > Wt.volume ? Math.min(Wt.target, Wt.volume + tt) : Math.max(Wt.target, Wt.volume - tt), Wt.volume <= 0 && 0 === Wt.target) this.silence(Wt);
+          else null === (Kt = Wt.sound) || void 0 === Kt || Kt.setRelativeVolume(Wt.volume)
         }
       }
       dispose() {
-        for (const bb of this.timers) window.clearTimeout(bb);
+        for (const tt of this.timers) window.clearTimeout(tt);
         this.timers.clear();
-        for (const bb of this.layers) bb.target = 0, this.silence(bb)
+        for (const tt of this.layers) tt.target = 0, this.silence(tt)
       }
-      silence(bb) {
-        var wb;
-        null === (wb = bb.sound) || void 0 === wb || wb.stop(), bb.sound = null, bb.volume = 0
+      silence(tt) {
+        var jt;
+        null === (jt = tt.sound) || void 0 === jt || jt.stop(), tt.sound = null, tt.volume = 0
       }
-      stopLater(bb) {
-        const wb = bb.sound,
-          Mb = window.setTimeout((() => {
-            this.timers.delete(Mb), bb.sound === wb && 0 === bb.target && this.silence(bb)
-          }), bb.volume / 1.2 * 1e3 + 150);
-        this.timers.add(Mb)
+      stopLater(tt) {
+        const jt = tt.sound,
+          bt = window.setTimeout((() => {
+            this.timers.delete(bt), tt.sound === jt && 0 === tt.target && this.silence(tt)
+          }), tt.volume / 1.2 * 1e3 + 150);
+        this.timers.add(bt)
       }
       ahead() {
-        const [bb, wb, Mb] = this.camera, [eb, Hb, pb] = this.look;
-        return [bb + 1.8 * eb, wb + 1.8 * Hb - .35, Mb + 1.8 * pb]
+        const [tt, jt, bt] = this.camera, [dt, qt, Kt] = this.look;
+        return [tt + 1.8 * dt, jt + 1.8 * qt - .35, bt + 1.8 * Kt]
       }
-      later(bb, wb) {
-        const Mb = window.setTimeout((() => {
-          this.timers.delete(Mb), wb()
-        }), bb);
-        this.timers.add(Mb)
+      later(tt, jt) {
+        const bt = window.setTimeout((() => {
+          this.timers.delete(bt), jt()
+        }), tt);
+        this.timers.add(bt)
       }
-      play(bb) {
-        for (const [wb, Mb, eb] of bb) 0 === wb ? this.api.playSound(this.localPlayerId, uw, Mb, eb) : this.later(wb, (() => {
-          this.api.playSound(this.localPlayerId, uw, Mb, eb)
+      play(tt) {
+        for (const [jt, bt, dt] of tt) 0 === jt ? this.api.playSound(this.localPlayerId, Ej, bt, dt) : this.later(jt, (() => {
+          this.api.playSound(this.localPlayerId, Ej, bt, dt)
         }))
       }
-      burst(bb) {
-        for (const wb of bb) this.api.playParticleEffect(bM(wb, this.particleShare))
+      burst(tt) {
+        for (const jt of tt) this.api.playParticleEffect(tb(jt, this.particleShare))
       }
     }
-    class MM {
-      constructor(bb) {
-        this.api = bb, this.wait = null
+    class bb {
+      constructor(tt) {
+        this.api = tt, this.wait = null
       }
-      EO(bb) {
-        const wb = performance.now();
+      RJ(tt) {
+        const jt = performance.now();
         this.wait = {
-          min: bb.santaFlyoverMin,
-          max: bb.santaFlyoverMax,
-          start: bb.santaFlyoverStart,
-          until: wb + bb.santaFlyoverWaitMs,
+          min: tt.santaFlyoverMin,
+          max: tt.santaFlyoverMax,
+          start: tt.santaFlyoverStart,
+          until: jt + tt.santaFlyoverWaitMs,
           loadedAt: null,
           settledFrames: 0,
-          lastFrameAt: wb
+          lastFrameAt: jt
         }
       }
-      frame(bb) {
-        const wb = this.wait;
-        if (!wb) return;
-        const Mb = performance.now(),
-          eb = Mb - wb.lastFrameAt;
-        wb.lastFrameAt = Mb, Mb > wb.until ? this.wait = null : null !== wb.loadedAt ? (wb.settledFrames = eb <= 60 ? wb.settledFrames + 1 : 0, wb.settledFrames >= 6 && Mb - wb.loadedAt >= 300 && (this.wait = null, this.api.sendCommand("santaFlyoverReady"))) : bb && this.isLoaded(wb, bb) && (wb.loadedAt = Mb)
+      frame(tt) {
+        const jt = this.wait;
+        if (!jt) return;
+        const bt = performance.now(),
+          dt = bt - jt.lastFrameAt;
+        jt.lastFrameAt = bt, bt > jt.until ? this.wait = null : null !== jt.loadedAt ? (jt.settledFrames = dt <= 60 ? jt.settledFrames + 1 : 0, jt.settledFrames >= 6 && bt - jt.loadedAt >= 300 && (this.wait = null, this.api.sendCommand("santaFlyoverReady"))) : tt && this.isLoaded(jt, tt) && (jt.loadedAt = bt)
       }
-      isLoaded(bb, wb) {
+      isLoaded(tt, jt) {
         let {
-          min: Mb,
-          max: Hb,
-          start: pb
-        } = bb;
-        if (wb[0] < Mb[0] || wb[0] > Hb[0] || wb[2] < Mb[2] || wb[2] > Hb[2]) return !1;
-        const Vb = eb.e.gO,
-          gb = bb => bb.map((bb => Math.floor(bb / Vb))),
-          lb = [gb(wb), gb(pb)],
-          [Lb, Ib] = [gb(Mb), gb(Hb)];
-        for (let eb = Lb[0]; eb <= Ib[0]; eb++)
-          for (let bb = Lb[1]; bb <= Ib[1]; bb++)
-            for (let wb = Lb[2]; wb <= Ib[2]; wb++) {
-              if (lb.some((Mb => {
-                  let [Hb, pb, Vb] = Mb;
-                  return (eb - Hb) ** 2 + (bb - pb) ** 2 + (wb - Vb) ** 2 <= 4
-                })) && !this.api.isBlockInLoadedChunk(eb * Vb, bb * Vb, wb * Vb)) return !1
+          min: bt,
+          max: qt,
+          start: Kt
+        } = tt;
+        if (jt[0] < bt[0] || jt[0] > qt[0] || jt[2] < bt[2] || jt[2] > qt[2]) return !1;
+        const Wt = dt.e.VJ,
+          Dt = tt => tt.map((tt => Math.floor(tt / Wt))),
+          Qt = [Dt(jt), Dt(Kt)],
+          [Ct, Jt] = [Dt(bt), Dt(qt)];
+        for (let dt = Ct[0]; dt <= Jt[0]; dt++)
+          for (let tt = Ct[1]; tt <= Jt[1]; tt++)
+            for (let jt = Ct[2]; jt <= Jt[2]; jt++) {
+              if (Qt.some((bt => {
+                  let [qt, Kt, Wt] = bt;
+                  return (dt - qt) ** 2 + (tt - Kt) ** 2 + (jt - Wt) ** 2 <= 4
+                })) && !this.api.isBlockInLoadedChunk(dt * Wt, tt * Wt, jt * Wt)) return !1
             }
         return !0
       }
     }
-    var eM = Mb(40185),
-      HM = Mb(1391),
-      pM = Mb(39819);
-    class VM {
-      constructor(bb) {
-        this.api = bb, this.sent = null, this.timer = null, this.recheck = setInterval((() => {
-          this.bO()
-        }), 5e3), this.pacer = new pM.d({
+    var db = bt(40378),
+      qb = bt(1340),
+      Kb = bt(40043);
+    class Wb {
+      constructor(tt) {
+        this.api = tt, this.sent = null, this.timer = null, this.recheck = setInterval((() => {
+          this.KJ()
+        }), 5e3), this.pacer = new Kb.d({
           limit: 2,
           spacingMs: 3e3
         }), this.heldBack = !1, this.stopPacer = void 0, this.resized = () => {
           null !== this.timer && clearTimeout(this.timer), this.timer = setTimeout((() => {
-            this.timer = null, this.bO()
+            this.timer = null, this.KJ()
           }), 400)
         }, window.addEventListener("resize", this.resized), this.stopPacer = this.pacer.subscribe((() => {
-          this.heldBack && !this.pacer.isPacing() && (this.heldBack = !1, this.bO())
-        })), this.bO()
+          this.heldBack && !this.pacer.isPacing() && (this.heldBack = !1, this.KJ())
+        })), this.KJ()
       }
       resend() {
-        this.sent = null, this.bO()
+        this.sent = null, this.KJ()
       }
       dispose() {
         window.removeEventListener("resize", this.resized), this.stopPacer(), this.pacer.dispose(), clearInterval(this.recheck), null !== this.timer && clearTimeout(this.timer)
       }
-      bO() {
-        var bb, wb;
-        const Mb = null !== (bb = null === (wb = (0, HM.K)().gameRender()) || void 0 === wb ? void 0 : wb.canvas.width) && void 0 !== bb ? bb : 0;
-        if (Mb <= 0 || window.innerWidth <= 0 || window.innerHeight <= 0) return;
-        const eb = window.innerWidth / window.innerHeight,
-          Hb = (0, eM.e)(Mb),
-          pb = this.sent;
-        pb && Math.abs(eb / pb.aspect - 1) < .02 && Math.abs(Hb / pb.tagScale - 1) < .02 || (this.pacer.tryStart() ? (this.sent = {
-          aspect: eb,
-          tagScale: Hb
-        }, this.api.sendCommand(`santaView ${Math.round(1e3*eb)} ${Math.round(1e3*Hb)}`)) : this.heldBack = !0)
+      KJ() {
+        var tt, jt;
+        const bt = null !== (tt = null === (jt = (0, qb.J)().gameRender()) || void 0 === jt ? void 0 : jt.canvas.width) && void 0 !== tt ? tt : 0;
+        if (bt <= 0 || window.innerWidth <= 0 || window.innerHeight <= 0) return;
+        const dt = window.innerWidth / window.innerHeight,
+          qt = (0, db.d)(bt),
+          Kt = this.sent;
+        Kt && Math.abs(dt / Kt.aspect - 1) < .02 && Math.abs(qt / Kt.tagScale - 1) < .02 || (this.pacer.tryStart() ? (this.sent = {
+          aspect: dt,
+          tagScale: qt
+        }, this.api.sendCommand(`santaView ${Math.round(1e3*dt)} ${Math.round(1e3*qt)}`)) : this.heldBack = !0)
       }
     }
-    var gM = Mb(40495);
-    const lM = [20, 9, 20],
-      LM = [8, 12],
-      IM = .3,
-      OM = [.05, .13],
-      UM = {
+    var Db = bt(40637);
+    const ab = [20, 9, 20],
+      Qb = [8, 12],
+      Cb = .3,
+      Jb = [.05, .13],
+      Vb = {
         kind: "smokePuff"
       },
-      tM = [245, 250, 255],
-      CM = {
-        qO: 900,
+      pb = [245, 250, 255],
+      Ib = {
+        EJ: 900,
         perS: 80
       },
-      EM = {
-        qO: 360,
+      Tb = {
+        EJ: 360,
         perS: 34
       };
-    class FM {
-      constructor(bb) {
-        this.api = bb, this.tier = (0, iw.isMobile)() ? EM : CM, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0
+    class nb {
+      constructor(tt) {
+        this.api = tt, this.tier = (0, Xj.isMobile)() ? Tb : Ib, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0
       }
-      onAfterRender(bb) {
-        const wb = performance.now(),
-          Mb = 0 === this.lastMs ? 0 : Math.min(wb - this.lastMs, 250) / 1e3;
-        if (this.lastMs = wb, !this.api.particlesEnabled()) return void this.dispose();
-        const eb = Math.hypot(bb[0] - this.last[0], bb[1] - this.last[1], bb[2] - this.last[2]) > 20;
-        if (this.last[0] = bb[0], this.last[1] = bb[1], this.last[2] = bb[2], eb && this.dispose(), (eb || wb >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = wb + 250, this.roofed = this.hasRoof(bb)), this.roofed) return void(this.budget = 0);
-        const Hb = this.at;
-        let pb;
-        Hb[0] = bb[0], Hb[1] = bb[1] + 7, Hb[2] = bb[2], this.system ? (this.budget = Math.min(this.budget + this.tier.perS * Mb, this.tier.perS / 4), pb = Math.floor(this.budget), this.budget -= pb) : (this.system = this.api.createParticles(this.opts(), {
-          pos: Hb,
-          half: lM
-        }), pb = Math.floor(this.tier.qO / 2)), pb > 0 && (this.system.moveTo(Hb, lM), this.system.emit(pb))
+      onAfterRender(tt) {
+        const jt = performance.now(),
+          bt = 0 === this.lastMs ? 0 : Math.min(jt - this.lastMs, 250) / 1e3;
+        if (this.lastMs = jt, !this.api.particlesEnabled()) return void this.dispose();
+        const dt = Math.hypot(tt[0] - this.last[0], tt[1] - this.last[1], tt[2] - this.last[2]) > 20;
+        if (this.last[0] = tt[0], this.last[1] = tt[1], this.last[2] = tt[2], dt && this.dispose(), (dt || jt >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = jt + 250, this.roofed = this.hasRoof(tt)), this.roofed) return void(this.budget = 0);
+        const qt = this.at;
+        let Kt;
+        qt[0] = tt[0], qt[1] = tt[1] + 7, qt[2] = tt[2], this.system ? (this.budget = Math.min(this.budget + this.tier.perS * bt, this.tier.perS / 4), Kt = Math.floor(this.budget), this.budget -= Kt) : (this.system = this.api.createParticles(this.opts(), {
+          pos: qt,
+          half: ab
+        }), Kt = Math.floor(this.tier.EJ / 2)), Kt > 0 && (this.system.moveTo(qt, ab), this.system.emit(Kt))
       }
       dispose() {
-        var bb;
-        null === (bb = this.system) || void 0 === bb || bb.dispose(), this.system = null
+        var tt;
+        null === (tt = this.system) || void 0 === tt || tt.dispose(), this.system = null
       }
-      hasRoof(bb) {
-        let [wb, Mb, eb] = bb;
-        const Hb = Math.floor(wb),
-          pb = Math.floor(eb);
-        let Vb = 0;
-        for (let gb = Math.floor(Mb) + 1; gb <= Math.floor(Mb) + 16; gb++)
-          if (Vb = this.api.isSolidToPlayerBlockId(this.api.getBlockId(Hb, gb, pb)) ? Vb + 1 : 0, Vb >= 4) return !0;
+      hasRoof(tt) {
+        let [jt, bt, dt] = tt;
+        const qt = Math.floor(jt),
+          Kt = Math.floor(dt);
+        let Wt = 0;
+        for (let Dt = Math.floor(bt) + 1; Dt <= Math.floor(bt) + 16; Dt++)
+          if (Wt = this.api.isSolidToPlayerBlockId(this.api.getBlockId(qt, Dt, Kt)) ? Wt + 1 : 0, Wt >= 4) return !0;
         return !1
       }
       opts() {
-        const [bb, wb, Mb] = tM;
+        const [tt, jt, bt] = pb;
         return {
-          texture: UM,
-          qO: this.tier.qO,
-          minLifeTime: LM[0] / gM.e,
-          maxLifeTime: LM[1] / gM.e,
-          minEmitPower: 1.1 * gM.e * .8,
-          maxEmitPower: 1.1 * gM.e * 1.2,
-          minSize: OM[0],
-          maxSize: OM[1],
+          texture: Vb,
+          EJ: this.tier.EJ,
+          minLifeTime: Qb[0] / Db.c,
+          maxLifeTime: Qb[1] / Db.c,
+          minEmitPower: 1.1 * Db.c * .8,
+          maxEmitPower: 1.1 * Db.c * 1.2,
+          minSize: Jb[0],
+          maxSize: Jb[1],
           emitRate: 0,
           gravity: [0, 0, 0],
           dir1: [-.3, -1, -.3],
-          dir2: [IM, -1, IM],
+          dir2: [Cb, -1, Cb],
           colorGradients: [{
             timeFraction: 0,
-            minColor: [bb, wb, Mb, 0]
+            minColor: [tt, jt, bt, 0]
           }, {
             timeFraction: .12,
-            minColor: [bb, wb, Mb, .9]
+            minColor: [tt, jt, bt, .9]
           }, {
             timeFraction: .85,
-            minColor: [bb, wb, Mb, .9]
+            minColor: [tt, jt, bt, .9]
           }, {
             timeFraction: 1,
-            minColor: [bb, wb, Mb, 0]
+            minColor: [tt, jt, bt, 0]
           }],
-          blendMode: Zw.d.Standard
+          blendMode: cj.f.Standard
         }
       }
     }
-    var BM = Mb(37865);
-    const sM = [{
+    var ob = bt(38111);
+    const rb = [{
         icon: "eyes",
         key: "secretSantaHud:introSantas"
       }, {
@@ -2378,368 +2378,368 @@ export const modules = {
         icon: "coins",
         key: "secretSantaHud:introCoal"
       }],
-      mM = (0, pb.memo)((function() {
+      ib = (0, Kt.memo)((function() {
         const {
-          t: bb
-        } = (0, Ub.C)();
-        return (0, Jb.jsxs)("div", {
+          t: tt
+        } = (0, pt.J)();
+        return (0, Gt.jsxs)("div", {
           className: "SecretSantaIntroLines",
-          children: [(0, Jb.jsxs)("div", {
+          children: [(0, Gt.jsxs)("div", {
             className: "SecretSantaIntroHeadline",
-            children: [(0, Jb.jsx)(ab.b, {
+            children: [(0, Gt.jsx)(Xt.d, {
               name: "user-secret"
-            }), (0, Jb.jsx)("span", {
-              children: bb("secretSantaHud:introHeadline")
+            }), (0, Gt.jsx)("span", {
+              children: tt("secretSantaHud:introHeadline")
             })]
-          }), sM.map((wb => {
+          }), rb.map((jt => {
             let {
-              icon: Mb,
-              key: eb
-            } = wb;
-            return (0, Jb.jsxs)("div", {
+              icon: bt,
+              key: dt
+            } = jt;
+            return (0, Gt.jsxs)("div", {
               className: "SecretSantaIntroLine",
-              children: [(0, Jb.jsx)(ab.b, {
-                name: Mb,
+              children: [(0, Gt.jsx)(Xt.d, {
+                name: bt,
                 fixedWidth: !0
-              }), (0, Jb.jsx)("span", {
-                children: bb(eb)
+              }), (0, Gt.jsx)("span", {
+                children: tt(dt)
               })]
-            }, eb)
+            }, dt)
           }))]
         })
       })),
-      hM = (0, pb.memo)((function(bb) {
+      Rb = (0, Kt.memo)((function(tt) {
         let {
-          controller: wb
-        } = bb;
-        return (0, Jb.jsx)("div", {
-          ref: wb.bindIntro,
+          controller: jt
+        } = tt;
+        return (0, Gt.jsx)("div", {
+          ref: jt.bindIntro,
           className: "SecretSantaIntro",
           "data-camera-keeper": "",
           "aria-hidden": "true",
-          children: (0, Jb.jsx)("div", {
+          children: (0, Gt.jsx)("div", {
             className: "SecretSantaIntroCard",
-            children: (0, Jb.jsx)(mM, {})
+            children: (0, Gt.jsx)(ib, {})
           })
         })
       })),
-      zM = "secretSantaIntroShown";
-    class XM {
+      zb = "secretSantaIntroShown";
+    class lb {
       constructor() {
-        this.element = null, this.fade = null, this.fadeLookedAt = -1 / 0, this.armedUntil = 0, this.shownAt = null, this.drawn = -1, this.intro = null, this.introUntil = 0, this.drawnIntro = null, this.bind = bb => {
-          this.element = bb, this.drawn = -1
-        }, this.bindIntro = bb => {
-          this.intro = bb, this.drawnIntro = null
+        this.element = null, this.fade = null, this.fadeLookedAt = -1 / 0, this.armedUntil = 0, this.shownAt = null, this.drawn = -1, this.intro = null, this.introUntil = 0, this.drawnIntro = null, this.bind = tt => {
+          this.element = tt, this.drawn = -1
+        }, this.bindIntro = tt => {
+          this.intro = tt, this.drawnIntro = null
         }
       }
-      receiveFlyover(bb) {
-        this.armedUntil = performance.now() + bb + 3e3
+      receiveFlyover(tt) {
+        this.armedUntil = performance.now() + tt + 3e3
       }
-      frame(bb) {
-        const wb = performance.now(),
-          Mb = this.snowAlpha(wb);
-        if (this.drawIntro(wb, Mb), Mb <= 0) return null !== this.shownAt && (wb < this.armedUntil && this.startIntro(wb), this.armedUntil = 0), this.shownAt = null, void this.draw(0);
+      frame(tt) {
+        const jt = performance.now(),
+          bt = this.snowAlpha(jt);
+        if (this.drawIntro(jt, bt), bt <= 0) return null !== this.shownAt && (jt < this.armedUntil && this.startIntro(jt), this.armedUntil = 0), this.shownAt = null, void this.draw(0);
         if (null === this.shownAt) {
-          if (Mb < 1 || bb && wb >= this.armedUntil) return void this.draw(0);
-          this.shownAt = wb
+          if (bt < 1 || tt && jt >= this.armedUntil) return void this.draw(0);
+          this.shownAt = jt
         }
-        this.draw(Math.min(1, (wb - this.shownAt) / 300) * Mb)
+        this.draw(Math.min(1, (jt - this.shownAt) / 300) * bt)
       }
-      startIntro(bb) {
-        var wb;
-        const Mb = null !== (wb = Ob.i.getItem(zM)) && void 0 !== wb ? wb : 0;
-        Ob.i.setItem(zM, Mb + 1), this.introUntil = bb + (Mb < 3 ? 4900 : 3e3)
+      startIntro(tt) {
+        var jt;
+        const bt = null !== (jt = Vt.f.getItem(zb)) && void 0 !== jt ? jt : 0;
+        Vt.f.setItem(zb, bt + 1), this.introUntil = tt + (bt < 3 ? 4900 : 3e3)
       }
-      drawIntro(bb, wb) {
-        0 !== this.introUntil && (bb >= this.introUntil || wb > 0) && (this.introUntil = 0);
-        const Mb = 0 !== this.introUntil;
-        this.intro && Mb !== this.drawnIntro && (this.drawnIntro = Mb, this.intro.classList.toggle("Shown", Mb))
+      drawIntro(tt, jt) {
+        0 !== this.introUntil && (tt >= this.introUntil || jt > 0) && (this.introUntil = 0);
+        const bt = 0 !== this.introUntil;
+        this.intro && bt !== this.drawnIntro && (this.drawnIntro = bt, this.intro.classList.toggle("Shown", bt))
       }
-      snowAlpha(bb) {
-        var wb, Mb, eb, Hb;
-        (null === (wb = this.fade) || void 0 === wb || !wb.isConnected) && bb - this.fadeLookedAt >= 250 && (this.fadeLookedAt = bb, this.fade = document.querySelector(`[${BM.e}]`));
-        const pb = null === (Mb = this.fade) || void 0 === Mb ? void 0 : Mb.style;
-        if (!pb || "none" === pb.display) return 0;
-        const Vb = null !== (eb = null === (Hb = pb.backgroundColor.match(/\d+/g)) || void 0 === Hb ? void 0 : Hb.slice(0, 3).map(Number)) && void 0 !== eb ? eb : [];
-        return 3 === Vb.length && Vb.every((bb => bb >= 200)) && Number(pb.opacity) || 0
+      snowAlpha(tt) {
+        var jt, bt, dt, qt;
+        (null === (jt = this.fade) || void 0 === jt || !jt.isConnected) && tt - this.fadeLookedAt >= 250 && (this.fadeLookedAt = tt, this.fade = document.querySelector(`[${ob.e}]`));
+        const Kt = null === (bt = this.fade) || void 0 === bt ? void 0 : bt.style;
+        if (!Kt || "none" === Kt.display) return 0;
+        const Wt = null !== (dt = null === (qt = Kt.backgroundColor.match(/\d+/g)) || void 0 === qt ? void 0 : qt.slice(0, 3).map(Number)) && void 0 !== dt ? dt : [];
+        return 3 === Wt.length && Wt.every((tt => tt >= 200)) && Number(Kt.opacity) || 0
       }
-      draw(bb) {
-        const wb = Math.round(100 * bb) / 100;
-        this.element && wb !== this.drawn && (this.drawn = wb, this.element.style.opacity = String(wb), this.element.style.display = wb > 0 ? "flex" : "none")
+      draw(tt) {
+        const jt = Math.round(100 * tt) / 100;
+        this.element && jt !== this.drawn && (this.drawn = jt, this.element.style.opacity = String(jt), this.element.style.display = jt > 0 ? "flex" : "none")
       }
     }
-    const xM = (0, pb.memo)((function(bb) {
+    const Bb = (0, Kt.memo)((function(tt) {
         let {
-          controller: wb
-        } = bb;
+          controller: jt
+        } = tt;
         const {
-          t: Mb
-        } = (0, Ub.C)();
-        return (0, Jb.jsx)("div", {
-          ref: wb.bind,
+          t: bt
+        } = (0, pt.J)();
+        return (0, Gt.jsx)("div", {
+          ref: jt.bind,
           className: "SecretSantaSnowTitle",
           "data-camera-keeper": "",
           "aria-hidden": "true",
-          children: (0, Jb.jsxs)("div", {
+          children: (0, Gt.jsxs)("div", {
             className: "SecretSantaSnowTitleCard",
-            children: [(0, Jb.jsxs)("div", {
+            children: [(0, Gt.jsxs)("div", {
               className: "SecretSantaSnowTitleName",
-              children: [(0, Jb.jsx)(ab.b, {
+              children: [(0, Gt.jsx)(Xt.d, {
                 name: "hat-santa",
                 className: "SecretSantaSnowTitleIcon"
-              }), Mb("secretSantaHud:titleName")]
-            }), (0, Jb.jsx)(mM, {})]
+              }), bt("secretSantaHud:titleName")]
+            }), (0, Gt.jsx)(ib, {})]
           })
         })
       })),
-      jM = "SecretSantaMode",
-      KM = eb.e.oF * eb.e.playerEyeToHeightRatio;
+      Yb = "SecretSantaMode",
+      Nb = dt.e.ao * dt.e.playerEyeToHeightRatio;
 
-    function rM(bb) {
-      document.body.classList.toggle("SecretSantaPodium", bb)
+    function vb(tt) {
+      document.body.classList.toggle("SecretSantaPodium", tt)
     }
-    const RM = function(bb, wb, Mb, eb) {
+    const Ob = function(tt, jt, bt, dt) {
       let {
-        localPlayerId: Hb
-      } = eb;
-      const gb = new Ab((() => {
-          var bb;
-          null === (bb = Eb) || void 0 === bb || bb.wrapStarted()
+        localPlayerId: qt
+      } = dt;
+      const Dt = new et((() => {
+          var tt;
+          null === (tt = nt) || void 0 === tt || tt.wrapStarted()
         })),
-        lb = new XM,
-        Lb = [0, 0, 0];
-      let Ib = null;
-      const Ob = [0, 0, 0],
-        Ub = [0, 0, 0];
-      let tb = null,
-        Cb = null,
-        Eb = null,
-        Fb = null,
-        Bb = null,
-        sb = null,
-        mb = null;
-      const hb = bb => {
-          tb && null !== bb && bb !== Hb && !mb && (mb = {
-            target: bb,
+        Qt = new lb,
+        Ct = [0, 0, 0];
+      let Jt = null;
+      const Vt = [0, 0, 0],
+        pt = [0, 0, 0];
+      let It = null,
+        Tt = null,
+        nt = null,
+        ot = null,
+        rt = null,
+        it = null,
+        Rt = null;
+      const zt = tt => {
+          It && null !== tt && tt !== qt && !Rt && (Rt = {
+            target: tt,
             at: performance.now(),
             first: null
           })
         },
-        zb = (bb, wb) => {
-          mb = null, gb.pressGift(bb.at, wb) && (Ib = bb.target)
+        lt = (tt, jt) => {
+          Rt = null, Dt.pressGift(tt.at, jt) && (Jt = tt.target)
         },
-        Xb = (bb, wb) => {
-          if (null === Ib) return;
-          if (!bb.readDrawnPosition(Ib, Ob)) return void(Ib = null);
-          Ub[0] = wb[0], Ub[1] = wb[1] + KM, Ub[2] = wb[2];
-          const Mb = Math.hypot(Ob[0] - wb[0], Ob[1] - wb[1], Ob[2] - wb[2]);
-          gb.aimAtWrap(function(bb, wb, Mb) {
-            const eb = Mb[0] - bb[0],
-              Hb = Mb[2] - bb[2],
-              pb = Math.hypot(wb[0], wb[2]);
-            let Vb = bb[1];
-            const gb = pb > 0 ? (eb * wb[0] + Hb * wb[2]) / pb : 0;
-            gb > 0 && (Vb += wb[1] / pb * gb), Vb = Math.max(Mb[1], Math.min(Mb[1] + 1.8, Vb));
-            const lb = [eb, Vb - bb[1], Hb],
-              Lb = Math.hypot(lb[0], lb[1], lb[2]),
-              Ib = Math.hypot(wb[0], wb[1], wb[2]);
-            if (0 === Lb || 0 === Ib) return 0;
-            const Ob = (lb[0] * wb[0] + lb[1] * wb[1] + lb[2] * wb[2]) / (Lb * Ib);
-            return 180 * Math.acos(Math.max(-1, Math.min(1, Ob))) / Math.PI
-          }(Ub, bb.getActionRay().direction, Ob), Mb) || (Ib = null)
+        Bt = (tt, jt) => {
+          if (null === Jt) return;
+          if (!tt.readDrawnPosition(Jt, Vt)) return void(Jt = null);
+          pt[0] = jt[0], pt[1] = jt[1] + Nb, pt[2] = jt[2];
+          const bt = Math.hypot(Vt[0] - jt[0], Vt[1] - jt[1], Vt[2] - jt[2]);
+          Dt.aimAtWrap(function(tt, jt, bt) {
+            const dt = bt[0] - tt[0],
+              qt = bt[2] - tt[2],
+              Kt = Math.hypot(jt[0], jt[2]);
+            let Wt = tt[1];
+            const Dt = Kt > 0 ? (dt * jt[0] + qt * jt[2]) / Kt : 0;
+            Dt > 0 && (Wt += jt[1] / Kt * Dt), Wt = Math.max(bt[1], Math.min(bt[1] + 1.8, Wt));
+            const Qt = [dt, Wt - tt[1], qt],
+              Ct = Math.hypot(Qt[0], Qt[1], Qt[2]),
+              Jt = Math.hypot(jt[0], jt[1], jt[2]);
+            if (0 === Ct || 0 === Jt) return 0;
+            const Vt = (Qt[0] * jt[0] + Qt[1] * jt[1] + Qt[2] * jt[2]) / (Ct * Jt);
+            return 180 * Math.acos(Math.max(-1, Math.min(1, Vt))) / Math.PI
+          }(pt, tt.getActionRay().direction, Vt), bt) || (Jt = null)
         },
-        xb = (bb, wb, Mb) => {
-          const eb = [0, 0, 0];
-          Mb && bb.readDrawnPosition(wb.target, eb) ? wb.first ? zb(wb, function(bb, wb, Mb, eb) {
-            const Hb = Mb[0] - bb[0],
-              pb = Mb[1] - bb[1],
-              Vb = Mb[2] - bb[2],
-              gb = Math.hypot(Hb, pb, Vb);
-            return 0 === gb || eb <= 0 ? {
-              distance: gb,
+        Yt = (tt, jt, bt) => {
+          const dt = [0, 0, 0];
+          bt && tt.readDrawnPosition(jt.target, dt) ? jt.first ? lt(jt, function(tt, jt, bt, dt) {
+            const qt = bt[0] - tt[0],
+              Kt = bt[1] - tt[1],
+              Wt = bt[2] - tt[2],
+              Dt = Math.hypot(qt, Kt, Wt);
+            return 0 === Dt || dt <= 0 ? {
+              distance: Dt,
               awaySpeed: 0
             } : {
-              distance: gb,
-              awaySpeed: (Hb * (Mb[0] - wb[0]) + pb * (Mb[1] - wb[1]) + Vb * (Mb[2] - wb[2])) / gb / eb
+              distance: Dt,
+              awaySpeed: (qt * (bt[0] - jt[0]) + Kt * (bt[1] - jt[1]) + Wt * (bt[2] - jt[2])) / Dt / dt
             }
-          }(Mb, wb.first.pos, eb, (performance.now() - wb.first.at) / 1e3)) : wb.first = {
-            pos: eb,
+          }(bt, jt.first.pos, dt, (performance.now() - jt.first.at) / 1e3)) : jt.first = {
+            pos: dt,
             at: performance.now()
-          } : zb(wb, null)
+          } : lt(jt, null)
         };
       return {
-        onCreate: bb => {
-          tb = bb, document.body.classList.add(jM), Eb = new wM(bb, Hb), Fb = new FM(bb), Bb = new MM(bb), sb = new VM(bb), Cb = (0, Vb.J)((0, pb.createElement)(pb.Fragment, null, (0, pb.createElement)(zw, {
-            controller: gb
-          }), (0, pb.createElement)(Nb, {
-            controller: gb
-          }), (0, pb.createElement)(xM, {
-            controller: lb
-          }), (0, pb.createElement)(hM, {
-            controller: lb
+        onCreate: tt => {
+          It = tt, document.body.classList.add(Yb), nt = new jb(tt, qt), ot = new nb(tt), rt = new bb(tt), it = new Wb(tt), Tt = (0, Wt.K)((0, Kt.createElement)(Kt.Fragment, null, (0, Kt.createElement)(lj, {
+            controller: Dt
+          }), (0, Kt.createElement)(ht, {
+            controller: Dt
+          }), (0, Kt.createElement)(Bb, {
+            controller: Qt
+          }), (0, Kt.createElement)(Rb, {
+            controller: Qt
           })))
         },
         onClose: () => {
-          var bb, wb, Mb, eb;
-          document.body.classList.remove(jM), rM(!1), null === (bb = Cb) || void 0 === bb || bb(), Cb = null, gb.dispose(), null === (wb = Eb) || void 0 === wb || wb.dispose(), Eb = null, null === (Mb = Fb) || void 0 === Mb || Mb.dispose(), Fb = null, Bb = null, null === (eb = sb) || void 0 === eb || eb.dispose(), sb = null, tb = null
+          var tt, jt, bt, dt;
+          document.body.classList.remove(Yb), vb(!1), null === (tt = Tt) || void 0 === tt || tt(), Tt = null, Dt.dispose(), null === (jt = nt) || void 0 === jt || jt.dispose(), nt = null, null === (bt = ot) || void 0 === bt || bt.dispose(), ot = null, rt = null, null === (dt = it) || void 0 === dt || dt.dispose(), it = null, It = null
         },
-        onPlayerAltAction: (bb, wb, Mb, eb, Hb, pb) => {
-          hb(pb)
+        onPlayerAltAction: (tt, jt, bt, dt, qt, Kt) => {
+          zt(Kt)
         },
-        onPlayerAttackEntity: (bb, wb) => {
-          hb(wb)
+        onPlayerAttackEntity: (tt, jt) => {
+          zt(jt)
         },
-        onAfterRender: (bb, wb) => {
-          var Mb, eb, pb, Vb;
-          const Ib = null !== (Mb = tb) && void 0 !== Mb && Mb.readDrawnPosition(Hb, Lb) ? Lb : null;
-          mb && tb && xb(tb, mb, Ib), tb && Ib && Xb(tb, Ib), gb.frame(wb.cameraHeading, Ib), null === (eb = Eb) || void 0 === eb || eb.frame(wb), null === (pb = Fb) || void 0 === pb || pb.onAfterRender(wb.cameraPosition), null === (Vb = Bb) || void 0 === Vb || Vb.frame(Ib), lb.frame(gb.getView().shown)
+        onAfterRender: (tt, jt) => {
+          var bt, dt, Kt, Wt;
+          const Jt = null !== (bt = It) && void 0 !== bt && bt.readDrawnPosition(qt, Ct) ? Ct : null;
+          Rt && It && Yt(It, Rt, Jt), It && Jt && Bt(It, Jt), Dt.frame(jt.cameraHeading, Jt), null === (dt = nt) || void 0 === dt || dt.frame(jt), null === (Kt = ot) || void 0 === Kt || Kt.onAfterRender(jt.cameraPosition), null === (Wt = rt) || void 0 === Wt || Wt.frame(Jt), Qt.frame(Dt.getView().shown)
         },
-        onReceivedMessageFromServer: (bb, wb) => {
-          var Mb;
-          if ("secretSantaHint" === bb) gb.receiveHint(wb), null === (Mb = Eb) || void 0 === Mb || Mb.receiveHint(wb);
-          else if ("secretSantaStatus" === bb) {
-            var eb;
-            gb.receiveStatus(wb), null === (eb = Eb) || void 0 === eb || eb.receiveStatus(wb)
-          } else if ("secretSantaWrap" === bb) {
-            mb && zb(mb, null);
+        onReceivedMessageFromServer: (tt, jt) => {
+          var bt;
+          if ("secretSantaHint" === tt) Dt.receiveHint(jt), null === (bt = nt) || void 0 === bt || bt.receiveHint(jt);
+          else if ("secretSantaStatus" === tt) {
+            var dt;
+            Dt.receiveStatus(jt), null === (dt = nt) || void 0 === dt || dt.receiveStatus(jt)
+          } else if ("secretSantaWrap" === tt) {
+            Rt && lt(Rt, null);
             const {
-              santaWrapMs: bb,
-              santaWrapDone: Mb
-            } = wb;
-            gb.receiveWrap(bb, Mb)
-          } else if ("secretSantaMarket" === bb) {
-            var Hb;
-            null === (Hb = Eb) || void 0 === Hb || Hb.reset(), gb.receiveMarket(wb)
-          } else if ("secretSantaBells" === bb) {
-            var pb;
+              santaWrapMs: tt,
+              santaWrapDone: bt
+            } = jt;
+            Dt.receiveWrap(tt, bt)
+          } else if ("secretSantaMarket" === tt) {
+            var qt;
+            null === (qt = nt) || void 0 === qt || qt.reset(), Dt.receiveMarket(jt)
+          } else if ("secretSantaBells" === tt) {
+            var Kt;
             const {
-              santaBellsLevel: bb
-            } = wb;
-            gb.receiveBells(bb), null === (pb = Eb) || void 0 === pb || pb.setBells(bb)
-          } else if ("secretSantaFx" === bb) {
-            var Vb;
-            const bb = wb;
-            "toTunnel" === bb.santaFxKind && gb.snowBlink(), null === (Vb = Eb) || void 0 === Vb || Vb.receiveFx(bb)
-          } else if ("secretSantaFlyover" === bb) {
-            var Lb;
-            null === (Lb = Bb) || void 0 === Lb || Lb.EO(wb), lb.receiveFlyover(wb.santaFlyoverWaitMs)
-          } else if ("secretSantaPodium" === bb) {
+              santaBellsLevel: tt
+            } = jt;
+            Dt.receiveBells(tt), null === (Kt = nt) || void 0 === Kt || Kt.setBells(tt)
+          } else if ("secretSantaFx" === tt) {
+            var Wt;
+            const tt = jt;
+            "toTunnel" === tt.santaFxKind && Dt.snowBlink(), null === (Wt = nt) || void 0 === Wt || Wt.receiveFx(tt)
+          } else if ("secretSantaFlyover" === tt) {
+            var Ct;
+            null === (Ct = rt) || void 0 === Ct || Ct.RJ(jt), Qt.receiveFlyover(jt.santaFlyoverWaitMs)
+          } else if ("secretSantaPodium" === tt) {
             const {
-              santaPodiumShown: bb
-            } = wb;
-            var Ib;
-            if (rM(bb), !bb) null === (Ib = sb) || void 0 === Ib || Ib.resend()
+              santaPodiumShown: tt
+            } = jt;
+            var Jt;
+            if (vb(tt), !tt) null === (Jt = it) || void 0 === Jt || Jt.resend()
           }
         }
       }
     }
   },
-  39776: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => pb,
-      d: () => Hb
+  40003: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Kt,
+      e: () => qt
     });
-    var eb = Mb(382);
-    const Hb = (0, eb.Lb)([0, 0, -1]),
-      pb = [{
+    var dt = bt(348);
+    const qt = (0, dt.Kb)([0, 0, -1]),
+      Kt = [{
         name: "S",
-        bearing: (0, eb.Lb)([0, 0, 1])
+        bearing: (0, dt.Kb)([0, 0, 1])
       }, {
         name: "E",
-        bearing: (0, eb.Lb)([-1, 0, 0])
+        bearing: (0, dt.Kb)([-1, 0, 0])
       }, {
         name: "N",
-        bearing: Hb
+        bearing: qt
       }, {
         name: "W",
-        bearing: (0, eb.Lb)([1, 0, 0])
+        bearing: (0, dt.Kb)([1, 0, 0])
       }]
   },
-  39767: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Hb,
-      g: () => pb
+  40001: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => qt,
+      f: () => Kt
     });
-    var eb = Mb(39776);
+    var dt = bt(40003);
 
-    function Hb(bb, wb, Mb) {
-      return [100 * (Mb.mapMaxX - bb) / (Mb.mapMaxX - Mb.mapMinX), 100 * (wb - Mb.mapMinZ) / (Mb.mapMaxZ - Mb.mapMinZ)]
+    function qt(tt, jt, bt) {
+      return [100 * (bt.mapMaxX - tt) / (bt.mapMaxX - bt.mapMinX), 100 * (jt - bt.mapMinZ) / (bt.mapMaxZ - bt.mapMinZ)]
     }
 
-    function pb(bb, wb, Mb, pb) {
-      const [Vb, gb] = Hb(bb, wb, pb), lb = eb.d - Mb;
+    function Kt(tt, jt, bt, Kt) {
+      const [Wt, Dt] = qt(tt, jt, Kt), Qt = dt.e - bt;
       return {
-        rotation: lb,
-        transform: `rotate(${lb}rad) translate(-${Vb}%, -${gb}%)`
+        rotation: Qt,
+        transform: `rotate(${Qt}rad) translate(-${Wt}%, -${Dt}%)`
       }
     }
   },
-  40495: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => eb,
-      h: () => pb
+  40637: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => dt,
+      d: () => Kt
     });
-    const eb = 1 / .6,
-      Hb = {
+    const dt = 1 / .6,
+      qt = {
         kind: "smokePuff"
       };
-    class pb {
-      constructor(bb, wb, Mb) {
-        this.style = bb, this.qO = wb, this.half = Mb, this.particles = null, this.lastFrame = -1
+    class Kt {
+      constructor(tt, jt, bt) {
+        this.style = tt, this.EJ = jt, this.half = bt, this.particles = null, this.lastFrame = -1
       }
-      emit(bb, wb, Mb) {
-        let pb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        return Mb !== this.lastFrame && (this.lastFrame = Mb, this.particles || (this.particles = bb.createParticles(function(bb, wb) {
+      emit(tt, jt, bt) {
+        let Kt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        return bt !== this.lastFrame && (this.lastFrame = bt, this.particles || (this.particles = tt.createParticles(function(tt, jt) {
           const [
-            [Mb, pb, Vb],
-            [gb, lb, Lb]
-          ] = bb.colours;
+            [bt, Kt, Wt],
+            [Dt, Qt, Ct]
+          ] = tt.colours;
           return {
-            texture: bb.soft ? Hb : "square_particle",
-            qO: wb,
-            minLifeTime: bb.life[0] / eb,
-            maxLifeTime: bb.life[1] / eb,
-            minEmitPower: bb.power[0] * eb,
-            maxEmitPower: bb.power[1] * eb,
-            minSize: bb.size[0],
-            maxSize: bb.size[1],
+            texture: tt.soft ? qt : "square_particle",
+            EJ: jt,
+            minLifeTime: tt.life[0] / dt,
+            maxLifeTime: tt.life[1] / dt,
+            minEmitPower: tt.power[0] * dt,
+            maxEmitPower: tt.power[1] * dt,
+            minSize: tt.size[0],
+            maxSize: tt.size[1],
             emitRate: 0,
-            gravity: [0, bb.lift * eb * eb, 0],
-            dir1: [-bb.spread, 1, -bb.spread],
-            dir2: [bb.spread, 1, bb.spread],
+            gravity: [0, tt.lift * dt * dt, 0],
+            dir1: [-tt.spread, 1, -tt.spread],
+            dir2: [tt.spread, 1, tt.spread],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [Mb, pb, Vb, bb.alpha],
-              maxColor: [gb, lb, Lb, bb.alpha]
+              minColor: [bt, Kt, Wt, tt.alpha],
+              maxColor: [Dt, Qt, Ct, tt.alpha]
             }, {
               timeFraction: 1,
-              minColor: [Mb, pb, Vb, 0],
-              maxColor: [gb, lb, Lb, 0]
+              minColor: [bt, Kt, Wt, 0],
+              maxColor: [Dt, Qt, Ct, 0]
             }],
-            blendMode: bb.blendMode
+            blendMode: tt.blendMode
           }
-        }(this.style, this.qO), {
-          pos: wb,
+        }(this.style, this.EJ), {
+          pos: jt,
           half: this.half
-        })), this.particles.moveTo(wb, this.half), this.particles.emit(pb), !0)
+        })), this.particles.moveTo(jt, this.half), this.particles.emit(Kt), !0)
       }
       dispose() {
-        var bb;
-        null === (bb = this.particles) || void 0 === bb || bb.stop(), this.particles = null
+        var tt;
+        null === (tt = this.particles) || void 0 === tt || tt.stop(), this.particles = null
       }
     }
   },
-  40185: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => pb
+  40378: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Kt
     });
-    const eb = 1400,
-      Hb = .45;
+    const dt = 1400,
+      qt = .45;
 
-    function pb(bb) {
-      return bb < eb ? Math.pow(eb / bb, Hb) : 1
+    function Kt(tt) {
+      return tt < dt ? Math.pow(dt / tt, qt) : 1
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

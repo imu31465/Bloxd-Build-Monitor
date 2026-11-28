@@ -1,485 +1,485 @@
 export const id = 92;
 export const ids = [92, 220, 221];
 export const modules = {
-  35204: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      EverythingMenu: () => mI
+  35318: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      EverythingMenu: () => RC
     });
-    var eb = Mb(64),
-      Hb = Mb(1159),
-      pb = Mb.n(Hb),
-      Vb = Mb(1259),
-      gb = Mb(1475),
-      lb = Mb(2276),
-      Lb = Mb(1616),
-      Ib = Mb(1168),
-      Ob = Mb(1364);
+    var dt = bt(44),
+      qt = bt(1116),
+      Kt = bt.n(qt),
+      Wt = bt(1204),
+      Dt = bt(1434),
+      Qt = bt(2205),
+      Ct = bt(1545),
+      Jt = bt(1122),
+      Vt = bt(1317);
 
-    function Ub(bb) {
+    function pt(tt) {
       let {
-        items: wb,
-        link: Mb,
-        onClick: eb,
-        selectedItemId: Hb,
-        className: Ub,
-        padStartsOnTab: tb = !0
-      } = bb;
+        items: jt,
+        link: bt,
+        onClick: dt,
+        selectedItemId: qt,
+        className: pt,
+        padStartsOnTab: It = !0
+      } = tt;
       const {
-        t: Cb
-      } = (0, Vb.C)(), Eb = (0, Ib.h)(), Fb = [];
-      for (const pb of wb) {
-        var Bb;
-        const bb = Fb[Fb.length - 1];
-        var sb;
-        if (bb && bb.title === (null !== (Bb = pb.section) && void 0 !== Bb ? Bb : null)) bb.items.push(pb);
-        else Fb.push({
-          title: null !== (sb = pb.section) && void 0 !== sb ? sb : null,
-          items: [pb]
+        t: Tt
+      } = (0, Wt.J)(), nt = (0, Jt.g)(), ot = [];
+      for (const Kt of jt) {
+        var rt;
+        const tt = ot[ot.length - 1];
+        var it;
+        if (tt && tt.title === (null !== (rt = Kt.section) && void 0 !== rt ? rt : null)) tt.items.push(Kt);
+        else ot.push({
+          title: null !== (it = Kt.section) && void 0 !== it ? it : null,
+          items: [Kt]
         })
       }
-      return (0, Ob.jsxs)("div", {
-        className: pb()("MenuSideBarBody", Ub),
+      return (0, Vt.jsxs)("div", {
+        className: Kt()("MenuSideBarBody", pt),
         "data-pad-tabs": "2",
-        children: [Fb.map(((bb, wb) => {
-          var Mb;
-          return (0, Ob.jsxs)("div", {
+        children: [ot.map(((tt, jt) => {
+          var bt;
+          return (0, Vt.jsxs)("div", {
             className: "MenuSideBarSection",
-            children: [bb.title && (0, Ob.jsx)("div", {
+            children: [tt.title && (0, Vt.jsx)("div", {
               className: "MenuSideBarSectionTitle",
-              children: Cb(bb.title)
-            }), bb.items.map((bb => {
-              var wb;
-              const Mb = !!bb.iconElement || !!bb.faIcon;
-              return (0, Ob.jsxs)("div", {
+              children: Tt(tt.title)
+            }), tt.items.map((tt => {
+              var jt;
+              const bt = !!tt.iconElement || !!tt.faIcon;
+              return (0, Vt.jsxs)("div", {
                 "data-pad-tab": !0,
-                "data-pad-selected": Hb === bb.id ? "true" : void 0,
-                "data-pad-default-focus": tb && Hb === bb.id || void 0,
-                className: pb()("MenuSideBarBodyTab", {
-                  ActiveMenuSideBarBodyTab: Hb === bb.id
+                "data-pad-selected": qt === tt.id ? "true" : void 0,
+                "data-pad-default-focus": It && qt === tt.id || void 0,
+                className: Kt()("MenuSideBarBodyTab", {
+                  ActiveMenuSideBarBodyTab: qt === tt.id
                 }),
                 onClick: () => {
-                  eb(bb.id)
+                  dt(tt.id)
                 },
-                children: [Mb && (0, Ob.jsx)("div", {
+                children: [bt && (0, Vt.jsx)("div", {
                   className: "MenuSideBarBodyTabIcon",
-                  children: null !== (wb = bb.iconElement) && void 0 !== wb ? wb : (0, Ob.jsx)(gb.b, {
-                    name: bb.faIcon
+                  children: null !== (jt = tt.iconElement) && void 0 !== jt ? jt : (0, Vt.jsx)(Dt.d, {
+                    name: tt.faIcon
                   })
-                }), (!Eb || !Mb) && (0, Ob.jsx)("div", {
-                  children: Cb(bb.title)
-                }), bb.redDot && (0, Ob.jsx)(lb.e, {
+                }), (!nt || !bt) && (0, Vt.jsx)("div", {
+                  children: Tt(tt.title)
+                }), tt.redDot && (0, Vt.jsx)(Qt.e, {
                   top: "-0.2rem",
                   right: "-1rem"
                 })]
-              }, bb.id)
+              }, tt.id)
             }))]
-          }, null !== (Mb = bb.title) && void 0 !== Mb ? Mb : wb)
-        })), Mb && (0, Ob.jsxs)("div", {
-          ...(0, Lb.bb)(),
+          }, null !== (bt = tt.title) && void 0 !== bt ? bt : jt)
+        })), bt && (0, Vt.jsxs)("div", {
+          ...(0, Ct.V)(),
           "data-pad-destructive": !0,
           className: "MenuSideBarBodyTab MenuSideBarLink",
-          onClick: Mb.onClick,
-          children: [(0, Ob.jsx)("div", {
+          onClick: bt.onClick,
+          children: [(0, Vt.jsx)("div", {
             className: "MenuSideBarBodyTabIcon",
-            children: (0, Ob.jsx)(gb.b, {
-              name: Mb.faIcon
+            children: (0, Vt.jsx)(Dt.d, {
+              name: bt.faIcon
             })
-          }), (0, Ob.jsx)("div", {
-            children: Cb(Mb.title)
-          }), (0, Ob.jsx)(gb.b, {
+          }), (0, Vt.jsx)("div", {
+            children: Tt(bt.title)
+          }), (0, Vt.jsx)(Dt.d, {
             name: "arrow-right",
             className: "MenuSideBarLinkArrow"
           })]
         })]
       })
     }
-    var tb = Mb(3082),
-      Cb = Mb(1179),
-      Eb = Mb(3503),
-      Fb = Mb(4472),
-      Bb = Mb(110),
-      sb = Mb(2142),
-      mb = Mb(3242),
-      hb = Mb(3251),
-      zb = Mb(1876),
-      Xb = Mb(1468),
-      xb = Mb(6050),
-      jb = Mb(26),
-      Kb = Mb(35213);
+    var It = bt(2968),
+      Tt = bt(1136),
+      nt = bt(3364),
+      ot = bt(4334),
+      rt = bt(75),
+      it = bt(2063),
+      Rt = bt(3132),
+      zt = bt(3135),
+      lt = bt(1814),
+      Bt = bt(1427),
+      Yt = bt(5922),
+      Nt = bt(16),
+      vt = bt(35321);
 
-    function rb(bb) {
+    function Ot(tt) {
       let {
-        setApplySettingsCallback: wb
-      } = bb;
+        setApplySettingsCallback: jt
+      } = tt;
       const {
-        clientEscMenuOptions: Mb
-      } = (0, jb.o)(["clientEscMenuOptions"]), [Hb, pb] = (0, eb.useState)(!1), [Vb, gb] = (0, eb.useState)(!1), [lb, Ib] = (0, eb.useState)(6400), [Ub, tb] = (0, eb.useState)(3600), [Cb, Eb] = (0, eb.useState)(!1), [Fb, Bb] = (0, eb.useState)(!1);
+        clientEscMenuOptions: bt
+      } = (0, Nt.m)(["clientEscMenuOptions"]), [qt, Kt] = (0, dt.useState)(!1), [Wt, Dt] = (0, dt.useState)(!1), [Qt, Jt] = (0, dt.useState)(6400), [pt, It] = (0, dt.useState)(3600), [Tt, nt] = (0, dt.useState)(!1), [ot, rt] = (0, dt.useState)(!1);
 
-      function sb(bb) {
-        const wb = "screenshot" === bb ? gb : pb;
-        wb(!0);
-        const Mb = Cb ? "normals" : Fb ? "depth" : null;
-        Kb.devTools.downloadScene(bb, {
-          width: lb,
-          height: Ub,
-          colouring: Mb
-        }).catch((bb => {
-          console.error("Couldn't download the scene", bb)
+      function it(tt) {
+        const jt = "screenshot" === tt ? Dt : Kt;
+        jt(!0);
+        const bt = Tt ? "normals" : ot ? "depth" : null;
+        vt.devTools.downloadScene(tt, {
+          width: Qt,
+          height: pt,
+          colouring: bt
+        }).catch((tt => {
+          console.error("Couldn't download the scene", tt)
         })).finally((() => {
-          wb(!1)
+          jt(!1)
         }))
       }
-      return (0, Ob.jsxs)("div", {
+      return (0, Vt.jsxs)("div", {
         className: "DeveloperToolsCategory",
-        children: [(0, Ob.jsx)(xb.d, {
+        children: [(0, Vt.jsx)(Yt.e, {
           label: "Disable Ambient Occlusion",
-          checked: Mb.disableAmbientOcclusion,
-          onClick: bb => {
-            jb.c.setClientEscMenuOptions({
-              disableAmbientOcclusion: bb
-            }), wb((() => xb.l))
+          checked: bt.disableAmbientOcclusion,
+          onClick: tt => {
+            Nt.e.setClientEscMenuOptions({
+              disableAmbientOcclusion: tt
+            }), jt((() => Yt.m))
           },
           circleInfoText: "Disables ambient occlusion which is the shadow effect that makes corners and crevices darker."
-        }), Kb.devTools.supports("ambientLight") && (0, Ob.jsx)(xb.j, {
+        }), vt.devTools.supports("ambientLight") && (0, Vt.jsx)(Yt.j, {
           name: "Ambient Lighting Intensity",
           min: 0,
           max: 1,
           step: .01,
-          initValue: Mb.ambientLightIntensity,
-          onChange: bb => {
-            Kb.devTools.setAmbientLightIntensity(bb).then((() => {
-              jb.c.setClientEscMenuOptions({
-                ambientLightIntensity: bb
+          initValue: bt.ambientLightIntensity,
+          onChange: tt => {
+            vt.devTools.setAmbientLightIntensity(tt).then((() => {
+              Nt.e.setClientEscMenuOptions({
+                ambientLightIntensity: tt
               })
-            })).catch((bb => {
-              console.error("Couldn't set the ambient light", bb)
+            })).catch((tt => {
+              console.error("Couldn't set the ambient light", tt)
             }))
           },
           circleInfoText: "Sets the intensity of the white ambient light in the scene. The default is 0.5."
-        }), Kb.devTools.supports("weaponRaycasts") && (0, Ob.jsx)(xb.d, {
+        }), vt.devTools.supports("weaponRaycasts") && (0, Vt.jsx)(Yt.e, {
           label: "Show Weapon Raycasts",
-          checked: Mb.showWeaponRaycasts,
-          onClick: bb => {
-            jb.c.setClientEscMenuOptions({
-              showWeaponRaycasts: bb
+          checked: bt.showWeaponRaycasts,
+          onClick: tt => {
+            Nt.e.setClientEscMenuOptions({
+              showWeaponRaycasts: tt
             })
           },
           circleInfoText: "Draws debug lines for the raw raycasts used by locally fired weapons."
-        }), Kb.devTools.supports("sceneDownload") && (0, Ob.jsxs)("div", {
+        }), vt.devTools.supports("sceneDownload") && (0, Vt.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, Ob.jsxs)("div", {
+          children: [(0, Vt.jsxs)("div", {
             className: "SettingBox WarningBorder",
-            children: [(0, Ob.jsx)(xb.d, {
+            children: [(0, Vt.jsx)(Yt.e, {
               label: "Apply normal-based coloring",
-              checked: Cb,
-              onClick: bb => {
-                Eb(bb), bb && Bb(!1)
+              checked: Tt,
+              onClick: tt => {
+                nt(tt), tt && rt(!1)
               },
               circleInfoText: "Colors faces based on their normal direction (red=X, green=Y, blue=Z)."
-            }), (0, Ob.jsx)(xb.d, {
+            }), (0, Vt.jsx)(Yt.e, {
               label: "Apply depth-based coloring",
-              checked: Fb,
-              onClick: bb => {
-                Bb(bb), bb && Eb(!1)
+              checked: ot,
+              onClick: tt => {
+                rt(tt), tt && nt(!1)
               },
               circleInfoText: "Colors from white (near) to black (far) based on distance from camera. Only works for screenshot export."
-            }), (0, Ob.jsxs)("div", {
+            }), (0, Vt.jsxs)("div", {
               className: "SettingBox DeveloperToolsCategoryScreenshotSettings",
-              children: [(0, Ob.jsx)("div", {
+              children: [(0, Vt.jsx)("div", {
                 className: "SettingLabel",
                 children: "Screenshot size in pixels (width x height)"
-              }), (0, Ob.jsx)(zb.d, {
+              }), (0, Vt.jsx)(lt.c, {
                 className: "SettingsTextInput SmallTextLight",
-                onValueChange: (bb, wb) => {
-                  const Mb = parseInt(bb) || 6400;
-                  Ib(Mb)
+                onValueChange: (tt, jt) => {
+                  const bt = parseInt(tt) || 6400;
+                  Jt(bt)
                 },
                 placeholderText: "width",
                 maxLength: 10,
-                defaultValue: lb.toString()
-              }), (0, Ob.jsx)("span", {
+                defaultValue: Qt.toString()
+              }), (0, Vt.jsx)("span", {
                 children: "X"
-              }), (0, Ob.jsx)(zb.d, {
+              }), (0, Vt.jsx)(lt.c, {
                 className: "SettingsTextInput SmallTextLight",
-                onValueChange: (bb, wb) => {
-                  const Mb = parseInt(bb) || 3600;
-                  tb(Mb)
+                onValueChange: (tt, jt) => {
+                  const bt = parseInt(tt) || 3600;
+                  It(bt)
                 },
                 placeholderText: "height",
                 maxLength: 10,
-                defaultValue: Ub.toString()
+                defaultValue: pt.toString()
               })]
-            }), (0, Ob.jsxs)("div", {
+            }), (0, Vt.jsxs)("div", {
               className: "DeveloperToolsCategoryExportButtons",
-              children: [(0, Ob.jsxs)(Lb.f, {
+              children: [(0, Vt.jsxs)(Ct.f, {
                 onClick: () => {
-                  sb("screenshot")
+                  it("screenshot")
                 },
-                disabled: Vb,
-                children: [Vb && (0, Ob.jsx)(Xb.c, {}), "Download Screenshot"]
-              }), (0, Ob.jsxs)(Lb.f, {
+                disabled: Wt,
+                children: [Wt && (0, Vt.jsx)(Bt.b, {}), "Download Screenshot"]
+              }), (0, Vt.jsxs)(Ct.f, {
                 onClick: () => {
-                  sb("glb")
+                  it("glb")
                 },
-                disabled: Hb,
-                children: [Hb && (0, Ob.jsx)(Xb.c, {}), "Download GLB"]
+                disabled: qt,
+                children: [qt && (0, Vt.jsx)(Bt.b, {}), "Download GLB"]
               })]
             })]
-          }), (0, Ob.jsx)("div", {
+          }), (0, Vt.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
             children: 'To download GLB of scene with textures you need to "Disable Block Texture Atlas" in graphic settings first (you will need to reload the page to apply the setting).'
           })]
         })]
       })
     }
-    var Rb = Mb(160),
-      Db = Mb(1186),
-      cb = Mb(35223),
-      Yb = Mb(4279),
-      Zb = Mb(1686),
-      fb = Mb(1333),
-      Ab = Mb(1309),
-      Wb = Mb(2237),
-      Jb = Mb(1677),
-      Sb = Mb(382),
-      Nb = Mb(639),
-      vb = Mb(3357),
-      Qb = Mb(3366);
-    const Gb = "store:retiredRankEnds";
+    var St = bt(111),
+      Mt = bt(1145),
+      Ht = bt(35333),
+      ct = bt(4123),
+      st = bt(1600),
+      mt = bt(1295),
+      et = bt(1256),
+      Ut = bt(2169),
+      Gt = bt(1590),
+      xt = bt(348),
+      ht = bt(616),
+      Zt = bt(3223),
+      Pt = bt(3229);
+    const ut = "store:retiredRankEnds";
 
-    function qb(bb) {
+    function gt(tt) {
       let {
-        until: wb,
-        className: Mb
-      } = bb;
+        until: jt,
+        className: bt
+      } = tt;
       const {
-        t: eb,
-        selectedLanguage: Hb
-      } = (0, Vb.C)(), pb = new Date(wb).toLocaleDateString((0, Vb.l)(Hb.code, Gb), {
+        t: dt,
+        selectedLanguage: qt
+      } = (0, Wt.J)(), Kt = new Date(jt).toLocaleDateString((0, Wt.r)(qt.code, ut), {
         year: "numeric",
         month: "short",
         day: "numeric"
       });
-      return (0, Ob.jsx)("span", {
-        className: Mb,
-        children: eb(Gb, {
-          date: pb
+      return (0, Vt.jsx)("span", {
+        className: bt,
+        children: dt(ut, {
+          date: Kt
         })
       })
     }
-    var ab = Mb(3263),
-      ib = Mb(4323),
-      ub = Mb(4317),
-      db = Mb(236),
-      Pb = Mb(1827),
-      nb = Mb(1321),
-      yb = Mb(4335);
+    var Xt = bt(3147),
+      Et = bt(4160),
+      Ft = bt(4152),
+      yt = bt(193),
+      Lt = bt(1753),
+      kt = bt(1274),
+      ft = bt(4169);
 
-    function ob(bb, wb, Mb) {
-      const eb = Nb.j[(0, Nb.g)(Nb.j, wb)],
-        Hb = void 0 === eb ? void 0 : (0, db.c)(bb.entitlements, eb.entitlementId);
-      return void 0 === Hb || null === Hb.expiresAt || (0, ub.f)(Hb) <= Mb ? null : Hb.willRenew && null === Hb.billingIssueDetectedAt ? {
+    function wt(tt, jt, bt) {
+      const dt = ht.p[(0, ht.i)(ht.p, jt)],
+        qt = void 0 === dt ? void 0 : (0, yt.d)(tt.entitlements, dt.entitlementId);
+      return void 0 === qt || null === qt.expiresAt || (0, Ft.c)(qt) <= bt ? null : qt.willRenew && null === qt.billingIssueDetectedAt ? {
         renews: !0,
-        at: Math.max(Hb.expiresAt, Mb)
+        at: Math.max(qt.expiresAt, bt)
       } : {
         renews: !1,
-        at: (0, ub.f)(Hb)
+        at: (0, Ft.c)(qt)
       }
     }
-    var Tb = Mb(4300),
-      kb = Mb(4308);
-    const bw = {
+    var At = bt(4138),
+      tj = bt(4144);
+    const jj = {
       cancel: !1,
       resume: !1,
       manage: !1
     };
 
-    function ww(bb) {
-      return bb instanceof ib.d && "storeUnavailable" === bb.code ? (console.warn("Billing: the store didn't take a subscription change:", bb), "store:subscriptionStoreUnavailable") : bb instanceof ib.d && "subscriptionActionUnavailable" === bb.code ? (console.warn("Billing: a subscription action billing no longer offers:", bb), "store:subscriptionActionUnavailable") : (console.error("Billing: changing a subscription failed:", bb), "store:subscriptionChangeFailed")
+    function bj(tt) {
+      return tt instanceof Et.c && "storeUnavailable" === tt.code ? (console.warn("Billing: the store didn't take a subscription change:", tt), "store:subscriptionStoreUnavailable") : tt instanceof Et.c && "subscriptionActionUnavailable" === tt.code ? (console.warn("Billing: a subscription action billing no longer offers:", tt), "store:subscriptionActionUnavailable") : (console.error("Billing: changing a subscription failed:", tt), "store:subscriptionChangeFailed")
     }
-    async function Mw() {
+    async function dj() {
       try {
-        var bb;
+        var tt;
         const {
-          offering: wb
-        } = await (0, kb.getBillingClient)().getOfferings((0, vb.q)(Nb.d.id).placementId);
-        return null !== (bb = null === wb || void 0 === wb ? void 0 : wb.packages.find(Tb.isPricedPackage)) && void 0 !== bb ? bb : null
-      } catch (wb) {
-        return console.warn("Billing: loading the rank plan's price failed:", wb), null
+          offering: jt
+        } = await (0, tj.getBillingClient)().getOfferings((0, Zt.m)(ht.c.id).placementId);
+        return null !== (tt = null === jt || void 0 === jt ? void 0 : jt.packages.find(At.isPricedPackage)) && void 0 !== tt ? tt : null
+      } catch (jt) {
+        return console.warn("Billing: loading the rank plan's price failed:", jt), null
       }
     }
 
-    function ew(bb) {
+    function qj(tt) {
       const {
-        userContext: wb
-      } = (0, Cb.e)(), {
-        superRankInfo: Mb
-      } = wb, Hb = (0, ab.usePurchasesAllowed)(), pb = (0, Sb.Mc)(Mb), Vb = bb && Hb && (pb || wb.ranksMayChange), [gb, lb] = (0, eb.useState)(null), [Lb, Ib] = (0, eb.useState)(!1), [Ob, Ub] = (0, eb.useState)(!1), [tb, Eb] = (0, eb.useState)(null);
-      (0, eb.useEffect)((() => {
-        if (!Vb) return;
-        let bb = !1;
-        const Mb = () => {
-          Promise.all([(0, kb.getBillingClient)().getSubscriptions(), Mw()]).then((Mb => {
-            let [eb, Hb] = Mb;
-            bb || (lb({
-              for: wb,
-              answer: eb,
-              pkg: Hb
-            }), Ib(!1))
-          }), (wb => {
-            console.error("Billing: loading the player's subscriptions failed:", wb), bb || Ib(!0)
+        userContext: jt
+      } = (0, Tt.d)(), {
+        superRankInfo: bt
+      } = jt, qt = (0, Xt.usePurchasesAllowed)(), Kt = (0, xt.Hc)(bt), Wt = tt && qt && (Kt || jt.ranksMayChange), [Dt, Qt] = (0, dt.useState)(null), [Ct, Jt] = (0, dt.useState)(!1), [Vt, pt] = (0, dt.useState)(!1), [It, nt] = (0, dt.useState)(null);
+      (0, dt.useEffect)((() => {
+        if (!Wt) return;
+        let tt = !1;
+        const bt = () => {
+          Promise.all([(0, tj.getBillingClient)().getSubscriptions(), dj()]).then((bt => {
+            let [dt, qt] = bt;
+            tt || (Qt({
+              for: jt,
+              answer: dt,
+              pkg: qt
+            }), Jt(!1))
+          }), (jt => {
+            console.error("Billing: loading the player's subscriptions failed:", jt), tt || Jt(!0)
           }))
         };
-        Mb();
-        const eb = Pb.e.addRefetchListener("billing", Mb);
+        bt();
+        const dt = Lt.c.addRefetchListener("billing", bt);
         return () => {
-          bb = !0, eb()
+          tt = !0, dt()
         }
-      }), [Vb, wb]);
-      const Fb = Vb && pb && null !== gb && gb.for === wb ? function(bb, wb, Mb, eb) {
-        var Hb;
+      }), [Wt, jt]);
+      const ot = Wt && Kt && null !== Dt && Dt.for === jt ? function(tt, jt, bt, dt) {
+        var qt;
         const {
-          customerInfo: pb,
-          actions: Vb
-        } = bb, gb = Nb.j[(0, Nb.g)(Nb.j, wb)], lb = void 0 === gb ? void 0 : (0, db.c)(pb.entitlements, gb.entitlementId), Lb = ob(pb, wb, eb);
-        if (void 0 === lb || null === Lb) return null;
-        const Ib = Object.entries(pb.subscriptions).find((bb => {
-          let [, wb] = bb;
-          return wb.productId === lb.productId && wb.store === lb.store && !(0, ub.m)(wb.status)
+          customerInfo: Kt,
+          actions: Wt
+        } = tt, Dt = ht.p[(0, ht.i)(ht.p, jt)], Qt = void 0 === Dt ? void 0 : (0, yt.d)(Kt.entitlements, Dt.entitlementId), Ct = wt(Kt, jt, dt);
+        if (void 0 === Qt || null === Ct) return null;
+        const Jt = Object.entries(Kt.subscriptions).find((tt => {
+          let [, jt] = tt;
+          return jt.productId === Qt.productId && jt.store === Qt.store && !(0, Ft.h)(jt.status)
         }));
-        if (void 0 === Ib) return null;
-        const [Ob, Ub] = Ib, tb = (null === Mb || void 0 === Mb ? void 0 : Mb.productId) === Ub.productId && Ub.store === (0, ab.getBillingStore)();
+        if (void 0 === Jt) return null;
+        const [Vt, pt] = Jt, It = (null === bt || void 0 === bt ? void 0 : bt.productId) === pt.productId && pt.store === (0, Xt.getBillingStore)();
         return {
-          key: Ob,
-          tierId: wb,
-          info: Ub,
-          actions: null !== (Hb = (0, db.c)(Vb, Ob)) && void 0 !== Hb ? Hb : bw,
-          date: Lb,
-          pkg: tb ? Mb : null
+          key: Vt,
+          tierId: jt,
+          info: pt,
+          actions: null !== (qt = (0, yt.d)(Wt, Vt)) && void 0 !== qt ? qt : jj,
+          date: Ct,
+          pkg: It ? bt : null
         }
-      }(gb.answer, Mb.tier, gb.pkg, Date.now()) : null;
+      }(Dt.answer, bt.tier, Dt.pkg, Date.now()) : null;
       return {
-        subscription: Fb,
-        loadFailed: Vb && pb && Lb,
-        busy: Ob,
-        errorKey: tb,
-        change: async function(bb) {
-          if (null === Fb || Ob) return;
-          Ub(!0), Eb(null);
-          const Mb = (0, kb.getBillingClient)();
+        subscription: ot,
+        loadFailed: Wt && Kt && Ct,
+        busy: Vt,
+        errorKey: It,
+        change: async function(tt) {
+          if (null === ot || Vt) return;
+          pt(!0), nt(null);
+          const bt = (0, tj.getBillingClient)();
           try {
-            const eb = await ("cancel" === bb ? Mb.cancelSubscription(Fb.key) : Mb.resumeSubscription(Fb.key));
-            lb({
-              for: wb,
-              answer: eb,
-              pkg: Fb.pkg
-            }), (0, yb.e)()
-          } catch (eb) {
-            Eb(ww(eb))
+            const dt = await ("cancel" === tt ? bt.cancelSubscription(ot.key) : bt.resumeSubscription(ot.key));
+            Qt({
+              for: jt,
+              answer: dt,
+              pkg: ot.pkg
+            }), (0, ft.g)()
+          } catch (dt) {
+            nt(bj(dt))
           } finally {
-            Ub(!1)
+            pt(!1)
           }
         },
         openManagePage: async function() {
-          if (null === Fb || Ob) return;
-          const bb = window.open("", "_blank");
-          Ub(!0), Eb(null);
+          if (null === ot || Vt) return;
+          const tt = window.open("", "_blank");
+          pt(!0), nt(null);
           try {
-            const wb = await (0, kb.getBillingClient)().subscriptionManagementUrl(Fb.key, nb.g.get().getCurrentLanguageCode());
-            null === bb ? window.open(wb, "_blank", "noopener") : (bb.opener = null, bb.location.href = wb)
-          } catch (wb) {
-            null === bb || void 0 === bb || bb.close(), Eb(ww(wb))
+            const jt = await (0, tj.getBillingClient)().subscriptionManagementUrl(ot.key, kt.g.get().getCurrentLanguageCode());
+            null === tt ? window.open(jt, "_blank", "noopener") : (tt.opener = null, tt.location.href = jt)
+          } catch (jt) {
+            null === tt || void 0 === tt || tt.close(), nt(bj(jt))
           } finally {
-            Ub(!1)
+            pt(!1)
           }
         }
       }
     }
-    var Hw = Mb(1504),
-      pw = Mb(4354);
+    var Kj = bt(1461),
+      Wj = bt(4197);
 
-    function Vw(bb, wb) {
-      return new Date(bb).toLocaleDateString(wb, {
+    function Dj(tt, jt) {
+      return new Date(tt).toLocaleDateString(jt, {
         year: "numeric",
         month: "short",
         day: "numeric"
       })
     }
 
-    function gw(bb) {
+    function aj(tt) {
       let {
-        showing: wb,
-        className: Mb
-      } = bb;
+        showing: jt,
+        className: bt
+      } = tt;
       const {
-        t: eb,
-        selectedLanguage: Hb
-      } = (0, Vb.C)(), {
-        subscription: lb,
-        loadFailed: Ib,
-        busy: Ub,
-        errorKey: tb,
-        change: Cb,
-        openManagePage: Eb
-      } = ew(wb);
-      if (Ib) return (0, Ob.jsx)("div", {
-        className: pb()("RankSubscriptionManage SmallTextBold RankSubscriptionManageError", Mb),
-        children: eb("store:subscriptionLoadFailed")
+        t: dt,
+        selectedLanguage: qt
+      } = (0, Wt.J)(), {
+        subscription: Qt,
+        loadFailed: Jt,
+        busy: pt,
+        errorKey: It,
+        change: Tt,
+        openManagePage: nt
+      } = qj(jt);
+      if (Jt) return (0, Vt.jsx)("div", {
+        className: Kt()("RankSubscriptionManage SmallTextBold RankSubscriptionManageError", bt),
+        children: dt("store:subscriptionLoadFailed")
       });
-      if (null === lb) return null;
+      if (null === Qt) return null;
       const {
-        date: Fb,
-        info: Bb,
-        actions: sb,
-        pkg: mb
-      } = lb, hb = Fb.renews ? "store:renewsOn" : "store:endsOn", zb = Vw(Fb.at, (0, Vb.l)(Hb.code, hb)), Xb = eb((0, vb.q)(lb.tierId).nameKey), xb = null !== Bb.billingIssueDetectedAt;
-      return (0, Ob.jsxs)("div", {
-        className: pb()("RankSubscriptionManage", Mb),
-        children: [(0, Ob.jsxs)("div", {
+        date: ot,
+        info: rt,
+        actions: it,
+        pkg: Rt
+      } = Qt, zt = ot.renews ? "store:renewsOn" : "store:endsOn", lt = Dj(ot.at, (0, Wt.r)(qt.code, zt)), Bt = dt((0, Zt.m)(Qt.tierId).nameKey), Yt = null !== rt.billingIssueDetectedAt;
+      return (0, Vt.jsxs)("div", {
+        className: Kt()("RankSubscriptionManage", bt),
+        children: [(0, Vt.jsxs)("div", {
           className: "RankSubscriptionManageStatus SmallTextBold",
-          children: [eb(hb, {
-            date: zb
-          }), Fb.renews && null !== mb && (0, ab.subscriptionsSold)() && (0, Ob.jsxs)(Ob.Fragment, {
-            children: [" \xb7 ", eb("store:pricePerMonth", {
-              price: (0, pw.f)(mb)
+          children: [dt(zt, {
+            date: lt
+          }), ot.renews && null !== Rt && (0, Xt.subscriptionsSold)() && (0, Vt.jsxs)(Vt.Fragment, {
+            children: [" \xb7 ", dt("store:pricePerMonth", {
+              price: (0, Wj.g)(Rt)
             })]
           })]
-        }), xb && (0, Ob.jsxs)("div", {
+        }), Yt && (0, Vt.jsxs)("div", {
           className: "RankSubscriptionManageWarning SmallTextBold",
-          children: [(0, Ob.jsx)(gb.b, {
+          children: [(0, Vt.jsx)(Dt.d, {
             name: "triangle-exclamation"
-          }), " ", eb("store:paymentFailing", {
-            rank: Xb
+          }), " ", dt("store:paymentFailing", {
+            rank: Bt
           })]
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "RankSubscriptionManageActions",
-          children: [sb.manage && (0, Ob.jsx)(Lb.j, {
-            disabled: Ub,
+          children: [it.manage && (0, Vt.jsx)(Ct.j, {
+            disabled: pt,
             onClick: () => {
-              Eb()
+              nt()
             },
-            children: eb(xb ? "store:updatePayment" : "payments:manageSubscription")
-          }), sb.resume && (0, Ob.jsx)(Lb.f, {
-            loading: Ub,
+            children: dt(Yt ? "store:updatePayment" : "payments:manageSubscription")
+          }), it.resume && (0, Vt.jsx)(Ct.f, {
+            loading: pt,
             onClick: () => {
-              Cb("resume")
+              Tt("resume")
             },
-            children: eb("store:resumeSubscription")
-          }), sb.cancel && (0, Ob.jsx)(Lb.Q, {
-            loading: Ub,
+            children: dt("store:resumeSubscription")
+          }), it.cancel && (0, Vt.jsx)(Ct.H, {
+            loading: pt,
             onClick: () => {
-              (async function(bb, wb, Mb) {
-                const eb = Date.now() >= bb.info.currentPeriodEnd;
-                return !0 === await Hw.NotificationProvider.showPromptPopup({
+              (async function(tt, jt, bt) {
+                const dt = Date.now() >= tt.info.currentPeriodEnd;
+                return !0 === await Kj.NotificationProvider.showPromptPopup({
                   title: "store:cancelSubscriptionTitle",
-                  subtitle: eb ? "store:cancelEndsNow" : "store:cancelKeepsUntil",
+                  subtitle: dt ? "store:cancelEndsNow" : "store:cancelKeepsUntil",
                   textOpts: {
                     title: {
-                      rank: wb
+                      rank: jt
                     },
                     subtitle: {
-                      rank: wb,
-                      date: Mb
+                      rank: jt,
+                      date: bt
                     }
                   },
                   confirmText: "store:cancelSubscription",
@@ -489,143 +489,143 @@ export const modules = {
                   destructive: !0,
                   unlockPointerKey: "rankSubscriptionCancel"
                 }).getResult()
-              })(lb, Xb, Vw(Bb.currentPeriodEnd, (0, Vb.l)(Hb.code, "store:cancelKeepsUntil"))).then((bb => {
-                bb && Cb("cancel")
+              })(Qt, Bt, Dj(rt.currentPeriodEnd, (0, Wt.r)(qt.code, "store:cancelKeepsUntil"))).then((tt => {
+                tt && Tt("cancel")
               }))
             },
-            children: eb("store:cancelSubscription")
+            children: dt("store:cancelSubscription")
           })]
-        }), null !== tb && (0, Ob.jsx)("div", {
+        }), null !== It && (0, Vt.jsx)("div", {
           className: "RankSubscriptionManageError SmallTextBold",
-          children: eb(tb)
+          children: dt(It)
         })]
       })
     }
-    var lw = Mb(3257),
-      Lw = Mb(3898),
-      Iw = Mb(1848);
-    async function Ow() {
+    var Qj = bt(3144),
+      Cj = bt(3775),
+      Jj = bt(1775);
+    async function Vj() {
       try {
-        return function(bb) {
-          const wb = new Map;
+        return function(tt) {
+          const jt = new Map;
           for (const {
-              store: Mb,
-              status: eb,
-              autoRenewStatus: Hb,
-              managementUrl: pb
+              store: bt,
+              status: dt,
+              autoRenewStatus: qt,
+              managementUrl: Kt
             }
-            of Object.values(bb.subscriptions)) !(0, ub.j)(Mb) || (0, ub.m)(eb) || "willNotRenew" === Hb || wb.has(Mb) || wb.set(Mb, null !== pb && void 0 !== pb ? pb : ub.n[Mb]);
-          return Array.from(wb, (bb => {
-            let [wb, Mb] = bb;
+            of Object.values(tt.subscriptions)) !(0, Ft.e)(bt) || (0, Ft.h)(dt) || "willNotRenew" === qt || jt.has(bt) || jt.set(bt, null !== Kt && void 0 !== Kt ? Kt : Ft.k[bt]);
+          return Array.from(jt, (tt => {
+            let [jt, bt] = tt;
             return {
-              store: wb,
-              managementUrl: Mb
+              store: jt,
+              managementUrl: bt
             }
           }))
-        }(await (0, Iw.n)((0, kb.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
-      } catch (bb) {
-        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", bb), null
+        }(await (0, Jj.h)((0, tj.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
+      } catch (tt) {
+        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", tt), null
       }
     }
 
-    function Uw(bb) {
+    function pj(tt) {
       const {
-        t: wb,
-        selectedLanguage: Mb
-      } = (0, Vb.C)(), {
-        userContext: Hb
-      } = (0, Cb.e)(), {
-        superRankInfo: pb
-      } = Hb, gb = (0, ab.usePurchasesAllowed)(), lb = bb && ((0, Sb.Mc)(pb) || Hb.ranksMayChange) && gb, {
-        accountId: Lb,
-        data: Ib
-      } = (0, Lw.j)(yb.d, lb);
-      if ((0, eb.useEffect)((() => {
-          if (lb) return yb.d.watchAccount(), Pb.e.addRefetchListener("billing", (bb => {
-            "reconnected" === bb ? yb.d.refreshAfterReconnect() : yb.d.refresh()
+        t: jt,
+        selectedLanguage: bt
+      } = (0, Wt.J)(), {
+        userContext: qt
+      } = (0, Tt.d)(), {
+        superRankInfo: Kt
+      } = qt, Dt = (0, Xt.usePurchasesAllowed)(), Qt = tt && ((0, xt.Hc)(Kt) || qt.ranksMayChange) && Dt, {
+        accountId: Ct,
+        data: Jt
+      } = (0, Cj.g)(ft.e, Qt);
+      if ((0, dt.useEffect)((() => {
+          if (Qt) return ft.e.watchAccount(), Lt.c.addRefetchListener("billing", (tt => {
+            "reconnected" === tt ? ft.e.refreshAfterReconnect() : ft.e.refresh()
           }))
-        }), [lb]), !lb || !(0, Sb.Mc)(pb) || null === Ib || Lb !== Hb.whamm) return null;
-      const Ob = ob(Ib, pb.tier, Date.now());
-      if (null === Ob) return null;
-      const Ub = Ob.renews ? "store:renewsOn" : "store:endsOn",
-        tb = (0, Vb.e)(Mb.code, Ub, Ob.at, {
+        }), [Qt]), !Qt || !(0, xt.Hc)(Kt) || null === Jt || Ct !== qt.whamm) return null;
+      const Vt = wt(Jt, Kt.tier, Date.now());
+      if (null === Vt) return null;
+      const pt = Vt.renews ? "store:renewsOn" : "store:endsOn",
+        It = (0, Wt.h)(bt.code, pt, Vt.at, {
           year: "numeric",
           month: "short",
           day: "numeric"
         }),
-        Eb = (0, ab.getBillingStore)(),
-        Fb = null !== Eb && (0, ub.j)(Eb) ? function(bb, wb) {
-          var Mb;
-          const eb = Object.values(bb.subscriptions).find((bb => bb.store === wb && !(0, ub.m)(bb.status)));
-          return void 0 === eb ? null : null !== (Mb = eb.managementUrl) && void 0 !== Mb ? Mb : ub.n[wb]
-        }(Ib, Eb) : null;
+        nt = (0, Xt.getBillingStore)(),
+        ot = null !== nt && (0, Ft.e)(nt) ? function(tt, jt) {
+          var bt;
+          const dt = Object.values(tt.subscriptions).find((tt => tt.store === jt && !(0, Ft.h)(tt.status)));
+          return void 0 === dt ? null : null !== (bt = dt.managementUrl) && void 0 !== bt ? bt : Ft.k[jt]
+        }(Jt, nt) : null;
       return {
-        text: wb(Ub, {
-          date: tb
+        text: jt(pt, {
+          date: It
         }),
-        manageUrl: Fb
+        manageUrl: ot
       }
     }
-    var tw = Mb(1516),
-      Cw = Mb(1289),
-      Ew = Mb(5789),
-      Fw = Mb(1648),
-      Bw = Mb(5054),
-      sw = Mb(3449);
+    var Ij = bt(1473),
+      Tj = bt(1232),
+      nj = bt(5668),
+      oj = bt(1572),
+      rj = bt(4935),
+      ij = bt(3302);
 
-    function mw(bb) {
+    function Rj(tt) {
       let {
-        showing: wb
-      } = bb;
+        showing: jt
+      } = tt;
       const {
-        t: Mb
-      } = (0, Vb.C)(), {
-        data: eb,
-        failed: Hb
-      } = (0, Lw.j)(Bw.h, wb);
-      return 0 === (null === eb || void 0 === eb ? void 0 : eb.length) || null === eb && !Hb ? null : (0, Ob.jsxs)("div", {
+        t: bt
+      } = (0, Wt.J)(), {
+        data: dt,
+        failed: qt
+      } = (0, Cj.g)(rj.h, jt);
+      return 0 === (null === dt || void 0 === dt ? void 0 : dt.length) || null === dt && !qt ? null : (0, Vt.jsxs)("div", {
         className: "SettingBox AccountSettingsPaymentHistory",
-        children: [(0, Ob.jsx)("div", {
+        children: [(0, Vt.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: Mb("paymentHistory:title")
-        }), null === eb && Hb && (0, Ob.jsx)("div", {
+          children: bt("paymentHistory:title")
+        }), null === dt && qt && (0, Vt.jsx)("div", {
           className: "AccountSettingsPaymentHistoryError",
-          children: Mb("paymentHistory:loadFailed")
-        }), null !== eb && (0, Ob.jsx)("ul", {
+          children: bt("paymentHistory:loadFailed")
+        }), null !== dt && (0, Vt.jsx)("ul", {
           className: "PaymentHistoryList",
-          children: eb.map((bb => (0, Ob.jsxs)("li", {
+          children: dt.map((tt => (0, Vt.jsxs)("li", {
             className: "PaymentHistoryEntry",
-            children: [(0, Ob.jsx)(sw.d, {
-              entry: bb
-            }), (0, Ob.jsxs)("div", {
+            children: [(0, Vt.jsx)(ij.e, {
+              entry: tt
+            }), (0, Vt.jsxs)("div", {
               className: "PaymentHistoryEntryText",
-              children: [(0, Ob.jsx)("div", {
-                children: (0, sw.k)(Mb, bb)
-              }), (0, Ob.jsxs)("div", {
+              children: [(0, Vt.jsx)("div", {
+                children: (0, ij.i)(bt, tt)
+              }), (0, Vt.jsxs)("div", {
                 className: "PaymentHistoryEntryDate",
-                children: [new Date(bb.at).toLocaleDateString(), "number" === typeof bb.orderId && ` \xb7 ${Mb("paymentHistory:order",{orderId:bb.orderId})}`]
+                children: [new Date(tt.at).toLocaleDateString(), "number" === typeof tt.orderId && ` \xb7 ${bt("paymentHistory:order",{orderId:tt.orderId})}`]
               })]
             })]
-          }, (0, Bw.e)(bb))))
+          }, (0, rj.e)(tt))))
         })]
       })
     }
-    var hw = Mb(3270),
-      zw = Mb(2341);
+    var zj = bt(3152),
+      lj = bt(2266);
 
-    function Xw() {
-      (0, zw.b)({
+    function Bj() {
+      (0, lj.b)({
         titleKey: "payments:logInToRestore"
       })
     }
 
-    function xw(bb) {
+    function Yj(tt) {
       let {
-        status: wb
-      } = bb;
-      switch (wb) {
+        status: jt
+      } = tt;
+      switch (jt) {
         case "restored":
-          return (0, yb.e)(), {
+          return (0, ft.g)(), {
             key: "payments:purchasesRestored",
             failed: !1
           };
@@ -638,898 +638,898 @@ export const modules = {
       }
     }
 
-    function jw() {
-      const bb = (0, kb.usePageBillingClient)(),
+    function Nj() {
+      const tt = (0, tj.usePageBillingClient)(),
         {
-          userContext: wb
-        } = (0, Cb.e)(),
-        [Mb, Hb] = (0, eb.useState)(!1),
-        [pb, Vb] = (0, eb.useState)(null);
+          userContext: jt
+        } = (0, Tt.d)(),
+        [bt, qt] = (0, dt.useState)(!1),
+        [Kt, Wt] = (0, dt.useState)(null);
       return {
-        restoring: Mb,
-        notice: pb,
+        restoring: bt,
+        notice: Kt,
         restore: () => {
-          wb.isLoggedIn() ? (Hb(!0), Vb(null), bb.restorePurchases().then(xw, (bb => bb instanceof ib.d && "loginRequired" === bb.code ? (Xw(), null) : function(bb) {
-            return bb instanceof ib.d && "storeBusy" === bb.code ? {
+          jt.isLoggedIn() ? (qt(!0), Wt(null), tt.restorePurchases().then(Yj, (tt => tt instanceof Et.c && "loginRequired" === tt.code ? (Bj(), null) : function(tt) {
+            return tt instanceof Et.c && "storeBusy" === tt.code ? {
               key: "payments:storeBusy",
               failed: !0
-            } : (console.error("Billing: restoring purchases failed:", bb), (0, yb.e)(), {
+            } : (console.error("Billing: restoring purchases failed:", tt), (0, ft.g)(), {
               key: "payments:restoreFailed",
               failed: !0
             })
-          }(bb))).then(Vb).finally((() => {
-            Hb(!1)
-          }))) : Xw()
+          }(tt))).then(Wt).finally((() => {
+            qt(!1)
+          }))) : Bj()
         }
       }
     }
 
-    function Kw(bb) {
+    function vj(tt) {
       let {
-        restoring: wb,
-        notice: Mb,
-        restore: Hb
-      } = bb;
+        restoring: jt,
+        notice: bt,
+        restore: qt
+      } = tt;
       const {
-        t: gb
-      } = (0, Vb.C)(), lb = (0, ab.usePurchasesAllowed)(), Ib = (0, ab.getBillingStore)(), Ub = (0, eb.useRef)(null);
-      return (0, eb.useEffect)((() => {
-        var bb;
-        null === (bb = Ub.current) || void 0 === bb || bb.scrollIntoView({
+        t: Dt
+      } = (0, Wt.J)(), Qt = (0, Xt.usePurchasesAllowed)(), Jt = (0, Xt.getBillingStore)(), pt = (0, dt.useRef)(null);
+      return (0, dt.useEffect)((() => {
+        var tt;
+        null === (tt = pt.current) || void 0 === tt || tt.scrollIntoView({
           block: "nearest"
         })
-      }), [Mb]), lb && (0, hw.c)(Ib) ? (0, Ob.jsxs)("div", {
+      }), [bt]), Qt && (0, zj.b)(Jt) ? (0, Vt.jsxs)("div", {
         className: "AccountSettingsRestorePurchases",
-        children: [(0, Ob.jsx)(Lb.j, {
+        children: [(0, Vt.jsx)(Ct.j, {
           className: "AccountSettingsRestorePurchasesButton",
-          loading: wb,
-          onClick: Hb,
-          children: gb("payments:restorePurchases")
-        }), null !== Mb && (0, Ob.jsx)("div", {
-          ref: Ub,
-          className: pb()("AccountSettingsRestorePurchasesNotice SmallTextBold", {
-            AccountSettingsRestorePurchasesFailed: Mb.failed
+          loading: jt,
+          onClick: qt,
+          children: Dt("payments:restorePurchases")
+        }), null !== bt && (0, Vt.jsx)("div", {
+          ref: pt,
+          className: Kt()("AccountSettingsRestorePurchasesNotice SmallTextBold", {
+            AccountSettingsRestorePurchasesFailed: bt.failed
           }),
-          children: gb(Mb.key)
+          children: Dt(bt.key)
         })]
       }) : null
     }
-    var rw = Mb(2101),
-      Rw = Mb(1319),
-      Dw = Mb(1271),
-      Yw = Mb(1436),
-      Zw = Mb(366),
-      fw = Mb(3658);
-    const Aw = {
+    var Oj = bt(2027),
+      Sj = bt(1265),
+      Mj = bt(1215),
+      Hj = bt(1390),
+      cj = bt(331),
+      sj = bt(3532);
+    const mj = {
       appStore: {
         name: "App Store",
-        ...Zw.Xb.appStore
+        ...cj.dc.appStore
       },
       googlePlay: {
         name: "Google Play",
-        ...Zw.Xb.googlePlay
+        ...cj.dc.googlePlay
       },
       discord: {
         name: "Discord",
-        ...Zw.Xb.discord
+        ...cj.dc.discord
       }
     };
 
-    function Ww(bb) {
+    function ej(tt) {
       let {
-        warning: wb,
-        subscriptions: Mb
-      } = bb;
+        warning: jt,
+        subscriptions: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Vb.C)();
-      return null !== Mb && 0 === Mb.length ? (0, Ob.jsx)(Ob.Fragment, {
-        children: eb(wb)
-      }) : (0, Ob.jsxs)("div", {
+        t: dt
+      } = (0, Wt.J)();
+      return null !== bt && 0 === bt.length ? (0, Vt.jsx)(Vt.Fragment, {
+        children: dt(jt)
+      }) : (0, Vt.jsxs)("div", {
         className: "DeleteAccountSubtitle",
-        children: [eb(wb), null === Mb && (0, Ob.jsx)("div", {
+        children: [dt(jt), null === bt && (0, Vt.jsx)("div", {
           className: "DeleteAccountSubtitleNote",
-          children: eb("auth:deleteAccountSubscriptionsLoadFailed")
-        }), null !== Mb && (0, Ob.jsxs)(Ob.Fragment, {
-          children: [(0, Ob.jsx)("div", {
+          children: dt("auth:deleteAccountSubscriptionsLoadFailed")
+        }), null !== bt && (0, Vt.jsxs)(Vt.Fragment, {
+          children: [(0, Vt.jsx)("div", {
             className: "DeleteAccountSubtitleNote",
-            children: eb("auth:deleteAccountStoreSubscriptions")
-          }), (0, Ob.jsx)(fw.d, {
+            children: dt("auth:deleteAccountStoreSubscriptions")
+          }), (0, Vt.jsx)(sj.e, {
             className: "DeleteAccountSubtitleLinks",
-            links: Mb.map((bb => {
+            links: bt.map((tt => {
               let {
-                store: wb,
-                managementUrl: Mb
-              } = bb;
+                store: jt,
+                managementUrl: bt
+              } = tt;
               return {
-                ...Aw[wb],
-                url: Mb
+                ...mj[jt],
+                url: bt
               }
             }))
           })]
         })]
       })
     }
-    var Jw = Mb(5518);
+    var Uj = bt(5416);
 
-    function Sw(bb) {
+    function Gj(tt) {
       let {
-        showing: wb
-      } = bb;
+        showing: jt
+      } = tt;
       const {
-        userContext: Mb,
-        isUserContextUpdating: Hb
-      } = (0, Cb.e)(), {
-        t: pb
-      } = (0, Vb.C)(), [gb, lb] = (0, eb.useState)(!1), [Ib, Ub] = (0, eb.useState)(null), tb = (0, eb.useRef)(wb);
-      (0, eb.useEffect)((() => (tb.current = wb, () => {
-        tb.current = !1
-      })), [wb]);
-      const Eb = Hb || gb;
-      return (0, Ob.jsxs)("div", {
+        userContext: bt,
+        isUserContextUpdating: qt
+      } = (0, Tt.d)(), {
+        t: Kt
+      } = (0, Wt.J)(), [Dt, Qt] = (0, dt.useState)(!1), [Jt, pt] = (0, dt.useState)(null), It = (0, dt.useRef)(jt);
+      (0, dt.useEffect)((() => (It.current = jt, () => {
+        It.current = !1
+      })), [jt]);
+      const nt = qt || Dt;
+      return (0, Vt.jsxs)("div", {
         className: "AccountSettingsDeleteAccountButtonContainer",
-        children: [(0, Ob.jsxs)(Lb.Q, {
+        children: [(0, Vt.jsxs)(Ct.H, {
           onClick: async function() {
-            if (!gb) {
-              lb(!0);
+            if (!Dt) {
+              Qt(!0);
               try {
-                const bb = await async function() {
-                  const [bb, wb] = await Promise.all([(0, rw.d)(Mb.availableUserContextTypes) ? Ow() : [], vw(Mb)]);
-                  if (!tb.current) return Rw.d.ok();
-                  const eb = (0, fb.b)(Mb.getPlayerName(), !Bb.featureFlags.canSeeRealPlayerNames);
-                  if (!0 !== await Hw.NotificationProvider.showPromptPopup({
+                const tt = await async function() {
+                  const [tt, jt] = await Promise.all([(0, Oj.d)(bt.availableUserContextTypes) ? Vj() : [], hj(bt)]);
+                  if (!It.current) return Sj.b.ok();
+                  const dt = (0, mt.d)(bt.getPlayerName(), !rt.featureFlags.canSeeRealPlayerNames);
+                  if (!0 !== await Kj.NotificationProvider.showPromptPopup({
                       title: "auth:deleteAccountPopupTitleNamed",
                       textOpts: {
                         title: {
-                          playerName: eb
+                          playerName: dt
                         }
                       },
-                      subtitle: (0, Ob.jsx)(Ww, {
-                        warning: Nw(Mb.isLoggedIn(), wb),
-                        subscriptions: bb
+                      subtitle: (0, Vt.jsx)(ej, {
+                        warning: xj(bt.isLoggedIn(), jt),
+                        subscriptions: tt
                       }),
                       confirmText: "auth:deleteAccount",
                       destructive: !0,
-                      typedConfirm: wb ? pb("auth:deleteAccountTypedConfirm", {
-                        playerName: eb
+                      typedConfirm: jt ? Kt("auth:deleteAccountTypedConfirm", {
+                        playerName: dt
                       }) : void 0,
                       confirmTooltip: "auth:deleteAccountPopupConfirmTooltip",
                       cancelText: "general:cancel",
                       cancelTooltip: "auth:deleteAccountPopupCancelTooltip"
-                    }).getResult()) return Rw.d.ok();
-                  const Hb = await (0, Db.postJsonWithMetricsCookiesAndJsonResponse)(`${Dw.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
-                    gameState: jb.c.get("gameState")
+                    }).getResult()) return Sj.b.ok();
+                  const qt = await (0, Mt.postJsonWithMetricsCookiesAndJsonResponse)(`${Mj.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
+                    gameState: Nt.e.get("gameState")
                   }, {
                     retries: 3
-                  }, Mb.getMetricsCookies());
-                  if (Hb.error) return Rw.d.error(Hb.error);
-                  (0, Rb.isDiscordClient)() && (await Yw.i.discordActivity()).exit("User deleted their account");
-                  return Jw.e.stopRecordingHere("the player deleted their account", {
+                  }, bt.getMetricsCookies());
+                  if (qt.error) return Sj.b.error(qt.error);
+                  (0, St.isDiscordClient)() && (await Hj.h.discordActivity()).exit("User deleted their account");
+                  return Uj.e.stopRecordingHere("the player deleted their account", {
                     forget: !0
-                  }), (0, Db.forgetStoredGuestAccount)(Mb.whamm), (0, Db.forceGlobalSignOut)(!0), Rw.d.ok()
-                }(), wb = bb.isError() ? bb.asError().message : null;
-                Ub(wb)
-              } catch (bb) {
-                console.error("Failed to delete account:", bb), Ub(pb("auth:genericDeleteAccountError"))
+                  }), (0, Mt.forgetStoredGuestAccount)(bt.whamm), (0, Mt.forceGlobalSignOut)(!0), Sj.b.ok()
+                }(), jt = tt.isError() ? tt.asError().message : null;
+                pt(jt)
+              } catch (tt) {
+                console.error("Failed to delete account:", tt), pt(Kt("auth:genericDeleteAccountError"))
               }
-              lb(!1)
+              Qt(!1)
             }
           },
           className: "AccountSettingsDeleteAccountButton",
-          disabled: Eb,
-          children: [Eb && (0, Ob.jsx)("div", {
+          disabled: nt,
+          children: [nt && (0, Vt.jsx)("div", {
             className: "DeletingAccountLoader",
-            children: (0, Ob.jsx)(Xb.c, {})
-          }), pb("auth:deleteAccount")]
-        }), Ib && (0, Ob.jsx)("div", {
+            children: (0, Vt.jsx)(Bt.b, {})
+          }), Kt("auth:deleteAccount")]
+        }), Jt && (0, Vt.jsx)("div", {
           className: "DeleteAccountError",
-          children: Ib
+          children: Jt
         })]
       })
     }
 
-    function Nw(bb, wb) {
-      return (0, Rb.isDiscordClient)() ? "auth:discordActivityDeleteAccountLossWarning" : bb ? "auth:deleteAccountLossWarning" : wb ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"
+    function xj(tt, jt) {
+      return (0, St.isDiscordClient)() ? "auth:discordActivityDeleteAccountLossWarning" : tt ? "auth:deleteAccountLossWarning" : jt ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"
     }
-    async function vw(bb) {
+    async function hj(tt) {
       try {
         const {
-          accountCreatedAt: wb
-        } = await (0, Iw.n)(Jb.e.getPlayerProfile(bb, {
-          lowerCaseName: bb.getPlayerName().toLowerCase()
+          accountCreatedAt: jt
+        } = await (0, Jj.h)(Gt.c.getPlayerProfile(tt, {
+          lowerCaseName: tt.getPlayerName().toLowerCase()
         }), 5e3, "The player's profile got no answer in 5 s");
-        return null !== wb && Date.now() - wb >= 7 * Sb.l
-      } catch (wb) {
-        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", wb), !0
+        return null !== jt && Date.now() - jt >= 7 * xt.j
+      } catch (jt) {
+        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", jt), !0
       }
     }
-    var Qw = Mb(4983),
-      Gw = Mb(4994),
-      qw = Mb(4988);
+    var Zj = bt(4849),
+      Pj = bt(4867),
+      uj = bt(4858);
 
-    function aw(bb) {
+    function gj(tt) {
       let {
-        showing: wb
-      } = bb;
+        showing: jt
+      } = tt;
       const {
-        t: Mb
-      } = (0, Vb.C)(), {
-        data: eb,
-        failed: Hb
-      } = (0, Lw.j)(Qw.c, wb), pb = null === eb ? null : (0, Qw.e)(eb);
-      return (0, Ob.jsxs)("div", {
+        t: bt
+      } = (0, Wt.J)(), {
+        data: dt,
+        failed: qt
+      } = (0, Cj.g)(Zj.c, jt), Kt = null === dt ? null : (0, Zj.d)(dt);
+      return (0, Vt.jsxs)("div", {
         className: "SettingBox BlockedAndIgnoredPlayers",
-        children: [(0, Ob.jsx)("div", {
+        children: [(0, Vt.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: Mb("settingsMenu:blockedAndIgnoredPlayers")
-        }), null === pb && !Hb && (0, Ob.jsx)(Xb.c, {}), null === pb && Hb && (0, Ob.jsxs)("div", {
+          children: bt("settingsMenu:blockedAndIgnoredPlayers")
+        }), null === Kt && !qt && (0, Vt.jsx)(Bt.b, {}), null === Kt && qt && (0, Vt.jsxs)("div", {
           className: "BlockedAndIgnoredPlayersError",
-          children: [Mb("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, Ob.jsx)(Lb.f, {
+          children: [bt("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, Vt.jsx)(Ct.f, {
             className: "SmallTextLight",
             onClick: () => {
-              Qw.c.refresh()
+              Zj.c.refresh()
             },
-            children: Mb("general:tryAgain")
+            children: bt("general:tryAgain")
           })]
-        }), 0 === (null === pb || void 0 === pb ? void 0 : pb.length) && (0, Ob.jsx)("div", {
+        }), 0 === (null === Kt || void 0 === Kt ? void 0 : Kt.length) && (0, Vt.jsx)("div", {
           className: "BlockedAndIgnoredPlayersEmpty",
-          children: Mb("settingsMenu:noBlockedOrIgnoredPlayers")
-        }), null !== pb && pb.length > 0 && (0, Ob.jsx)("ul", {
+          children: bt("settingsMenu:noBlockedOrIgnoredPlayers")
+        }), null !== Kt && Kt.length > 0 && (0, Vt.jsx)("ul", {
           className: "BlockedAndIgnoredPlayersList",
-          children: pb.map((bb => {
+          children: Kt.map((tt => {
             let {
-              name: wb,
-              exclusion: eb
-            } = bb;
-            const Hb = qw.f[eb];
-            return (0, Ob.jsxs)("li", {
+              name: jt,
+              exclusion: dt
+            } = tt;
+            const qt = uj.e[dt];
+            return (0, Vt.jsxs)("li", {
               className: "BlockedAndIgnoredPlayer",
-              children: [(0, Ob.jsx)("div", {
+              children: [(0, Vt.jsx)("div", {
                 className: "BlockedAndIgnoredPlayerName",
-                children: wb
-              }), (0, Ob.jsx)(Lb.j, {
+                children: jt
+              }), (0, Vt.jsx)(Ct.j, {
                 className: "SmallTextLight",
                 onClick: () => {
-                  (0, Gw.g)(Hb, wb, {
+                  (0, Pj.f)(qt, jt, {
                     chatMessage: null
                   })
                 },
-                children: Mb(qw.g[Hb].text)
+                children: bt(uj.f[qt].text)
               })]
-            }, wb)
+            }, jt)
           }))
         })]
       })
     }
-    const iw = (0, eb.memo)((function(bb) {
-      var wb, Mb;
+    const Xj = (0, dt.memo)((function(tt) {
+      var jt, bt;
       let {
-        showing: Hb,
-        inGame: lb
-      } = bb;
+        showing: qt,
+        inGame: Qt
+      } = tt;
       const {
-        t: Ib,
-        selectedLanguage: Ub
-      } = (0, Vb.C)(), {
-        hideSocialLocationFrom: Eb
-      } = (0, jb.o)(["hideSocialLocationFrom"]), Fb = (0, ab.usePurchasesAllowed)(), sb = jw(), mb = (0, tb.e)(), {
-        userContext: hb,
-        isUserContextUpdating: Kb
-      } = (0, Cb.e)(), [rb, Gb] = (0, eb.useState)(null !== (wb = hb.getPlayerName()) && void 0 !== wb ? wb : ""), [ib, ub] = (0, eb.useState)(null), {
-        purchasing: db,
-        outcome: Pb,
-        purchase: nb
-      } = (0, Yb.e)("/super-rank-welcome"), yb = (0, Sb.rc)((0, Vb.l)(Ub.code, "general:timeLeft"), hb.superRankInfo), ob = null === (Mb = Uw(Hb)) || void 0 === Mb ? void 0 : Mb.text, Tb = Date.now(), kb = (0, Qb.g)(Tb), bw = (0, vb.v)(Tb), ww = (0, Qb.f)(Tb), Mw = (0, vb.q)(kb.id), ew = ww && (0, Ob.jsxs)(Lb.p, {
+        t: Jt,
+        selectedLanguage: pt
+      } = (0, Wt.J)(), {
+        hideSocialLocationFrom: nt
+      } = (0, Nt.m)(["hideSocialLocationFrom"]), ot = (0, Xt.usePurchasesAllowed)(), it = Nj(), Rt = (0, It.c)(), {
+        userContext: zt,
+        isUserContextUpdating: vt
+      } = (0, Tt.d)(), [Ot, ut] = (0, dt.useState)(null !== (jt = zt.getPlayerName()) && void 0 !== jt ? jt : ""), [Et, Ft] = (0, dt.useState)(null), {
+        purchasing: yt,
+        outcome: Lt,
+        purchase: kt
+      } = (0, ct.d)("/super-rank-welcome"), ft = (0, xt.pc)((0, Wt.r)(pt.code, "general:timeLeft"), zt.superRankInfo), wt = null === (bt = pj(qt)) || void 0 === bt ? void 0 : bt.text, At = Date.now(), tj = (0, Pt.i)(At), jj = (0, Zt.r)(At), bj = (0, Pt.e)(At), dj = (0, Zt.m)(tj.id), qj = bj && (0, Vt.jsxs)(Ct.q, {
         className: "AccountSettingsSuperRankProlong",
         onClick: () => {
-          (0, lw.r)({
+          (0, Qj.k)({
             mode: "gift",
             source: "accountSettings",
             openItem: "superRank"
           })
         },
-        children: [(0, Ob.jsx)(gb.b, {
+        children: [(0, Vt.jsx)(Dt.d, {
           name: "bolt"
-        }), Ib(Mw.giftKey)]
-      }), Hw = (0, vb.n)(hb.getPlayerRanks(), Tb), pw = (0, vb.r)(hb.superRankInfo, Tb), Vw = kb.id !== Nb.n.id, Lw = Vw && !Hw && (0, Sb.Mc)(hb.superRankInfo) ? hb.superRankInfo : null, Iw = yb ? Ib("general:timeLeft", {
-        time: yb
-      }) : !(Vw && Fb) && ob, [Ow, Bw] = (0, eb.useState)(!1), [sw, hw] = (0, eb.useState)(!1), zw = (0, eb.useRef)(null), Xw = (0, eb.useRef)(null), xw = (0, Wb.e)({
+        }), Jt(dj.giftKey)]
+      }), Kj = (0, Zt.i)(zt.getPlayerRanks(), At), Wj = (0, Zt.n)(zt.superRankInfo, At), Dj = tj.id !== ht.t.id, Cj = Dj && !Kj && (0, xt.Hc)(zt.superRankInfo) ? zt.superRankInfo : null, Jj = ft ? Jt("general:timeLeft", {
+        time: ft
+      }) : !(Dj && ot) && wt, [Vj, rj] = (0, dt.useState)(!1), [ij, zj] = (0, dt.useState)(!1), lj = (0, dt.useRef)(null), Bj = (0, dt.useRef)(null), Yj = (0, Ut.e)({
         showProgressUpdateMessage: !0,
         enabled: !0
-      }), rw = null === xw, Rw = null !== xw && void 0 !== xw ? xw : [], Dw = hb !== Db.NULL_USER_CONTEXT && !hb.isLoggedIn(), Yw = Dw && 0 !== (null === xw || void 0 === xw ? void 0 : xw.length), [Zw, fw] = (0, eb.useState)([]), [Aw, Ww] = (0, eb.useState)(!1), Jw = hb.playerHasRank("youtuber"), Nw = (0, eb.useCallback)((() => Jb.e.getPlayerProfile(hb, {
-        lowerCaseName: hb.getPlayerName().toLowerCase()
-      }).then((bb => {
-        fw(bb.socialLinks)
-      })).catch((bb => {
-        console.error("Failed to refresh social links", bb)
-      }))), [hb]);
+      }), Oj = null === Yj, Sj = null !== Yj && void 0 !== Yj ? Yj : [], Mj = zt !== Mt.NULL_USER_CONTEXT && !zt.isLoggedIn(), Hj = Mj && 0 !== (null === Yj || void 0 === Yj ? void 0 : Yj.length), [cj, sj] = (0, dt.useState)([]), [mj, ej] = (0, dt.useState)(!1), Uj = zt.playerHasRank("youtuber"), xj = (0, dt.useCallback)((() => Gt.c.getPlayerProfile(zt, {
+        lowerCaseName: zt.getPlayerName().toLowerCase()
+      }).then((tt => {
+        sj(tt.socialLinks)
+      })).catch((tt => {
+        console.error("Failed to refresh social links", tt)
+      }))), [zt]);
 
-      function vw(bb) {
-        bb !== rb && ((0, fb.l)(bb) ? (bb = (0, fb.m)(bb), ub(Ib("homePage:nameCharacters"))) : ub(null), zw.current && (zw.current.value = bb), Gb(bb))
+      function hj(tt) {
+        tt !== Ot && ((0, mt.k)(tt) ? (tt = (0, mt.o)(tt), Ft(Jt("homePage:nameCharacters"))) : Ft(null), lj.current && (lj.current.value = tt), ut(tt))
       }
-      return (0, eb.useEffect)((() => (!0 === Hb ? (clearInterval(Xw.current), Xw.current = setInterval(mb, 1e3)) : clearInterval(Xw.current), () => {
-        clearInterval(Xw.current)
-      })), [Hb, mb]), (0, eb.useEffect)((() => {
-        var bb;
-        Gb(null !== (bb = hb.getPlayerName()) && void 0 !== bb ? bb : "")
-      }), [hb]), (0, eb.useEffect)((() => {
-        if (!Hb || !Jw || Kb) return;
-        let bb = !1;
-        return Ww(!0), fw([]), Jb.e.getPlayerProfile(hb, {
-          lowerCaseName: hb.getPlayerName().toLowerCase()
-        }).then((wb => {
-          bb || fw(wb.socialLinks)
-        })).catch((bb => {
-          console.error("Failed to load social links", bb)
+      return (0, dt.useEffect)((() => (!0 === qt ? (clearInterval(Bj.current), Bj.current = setInterval(Rt, 1e3)) : clearInterval(Bj.current), () => {
+        clearInterval(Bj.current)
+      })), [qt, Rt]), (0, dt.useEffect)((() => {
+        var tt;
+        ut(null !== (tt = zt.getPlayerName()) && void 0 !== tt ? tt : "")
+      }), [zt]), (0, dt.useEffect)((() => {
+        if (!qt || !Uj || vt) return;
+        let tt = !1;
+        return ej(!0), sj([]), Gt.c.getPlayerProfile(zt, {
+          lowerCaseName: zt.getPlayerName().toLowerCase()
+        }).then((jt => {
+          tt || sj(jt.socialLinks)
+        })).catch((tt => {
+          console.error("Failed to load social links", tt)
         })).finally((() => {
-          bb || Ww(!1)
+          tt || ej(!1)
         })), () => {
-          bb = !0
+          tt = !0
         }
-      }), [Hb, Jw, Kb, hb]), (0, Ob.jsxs)("div", {
-        className: pb()("SettingsMenuRightInner AccountSettings", {
-          AccountSettingsLocked: lb
+      }), [qt, Uj, vt, zt]), (0, Vt.jsxs)("div", {
+        className: Kt()("SettingsMenuRightInner AccountSettings", {
+          AccountSettingsLocked: Qt
         }),
-        children: [lb && (0, Ob.jsx)("div", {
+        children: [Qt && (0, Vt.jsx)("div", {
           className: "AccountSettingsInGameWarning",
-          children: Ib("settingsMenu:accountSettingsInGameWarning")
-        }), (0, Ob.jsxs)("div", {
+          children: Jt("settingsMenu:accountSettingsInGameWarning")
+        }), (0, Vt.jsxs)("div", {
           className: "SettingBox SetAccountNameDiv SmallTextLight",
-          children: [(0, Ob.jsxs)("div", {
+          children: [(0, Vt.jsxs)("div", {
             className: "AccountSettingsLabel AccountSettingsNameLabel",
-            children: [Ib("homePage:discordNamePopupTitle"), (0, Ob.jsxs)(Zb.LinkPreserveSearch, {
+            children: [Jt("homePage:discordNamePopupTitle"), (0, Vt.jsxs)(st.LinkPreserveSearch, {
               className: "AccountSettingsViewProfile",
-              to: (0, Ab.g)({
-                name: hb.getPlayerName()
+              to: (0, et.g)({
+                name: zt.getPlayerName()
               }),
               onClick: () => {
-                jb.c.set({
+                Nt.e.set({
                   openEverythingMenuName: null
                 })
               },
-              children: [(0, Ob.jsx)(gb.b, {
+              children: [(0, Vt.jsx)(Dt.d, {
                 name: "arrow-up-right-from-square"
-              }), " ", Ib("profileCard:viewProfile")]
+              }), " ", Jt("profileCard:viewProfile")]
             })]
-          }), (0, Ob.jsxs)("div", {
+          }), (0, Vt.jsxs)("div", {
             className: "EnterAccNameDivWrapper",
             "data-pad-initial-area": !0,
-            children: [(0, Ob.jsxs)("div", {
+            children: [(0, Vt.jsxs)("div", {
               className: "EnterAccNameInputRow",
-              children: [Bb.featureFlags.canChangeName && (0, Ob.jsx)(zb.d, {
+              children: [rt.featureFlags.canChangeName && (0, Vt.jsx)(lt.c, {
                 className: "EnterName",
-                placeholderText: Ib("homePage:enterName"),
-                maxLength: fb.g,
-                defaultValue: rb,
-                onValueChange: bb => {
-                  vw(bb)
+                placeholderText: Jt("homePage:enterName"),
+                maxLength: mt.f,
+                defaultValue: Ot,
+                onValueChange: tt => {
+                  hj(tt)
                 },
-                forcedText: Ow || !Bb.featureFlags.canChangeName ? rb : null,
+                forcedText: Vj || !rt.featureFlags.canChangeName ? Ot : null,
                 blurOnEnter: !0,
-                domRef: zw
-              }), (0, Ob.jsx)(Lb.f, {
+                domRef: lj
+              }), (0, Vt.jsx)(Ct.f, {
                 className: "ChooseRandomNameButton",
                 onClick: () => {
-                  vw((0, fb.f)())
+                  hj((0, mt.e)())
                 },
-                children: (0, Ob.jsx)(gb.b, {
+                children: (0, Vt.jsx)(Dt.d, {
                   name: "dice",
                   className: "ChooseRandomNameIcon"
                 })
-              }), !Bb.featureFlags.canChangeName && (0, Ob.jsx)("div", {
+              }), !rt.featureFlags.canChangeName && (0, Vt.jsx)("div", {
                 className: "EnterName NoInput",
-                children: (0, fb.b)(rb, !Bb.featureFlags.canSeeRealPlayerNames)
+                children: (0, mt.d)(Ot, !rt.featureFlags.canSeeRealPlayerNames)
               })]
-            }), (0, Ob.jsx)(Lb.f, {
+            }), (0, Vt.jsx)(Ct.f, {
               className: "ChooseNameButton",
-              disabled: Ow || rb === hb.getPlayerName(),
+              disabled: Vj || Ot === zt.getPlayerName(),
               onClick: () => {
-                rb.length < fb.k ? ub(Ib("homePage:changeNameMinLengthError", {
-                  length: fb.k
-                })) : rb.length > fb.g ? ub(Ib("homePage:changeNameMaxLengthError", {
-                  length: fb.g
-                })) : (Bw(!0), ub(null), (0, cb.j)(hb, rb).then((bb => {
-                  Bw(!1), "taken" === bb.outcome ? ub(Ib("homePage:nameTaken")) : "refused" === bb.outcome ? ub(bb.message) : "failed" === bb.outcome && ub(Ib((0, cb.g)(bb.failure)))
+                Ot.length < mt.h ? Ft(Jt("homePage:changeNameMinLengthError", {
+                  length: mt.h
+                })) : Ot.length > mt.f ? Ft(Jt("homePage:changeNameMaxLengthError", {
+                  length: mt.f
+                })) : (rj(!0), Ft(null), (0, Ht.h)(zt, Ot).then((tt => {
+                  rj(!1), "taken" === tt.outcome ? Ft(Jt("homePage:nameTaken")) : "refused" === tt.outcome ? Ft(tt.message) : "failed" === tt.outcome && Ft(Jt((0, Ht.e)(tt.failure)))
                 })))
               },
-              children: Ib("general:choose")
+              children: Jt("general:choose")
             })]
-          }), ib && (0, Ob.jsx)("div", {
+          }), Et && (0, Vt.jsx)("div", {
             className: "ChooseAccNameError",
-            children: ib
+            children: Et
           })]
-        }), (0, Ob.jsx)(xb.d, {
+        }), (0, Vt.jsx)(Yt.e, {
           label: (() => {
-            if ((0, Cw.p)(Eb)) {
-              const bb = (0, Vb.l)(Ub.code, "general:timeLeft"),
-                wb = (0, Sb.ib)(bb, Date.now(), Eb + Cw.l);
-              return `${Ib("settingsMenu:hideSocialLocation")} (${Ib("general:timeLeft",{time:wb})})`
+            if ((0, Tj.l)(nt)) {
+              const tt = (0, Wt.r)(pt.code, "general:timeLeft"),
+                jt = (0, xt.eb)(tt, Date.now(), nt + Tj.j);
+              return `${Jt("settingsMenu:hideSocialLocation")} (${Jt("general:timeLeft",{time:jt})})`
             }
-            return Ib("settingsMenu:hideSocialLocation")
+            return Jt("settingsMenu:hideSocialLocation")
           })(),
           onClick: () => {
-            const bb = !(0, Cw.p)(Eb);
-            (0, Fw.reportAnalyticsClick)({
+            const tt = !(0, Tj.l)(nt);
+            (0, oj.reportAnalyticsClick)({
               id: "social.hide_location",
-              value: bb ? "on" : "off"
-            }), hw(!0), Jb.e.setHideSocialLocation(hb, bb).then((() => {
-              jb.c.set({
-                hideSocialLocationFrom: bb ? Date.now() : null
+              value: tt ? "on" : "off"
+            }), zj(!0), Gt.c.setHideSocialLocation(zt, tt).then((() => {
+              Nt.e.set({
+                hideSocialLocationFrom: tt ? Date.now() : null
               })
             })).finally((() => {
-              hw(!1)
+              zj(!1)
             }))
           },
-          checked: (0, Cw.p)(Eb),
-          disabled: sw
-        }), Jw && (0, Ob.jsxs)("div", {
+          checked: (0, Tj.l)(nt),
+          disabled: ij
+        }), Uj && (0, Vt.jsxs)("div", {
           className: "SettingBox AccountSettingsSocialLinks",
-          children: [(0, Ob.jsx)("div", {
+          children: [(0, Vt.jsx)("div", {
             className: "AccountSettingsLabel",
-            children: Ib("settingsMenu:socialLinks")
-          }), Aw && (0, Ob.jsx)(Xb.c, {}), !Aw && (0, Ob.jsx)(Ew.c, {
-            socialLinks: Zw,
+            children: Jt("settingsMenu:socialLinks")
+          }), mj && (0, Vt.jsx)(Bt.b, {}), !mj && (0, Vt.jsx)(nj.b, {
+            socialLinks: cj,
             editable: !0,
-            userContext: hb,
-            onLinksUpdated: Nw
+            userContext: zt,
+            onLinksUpdated: xj
           })]
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, Ob.jsx)("div", {
+          children: [(0, Vt.jsx)("div", {
             className: "AccountSettingsLabel",
-            children: Ib(Yw ? "auth:loginOrSwitchAccount" : "auth:login")
-          }), rw && (0, Ob.jsx)(Xb.c, {}), !rw && 0 === Rw.length && (0, Ob.jsx)("div", {
+            children: Jt(Hj ? "auth:loginOrSwitchAccount" : "auth:login")
+          }), Oj && (0, Vt.jsx)(Bt.b, {}), !Oj && 0 === Sj.length && (0, Vt.jsx)("div", {
             className: "NoLoginOptions",
-            children: Ib("auth:noLoginOptions")
-          }), !rw && Rw.length > 0 && "crazygames" !== Rb.siteUsed && (0, Ob.jsx)("div", {
+            children: Jt("auth:noLoginOptions")
+          }), !Oj && Sj.length > 0 && "crazygames" !== St.siteUsed && (0, Vt.jsx)("div", {
             className: "AccountSettingsLoginButtons",
-            children: Rw
-          }), !rw && Rw.length > 0 && "crazygames" === Rb.siteUsed && (0, Ob.jsxs)("div", {
+            children: Sj
+          }), !Oj && Sj.length > 0 && "crazygames" === St.siteUsed && (0, Vt.jsxs)("div", {
             className: "AccountSettingsLoginButtons",
-            children: [Rw[0], Rw.length > 1 && (0, Ob.jsxs)(Ob.Fragment, {
-              children: [(0, Ob.jsxs)("div", {
+            children: [Sj[0], Sj.length > 1 && (0, Vt.jsxs)(Vt.Fragment, {
+              children: [(0, Vt.jsxs)("div", {
                 className: "LegacyLoginOptionsHeader",
-                children: [(0, Ob.jsx)("span", {
+                children: [(0, Vt.jsx)("span", {
                   className: "LegacyLoginOptionsTitle",
-                  children: Ib("auth:legacyLoginOptions")
-                }), (0, Ob.jsx)(tw.b, {
+                  children: Jt("auth:legacyLoginOptions")
+                }), (0, Vt.jsx)(Ij.b, {
                   className: "LegacyLoginOptionsInfoIcon",
-                  hoverInfo: Ib("auth:legacyLoginOptionsInfo")
+                  hoverInfo: Jt("auth:legacyLoginOptionsInfo")
                 })]
-              }), (0, Ob.jsx)("div", {
+              }), (0, Vt.jsx)("div", {
                 className: "LegacyAccountSettingsLoginButtons",
-                children: Rw.slice(1)
+                children: Sj.slice(1)
               })]
             })]
-          }), Bb.featureFlags.useLogin && (null !== hb.loggedInInfo || hb.isLoggedIn()) && (0, Ob.jsxs)(Ob.Fragment, {
-            children: [(0, Ob.jsx)("div", {
+          }), rt.featureFlags.useLogin && (null !== zt.loggedInInfo || zt.isLoggedIn()) && (0, Vt.jsxs)(Vt.Fragment, {
+            children: [(0, Vt.jsx)("div", {
               className: "AccountSettingsLoginDivider"
-            }), (0, Ob.jsxs)(Lb.Q, {
+            }), (0, Vt.jsxs)(Ct.H, {
               onClick: () => {
-                (0, Db.forceGlobalSignOut)()
+                (0, Mt.forceGlobalSignOut)()
               },
               className: "AccountSettingsSignedInButton",
-              children: [(0, Ob.jsx)(gb.b, {
+              children: [(0, Vt.jsx)(Dt.d, {
                 name: "right-from-bracket"
-              }), Ib("auth:signOut")]
+              }), Jt("auth:signOut")]
             })]
           })]
-        }), null !== Lw && (0, Ob.jsxs)("div", {
+        }), null !== Cj && (0, Vt.jsxs)("div", {
           className: "SettingBox AccountSettingsSuperRank",
-          children: [(0, Ob.jsx)("div", {
+          children: [(0, Vt.jsx)("div", {
             className: "AccountSettingsLabel AccountSettingsLabelSuperRank",
-            children: (0, Ob.jsx)(vb.j, {
-              tierId: Lw.tier
+            children: (0, Vt.jsx)(Zt.h, {
+              tierId: Cj.tier
             })
-          }), (0, Ob.jsx)(gw, {
-            showing: Hb
+          }), (0, Vt.jsx)(aj, {
+            showing: qt
           })]
-        }), !Hw && Fb && (0, Ob.jsxs)("div", {
+        }), !Kj && ot && (0, Vt.jsxs)("div", {
           className: "SettingBox AccountSettingsSuperRank",
-          children: [(0, Ob.jsx)("div", {
+          children: [(0, Vt.jsx)("div", {
             className: "AccountSettingsLabel AccountSettingsLabelSuperRank",
-            children: (0, Ob.jsx)(vb.j, {
-              tierId: kb.id
+            children: (0, Vt.jsx)(Zt.h, {
+              tierId: tj.id
             })
-          }), null !== pw && (0, Ob.jsx)(qb, {
+          }), null !== Wj && (0, Vt.jsx)(gt, {
             className: "AccountSettingsSuperRankRetired SmallTextBold",
-            until: pw
-          }), (0, Ob.jsxs)("div", {
+            until: Wj
+          }), (0, Vt.jsxs)("div", {
             className: "AccountSettingsSuperRankProlongContainer",
-            children: [(0, Ob.jsxs)(Lb.p, {
+            children: [(0, Vt.jsxs)(Ct.q, {
               className: "AccountSettingsSuperRankProlong",
               onClick: () => {
-                (0, lw.r)({
+                (0, Qj.k)({
                   mode: "self",
                   source: "accountSettings",
                   openItem: "superRank"
                 })
               },
-              children: [(0, Ob.jsx)(gb.b, {
+              children: [(0, Vt.jsx)(Dt.d, {
                 name: "bolt"
-              }), Ib(null !== pw ? "store:upgradeToHyperRank" : Mw.getKey)]
-            }), ew]
-          }), (0, Ob.jsx)(Kw, {
-            ...sb
+              }), Jt(null !== Wj ? "store:upgradeToHyperRank" : dj.getKey)]
+            }), qj]
+          }), (0, Vt.jsx)(vj, {
+            ...it
           })]
-        }), Hw && (0, Ob.jsxs)("div", {
+        }), Kj && (0, Vt.jsxs)("div", {
           className: "SettingBox AccountSettingsSuperRank",
-          children: [(0, Ob.jsxs)("div", {
+          children: [(0, Vt.jsxs)("div", {
             className: "AccountSettingsLabel AccountSettingsLabelSuperRank",
-            children: [(0, Ob.jsx)(vb.j, {
-              tierId: kb.id
-            }), Iw && (0, Ob.jsxs)("div", {
+            children: [(0, Vt.jsx)(Zt.h, {
+              tierId: tj.id
+            }), Jj && (0, Vt.jsxs)("div", {
               className: "AccountSettingsSuperRankTimeLeft",
-              children: ["(", Iw, ")"]
+              children: ["(", Jj, ")"]
             })]
-          }), Vw && (0, Ob.jsx)(gw, {
-            showing: Hb
-          }), Fb && ww && (0, Ob.jsxs)("div", {
+          }), Dj && (0, Vt.jsx)(aj, {
+            showing: qt
+          }), ot && bj && (0, Vt.jsxs)("div", {
             className: "AccountSettingsSuperRankProlongContainer",
-            children: [!(0, Sb.Mc)(hb.superRankInfo) && (0, Ob.jsxs)(Lb.p, {
+            children: [!(0, xt.Hc)(zt.superRankInfo) && (0, Vt.jsxs)(Ct.q, {
               className: "AccountSettingsSuperRankProlong",
-              loading: db,
+              loading: yt,
               onClick: () => {
-                nb(bw.id, null)
+                kt(jj.id, null)
               },
-              children: [(0, Ob.jsx)(gb.b, {
+              children: [(0, Vt.jsx)(Dt.d, {
                 name: "bolt"
-              }), Ib("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
-                days: bw.product.days,
-                price: bw.price
+              }), Jt("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
+                days: jj.product.days,
+                price: jj.price
               })]
-            }), ew]
-          }), Pb && (0, Ob.jsx)("div", {
+            }), qj]
+          }), Lt && (0, Vt.jsx)("div", {
             className: "AccountSettingsSuperRankProlongError SmallTextBold",
-            children: Ib(Pb.translationKey)
-          }), (0, Ob.jsx)(Kw, {
-            ...sb
+            children: Jt(Lt.translationKey)
+          }), (0, Vt.jsx)(vj, {
+            ...it
           })]
-        }), (0, Ob.jsx)(mw, {
-          showing: Hb
-        }), Bb.featureFlags.useSocialFeatures && (0, Ob.jsx)(aw, {
-          showing: Hb
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsx)(Rj, {
+          showing: qt
+        }), rt.featureFlags.useSocialFeatures && (0, Vt.jsx)(gj, {
+          showing: qt
+        }), (0, Vt.jsxs)("div", {
           className: "SettingBoxGroup AccountSettingsDeleteAccountGroup",
-          children: [(0, Ob.jsxs)("div", {
+          children: [(0, Vt.jsxs)("div", {
             className: "SettingBox AccountSettingsDeleteAccount SettingBoxWarning",
-            children: [(0, Ob.jsx)("div", {
+            children: [(0, Vt.jsx)("div", {
               className: "AccountSettingsDeleteAccountButtonTitle",
-              children: Ib(uw(Dw, Yw))
-            }), (0, Rb.isDiscordClient)() && (0, Ob.jsx)("div", {
+              children: Jt(Ej(Mj, Hj))
+            }), (0, St.isDiscordClient)() && (0, Vt.jsx)("div", {
               className: "AccountSettingsDeleteAccountButtonTitle",
-              children: Ib("auth:discordActivityKickWarning")
-            }), (0, Ob.jsx)(Sw, {
-              showing: Hb
+              children: Jt("auth:discordActivityKickWarning")
+            }), (0, Vt.jsx)(Gj, {
+              showing: qt
             })]
-          }), (0, Ob.jsx)("div", {
+          }), (0, Vt.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
-            children: Ib(Dw ? "auth:deleteGuestAccountWarning" : "auth:deleteAccountLossWarning")
+            children: Jt(Mj ? "auth:deleteGuestAccountWarning" : "auth:deleteAccountLossWarning")
           })]
         })]
       })
     }));
 
-    function uw(bb, wb) {
-      return bb ? wb ? "auth:deleteGuestAccountButtonTitle" : "auth:deleteGuestAccountWarning" : "auth:deleteAccountButtonTitle"
+    function Ej(tt, jt) {
+      return tt ? jt ? "auth:deleteGuestAccountButtonTitle" : "auth:deleteGuestAccountWarning" : "auth:deleteAccountButtonTitle"
     }
-    var dw = Mb(35232),
-      Pw = Mb(4490),
-      nw = Mb(1599),
-      yw = Mb(2183),
-      ow = Mb(10218),
-      Tw = Mb(35237);
+    var Fj = bt(35339),
+      yj = bt(4357),
+      Lj = bt(1535),
+      kj = bt(2098),
+      fj = bt(10055),
+      wj = bt(35348);
 
-    function kw() {
+    function Aj() {
       const {
-        t: bb
-      } = (0, Vb.C)();
-      return (0, yw.h)("localPlayerAlive") ? (0, Ob.jsx)(ow.d, {
+        t: tt
+      } = (0, Wt.J)();
+      return (0, kj.g)("localPlayerAlive") ? (0, Vt.jsx)(fj.b, {
         icon: "camera-alt",
-        title: bb("screenshotMode:title"),
-        sub: bb("screenshotMode:entrySub"),
-        onClick: Tw.f
+        title: tt("screenshotMode:title"),
+        sub: tt("screenshotMode:entrySub"),
+        onClick: wj.e
       }) : null
     }
-    var bM = Mb(35258);
-    const wM = (0, eb.memo)((function(bb) {
+    var tb = bt(35366);
+    const jb = (0, dt.memo)((function(tt) {
         let {
-          inGame: wb
-        } = bb;
+          inGame: jt
+        } = tt;
         const {
-          t: Mb,
-          selectedLanguage: eb
-        } = (0, Vb.C)(), {
-          clientEscMenuOptions: Hb,
-          showDebugOverlay: pb,
-          isTouchScreen: gb
-        } = (0, jb.o)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), lb = (0, Eb.k)("hideCoordinates");
-        let Lb = "settingsMenu:showCoordinates",
-          Ib = "settingsMenu:showChunkCoordinates";
+          t: bt,
+          selectedLanguage: dt
+        } = (0, Wt.J)(), {
+          clientEscMenuOptions: qt,
+          showDebugOverlay: Kt,
+          isTouchScreen: Dt
+        } = (0, Nt.m)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), Qt = (0, nt.h)("hideCoordinates");
+        let Ct = "settingsMenu:showCoordinates",
+          Jt = "settingsMenu:showChunkCoordinates";
 
-        function Ub(bb) {
-          const wb = new Intl.DisplayNames([bb], {
+        function pt(tt) {
+          const jt = new Intl.DisplayNames([tt], {
             type: "language"
-          }).of(bb);
-          return wb.charAt(0).toUpperCase() + wb.slice(1)
+          }).of(tt);
+          return jt.charAt(0).toUpperCase() + jt.slice(1)
         }
-        return lb && (Lb = "settingsMenu:showCoordinatesHidden", Ib = "settingsMenu:showChunkCoordinatesHidden"), (0, Ob.jsxs)("div", {
+        return Qt && (Ct = "settingsMenu:showCoordinatesHidden", Jt = "settingsMenu:showChunkCoordinatesHidden"), (0, Vt.jsxs)("div", {
           className: "SettingsMenuRightInner",
-          children: [wb && Bb.featureFlags.canUseInviteLinks && (0, Ob.jsxs)("div", {
+          children: [jt && rt.featureFlags.canUseInviteLinks && (0, Vt.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, Ob.jsx)("div", {
+            children: [(0, Vt.jsx)("div", {
               className: "SettingsMenuInviteHeader",
-              children: Mb("settingsMenu:inviteLink")
-            }), (0, Ob.jsx)(dw.g, {})]
-          }), (0, Ob.jsxs)("div", {
+              children: bt("settingsMenu:inviteLink")
+            }), (0, Vt.jsx)(Fj.g, {})]
+          }), (0, Vt.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, Ob.jsx)("div", {
+            children: [(0, Vt.jsx)("div", {
               className: "SliderText",
               style: {
                 marginBottom: "10px"
               },
-              children: Mb("settingsMenu:language")
-            }), (0, Ob.jsx)(Pw.c, {
-              options: Object.entries(Vb.i).map((bb => {
-                let [wb, Mb] = bb;
+              children: bt("settingsMenu:language")
+            }), (0, Vt.jsx)(yj.e, {
+              options: Object.entries(Wt.l).map((tt => {
+                let [jt, bt] = tt;
                 return {
-                  label: (0, Ob.jsxs)("div", {
+                  label: (0, Vt.jsxs)("div", {
                     className: "SettingsMenuLanguageOption",
-                    children: [(0, Ob.jsx)("img", {
-                      src: Mb.flagImg,
+                    children: [(0, Vt.jsx)("img", {
+                      src: bt.flagImg,
                       alt: "flag"
-                    }), (0, Ob.jsxs)("span", {
-                      children: [Ub(wb), " ", (0, Ob.jsxs)("span", {
+                    }), (0, Vt.jsxs)("span", {
+                      children: [pt(jt), " ", (0, Vt.jsxs)("span", {
                         className: "SettingsMenuLanguageOptionCode",
-                        children: ["(", wb, ")"]
+                        children: ["(", jt, ")"]
                       })]
                     })]
                   }),
-                  value: wb
+                  value: jt
                 }
               })),
-              value: eb.code,
-              onChange: bb => {
-                nb.g.get().setCurrentLanguage(bb.value)
+              value: dt.code,
+              onChange: tt => {
+                kt.g.get().setCurrentLanguage(tt.value)
               }
             })]
-          }), wb && gb && (0, bM.d)() && (0, Ob.jsx)(kw, {}), !(0, Bb.isMobileApp)() && (0, nw.h)() && Bb.featureFlags.useForceRotateForceFullscreenOverlay && (0, Ob.jsx)(xb.d, {
-            label: Mb("settingsMenu:disableFullscreenMode"),
-            checked: Hb.disableFullscreen,
-            onClick: bb => {
-              jb.c.setClientEscMenuOptions({
-                disableFullscreen: bb
+          }), jt && Dt && (0, tb.b)() && (0, Vt.jsx)(Aj, {}), !(0, rt.isMobileApp)() && (0, Lj.e)() && rt.featureFlags.useForceRotateForceFullscreenOverlay && (0, Vt.jsx)(Yt.e, {
+            label: bt("settingsMenu:disableFullscreenMode"),
+            checked: qt.disableFullscreen,
+            onClick: tt => {
+              Nt.e.setClientEscMenuOptions({
+                disableFullscreen: tt
               })
             }
-          }), (0, Ob.jsx)(xb.d, {
-            label: Mb(Lb),
-            checked: Hb.showCoordinates,
-            onClick: bb => {
-              jb.c.setClientEscMenuOptions({
-                showCoordinates: bb
+          }), (0, Vt.jsx)(Yt.e, {
+            label: bt(Ct),
+            checked: qt.showCoordinates,
+            onClick: tt => {
+              Nt.e.setClientEscMenuOptions({
+                showCoordinates: tt
               })
             },
-            disabled: lb
-          }), (0, Ob.jsx)(xb.d, {
-            label: Mb(Ib),
-            checked: Hb.showChunkCoordinates,
-            onClick: bb => {
-              jb.c.setClientEscMenuOptions({
-                showChunkCoordinates: bb
+            disabled: Qt
+          }), (0, Vt.jsx)(Yt.e, {
+            label: bt(Jt),
+            checked: qt.showChunkCoordinates,
+            onClick: tt => {
+              Nt.e.setClientEscMenuOptions({
+                showChunkCoordinates: tt
               })
             },
-            disabled: lb
-          }), (0, Ob.jsx)(xb.d, {
-            label: Mb("settingsMenu:showFps"),
-            checked: Hb.showFPS,
-            onClick: bb => {
-              jb.c.setClientEscMenuOptions({
-                showFPS: bb
+            disabled: Qt
+          }), (0, Vt.jsx)(Yt.e, {
+            label: bt("settingsMenu:showFps"),
+            checked: qt.showFPS,
+            onClick: tt => {
+              Nt.e.setClientEscMenuOptions({
+                showFPS: tt
               })
             }
-          }), (0, Ob.jsx)(xb.d, {
-            label: Mb("settingsMenu:disableBunnyHopping"),
-            checked: Hb.disableBunnyHopping,
-            onClick: bb => {
-              jb.c.setClientEscMenuOptions({
-                disableBunnyHopping: bb
+          }), (0, Vt.jsx)(Yt.e, {
+            label: bt("settingsMenu:disableBunnyHopping"),
+            checked: qt.disableBunnyHopping,
+            onClick: tt => {
+              Nt.e.setClientEscMenuOptions({
+                disableBunnyHopping: tt
               })
             }
-          }), (0, Yw.t)() && (0, Ob.jsx)(xb.d, {
-            label: Mb("settingsMenu:showChat"),
-            checked: Hb.showChat,
-            onClick: bb => {
-              jb.c.setClientEscMenuOptions({
-                showChat: bb
+          }), (0, Hj.v)() && (0, Vt.jsx)(Yt.e, {
+            label: bt("settingsMenu:showChat"),
+            checked: qt.showChat,
+            onClick: tt => {
+              Nt.e.setClientEscMenuOptions({
+                showChat: tt
               })
             }
-          }), (0, Ob.jsx)(xb.d, {
-            label: Mb("settingsMenu:showDebugOverlay"),
-            checked: pb,
-            onClick: bb => {
-              jb.c.set({
-                showDebugOverlay: bb
+          }), (0, Vt.jsx)(Yt.e, {
+            label: bt("settingsMenu:showDebugOverlay"),
+            checked: Kt,
+            onClick: tt => {
+              Nt.e.set({
+                showDebugOverlay: tt
               })
             }
-          }), Bb.featureFlags.useSocialFeatures && (0, Ob.jsx)(xb.d, {
-            label: Mb("settingsMenu:showFriendOnlineToasts"),
-            checked: Hb.showFriendOnlineToasts,
-            onClick: bb => {
-              jb.c.setClientEscMenuOptions({
-                showFriendOnlineToasts: bb
+          }), rt.featureFlags.useSocialFeatures && (0, Vt.jsx)(Yt.e, {
+            label: bt("settingsMenu:showFriendOnlineToasts"),
+            checked: qt.showFriendOnlineToasts,
+            onClick: tt => {
+              Nt.e.setClientEscMenuOptions({
+                showFriendOnlineToasts: tt
               })
             }
-          }), (0, Ob.jsx)(xb.d, {
-            label: Mb("settingsMenu:showNewItemIndicator"),
-            checked: Hb.showNewItemIndicator,
-            onClick: bb => {
-              jb.c.setClientEscMenuOptions({
-                showNewItemIndicator: bb
+          }), (0, Vt.jsx)(Yt.e, {
+            label: bt("settingsMenu:showNewItemIndicator"),
+            checked: qt.showNewItemIndicator,
+            onClick: tt => {
+              Nt.e.setClientEscMenuOptions({
+                showNewItemIndicator: tt
               })
             }
-          }), (0, Ob.jsx)(xb.d, {
-            label: Mb("settingsMenu:showTeamSymbols"),
-            checked: Hb.showTeamSymbols,
-            onClick: bb => {
-              jb.c.setClientEscMenuOptions({
-                showTeamSymbols: bb
+          }), (0, Vt.jsx)(Yt.e, {
+            label: bt("settingsMenu:showTeamSymbols"),
+            checked: qt.showTeamSymbols,
+            onClick: tt => {
+              Nt.e.setClientEscMenuOptions({
+                showTeamSymbols: tt
               })
             },
-            circleInfoText: Mb("settingsMenu:showTeamSymbolsInfo")
+            circleInfoText: bt("settingsMenu:showTeamSymbolsInfo")
           })]
         })
       })),
-      MM = (0, eb.memo)((function() {
+      bb = (0, dt.memo)((function() {
         const {
-          t: bb
-        } = (0, Vb.C)(), {
-          soundVolume: wb,
-          musicVolume: Mb,
-          clientEscMenuOptions: eb
-        } = (0, jb.o)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
-        return (0, Ob.jsxs)("div", {
+          t: tt
+        } = (0, Wt.J)(), {
+          soundVolume: jt,
+          musicVolume: bt,
+          clientEscMenuOptions: dt
+        } = (0, Nt.m)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
+        return (0, Vt.jsxs)("div", {
           className: "SettingsMenuRightInner",
-          children: [(0, Ob.jsx)(xb.j, {
-            name: bb("settingsMenu:musicVolume"),
+          children: [(0, Vt.jsx)(Yt.j, {
+            name: tt("settingsMenu:musicVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: Mb,
-            onChange: bb => {
-              jb.c.set({
-                musicVolume: Math.round(100 * bb) / 100
+            initValue: bt,
+            onChange: tt => {
+              Nt.e.set({
+                musicVolume: Math.round(100 * tt) / 100
               })
             },
-            format: bb => bb.toFixed(2)
-          }), (0, Ob.jsx)(xb.j, {
-            name: bb("settingsMenu:soundEffectsVolume"),
+            format: tt => tt.toFixed(2)
+          }), (0, Vt.jsx)(Yt.j, {
+            name: tt("settingsMenu:soundEffectsVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: wb,
-            onChange: bb => {
-              jb.c.set({
-                soundVolume: Math.round(100 * bb) / 100
+            initValue: jt,
+            onChange: tt => {
+              Nt.e.set({
+                soundVolume: Math.round(100 * tt) / 100
               })
             },
-            format: bb => bb.toFixed(2)
-          }), (0, Ob.jsx)(xb.d, {
-            label: bb("settingsMenu:showSoundDirections"),
-            checked: eb.showSoundDirections,
-            onClick: bb => {
-              jb.c.setClientEscMenuOptions({
-                showSoundDirections: bb
+            format: tt => tt.toFixed(2)
+          }), (0, Vt.jsx)(Yt.e, {
+            label: tt("settingsMenu:showSoundDirections"),
+            checked: dt.showSoundDirections,
+            onClick: tt => {
+              Nt.e.setClientEscMenuOptions({
+                showSoundDirections: tt
               })
             },
-            circleInfoText: bb("settingsMenu:showSoundDirectionsInfo")
+            circleInfoText: tt("settingsMenu:showSoundDirectionsInfo")
           })]
         })
       }));
-    var eM = Mb(770),
-      HM = Mb(1611),
-      pM = Mb(3443),
-      VM = Mb(3430),
-      gM = Mb(4883);
-    const lM = {
+    var db = bt(733),
+      qb = bt(1539),
+      Kb = bt(3300),
+      Wb = bt(3291),
+      Db = bt(4748);
+    const ab = {
       app: "notificationSettings:pushTargetsApp",
       browser: "notificationSettings:pushTargetsBrowser",
       msnPlay: "notificationSettings:pushTargetsMsnPlay"
     };
 
-    function LM() {
+    function Qb() {
       const {
-        t: bb
-      } = (0, Vb.C)(), wb = (0, gM.d)(), {
-        mobilePushNotificationsCanAsk: Mb
-      } = (0, jb.o)(["mobilePushNotificationsCanAsk"]), [Hb, pb] = (0, eb.useState)(null), [gb, lb] = (0, eb.useState)(!1), [Ib, Ub] = (0, eb.useState)(null), [tb, Cb] = (0, eb.useState)(!1), Eb = (0, eb.useCallback)((() => {
-        (0, pM.c)().then((bb => {
-          wb.current && (pb(bb), lb(!1))
-        })).catch((bb => {
-          console.error("Failed to load push notification targets:", bb), wb.current && lb(!0)
+        t: tt
+      } = (0, Wt.J)(), jt = (0, Db.e)(), {
+        mobilePushNotificationsCanAsk: bt
+      } = (0, Nt.m)(["mobilePushNotificationsCanAsk"]), [qt, Kt] = (0, dt.useState)(null), [Dt, Qt] = (0, dt.useState)(!1), [Jt, pt] = (0, dt.useState)(null), [It, Tt] = (0, dt.useState)(!1), nt = (0, dt.useCallback)((() => {
+        (0, Kb.c)().then((tt => {
+          jt.current && (Kt(tt), Qt(!1))
+        })).catch((tt => {
+          console.error("Failed to load push notification targets:", tt), jt.current && Qt(!0)
         }))
-      }), [wb]), Fb = (0, eb.useCallback)((() => {
-        (0, VM.h)().then((bb => {
-          wb.current && Ub((() => bb))
+      }), [jt]), ot = (0, dt.useCallback)((() => {
+        (0, Wb.e)().then((tt => {
+          jt.current && pt((() => tt))
         }))
-      }), [wb]);
-      (0, eb.useEffect)((() => {
-        Eb()
-      }), [Eb]), (0, eb.useEffect)((() => {
-        Fb()
-      }), [Fb, Mb]), (0, HM.e)(pM.g, Eb);
-      const Bb = null === Hb ? [] : Object.keys(lM).filter((bb => Hb[bb] > 0));
-      return (0, Ob.jsxs)("div", {
+      }), [jt]);
+      (0, dt.useEffect)((() => {
+        nt()
+      }), [nt]), (0, dt.useEffect)((() => {
+        ot()
+      }), [ot, bt]), (0, qb.g)(Kb.i, nt);
+      const rt = null === qt ? [] : Object.keys(ab).filter((tt => qt[tt] > 0));
+      return (0, Vt.jsxs)("div", {
         className: "SettingBox PushNotificationSettings",
-        children: [(0, Ob.jsx)("div", {
+        children: [(0, Vt.jsx)("div", {
           className: "SliderText",
-          children: bb("notificationSettings:pushNotifications")
-        }), null === Hb && gb && (0, Ob.jsx)("div", {
+          children: tt("notificationSettings:pushNotifications")
+        }), null === qt && Dt && (0, Vt.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: bb("notificationSettings:pushTargetsLoadFailed")
-        }), null !== Hb && 0 === Bb.length && (0, Ob.jsx)("div", {
+          children: tt("notificationSettings:pushTargetsLoadFailed")
+        }), null !== qt && 0 === rt.length && (0, Vt.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: bb("notificationSettings:pushTargetsNone")
-        }), Bb.length > 0 && (0, Ob.jsx)("ul", {
+          children: tt("notificationSettings:pushTargetsNone")
+        }), rt.length > 0 && (0, Vt.jsx)("ul", {
           className: "PushNotificationSettingsTargets",
-          children: Bb.map((wb => {
-            var Mb;
-            return (0, Ob.jsx)("li", {
-              children: bb(lM[wb], {
-                count: null !== (Mb = null === Hb || void 0 === Hb ? void 0 : Hb[wb]) && void 0 !== Mb ? Mb : 0
+          children: rt.map((jt => {
+            var bt;
+            return (0, Vt.jsx)("li", {
+              children: tt(ab[jt], {
+                count: null !== (bt = null === qt || void 0 === qt ? void 0 : qt[jt]) && void 0 !== bt ? bt : 0
               })
-            }, wb)
+            }, jt)
           }))
-        }), null !== Ib && (0, Ob.jsx)(Lb.f, {
+        }), null !== Jt && (0, Vt.jsx)(Ct.f, {
           className: "PushNotificationSettingsButton",
-          loading: tb,
+          loading: It,
           onClick: () => {
-            Cb(!0), Ib().catch((bb => {
-              console.error("Failed to turn on push notifications:", bb)
+            Tt(!0), Jt().catch((tt => {
+              console.error("Failed to turn on push notifications:", tt)
             })).finally((() => {
-              wb.current && (Cb(!1), Fb())
+              jt.current && (Tt(!1), ot())
             }))
           },
-          children: bb("notificationSettings:pushTurnOn")
+          children: tt("notificationSettings:pushTurnOn")
         })]
       })
     }
-    var IM = Mb(3708),
-      OM = Mb(3426),
-      UM = Mb(2062),
-      tM = Mb(43);
-    async function CM() {
-      return "dailyDropReminderAsked_" + (await Db.userContextManager.getCurrentUserContext()).whamm
+    var Cb = bt(3591),
+      Jb = bt(3277),
+      Vb = bt(2001),
+      pb = bt(27);
+    async function Ib() {
+      return "dailyDropReminderAsked_" + (await Mt.userContextManager.getCurrentUserContext()).whamm
     }
 
-    function EM(bb) {
-      return async function(bb) {
-        if (bb.remindersOn || (0, jb.e)(jb.c.get("gameState"))) return null;
-        const wb = await CM();
-        if (null !== tM.i.getItem(wb)) return null;
-        const [Mb, eb] = await Promise.all([(0, VM.h)().catch((bb => (console.error("Couldn't tell whether this device can take push notifications:", bb), null))), FM()]);
-        if (null === Mb && !eb) return null;
-        if (null !== Mb && ((0, OM.e)() || (0, VM.j)())) return null;
+    function Tb(tt) {
+      return async function(tt) {
+        if (tt.remindersOn || (0, Nt.g)(Nt.e.get("gameState"))) return null;
+        const jt = await Ib();
+        if (null !== pb.f.getItem(jt)) return null;
+        const [bt, dt] = await Promise.all([(0, Wb.e)().catch((tt => (console.error("Couldn't tell whether this device can take push notifications:", tt), null))), nb()]);
+        if (null === bt && !dt) return null;
+        if (null !== bt && ((0, Jb.d)() || (0, Wb.h)())) return null;
         return {
-          askedKey: wb,
-          requester: Mb
+          askedKey: jt,
+          requester: bt
         }
-      }(bb).catch((bb => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", bb), null)))
+      }(tt).catch((tt => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", tt), null)))
     }
 
-    function FM() {
-      return (0, pM.c)().then((bb => bb.app + bb.browser + bb.msnPlay > 0), (bb => (console.error("Couldn't tell where push notifications reach this account:", bb), !0)))
+    function nb() {
+      return (0, Kb.c)().then((tt => tt.app + tt.browser + tt.msnPlay > 0), (tt => (console.error("Couldn't tell where push notifications reach this account:", tt), !0)))
     }
-    async function BM(bb) {
-      const wb = (0, IM.z)({
+    async function ob(tt) {
+      const jt = (0, Cb.z)({
           remindersOn: !0
         }),
-        Mb = null === bb ? Promise.resolve() : bb(),
-        [eb, Hb] = await Promise.allSettled([wb, Mb]);
-      "rejected" === eb.status && console.error("Failed to turn on Lucky Skin Block reminders:", eb.reason), "rejected" === Hb.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", Hb.reason), "rejected" !== eb.status && "rejected" !== Hb.status || UM.j.showMessage({
+        bt = null === tt ? Promise.resolve() : tt(),
+        [dt, qt] = await Promise.allSettled([jt, bt]);
+      "rejected" === dt.status && console.error("Failed to turn on Lucky Skin Block reminders:", dt.reason), "rejected" === qt.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", qt.reason), "rejected" !== dt.status && "rejected" !== qt.status || Vb.l.showMessage({
         translationKey: "dailyDrop:remindFailed"
       })
     }
-    const sM = {
+    const rb = {
         toastAndTray: {
           label: "notificationSettings:friendRequestsAll",
           info: "notificationSettings:friendRequestsAllInfo"
@@ -1543,7 +1543,7 @@ export const modules = {
           info: "notificationSettings:friendRequestsOffInfo"
         }
       },
-      mM = {
+      ib = {
         remindersOn: {
           label: "dailyDrop:settingReminders",
           reportAs: "reminders"
@@ -1554,401 +1554,401 @@ export const modules = {
         }
       };
 
-    function hM(bb) {
+    function Rb(tt) {
       let {
-        setting: wb,
-        value: Mb
-      } = bb;
+        setting: jt,
+        value: bt
+      } = tt;
       const {
-        t: Hb
-      } = (0, Vb.C)(), gb = (0, gM.d)(), [lb, Lb] = (0, eb.useState)(null), [Ib, Ub] = (0, eb.useState)(!1), [tb, Cb] = (0, eb.useState)(null);
-      return (0, eb.useEffect)((() => {
-        "remindersOn" === wb && (0, VM.h)().then((bb => {
-          gb.current && Cb((() => bb))
-        }), (bb => {
-          console.error("Couldn't tell whether this device can take push notifications:", bb)
+        t: qt
+      } = (0, Wt.J)(), Dt = (0, Db.e)(), [Qt, Ct] = (0, dt.useState)(null), [Jt, pt] = (0, dt.useState)(!1), [It, Tt] = (0, dt.useState)(null);
+      return (0, dt.useEffect)((() => {
+        "remindersOn" === jt && (0, Wb.e)().then((tt => {
+          Dt.current && Tt((() => tt))
+        }), (tt => {
+          console.error("Couldn't tell whether this device can take push notifications:", tt)
         }))
-      }), [wb, gb]), (0, Ob.jsx)(xb.d, {
-        className: pb()({
-          DailyDropSettingFailed: Ib
+      }), [jt, Dt]), (0, Vt.jsx)(Yt.e, {
+        className: Kt()({
+          DailyDropSettingFailed: Jt
         }),
-        label: Hb(mM[wb].label),
-        checked: null !== lb && void 0 !== lb ? lb : Mb,
-        note: Ib ? Hb("dailyDrop:settingFailed") : void 0,
-        onClick: bb => {
-          null === lb && (Lb(bb), Ub(!1), bb && null !== tb && tb().catch((bb => {
-            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", bb)
-          })), (0, IM.v)("daily_drop.setting", `${mM[wb].reportAs}_${bb?"on":"off"}`), "remindersOn" === wb && CM().then((bb => {
-            tM.i.setItem(bb, !0)
-          }), (bb => {
-            console.error("Failed to keep the Lucky Skin Block reminders choice:", bb)
-          })), (0, IM.z)("hidden" === wb ? {
-            hidden: bb
+        label: qt(ib[jt].label),
+        checked: null !== Qt && void 0 !== Qt ? Qt : bt,
+        note: Jt ? qt("dailyDrop:settingFailed") : void 0,
+        onClick: tt => {
+          null === Qt && (Ct(tt), pt(!1), tt && null !== It && It().catch((tt => {
+            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", tt)
+          })), (0, Cb.v)("daily_drop.setting", `${ib[jt].reportAs}_${tt?"on":"off"}`), "remindersOn" === jt && Ib().then((tt => {
+            pb.f.setItem(tt, !0)
+          }), (tt => {
+            console.error("Failed to keep the Lucky Skin Block reminders choice:", tt)
+          })), (0, Cb.z)("hidden" === jt ? {
+            hidden: tt
           } : {
-            remindersOn: bb
-          }).catch((bb => {
-            console.error(`Failed to save the Lucky Skin Block's ${wb} setting:`, bb), gb.current && Ub(!0)
+            remindersOn: tt
+          }).catch((tt => {
+            console.error(`Failed to save the Lucky Skin Block's ${jt} setting:`, tt), Dt.current && pt(!0)
           })).finally((() => {
-            gb.current && Lb(null)
+            Dt.current && Ct(null)
           })))
         }
       })
     }
-    const zM = (0, eb.memo)((function() {
+    const zb = (0, dt.memo)((function() {
       const {
-        t: bb
-      } = (0, Vb.C)(), {
-        clientEscMenuOptions: wb
-      } = (0, jb.o)(["clientEscMenuOptions"]), {
-        userContext: Mb
-      } = (0, Cb.e)(), eb = Mb.dailyDrop;
-      return (0, Ob.jsxs)("div", {
+        t: tt
+      } = (0, Wt.J)(), {
+        clientEscMenuOptions: jt
+      } = (0, Nt.m)(["clientEscMenuOptions"]), {
+        userContext: bt
+      } = (0, Tt.d)(), dt = bt.dailyDrop;
+      return (0, Vt.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [Bb.featureFlags.useSocialFeatures && (0, Ob.jsx)(xb.f, {
-          label: bb("notificationSettings:friendRequests"),
-          options: eM.d.map((wb => ({
-            value: wb,
-            label: bb(sM[wb].label)
+        children: [rt.featureFlags.useSocialFeatures && (0, Vt.jsx)(Yt.g, {
+          label: tt("notificationSettings:friendRequests"),
+          options: db.e.map((jt => ({
+            value: jt,
+            label: tt(rb[jt].label)
           }))),
-          value: wb.friendRequestNotifications,
-          onChange: bb => {
-            jb.c.setClientEscMenuOptions({
-              friendRequestNotifications: bb
+          value: jt.friendRequestNotifications,
+          onChange: tt => {
+            Nt.e.setClientEscMenuOptions({
+              friendRequestNotifications: tt
             })
           },
-          circleInfoText: (0, Ob.jsx)("div", {
+          circleInfoText: (0, Vt.jsx)("div", {
             className: "NotificationSettingLevelsInfo",
-            children: eM.d.map((wb => (0, Ob.jsxs)("div", {
-              children: [(0, Ob.jsx)("b", {
-                children: bb(sM[wb].label)
-              }), ": ", bb(sM[wb].info)]
-            }, wb)))
+            children: db.e.map((jt => (0, Vt.jsxs)("div", {
+              children: [(0, Vt.jsx)("b", {
+                children: tt(rb[jt].label)
+              }), ": ", tt(rb[jt].info)]
+            }, jt)))
           })
-        }), null !== eb && (0, Ob.jsxs)(Ob.Fragment, {
-          children: [(0, Ob.jsx)(hM, {
+        }), null !== dt && (0, Vt.jsxs)(Vt.Fragment, {
+          children: [(0, Vt.jsx)(Rb, {
             setting: "remindersOn",
-            value: eb.remindersOn
-          }), (0, Ob.jsx)(hM, {
+            value: dt.remindersOn
+          }), (0, Vt.jsx)(Rb, {
             setting: "hidden",
-            value: eb.hidden
+            value: dt.hidden
           })]
-        }), (0, Ob.jsx)(LM, {})]
+        }), (0, Vt.jsx)(Qb, {})]
       })
     }));
-    var XM = Mb(5347),
-      xM = Mb(225),
-      jM = Mb(361),
-      KM = Mb(7848),
-      rM = Mb(4843),
-      RM = Mb(35260),
-      DM = Mb(661),
-      cM = Mb(29);
-    var YM = Mb(698),
-      ZM = Mb(5198);
-    const fM = new Map([
+    var lb = bt(5262),
+      Bb = bt(182),
+      Yb = bt(319),
+      Nb = bt(7629),
+      vb = bt(4710),
+      Ob = bt(35372),
+      Sb = bt(645),
+      Mb = bt(19);
+    var Hb = bt(670),
+      cb = bt(5092);
+    const sb = new Map([
       ["chunkHorizAddDist", "horizontal"],
       ["chunkVertAddDist", "vertical"]
     ]);
 
-    function AM(bb) {
-      return fM.has(bb) ? sb.gameBridge.lookup("FX", null) : null
+    function mb(tt) {
+      return sb.has(tt) ? it.gameBridge.lookup("bY", null) : null
     }
 
-    function WM(bb) {
-      if (!(0, DM.K)(jb.c.get("clientEscMenuOptions")[bb])) return jb.c.get("clientEscMenuOptions")[bb];
-      const wb = AM(bb);
-      return null !== wb ? wb[fM.get(bb)] : tM.i.getItem(bb)
+    function eb(tt) {
+      if (!(0, Sb.C)(Nt.e.get("clientEscMenuOptions")[tt])) return Nt.e.get("clientEscMenuOptions")[tt];
+      const jt = mb(tt);
+      return null !== jt ? jt[sb.get(tt)] : pb.f.getItem(tt)
     }
 
-    function JM(bb, wb) {
-      if ("useTouchControls" === bb) return void(0, ZM.c)(wb);
-      bb in jb.c.get("clientEscMenuOptions") && jb.c.setClientEscMenuOptions({
-        [bb]: wb
+    function Ub(tt, jt) {
+      if ("useTouchControls" === tt) return void(0, cb.d)(jt);
+      tt in Nt.e.get("clientEscMenuOptions") && Nt.e.setClientEscMenuOptions({
+        [tt]: jt
       });
-      const Mb = AM(bb);
-      null !== Mb && sb.gameBridge.send("setChunkAddDistance", {
-        ...Mb,
-        [fM.get(bb)]: wb
-      }), tM.i.setItem(bb, wb)
+      const bt = mb(tt);
+      null !== bt && it.gameBridge.send("setChunkAddDistance", {
+        ...bt,
+        [sb.get(tt)]: jt
+      }), pb.f.setItem(tt, jt)
     }
-    var SM = Mb(5273),
-      NM = Mb(35266),
-      vM = Mb(35270),
-      QM = Mb(5340),
-      GM = Mb(35285);
+    var Gb = bt(5173),
+      xb = bt(35377),
+      hb = bt(35386),
+      Zb = bt(5257),
+      Pb = bt(35399);
 
-    function qM(bb) {
-      var wb, Hb, gb, lb;
+    function ub(tt) {
+      var jt, qt, Dt, Qt;
       let {
-        minChunkAddDist: Lb,
-        getValue: Ib,
-        onChange: Ub,
-        setApplySettingsCallback: tb
-      } = bb;
+        minChunkAddDist: Ct,
+        getValue: Jt,
+        onChange: pt,
+        setApplySettingsCallback: It
+      } = tt;
       const {
-        t: Cb
-      } = (0, Vb.C)(), {
-        clientEscMenuOptions: Fb
-      } = (0, jb.o)(["clientEscMenuOptions", "showDistantNametags"]), sb = (0, eb.useRef)(Ib("showFog")), mb = (0, eb.useRef)(Fb.antiAliasing), hb = (0, eb.useRef)(Fb.useWebGpu), [zb, Xb] = (0, eb.useState)(null), [rb, Rb] = (0, eb.useState)(!1), [Db, cb] = (0, eb.useState)((() => (0, rM.g)(Bb.featureFlags.settings.canUseShaderPacks))), [Yb] = (0, eb.useState)((() => jb.c.isWebGpuDefaultOff())), [Zb] = (0, eb.useState)(jM.j), [fb, Ab] = (0, eb.useState)(!1);
-      (0, eb.useEffect)((() => {
-        const bb = () => {
-          Ab((0, vM.r)())
+        t: Tt
+      } = (0, Wt.J)(), {
+        clientEscMenuOptions: ot
+      } = (0, Nt.m)(["clientEscMenuOptions", "showDistantNametags"]), it = (0, dt.useRef)(Jt("showFog")), Rt = (0, dt.useRef)(ot.antiAliasing), zt = (0, dt.useRef)(ot.useWebGpu), [lt, Bt] = (0, dt.useState)(null), [Ot, St] = (0, dt.useState)(!1), [Mt, Ht] = (0, dt.useState)((() => (0, vb.g)(rt.featureFlags.settings.canUseShaderPacks))), [ct] = (0, dt.useState)((() => Nt.e.isWebGpuDefaultOff())), [st] = (0, dt.useState)(Yb.o), [mt, et] = (0, dt.useState)(!1);
+      (0, dt.useEffect)((() => {
+        const tt = () => {
+          et((0, hb.p)())
         };
-        return bb(), (0, vM.z)(bb)
-      }), []), (0, HM.e)("appManagerUpdated|clientEscMenuOptions", (() => {
-        Ab((0, vM.r)())
+        return tt(), (0, hb.w)(tt)
+      }), []), (0, qb.g)("appManagerUpdated|clientEscMenuOptions", (() => {
+        et((0, hb.p)())
       }));
-      const [Wb] = (0, eb.useState)((() => !0 === tM.i.getItem(Zw.mc))), [Jb] = (0, eb.useState)((() => jb.c.isWebGpuOnStored()));
-      (0, eb.useEffect)((() => {
-        let bb = !1;
-        return (0, Bb.hasUsableWebGpuAdapter)().then((async wb => {
-          const Mb = Wb || Jb,
-            eb = !wb && YM.I && await (0, GM.g)(Mb);
-          bb || (Xb(wb || eb), Rb(eb))
-        })), (0, rM.l)(Bb.featureFlags.settings.canUseShaderPacks) && (0, KM.g)().then((async wb => {
-          const eb = null !== wb && await async function(bb) {
+      const [Ut] = (0, dt.useState)((() => !0 === pb.f.getItem(cj.rc))), [Gt] = (0, dt.useState)((() => Nt.e.isWebGpuOnStored()));
+      (0, dt.useEffect)((() => {
+        let tt = !1;
+        return (0, rt.hasUsableWebGpuAdapter)().then((async jt => {
+          const bt = Ut || Gt,
+            dt = !jt && Hb.C && await (0, Pb.f)(bt);
+          tt || (Bt(jt || dt), St(dt))
+        })), (0, vb.j)(rt.featureFlags.settings.canUseShaderPacks) && (0, Nb.h)().then((async jt => {
+          const dt = null !== jt && await async function(tt) {
             const [{
-              isShaderPackActive: wb
+              isShaderPackActive: jt
             }, {
-              loadPageShaderPackCompiler: eb
-            }] = await Promise.all([Mb.e(160).then((() => Mb(7840))), Promise.all([Mb.e(91), Mb.e(157), Mb.e(159)]).then((() => Mb(7798)))]);
-            return wb(bb, await eb())
-          }(wb);
-          bb || cb(eb)
+              loadPageShaderPackCompiler: dt
+            }] = await Promise.all([bt.e(160).then((() => bt(7620))), Promise.all([bt.e(91), bt.e(157), bt.e(159)]).then((() => bt(7575)))]);
+            return jt(tt, await dt())
+          }(jt);
+          tt || Ht(dt)
         })), () => {
-          bb = !0
+          tt = !0
         }
-      }), [Wb, Jb]);
-      const Sb = (!(Db && !Wb) || !rb) && zb,
-        Nb = function(bb, wb, Mb, eb, Hb) {
-          return (0, RM.e)(Mb, eb) && !0 === wb ? {
+      }), [Ut, Gt]);
+      const xt = (!(Mt && !Ut) || !Ot) && lt,
+        ht = function(tt, jt, bt, dt, qt) {
+          return (0, Ob.d)(bt, dt) && !0 === jt ? {
             translationKey: "settingsMenu:newWebGpuForcedOnByShaderPack",
             checked: !0,
             disabled: !0
           } : {
-            translationKey: !1 !== wb ? "settingsMenu:newWebGpu" : Hb ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
-            checked: bb && !1 !== wb,
-            disabled: !0 !== wb
+            translationKey: !1 !== jt ? "settingsMenu:newWebGpu" : qt ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
+            checked: tt && !1 !== jt,
+            disabled: !0 !== jt
           }
-        }(Fb.useWebGpu, Sb, Db, Yb, Zb),
-        vb = (Fb.useWebGpu || (0, RM.e)(Db, Yb)) && Db && !0 === Sb,
-        Qb = (0, Eb.k)("lightingOverride"),
-        Gb = !(0, DM.K)(Qb);
-      let qb = "settingsMenu:enableLighting";
-      Gb && (qb = Qb ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
-      const ab = bb => {
-          var wb, Mb, eb;
-          const Hb = null !== (wb = bb.showFog) && void 0 !== wb ? wb : Ib("showFog"),
-            pb = null !== (Mb = bb.antiAliasing) && void 0 !== Mb ? Mb : Fb.antiAliasing,
-            Vb = null !== (eb = bb.useWebGpu) && void 0 !== eb ? eb : Fb.useWebGpu,
-            gb = !YM.I && Hb !== sb.current || pb !== mb.current || Vb !== hb.current;
-          tb(gb ? () => xb.l : null)
+        }(ot.useWebGpu, xt, Mt, ct, st),
+        Zt = (ot.useWebGpu || (0, Ob.d)(Mt, ct)) && Mt && !0 === xt,
+        Pt = (0, nt.h)("lightingOverride"),
+        ut = !(0, Sb.C)(Pt);
+      let gt = "settingsMenu:enableLighting";
+      ut && (gt = Pt ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
+      const Xt = tt => {
+          var jt, bt, dt;
+          const qt = null !== (jt = tt.showFog) && void 0 !== jt ? jt : Jt("showFog"),
+            Kt = null !== (bt = tt.antiAliasing) && void 0 !== bt ? bt : ot.antiAliasing,
+            Wt = null !== (dt = tt.useWebGpu) && void 0 !== dt ? dt : ot.useWebGpu,
+            Dt = !Hb.C && qt !== it.current || Kt !== Rt.current || Wt !== zt.current;
+          It(Dt ? () => Yt.m : null)
         },
-        ib = (0, Eb.k)("fogChunkDistanceOverride"),
-        ub = (0, Eb.k)("fogBlockDistanceOverride"),
-        db = !(0, DM.K)(ib) || !(0, DM.K)(ub),
-        Pb = db ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
-        [nb, yb] = (0, XM.d)(Lb),
-        [ob, Tb] = (0, QM.i)(Lb),
-        kb = Cb("settingsMenu:chunkLoadDistanceDeviceLimit"),
-        bw = ob < nb,
-        ww = Math.min(null !== (wb = Ib("chunkHorizAddDist")) && void 0 !== wb ? wb : Lb[0], ob),
-        Mw = !db && function(bb, wb) {
-          return !0 === bb.showFog && bb.fogChunkDistance > wb
-        }(Fb, ww);
-      return (0, Ob.jsxs)("div", {
+        Et = (0, nt.h)("fogChunkDistanceOverride"),
+        Ft = (0, nt.h)("fogBlockDistanceOverride"),
+        yt = !(0, Sb.C)(Et) || !(0, Sb.C)(Ft),
+        Lt = yt ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
+        [kt, ft] = (0, lb.f)(Ct),
+        [wt, At] = (0, Zb.f)(Ct),
+        tj = Tt("settingsMenu:chunkLoadDistanceDeviceLimit"),
+        jj = wt < kt,
+        bj = Math.min(null !== (jt = Jt("chunkHorizAddDist")) && void 0 !== jt ? jt : Ct[0], wt),
+        dj = !yt && function(tt, jt) {
+          return !0 === tt.showFog && tt.fogChunkDistance > jt
+        }(ot, bj);
+      return (0, Vt.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [(0, Ob.jsx)(xb.j, {
-          name: Cb("settingsMenu:horizontalChunkLoadDistance"),
-          min: Lb[0],
-          max: nb,
-          selectableMax: ob,
-          cappedNote: kb,
+        children: [(0, Vt.jsx)(Yt.j, {
+          name: Tt("settingsMenu:horizontalChunkLoadDistance"),
+          min: Ct[0],
+          max: kt,
+          selectableMax: wt,
+          cappedNote: tj,
           step: 1,
-          initValue: ww,
-          onChange: bb => {
-            !0 === Ib("showFog") && bb < Ib("fogChunkDistance") && Ub("fogChunkDistance", bb), Ub("chunkHorizAddDist", bb), cM.k.iI("updatedChunkLoadDist")
+          initValue: bj,
+          onChange: tt => {
+            !0 === Jt("showFog") && tt < Jt("fogChunkDistance") && pt("fogChunkDistance", tt), pt("chunkHorizAddDist", tt), Mb.k.kC("updatedChunkLoadDist")
           },
-          circleInfoText: Cb("settingsMenu:chunkLoadDistanceInfo")
-        }), (0, Ob.jsx)(xb.j, {
-          name: Cb("settingsMenu:verticalChunkLoadDistance"),
-          min: Lb[1],
-          max: yb,
-          selectableMax: Tb,
-          cappedNote: bw ? void 0 : kb,
+          circleInfoText: Tt("settingsMenu:chunkLoadDistanceInfo")
+        }), (0, Vt.jsx)(Yt.j, {
+          name: Tt("settingsMenu:verticalChunkLoadDistance"),
+          min: Ct[1],
+          max: ft,
+          selectableMax: At,
+          cappedNote: jj ? void 0 : tj,
           step: 1,
-          initValue: Math.min(null !== (Hb = Ib("chunkVertAddDist")) && void 0 !== Hb ? Hb : Lb[1], Tb),
-          onChange: bb => {
-            Ub("chunkVertAddDist", bb), cM.k.iI("updatedChunkLoadDist")
+          initValue: Math.min(null !== (qt = Jt("chunkVertAddDist")) && void 0 !== qt ? qt : Ct[1], At),
+          onChange: tt => {
+            pt("chunkVertAddDist", tt), Mb.k.kC("updatedChunkLoadDist")
           },
-          circleInfoText: Cb("settingsMenu:chunkLoadDistanceInfo"),
+          circleInfoText: Tt("settingsMenu:chunkLoadDistanceInfo"),
           className: "VerticalChunkLoadSlider"
-        }), (0, Ob.jsx)(xb.d, {
-          label: Cb("settingsMenu:chunkFadeIn"),
-          checked: Fb.chunkFadeIn,
-          onClick: bb => {
-            jb.c.setClientEscMenuOptions({
-              chunkFadeIn: bb
+        }), (0, Vt.jsx)(Yt.e, {
+          label: Tt("settingsMenu:chunkFadeIn"),
+          checked: ot.chunkFadeIn,
+          onClick: tt => {
+            Nt.e.setClientEscMenuOptions({
+              chunkFadeIn: tt
             })
           },
-          circleInfoText: Cb("settingsMenu:chunkFadeInInfo")
-        }), Kb.devTools.supports("chunkBorders") && (0, Ob.jsx)(xb.d, {
-          label: Cb("settingsMenu:showChunkBorders"),
-          checked: Fb.showChunkBorders,
-          onClick: bb => {
-            jb.c.setClientEscMenuOptions({
-              showChunkBorders: bb
+          circleInfoText: Tt("settingsMenu:chunkFadeInInfo")
+        }), vt.devTools.supports("chunkBorders") && (0, Vt.jsx)(Yt.e, {
+          label: Tt("settingsMenu:showChunkBorders"),
+          checked: ot.showChunkBorders,
+          onClick: tt => {
+            Nt.e.setClientEscMenuOptions({
+              showChunkBorders: tt
             })
           },
-          circleInfoText: Cb("settingsMenu:showChunkBordersInfo")
-        }), (0, Ob.jsx)(xb.d, {
-          label: Cb(qb),
-          checked: Fb.enableLighting,
-          onClick: bb => {
-            jb.c.setClientEscMenuOptions({
-              enableLighting: bb
+          circleInfoText: Tt("settingsMenu:showChunkBordersInfo")
+        }), (0, Vt.jsx)(Yt.e, {
+          label: Tt(gt),
+          checked: ot.enableLighting,
+          onClick: tt => {
+            Nt.e.setClientEscMenuOptions({
+              enableLighting: tt
             })
           },
-          disabled: Gb
-        }), (0, Ob.jsxs)("div", {
+          disabled: ut
+        }), (0, Vt.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, Ob.jsx)(xb.d, {
-            label: Cb(Pb),
-            checked: Fb.showFog,
-            onClick: bb => {
-              ab({
-                showFog: bb
-              }), jb.c.setClientEscMenuOptions({
-                showFog: bb
+          children: [(0, Vt.jsx)(Yt.e, {
+            label: Tt(Lt),
+            checked: ot.showFog,
+            onClick: tt => {
+              Xt({
+                showFog: tt
+              }), Nt.e.setClientEscMenuOptions({
+                showFog: tt
               })
             },
-            disabled: db,
-            className: pb()({
-              SettingBoxWarning: Mw
+            disabled: yt,
+            className: Kt()({
+              SettingBoxWarning: dj
             })
-          }), (0, Ob.jsx)(xb.j, {
-            name: Cb("settingsMenu:fogChunkDistance"),
-            min: Lb[0],
-            max: xM.e.maxChunkHorizAddDistance,
+          }), (0, Vt.jsx)(Yt.j, {
+            name: Tt("settingsMenu:fogChunkDistance"),
+            min: Ct[0],
+            max: Bb.e.maxChunkHorizAddDistance,
             step: 1,
-            initValue: null !== (gb = Fb.fogChunkDistance) && void 0 !== gb ? gb : Lb[0],
-            onChange: bb => {
-              jb.c.setClientEscMenuOptions({
-                fogChunkDistance: bb
-              }), cM.k.iI("fogChunkDistanceChanged", bb)
+            initValue: null !== (Dt = ot.fogChunkDistance) && void 0 !== Dt ? Dt : Ct[0],
+            onChange: tt => {
+              Nt.e.setClientEscMenuOptions({
+                fogChunkDistance: tt
+              }), Mb.k.kC("fogChunkDistanceChanged", tt)
             },
-            circleInfoText: Cb("settingsMenu:fogChunkDistanceInfo"),
-            disabled: db || !1 === Ib("showFog"),
-            className: pb()({
-              SettingBoxWarning: Mw
+            circleInfoText: Tt("settingsMenu:fogChunkDistanceInfo"),
+            disabled: yt || !1 === Jt("showFog"),
+            className: Kt()({
+              SettingBoxWarning: dj
             })
-          }), Mw && (0, Ob.jsx)("div", {
+          }), dj && (0, Vt.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
-            children: Cb("settingsMenu:fogChunkDistanceInfo")
+            children: Tt("settingsMenu:fogChunkDistanceInfo")
           })]
-        }), !YM.I && (0, Ob.jsx)(xb.d, {
-          label: Cb(vb ? "settingsMenu:disableBlockTextureAtlasUnavailableWithShaderPack" : "settingsMenu:disableBlockTextureAtlas"),
-          checked: !vb && Fb.disableTexAtlas,
-          onClick: bb => {
-            jb.c.setClientEscMenuOptions({
-              disableTexAtlas: bb
+        }), !Hb.C && (0, Vt.jsx)(Yt.e, {
+          label: Tt(Zt ? "settingsMenu:disableBlockTextureAtlasUnavailableWithShaderPack" : "settingsMenu:disableBlockTextureAtlas"),
+          checked: !Zt && ot.disableTexAtlas,
+          onClick: tt => {
+            Nt.e.setClientEscMenuOptions({
+              disableTexAtlas: tt
             })
           },
-          circleInfoText: Cb("settingsMenu:disableBlockTextureAtlasInfo"),
-          disabled: vb
-        }), (0, Ob.jsx)(xb.j, {
-          name: Cb("settingsMenu:fieldOfView"),
+          circleInfoText: Tt("settingsMenu:disableBlockTextureAtlasInfo"),
+          disabled: Zt
+        }), (0, Vt.jsx)(Yt.j, {
+          name: Tt("settingsMenu:fieldOfView"),
           min: 50,
           max: 160,
           step: 1,
-          initValue: Fb.cameraFOV,
-          onChange: bb => {
-            jb.c.setClientEscMenuOptions({
-              cameraFOV: bb
+          initValue: ot.cameraFOV,
+          onChange: tt => {
+            Nt.e.setClientEscMenuOptions({
+              cameraFOV: tt
             })
           }
-        }), (0, Ob.jsx)(xb.d, {
-          label: Cb("settingsMenu:disableViewBobbing"),
-          checked: Fb.disableBobbing,
-          onClick: bb => {
-            jb.c.setClientEscMenuOptions({
-              disableBobbing: bb
+        }), (0, Vt.jsx)(Yt.e, {
+          label: Tt("settingsMenu:disableViewBobbing"),
+          checked: ot.disableBobbing,
+          onClick: tt => {
+            Nt.e.setClientEscMenuOptions({
+              disableBobbing: tt
             })
           },
-          circleInfoText: Cb("settingsMenu:disableViewBobbingInfo")
-        }), (0, Ob.jsx)(xb.d, {
-          label: Cb("settingsMenu:antiAliasing"),
-          checked: Fb.antiAliasing,
-          onClick: bb => {
-            ab({
-              antiAliasing: bb
-            }), (0, SM.g)("antiAliasing"), jb.c.setClientEscMenuOptions({
-              antiAliasing: bb
+          circleInfoText: Tt("settingsMenu:disableViewBobbingInfo")
+        }), (0, Vt.jsx)(Yt.e, {
+          label: Tt("settingsMenu:antiAliasing"),
+          checked: ot.antiAliasing,
+          onClick: tt => {
+            Xt({
+              antiAliasing: tt
+            }), (0, Gb.e)("antiAliasing"), Nt.e.setClientEscMenuOptions({
+              antiAliasing: tt
             })
           },
-          circleInfoText: Cb("settingsMenu:antiAliasingInfo")
-        }), (0, Ob.jsx)(xb.j, {
-          name: Cb("settingsMenu:pixelScale"),
+          circleInfoText: Tt("settingsMenu:antiAliasingInfo")
+        }), (0, Vt.jsx)(Yt.j, {
+          name: Tt("settingsMenu:pixelScale"),
           min: 1,
           max: 8,
           step: 1,
-          initValue: null !== (lb = Fb.pixelScale) && void 0 !== lb ? lb : 1,
-          onChange: bb => {
-            (bb !== jb.c.get("clientEscMenuOptions").pixelScale || (0, vM.o)()) && (0, SM.g)("pixelScale"), jb.c.setClientEscMenuOptions({
-              pixelScale: bb
+          initValue: null !== (Qt = ot.pixelScale) && void 0 !== Qt ? Qt : 1,
+          onChange: tt => {
+            (tt !== Nt.e.get("clientEscMenuOptions").pixelScale || (0, hb.o)()) && (0, Gb.e)("pixelScale"), Nt.e.setClientEscMenuOptions({
+              pixelScale: tt
             })
           },
-          circleInfoText: Cb("settingsMenu:pixelScaleInfo"),
-          note: fb ? Cb("settingsMenu:pixelScaleLowered") : void 0,
-          format: bb => `${bb}x`
-        }), (0, Ob.jsx)(xb.d, {
-          label: Cb("settingsMenu:pixelSmoothing"),
-          checked: Fb.pixelSmoothing,
-          onClick: bb => {
-            jb.c.setClientEscMenuOptions({
-              pixelSmoothing: bb
+          circleInfoText: Tt("settingsMenu:pixelScaleInfo"),
+          note: mt ? Tt("settingsMenu:pixelScaleLowered") : void 0,
+          format: tt => `${tt}x`
+        }), (0, Vt.jsx)(Yt.e, {
+          label: Tt("settingsMenu:pixelSmoothing"),
+          checked: ot.pixelSmoothing,
+          onClick: tt => {
+            Nt.e.setClientEscMenuOptions({
+              pixelSmoothing: tt
             })
           },
-          circleInfoText: Cb("settingsMenu:pixelSmoothingInfo")
-        }), YM.I && (0, Ob.jsx)(xb.d, {
-          label: Cb("settingsMenu:distantNametags"),
-          checked: (0, NM.c)(),
-          onClick: bb => {
-            jb.c.set({
-              showDistantNametags: bb
+          circleInfoText: Tt("settingsMenu:pixelSmoothingInfo")
+        }), Hb.C && (0, Vt.jsx)(Yt.e, {
+          label: Tt("settingsMenu:distantNametags"),
+          checked: (0, xb.d)(),
+          onClick: tt => {
+            Nt.e.set({
+              showDistantNametags: tt
             })
           },
-          circleInfoText: Cb("settingsMenu:distantNametagsInfo")
-        }), (0, Ob.jsx)(xb.d, {
-          label: Cb(Nb.translationKey),
-          checked: Nb.checked,
-          onClick: bb => {
-            ab({
-              useWebGpu: bb
-            }), jb.c.setClientEscMenuOptions({
-              useWebGpu: bb
+          circleInfoText: Tt("settingsMenu:distantNametagsInfo")
+        }), (0, Vt.jsx)(Yt.e, {
+          label: Tt(ht.translationKey),
+          checked: ht.checked,
+          onClick: tt => {
+            Xt({
+              useWebGpu: tt
+            }), Nt.e.setClientEscMenuOptions({
+              useWebGpu: tt
             })
           },
-          circleInfoText: Cb("settingsMenu:newWebGpuInfo"),
-          disabled: Nb.disabled
+          circleInfoText: Tt("settingsMenu:newWebGpuInfo"),
+          disabled: ht.disabled
         })]
       })
     }
-    var aM = Mb(5270),
-      iM = Mb(10196),
-      uM = Mb(35289),
-      dM = Mb(10205),
-      PM = Mb(10258),
-      nM = Mb(35291);
-    const yM = {
+    var gb = bt(5170),
+      Xb = bt(10019),
+      Eb = bt(35406),
+      Fb = bt(10032),
+      yb = bt(10092),
+      Lb = bt(35412);
+    const kb = {
         color: 16777215,
         name: "white"
       },
-      oM = {
+      fb = {
         color: 0,
         name: "black"
       },
-      TM = [yM, {
+      wb = [kb, {
         color: 5046092,
         name: "green"
       }, {
@@ -1963,134 +1963,134 @@ export const modules = {
       }, {
         color: 16726843,
         name: "red"
-      }, oM],
-      kM = [oM, yM];
+      }, fb],
+      Ab = [fb, kb];
 
-    function be(bb) {
-      return `${bb} px`
+    function td(tt) {
+      return `${tt} px`
     }
 
-    function we(bb) {
-      return `${bb}%`
+    function jd(tt) {
+      return `${tt}%`
     }
 
-    function Me(bb) {
+    function bd(tt) {
       let {
-        settings: wb,
-        onChange: Mb
-      } = bb;
+        settings: jt,
+        onChange: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Vb.C)(), Hb = (bb, eb) => {
-        Mb((0, nM.q)(wb, bb, eb))
-      }, pb = function(bb, Mb) {
-        let eb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : be;
+        t: dt
+      } = (0, Wt.J)(), qt = (tt, dt) => {
+        bt((0, Lb.z)(jt, tt, dt))
+      }, Kt = function(tt, bt) {
+        let dt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : td;
         const {
-          min: pb,
-          max: Vb,
-          step: gb
-        } = nM.c[bb];
-        return (0, Ob.jsx)(xb.j, {
-          name: Mb,
-          min: pb,
-          max: Vb,
-          step: gb,
-          initValue: wb[bb],
-          format: eb,
-          onChange: wb => {
-            Hb(bb, wb)
+          min: Kt,
+          max: Wt,
+          step: Dt
+        } = Lb.d[tt];
+        return (0, Vt.jsx)(Yt.j, {
+          name: bt,
+          min: Kt,
+          max: Wt,
+          step: Dt,
+          initValue: jt[tt],
+          format: dt,
+          onChange: jt => {
+            qt(tt, jt)
           }
-        }, bb)
-      }, gb = (bb, Mb, pb) => (0, Ob.jsx)(PM.d, {
-        label: bb,
-        value: (0, nM.h)(wb[Mb]),
-        swatches: pb.map((bb => {
+        }, tt)
+      }, Dt = (tt, bt, Kt) => (0, Vt.jsx)(yb.b, {
+        label: tt,
+        value: (0, Lb.o)(jt[bt]),
+        swatches: Kt.map((tt => {
           let {
-            color: wb,
-            name: Mb
-          } = bb;
+            color: jt,
+            name: bt
+          } = tt;
           return {
-            colour: (0, nM.h)(wb),
-            label: eb(`crosshairSettings:color_${Mb}`)
+            colour: (0, Lb.o)(jt),
+            label: dt(`crosshairSettings:color_${bt}`)
           }
         })),
-        customLabel: eb("crosshairSettings:customColor"),
-        onChange: bb => {
-          const wb = (0, nM.n)(bb);
-          null !== wb && Hb(Mb, wb)
+        customLabel: dt("crosshairSettings:customColor"),
+        onChange: tt => {
+          const jt = (0, Lb.t)(tt);
+          null !== jt && qt(bt, jt)
         }
-      }), lb = ["lines", "dot", "circle"].filter((bb => wb[bb])), Lb = (bb, Mb, eb) => (0, Ob.jsx)(xb.d, {
-        label: Mb,
-        checked: wb[bb],
-        disabled: 1 === lb.length && lb[0] === bb,
-        circleInfoText: eb,
-        onClick: wb => {
-          Hb(bb, wb)
+      }), Qt = ["lines", "dot", "circle"].filter((tt => jt[tt])), Ct = (tt, bt, dt) => (0, Vt.jsx)(Yt.e, {
+        label: bt,
+        checked: jt[tt],
+        disabled: 1 === Qt.length && Qt[0] === tt,
+        circleInfoText: dt,
+        onClick: jt => {
+          qt(tt, jt)
         }
-      }, bb), Ib = "shapes" === wb.style;
-      return (0, Ob.jsxs)(Ob.Fragment, {
-        children: [(0, Ob.jsx)(xb.f, {
-          label: eb("crosshairSettings:style"),
+      }, tt), Jt = "shapes" === jt.style;
+      return (0, Vt.jsxs)(Vt.Fragment, {
+        children: [(0, Vt.jsx)(Yt.g, {
+          label: dt("crosshairSettings:style"),
           options: [{
             value: "classic",
-            label: eb("crosshairSettings:styleClassic")
+            label: dt("crosshairSettings:styleClassic")
           }, {
             value: "shapes",
-            label: eb("crosshairSettings:styleShapes")
+            label: dt("crosshairSettings:styleShapes")
           }],
-          value: wb.style,
-          onChange: bb => {
-            Hb("style", bb)
+          value: jt.style,
+          onChange: tt => {
+            qt("style", tt)
           }
-        }), gb(eb("crosshairSettings:color"), "color", TM), pb("opacity", eb("crosshairSettings:opacity"), we), !Ib && pb("size", eb("crosshairSettings:size"), we), Ib && (0, Ob.jsxs)("div", {
+        }), Dt(dt("crosshairSettings:color"), "color", wb), Kt("opacity", dt("crosshairSettings:opacity"), jd), !Jt && Kt("size", dt("crosshairSettings:size"), jd), Jt && (0, Vt.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [Lb("lines", eb("crosshairSettings:lines")), wb.lines && pb("lineLength", eb("crosshairSettings:lineLength")), wb.lines && pb("lineThickness", eb("crosshairSettings:lineThickness")), wb.lines && pb("gap", eb("crosshairSettings:gap")), wb.lines && Lb("tStyle", eb("crosshairSettings:tStyle"))]
-        }), Ib && (0, Ob.jsxs)("div", {
+          children: [Ct("lines", dt("crosshairSettings:lines")), jt.lines && Kt("lineLength", dt("crosshairSettings:lineLength")), jt.lines && Kt("lineThickness", dt("crosshairSettings:lineThickness")), jt.lines && Kt("gap", dt("crosshairSettings:gap")), jt.lines && Ct("tStyle", dt("crosshairSettings:tStyle"))]
+        }), Jt && (0, Vt.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [Lb("dot", eb("crosshairSettings:dot")), wb.dot && pb("dotSize", eb("crosshairSettings:dotSize"))]
-        }), Ib && (0, Ob.jsxs)("div", {
+          children: [Ct("dot", dt("crosshairSettings:dot")), jt.dot && Kt("dotSize", dt("crosshairSettings:dotSize"))]
+        }), Jt && (0, Vt.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [Lb("circle", eb("crosshairSettings:circle")), wb.circle && pb("circleRadius", eb("crosshairSettings:circleRadius")), wb.circle && pb("circleThickness", eb("crosshairSettings:circleThickness"))]
-        }), (0, Ob.jsxs)("div", {
+          children: [Ct("circle", dt("crosshairSettings:circle")), jt.circle && Kt("circleRadius", dt("crosshairSettings:circleRadius")), jt.circle && Kt("circleThickness", dt("crosshairSettings:circleThickness"))]
+        }), (0, Vt.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [pb("outline", eb("crosshairSettings:outline"), (bb => bb > 0 ? be(bb) : eb("crosshairSettings:off"))), wb.outline > 0 && gb(eb("crosshairSettings:outlineColor"), "outlineColor", kM)]
-        }), Lb("growOnClick", eb("crosshairSettings:growOnClick")), Ib && Lb("forGuns", eb("crosshairSettings:forGuns"), eb("crosshairSettings:forGunsInfo"))]
+          children: [Kt("outline", dt("crosshairSettings:outline"), (tt => tt > 0 ? td(tt) : dt("crosshairSettings:off"))), jt.outline > 0 && Dt(dt("crosshairSettings:outlineColor"), "outlineColor", Ab)]
+        }), Ct("growOnClick", dt("crosshairSettings:growOnClick")), Jt && Ct("forGuns", dt("crosshairSettings:forGuns"), dt("crosshairSettings:forGunsInfo"))]
       })
     }
-    var ee = Mb(81),
-      He = Mb(1350),
-      pe = Mb(14099),
-      Ve = Mb(15258),
-      ge = Mb(16665),
-      le = Mb(17203);
-    const Le = ["sky", "grass", "stone", "sand", "snow", "night"],
-      Ie = "4rem";
+    var dd = bt(64),
+      qd = bt(1308),
+      Kd = bt(13903),
+      Wd = bt(15089),
+      Dd = bt(16556),
+      Qd = bt(17044);
+    const Cd = ["sky", "grass", "stone", "sand", "snow", "night"],
+      Jd = "4rem";
 
-    function Oe(bb) {
+    function Vd(tt) {
       return {
-        backgroundImage: `url(${bb})`,
-        backgroundSize: `${Ie} ${Ie}`,
+        backgroundImage: `url(${tt})`,
+        backgroundSize: `${Jd} ${Jd}`,
         backgroundRepeat: "repeat",
         imageRendering: "pixelated"
       }
     }
 
-    function Ue(bb) {
+    function pd(tt) {
       return {
         ...(() => {
-          switch (bb) {
+          switch (tt) {
             case "sky":
               return {
                 backgroundImage: "linear-gradient(#3d8fe0 0%, #8cc8f5 45%, #d6eefc 58%, #6fae4a 58.01%, #4f8a33 100%)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
               };
             case "grass":
-              return Oe(pe);
+              return Vd(Kd);
             case "stone":
-              return Oe(Ve);
+              return Vd(Wd);
             case "sand":
-              return Oe(ge);
+              return Vd(Dd);
             case "snow":
-              return Oe(le);
+              return Vd(Qd);
             case "night":
               return {
                 backgroundImage: "radial-gradient(circle at 50% 50%, #1e2a4a 0%, #070b16 100vmax)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
@@ -2101,21 +2101,21 @@ export const modules = {
       }
     }
 
-    function te(bb) {
+    function Id(tt) {
       return Object.freeze({
-        ...nM.e,
+        ...Lb.h,
         style: "shapes",
         outline: 1,
         lines: !1,
-        ...bb
+        ...tt
       })
     }
-    const Ce = [{
+    const Td = [{
         id: "default",
-        settings: nM.e
+        settings: Lb.h
       }, {
         id: "cross",
-        settings: te({
+        settings: Id({
           color: 5046092,
           lines: !0,
           lineLength: 7,
@@ -2124,7 +2124,7 @@ export const modules = {
         })
       }, {
         id: "crossDot",
-        settings: te({
+        settings: Id({
           color: 65535,
           lines: !0,
           lineLength: 6,
@@ -2135,13 +2135,13 @@ export const modules = {
         })
       }, {
         id: "dot",
-        settings: te({
+        settings: Id({
           dot: !0,
           dotSize: 4
         })
       }, {
         id: "circle",
-        settings: te({
+        settings: Id({
           circle: !0,
           circleRadius: 12,
           circleThickness: 1.5,
@@ -2150,7 +2150,7 @@ export const modules = {
         })
       }, {
         id: "tShape",
-        settings: te({
+        settings: Id({
           color: 16731391,
           lines: !0,
           lineLength: 7,
@@ -2160,7 +2160,7 @@ export const modules = {
         })
       }, {
         id: "tiny",
-        settings: te({
+        settings: Id({
           color: 16776960,
           lines: !0,
           lineLength: 3,
@@ -2169,7 +2169,7 @@ export const modules = {
         })
       }, {
         id: "bold",
-        settings: te({
+        settings: Id({
           lines: !0,
           lineLength: 10,
           lineThickness: 3,
@@ -2177,570 +2177,570 @@ export const modules = {
           outline: 1.5
         })
       }],
-      Ee = ["growOnClick", "forGuns"];
-    var Fe = Mb(35294);
+      nd = ["growOnClick", "forGuns"];
+    var od = bt(35420);
 
-    function Be(bb) {
+    function rd(tt) {
       let {
-        label: wb,
-        selected: Mb,
-        onClick: eb,
-        className: Hb,
-        style: Vb,
-        children: gb
-      } = bb;
-      return (0, Ob.jsx)("button", {
+        label: jt,
+        selected: bt,
+        onClick: dt,
+        className: qt,
+        style: Wt,
+        children: Dt
+      } = tt;
+      return (0, Vt.jsx)("button", {
         type: "button",
         role: "radio",
-        "aria-checked": Mb,
-        title: wb,
-        "aria-label": wb,
+        "aria-checked": bt,
+        title: jt,
+        "aria-label": jt,
         "data-pad-focusable": !0,
-        className: pb()("CrosshairBackdropSwatch", Hb, {
-          Selected: Mb
+        className: Kt()("CrosshairBackdropSwatch", qt, {
+          Selected: bt
         }),
-        style: Vb,
-        onClick: eb,
-        children: gb
+        style: Wt,
+        onClick: dt,
+        children: Dt
       })
     }
 
-    function se(bb) {
+    function Rd(tt) {
       let {
-        backdrop: wb,
-        onChange: Mb,
-        game: eb
-      } = bb;
+        backdrop: jt,
+        onChange: bt,
+        game: dt
+      } = tt;
       const {
-        t: Hb
-      } = (0, Vb.C)();
-      return (0, Ob.jsxs)("div", {
+        t: qt
+      } = (0, Wt.J)();
+      return (0, Vt.jsxs)("div", {
         className: "CrosshairBackdrops",
         role: "radiogroup",
-        "aria-label": Hb("crosshairSettings:background"),
-        children: [eb && (0, Ob.jsx)(Be, {
-          label: Hb("crosshairSettings:bg_game"),
-          selected: eb.selected,
-          onClick: eb.onSelect,
+        "aria-label": qt("crosshairSettings:background"),
+        children: [dt && (0, Vt.jsx)(rd, {
+          label: qt("crosshairSettings:bg_game"),
+          selected: dt.selected,
+          onClick: dt.onSelect,
           className: "CrosshairGameSwatch",
-          children: (0, Ob.jsx)(gb.b, {
+          children: (0, Vt.jsx)(Dt.d, {
             name: "cube"
           })
-        }), Le.map((bb => (0, Ob.jsx)(Be, {
-          label: Hb(`crosshairSettings:bg_${bb}`),
-          selected: !(null !== eb && void 0 !== eb && eb.selected) && bb === wb,
-          style: Ue(bb),
+        }), Cd.map((tt => (0, Vt.jsx)(rd, {
+          label: qt(`crosshairSettings:bg_${tt}`),
+          selected: !(null !== dt && void 0 !== dt && dt.selected) && tt === jt,
+          style: pd(tt),
           onClick: () => {
-            Mb(bb)
+            bt(tt)
           }
-        }, bb)))]
+        }, tt)))]
       })
     }
 
-    function me(bb) {
+    function zd(tt) {
       let {
-        settings: wb,
-        touch: Mb,
-        backdrop: eb,
-        onChange: Hb
-      } = bb;
+        settings: jt,
+        touch: bt,
+        backdrop: dt,
+        onChange: qt
+      } = tt;
       const {
-        t: gb
-      } = (0, Vb.C)(), lb = function(bb) {
-        var wb;
-        return null !== (wb = Ce.find((wb => (0, nM.p)(wb.settings, bb, Ee)))) && void 0 !== wb ? wb : null
-      }(wb);
-      return (0, Ob.jsx)("div", {
+        t: Dt
+      } = (0, Wt.J)(), Qt = function(tt) {
+        var jt;
+        return null !== (jt = Td.find((jt => (0, Lb.x)(jt.settings, tt, nd)))) && void 0 !== jt ? jt : null
+      }(jt);
+      return (0, Vt.jsx)("div", {
         className: "CrosshairPresets",
         role: "radiogroup",
-        "aria-label": gb("crosshairSettings:presets"),
-        children: Ce.map((bb => {
-          const Vb = (null === lb || void 0 === lb ? void 0 : lb.id) === bb.id;
-          return (0, Ob.jsxs)("button", {
+        "aria-label": Dt("crosshairSettings:presets"),
+        children: Td.map((tt => {
+          const Wt = (null === Qt || void 0 === Qt ? void 0 : Qt.id) === tt.id;
+          return (0, Vt.jsxs)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": Vb,
+            "aria-checked": Wt,
             "data-pad-focusable": !0,
-            className: pb()("CrosshairPreset", {
-              Selected: Vb
+            className: Kt()("CrosshairPreset", {
+              Selected: Wt
             }),
             onClick: () => {
-              Hb(function(bb, wb) {
+              qt(function(tt, jt) {
                 return {
-                  ...wb.settings,
-                  growOnClick: bb.growOnClick,
-                  forGuns: bb.forGuns
+                  ...jt.settings,
+                  growOnClick: tt.growOnClick,
+                  forGuns: tt.forGuns
                 }
-              }(wb, bb))
+              }(jt, tt))
             },
-            children: [(0, Ob.jsx)("div", {
+            children: [(0, Vt.jsx)("div", {
               className: "CrosshairPresetStage",
-              style: Ue(eb),
-              children: (0, Ob.jsx)(Fe.b, {
-                settings: bb.settings,
-                touch: Mb,
+              style: pd(dt),
+              children: (0, Vt.jsx)(od.d, {
+                settings: tt.settings,
+                touch: bt,
                 inPreview: !0
               })
-            }), (0, Ob.jsx)("div", {
+            }), (0, Vt.jsx)("div", {
               className: "CrosshairPresetName",
-              children: gb(`crosshairSettings:preset_${bb.id}`)
+              children: Dt(`crosshairSettings:preset_${tt.id}`)
             })]
-          }, bb.id)
+          }, tt.id)
         }))
       })
     }
-    var he = Mb(1873);
+    var ld = bt(1805);
 
-    function ze(bb, wb) {
-      const [Mb, Hb] = (0, eb.useState)(!1), pb = () => {
-        Hb(!1)
-      }, [Vb, gb] = (0, eb.useState)(!1), lb = (0, eb.useRef)({
-        growOnClick: bb.growOnClick,
-        forGuns: bb.forGuns
+    function Bd(tt, jt) {
+      const [bt, qt] = (0, dt.useState)(!1), Kt = () => {
+        qt(!1)
+      }, [Wt, Dt] = (0, dt.useState)(!1), Qt = (0, dt.useRef)({
+        growOnClick: tt.growOnClick,
+        forGuns: tt.forGuns
       });
-      (0, eb.useEffect)((() => {
-        const wb = lb.current;
-        lb.current = {
-          growOnClick: bb.growOnClick,
-          forGuns: bb.forGuns
-        }, (bb.growOnClick && !wb.growOnClick || bb.forGuns && !wb.forGuns) && gb(!0)
-      }), [bb.growOnClick, bb.forGuns]), (0, eb.useEffect)((() => {
-        if (!Vb) return;
-        const bb = setTimeout((() => {
-          gb(!1)
+      (0, dt.useEffect)((() => {
+        const jt = Qt.current;
+        Qt.current = {
+          growOnClick: tt.growOnClick,
+          forGuns: tt.forGuns
+        }, (tt.growOnClick && !jt.growOnClick || tt.forGuns && !jt.forGuns) && Dt(!0)
+      }), [tt.growOnClick, tt.forGuns]), (0, dt.useEffect)((() => {
+        if (!Wt) return;
+        const tt = setTimeout((() => {
+          Dt(!1)
         }), 600);
         return () => {
-          clearTimeout(bb)
+          clearTimeout(tt)
         }
-      }), [Vb]);
-      const Lb = Mb || Vb;
+      }), [Wt]);
+      const Ct = bt || Wt;
       return {
         view: {
-          pressed: Lb,
-          spread: Lb && bb.forGuns && !bb.growOnClick ? 6 : 0
+          pressed: Ct,
+          spread: Ct && tt.forGuns && !tt.growOnClick ? 6 : 0
         },
         handlers: {
-          onPointerDown: bb => {
-            !bb.target.closest(wb) && (0, he.e)(bb.currentTarget, bb.pointerId) && Hb(!0)
+          onPointerDown: tt => {
+            !tt.target.closest(jt) && (0, ld.b)(tt.currentTarget, tt.pointerId) && qt(!0)
           },
-          onPointerUp: pb,
-          onPointerCancel: pb,
-          onLostPointerCapture: pb
+          onPointerUp: Kt,
+          onPointerCancel: Kt,
+          onLostPointerCapture: Kt
         }
       }
     }
 
-    function Xe(bb) {
+    function Yd(tt) {
       let {
-        settings: wb,
-        touch: Mb,
-        backdrop: eb,
-        className: Hb,
-        children: Vb,
-        label: gb
-      } = bb;
-      const lb = ze(wb, ".CrosshairStageControls");
-      return (0, Ob.jsxs)("div", {
-        className: pb()("CrosshairStage", Hb),
-        style: Ue(eb),
-        ...lb.handlers,
-        children: [(0, Ob.jsx)("div", {
+        settings: jt,
+        touch: bt,
+        backdrop: dt,
+        className: qt,
+        children: Wt,
+        label: Dt
+      } = tt;
+      const Qt = Bd(jt, ".CrosshairStageControls");
+      return (0, Vt.jsxs)("div", {
+        className: Kt()("CrosshairStage", qt),
+        style: pd(dt),
+        ...Qt.handlers,
+        children: [(0, Vt.jsx)("div", {
           className: "CrosshairStageHold",
           role: "img",
-          "aria-label": gb,
-          children: (0, Ob.jsx)(Fe.b, {
-            settings: wb,
-            touch: Mb,
+          "aria-label": Dt,
+          children: (0, Vt.jsx)(od.d, {
+            settings: jt,
+            touch: bt,
             inPreview: !0,
-            ...lb.view
+            ...Qt.view
           })
-        }), Vb]
+        }), Wt]
       })
     }
-    const xe = "crosshairFullScreen";
+    const Nd = "crosshairFullScreen";
 
-    function je(bb) {
+    function vd(tt) {
       let {
-        settings: wb,
-        touch: Mb,
-        backdrop: Hb,
-        onBackdrop: lb,
-        inGame: Ib,
-        onChange: Ub,
-        onClose: tb
-      } = bb;
+        settings: jt,
+        touch: bt,
+        backdrop: qt,
+        onBackdrop: Qt,
+        inGame: Jt,
+        onChange: pt,
+        onClose: It
+      } = tt;
       const {
-        t: Cb
-      } = (0, Vb.C)(), Eb = (0, eb.useRef)(null);
-      (0, He.r)("popup", Eb, tb),
-      function(bb) {
-        const wb = (0, eb.useRef)(bb);
-        wb.current = bb, (0, eb.useEffect)((() => {
+        t: Tt
+      } = (0, Wt.J)(), nt = (0, dt.useRef)(null);
+      (0, qd.m)("popup", nt, It),
+      function(tt) {
+        const jt = (0, dt.useRef)(tt);
+        jt.current = tt, (0, dt.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [xe]: !0
+            [Nd]: !0
           }, "");
-          let bb = !1;
-          const Mb = () => {
-            bb = !0, wb.current()
+          let tt = !1;
+          const bt = () => {
+            tt = !0, jt.current()
           };
-          return window.addEventListener("popstate", Mb), () => {
-            var wb;
-            window.removeEventListener("popstate", Mb), !bb && null !== (wb = window.history.state) && void 0 !== wb && wb[xe] && window.history.back()
+          return window.addEventListener("popstate", bt), () => {
+            var jt;
+            window.removeEventListener("popstate", bt), !tt && null !== (jt = window.history.state) && void 0 !== jt && jt[Nd] && window.history.back()
           }
         }), [])
-      }(tb);
-      const Fb = (0, eb.useRef)(tb);
-      Fb.current = tb, (0, eb.useEffect)((() => {
-        function bb(bb) {
-          "Escape" === bb.key && (bb.stopPropagation(), Fb.current())
+      }(It);
+      const ot = (0, dt.useRef)(It);
+      ot.current = It, (0, dt.useEffect)((() => {
+        function tt(tt) {
+          "Escape" === tt.key && (tt.stopPropagation(), ot.current())
         }
-        return window.addEventListener("keydown", bb, !0), () => {
-          window.removeEventListener("keydown", bb, !0)
+        return window.addEventListener("keydown", tt, !0), () => {
+          window.removeEventListener("keydown", tt, !0)
         }
       }), []);
-      const Bb = ze(wb, ".CrosshairFullScreenPanel"),
-        [sb, mb] = (0, eb.useState)(!0),
-        hb = sb && Ib;
-      (0, eb.useEffect)((() => {
-        if (hb) return jb.c.set({
+      const rt = Bd(jt, ".CrosshairFullScreenPanel"),
+        [it, Rt] = (0, dt.useState)(!0),
+        zt = it && Jt;
+      (0, dt.useEffect)((() => {
+        if (zt) return Nt.e.set({
           crosshairGameView: !0
         }), () => {
-          jb.c.set({
+          Nt.e.set({
             crosshairGameView: !1
           })
         }
-      }), [hb]);
-      const [zb, Xb] = (0, eb.useState)(!0);
-      return (0, ee.createPortal)((0, Ob.jsxs)("div", {
-        ref: Eb,
+      }), [zt]);
+      const [lt, Bt] = (0, dt.useState)(!0);
+      return (0, dd.createPortal)((0, Vt.jsxs)("div", {
+        ref: nt,
         className: "CrosshairFullScreen",
-        style: hb ? void 0 : Ue(Hb),
-        ...Bb.handlers,
-        children: [(0, Ob.jsx)(Fe.b, {
-          settings: wb,
-          touch: Mb,
+        style: zt ? void 0 : pd(qt),
+        ...rt.handlers,
+        children: [(0, Vt.jsx)(od.d, {
+          settings: jt,
+          touch: bt,
           inEditor: !0,
-          ...Bb.view
-        }), (0, Ob.jsxs)("div", {
-          className: pb()("CrosshairFullScreenPanel", {
-            Collapsed: !zb
+          ...rt.view
+        }), (0, Vt.jsxs)("div", {
+          className: Kt()("CrosshairFullScreenPanel", {
+            Collapsed: !lt
           }),
-          children: [(0, Ob.jsxs)("div", {
+          children: [(0, Vt.jsxs)("div", {
             className: "CrosshairFullScreenBar",
-            children: [(0, Ob.jsx)(se, {
-              backdrop: Hb,
-              onChange: bb => {
-                mb(!1), lb(bb)
+            children: [(0, Vt.jsx)(Rd, {
+              backdrop: qt,
+              onChange: tt => {
+                Rt(!1), Qt(tt)
               },
-              game: Ib ? {
-                selected: hb,
+              game: Jt ? {
+                selected: zt,
                 onSelect: () => {
-                  mb(!0)
+                  Rt(!0)
                 }
               } : void 0
-            }), (0, Ob.jsx)(Lb.Y, {
+            }), (0, Vt.jsx)(Ct.P, {
               className: "CrosshairPanelToggle",
-              ariaLabel: Cb(zb ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
+              ariaLabel: Tt(lt ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
               onClick: () => {
-                Xb(!zb)
+                Bt(!lt)
               },
-              children: (0, Ob.jsx)(gb.b, {
-                name: zb ? "caret-up" : "pen"
+              children: (0, Vt.jsx)(Dt.d, {
+                name: lt ? "caret-up" : "pen"
               })
-            }), (0, Ob.jsx)(Lb.f, {
+            }), (0, Vt.jsx)(Ct.f, {
               className: "CrosshairFullScreenDone",
-              onClick: tb,
+              onClick: It,
               padDefaultFocus: !0,
-              children: Cb("crosshairSettings:done")
+              children: Tt("crosshairSettings:done")
             })]
-          }), zb && (0, Ob.jsxs)("div", {
+          }), lt && (0, Vt.jsxs)("div", {
             className: "CrosshairFullScreenFields",
-            children: [(0, Ob.jsx)(me, {
-              settings: wb,
-              touch: Mb,
-              backdrop: Hb,
-              onChange: Ub
-            }), (0, Ob.jsx)(Me, {
-              settings: wb,
-              onChange: Ub
+            children: [(0, Vt.jsx)(zd, {
+              settings: jt,
+              touch: bt,
+              backdrop: qt,
+              onChange: pt
+            }), (0, Vt.jsx)(bd, {
+              settings: jt,
+              onChange: pt
             })]
           })]
         })]
       }), document.body)
     }
-    var Ke = Mb(3877),
-      re = Mb(35305);
+    var Od = bt(3753),
+      Sd = bt(35426);
 
-    function Re(bb) {
+    function Md(tt) {
       let {
-        settings: wb,
-        onChange: Mb
-      } = bb;
+        settings: jt,
+        onChange: bt
+      } = tt;
       const {
-        t: Hb
-      } = (0, Vb.C)(), lb = (0, re.g)(wb), [Ib, Ub] = (0, Ke.k)(), [tb, Cb] = (0, eb.useState)(!1), Eb = (0, eb.useRef)(null), [Fb, Bb] = (0, Ke.k)(), [sb, mb] = (0, eb.useState)(!1);
-      return (0, Ob.jsxs)("div", {
+        t: qt
+      } = (0, Wt.J)(), Qt = (0, Sd.h)(jt), [Jt, pt] = (0, Od.l)(), [It, Tt] = (0, dt.useState)(!1), nt = (0, dt.useRef)(null), [ot, rt] = (0, Od.l)(), [it, Rt] = (0, dt.useState)(!1);
+      return (0, Vt.jsxs)("div", {
         className: "SettingBox CrosshairShare",
-        children: [(0, Ob.jsxs)("div", {
+        children: [(0, Vt.jsxs)("div", {
           className: "CrosshairShareRow",
-          children: [(0, Ob.jsxs)(Lb.Y, {
-            className: pb()("CrosshairCopy", {
-              ActiveSecondaryButton: Ib
+          children: [(0, Vt.jsxs)(Ct.P, {
+            className: Kt()("CrosshairCopy", {
+              ActiveSecondaryButton: Jt
             }),
             onClick: () => {
-              (0, Ke.i)(lb, {
+              (0, Od.h)(Qt, {
                 useShareSheet: !1,
-                onOutcome: bb => {
-                  Cb("failed" === bb), "copied" === bb && Ub()
+                onOutcome: tt => {
+                  Tt("failed" === tt), "copied" === tt && pt()
                 }
               })
             },
-            children: [(0, Ob.jsx)(gb.b, {
-              name: Ib ? "check" : "copy"
-            }), " ", Hb(Ib ? "general:copied" : "crosshairSettings:copy")]
-          }), (0, Ob.jsx)(zb.d, {
+            children: [(0, Vt.jsx)(Dt.d, {
+              name: Jt ? "check" : "copy"
+            }), " ", qt(Jt ? "general:copied" : "crosshairSettings:copy")]
+          }), (0, Vt.jsx)(lt.c, {
             className: "CrosshairPaste",
-            domRef: Eb,
-            ariaLabel: Hb("crosshairSettings:paste"),
-            placeholderText: Hb("crosshairSettings:paste"),
-            onValueChange: bb => {
-              const wb = (0, re.e)(bb);
-              mb(!wb && bb.trim().length >= re.d), wb && (Mb(wb), Eb.current.value = "", Bb())
+            domRef: nt,
+            ariaLabel: qt("crosshairSettings:paste"),
+            placeholderText: qt("crosshairSettings:paste"),
+            onValueChange: tt => {
+              const jt = (0, Sd.f)(tt);
+              Rt(!jt && tt.trim().length >= Sd.c), jt && (bt(jt), nt.current.value = "", rt())
             }
           })]
-        }), tb && (0, Ob.jsx)("input", {
+        }), It && (0, Vt.jsx)("input", {
           className: "CrosshairCode",
           readOnly: !0,
-          value: lb,
-          "aria-label": Hb("crosshairSettings:copy"),
-          onFocus: bb => {
-            bb.currentTarget.select()
+          value: Qt,
+          "aria-label": qt("crosshairSettings:copy"),
+          onFocus: tt => {
+            tt.currentTarget.select()
           }
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           "aria-live": "polite",
-          children: [sb && (0, Ob.jsx)("div", {
+          children: [it && (0, Vt.jsx)("div", {
             className: "CrosshairShareNote Error",
-            children: Hb("crosshairSettings:pasteInvalid")
-          }), Fb && !sb && (0, Ob.jsx)("div", {
+            children: qt("crosshairSettings:pasteInvalid")
+          }), ot && !it && (0, Vt.jsx)("div", {
             className: "CrosshairShareNote",
-            children: Hb("crosshairSettings:applied")
+            children: qt("crosshairSettings:applied")
           })]
         })]
       })
     }
-    var De = Mb(35309);
-    let ce = "sky";
+    var Hd = bt(35434);
+    let cd = "sky";
 
-    function Ye(bb) {
+    function sd(tt) {
       let {
-        showing: wb
-      } = bb;
+        showing: jt
+      } = tt;
       const {
-        t: Mb
-      } = (0, Vb.C)(), {
-        isTouchScreen: Hb,
-        gameState: pb,
-        clientEscMenuOptions: lb
-      } = (0, jb.o)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), Ib = (0, De.f)(), [Ub, tb] = (0, eb.useState)(ce), Cb = bb => {
-        ce = bb, tb(bb)
-      }, [Eb, Fb] = (0, eb.useState)(!1);
-      return (0, eb.useEffect)((() => {
-        wb || Fb(!1)
-      }), [wb]), (0, Ob.jsxs)("div", {
+        t: bt
+      } = (0, Wt.J)(), {
+        isTouchScreen: qt,
+        gameState: Kt,
+        clientEscMenuOptions: Qt
+      } = (0, Nt.m)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), Jt = (0, Hd.e)(), [pt, It] = (0, dt.useState)(cd), Tt = tt => {
+        cd = tt, It(tt)
+      }, [nt, ot] = (0, dt.useState)(!1);
+      return (0, dt.useEffect)((() => {
+        jt || ot(!1)
+      }), [jt]), (0, Vt.jsxs)("div", {
         className: "SettingsMenuRightInner CrosshairCategory",
-        children: [(0, Ob.jsx)("div", {
+        children: [(0, Vt.jsx)("div", {
           className: "CrosshairPreviewSticky",
-          children: (0, Ob.jsx)(Xe, {
+          children: (0, Vt.jsx)(Yd, {
             className: "CrosshairPreviewStage",
-            settings: Ib,
-            touch: Hb,
-            backdrop: Ub,
-            label: Mb("crosshairSettings:preview"),
-            children: (0, Ob.jsxs)("div", {
+            settings: Jt,
+            touch: qt,
+            backdrop: pt,
+            label: bt("crosshairSettings:preview"),
+            children: (0, Vt.jsxs)("div", {
               className: "CrosshairPreviewBar CrosshairStageControls",
-              children: [(0, Ob.jsx)(se, {
-                backdrop: Ub,
-                onChange: Cb
-              }), (0, Ob.jsxs)(Lb.Y, {
+              children: [(0, Vt.jsx)(Rd, {
+                backdrop: pt,
+                onChange: Tt
+              }), (0, Vt.jsxs)(Ct.P, {
                 className: "CrosshairFullScreenButton",
                 onClick: () => {
-                  Fb(!0)
+                  ot(!0)
                 },
-                children: [(0, Ob.jsx)(gb.b, {
+                children: [(0, Vt.jsx)(Dt.d, {
                   name: "expand"
-                }), " ", Mb("crosshairSettings:fullScreen")]
+                }), " ", bt("crosshairSettings:fullScreen")]
               })]
             })
           })
-        }), (0, Ob.jsx)("div", {
+        }), (0, Vt.jsx)("div", {
           className: "SettingBox",
-          children: (0, Ob.jsx)(me, {
-            settings: Ib,
-            touch: Hb,
-            backdrop: Ub,
-            onChange: De.d
+          children: (0, Vt.jsx)(zd, {
+            settings: Jt,
+            touch: qt,
+            backdrop: pt,
+            onChange: Hd.c
           })
-        }), (0, Ob.jsx)(Re, {
-          settings: Ib,
-          onChange: De.d
-        }), Hb && (0, Ob.jsx)(dM.c, {
-          note: (0, uM.i)(Hb, lb.touchActionButtons) ? Mb("crosshairSettings:touchNote") : void 0
-        }), (0, Ob.jsx)(Me, {
-          settings: Ib,
-          onChange: De.d
-        }), Eb && (0, Ob.jsx)(je, {
-          settings: Ib,
-          touch: Hb,
-          backdrop: Ub,
-          onBackdrop: Cb,
-          inGame: "inGame" === pb,
-          onChange: De.d,
+        }), (0, Vt.jsx)(Md, {
+          settings: Jt,
+          onChange: Hd.c
+        }), qt && (0, Vt.jsx)(Fb.d, {
+          note: (0, Eb.e)(qt, Qt.touchActionButtons) ? bt("crosshairSettings:touchNote") : void 0
+        }), (0, Vt.jsx)(bd, {
+          settings: Jt,
+          onChange: Hd.c
+        }), nt && (0, Vt.jsx)(vd, {
+          settings: Jt,
+          touch: qt,
+          backdrop: pt,
+          onBackdrop: Tt,
+          inGame: "inGame" === Kt,
+          onChange: Hd.c,
           onClose: () => {
-            Fb(!1)
+            ot(!1)
           }
         })]
       })
     }
-    var Ze = Mb(10203),
-      fe = Mb(1565),
-      Ae = Mb(6045),
-      We = Mb(35315),
-      Je = Mb(5062),
-      Se = Mb(2190),
-      Ne = Mb(774);
-    const ve = (0, eb.memo)((function() {
+    var md = bt(10026),
+      ed = bt(1506),
+      Ud = bt(5919),
+      Gd = bt(35441),
+      xd = bt(4942),
+      hd = bt(2110),
+      Zd = bt(742);
+    const Pd = (0, dt.memo)((function() {
       const {
-        clientEscMenuOptions: bb
-      } = (0, jb.o)(["clientEscMenuOptions"]), {
-        recording: wb,
-        clipping: Mb,
-        hasClipBuffer: Hb
-      } = (0, yw.h)("replayRecorder"), Vb = (0, yw.e)("connectedGame", (bb => bb.replay)), gb = (0, Je.j)(), lb = !1 === (0, Eb.k)("canRecordReplays");
-      (0, eb.useEffect)((() => {
-        sb.gameBridge.send("setRecorderPrefs", {
-          clipping: bb.enableClipping,
-          clipSeconds: bb.clipDurationSeconds
+        clientEscMenuOptions: tt
+      } = (0, Nt.m)(["clientEscMenuOptions"]), {
+        recording: jt,
+        clipping: bt,
+        hasClipBuffer: qt
+      } = (0, kj.g)("replayRecorder"), Wt = (0, kj.f)("connectedGame", (tt => tt.replay)), Dt = (0, xd.k)(), Qt = !1 === (0, nt.h)("canRecordReplays");
+      (0, dt.useEffect)((() => {
+        it.gameBridge.send("setRecorderPrefs", {
+          clipping: tt.enableClipping,
+          clipSeconds: tt.clipDurationSeconds
         })
-      }), [bb.enableClipping, bb.clipDurationSeconds]);
-      const Ib = gb || Vb,
-        Ub = !Ib && !lb,
-        tb = wb || Ub,
-        Cb = Ub,
-        Fb = Cb && Mb && !wb;
+      }), [tt.enableClipping, tt.clipDurationSeconds]);
+      const Jt = Dt || Wt,
+        pt = !Jt && !Qt,
+        It = jt || pt,
+        Tt = pt,
+        ot = Tt && bt && !jt;
 
-      function Bb() {
-        tb && sb.gameBridge.send("toggleRecording", null)
+      function rt() {
+        It && it.gameBridge.send("toggleRecording", null)
       }
-      return (0, Ob.jsxs)("div", {
+      return (0, Vt.jsxs)("div", {
         className: "SettingsMenuRightInner ReplayViewerCategory",
-        children: [(0, Ob.jsxs)("div", {
+        children: [(0, Vt.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, Ob.jsx)("div", {
+          children: [(0, Vt.jsx)("div", {
             className: "ReplayViewerCategoryRecordingRow",
-            children: wb ? (0, Ob.jsxs)(Ob.Fragment, {
-              children: [(0, Ob.jsxs)(Lb.Q, {
+            children: jt ? (0, Vt.jsxs)(Vt.Fragment, {
+              children: [(0, Vt.jsxs)(Ct.H, {
                 className: "ReplayViewerCategoryButton",
-                onClick: Bb,
-                disabled: !tb,
-                children: [(0, Ob.jsx)("span", {
+                onClick: rt,
+                disabled: !It,
+                children: [(0, Vt.jsx)("span", {
                   children: "Stop Recording"
-                }), (0, Ob.jsx)(Se.e, {
+                }), (0, Vt.jsx)(hd.c, {
                   noaAction: "recordGame"
                 })]
-              }), (0, Ob.jsx)(We.e, {
+              }), (0, Vt.jsx)(Gd.b, {
                 className: "ReplayViewerCategoryRecordingIndicator"
               })]
-            }) : (0, Ob.jsxs)(Lb.f, {
+            }) : (0, Vt.jsxs)(Ct.f, {
               className: "ReplayViewerCategoryButton",
-              onClick: Bb,
-              disabled: !tb,
-              children: [(0, Ob.jsx)("span", {
+              onClick: rt,
+              disabled: !It,
+              children: [(0, Vt.jsx)("span", {
                 children: "Start Recording"
-              }), (0, Ob.jsx)(Se.e, {
+              }), (0, Vt.jsx)(hd.c, {
                 noaAction: "recordGame"
               })]
             })
-          }), lb && (0, Ob.jsx)("div", {
+          }), Qt && (0, Vt.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Recording is turned off in this game."
-          }), Ib && !wb && (0, Ob.jsx)("div", {
+          }), Jt && !jt && (0, Vt.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Close Replay Mode to start recording."
           })]
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, Ob.jsx)(xb.d, {
+          children: [(0, Vt.jsx)(Yt.e, {
             label: "Enable clipping",
-            checked: bb.enableClipping,
-            disabled: !Cb,
-            onClick: function(bb) {
-              Cb && jb.c.setClientEscMenuOptions({
-                enableClipping: bb
+            checked: tt.enableClipping,
+            disabled: !Tt,
+            onClick: function(tt) {
+              Tt && Nt.e.setClientEscMenuOptions({
+                enableClipping: tt
               })
             },
-            className: pb()({
-              SettingBoxDisabled: !Cb
+            className: Kt()({
+              SettingBoxDisabled: !Tt
             })
-          }), (0, Ob.jsx)(xb.j, {
+          }), (0, Vt.jsx)(Yt.j, {
             name: "Clip duration (seconds)",
-            min: Ne.p,
-            max: Ne.l,
-            step: Ne.e,
-            initValue: bb.clipDurationSeconds,
-            onChange: function(bb) {
-              jb.c.setClientEscMenuOptions({
-                clipDurationSeconds: bb
+            min: Zd.k,
+            max: Zd.g,
+            step: Zd.c,
+            initValue: tt.clipDurationSeconds,
+            onChange: function(tt) {
+              Nt.e.setClientEscMenuOptions({
+                clipDurationSeconds: tt
               })
             },
             circleInfoText: "Longer clip durations use more memory and may affect performance.",
-            disabled: !Cb || !bb.enableClipping
+            disabled: !Tt || !tt.enableClipping
           })]
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, Ob.jsxs)(Lb.f, {
+          children: [(0, Vt.jsxs)(Ct.f, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              Fb && sb.gameBridge.send("saveClip", null)
+              ot && it.gameBridge.send("saveClip", null)
             },
-            disabled: !Fb,
-            children: [(0, Ob.jsx)("span", {
+            disabled: !ot,
+            children: [(0, Vt.jsx)("span", {
               children: "Record clip"
-            }), (0, Ob.jsx)(Se.e, {
+            }), (0, Vt.jsx)(hd.c, {
               noaAction: "recordClip"
             })]
-          }), bb.enableClipping && !Hb && Cb && !wb && (0, Ob.jsx)("div", {
+          }), tt.enableClipping && !qt && Tt && !jt && (0, Vt.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clip buffer is filling \u2014 play for a moment, then save."
-          }), wb && (0, Ob.jsx)("div", {
+          }), jt && (0, Vt.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clipping pauses while a full recording is active."
           })]
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, Ob.jsxs)(Lb.f, {
+          children: [(0, Vt.jsxs)(Ct.f, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              (0, Je.g)(!0), jb.c.set({
+              (0, xd.j)(!0), Nt.e.set({
                 openEverythingMenuName: null
               })
             },
-            disabled: gb,
-            children: [(0, Ob.jsx)("span", {
+            disabled: Dt,
+            children: [(0, Vt.jsx)("span", {
               children: "Open Replay Mode"
-            }), (0, Ob.jsx)(Se.e, {
+            }), (0, Vt.jsx)(hd.c, {
               noaAction: "replayViewerOpen"
             })]
-          }), gb && (0, Ob.jsx)("div", {
+          }), Dt && (0, Vt.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Replay Mode is already open."
           })]
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, Ob.jsx)("div", {
+          children: [(0, Vt.jsx)("div", {
             className: "ReplayViewerCategoryTutorialTitle",
             children: "How to use Replay Mode"
-          }), (0, Ob.jsx)("iframe", {
+          }), (0, Vt.jsx)("iframe", {
             className: "ReplayViewerCategoryTutorial",
             src: "https://www.youtube.com/embed/-FsT0rNSuYA?playsinline=1&rel=0",
             title: "How to use Replay Mode",
@@ -2751,8 +2751,8 @@ export const modules = {
         })]
       })
     }));
-    var Qe = Mb(2107);
-    const Ge = {
+    var ud = bt(2031);
+    const gd = {
       account: {
         icon: "fa-solid fa-user",
         displayName: "homePage:account"
@@ -2774,11 +2774,11 @@ export const modules = {
         displayName: "settingsMenu:graphics"
       },
       controls: {
-        icon: () => (0, Ob.jsx)("svg", {
+        icon: () => (0, Vt.jsx)("svg", {
           className: "svg-inline--fa",
           viewBox: "0 0 640 512",
           "aria-hidden": "true",
-          children: (0, Ob.jsx)("path", {
+          children: (0, Vt.jsx)("path", {
             fill: "currentColor",
             d: "M256 20H384A36 36 0 0 1 420 56V208A36 36 0 0 1 384 244H256A36 36 0 0 1 220 208V56A36 36 0 0 1 256 20ZM262 166L378 166L320 90ZM36 268H164A36 36 0 0 1 200 304V456A36 36 0 0 1 164 492H36A36 36 0 0 1 0 456V304A36 36 0 0 1 36 268ZM134 438L134 322L58 380ZM256 268H384A36 36 0 0 1 420 304V456A36 36 0 0 1 384 492H256A36 36 0 0 1 220 456V304A36 36 0 0 1 256 268ZM378 346L262 346L320 422ZM476 268H604A36 36 0 0 1 640 304V456A36 36 0 0 1 604 492H476A36 36 0 0 1 440 456V304A36 36 0 0 1 476 268ZM506 322L506 438L582 380Z"
           })
@@ -2797,7 +2797,7 @@ export const modules = {
         icon: "fa-solid fa-folder-image",
         displayName: "settingsMenu:texturePack"
       },
-      LC: {
+      JI: {
         icon: "fa-solid fa-sparkle",
         displayName: "settingsMenu:shaderPack"
       },
@@ -2823,376 +2823,376 @@ export const modules = {
       }
     };
 
-    function qe() {
-      return Promise.all([Mb.e(91), Mb.e(157), Mb.e(156), Mb.e(153)]).then((() => Mb(42738))).then((bb => ({
-        default: bb.ShaderPackCategory
-      })), (bb => (console.error("Failed to load the shader pack settings", bb), {
-        default: ae
+    function Xd() {
+      return Promise.all([bt.e(91), bt.e(157), bt.e(156), bt.e(153)]).then((() => bt(42899))).then((tt => ({
+        default: tt.ShaderPackCategory
+      })), (tt => (console.error("Failed to load the shader pack settings", tt), {
+        default: Ed
       })))
     }
 
-    function ae() {
+    function Ed() {
       const {
-        t: bb
-      } = (0, Vb.C)();
-      return (0, Ob.jsx)("div", {
+        t: tt
+      } = (0, Wt.J)();
+      return (0, Vt.jsx)("div", {
         className: "SettingsMenuRightInner",
-        children: bb("shaderPack:tabLoadFailed")
+        children: tt("shaderPack:tabLoadFailed")
       })
     }
-    var ie = Mb(1549),
-      ue = Mb(214);
-    const de = /party\s*voice/i;
-    let Pe = !1;
+    var Fd = bt(1490),
+      yd = bt(175);
+    const Ld = /party\s*voice/i;
+    let kd = !1;
 
-    function ne(bb) {
-      return Object.keys(bb).some((bb => bb.startsWith("__reactFiber$")))
+    function fd(tt) {
+      return Object.keys(tt).some((tt => tt.startsWith("__reactFiber$")))
     }
-    const ye = ".MenuSideBarBody, .MenuSideBarSection";
+    const wd = ".MenuSideBarBody, .MenuSideBarSection";
 
-    function oe(bb) {
-      var wb;
-      return (null !== (wb = bb.textContent) && void 0 !== wb ? wb : "").replace(/\s+/g, " ").trim()
+    function Ad(tt) {
+      var jt;
+      return (null !== (jt = tt.textContent) && void 0 !== jt ? jt : "").replace(/\s+/g, " ").trim()
     }
 
-    function Te(bb) {
-      for (const wb of function(bb) {
-          const wb = new Set;
-          for (const Mb of bb.querySelectorAll(".MenuSideBarBodyTab, [data-pad-tab]")) wb.add(Mb);
-          for (const Mb of [bb, ...bb.querySelectorAll(ye)])
-            for (const bb of Mb.children) wb.add(bb);
-          return [...wb]
-        }(bb))
-        if (!ne(wb) || !wb.matches(ye) && de.test(oe(wb))) return wb;
+    function tq(tt) {
+      for (const jt of function(tt) {
+          const jt = new Set;
+          for (const bt of tt.querySelectorAll(".MenuSideBarBodyTab, [data-pad-tab]")) jt.add(bt);
+          for (const bt of [tt, ...tt.querySelectorAll(wd)])
+            for (const tt of bt.children) jt.add(tt);
+          return [...jt]
+        }(tt))
+        if (!fd(jt) || !jt.matches(wd) && Ld.test(Ad(jt))) return jt;
       return null
     }
 
-    function ke(bb) {
-      return bb.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
+    function jq(tt) {
+      return tt.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
     }
-    const bH = new Set(["STYLE", "SCRIPT", "TITLE"]);
+    const bq = new Set(["STYLE", "SCRIPT", "TITLE"]);
 
-    function wH(bb) {
-      const wb = document.createTreeWalker(bb, NodeFilter.SHOW_TEXT, {
-        acceptNode: bb => {
-          var wb, Mb;
-          return bH.has(null !== (wb = null === (Mb = bb.parentElement) || void 0 === Mb ? void 0 : Mb.tagName.toUpperCase()) && void 0 !== wb ? wb : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    function dq(tt) {
+      const jt = document.createTreeWalker(tt, NodeFilter.SHOW_TEXT, {
+        acceptNode: tt => {
+          var jt, bt;
+          return bq.has(null !== (jt = null === (bt = tt.parentElement) || void 0 === bt ? void 0 : bt.tagName.toUpperCase()) && void 0 !== jt ? jt : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
         }
       });
-      for (let pb = wb.nextNode(); null !== pb; pb = wb.nextNode()) {
-        var Mb;
-        const bb = (null !== (Mb = pb.textContent) && void 0 !== Mb ? Mb : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
-        if ("" !== bb) {
-          var eb, Hb;
-          return (null !== (eb = null === (Hb = bb.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === Hb ? void 0 : Hb[0]) && void 0 !== eb ? eb : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
+      for (let Kt = jt.nextNode(); null !== Kt; Kt = jt.nextNode()) {
+        var bt;
+        const tt = (null !== (bt = Kt.textContent) && void 0 !== bt ? bt : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
+        if ("" !== tt) {
+          var dt, qt;
+          return (null !== (dt = null === (qt = tt.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === qt ? void 0 : qt[0]) && void 0 !== dt ? dt : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
         }
       }
       return ""
     }
 
-    function MH(bb, wb) {
-      const Mb = ke(wb).slice(0, 40) || "blank";
-      return `${(ke(bb.toLowerCase())||"none").slice(0,Math.max(23,ue.ab-1-Mb.length))}:${Mb}`.slice(0, ue.ab)
+    function qq(tt, jt) {
+      const bt = jq(jt).slice(0, 40) || "blank";
+      return `${(jq(tt.toLowerCase())||"none").slice(0,Math.max(23,yd.W-1-bt.length))}:${bt}`.slice(0, yd.W)
     }
-    const eH = (0, eb.lazy)((() => Mb.e(309).then((() => Mb(42727))).then((bb => ({
-        default: bb.BloxdInformation
+    const Kq = (0, dt.lazy)((() => bt.e(309).then((() => bt(42882))).then((tt => ({
+        default: tt.BloxdInformation
       }))))),
-      HH = (0, eb.lazy)(qe);
+      Wq = (0, dt.lazy)(Xd);
 
-    function pH(bb) {
-      return bb ? "general" : "account"
+    function Dq(tt) {
+      return tt ? "general" : "account"
     }
-    const VH = new Map,
-      gH = (0, eb.memo)((function(bb) {
+    const aq = new Map,
+      Qq = (0, dt.memo)((function(tt) {
         let {
-          show: wb,
-          setBeforeResumeCallback: Mb
-        } = bb;
-        (0, Fb.c)();
+          show: jt,
+          setBeforeResumeCallback: bt
+        } = tt;
+        (0, ot.c)();
         const {
-          gameState: Hb,
-          openSettingsCategory: pb
-        } = (0, jb.o)(["gameState", "openSettingsCategory"]), {
-          userContext: lb
-        } = (0, Cb.e)(), {
-          t: Ib
-        } = (0, Vb.C)(), zb = (0, tb.e)(), Xb = (0, Eb.k)("minChunkAddDist"), xb = "inGame" === Hb, [Kb, Db] = (0, eb.useState)(pH(xb)), [cb, Yb] = (0, eb.useState)(null), [Zb, fb] = (0, eb.useState)([]), Ab = (0, eb.useRef)(function() {
-          const bb = new Date,
-            wb = 6 * (bb.getMonth() + bb.getDate()) % Zw.s.length;
-          return [...Zw.s, ...Zw.s].slice(wb, wb + 6)
-        }()), Wb = (0, eb.useRef)(null), Jb = (0, eb.useRef)(null), Sb = (0, HM.h)(fe.i, (0, fe.d)()), Nb = Object.keys(Ge).filter((bb => {
-          switch (bb) {
+          gameState: qt,
+          openSettingsCategory: Kt
+        } = (0, Nt.m)(["gameState", "openSettingsCategory"]), {
+          userContext: Qt
+        } = (0, Tt.d)(), {
+          t: Jt
+        } = (0, Wt.J)(), lt = (0, It.c)(), Bt = (0, nt.h)("minChunkAddDist"), Yt = "inGame" === qt, [vt, Mt] = (0, dt.useState)(Dq(Yt)), [Ht, ct] = (0, dt.useState)(null), [st, mt] = (0, dt.useState)([]), et = (0, dt.useRef)(function() {
+          const tt = new Date,
+            jt = 6 * (tt.getMonth() + tt.getDate()) % cj.D.length;
+          return [...cj.D, ...cj.D].slice(jt, jt + 6)
+        }()), Ut = (0, dt.useRef)(null), Gt = (0, dt.useRef)(null), xt = (0, qb.j)(ed.l, (0, ed.e)()), ht = Object.keys(gd).filter((tt => {
+          switch (tt) {
             case "replayViewer":
-              return xb;
+              return Yt;
             case "developerTools":
-              return lb.playerHasRank("developer") || !1;
+              return Qt.playerHasRank("developer") || !1;
             case "texturePack":
-              return Bb.featureFlags.settings.canChangeTexturePack;
-            case "LC":
-              return Bb.featureFlags.settings.canUseShaderPacks;
+              return rt.featureFlags.settings.canChangeTexturePack;
+            case "JI":
+              return rt.featureFlags.settings.canUseShaderPacks;
             case "notifications":
-              return Bb.featureFlags.useSocialFeatures || null !== lb.dailyDrop;
+              return rt.featureFlags.useSocialFeatures || null !== Qt.dailyDrop;
             case "alternativeDomains":
-              return "crazygames" !== Rb.siteUsed;
+              return "crazygames" !== St.siteUsed;
             case "controller":
-              return Bb.featureFlags.useControllerSupport && (Sb || "controller" === Kb);
+              return rt.featureFlags.useControllerSupport && (xt || "controller" === vt);
             default:
               return !0
           }
         }));
-        (0, HM.e)("toggleFullCoordinateOverlay", (() => {
-          const bb = WM("showCoordinates") && WM("showChunkCoordinates") && WM("showFPS");
-          JM("showCoordinates", !bb), JM("showChunkCoordinates", !bb), JM("showFPS", !bb), zb()
-        })), (0, HM.e)("updatedChunkLoadDist", (() => {
-          zb()
-        })), (0, eb.useEffect)((() => {
-          if (Yb(null), null === jb.c.get("openSettingsCategory")) {
-            const bb = (0, ie.j)() ? VH.get(xb) : void 0;
-            Db(bb && Nb.includes(bb) ? bb : pH(xb))
+        (0, qb.g)("toggleFullCoordinateOverlay", (() => {
+          const tt = eb("showCoordinates") && eb("showChunkCoordinates") && eb("showFPS");
+          Ub("showCoordinates", !tt), Ub("showChunkCoordinates", !tt), Ub("showFPS", !tt), lt()
+        })), (0, qb.g)("updatedChunkLoadDist", (() => {
+          lt()
+        })), (0, dt.useEffect)((() => {
+          if (ct(null), null === Nt.e.get("openSettingsCategory")) {
+            const tt = (0, Fd.i)() ? aq.get(Yt) : void 0;
+            Mt(tt && ht.includes(tt) ? tt : Dq(Yt))
           }
-        }), [wb]), (0, eb.useEffect)((() => {
-          if (wb && Jb.current) return function(bb) {
-            if (Pe) return () => {};
-            let wb = null,
-              Mb = null;
-            const eb = () => {
-                var bb;
-                null !== Mb && (clearTimeout(Mb), Mb = null), null === (bb = wb) || void 0 === bb || bb.disconnect(), wb = null
+        }), [jt]), (0, dt.useEffect)((() => {
+          if (jt && Gt.current) return function(tt) {
+            if (kd) return () => {};
+            let jt = null,
+              bt = null;
+            const dt = () => {
+                var tt;
+                null !== bt && (clearTimeout(bt), bt = null), null === (tt = jt) || void 0 === tt || tt.disconnect(), jt = null
               },
-              Hb = () => {
-                const wb = Te(bb);
-                null !== wb && (Pe = !0, eb(), (0, Fw.reportAnalyticsClick)({
+              qt = () => {
+                const jt = tq(tt);
+                null !== jt && (kd = !0, dt(), (0, oj.reportAnalyticsClick)({
                   id: "settings.unknown_tab_seen",
-                  value: MH(window.location.hostname, wH(wb))
+                  value: qq(window.location.hostname, dq(jt))
                 }))
               };
-            return Mb = setTimeout((() => {
-              Mb = null, Hb(), Pe || (wb = new MutationObserver(Hb), wb.observe(bb, {
+            return bt = setTimeout((() => {
+              bt = null, qt(), kd || (jt = new MutationObserver(qt), jt.observe(tt, {
                 childList: !0,
                 subtree: !0
               }))
-            }), 2e3), eb
-          }(Jb.current)
-        }), [wb]), (0, eb.useEffect)((() => {
-          null !== pb && (Db(pb), VH.set(xb, pb), jb.c.set({
+            }), 2e3), dt
+          }(Gt.current)
+        }), [jt]), (0, dt.useEffect)((() => {
+          null !== Kt && (Mt(Kt), aq.set(Yt, Kt), Nt.e.set({
             openSettingsCategory: null
           }))
-        }), [pb, xb]), (0, eb.useLayoutEffect)((() => {
-          Wb.current && (Wb.current.scrollTop = 0)
-        }), [Kb, wb]), (0, eb.useEffect)((() => {
-          "updateLog" === Kb && (0, hb.e)().then(fb)
-        }), [Kb]), (0, eb.useEffect)((() => {
-          if ((0, DM.K)(Xb)) return;
-          const [bb, wb] = (0, aM.d)(), [Mb, eb] = (0, XM.d)(Xb), Hb = (0, Qe.i)(Xb[0], bb, Mb), pb = (0, Qe.i)(Xb[1], wb, eb);
-          sb.gameBridge.send("setChunkAddDistance", {
-            horizontal: Hb,
-            vertical: pb
+        }), [Kt, Yt]), (0, dt.useLayoutEffect)((() => {
+          Ut.current && (Ut.current.scrollTop = 0)
+        }), [vt, jt]), (0, dt.useEffect)((() => {
+          "updateLog" === vt && (0, zt.b)().then(mt)
+        }), [vt]), (0, dt.useEffect)((() => {
+          if ((0, Sb.C)(Bt)) return;
+          const [tt, jt] = (0, gb.f)(), [bt, dt] = (0, lb.f)(Bt), qt = (0, ud.h)(Bt[0], tt, bt), Kt = (0, ud.h)(Bt[1], jt, dt);
+          it.gameBridge.send("setChunkAddDistance", {
+            horizontal: qt,
+            vertical: Kt
           })
-        }), [Xb]);
-        const vb = (0, eb.useCallback)((async () => {
-          cb && (await cb(), Yb(null))
-        }), [cb]);
+        }), [Bt]);
+        const Zt = (0, dt.useCallback)((async () => {
+          Ht && (await Ht(), ct(null))
+        }), [Ht]);
 
-        function Qb() {
-          jb.c.set({
+        function Pt() {
+          Nt.e.set({
             openEverythingMenuName: null
           })
         }
-        return (0, eb.useEffect)((() => {
-          Mb((() => vb))
-        }), [vb, Mb]), (0, Ob.jsxs)("div", {
+        return (0, dt.useEffect)((() => {
+          bt((() => Zt))
+        }), [Zt, bt]), (0, Vt.jsxs)("div", {
           className: "SettingsMenu Menu",
-          style: wb ? {} : {
+          style: jt ? {} : {
             display: "none"
           },
-          children: [(0, Ob.jsx)("div", {
-            ref: Jb,
+          children: [(0, Vt.jsx)("div", {
+            ref: Gt,
             className: "MenuSideBar",
-            children: (0, Ob.jsx)("div", {
+            children: (0, Vt.jsx)("div", {
               className: "MenuSideBarBody",
-              children: (0, Ob.jsx)(Ub, {
-                items: Nb.map((bb => {
-                  const wb = Ge[bb].icon;
+              children: (0, Vt.jsx)(pt, {
+                items: ht.map((tt => {
+                  const jt = gd[tt].icon;
                   return {
-                    id: bb,
-                    faIcon: "string" === typeof wb ? wb : void 0,
-                    iconElement: "string" === typeof wb ? void 0 : (0, Ob.jsx)(wb, {}),
-                    title: Ib(Ge[bb].displayName),
+                    id: tt,
+                    faIcon: "string" === typeof jt ? jt : void 0,
+                    iconElement: "string" === typeof jt ? void 0 : (0, Vt.jsx)(jt, {}),
+                    title: Jt(gd[tt].displayName),
                     redDot: !1
                   }
                 })),
-                selectedItemId: Kb,
-                onClick: bb => {
-                  !async function(bb) {
-                    await vb(), Db(bb), VH.set(xb, bb)
-                  }(bb)
+                selectedItemId: vt,
+                onClick: tt => {
+                  !async function(tt) {
+                    await Zt(), Mt(tt), aq.set(Yt, tt)
+                  }(tt)
                 }
               })
             })
-          }), (0, Ob.jsxs)("div", {
-            ref: Wb,
+          }), (0, Vt.jsxs)("div", {
+            ref: Ut,
             className: "MenuBody SettingsMenuRight",
-            children: ["account" === Kb && (0, Ob.jsx)(iw, {
-              showing: wb,
-              inGame: xb
-            }), "general" === Kb && (0, Ob.jsx)(wM, {
-              inGame: xb
-            }), "audio" === Kb && (0, Ob.jsx)(MM, {}), "notifications" === Kb && (0, Ob.jsx)(zM, {}), "graphics" === Kb && (0, Ob.jsx)(qM, {
-              minChunkAddDist: null !== Xb && void 0 !== Xb ? Xb : [2, 2],
-              getValue: WM,
-              onChange: JM,
-              setApplySettingsCallback: Yb
-            }), "controls" === Kb && (0, Ob.jsx)(iM.g, {}), "crosshair" === Kb && (0, Ob.jsx)(Ye, {
-              showing: wb
-            }), "controller" === Kb && Bb.featureFlags.useControllerSupport && (0, Ob.jsx)(Ze.c, {}), Bb.featureFlags.settings.canChangeTexturePack && "texturePack" === Kb && (0, Ob.jsx)(Ae.b, {
-              setApplySettingsCallback: Yb
-            }), Bb.featureFlags.settings.canUseShaderPacks && "LC" === Kb && (0, Ob.jsx)(eb.Suspense, {
+            children: ["account" === vt && (0, Vt.jsx)(Xj, {
+              showing: jt,
+              inGame: Yt
+            }), "general" === vt && (0, Vt.jsx)(jb, {
+              inGame: Yt
+            }), "audio" === vt && (0, Vt.jsx)(bb, {}), "notifications" === vt && (0, Vt.jsx)(zb, {}), "graphics" === vt && (0, Vt.jsx)(ub, {
+              minChunkAddDist: null !== Bt && void 0 !== Bt ? Bt : [2, 2],
+              getValue: eb,
+              onChange: Ub,
+              setApplySettingsCallback: ct
+            }), "controls" === vt && (0, Vt.jsx)(Xb.i, {}), "crosshair" === vt && (0, Vt.jsx)(sd, {
+              showing: jt
+            }), "controller" === vt && rt.featureFlags.useControllerSupport && (0, Vt.jsx)(md.e, {}), rt.featureFlags.settings.canChangeTexturePack && "texturePack" === vt && (0, Vt.jsx)(Ud.c, {
+              setApplySettingsCallback: ct
+            }), rt.featureFlags.settings.canUseShaderPacks && "JI" === vt && (0, Vt.jsx)(dt.Suspense, {
               fallback: null,
-              children: (0, Ob.jsx)(HH, {
-                setApplySettingsCallback: Yb
+              children: (0, Vt.jsx)(Wq, {
+                setApplySettingsCallback: ct
               })
-            }), "updateLog" === Kb && (0, Ob.jsx)("div", {
+            }), "updateLog" === vt && (0, Vt.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, Ob.jsx)("div", {
+              children: (0, Vt.jsx)("div", {
                 className: "UpdateLogsContainer",
-                children: Zb.map(((bb, wb) => (0, Ob.jsx)(mb.b, {
-                  updateLog: bb,
-                  index: wb,
-                  close: Qb
-                }, wb)))
+                children: st.map(((tt, jt) => (0, Vt.jsx)(Rt.b, {
+                  updateLog: tt,
+                  index: jt,
+                  close: Pt
+                }, jt)))
               })
-            }), "information" === Kb && (0, Ob.jsx)("div", {
+            }), "information" === vt && (0, Vt.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, Ob.jsx)(eb.Suspense, {
+              children: (0, Vt.jsx)(dt.Suspense, {
                 fallback: null,
-                children: (0, Ob.jsx)(eH, {})
+                children: (0, Vt.jsx)(Kq, {})
               })
-            }), "alternativeDomains" === Kb && (0, Ob.jsxs)("div", {
+            }), "alternativeDomains" === vt && (0, Vt.jsxs)("div", {
               className: "SettingsMenuRightInner",
-              children: [(0, Ob.jsx)("div", {
+              children: [(0, Vt.jsx)("div", {
                 className: "AlternativeDomainsTitle",
-                children: Ib("settingsMenu:unblockedDomainsDescription")
-              }), (0, Ob.jsx)("div", {
+                children: Jt("settingsMenu:unblockedDomainsDescription")
+              }), (0, Vt.jsx)("div", {
                 className: "AlternativeDomainsList",
-                children: Ab.current.map((bb => (0, Ob.jsxs)(Lb.f, {
+                children: et.current.map((tt => (0, Vt.jsxs)(Ct.f, {
                   onClick: () => {
-                    window.open(`https://${bb}`)
+                    window.open(`https://${tt}`)
                   },
-                  children: [(0, Ob.jsx)(gb.b, {
+                  children: [(0, Vt.jsx)(Dt.d, {
                     name: "arrow-up-right-from-square"
-                  }), " ", bb]
-                }, bb)))
+                  }), " ", tt]
+                }, tt)))
               })]
-            }), "replayViewer" === Kb && (0, Ob.jsx)(ve, {}), "developerTools" === Kb && (0, Ob.jsx)("div", {
+            }), "replayViewer" === vt && (0, Vt.jsx)(Pd, {}), "developerTools" === vt && (0, Vt.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, Ob.jsx)(rb, {
-                setApplySettingsCallback: Yb
+              children: (0, Vt.jsx)(Ot, {
+                setApplySettingsCallback: ct
               })
-            }), null !== cb && (0, Ob.jsx)("div", {
+            }), null !== Ht && (0, Vt.jsx)("div", {
               className: "SettingsMenuRightFooter",
-              children: (0, Ob.jsx)(Lb.f, {
+              children: (0, Vt.jsx)(Ct.f, {
                 className: "SettingsMenuRightFooterButton",
-                onClick: vb,
-                children: Ib("general:apply")
+                onClick: Zt,
+                children: Jt("general:apply")
               })
             })]
           })]
         })
       }));
-    var lH = Mb(3817),
-      LH = Mb(1749),
-      IH = Mb(3329),
-      OH = Mb(5182);
-    const UH = (0, eb.lazy)((() => Promise.resolve().then((() => Mb(5509))).then((bb => (bb.needGameClientAfterPaint(), (0, lH.b)((bb => bb.loadCharacterCustomisationUI()), (bb => bb.CharacterCustomisationUI))))))),
-      tH = "openCustomisationTab";
+    var Cq = bt(3700),
+      Jq = bt(1665),
+      Vq = bt(3199),
+      pq = bt(5077);
+    const Iq = (0, dt.lazy)((() => Promise.resolve().then((() => bt(5398))).then((tt => (tt.needGameClientAfterPaint(), (0, Cq.d)((tt => tt.loadCharacterCustomisationUI()), (tt => tt.CharacterCustomisationUI))))))),
+      Tq = "openCustomisationTab";
 
-    function CH(bb) {
-      var wb, Mb, Hb;
+    function nq(tt) {
+      var jt, bt, qt;
       let {
-        show: pb
-      } = bb;
+        show: Kt
+      } = tt;
       const {
-        userContext: Vb
-      } = (0, Cb.e)(), gb = (0, ab.usePurchasesAllowed)(), lb = (0, eb.useRef)(null);
-      var Lb, Ib;
-      Vb !== Db.NULL_USER_CONTEXT && (null === (wb = lb.current) || void 0 === wb ? void 0 : wb.whamm) !== Vb.whamm && (lb.current = {
-        whamm: Vb.whamm,
-        mountKey: (null !== (Lb = null === (Ib = lb.current) || void 0 === Ib ? void 0 : Ib.mountKey) && void 0 !== Lb ? Lb : -1) + 1
+        userContext: Wt
+      } = (0, Tt.d)(), Dt = (0, Xt.usePurchasesAllowed)(), Qt = (0, dt.useRef)(null);
+      var Ct, Jt;
+      Wt !== Mt.NULL_USER_CONTEXT && (null === (jt = Qt.current) || void 0 === jt ? void 0 : jt.whamm) !== Wt.whamm && (Qt.current = {
+        whamm: Wt.whamm,
+        mountKey: (null !== (Ct = null === (Jt = Qt.current) || void 0 === Jt ? void 0 : Jt.mountKey) && void 0 !== Ct ? Ct : -1) + 1
       });
-      const [tb, Eb] = (0, eb.useState)("characters");
-      if ((0, HM.e)(tH, Eb), !pb) return null;
-      const Fb = null !== (0, LH.k)(Date.now()),
-        Bb = Vb.getOwnedCosmeticPacks(),
-        sb = Zw.Nb.filter((bb => "pet" === bb || "aura" === bb ? Fb || (0, IH.q)(bb).some((wb => wb !== `${bb}_none` && (0, IH.J)(bb, wb, Bb))) : "cape" !== bb && "nameColour" !== bb || (0, Nb.c)(Vb.getPlayerRanks()) || gb)).map((bb => ({
-          id: bb,
-          faIcon: Zw.z[bb],
-          title: Zw.B[bb],
+      const [It, nt] = (0, dt.useState)("characters");
+      if ((0, qb.g)(Tq, nt), !Kt) return null;
+      const ot = null !== (0, Jq.j)(Date.now()),
+        rt = Wt.getOwnedCosmeticPacks(),
+        it = cj._b.filter((tt => "pet" === tt || "aura" === tt ? ot || (0, Vq.t)(tt).some((jt => jt !== `${tt}_none` && (0, Vq.K)(tt, jt, rt))) : "cape" !== tt && "nameColour" !== tt || (0, ht.b)(Wt.getPlayerRanks()) || Dt)).map((tt => ({
+          id: tt,
+          faIcon: cj.I[tt],
+          title: cj.M[tt],
           redDot: !1
         })));
-      return (0, Ob.jsxs)("div", {
+      return (0, Vt.jsxs)("div", {
         className: "Menu CharCustomisation",
-        children: [(0, Ob.jsx)("div", {
+        children: [(0, Vt.jsx)("div", {
           className: "MenuSideBar",
-          children: (0, Ob.jsx)(Ub, {
-            items: sb,
-            selectedItemId: tb,
-            onClick: bb => {
-              Eb(bb)
+          children: (0, Vt.jsx)(pt, {
+            items: it,
+            selectedItemId: It,
+            onClick: tt => {
+              nt(tt)
             }
           })
-        }), (0, Ob.jsx)("div", {
+        }), (0, Vt.jsx)("div", {
           className: "MenuBody",
-          children: (0, Ob.jsx)(eb.Suspense, {
-            fallback: (0, Ob.jsx)("div", {
+          children: (0, Vt.jsx)(dt.Suspense, {
+            fallback: (0, Vt.jsx)("div", {
               className: "CharacterCustomisationLoading",
-              children: (0, Ob.jsx)(Xb.c, {})
+              children: (0, Vt.jsx)(Bt.b, {})
             }),
-            children: (0, Ob.jsx)(UH, {
-              selectedTab: tb,
-              noWebGlFallback: FH
-            }, null !== (Mb = null === (Hb = lb.current) || void 0 === Hb ? void 0 : Hb.mountKey) && void 0 !== Mb ? Mb : 0)
+            children: (0, Vt.jsx)(Iq, {
+              selectedTab: It,
+              noWebGlFallback: rq
+            }, null !== (bt = null === (qt = Qt.current) || void 0 === qt ? void 0 : qt.mountKey) && void 0 !== bt ? bt : 0)
           })
         })]
       })
     }
 
-    function EH() {
+    function oq() {
       const {
-        t: bb
-      } = (0, Vb.C)();
-      return (0, Ob.jsx)("div", {
+        t: tt
+      } = (0, Wt.J)();
+      return (0, Vt.jsx)("div", {
         className: "CharacterCustomisationNoWebGl SmallTextBold",
-        children: bb((0, OH.d)((0, OH.c)()))
+        children: tt((0, pq.i)((0, pq.e)()))
       })
     }
-    const FH = (0, Ob.jsx)(EH, {});
-    var BH = Mb(1642),
-      sH = Mb(1646),
-      mH = Mb(35320),
-      hH = Mb(5384),
-      zH = Mb(4805),
-      XH = Mb(4879),
-      xH = Mb(10112),
-      jH = Mb(35327),
-      KH = Mb(35331),
-      rH = Mb(2130),
-      RH = Mb(2116),
-      DH = Mb(5817),
-      cH = Mb(1329),
-      YH = Mb(1301),
-      ZH = Mb(1864),
-      fH = Mb(10177),
-      AH = Mb(3514),
-      WH = Mb(3520);
+    const rq = (0, Vt.jsx)(oq, {});
+    var iq = bt(1561),
+      Rq = bt(1563),
+      zq = bt(35445),
+      lq = bt(5285),
+      Bq = bt(4670),
+      Yq = bt(4739),
+      Nq = bt(9935),
+      vq = bt(35454),
+      Oq = bt(35466),
+      Sq = bt(2051),
+      Mq = bt(2037),
+      Hq = bt(5697),
+      cq = bt(1290),
+      sq = bt(1246),
+      mq = bt(1799),
+      eq = bt(10004),
+      Uq = bt(3377),
+      Gq = bt(3384);
 
-    function JH(bb) {
-      return bb ? Object.keys(bb).sort(((wb, Mb) => {
-        var eb, Hb, pb, Vb;
-        const gb = (null !== (eb = null === (Hb = bb[Mb]) || void 0 === Hb ? void 0 : Hb.sortPriority) && void 0 !== eb ? eb : 0) - (null !== (pb = null === (Vb = bb[wb]) || void 0 === Vb ? void 0 : Vb.sortPriority) && void 0 !== pb ? pb : 0);
-        return 0 !== gb ? gb : wb.localeCompare(Mb)
+    function xq(tt) {
+      return tt ? Object.keys(tt).sort(((jt, bt) => {
+        var dt, qt, Kt, Wt;
+        const Dt = (null !== (dt = null === (qt = tt[bt]) || void 0 === qt ? void 0 : qt.sortPriority) && void 0 !== dt ? dt : 0) - (null !== (Kt = null === (Wt = tt[jt]) || void 0 === Wt ? void 0 : Wt.sortPriority) && void 0 !== Kt ? Kt : 0);
+        return 0 !== Dt ? Dt : jt.localeCompare(bt)
       })) : []
     }
-    const SH = [{
+    const hq = [{
       threshold: 1e12,
       suffix: "T"
     }, {
@@ -3206,241 +3206,241 @@ export const modules = {
       suffix: "K"
     }];
 
-    function NH(bb) {
+    function Zq(tt) {
       for (const {
-          threshold: wb,
-          suffix: Mb
+          threshold: jt,
+          suffix: bt
         }
-        of SH)
-        if (bb >= wb) {
-          const eb = bb / wb;
-          return eb >= 100 ? `${Math.floor(eb)}${Mb}` : eb >= 10 ? `${eb.toFixed(1).replace(/\.0$/,"")}${Mb}` : `${eb.toFixed(2).replace(/\.?0+$/,"")}${Mb}`
-        } return String(bb)
+        of hq)
+        if (tt >= jt) {
+          const dt = tt / jt;
+          return dt >= 100 ? `${Math.floor(dt)}${bt}` : dt >= 10 ? `${dt.toFixed(1).replace(/\.0$/,"")}${bt}` : `${dt.toFixed(2).replace(/\.?0+$/,"")}${bt}`
+        } return String(tt)
     }
-    var vH = Mb(4374);
-    const QH = {
+    var Pq = bt(4216);
+    const uq = {
         normal: "0.8em",
         big: "1em"
       },
-      GH = (0, eb.memo)((function(bb) {
+      gq = (0, dt.memo)((function(tt) {
         let {
-          item: wb,
-          amount: Mb = 0,
-          size: eb = "normal",
-          tier: Hb = null
-        } = bb;
-        return (0, Ob.jsx)("div", {
-          className: pb()("SmpSlot", `SmpSlot-${eb}`),
-          children: wb && (0, Ob.jsx)(rH.c, {
-            itemName: wb,
-            amount: Mb > 1 ? Mb : 0,
-            amountFontSize: QH[eb],
-            enchantmentTier: Hb
+          item: jt,
+          amount: bt = 0,
+          size: dt = "normal",
+          tier: qt = null
+        } = tt;
+        return (0, Vt.jsx)("div", {
+          className: Kt()("SmpSlot", `SmpSlot-${dt}`),
+          children: jt && (0, Vt.jsx)(Sq.d, {
+            itemName: jt,
+            amount: bt > 1 ? bt : 0,
+            amountFontSize: uq[dt],
+            enchantmentTier: qt
           })
         })
       }));
 
-    function qH(bb) {
+    function Xq(tt) {
       let {
-        amount: wb,
-        exact: Mb = !1,
-        className: eb
-      } = bb;
-      return (0, Ob.jsxs)("span", {
-        className: pb()("SmpGold", eb),
-        children: [(0, Ob.jsx)("span", {
+        amount: jt,
+        exact: bt = !1,
+        className: dt
+      } = tt;
+      return (0, Vt.jsxs)("span", {
+        className: Kt()("SmpGold", dt),
+        children: [(0, Vt.jsx)("span", {
           className: "SmpCoin",
-          children: (0, Ob.jsx)(rH.c, {
+          children: (0, Vt.jsx)(Sq.d, {
             itemName: "Gold Coin",
             amount: 0
           })
-        }), Mb ? wb.toLocaleString("en-US") : NH(wb)]
+        }), bt ? jt.toLocaleString("en-US") : Zq(jt)]
       })
     }
 
-    function aH(bb) {
+    function Eq(tt) {
       let {
-        count: wb = 5,
-        grid: Mb = !1
-      } = bb;
-      return (0, Ob.jsx)("div", {
-        className: Mb ? "SmpCardGrid" : "SmpList",
+        count: jt = 5,
+        grid: bt = !1
+      } = tt;
+      return (0, Vt.jsx)("div", {
+        className: bt ? "SmpCardGrid" : "SmpList",
         "aria-hidden": "true",
         children: Array.from({
-          length: wb
-        }, ((bb, wb) => (0, Ob.jsxs)("div", {
-          className: pb()(Mb ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
-          children: [(0, Ob.jsx)("div", {
-            className: pb()("SmpSlot", Mb ? "SmpSlot-big" : "SmpSlot-normal")
-          }), (0, Ob.jsxs)("div", {
+          length: jt
+        }, ((tt, jt) => (0, Vt.jsxs)("div", {
+          className: Kt()(bt ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
+          children: [(0, Vt.jsx)("div", {
+            className: Kt()("SmpSlot", bt ? "SmpSlot-big" : "SmpSlot-normal")
+          }), (0, Vt.jsxs)("div", {
             className: "SmpRowText",
-            children: [(0, Ob.jsx)("b", {}), (0, Ob.jsx)("small", {})]
-          }), (0, Ob.jsx)("div", {
+            children: [(0, Vt.jsx)("b", {}), (0, Vt.jsx)("small", {})]
+          }), (0, Vt.jsx)("div", {
             className: "SmpSkeletonButton"
           })]
-        }, wb)))
+        }, jt)))
       })
     }
 
-    function iH(bb) {
+    function Fq(tt) {
       let {
-        title: wb,
-        children: Mb
-      } = bb;
-      return (0, Ob.jsxs)("div", {
+        title: jt,
+        children: bt
+      } = tt;
+      return (0, Vt.jsxs)("div", {
         className: "SmpEmpty",
-        children: [(0, Ob.jsx)("b", {
-          children: wb
-        }), Mb && (0, Ob.jsx)("small", {
-          children: Mb
+        children: [(0, Vt.jsx)("b", {
+          children: jt
+        }), bt && (0, Vt.jsx)("small", {
+          children: bt
         })]
       })
     }
 
-    function uH(bb) {
+    function yq(tt) {
       let {
-        entry: wb
-      } = bb;
-      return (0, Ob.jsx)(iH, {
-        title: (0, Ob.jsx)(RH.d, {
-          text: wb.item.customTitle
+        entry: jt
+      } = tt;
+      return (0, Vt.jsx)(Fq, {
+        title: (0, Vt.jsx)(Mq.b, {
+          text: jt.item.customTitle
         }),
-        children: (0, Ob.jsx)(RH.d, {
-          text: wb.item.description
+        children: (0, Vt.jsx)(Mq.b, {
+          text: jt.item.description
         })
       })
     }
 
-    function dH(bb) {
-      return (0, Ob.jsx)(vH.c, {
-        ...bb,
-        className: pb()("SmpChoice", bb.className),
+    function Lq(tt) {
+      return (0, Vt.jsx)(Pq.d, {
+        ...tt,
+        className: Kt()("SmpChoice", tt.className),
         reselectable: !0
       })
     }
 
-    function PH() {
-      return (0, Ob.jsx)("span", {
+    function kq() {
+      return (0, Vt.jsx)("span", {
         className: "SmpLoader",
-        children: (0, Ob.jsx)(Xb.c, {})
+        children: (0, Vt.jsx)(Bt.b, {})
       })
     }
 
-    function nH(bb) {
+    function fq(tt) {
       let {
-        value: wb,
-        onChange: Mb,
-        min: Hb = 1,
-        max: pb,
-        step: Vb = 1,
-        label: gb
-      } = bb;
-      const lb = (0, eb.useRef)(null),
-        Lb = (0, eb.useRef)(wb);
-      Lb.current = wb;
-      const [Ib, Ub] = (0, eb.useState)(null), tb = bb => Math.max(Hb, Math.min(pb, Math.floor(bb))), Cb = bb => {
-        const wb = Lb.current,
-          eb = "function" === typeof Vb ? Vb(wb, bb) : Vb,
-          Hb = tb(wb + eb * bb);
-        Lb.current = Hb, Mb(Hb)
+        value: jt,
+        onChange: bt,
+        min: qt = 1,
+        max: Kt,
+        step: Wt = 1,
+        label: Dt
+      } = tt;
+      const Qt = (0, dt.useRef)(null),
+        Ct = (0, dt.useRef)(jt);
+      Ct.current = jt;
+      const [Jt, pt] = (0, dt.useState)(null), It = tt => Math.max(qt, Math.min(Kt, Math.floor(tt))), Tt = tt => {
+        const jt = Ct.current,
+          dt = "function" === typeof Wt ? Wt(jt, tt) : Wt,
+          qt = It(jt + dt * tt);
+        Ct.current = qt, bt(qt)
       };
-      (0, eb.useEffect)((() => {
-        if (null === Ib) return;
-        let bb;
-        const wb = () => {
-            Ub(null)
+      (0, dt.useEffect)((() => {
+        if (null === Jt) return;
+        let tt;
+        const jt = () => {
+            pt(null)
           },
-          Mb = setTimeout((() => {
-            bb = setInterval((() => {
-              Cb(Ib);
-              const bb = Lb.current;
-              (Ib > 0 ? bb >= pb : bb <= Hb) && wb()
+          bt = setTimeout((() => {
+            tt = setInterval((() => {
+              Tt(Jt);
+              const tt = Ct.current;
+              (Jt > 0 ? tt >= Kt : tt <= qt) && jt()
             }), 70)
           }), 380);
-        return window.addEventListener("pointerup", wb), window.addEventListener("pointercancel", wb), window.addEventListener("blur", wb), () => {
-          clearTimeout(Mb), clearInterval(bb), window.removeEventListener("pointerup", wb), window.removeEventListener("pointercancel", wb), window.removeEventListener("blur", wb)
+        return window.addEventListener("pointerup", jt), window.addEventListener("pointercancel", jt), window.addEventListener("blur", jt), () => {
+          clearTimeout(bt), clearInterval(tt), window.removeEventListener("pointerup", jt), window.removeEventListener("pointercancel", jt), window.removeEventListener("blur", jt)
         }
-      }), [Ib]), (0, eb.useEffect)((() => {
-        const bb = lb.current;
-        bb && document.activeElement !== bb && bb.value !== String(wb) && (bb.value = String(wb))
-      }), [wb]), (0, eb.useEffect)((() => {
-        const bb = lb.current;
-        if (!bb) return;
-        const wb = () => {
-          bb.value = String(Lb.current)
+      }), [Jt]), (0, dt.useEffect)((() => {
+        const tt = Qt.current;
+        tt && document.activeElement !== tt && tt.value !== String(jt) && (tt.value = String(jt))
+      }), [jt]), (0, dt.useEffect)((() => {
+        const tt = Qt.current;
+        if (!tt) return;
+        const jt = () => {
+          tt.value = String(Ct.current)
         };
-        return bb.addEventListener("blur", wb), () => {
-          bb.removeEventListener("blur", wb)
+        return tt.addEventListener("blur", jt), () => {
+          tt.removeEventListener("blur", jt)
         }
       }), []);
-      const Eb = bb => (0, Ob.jsx)("button", {
+      const nt = tt => (0, Vt.jsx)("button", {
         type: "button",
         className: "SmpStepButton",
-        "aria-label": `${bb>0?"More":"Less"} ${gb}`,
-        disabled: bb > 0 ? wb >= pb : wb <= Hb,
-        onPointerDown: wb => {
-          0 === wb.button && (Cb(bb), Ub(bb))
+        "aria-label": `${tt>0?"More":"Less"} ${Dt}`,
+        disabled: tt > 0 ? jt >= Kt : jt <= qt,
+        onPointerDown: jt => {
+          0 === jt.button && (Tt(tt), pt(tt))
         },
-        onKeyDown: wb => {
-          "Enter" !== wb.key && " " !== wb.key || Cb(bb)
+        onKeyDown: jt => {
+          "Enter" !== jt.key && " " !== jt.key || Tt(tt)
         },
-        onContextMenu: bb => {
-          bb.preventDefault()
+        onContextMenu: tt => {
+          tt.preventDefault()
         },
-        children: bb > 0 ? "+" : "\u2212"
+        children: tt > 0 ? "+" : "\u2212"
       });
-      return (0, Ob.jsxs)("div", {
+      return (0, Vt.jsxs)("div", {
         className: "SmpStepper",
-        children: [Eb(-1), (0, Ob.jsx)(zb.d, {
+        children: [nt(-1), (0, Vt.jsx)(lt.c, {
           className: "SmpStepperInput",
-          domRef: lb,
-          defaultValue: String(wb),
-          ariaLabel: gb,
+          domRef: Qt,
+          defaultValue: String(jt),
+          ariaLabel: Dt,
           type: "text",
           blurOnEnter: !0,
-          onValueChange: bb => {
-            const wb = bb.replace(/[^\d]/g, "");
-            lb.current && wb !== bb && (lb.current.value = wb), "" !== wb && Mb(tb(Number(wb)))
+          onValueChange: tt => {
+            const jt = tt.replace(/[^\d]/g, "");
+            Qt.current && jt !== tt && (Qt.current.value = jt), "" !== jt && bt(It(Number(jt)))
           }
-        }), Eb(1)]
+        }), nt(1)]
       })
     }
 
-    function yH(bb) {
-      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, bb))) - 1))
+    function wq(tt) {
+      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, tt))) - 1))
     }
-    var oH = Mb(35334),
-      TH = Mb(1313);
-    const kH = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
-    TH.v, Sb.Uc.length;
+    var Aq = bt(35472),
+      tK = bt(1261);
+    const jK = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
+    tK.w, xt.Qc.length;
     new Map;
-    var bp = Mb(4659);
+    var bK = bt(4507);
 
-    function wp(bb, wb) {
-      var Mb;
-      return wb && (null === (Mb = bb[wb]) || void 0 === Mb ? void 0 : Mb.smp) || null
+    function dK(tt, jt) {
+      var bt;
+      return jt && (null === (bt = tt[jt]) || void 0 === bt ? void 0 : bt.smp) || null
     }
 
-    function Mp(bb, wb) {
-      const Mb = [];
-      for (const Hb of JH(bb)) {
-        var eb;
-        const pb = bb[Hb];
-        (null === (eb = pb.smp) || void 0 === eb ? void 0 : eb.kind) === wb && Mb.push({
-          key: Hb,
-          item: pb,
-          meta: pb.smp
+    function qK(tt, jt) {
+      const bt = [];
+      for (const qt of xq(tt)) {
+        var dt;
+        const Kt = tt[qt];
+        (null === (dt = Kt.smp) || void 0 === dt ? void 0 : dt.kind) === jt && bt.push({
+          key: qt,
+          item: Kt,
+          meta: Kt.smp
         })
       }
-      return Mb
+      return bt
     }
 
-    function ep(bb, wb) {
-      var Mb;
-      return null !== (Mb = Mp(bb, wb)[0]) && void 0 !== Mb ? Mb : null
+    function KK(tt, jt) {
+      var bt;
+      return null !== (bt = qK(tt, jt)[0]) && void 0 !== bt ? bt : null
     }
-    const Hp = "50% 0% 50% 0%",
-      pp = [{
+    const WK = "50% 0% 50% 0%",
+      DK = [{
         divisor: 864e5,
         suffix: "d"
       }, {
@@ -3454,746 +3454,746 @@ export const modules = {
         suffix: "s"
       }];
 
-    function Vp(bb) {
-      const wb = bb - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
+    function aK(tt) {
+      const jt = tt - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
       for (const {
-          divisor: Mb,
-          suffix: eb
+          divisor: bt,
+          suffix: dt
         }
-        of pp)
-        if (wb >= Mb) return `${Math.floor(wb/Mb)}${eb}`;
+        of DK)
+        if (jt >= bt) return `${Math.floor(jt/bt)}${dt}`;
       return "<1s"
     }
 
-    function gp(bb) {
-      const wb = bb.map(xH.f),
-        Mb = [];
-      return wb.forEach(((bb, eb) => {
-        const Hb = function(bb) {
-            const wb = bb.match(/\d+/);
-            return wb ? Number(wb[0]) : 0
-          }(bb),
-          pb = eb === wb.length - 1;
-        (pb || 1 === Hb || 10 === Hb || 100 === Hb) && Mb.push({
-          label: bb,
-          quantity: Hb,
-          isAll: pb
+    function QK(tt) {
+      const jt = tt.map(Nq.f),
+        bt = [];
+      return jt.forEach(((tt, dt) => {
+        const qt = function(tt) {
+            const jt = tt.match(/\d+/);
+            return jt ? Number(jt[0]) : 0
+          }(tt),
+          Kt = dt === jt.length - 1;
+        (Kt || 1 === qt || 10 === qt || 100 === qt) && bt.push({
+          label: tt,
+          quantity: qt,
+          isAll: Kt
         })
-      })), Mb
+      })), bt
     }
-    let lp = null;
+    let CK = null;
 
-    function Lp(bb, wb) {
-      const Mb = wb.trim().toLowerCase();
-      if (!Mb) return [];
-      const eb = bb => {
-          if (bb === Mb) return 0;
-          if (bb.startsWith(Mb)) return 1;
-          const wb = bb.indexOf(Mb);
-          return -1 === wb ? -1 : 2 + wb
+    function JK(tt, jt) {
+      const bt = jt.trim().toLowerCase();
+      if (!bt) return [];
+      const dt = tt => {
+          if (tt === bt) return 0;
+          if (tt.startsWith(bt)) return 1;
+          const jt = tt.indexOf(bt);
+          return -1 === jt ? -1 : 2 + jt
         },
-        Hb = [];
-      for (const gb of bb) {
-        const bb = [eb(gb.lowerLabel), eb(gb.lowerName)].filter((bb => -1 !== bb));
-        bb.length && Hb.push({
-          item: gb,
-          rank: Math.min(...bb)
+        qt = [];
+      for (const Dt of tt) {
+        const tt = [dt(Dt.lowerLabel), dt(Dt.lowerName)].filter((tt => -1 !== tt));
+        tt.length && qt.push({
+          item: Dt,
+          rank: Math.min(...tt)
         })
       }
-      if (Hb.length > 0) return Hb.sort(((bb, wb) => bb.rank - wb.rank)).map((bb => bb.item));
-      const pb = [...Mb],
-        Vb = bb => {
-          let wb = 0;
-          for (const Mb of pb) {
-            if (wb = bb.indexOf(Mb, wb), -1 === wb) return !1;
-            wb++
+      if (qt.length > 0) return qt.sort(((tt, jt) => tt.rank - jt.rank)).map((tt => tt.item));
+      const Kt = [...bt],
+        Wt = tt => {
+          let jt = 0;
+          for (const bt of Kt) {
+            if (jt = tt.indexOf(bt, jt), -1 === jt) return !1;
+            jt++
           }
           return !0
         };
-      return bb.filter((bb => Vb(bb.lowerLabel) || Vb(bb.lowerName)))
+      return tt.filter((tt => Wt(tt.lowerLabel) || Wt(tt.lowerName)))
     }
 
-    function Ip(bb, wb) {
-      var Mb;
-      return null !== (Mb = null === bb || void 0 === bb ? void 0 : bb[wb]) && void 0 !== Mb ? Mb : wb
+    function VK(tt, jt) {
+      var bt;
+      return null !== (bt = null === tt || void 0 === tt ? void 0 : tt[jt]) && void 0 !== bt ? bt : jt
     }
 
-    function Op(bb, wb) {
-      const Mb = bb.userInput;
-      return void 0 !== wb && "dropdown" === (null === Mb || void 0 === Mb ? void 0 : Mb.type) && Mb.dropdownOptions.map(xH.f).includes(wb) ? wb : function(bb) {
-        const wb = bb.userInput;
-        if ("dropdown" !== (null === wb || void 0 === wb ? void 0 : wb.type) || 0 === wb.dropdownOptions.length) return null;
-        const Mb = wb.dropdownOptions.map(xH.f);
-        return wb.initialValue && Mb.includes(wb.initialValue) ? wb.initialValue : Mb[Mb.length - 1]
-      }(bb)
+    function pK(tt, jt) {
+      const bt = tt.userInput;
+      return void 0 !== jt && "dropdown" === (null === bt || void 0 === bt ? void 0 : bt.type) && bt.dropdownOptions.map(Nq.f).includes(jt) ? jt : function(tt) {
+        const jt = tt.userInput;
+        if ("dropdown" !== (null === jt || void 0 === jt ? void 0 : jt.type) || 0 === jt.dropdownOptions.length) return null;
+        const bt = jt.dropdownOptions.map(Nq.f);
+        return jt.initialValue && bt.includes(jt.initialValue) ? jt.initialValue : bt[bt.length - 1]
+      }(tt)
     }
 
-    function Up(bb) {
-      return void 0 === bb ? "" : JSON.stringify(bb)
+    function IK(tt) {
+      return void 0 === tt ? "" : JSON.stringify(tt)
     }
-    const tp = (0, eb.createContext)(null);
+    const TK = (0, dt.createContext)(null);
 
-    function Cp() {
-      return (0, eb.useContext)(tp)
+    function nK() {
+      return (0, dt.useContext)(TK)
     }
-    var Ep = Mb(3915);
-    const Fp = (0, eb.memo)((function(bb) {
+    var oK = bt(3787);
+    const rK = (0, dt.memo)((function(tt) {
         let {
-          name: wb,
-          label: Mb,
-          onPick: eb
-        } = bb;
-        return (0, Ob.jsxs)("button", {
+          name: jt,
+          label: bt,
+          onPick: dt
+        } = tt;
+        return (0, Vt.jsxs)("button", {
           type: "button",
           className: "SmpCatalogueTile",
-          title: Mb,
+          title: bt,
           onClick: () => {
-            eb(wb)
+            dt(jt)
           },
-          children: [(0, Ob.jsx)(GH, {
-            item: wb,
+          children: [(0, Vt.jsx)(gq, {
+            item: jt,
             size: "big"
-          }), (0, Ob.jsx)("span", {
-            children: Mb
+          }), (0, Vt.jsx)("span", {
+            children: bt
           })]
         })
       })),
-      Bp = (0, eb.memo)((function(bb) {
+      iK = (0, dt.memo)((function(tt) {
         let {
-          items: wb,
-          query: Mb,
-          onPick: Hb
-        } = bb;
+          items: jt,
+          query: bt,
+          onPick: qt
+        } = tt;
         const {
-          t: pb
-        } = (0, Vb.C)(), [gb, lb] = (0, eb.useState)(new Set), Lb = (0, eb.useMemo)((() => function(bb) {
-          const wb = new Map;
-          for (const Mb of bb) {
-            let bb = wb.get(Mb.category);
-            bb || (bb = [], wb.set(Mb.category, bb)), bb.push(Mb)
+          t: Kt
+        } = (0, Wt.J)(), [Dt, Qt] = (0, dt.useState)(new Set), Ct = (0, dt.useMemo)((() => function(tt) {
+          const jt = new Map;
+          for (const bt of tt) {
+            let tt = jt.get(bt.category);
+            tt || (tt = [], jt.set(bt.category, tt)), tt.push(bt)
           }
-          return [...kH, "other"].filter((bb => wb.has(bb))).map((bb => ({
-            category: bb,
-            items: wb.get(bb)
+          return [...jK, "other"].filter((tt => jt.has(tt))).map((tt => ({
+            category: tt,
+            items: jt.get(tt)
           })))
-        }(wb)), [wb]), Ib = (0, eb.useMemo)((() => Lp(wb, Mb).slice(0, 60)), [wb, Mb]);
-        return Mb.trim() ? 0 === Ib.length ? (0, Ob.jsx)(iH, {
-          title: pb("smpShop:noItemsFound", {
-            query: Mb.trim()
+        }(jt)), [jt]), Jt = (0, dt.useMemo)((() => JK(jt, bt).slice(0, 60)), [jt, bt]);
+        return bt.trim() ? 0 === Jt.length ? (0, Vt.jsx)(Fq, {
+          title: Kt("smpShop:noItemsFound", {
+            query: bt.trim()
           }),
-          children: pb("smpShop:tryShorterName")
-        }) : (0, Ob.jsx)(Ep.b, {
+          children: Kt("smpShop:tryShorterName")
+        }) : (0, Vt.jsx)(oK.e, {
           lazyLoadedClassName: "SmpCatalogueGrid",
           observerRoot: "SmpBody",
-          rootMargin: Hp,
-          observerUpdateDeps: [Mb],
-          children: Ib.map((bb => (0, Ob.jsx)(Fp, {
-            name: bb.name,
-            label: bb.label,
-            onPick: Hb
-          }, bb.name)))
-        }) : (0, Ob.jsx)(Ob.Fragment, {
-          children: Lb.map((bb => {
+          rootMargin: WK,
+          observerUpdateDeps: [bt],
+          children: Jt.map((tt => (0, Vt.jsx)(rK, {
+            name: tt.name,
+            label: tt.label,
+            onPick: qt
+          }, tt.name)))
+        }) : (0, Vt.jsx)(Vt.Fragment, {
+          children: Ct.map((tt => {
             let {
-              category: wb,
-              items: Mb
-            } = bb;
-            const eb = gb.has(wb) || Mb.length <= 48,
-              Vb = eb ? Mb : Mb.slice(0, 48);
-            return (0, Ob.jsxs)("section", {
+              category: jt,
+              items: bt
+            } = tt;
+            const dt = Dt.has(jt) || bt.length <= 48,
+              Wt = dt ? bt : bt.slice(0, 48);
+            return (0, Vt.jsxs)("section", {
               className: "SmpCatalogueSection",
-              children: [(0, Ob.jsxs)("h4", {
-                children: [pb("other" === wb ? "smpShop:otherItems" : `creativeInventory:${wb}`), !eb && (0, Ob.jsx)("button", {
+              children: [(0, Vt.jsxs)("h4", {
+                children: [Kt("other" === jt ? "smpShop:otherItems" : `creativeInventory:${jt}`), !dt && (0, Vt.jsx)("button", {
                   type: "button",
                   className: "SmpLink",
                   onClick: () => {
-                    lb(new Set([...gb, wb]))
+                    Qt(new Set([...Dt, jt]))
                   },
-                  children: pb("smpShop:showAll", {
-                    count: Mb.length
+                  children: Kt("smpShop:showAll", {
+                    count: bt.length
                   })
                 })]
-              }), (0, Ob.jsx)(Ep.b, {
+              }), (0, Vt.jsx)(oK.e, {
                 lazyLoadedClassName: "SmpCatalogueGrid",
                 observerRoot: "SmpBody",
-                rootMargin: Hp,
-                observerUpdateDeps: [eb],
-                children: Vb.map((bb => (0, Ob.jsx)(Fp, {
-                  name: bb.name,
-                  label: bb.label,
-                  onPick: Hb
-                }, bb.name)))
+                rootMargin: WK,
+                observerUpdateDeps: [dt],
+                children: Wt.map((tt => (0, Vt.jsx)(rK, {
+                  name: tt.name,
+                  label: tt.label,
+                  onPick: qt
+                }, tt.name)))
               })]
-            }, wb)
+            }, jt)
           }))
         })
       }));
 
-    function sp(bb, wb) {
+    function RK(tt, jt) {
       const {
-        searched: Mb,
-        shown: Hb,
-        searchFor: pb,
-        loading: Vb
-      } = function(bb, wb) {
-        var Mb;
-        const Hb = Cp(),
-          [pb, Vb] = (0, eb.useState)(void 0),
-          gb = (0, eb.useRef)(void 0),
-          lb = (0, eb.useRef)(0),
-          Lb = (0, eb.useRef)(void 0),
-          Ib = null !== (Mb = null === bb || void 0 === bb ? void 0 : bb.meta.item) && void 0 !== Mb ? Mb : null,
-          Ob = !!bb && Hb.isPending(bb.key);
-        (0, eb.useEffect)((() => {
-          if (!bb || Ob || !wb || void 0 === pb || pb === Ib) return;
-          const Mb = pb === gb.current && Hb.gaveUpAt(bb.key) > lb.current && Lb.current !== pb;
-          (pb !== gb.current || Mb) && Hb.act(bb.key, null !== pb && void 0 !== pb ? pb : "*", Mb) && (Mb && (Lb.current = pb), gb.current = pb, lb.current = Date.now())
-        }), [bb, Ob, wb, pb, Ib, Hb]);
-        const Ub = (0, eb.useCallback)((bb => {
-            gb.current = void 0, Lb.current = void 0, Vb(bb)
+        searched: bt,
+        shown: qt,
+        searchFor: Kt,
+        loading: Wt
+      } = function(tt, jt) {
+        var bt;
+        const qt = nK(),
+          [Kt, Wt] = (0, dt.useState)(void 0),
+          Dt = (0, dt.useRef)(void 0),
+          Qt = (0, dt.useRef)(0),
+          Ct = (0, dt.useRef)(void 0),
+          Jt = null !== (bt = null === tt || void 0 === tt ? void 0 : tt.meta.item) && void 0 !== bt ? bt : null,
+          Vt = !!tt && qt.isPending(tt.key);
+        (0, dt.useEffect)((() => {
+          if (!tt || Vt || !jt || void 0 === Kt || Kt === Jt) return;
+          const bt = Kt === Dt.current && qt.gaveUpAt(tt.key) > Qt.current && Ct.current !== Kt;
+          (Kt !== Dt.current || bt) && qt.act(tt.key, null !== Kt && void 0 !== Kt ? Kt : "*", bt) && (bt && (Ct.current = Kt), Dt.current = Kt, Qt.current = Date.now())
+        }), [tt, Vt, jt, Kt, Jt, qt]);
+        const pt = (0, dt.useCallback)((tt => {
+            Dt.current = void 0, Ct.current = void 0, Wt(tt)
           }), []),
-          tb = void 0 !== pb && pb !== Ib && (Ob || gb.current !== pb);
+          It = void 0 !== Kt && Kt !== Jt && (Vt || Dt.current !== Kt);
         return {
-          searched: Ib,
-          shown: tb ? pb : Ib,
-          searchFor: Ub,
-          loading: tb || Ob || null !== Ib && !wb
+          searched: Jt,
+          shown: It ? Kt : Jt,
+          searchFor: pt,
+          loading: It || Vt || null !== Jt && !jt
         }
-      }(bb, wb), gb = (0, eb.useMemo)((() => function() {
-        var bb;
-        let wb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
-          Mb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
-          eb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const Hb = `${(0,bp.i)()}\x1f${wb.join("\x1e")}\x1f${Mb.join("\x1e")}\x1f${JSON.stringify(eb)}`;
-        if ((null === (bb = lp) || void 0 === bb ? void 0 : bb.key) === Hb) return lp.items;
-        const pb = new Set(Mb),
-          Vb = new Set,
-          gb = [],
-          lb = (bb, wb) => {
-            var Mb;
-            if (!bb || Vb.has(bb) || pb.has(bb)) return;
-            Vb.add(bb);
-            const Hb = null !== (Mb = eb[bb]) && void 0 !== Mb ? Mb : bb;
-            gb.push({
-              name: bb,
-              label: Hb,
-              lowerLabel: Hb.toLowerCase(),
-              lowerName: bb.toLowerCase(),
-              category: wb
+      }(tt, jt), Dt = (0, dt.useMemo)((() => function() {
+        var tt;
+        let jt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
+          bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
+          dt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const qt = `${(0,bK.d)()}\x1f${jt.join("\x1e")}\x1f${bt.join("\x1e")}\x1f${JSON.stringify(dt)}`;
+        if ((null === (tt = CK) || void 0 === tt ? void 0 : tt.key) === qt) return CK.items;
+        const Kt = new Set(bt),
+          Wt = new Set,
+          Dt = [],
+          Qt = (tt, jt) => {
+            var bt;
+            if (!tt || Wt.has(tt) || Kt.has(tt)) return;
+            Wt.add(tt);
+            const qt = null !== (bt = dt[tt]) && void 0 !== bt ? bt : tt;
+            Dt.push({
+              name: tt,
+              label: qt,
+              lowerLabel: qt.toLowerCase(),
+              lowerName: tt.toLowerCase(),
+              category: jt
             })
           };
-        for (const Ib of (0, oH.creativeItemIds)()) {
-          var Lb;
-          (0, oH.itemIsDisabled)(Ib, !0, !0, !1) || (0, oH.showOnlyInCreativeSearch)(Ib) || lb((0, bp.g)(Ib), null !== (Lb = (0, oH.creativeCategoryOf)(Ib)) && void 0 !== Lb ? Lb : "other")
+        for (const Jt of (0, Aq.creativeItemIds)()) {
+          var Ct;
+          (0, Aq.itemIsDisabled)(Jt, !0, !0, !1) || (0, Aq.showOnlyInCreativeSearch)(Jt) || Qt((0, bK.c)(Jt), null !== (Ct = (0, Aq.creativeCategoryOf)(Jt)) && void 0 !== Ct ? Ct : "other")
         }
-        for (const Ib of wb) lb(Ib, "other");
-        return lp = {
-          key: Hb,
-          items: gb
-        }, gb
-      }(null === bb || void 0 === bb ? void 0 : bb.meta.extra, null === bb || void 0 === bb ? void 0 : bb.meta.excluded, null === bb || void 0 === bb ? void 0 : bb.meta.names)), [null === bb || void 0 === bb ? void 0 : bb.meta.extra, null === bb || void 0 === bb ? void 0 : bb.meta.excluded, null === bb || void 0 === bb ? void 0 : bb.meta.names]), [lb, Lb] = (0, eb.useState)(""), [Ib, Ob] = (0, eb.useState)(0), [Ub, tb] = (0, eb.useState)("recent"), Cb = (0, eb.useCallback)((bb => {
-        Lb(""), Ob((bb => bb + 1)), pb(bb)
-      }), [pb]), Eb = "browse" === Ub || "" !== lb.trim();
+        for (const Jt of jt) Qt(Jt, "other");
+        return CK = {
+          key: qt,
+          items: Dt
+        }, Dt
+      }(null === tt || void 0 === tt ? void 0 : tt.meta.extra, null === tt || void 0 === tt ? void 0 : tt.meta.excluded, null === tt || void 0 === tt ? void 0 : tt.meta.names)), [null === tt || void 0 === tt ? void 0 : tt.meta.extra, null === tt || void 0 === tt ? void 0 : tt.meta.excluded, null === tt || void 0 === tt ? void 0 : tt.meta.names]), [Qt, Ct] = (0, dt.useState)(""), [Jt, Vt] = (0, dt.useState)(0), [pt, It] = (0, dt.useState)("recent"), Tt = (0, dt.useCallback)((tt => {
+        Ct(""), Vt((tt => tt + 1)), Kt(tt)
+      }), [Kt]), nt = "browse" === pt || "" !== Qt.trim();
       return {
-        searched: Mb,
-        shown: Hb,
-        searchFor: pb,
-        loading: Vb,
-        catalogue: gb,
-        names: null === bb || void 0 === bb ? void 0 : bb.meta.names,
-        query: lb,
-        setQuery: Lb,
-        searchBoxKey: Ib,
-        pickItem: Cb,
-        setView: tb,
-        browsing: Eb
+        searched: bt,
+        shown: qt,
+        searchFor: Kt,
+        loading: Wt,
+        catalogue: Dt,
+        names: null === tt || void 0 === tt ? void 0 : tt.meta.names,
+        query: Qt,
+        setQuery: Ct,
+        searchBoxKey: Jt,
+        pickItem: Tt,
+        setView: It,
+        browsing: nt
       }
     }
 
-    function mp(bb) {
+    function zK(tt) {
       let {
-        browser: wb,
-        children: Mb
-      } = bb;
+        browser: jt,
+        children: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Vb.C)(), Hb = Cp();
-      return (0, Ob.jsxs)("div", {
+        t: dt
+      } = (0, Wt.J)(), qt = nK();
+      return (0, Vt.jsxs)("div", {
         className: "SmpTopBar",
-        children: [(0, Ob.jsx)("div", {
+        children: [(0, Vt.jsx)("div", {
           className: "SmpSearch",
-          children: (0, Ob.jsx)(zb.d, {
+          children: (0, Vt.jsx)(lt.c, {
             className: "SmpSearchInput",
-            placeholderText: eb("smpShop:searchPlaceholder"),
-            defaultValue: wb.query,
-            onValueChange: bb => {
-              wb.setQuery(bb), wb.searched && bb.trim() && wb.searchFor(null)
+            placeholderText: dt("smpShop:searchPlaceholder"),
+            defaultValue: jt.query,
+            onValueChange: tt => {
+              jt.setQuery(tt), jt.searched && tt.trim() && jt.searchFor(null)
             },
             blurOnEnter: !0,
             onEnter: () => {
-              const bb = Lp(wb.catalogue, wb.query)[0];
-              bb ? wb.pickItem(bb.name) : wb.query.trim() && Hb.notify(eb("smpShop:noItemsFound", {
-                query: wb.query.trim()
+              const tt = JK(jt.catalogue, jt.query)[0];
+              tt ? jt.pickItem(tt.name) : jt.query.trim() && qt.notify(dt("smpShop:noItemsFound", {
+                query: jt.query.trim()
               }))
             }
-          }, wb.searchBoxKey)
-        }), Mb]
+          }, jt.searchBoxKey)
+        }), bt]
       })
     }
 
-    function hp(bb) {
+    function lK(tt) {
       let {
-        browser: wb,
-        recentLabel: Mb,
-        children: eb
-      } = bb;
+        browser: jt,
+        recentLabel: bt,
+        children: dt
+      } = tt;
       const {
-        t: Hb
-      } = (0, Vb.C)();
-      return (0, Ob.jsxs)("div", {
+        t: qt
+      } = (0, Wt.J)();
+      return (0, Vt.jsxs)("div", {
         className: "SmpViewBar",
-        children: [(0, Ob.jsx)(dH, {
+        children: [(0, Vt.jsx)(Lq, {
           options: [{
             value: "recent",
-            label: Mb
+            label: bt
           }, {
             value: "browse",
-            label: Hb("smpShop:browseItems")
+            label: qt("smpShop:browseItems")
           }],
-          value: wb.browsing ? "browse" : "recent",
-          onChange: wb.setView,
-          ariaLabel: Hb("smpShop:show")
-        }), !wb.browsing && eb]
+          value: jt.browsing ? "browse" : "recent",
+          onChange: jt.setView,
+          ariaLabel: qt("smpShop:show")
+        }), !jt.browsing && dt]
       })
     }
 
-    function zp(bb) {
+    function BK(tt) {
       let {
-        item: wb,
-        names: Mb,
-        summary: eb,
-        onBack: Hb,
-        children: pb
-      } = bb;
+        item: jt,
+        names: bt,
+        summary: dt,
+        onBack: qt,
+        children: Kt
+      } = tt;
       const {
-        t: gb
-      } = (0, Vb.C)();
-      return (0, Ob.jsxs)("div", {
+        t: Dt
+      } = (0, Wt.J)();
+      return (0, Vt.jsxs)("div", {
         className: "SmpItemHeader",
-        children: [(0, Ob.jsx)(Lb.b, {
+        children: [(0, Vt.jsx)(Ct.d, {
           className: "SmpBackButton",
-          onClick: Hb,
-          children: gb("general:back")
-        }), (0, Ob.jsx)(GH, {
-          item: wb,
+          onClick: qt,
+          children: Dt("general:back")
+        }), (0, Vt.jsx)(gq, {
+          item: jt,
           size: "big"
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "SmpItemHeaderText",
-          children: [(0, Ob.jsx)("b", {
-            children: Ip(Mb, wb)
-          }), eb && (0, Ob.jsx)("small", {
-            children: eb
+          children: [(0, Vt.jsx)("b", {
+            children: VK(bt, jt)
+          }), dt && (0, Vt.jsx)("small", {
+            children: dt
           })]
-        }), pb]
+        }), Kt]
       })
     }
 
-    function Xp(bb) {
+    function YK(tt) {
       let {
-        browser: wb,
-        className: Mb,
-        action: eb,
-        above: Hb,
-        list: Vb,
-        summary: gb,
-        recentLabel: lb,
-        listControls: Lb,
-        onBack: Ib
-      } = bb;
-      return (0, Ob.jsxs)("div", {
-        className: pb()("SmpScreen", Mb),
-        children: [(0, Ob.jsx)(mp, {
-          browser: wb,
-          children: eb
-        }), wb.shown && (0, Ob.jsx)(zp, {
-          item: wb.shown,
-          names: wb.names,
-          summary: !wb.loading && gb,
+        browser: jt,
+        className: bt,
+        action: dt,
+        above: qt,
+        list: Wt,
+        summary: Dt,
+        recentLabel: Qt,
+        listControls: Ct,
+        onBack: Jt
+      } = tt;
+      return (0, Vt.jsxs)("div", {
+        className: Kt()("SmpScreen", bt),
+        children: [(0, Vt.jsx)(zK, {
+          browser: jt,
+          children: dt
+        }), jt.shown && (0, Vt.jsx)(BK, {
+          item: jt.shown,
+          names: jt.names,
+          summary: !jt.loading && Dt,
           onBack: () => {
-            null === Ib || void 0 === Ib || Ib(), wb.searchFor(null)
+            null === Jt || void 0 === Jt || Jt(), jt.searchFor(null)
           },
-          children: Lb
-        }), Hb, wb.shown ? Vb : (0, Ob.jsxs)(Ob.Fragment, {
-          children: [(0, Ob.jsx)(hp, {
-            browser: wb,
-            recentLabel: lb,
-            children: Lb
-          }), wb.browsing ? (0, Ob.jsx)(Bp, {
-            items: wb.catalogue,
-            query: wb.query,
-            onPick: wb.pickItem
-          }) : Vb]
+          children: Ct
+        }), qt, jt.shown ? Wt : (0, Vt.jsxs)(Vt.Fragment, {
+          children: [(0, Vt.jsx)(lK, {
+            browser: jt,
+            recentLabel: Qt,
+            children: Ct
+          }), jt.browsing ? (0, Vt.jsx)(iK, {
+            items: jt.catalogue,
+            query: jt.query,
+            onPick: jt.pickItem
+          }) : Wt]
         })]
       })
     }
 
-    function xp(bb, wb) {
-      const Mb = bb.map((bb => {
+    function NK(tt, jt) {
+      const bt = tt.map((tt => {
         let {
-          meta: wb
-        } = bb;
-        return wb.pricePerItem
+          meta: jt
+        } = tt;
+        return jt.pricePerItem
       }));
-      return "min" === wb ? Math.min(...Mb) : Math.max(...Mb)
+      return "min" === jt ? Math.min(...bt) : Math.max(...bt)
     }
-    var jp = Mb(7771);
-    const Kp = (0, eb.memo)((function(bb) {
-      var wb;
+    var vK = bt(7541);
+    const OK = (0, dt.memo)((function(tt) {
+      var jt;
       const {
-        t: Mb
-      } = (0, Vb.C)(), eb = null === bb.seller, Hb = bb.quantity * bb.pricePerItem;
-      return (0, Ob.jsxs)("div", {
-        className: bb.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
-        children: [(0, Ob.jsx)(GH, {
-          item: bb.item,
-          amount: bb.quantity,
-          size: bb.grid ? "big" : "normal",
-          tier: bb.tier
-        }), (0, Ob.jsxs)("div", {
+        t: bt
+      } = (0, Wt.J)(), dt = null === tt.seller, qt = tt.quantity * tt.pricePerItem;
+      return (0, Vt.jsxs)("div", {
+        className: tt.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
+        children: [(0, Vt.jsx)(gq, {
+          item: tt.item,
+          amount: tt.quantity,
+          size: tt.grid ? "big" : "normal",
+          tier: tt.tier
+        }), (0, Vt.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, Ob.jsx)("b", {
-            children: (0, Ob.jsx)(RH.d, {
-              text: null !== (wb = bb.title) && void 0 !== wb ? wb : `${bb.quantity}x ${bb.item}`
+          children: [(0, Vt.jsx)("b", {
+            children: (0, Vt.jsx)(Mq.b, {
+              text: null !== (jt = tt.title) && void 0 !== jt ? jt : `${tt.quantity}x ${tt.item}`
             })
-          }), (0, Ob.jsxs)("small", {
+          }), (0, Vt.jsxs)("small", {
             className: "SmpListingFacts",
-            children: [(0, Ob.jsx)("span", {
-              children: eb ? Mb("smpShop:you") : (0, Ob.jsx)(RH.d, {
+            children: [(0, Vt.jsx)("span", {
+              children: dt ? bt("smpShop:you") : (0, Vt.jsx)(Mq.b, {
                 text: [{
-                  entityName: bb.seller
+                  entityName: tt.seller
                 }]
               })
-            }), (0, Ob.jsx)("span", {
-              children: Mb("smpShop:timeLeft", {
-                time: Vp(bb.expiresAt)
+            }), (0, Vt.jsx)("span", {
+              children: bt("smpShop:timeLeft", {
+                time: aK(tt.expiresAt)
               })
             })]
           })]
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "SmpRowPrice",
-          children: [(0, Ob.jsx)(qH, {
-            amount: bb.pricePerItem
-          }), (0, Ob.jsx)("small", {
-            children: Mb("smpShop:each")
+          children: [(0, Vt.jsx)(Xq, {
+            amount: tt.pricePerItem
+          }), (0, Vt.jsx)("small", {
+            children: bt("smpShop:each")
           })]
-        }), (0, Ob.jsx)(Lb.f, {
+        }), (0, Vt.jsx)(Ct.f, {
           className: "SmpBuyButton",
-          disabled: eb || !bb.canAfford && !bb.busy,
-          loading: bb.busy,
+          disabled: dt || !tt.canAfford && !tt.busy,
+          loading: tt.busy,
           onClick: () => {
-            bb.onBuy(bb.itemKey)
+            tt.onBuy(tt.itemKey)
           },
-          children: eb ? Mb("smpShop:yours") : (0, Ob.jsx)(qH, {
-            amount: Hb
+          children: dt ? bt("smpShop:yours") : (0, Vt.jsx)(Xq, {
+            amount: qt
           })
         })]
       })
     }));
 
-    function rp(bb) {
+    function SK(tt) {
       let {
-        view: wb,
-        onChange: Mb
-      } = bb;
+        view: jt,
+        onChange: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Vb.C)();
-      return (0, Ob.jsx)(vH.c, {
+        t: dt
+      } = (0, Wt.J)();
+      return (0, Vt.jsx)(Pq.d, {
         className: "SmpChoice SmpViewToggle",
-        ariaLabel: eb("smpShop:layout"),
+        ariaLabel: dt("smpShop:layout"),
         options: [{
           value: "list",
-          label: (0, Ob.jsx)(gb.b, {
+          label: (0, Vt.jsx)(Dt.d, {
             name: "list"
           }),
-          ariaLabel: eb("smpShop:listView")
+          ariaLabel: dt("smpShop:listView")
         }, {
           value: "grid",
-          label: (0, Ob.jsx)(gb.b, {
+          label: (0, Vt.jsx)(Dt.d, {
             name: "grid-2"
           }),
-          ariaLabel: eb("smpShop:gridView")
+          ariaLabel: dt("smpShop:gridView")
         }],
-        value: wb,
-        onChange: Mb
+        value: jt,
+        onChange: bt
       })
     }
 
-    function Rp(bb) {
+    function MK(tt) {
       let {
-        entries: wb,
-        view: Mb
-      } = bb;
+        entries: jt,
+        view: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Vb.C)(), Hb = Cp(), pb = "grid" === Mb;
-      return (0, Ob.jsxs)(Ob.Fragment, {
-        children: [!pb && (0, Ob.jsxs)("div", {
+        t: dt
+      } = (0, Wt.J)(), qt = nK(), Kt = "grid" === bt;
+      return (0, Vt.jsxs)(Vt.Fragment, {
+        children: [!Kt && (0, Vt.jsxs)("div", {
           className: "SmpColumns",
           "aria-hidden": "true",
-          children: [(0, Ob.jsx)("span", {}), (0, Ob.jsx)("span", {
-            children: eb("smpShop:columnItem")
-          }), (0, Ob.jsx)("span", {
-            children: eb("smpShop:columnPriceEach")
-          }), (0, Ob.jsx)("span", {
-            children: eb("smpShop:columnTotal")
+          children: [(0, Vt.jsx)("span", {}), (0, Vt.jsx)("span", {
+            children: dt("smpShop:columnItem")
+          }), (0, Vt.jsx)("span", {
+            children: dt("smpShop:columnPriceEach")
+          }), (0, Vt.jsx)("span", {
+            children: dt("smpShop:columnTotal")
           })]
-        }), (0, Ob.jsx)(Ep.b, {
-          lazyLoadedClassName: pb ? "SmpCardGrid" : "SmpList",
+        }), (0, Vt.jsx)(oK.e, {
+          lazyLoadedClassName: Kt ? "SmpCardGrid" : "SmpList",
           observerRoot: "SmpBody",
-          rootMargin: Hp,
-          observerUpdateDeps: [wb.length],
-          children: wb.map((bb => {
-            var wb, Mb;
+          rootMargin: WK,
+          observerUpdateDeps: [jt.length],
+          children: jt.map((tt => {
+            var jt, bt;
             let {
-              key: eb,
-              item: Vb,
-              meta: gb
-            } = bb;
-            const lb = gb.quantity * gb.pricePerItem;
-            return (0, Ob.jsx)(Kp, {
-              itemKey: eb,
-              item: gb.item,
-              title: Vb.customTitle,
-              quantity: gb.quantity,
-              pricePerItem: gb.pricePerItem,
-              seller: gb.seller,
-              expiresAt: gb.expiresAt,
-              tier: null !== (wb = null === (Mb = Vb.enchant) || void 0 === Mb ? void 0 : Mb.tier) && void 0 !== wb ? wb : null,
-              busy: Hb.isPending(eb) || null !== gb.seller && !1 === Vb.canBuy,
-              canAfford: Hb.canAfford(Vb, lb),
-              grid: pb,
-              onBuy: Hb.act
-            }, eb)
+              key: dt,
+              item: Wt,
+              meta: Dt
+            } = tt;
+            const Qt = Dt.quantity * Dt.pricePerItem;
+            return (0, Vt.jsx)(OK, {
+              itemKey: dt,
+              item: Dt.item,
+              title: Wt.customTitle,
+              quantity: Dt.quantity,
+              pricePerItem: Dt.pricePerItem,
+              seller: Dt.seller,
+              expiresAt: Dt.expiresAt,
+              tier: null !== (jt = null === (bt = Wt.enchant) || void 0 === bt ? void 0 : bt.tier) && void 0 !== jt ? jt : null,
+              busy: qt.isPending(dt) || null !== Dt.seller && !1 === Wt.canBuy,
+              canAfford: qt.canAfford(Wt, Qt),
+              grid: Kt,
+              onBuy: qt.act
+            }, dt)
           }))
-        }, Mb)]
+        }, bt)]
       })
     }
-    const Dp = [1, 10, 100],
-      cp = [1, 10, 100, 999];
+    const HK = [1, 10, 100],
+      cK = [1, 10, 100, 999];
 
-    function Yp(bb) {
-      var wb, Mb, Hb, lb, Ib, Ub, tb, Cb, Eb, Fb;
+    function sK(tt) {
+      var jt, bt, qt, Qt, Jt, pt, It, Tt, nt, ot;
       const {
-        t: Bb
-      } = (0, Vb.C)(), sb = Cp(), {
-        creator: mb,
-        mode: hb
-      } = bb, [Xb, xb] = (0, eb.useState)(null !== (wb = null === mb || void 0 === mb ? void 0 : mb.meta.item) && void 0 !== wb ? wb : null), [jb, Kb] = (0, eb.useState)(1), [rb, Rb] = (0, eb.useState)(0), [Db, cb] = (0, eb.useState)(""), [Yb, Zb] = (0, eb.useState)(0), fb = (0, eb.useRef)(Xb), Ab = (0, eb.useRef)(!1), [Wb, Jb] = (0, eb.useState)(!1), Sb = null !== (Mb = null === mb || void 0 === mb ? void 0 : mb.meta.item) && void 0 !== Mb ? Mb : null, Nb = null !== (Hb = null === mb || void 0 === mb ? void 0 : mb.meta.owned) && void 0 !== Hb ? Hb : 0;
-      (0, eb.useEffect)((() => {
-        bb.searching || null === Sb || Sb === fb.current || (fb.current = Sb, Ab.current = !1, xb(Sb), Rb(0), Kb("list" === hb ? Math.max(1, Nb) : 1))
-      }), [Sb, bb.searching]);
-      const vb = !!mb && !!Xb && mb.meta.item === Xb,
-        Qb = vb ? mb.meta.owned : null !== (lb = null === (Ib = bb.inventory) || void 0 === Ib || null === (Ub = Ib.find((bb => bb.item === Xb))) || void 0 === Ub ? void 0 : Ub.quantity) && void 0 !== lb ? lb : 0,
-        Gb = "list" === hb ? Math.max(1, Qb) : 45954,
-        qb = null !== (tb = bb.prices[0]) && void 0 !== tb ? tb : null,
-        ab = bb.prices.length ? Math.round(bb.prices.reduce(((bb, wb) => bb + wb), 0) / bb.prices.length) : null,
-        ib = null === (Cb = bb.inventory) || void 0 === Cb || null === (Eb = Cb.find((bb => bb.item === Xb))) || void 0 === Eb ? void 0 : Eb.sellPrice;
-      (0, eb.useEffect)((() => {
-        var bb;
-        vb && (Kb((bb => "list" === hb ? Math.min(Math.max(1, bb), Math.max(1, Qb)) : bb)), Ab.current || Rb(null !== (bb = null !== qb && void 0 !== qb ? qb : ab) && void 0 !== bb ? bb : Math.max(1, null !== ib && void 0 !== ib ? ib : 1)))
-      }), [vb, Qb, Xb, qb, ab]);
-      const ub = bb => {
-          Ab.current = !0, Rb(bb)
+        t: rt
+      } = (0, Wt.J)(), it = nK(), {
+        creator: Rt,
+        mode: zt
+      } = tt, [Bt, Yt] = (0, dt.useState)(null !== (jt = null === Rt || void 0 === Rt ? void 0 : Rt.meta.item) && void 0 !== jt ? jt : null), [Nt, vt] = (0, dt.useState)(1), [Ot, St] = (0, dt.useState)(0), [Mt, Ht] = (0, dt.useState)(""), [ct, st] = (0, dt.useState)(0), mt = (0, dt.useRef)(Bt), et = (0, dt.useRef)(!1), [Ut, Gt] = (0, dt.useState)(!1), xt = null !== (bt = null === Rt || void 0 === Rt ? void 0 : Rt.meta.item) && void 0 !== bt ? bt : null, ht = null !== (qt = null === Rt || void 0 === Rt ? void 0 : Rt.meta.owned) && void 0 !== qt ? qt : 0;
+      (0, dt.useEffect)((() => {
+        tt.searching || null === xt || xt === mt.current || (mt.current = xt, et.current = !1, Yt(xt), St(0), vt("list" === zt ? Math.max(1, ht) : 1))
+      }), [xt, tt.searching]);
+      const Zt = !!Rt && !!Bt && Rt.meta.item === Bt,
+        Pt = Zt ? Rt.meta.owned : null !== (Qt = null === (Jt = tt.inventory) || void 0 === Jt || null === (pt = Jt.find((tt => tt.item === Bt))) || void 0 === pt ? void 0 : pt.quantity) && void 0 !== Qt ? Qt : 0,
+        ut = "list" === zt ? Math.max(1, Pt) : 45954,
+        gt = null !== (It = tt.prices[0]) && void 0 !== It ? It : null,
+        Xt = tt.prices.length ? Math.round(tt.prices.reduce(((tt, jt) => tt + jt), 0) / tt.prices.length) : null,
+        Et = null === (Tt = tt.inventory) || void 0 === Tt || null === (nt = Tt.find((tt => tt.item === Bt))) || void 0 === nt ? void 0 : nt.sellPrice;
+      (0, dt.useEffect)((() => {
+        var tt;
+        Zt && (vt((tt => "list" === zt ? Math.min(Math.max(1, tt), Math.max(1, Pt)) : tt)), et.current || St(null !== (tt = null !== gt && void 0 !== gt ? gt : Xt) && void 0 !== tt ? tt : Math.max(1, null !== Et && void 0 !== Et ? Et : 1)))
+      }), [Zt, Pt, Bt, gt, Xt]);
+      const Ft = tt => {
+          et.current = !0, St(tt)
         },
-        db = wb => {
-          var Mb, eb, Hb;
-          fb.current = wb, Ab.current = !1, Jb(!1), cb(""), Zb((bb => bb + 1)), xb(wb), Rb(0), Kb("list" === hb && null !== (Mb = null === (eb = bb.inventory) || void 0 === eb || null === (Hb = eb.find((bb => bb.item === wb))) || void 0 === Hb ? void 0 : Hb.quantity) && void 0 !== Mb ? Mb : 1), (null === mb || void 0 === mb ? void 0 : mb.meta.item) !== wb && bb.onPickItem(wb)
+        yt = jt => {
+          var bt, dt, qt;
+          mt.current = jt, et.current = !1, Gt(!1), Ht(""), st((tt => tt + 1)), Yt(jt), St(0), vt("list" === zt && null !== (bt = null === (dt = tt.inventory) || void 0 === dt || null === (qt = dt.find((tt => tt.item === jt))) || void 0 === qt ? void 0 : qt.quantity) && void 0 !== bt ? bt : 1), (null === Rt || void 0 === Rt ? void 0 : Rt.meta.item) !== jt && tt.onPickItem(jt)
         },
-        Pb = jb * rb,
-        nb = "list" === hb && null !== mb && void 0 !== mb && mb.meta.fee ? function(bb, wb) {
-          const Mb = Math.max(0, wb - bb.taxFreeAllowance);
-          return Math.ceil(Math.round(Mb * bb.rate * 1e6) / 1e6)
-        }(mb.meta.fee, Pb) : 0,
-        yb = !!mb && sb.isPending(mb.key),
-        ob = vb && !bb.searching && jb >= 1 && rb >= 1 && ("order" === hb || Qb >= jb) && !yb,
-        Tb = !!Xb && !vb && !bb.searching && jb >= 1 && rb >= 1,
-        kb = () => {
-          ob ? sb.act(mb.key, `${jb}|${rb}`) : Tb && (bb.onPickItem(Xb), Jb(!0))
+        Lt = Nt * Ot,
+        kt = "list" === zt && null !== Rt && void 0 !== Rt && Rt.meta.fee ? function(tt, jt) {
+          const bt = Math.max(0, jt - tt.taxFreeAllowance);
+          return Math.ceil(Math.round(bt * tt.rate * 1e6) / 1e6)
+        }(Rt.meta.fee, Lt) : 0,
+        ft = !!Rt && it.isPending(Rt.key),
+        wt = Zt && !tt.searching && Nt >= 1 && Ot >= 1 && ("order" === zt || Pt >= Nt) && !ft,
+        At = !!Bt && !Zt && !tt.searching && Nt >= 1 && Ot >= 1,
+        tj = () => {
+          wt ? it.act(Rt.key, `${Nt}|${Ot}`) : At && (tt.onPickItem(Bt), Gt(!0))
         };
-      (0, eb.useEffect)((() => {
-        Wb && vb && !bb.searching && (Jb(!1), kb())
-      }), [Wb, vb, bb.searching]);
-      const bw = !!Xb && !vb && (bb.searching || Wb),
-        ww = Xb ? Ip(bb.names, Xb) : "",
-        Mw = (0, eb.useMemo)((() => Lp(bb.catalogue, Db).slice(0, 8)), [bb.catalogue, Db]),
-        ew = ("list" === hb ? Dp.filter((bb => bb < Qb)) : cp).map((bb => ({
-          value: bb,
-          label: String(bb)
+      (0, dt.useEffect)((() => {
+        Ut && Zt && !tt.searching && (Gt(!1), tj())
+      }), [Ut, Zt, tt.searching]);
+      const jj = !!Bt && !Zt && (tt.searching || Ut),
+        bj = Bt ? VK(tt.names, Bt) : "",
+        dj = (0, dt.useMemo)((() => JK(tt.catalogue, Mt).slice(0, 8)), [tt.catalogue, Mt]),
+        qj = ("list" === zt ? HK.filter((tt => tt < Pt)) : cK).map((tt => ({
+          value: tt,
+          label: String(tt)
         })));
-      "list" === hb && Qb > 0 && ew.push({
-        value: Qb,
-        label: Bb("smpShop:all", {
-          count: Qb
+      "list" === zt && Pt > 0 && qj.push({
+        value: Pt,
+        label: rt("smpShop:all", {
+          count: Pt
         })
       });
-      const Hw = [];
-      return null !== qb && (qb > 1 && Hw.push({
-        value: qb - 1,
-        label: Bb("smpShop:undercut", {
-          price: NH(qb - 1)
+      const Kj = [];
+      return null !== gt && (gt > 1 && Kj.push({
+        value: gt - 1,
+        label: rt("smpShop:undercut", {
+          price: Zq(gt - 1)
         })
-      }), Hw.push({
-        value: qb,
-        label: Bb("smpShop:lowest", {
-          price: NH(qb)
+      }), Kj.push({
+        value: gt,
+        label: rt("smpShop:lowest", {
+          price: Zq(gt)
         })
-      })), null !== ab && ab !== qb && Hw.push({
-        value: ab,
-        label: Bb("smpShop:average", {
-          price: NH(ab)
+      })), null !== Xt && Xt !== gt && Kj.push({
+        value: Xt,
+        label: rt("smpShop:average", {
+          price: Zq(Xt)
         })
-      }), (0, Ob.jsxs)("div", {
+      }), (0, Vt.jsxs)("div", {
         className: "SmpTradeForm",
-        children: [(0, Ob.jsxs)("div", {
+        children: [(0, Vt.jsxs)("div", {
           className: "SmpTradeFormHead",
-          children: [(0, Ob.jsx)("b", {
-            children: Bb("list" === hb ? "smpShop:sellOnMarket" : "smpShop:createOrder")
-          }), (0, Ob.jsx)("button", {
+          children: [(0, Vt.jsx)("b", {
+            children: rt("list" === zt ? "smpShop:sellOnMarket" : "smpShop:createOrder")
+          }), (0, Vt.jsx)("button", {
             type: "button",
             className: "SmpIconButton",
-            "aria-label": Bb("smpShop:close"),
-            onClick: bb.onClose,
-            children: (0, Ob.jsx)(gb.b, {
+            "aria-label": rt("smpShop:close"),
+            onClick: tt.onClose,
+            children: (0, Vt.jsx)(Dt.d, {
               name: "xmark"
             })
           })]
-        }), "list" === hb && (0, Ob.jsx)("div", {
+        }), "list" === zt && (0, Vt.jsx)("div", {
           className: "SmpPicker",
           role: "listbox",
-          children: null !== (Fb = bb.inventory) && void 0 !== Fb && Fb.length ? bb.inventory.map((bb => {
+          children: null !== (ot = tt.inventory) && void 0 !== ot && ot.length ? tt.inventory.map((tt => {
             let {
-              item: wb,
-              quantity: Mb
-            } = bb;
-            return (0, Ob.jsx)("button", {
+              item: jt,
+              quantity: bt
+            } = tt;
+            return (0, Vt.jsx)("button", {
               type: "button",
-              title: wb,
-              className: pb()("SmpPickerSlot", {
-                SmpPickerSlotOn: wb === Xb
+              title: jt,
+              className: Kt()("SmpPickerSlot", {
+                SmpPickerSlotOn: jt === Bt
               }),
               onClick: () => {
-                db(wb)
+                yt(jt)
               },
-              children: (0, Ob.jsx)(GH, {
-                item: wb,
-                amount: Mb
+              children: (0, Vt.jsx)(gq, {
+                item: jt,
+                amount: bt
               })
-            }, wb)
-          })) : (0, Ob.jsx)("span", {
+            }, jt)
+          })) : (0, Vt.jsx)("span", {
             className: "SmpMuted",
-            children: Bb("smpShop:nothingToList")
+            children: rt("smpShop:nothingToList")
           })
-        }), ("list" === hb || !Xb) && (0, Ob.jsxs)("div", {
+        }), ("list" === zt || !Bt) && (0, Vt.jsxs)("div", {
           className: "SmpItemSearch",
-          children: [(0, Ob.jsx)(zb.d, {
+          children: [(0, Vt.jsx)(lt.c, {
             className: "SmpSearchInput",
-            placeholderText: Bb("list" === hb ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
-            defaultValue: Db,
-            onValueChange: cb,
+            placeholderText: rt("list" === zt ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
+            defaultValue: Mt,
+            onValueChange: Ht,
             blurOnEnter: !0,
             onEnter: () => {
-              Mw[0] && db(Mw[0].name)
+              dj[0] && yt(dj[0].name)
             }
-          }, Yb), Mw.length > 0 && (0, Ob.jsx)("div", {
+          }, ct), dj.length > 0 && (0, Vt.jsx)("div", {
             className: "SmpPicker",
-            children: Mw.map((bb => {
+            children: dj.map((tt => {
               let {
-                name: wb
-              } = bb;
-              return (0, Ob.jsx)("button", {
+                name: jt
+              } = tt;
+              return (0, Vt.jsx)("button", {
                 type: "button",
-                title: wb,
-                className: pb()("SmpPickerSlot", {
-                  SmpPickerSlotOn: wb === Xb
+                title: jt,
+                className: Kt()("SmpPickerSlot", {
+                  SmpPickerSlotOn: jt === Bt
                 }),
                 onClick: () => {
-                  db(wb)
+                  yt(jt)
                 },
-                children: (0, Ob.jsx)(GH, {
-                  item: wb
+                children: (0, Vt.jsx)(gq, {
+                  item: jt
                 })
-              }, wb)
+              }, jt)
             }))
           })]
-        }), Xb && (0, Ob.jsxs)(Ob.Fragment, {
-          children: [(0, Ob.jsxs)("div", {
+        }), Bt && (0, Vt.jsxs)(Vt.Fragment, {
+          children: [(0, Vt.jsxs)("div", {
             className: "SmpPickedName",
-            children: [ww, bw && (0, Ob.jsx)(PH, {})]
-          }), (0, Ob.jsxs)("div", {
+            children: [bj, jj && (0, Vt.jsx)(kq, {})]
+          }), (0, Vt.jsxs)("div", {
             className: "SmpFormGrid",
-            children: [(0, Ob.jsxs)("div", {
+            children: [(0, Vt.jsxs)("div", {
               className: "SmpField",
-              children: [(0, Ob.jsxs)("span", {
-                children: [Bb("smpShop:quantity"), "list" === hb && vb && (0, Ob.jsx)("small", {
-                  children: Bb("smpShop:youHave", {
-                    count: Qb
+              children: [(0, Vt.jsxs)("span", {
+                children: [rt("smpShop:quantity"), "list" === zt && Zt && (0, Vt.jsx)("small", {
+                  children: rt("smpShop:youHave", {
+                    count: Pt
                   })
                 })]
-              }), (0, Ob.jsx)(nH, {
-                value: jb,
-                onChange: Kb,
-                max: Gb,
-                label: Bb("smpShop:quantity")
-              }), (0, Ob.jsx)(dH, {
-                options: ew,
-                value: jb,
-                onChange: Kb,
-                ariaLabel: Bb("smpShop:quantity")
+              }), (0, Vt.jsx)(fq, {
+                value: Nt,
+                onChange: vt,
+                max: ut,
+                label: rt("smpShop:quantity")
+              }), (0, Vt.jsx)(Lq, {
+                options: qj,
+                value: Nt,
+                onChange: vt,
+                ariaLabel: rt("smpShop:quantity")
               })]
-            }), (0, Ob.jsxs)("div", {
+            }), (0, Vt.jsxs)("div", {
               className: "SmpField",
-              children: [(0, Ob.jsx)("span", {
-                children: Bb("smpShop:pricePerItem")
-              }), (0, Ob.jsx)(nH, {
-                value: Math.max(1, rb),
-                onChange: ub,
+              children: [(0, Vt.jsx)("span", {
+                children: rt("smpShop:pricePerItem")
+              }), (0, Vt.jsx)(fq, {
+                value: Math.max(1, Ot),
+                onChange: Ft,
                 max: 9999999,
-                step: yH,
-                label: Bb("smpShop:pricePerItem")
-              }), (0, Ob.jsx)(dH, {
-                options: Hw,
-                value: rb,
-                onChange: ub,
-                ariaLabel: Bb("smpShop:pricePerItem")
+                step: wq,
+                label: rt("smpShop:pricePerItem")
+              }), (0, Vt.jsx)(Lq, {
+                options: Kj,
+                value: Ot,
+                onChange: Ft,
+                ariaLabel: rt("smpShop:pricePerItem")
               })]
             })]
-          }), "list" === hb && (0, Ob.jsxs)("div", {
+          }), "list" === zt && (0, Vt.jsxs)("div", {
             className: "SmpTradeSummary",
-            children: [(0, Ob.jsxs)("span", {
-              children: [Bb("smpShop:youGet"), " ", (0, Ob.jsx)(qH, {
-                amount: Math.max(0, Pb - nb),
+            children: [(0, Vt.jsxs)("span", {
+              children: [rt("smpShop:youGet"), " ", (0, Vt.jsx)(Xq, {
+                amount: Math.max(0, Lt - kt),
                 exact: !0
               })]
-            }), (0, Ob.jsx)("small", {
-              children: nb > 0 ? Bb("smpShop:listingFee", {
-                fee: nb.toLocaleString("en-US")
-              }) : Bb("smpShop:listingRules")
+            }), (0, Vt.jsx)("small", {
+              children: kt > 0 ? rt("smpShop:listingFee", {
+                fee: kt.toLocaleString("en-US")
+              }) : rt("smpShop:listingRules")
             })]
-          }), (0, Ob.jsx)(Lb.u, {
+          }), (0, Vt.jsx)(Ct.u, {
             className: "SmpSubmit",
-            disabled: !ob && !Tb && !yb,
-            loading: yb || bw || vb && bb.searching,
-            onClick: kb,
-            children: "list" === hb ? Bb("smpShop:listButton", {
-              count: jb,
-              item: ww
-            }) : (0, Ob.jsxs)(Ob.Fragment, {
-              children: [Bb("smpShop:orderButton", {
-                count: jb,
-                item: ww
-              }), " ", rb >= 1 && (0, Ob.jsx)(qH, {
-                amount: Pb
+            disabled: !wt && !At && !ft,
+            loading: ft || jj || Zt && tt.searching,
+            onClick: tj,
+            children: "list" === zt ? rt("smpShop:listButton", {
+              count: Nt,
+              item: bj
+            }) : (0, Vt.jsxs)(Vt.Fragment, {
+              children: [rt("smpShop:orderButton", {
+                count: Nt,
+                item: bj
+              }), " ", Ot >= 1 && (0, Vt.jsx)(Xq, {
+                amount: Lt
               })]
             })
           })]
@@ -4201,627 +4201,627 @@ export const modules = {
       })
     }
 
-    function Zp() {
-      var bb;
+    function mK() {
+      var tt;
       const {
-        t: wb
-      } = (0, Vb.C)(), Mb = Cp(), Hb = null === (bb = Mb.shopInfo[Mb.categoryKey]) || void 0 === bb ? void 0 : bb.items, pb = ep(Hb, "search"), gb = ep(Hb, "creator"), lb = Mp(Hb, "enchantedCreator"), Ib = Mp(Hb, "listing"), Ub = ep(Hb, "empty"), tb = sp(pb, Ib.length > 0 || null !== Ub), {
-        searched: Cb,
-        shown: Eb,
-        loading: Fb
-      } = tb, [Bb, sb] = (0, eb.useState)(!1), [mb, hb] = function() {
-        const [bb, wb] = (0, jp.c)("smpMarketView", "list");
-        return ["grid" === bb ? "grid" : "list", wb]
-      }(), zb = "grid" === mb, Xb = (0, eb.useMemo)((() => Ib.filter((bb => {
+        t: jt
+      } = (0, Wt.J)(), bt = nK(), qt = null === (tt = bt.shopInfo[bt.categoryKey]) || void 0 === tt ? void 0 : tt.items, Kt = KK(qt, "search"), Dt = KK(qt, "creator"), Qt = qK(qt, "enchantedCreator"), Jt = qK(qt, "listing"), pt = KK(qt, "empty"), It = RK(Kt, Jt.length > 0 || null !== pt), {
+        searched: Tt,
+        shown: nt,
+        loading: ot
+      } = It, [rt, it] = (0, dt.useState)(!1), [Rt, zt] = function() {
+        const [tt, jt] = (0, vK.e)("smpMarketView", "list");
+        return ["grid" === tt ? "grid" : "list", jt]
+      }(), lt = "grid" === Rt, Bt = (0, dt.useMemo)((() => Jt.filter((tt => {
         let {
-          meta: wb
-        } = bb;
-        return null !== wb.seller && wb.item === Cb
-      })).map((bb => {
+          meta: jt
+        } = tt;
+        return null !== jt.seller && jt.item === Tt
+      })).map((tt => {
         let {
-          meta: wb
-        } = bb;
-        return wb.pricePerItem
-      })).sort(((bb, wb) => bb - wb))), [Ib, Cb]), xb = (0, eb.useMemo)((() => {
-        const bb = new Set(tb.catalogue.map((bb => {
+          meta: jt
+        } = tt;
+        return jt.pricePerItem
+      })).sort(((tt, jt) => tt - jt))), [Jt, Tt]), Yt = (0, dt.useMemo)((() => {
+        const tt = new Set(It.catalogue.map((tt => {
           let {
-            name: wb
-          } = bb;
-          return wb
+            name: jt
+          } = tt;
+          return jt
         })));
-        return function(bb) {
-          for (const wb in bb)
-            if ("sell" === bb[wb].smp) return Mp(bb[wb].items, "sell").filter((bb => {
+        return function(tt) {
+          for (const jt in tt)
+            if ("sell" === tt[jt].smp) return qK(tt[jt].items, "sell").filter((tt => {
               let {
-                item: wb
-              } = bb;
-              return !wb.enchant
-            })).map((bb => {
+                item: jt
+              } = tt;
+              return !jt.enchant
+            })).map((tt => {
               let {
-                meta: wb
-              } = bb;
+                meta: jt
+              } = tt;
               return {
-                item: wb.item,
-                quantity: wb.quantity,
-                sellPrice: wb.pricePerItem
+                item: jt.item,
+                quantity: jt.quantity,
+                sellPrice: jt.pricePerItem
               }
             }));
           return []
-        }(Mb.shopInfo).filter((wb => {
+        }(bt.shopInfo).filter((jt => {
           let {
-            item: Mb
-          } = wb;
-          return bb.has(Mb)
+            item: bt
+          } = jt;
+          return tt.has(bt)
         }))
-      }), [Mb.shopInfo, tb.catalogue]);
-      return (0, Ob.jsx)(Xp, {
-        browser: tb,
+      }), [bt.shopInfo, It.catalogue]);
+      return (0, Vt.jsx)(YK, {
+        browser: It,
         className: "SmpMarketTab",
-        recentLabel: wb("smpShop:recentlyListed"),
-        action: (0, Ob.jsx)(Lb.u, {
+        recentLabel: jt("smpShop:recentlyListed"),
+        action: (0, Vt.jsx)(Ct.u, {
           className: "SmpSellButton",
           onClick: () => {
-            sb((bb => !bb))
+            it((tt => !tt))
           },
-          children: wb("smpShop:sell")
+          children: jt("smpShop:sell")
         }),
-        above: Bb && (0, Ob.jsxs)(Ob.Fragment, {
-          children: [(0, Ob.jsx)(Yp, {
+        above: rt && (0, Vt.jsxs)(Vt.Fragment, {
+          children: [(0, Vt.jsx)(sK, {
             mode: "list",
-            creator: gb,
-            inventory: xb,
-            catalogue: tb.catalogue,
-            names: tb.names,
-            searching: Fb,
-            prices: Xb,
-            onPickItem: tb.searchFor,
+            creator: Dt,
+            inventory: Yt,
+            catalogue: It.catalogue,
+            names: It.names,
+            searching: ot,
+            prices: Bt,
+            onPickItem: It.searchFor,
             onClose: () => {
-              sb(!1)
+              it(!1)
             }
-          }), lb.length > 0 && (0, Ob.jsx)(fp, {
-            entries: lb
+          }), Qt.length > 0 && (0, Vt.jsx)(eK, {
+            entries: Qt
           })]
         }),
-        listControls: (0, Ob.jsx)(rp, {
-          view: mb,
-          onChange: hb
+        listControls: (0, Vt.jsx)(SK, {
+          view: Rt,
+          onChange: zt
         }),
-        summary: Eb && (Ib.length > 0 ? wb(1 === Ib.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
-          count: Ib.length,
-          price: NH(xp(Ib, "min"))
-        }) : wb("smpShop:noOneSelling", {
-          item: Ip(tb.names, Eb)
+        summary: nt && (Jt.length > 0 ? jt(1 === Jt.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
+          count: Jt.length,
+          price: Zq(NK(Jt, "min"))
+        }) : jt("smpShop:noOneSelling", {
+          item: VK(It.names, nt)
         })),
-        list: Fb ? (0, Ob.jsx)(aH, {
-          grid: zb
-        }) : Ib.length > 0 ? (0, Ob.jsx)(Rp, {
-          entries: Ib,
-          view: mb
-        }) : Ub ? (0, Ob.jsx)(uH, {
-          entry: Ub
-        }) : (0, Ob.jsx)(aH, {
+        list: ot ? (0, Vt.jsx)(Eq, {
+          grid: lt
+        }) : Jt.length > 0 ? (0, Vt.jsx)(MK, {
+          entries: Jt,
+          view: Rt
+        }) : pt ? (0, Vt.jsx)(yq, {
+          entry: pt
+        }) : (0, Vt.jsx)(Eq, {
           count: 3,
-          grid: zb
+          grid: lt
         })
       })
     }
 
-    function fp(bb) {
+    function eK(tt) {
       let {
-        entries: wb
-      } = bb;
+        entries: jt
+      } = tt;
       const {
-        t: Mb
-      } = (0, Vb.C)(), Hb = Cp(), [pb, gb] = (0, eb.useState)({});
-      return (0, Ob.jsx)("div", {
+        t: bt
+      } = (0, Wt.J)(), qt = nK(), [Kt, Dt] = (0, dt.useState)({});
+      return (0, Vt.jsx)("div", {
         className: "SmpList",
-        children: wb.map((bb => {
-          var wb, eb, Vb;
+        children: jt.map((tt => {
+          var jt, dt, Wt;
           let {
-            key: lb,
-            item: Ib,
-            meta: Ub
-          } = bb;
-          const tb = null !== (wb = pb[lb]) && void 0 !== wb ? wb : 1;
-          return (0, Ob.jsxs)("div", {
+            key: Qt,
+            item: Jt,
+            meta: pt
+          } = tt;
+          const It = null !== (jt = Kt[Qt]) && void 0 !== jt ? jt : 1;
+          return (0, Vt.jsxs)("div", {
             className: "SmpRow",
-            children: [(0, Ob.jsx)(GH, {
-              item: Ub.item,
-              amount: Ub.quantity,
-              tier: null !== (eb = null === (Vb = Ib.enchant) || void 0 === Vb ? void 0 : Vb.tier) && void 0 !== eb ? eb : null
-            }), (0, Ob.jsxs)("div", {
+            children: [(0, Vt.jsx)(gq, {
+              item: pt.item,
+              amount: pt.quantity,
+              tier: null !== (dt = null === (Wt = Jt.enchant) || void 0 === Wt ? void 0 : Wt.tier) && void 0 !== dt ? dt : null
+            }), (0, Vt.jsxs)("div", {
               className: "SmpRowText",
-              children: [(0, Ob.jsx)("b", {
-                children: (0, Ob.jsx)(RH.d, {
-                  text: Ib.customTitle
+              children: [(0, Vt.jsx)("b", {
+                children: (0, Vt.jsx)(Mq.b, {
+                  text: Jt.customTitle
                 })
-              }), (0, Ob.jsx)("small", {
-                children: Mb("smpShop:enchantedListing")
+              }), (0, Vt.jsx)("small", {
+                children: bt("smpShop:enchantedListing")
               })]
-            }), (0, Ob.jsx)(nH, {
-              value: tb,
-              onChange: bb => {
-                gb({
-                  ...pb,
-                  [lb]: bb
+            }), (0, Vt.jsx)(fq, {
+              value: It,
+              onChange: tt => {
+                Dt({
+                  ...Kt,
+                  [Qt]: tt
                 })
               },
               max: 9999999,
-              step: yH,
-              label: Mb("smpShop:pricePerItem")
-            }), (0, Ob.jsxs)(Lb.u, {
-              loading: Hb.isPending(lb),
+              step: wq,
+              label: bt("smpShop:pricePerItem")
+            }), (0, Vt.jsxs)(Ct.u, {
+              loading: qt.isPending(Qt),
               onClick: () => {
-                Hb.act(lb, String(tb))
+                qt.act(Qt, String(It))
               },
-              children: [Mb("smpShop:list"), " ", (0, Ob.jsx)(qH, {
-                amount: tb
+              children: [bt("smpShop:list"), " ", (0, Vt.jsx)(Xq, {
+                amount: It
               })]
             })]
-          }, lb)
+          }, Qt)
         }))
       })
     }
-    const Ap = (0, eb.memo)((function(bb) {
+    const UK = (0, dt.memo)((function(tt) {
       let {
-        itemKey: wb,
-        item: Mb,
-        quantity: eb,
-        pricePerItem: Hb,
-        tier: Vb,
-        selected: gb,
-        onSelect: lb
-      } = bb;
-      return (0, Ob.jsxs)("button", {
+        itemKey: jt,
+        item: bt,
+        quantity: dt,
+        pricePerItem: qt,
+        tier: Wt,
+        selected: Dt,
+        onSelect: Qt
+      } = tt;
+      return (0, Vt.jsxs)("button", {
         type: "button",
-        className: pb()("SmpInventorySlot", {
-          SmpInventorySlotOn: gb
+        className: Kt()("SmpInventorySlot", {
+          SmpInventorySlotOn: Dt
         }),
-        title: Mb,
+        title: bt,
         onClick: () => {
-          lb(wb)
+          Qt(jt)
         },
-        children: [(0, Ob.jsx)(GH, {
-          item: Mb,
-          amount: eb,
-          tier: Vb
-        }), (0, Ob.jsx)(qH, {
-          amount: Hb
+        children: [(0, Vt.jsx)(gq, {
+          item: bt,
+          amount: dt,
+          tier: Wt
+        }), (0, Vt.jsx)(Xq, {
+          amount: qt
         })]
       })
     }));
 
-    function Wp() {
-      var bb;
+    function GK() {
+      var tt;
       const {
-        t: wb
-      } = (0, Vb.C)(), Mb = Cp(), Hb = null === (bb = Mb.shopInfo[Mb.categoryKey]) || void 0 === bb ? void 0 : bb.items, gb = Mp(Hb, "sell"), lb = ep(Hb, "empty"), [Lb, Ib] = (0, eb.useState)(null), [Ub, tb] = (0, eb.useState)({}), Cb = gb.find((bb => {
+        t: jt
+      } = (0, Wt.J)(), bt = nK(), qt = null === (tt = bt.shopInfo[bt.categoryKey]) || void 0 === tt ? void 0 : tt.items, Dt = qK(qt, "sell"), Qt = KK(qt, "empty"), [Ct, Jt] = (0, dt.useState)(null), [pt, It] = (0, dt.useState)({}), Tt = Dt.find((tt => {
         let {
-          key: wb
-        } = bb;
-        return wb === Lb
+          key: jt
+        } = tt;
+        return jt === Ct
       }));
-      return 0 === gb.length ? (0, Ob.jsx)("div", {
+      return 0 === Dt.length ? (0, Vt.jsx)("div", {
         className: "SmpScreen",
-        children: (0, Ob.jsx)(iH, {
-          title: lb ? (0, Ob.jsx)(RH.d, {
-            text: lb.item.customTitle
-          }) : wb("smpShop:nothingToSell"),
-          children: lb && (0, Ob.jsx)(RH.d, {
-            text: lb.item.description
+        children: (0, Vt.jsx)(Fq, {
+          title: Qt ? (0, Vt.jsx)(Mq.b, {
+            text: Qt.item.customTitle
+          }) : jt("smpShop:nothingToSell"),
+          children: Qt && (0, Vt.jsx)(Mq.b, {
+            text: Qt.item.description
           })
         })
-      }) : (0, Ob.jsxs)("div", {
+      }) : (0, Vt.jsxs)("div", {
         className: "SmpScreen SmpInstantSellTab",
-        children: [(0, Ob.jsx)("div", {
+        children: [(0, Vt.jsx)("div", {
           className: "SmpInventoryGrid",
-          children: gb.map((bb => {
-            var wb, Mb;
+          children: Dt.map((tt => {
+            var jt, bt;
             let {
-              key: eb,
-              item: Hb,
-              meta: pb
-            } = bb;
-            return (0, Ob.jsx)(Ap, {
-              itemKey: eb,
-              item: pb.item,
-              quantity: pb.quantity,
-              pricePerItem: pb.pricePerItem,
-              tier: null !== (wb = null === (Mb = Hb.enchant) || void 0 === Mb ? void 0 : Mb.tier) && void 0 !== wb ? wb : null,
-              selected: eb === Lb,
-              onSelect: Ib
-            }, eb)
+              key: dt,
+              item: qt,
+              meta: Kt
+            } = tt;
+            return (0, Vt.jsx)(UK, {
+              itemKey: dt,
+              item: Kt.item,
+              quantity: Kt.quantity,
+              pricePerItem: Kt.pricePerItem,
+              tier: null !== (jt = null === (bt = qt.enchant) || void 0 === bt ? void 0 : bt.tier) && void 0 !== jt ? jt : null,
+              selected: dt === Ct,
+              onSelect: Jt
+            }, dt)
           }))
-        }), (0, Ob.jsx)("div", {
-          className: pb()("SmpSellBar", {
-            SmpSellBarIdle: !Cb
+        }), (0, Vt.jsx)("div", {
+          className: Kt()("SmpSellBar", {
+            SmpSellBarIdle: !Tt
           }),
-          children: Cb ? (0, Ob.jsx)(Jp, {
-            entry: Cb,
-            choice: Op(Cb.item, Ub[Cb.key]),
-            onChoose: bb => {
-              tb({
-                ...Ub,
-                [Cb.key]: bb
+          children: Tt ? (0, Vt.jsx)(xK, {
+            entry: Tt,
+            choice: pK(Tt.item, pt[Tt.key]),
+            onChoose: tt => {
+              It({
+                ...pt,
+                [Tt.key]: tt
               })
             }
-          }) : (0, Ob.jsx)("span", {
+          }) : (0, Vt.jsx)("span", {
             className: "SmpMuted",
-            children: wb("smpShop:tapToSell")
+            children: jt("smpShop:tapToSell")
           })
         })]
       })
     }
 
-    function Jp(bb) {
-      var wb, Mb, eb, Hb;
+    function xK(tt) {
+      var jt, bt, dt, qt;
       let {
-        entry: pb,
-        choice: gb,
-        onChoose: lb
-      } = bb;
+        entry: Kt,
+        choice: Dt,
+        onChoose: Qt
+      } = tt;
       const {
-        t: Ib
-      } = (0, Vb.C)(), Ub = Cp(), {
-        key: tb,
-        item: Cb,
-        meta: Eb
-      } = pb, Fb = gp("dropdown" === (null === (wb = Cb.userInput) || void 0 === wb ? void 0 : wb.type) ? Cb.userInput.dropdownOptions : []), Bb = null === gb ? 0 : -(0, xH.d)(Cb, gb);
-      return (0, Ob.jsxs)(Ob.Fragment, {
-        children: [(0, Ob.jsx)(GH, {
-          item: Eb.item,
-          amount: Eb.quantity,
-          tier: null !== (Mb = null === (eb = Cb.enchant) || void 0 === eb ? void 0 : eb.tier) && void 0 !== Mb ? Mb : null
-        }), (0, Ob.jsxs)("div", {
+        t: Jt
+      } = (0, Wt.J)(), pt = nK(), {
+        key: It,
+        item: Tt,
+        meta: nt
+      } = Kt, ot = QK("dropdown" === (null === (jt = Tt.userInput) || void 0 === jt ? void 0 : jt.type) ? Tt.userInput.dropdownOptions : []), rt = null === Dt ? 0 : -(0, Nq.d)(Tt, Dt);
+      return (0, Vt.jsxs)(Vt.Fragment, {
+        children: [(0, Vt.jsx)(gq, {
+          item: nt.item,
+          amount: nt.quantity,
+          tier: null !== (bt = null === (dt = Tt.enchant) || void 0 === dt ? void 0 : dt.tier) && void 0 !== bt ? bt : null
+        }), (0, Vt.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, Ob.jsx)("b", {
-            children: (0, Ob.jsx)(RH.d, {
-              text: null !== (Hb = Cb.customTitle) && void 0 !== Hb ? Hb : Eb.item
+          children: [(0, Vt.jsx)("b", {
+            children: (0, Vt.jsx)(Mq.b, {
+              text: null !== (qt = Tt.customTitle) && void 0 !== qt ? qt : nt.item
             })
-          }), (0, Ob.jsx)("small", {
-            children: Ib("smpShop:sellEach", {
-              count: Eb.quantity
+          }), (0, Vt.jsx)("small", {
+            children: Jt("smpShop:sellEach", {
+              count: nt.quantity
             })
           })]
-        }), (0, Ob.jsx)(dH, {
-          options: Fb.map((bb => {
+        }), (0, Vt.jsx)(Lq, {
+          options: ot.map((tt => {
             let {
-              label: wb,
-              quantity: Mb,
-              isAll: eb
-            } = bb;
+              label: jt,
+              quantity: bt,
+              isAll: dt
+            } = tt;
             return {
-              value: wb,
-              label: eb ? Ib("smpShop:all", {
-                count: Mb
-              }) : String(Mb)
+              value: jt,
+              label: dt ? Jt("smpShop:all", {
+                count: bt
+              }) : String(bt)
             }
           })),
-          value: gb,
-          onChange: lb,
-          ariaLabel: Ib("smpShop:quantity")
-        }), (0, Ob.jsxs)(Lb.u, {
-          loading: Ub.isPending(tb),
-          disabled: null === gb,
+          value: Dt,
+          onChange: Qt,
+          ariaLabel: Jt("smpShop:quantity")
+        }), (0, Vt.jsxs)(Ct.u, {
+          loading: pt.isPending(It),
+          disabled: null === Dt,
           onClick: () => {
-            Ub.act(tb, gb)
+            pt.act(It, Dt)
           },
-          children: [Ib("smpShop:sellButton"), " ", (0, Ob.jsx)(qH, {
-            amount: Bb
+          children: [Jt("smpShop:sellButton"), " ", (0, Vt.jsx)(Xq, {
+            amount: rt
           })]
         })]
       })
     }
 
-    function Sp() {
-      var bb;
+    function hK() {
+      var tt;
       const {
-        t: wb
-      } = (0, Vb.C)(), Mb = Cp(), eb = null === (bb = Mb.shopInfo[Mb.categoryKey]) || void 0 === bb ? void 0 : bb.items, Hb = Mp(eb, "collect"), pb = Mp(eb, "myListing"), gb = (bb, wb) => Mb.isPending(bb) || !1 === wb.canBuy;
-      return (0, Ob.jsxs)("div", {
+        t: jt
+      } = (0, Wt.J)(), bt = nK(), dt = null === (tt = bt.shopInfo[bt.categoryKey]) || void 0 === tt ? void 0 : tt.items, qt = qK(dt, "collect"), Kt = qK(dt, "myListing"), Dt = (tt, jt) => bt.isPending(tt) || !1 === jt.canBuy;
+      return (0, Vt.jsxs)("div", {
         className: "SmpScreen",
-        children: [(0, Ob.jsx)("h3", {
+        children: [(0, Vt.jsx)("h3", {
           className: "SmpSectionTitle",
-          children: wb("smpShop:readyToCollect")
-        }), Hb.length > 0 ? (0, Ob.jsx)("div", {
+          children: jt("smpShop:readyToCollect")
+        }), qt.length > 0 ? (0, Vt.jsx)("div", {
           className: "SmpList",
-          children: Hb.map((bb => {
-            var eb, Hb;
+          children: qt.map((tt => {
+            var dt, qt;
             let {
-              key: pb,
-              item: Vb,
-              meta: lb
-            } = bb;
-            return (0, Ob.jsxs)("div", {
+              key: Kt,
+              item: Wt,
+              meta: Qt
+            } = tt;
+            return (0, Vt.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, Ob.jsx)(GH, {
-                item: "sold" === lb.type ? "Gold Coin" : lb.item,
-                amount: "sold" === lb.type ? 0 : lb.quantity,
-                tier: null !== (eb = null === (Hb = Vb.enchant) || void 0 === Hb ? void 0 : Hb.tier) && void 0 !== eb ? eb : null
-              }), (0, Ob.jsxs)("div", {
+              children: [(0, Vt.jsx)(gq, {
+                item: "sold" === Qt.type ? "Gold Coin" : Qt.item,
+                amount: "sold" === Qt.type ? 0 : Qt.quantity,
+                tier: null !== (dt = null === (qt = Wt.enchant) || void 0 === qt ? void 0 : qt.tier) && void 0 !== dt ? dt : null
+              }), (0, Vt.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, Ob.jsx)("b", {
-                  children: (0, Ob.jsx)(RH.d, {
-                    text: Vb.customTitle
+                children: [(0, Vt.jsx)("b", {
+                  children: (0, Vt.jsx)(Mq.b, {
+                    text: Wt.customTitle
                   })
-                }), (0, Ob.jsx)("small", {
-                  children: (0, Ob.jsx)(RH.d, {
-                    text: Vb.description
+                }), (0, Vt.jsx)("small", {
+                  children: (0, Vt.jsx)(Mq.b, {
+                    text: Wt.description
                   })
                 })]
-              }), (0, Ob.jsx)(Lb.p, {
-                loading: gb(pb, Vb),
+              }), (0, Vt.jsx)(Ct.q, {
+                loading: Dt(Kt, Wt),
                 onClick: () => {
-                  Mb.act(pb)
+                  bt.act(Kt)
                 },
-                children: wb("smpShop:collect")
+                children: jt("smpShop:collect")
               })]
-            }, pb)
+            }, Kt)
           }))
-        }) : (0, Ob.jsx)(iH, {
-          title: wb("smpShop:nothingToCollect"),
-          children: wb("smpShop:nothingToCollectHint")
-        }), (0, Ob.jsx)("h3", {
+        }) : (0, Vt.jsx)(Fq, {
+          title: jt("smpShop:nothingToCollect"),
+          children: jt("smpShop:nothingToCollectHint")
+        }), (0, Vt.jsx)("h3", {
           className: "SmpSectionTitle",
-          children: wb("smpShop:activeListings", {
-            count: pb.length
+          children: jt("smpShop:activeListings", {
+            count: Kt.length
           })
-        }), pb.length > 0 ? (0, Ob.jsx)("div", {
+        }), Kt.length > 0 ? (0, Vt.jsx)("div", {
           className: "SmpList",
-          children: pb.map((bb => {
-            var eb, Hb;
+          children: Kt.map((tt => {
+            var dt, qt;
             let {
-              key: pb,
-              item: Vb,
-              meta: lb
-            } = bb;
-            return (0, Ob.jsxs)("div", {
+              key: Kt,
+              item: Wt,
+              meta: Qt
+            } = tt;
+            return (0, Vt.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, Ob.jsx)(GH, {
-                item: lb.item,
-                amount: lb.quantity,
-                tier: null !== (eb = null === (Hb = Vb.enchant) || void 0 === Hb ? void 0 : Hb.tier) && void 0 !== eb ? eb : null
-              }), (0, Ob.jsxs)("div", {
+              children: [(0, Vt.jsx)(gq, {
+                item: Qt.item,
+                amount: Qt.quantity,
+                tier: null !== (dt = null === (qt = Wt.enchant) || void 0 === qt ? void 0 : qt.tier) && void 0 !== dt ? dt : null
+              }), (0, Vt.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, Ob.jsx)("b", {
-                  children: (0, Ob.jsx)(RH.d, {
-                    text: Vb.customTitle
+                children: [(0, Vt.jsx)("b", {
+                  children: (0, Vt.jsx)(Mq.b, {
+                    text: Wt.customTitle
                   })
-                }), (0, Ob.jsx)("small", {
-                  children: wb("smpShop:timeLeft", {
-                    time: Vp(lb.expiresAt)
+                }), (0, Vt.jsx)("small", {
+                  children: jt("smpShop:timeLeft", {
+                    time: aK(Qt.expiresAt)
                   })
                 })]
-              }), (0, Ob.jsxs)("div", {
+              }), (0, Vt.jsxs)("div", {
                 className: "SmpRowPrice",
-                children: [(0, Ob.jsx)(qH, {
-                  amount: lb.pricePerItem
-                }), (0, Ob.jsx)("small", {
-                  children: wb("smpShop:each")
+                children: [(0, Vt.jsx)(Xq, {
+                  amount: Qt.pricePerItem
+                }), (0, Vt.jsx)("small", {
+                  children: jt("smpShop:each")
                 })]
-              }), (0, Ob.jsx)(Lb.Q, {
-                loading: gb(pb, Vb),
+              }), (0, Vt.jsx)(Ct.H, {
+                loading: Dt(Kt, Wt),
                 onClick: () => {
-                  Mb.act(pb)
+                  bt.act(Kt)
                 },
-                children: wb("smpShop:cancel")
+                children: jt("smpShop:cancel")
               })]
-            }, pb)
+            }, Kt)
           }))
-        }) : (0, Ob.jsx)(iH, {
-          title: wb("smpShop:noActiveListings"),
-          children: wb("smpShop:noActiveListingsHint")
+        }) : (0, Vt.jsx)(Fq, {
+          title: jt("smpShop:noActiveListings"),
+          children: jt("smpShop:noActiveListingsHint")
         })]
       })
     }
 
-    function Np(bb) {
+    function ZK(tt) {
       let {
-        done: wb,
-        of: Mb
-      } = bb;
-      return (0, Ob.jsx)("span", {
+        done: jt,
+        of: bt
+      } = tt;
+      return (0, Vt.jsx)("span", {
         className: "SmpProgress",
-        children: (0, Ob.jsx)("i", {
+        children: (0, Vt.jsx)("i", {
           style: {
-            width: `${Math.min(100,wb/Math.max(1,Mb)*100)}%`
+            width: `${Math.min(100,jt/Math.max(1,bt)*100)}%`
           }
         })
       })
     }
 
-    function vp(bb) {
-      var wb, Mb, eb;
+    function PK(tt) {
+      var jt, bt, dt;
       let {
-        entry: Hb,
-        choice: pb,
-        onChoose: gb
-      } = bb;
+        entry: qt,
+        choice: Kt,
+        onChoose: Dt
+      } = tt;
       const {
-        t: lb
-      } = (0, Vb.C)(), Ib = Cp(), {
-        key: Ub,
-        item: tb,
-        meta: Cb
-      } = Hb, Eb = "dropdown" === (null === (wb = tb.userInput) || void 0 === wb ? void 0 : wb.type) ? tb.userInput.dropdownOptions : [], Fb = !0 === Cb.processing, Bb = null !== Cb.creator && (Cb.owned > 0 || Fb), sb = Bb && Cb.owned > 0 ? gp(Eb) : [], mb = null === pb ? 0 : null !== (Mb = null === (eb = sb.find((bb => bb.label === pb))) || void 0 === eb ? void 0 : eb.quantity) && void 0 !== Mb ? Mb : 0;
-      return (0, Ob.jsxs)("div", {
+        t: Qt
+      } = (0, Wt.J)(), Jt = nK(), {
+        key: pt,
+        item: It,
+        meta: Tt
+      } = qt, nt = "dropdown" === (null === (jt = It.userInput) || void 0 === jt ? void 0 : jt.type) ? It.userInput.dropdownOptions : [], ot = !0 === Tt.processing, rt = null !== Tt.creator && (Tt.owned > 0 || ot), it = rt && Tt.owned > 0 ? QK(nt) : [], Rt = null === Kt ? 0 : null !== (bt = null === (dt = it.find((tt => tt.label === Kt))) || void 0 === dt ? void 0 : dt.quantity) && void 0 !== bt ? bt : 0;
+      return (0, Vt.jsxs)("div", {
         className: "SmpRow SmpOrderRow",
-        children: [(0, Ob.jsx)(GH, {
-          item: Cb.item
-        }), (0, Ob.jsxs)("div", {
+        children: [(0, Vt.jsx)(gq, {
+          item: Tt.item
+        }), (0, Vt.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, Ob.jsx)("b", {
-            children: (0, Ob.jsx)(RH.d, {
-              text: tb.customTitle
+          children: [(0, Vt.jsx)("b", {
+            children: (0, Vt.jsx)(Mq.b, {
+              text: It.customTitle
             })
-          }), (0, Ob.jsxs)("small", {
-            children: [(0, Ob.jsx)(qH, {
-              amount: Cb.pricePerItem
-            }), " ", lb("smpShop:each"), " \xb7", " ", null === Cb.creator ? lb("smpShop:you") : (0, Ob.jsx)(RH.d, {
+          }), (0, Vt.jsxs)("small", {
+            children: [(0, Vt.jsx)(Xq, {
+              amount: Tt.pricePerItem
+            }), " ", Qt("smpShop:each"), " \xb7", " ", null === Tt.creator ? Qt("smpShop:you") : (0, Vt.jsx)(Mq.b, {
               text: [{
-                entityName: Cb.creator
+                entityName: Tt.creator
               }]
             })]
-          }), (0, Ob.jsx)(Np, {
-            done: Cb.delivered,
-            of: Cb.wanted
+          }), (0, Vt.jsx)(ZK, {
+            done: Tt.delivered,
+            of: Tt.wanted
           })]
-        }), Bb ? (0, Ob.jsxs)(Ob.Fragment, {
-          children: [(0, Ob.jsx)(dH, {
-            options: sb.map((bb => {
+        }), rt ? (0, Vt.jsxs)(Vt.Fragment, {
+          children: [(0, Vt.jsx)(Lq, {
+            options: it.map((tt => {
               let {
-                label: wb,
-                quantity: Mb,
-                isAll: eb
-              } = bb;
+                label: jt,
+                quantity: bt,
+                isAll: dt
+              } = tt;
               return {
-                value: wb,
-                label: eb ? lb("smpShop:max", {
-                  count: Mb
-                }) : String(Mb)
+                value: jt,
+                label: dt ? Qt("smpShop:max", {
+                  count: bt
+                }) : String(bt)
               }
             })),
-            value: pb,
-            onChange: gb,
-            ariaLabel: lb("smpShop:quantity")
-          }), (0, Ob.jsxs)(Lb.u, {
-            loading: Ib.isPending(Ub) || Fb,
-            disabled: null === pb,
+            value: Kt,
+            onChange: Dt,
+            ariaLabel: Qt("smpShop:quantity")
+          }), (0, Vt.jsxs)(Ct.u, {
+            loading: Jt.isPending(pt) || ot,
+            disabled: null === Kt,
             onClick: () => {
-              Ib.act(Ub, pb)
+              Jt.act(pt, Kt)
             },
-            children: [lb("smpShop:deliver"), " ", (0, Ob.jsx)(qH, {
-              amount: mb * Cb.pricePerItem
+            children: [Qt("smpShop:deliver"), " ", (0, Vt.jsx)(Xq, {
+              amount: Rt * Tt.pricePerItem
             })]
           })]
-        }) : (0, Ob.jsx)("span", {
+        }) : (0, Vt.jsx)("span", {
           className: "SmpMuted SmpRowNote",
-          children: null === Cb.creator ? lb("smpShop:yourOrder") : lb("smpShop:youHave", {
+          children: null === Tt.creator ? Qt("smpShop:yourOrder") : Qt("smpShop:youHave", {
             count: 0
           })
         })]
       })
     }
 
-    function Qp() {
-      var bb;
+    function uK() {
+      var tt;
       const {
-        t: wb
-      } = (0, Vb.C)(), Mb = Cp(), Hb = null === (bb = Mb.shopInfo[Mb.categoryKey]) || void 0 === bb ? void 0 : bb.items, pb = ep(Hb, "search"), gb = ep(Hb, "creator"), lb = Mp(Hb, "order"), Ib = ep(Hb, "empty"), Ub = sp(pb, lb.length > 0 || null !== Ib), [tb, Cb] = (0, eb.useState)(!1), [Eb, Fb] = (0, eb.useState)({});
-      return (0, Ob.jsx)(Xp, {
-        browser: Ub,
-        recentLabel: wb("smpShop:recentOrders"),
-        action: (0, Ob.jsx)(Lb.u, {
+        t: jt
+      } = (0, Wt.J)(), bt = nK(), qt = null === (tt = bt.shopInfo[bt.categoryKey]) || void 0 === tt ? void 0 : tt.items, Kt = KK(qt, "search"), Dt = KK(qt, "creator"), Qt = qK(qt, "order"), Jt = KK(qt, "empty"), pt = RK(Kt, Qt.length > 0 || null !== Jt), [It, Tt] = (0, dt.useState)(!1), [nt, ot] = (0, dt.useState)({});
+      return (0, Vt.jsx)(YK, {
+        browser: pt,
+        recentLabel: jt("smpShop:recentOrders"),
+        action: (0, Vt.jsx)(Ct.u, {
           onClick: () => {
-            Cb((bb => !bb))
+            Tt((tt => !tt))
           },
-          children: wb("smpShop:createOrder")
+          children: jt("smpShop:createOrder")
         }),
-        above: tb && (0, Ob.jsx)(Yp, {
+        above: It && (0, Vt.jsx)(sK, {
           mode: "order",
-          creator: gb,
-          catalogue: Ub.catalogue,
-          names: Ub.names,
-          searching: Ub.loading,
+          creator: Dt,
+          catalogue: pt.catalogue,
+          names: pt.names,
+          searching: pt.loading,
           prices: [],
-          onPickItem: Ub.searchFor,
+          onPickItem: pt.searchFor,
           onClose: () => {
-            Cb(!1)
+            Tt(!1)
           }
         }),
         onBack: () => {
-          Cb(!1)
+          Tt(!1)
         },
-        summary: lb.length > 0 && wb(1 === lb.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
-          count: lb.length,
-          price: NH(xp(lb, "max"))
+        summary: Qt.length > 0 && jt(1 === Qt.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
+          count: Qt.length,
+          price: Zq(NK(Qt, "max"))
         }),
-        list: Ub.loading ? (0, Ob.jsx)(aH, {}) : lb.length > 0 ? (0, Ob.jsx)(Ep.b, {
+        list: pt.loading ? (0, Vt.jsx)(Eq, {}) : Qt.length > 0 ? (0, Vt.jsx)(oK.e, {
           lazyLoadedClassName: "SmpList",
           observerRoot: "SmpBody",
-          rootMargin: Hp,
-          observerUpdateDeps: [lb.length],
-          children: lb.map((bb => (0, Ob.jsx)(vp, {
-            entry: bb,
-            choice: Op(bb.item, Eb[bb.key]),
-            onChoose: wb => {
-              Fb({
-                ...Eb,
-                [bb.key]: wb
+          rootMargin: WK,
+          observerUpdateDeps: [Qt.length],
+          children: Qt.map((tt => (0, Vt.jsx)(PK, {
+            entry: tt,
+            choice: pK(tt.item, nt[tt.key]),
+            onChoose: jt => {
+              ot({
+                ...nt,
+                [tt.key]: jt
               })
             }
-          }, bb.key)))
-        }) : Ib ? (0, Ob.jsx)(uH, {
-          entry: Ib
-        }) : (0, Ob.jsx)(aH, {
+          }, tt.key)))
+        }) : Jt ? (0, Vt.jsx)(yq, {
+          entry: Jt
+        }) : (0, Vt.jsx)(Eq, {
           count: 3
         })
       })
     }
 
-    function Gp() {
-      var bb;
+    function gK() {
+      var tt;
       const {
-        t: wb
-      } = (0, Vb.C)(), Mb = Cp(), eb = Mp(null === (bb = Mb.shopInfo[Mb.categoryKey]) || void 0 === bb ? void 0 : bb.items, "myOrder");
-      return 0 === eb.length ? (0, Ob.jsx)("div", {
+        t: jt
+      } = (0, Wt.J)(), bt = nK(), dt = qK(null === (tt = bt.shopInfo[bt.categoryKey]) || void 0 === tt ? void 0 : tt.items, "myOrder");
+      return 0 === dt.length ? (0, Vt.jsx)("div", {
         className: "SmpScreen",
-        children: (0, Ob.jsx)(iH, {
-          title: wb("smpShop:noOrders"),
-          children: wb("smpShop:noOrdersHint")
+        children: (0, Vt.jsx)(Fq, {
+          title: jt("smpShop:noOrders"),
+          children: jt("smpShop:noOrdersHint")
         })
-      }) : (0, Ob.jsx)("div", {
+      }) : (0, Vt.jsx)("div", {
         className: "SmpScreen",
-        children: (0, Ob.jsx)("div", {
+        children: (0, Vt.jsx)("div", {
           className: "SmpList",
-          children: eb.map((bb => {
+          children: dt.map((tt => {
             let {
-              key: eb,
-              item: Hb,
-              meta: pb
-            } = bb;
-            const Vb = Mb.isPending(eb) || !1 === Hb.canBuy;
-            return (0, Ob.jsxs)("div", {
+              key: dt,
+              item: qt,
+              meta: Kt
+            } = tt;
+            const Wt = bt.isPending(dt) || !1 === qt.canBuy;
+            return (0, Vt.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, Ob.jsx)(GH, {
-                item: pb.item,
-                amount: pb.collectable
-              }), (0, Ob.jsxs)("div", {
+              children: [(0, Vt.jsx)(gq, {
+                item: Kt.item,
+                amount: Kt.collectable
+              }), (0, Vt.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, Ob.jsx)("b", {
-                  children: (0, Ob.jsx)(RH.d, {
-                    text: Hb.customTitle
+                children: [(0, Vt.jsx)("b", {
+                  children: (0, Vt.jsx)(Mq.b, {
+                    text: qt.customTitle
                   })
-                }), (0, Ob.jsxs)("small", {
-                  children: [(0, Ob.jsx)(qH, {
-                    amount: pb.pricePerItem
-                  }), " ", wb("smpShop:each"), pb.collectable > 0 && ` \xb7 ${wb("smpShop:readyCount",{count:pb.collectable})}`]
-                }), (0, Ob.jsx)(Np, {
-                  done: pb.delivered,
-                  of: pb.wanted
+                }), (0, Vt.jsxs)("small", {
+                  children: [(0, Vt.jsx)(Xq, {
+                    amount: Kt.pricePerItem
+                  }), " ", jt("smpShop:each"), Kt.collectable > 0 && ` \xb7 ${jt("smpShop:readyCount",{count:Kt.collectable})}`]
+                }), (0, Vt.jsx)(ZK, {
+                  done: Kt.delivered,
+                  of: Kt.wanted
                 })]
-              }), pb.collectable > 0 ? (0, Ob.jsx)(Lb.p, {
-                loading: Vb,
+              }), Kt.collectable > 0 ? (0, Vt.jsx)(Ct.q, {
+                loading: Wt,
                 onClick: () => {
-                  Mb.act(eb)
+                  bt.act(dt)
                 },
-                children: wb("smpShop:collectCount", {
-                  count: pb.collectable
+                children: jt("smpShop:collectCount", {
+                  count: Kt.collectable
                 })
-              }) : (0, Ob.jsx)(Lb.Q, {
-                loading: Vb,
+              }) : (0, Vt.jsx)(Ct.H, {
+                loading: Wt,
                 onClick: () => {
-                  Mb.act(eb)
+                  bt.act(dt)
                 },
-                children: wb("smpShop:cancel")
+                children: jt("smpShop:cancel")
               })]
-            }, eb)
+            }, dt)
           }))
         })
       })
     }
-    const qp = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
-      ap = {
+    const XK = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
+      EK = {
         sell: "coins",
         market: "store",
         collect: "backpack",
@@ -4829,293 +4829,293 @@ export const modules = {
         myOrders: "location-check"
       };
 
-    function ip(bb, wb) {
-      let Mb = !1;
-      const eb = {};
-      for (const Hb in bb) wb(Hb, bb[Hb]) ? eb[Hb] = bb[Hb] : Mb = !0;
-      return Mb ? eb : bb
+    function FK(tt, jt) {
+      let bt = !1;
+      const dt = {};
+      for (const qt in tt) jt(qt, tt[qt]) ? dt[qt] = tt[qt] : bt = !0;
+      return bt ? dt : tt
     }
 
-    function dp(bb) {
-      var wb, Mb, Hb, lb;
+    function yK(tt) {
+      var jt, bt, qt, Qt;
       const {
-        show: Lb,
-        shopInfo: Ib,
-        selectedCategoryKey: Ub
-      } = bb, {
-        t: tb
-      } = (0, Vb.C)(), Cb = null !== Ub && void 0 !== Ub ? Ub : "", Eb = wp(Ib, Cb), Fb = null === (wb = Ib[Cb]) || void 0 === wb ? void 0 : wb.items, Bb = null !== Eb, [sb, mb] = (0, eb.useState)({}), [hb, zb] = (0, eb.useState)([]), [Xb, xb] = (0, eb.useState)(!1), [jb, Kb] = (0, eb.useState)(null), [, rb] = (0, eb.useState)(0), Rb = (0, eb.useRef)(0), Db = (0, eb.useRef)({}), cb = (0, eb.useRef)({
-        items: Fb,
-        pending: sb,
-        shopInfo: Ib,
-        active: Bb,
-        show: Lb,
-        canAfford: bb.canAfford,
-        buy: bb.buy
+        show: Ct,
+        shopInfo: Jt,
+        selectedCategoryKey: pt
+      } = tt, {
+        t: It
+      } = (0, Wt.J)(), Tt = null !== pt && void 0 !== pt ? pt : "", nt = dK(Jt, Tt), ot = null === (jt = Jt[Tt]) || void 0 === jt ? void 0 : jt.items, rt = null !== nt, [it, Rt] = (0, dt.useState)({}), [zt, lt] = (0, dt.useState)([]), [Bt, Yt] = (0, dt.useState)(!1), [Nt, vt] = (0, dt.useState)(null), [, Ot] = (0, dt.useState)(0), St = (0, dt.useRef)(0), Mt = (0, dt.useRef)({}), Ht = (0, dt.useRef)({
+        items: ot,
+        pending: it,
+        shopInfo: Jt,
+        active: rt,
+        show: Ct,
+        canAfford: tt.canAfford,
+        buy: tt.buy
       });
-      cb.current = {
-        items: Fb,
-        pending: sb,
-        shopInfo: Ib,
-        active: Bb,
-        show: Lb,
-        canAfford: bb.canAfford,
-        buy: bb.buy
+      Ht.current = {
+        items: ot,
+        pending: it,
+        shopInfo: Jt,
+        active: rt,
+        show: Ct,
+        canAfford: tt.canAfford,
+        buy: tt.buy
       };
-      const Yb = (0, eb.useCallback)((bb => {
-        Rb.current++;
-        const wb = Rb.current;
-        zb((Mb => [{
-          id: wb,
-          text: bb
-        }, ...Mb].slice(0, 8))), Kb(wb)
+      const ct = (0, dt.useCallback)((tt => {
+        St.current++;
+        const jt = St.current;
+        lt((bt => [{
+          id: jt,
+          text: tt
+        }, ...bt].slice(0, 8))), vt(jt)
       }), []);
-      (0, eb.useEffect)((() => {
-        if (null === jb) return;
-        const bb = setTimeout((() => {
-          Kb(null)
+      (0, dt.useEffect)((() => {
+        if (null === Nt) return;
+        const tt = setTimeout((() => {
+          vt(null)
         }), 3e3);
         return () => {
-          clearTimeout(bb)
+          clearTimeout(tt)
         }
-      }), [jb]), (0, eb.useEffect)((() => {
-        const wb = bb.message;
-        if (!wb) return;
+      }), [Nt]), (0, dt.useEffect)((() => {
+        const jt = tt.message;
+        if (!jt) return;
         const {
-          shopInfo: Mb,
-          active: eb,
-          items: Hb
-        } = cb.current, pb = null !== wb.categoryKey ? null !== wp(Mb, wb.categoryKey) : eb;
-        (pb || eb) && Yb(wb.text), pb && mb((bb => ip(bb, (bb => {
-          var wb, Mb;
-          return !qp.has(null === Hb || void 0 === Hb || null === (wb = Hb[bb]) || void 0 === wb || null === (Mb = wb.smp) || void 0 === Mb ? void 0 : Mb.kind)
+          shopInfo: bt,
+          active: dt,
+          items: qt
+        } = Ht.current, Kt = null !== jt.categoryKey ? null !== dK(bt, jt.categoryKey) : dt;
+        (Kt || dt) && ct(jt.text), Kt && Rt((tt => FK(tt, (tt => {
+          var jt, bt;
+          return !XK.has(null === qt || void 0 === qt || null === (jt = qt[tt]) || void 0 === jt || null === (bt = jt.smp) || void 0 === bt ? void 0 : bt.kind)
         }))))
-      }), [bb.message, Yb]), (0, eb.useEffect)((() => {
-        mb((bb => ip(bb, ((bb, wb) => Up(null === Fb || void 0 === Fb ? void 0 : Fb[bb]) === wb.snapshot))))
-      }), [Ib, Fb]);
-      const Zb = Object.keys(sb).length > 0;
-      (0, eb.useEffect)((() => {
-        if (!Zb) return;
-        const bb = setInterval((() => {
+      }), [tt.message, ct]), (0, dt.useEffect)((() => {
+        Rt((tt => FK(tt, ((tt, jt) => IK(null === ot || void 0 === ot ? void 0 : ot[tt]) === jt.snapshot))))
+      }), [Jt, ot]);
+      const st = Object.keys(it).length > 0;
+      (0, dt.useEffect)((() => {
+        if (!st) return;
+        const tt = setInterval((() => {
           const {
-            pending: bb,
-            items: wb,
-            show: Mb
-          } = cb.current;
-          if (!Mb) return;
-          rb((bb => bb + 1));
-          const eb = Date.now(),
-            Hb = Object.keys(bb).filter((Mb => eb - bb[Mb].at >= 12e3 && Up(null === wb || void 0 === wb ? void 0 : wb[Mb]) === bb[Mb].snapshot));
-          if (0 === Hb.length) return;
-          const pb = Hb.some((Mb => {
-            var eb, Hb;
-            return "search" !== (null === wb || void 0 === wb || null === (eb = wb[Mb]) || void 0 === eb || null === (Hb = eb.smp) || void 0 === Hb ? void 0 : Hb.kind) || bb[Mb].resend
+            pending: tt,
+            items: jt,
+            show: bt
+          } = Ht.current;
+          if (!bt) return;
+          Ot((tt => tt + 1));
+          const dt = Date.now(),
+            qt = Object.keys(tt).filter((bt => dt - tt[bt].at >= 12e3 && IK(null === jt || void 0 === jt ? void 0 : jt[bt]) === tt[bt].snapshot));
+          if (0 === qt.length) return;
+          const Kt = qt.some((bt => {
+            var dt, qt;
+            return "search" !== (null === jt || void 0 === jt || null === (dt = jt[bt]) || void 0 === dt || null === (qt = dt.smp) || void 0 === qt ? void 0 : qt.kind) || tt[bt].resend
           }));
-          for (const Vb of Hb) Db.current[Vb] = eb;
-          mb((bb => ip(bb, (bb => !Hb.includes(bb))))), pb && Yb(tb("smpShop:noAnswer"))
+          for (const Wt of qt) Mt.current[Wt] = dt;
+          Rt((tt => FK(tt, (tt => !qt.includes(tt))))), Kt && ct(It("smpShop:noAnswer"))
         }), 500);
         return () => {
-          clearInterval(bb)
+          clearInterval(tt)
         }
-      }), [Zb]), (0, eb.useEffect)((() => {
-        mb({})
-      }), [Cb]), (0, eb.useEffect)((() => {
-        Lb || xb(!1)
-      }), [Lb]);
-      const fb = (0, eb.useCallback)((function(bb, wb) {
-          let Mb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      }), [st]), (0, dt.useEffect)((() => {
+        Rt({})
+      }), [Tt]), (0, dt.useEffect)((() => {
+        Ct || Yt(!1)
+      }), [Ct]);
+      const mt = (0, dt.useCallback)((function(tt, jt) {
+          let bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
           const {
-            items: eb,
-            pending: Hb,
-            canAfford: pb,
-            buy: Vb
-          } = cb.current, gb = null === eb || void 0 === eb ? void 0 : eb[bb];
-          if (!gb || bb in Hb || !1 === gb.canBuy) return !1;
-          if (!pb(gb, (0, xH.d)(gb, wb))) return !1;
-          Vb(bb, gb, wb);
-          const lb = {
-            snapshot: Up(gb),
+            items: dt,
+            pending: qt,
+            canAfford: Kt,
+            buy: Wt
+          } = Ht.current, Dt = null === dt || void 0 === dt ? void 0 : dt[tt];
+          if (!Dt || tt in qt || !1 === Dt.canBuy) return !1;
+          if (!Kt(Dt, (0, Nq.d)(Dt, jt))) return !1;
+          Wt(tt, Dt, jt);
+          const Qt = {
+            snapshot: IK(Dt),
             at: Date.now(),
-            resend: Mb
+            resend: bt
           };
-          return cb.current.pending = {
-            ...cb.current.pending,
-            [bb]: lb
-          }, mb((wb => ({
-            ...wb,
-            [bb]: lb
+          return Ht.current.pending = {
+            ...Ht.current.pending,
+            [tt]: Qt
+          }, Rt((jt => ({
+            ...jt,
+            [tt]: Qt
           }))), !0
         }), []),
-        Ab = (0, eb.useMemo)((() => ({
-          shopInfo: Ib,
-          categoryKey: Cb,
-          canAfford: bb.canAfford,
-          isPending: bb => bb in sb,
-          gaveUpAt: bb => {
-            var wb;
-            return null !== (wb = Db.current[bb]) && void 0 !== wb ? wb : 0
+        et = (0, dt.useMemo)((() => ({
+          shopInfo: Jt,
+          categoryKey: Tt,
+          canAfford: tt.canAfford,
+          isPending: tt => tt in it,
+          gaveUpAt: tt => {
+            var jt;
+            return null !== (jt = Mt.current[tt]) && void 0 !== jt ? jt : 0
           },
-          act: fb,
-          notify: Yb
-        })), [Ib, Cb, bb.canAfford, sb, fb, Yb]),
-        Wb = Math.min(...Object.values(sb).map((bb => bb.at))),
-        Jb = Zb && Date.now() - Wb > 1500,
-        Sb = hb.length > 1,
-        Nb = null !== (Mb = null === (Hb = Ib[Cb]) || void 0 === Hb ? void 0 : Hb.customTitle) && void 0 !== Mb ? Mb : Cb,
-        vb = null === (lb = Ib[Cb]) || void 0 === lb ? void 0 : lb.description;
-      let Qb = null;
-      return "market" === Eb ? Qb = (0, Ob.jsx)(Zp, {}) : "sell" === Eb ? Qb = (0, Ob.jsx)(Wp, {}) : "collect" === Eb ? Qb = (0, Ob.jsx)(Sp, {}) : "orders" === Eb ? Qb = (0, Ob.jsx)(Qp, {}) : "myOrders" === Eb && (Qb = (0, Ob.jsx)(Gp, {})), (0, Ob.jsx)(tp.Provider, {
-        value: Ab,
-        children: (0, Ob.jsx)("div", {
+          act: mt,
+          notify: ct
+        })), [Jt, Tt, tt.canAfford, it, mt, ct]),
+        Ut = Math.min(...Object.values(it).map((tt => tt.at))),
+        Gt = st && Date.now() - Ut > 1500,
+        xt = zt.length > 1,
+        ht = null !== (bt = null === (qt = Jt[Tt]) || void 0 === qt ? void 0 : qt.customTitle) && void 0 !== bt ? bt : Tt,
+        Zt = null === (Qt = Jt[Tt]) || void 0 === Qt ? void 0 : Qt.description;
+      let Pt = null;
+      return "market" === nt ? Pt = (0, Vt.jsx)(mK, {}) : "sell" === nt ? Pt = (0, Vt.jsx)(GK, {}) : "collect" === nt ? Pt = (0, Vt.jsx)(hK, {}) : "orders" === nt ? Pt = (0, Vt.jsx)(uK, {}) : "myOrders" === nt && (Pt = (0, Vt.jsx)(gK, {})), (0, Vt.jsx)(TK.Provider, {
+        value: et,
+        children: (0, Vt.jsx)("div", {
           className: "SmpShopHost",
-          hidden: !Bb,
-          children: (0, Ob.jsxs)("div", {
+          hidden: !rt,
+          children: (0, Vt.jsxs)("div", {
             className: "SmpShop",
-            children: [(0, Ob.jsx)("header", {
+            children: [(0, Vt.jsx)("header", {
               className: "SmpHeader",
-              children: (0, Ob.jsxs)("div", {
+              children: (0, Vt.jsxs)("div", {
                 className: "SmpHeaderTitle",
-                children: [(0, Ob.jsxs)("h2", {
-                  children: [Eb && (0, Ob.jsx)(gb.b, {
-                    name: ap[Eb]
-                  }), tb(Nb)]
-                }), vb && (0, Ob.jsx)("p", {
-                  children: (0, Ob.jsx)(RH.d, {
-                    text: vb
+                children: [(0, Vt.jsxs)("h2", {
+                  children: [nt && (0, Vt.jsx)(Dt.d, {
+                    name: EK[nt]
+                  }), It(ht)]
+                }), Zt && (0, Vt.jsx)("p", {
+                  children: (0, Vt.jsx)(Mq.b, {
+                    text: Zt
                   })
                 })]
               })
-            }), (0, Ob.jsx)("main", {
+            }), (0, Vt.jsx)("main", {
               className: "SmpBody",
               "data-pad-initial-area": !0,
-              children: Lb && Qb
-            }), (0, Ob.jsxs)("button", {
+              children: Ct && Pt
+            }), (0, Vt.jsxs)("button", {
               type: "button",
-              className: pb()("SmpStatus", {
-                SmpStatusWaiting: Zb,
-                SmpStatusFresh: !Zb && null !== jb,
-                SmpStatusHasHistory: Sb
+              className: Kt()("SmpStatus", {
+                SmpStatusWaiting: st,
+                SmpStatusFresh: !st && null !== Nt,
+                SmpStatusHasHistory: xt
               }),
               "aria-live": "polite",
-              "aria-expanded": Sb ? Xb : void 0,
+              "aria-expanded": xt ? Bt : void 0,
               onClick: () => {
-                Sb && xb((bb => !bb))
+                xt && Yt((tt => !tt))
               },
-              children: [Zb ? (0, Ob.jsxs)("span", {
+              children: [st ? (0, Vt.jsxs)("span", {
                 className: "SmpStatusText",
-                children: [(0, Ob.jsx)(PH, {}), tb(Jb ? "smpShop:slowConnection" : "smpShop:waiting")]
-              }) : hb[0] ? (0, Ob.jsx)("span", {
+                children: [(0, Vt.jsx)(kq, {}), It(Gt ? "smpShop:slowConnection" : "smpShop:waiting")]
+              }) : zt[0] ? (0, Vt.jsx)("span", {
                 className: "SmpStatusText",
-                children: (0, Ob.jsx)(RH.d, {
-                  text: hb[0].text
+                children: (0, Vt.jsx)(Mq.b, {
+                  text: zt[0].text
                 })
-              }, hb[0].id) : (0, Ob.jsx)("span", {
+              }, zt[0].id) : (0, Vt.jsx)("span", {
                 className: "SmpStatusText SmpMuted",
-                children: tb("smpShop:ready")
-              }), Sb && (0, Ob.jsx)("small", {
-                children: tb("smpShop:recentMessages", {
-                  count: hb.length
+                children: It("smpShop:ready")
+              }), xt && (0, Vt.jsx)("small", {
+                children: It("smpShop:recentMessages", {
+                  count: zt.length
                 })
               })]
-            }), Xb && Sb && (0, Ob.jsx)("div", {
+            }), Bt && xt && (0, Vt.jsx)("div", {
               className: "SmpStatusHistory",
-              children: hb.map((bb => (0, Ob.jsx)("div", {
-                children: (0, Ob.jsx)(RH.d, {
-                  text: bb.text
+              children: zt.map((tt => (0, Vt.jsx)("div", {
+                children: (0, Vt.jsx)(Mq.b, {
+                  text: tt.text
                 })
-              }, bb.id)))
+              }, tt.id)))
             })]
           })
         })
       })
     }
-    var Pp = Mb(2167),
-      np = Mb(35339);
-    const yp = "\x1floadout";
+    var LK = bt(2085),
+      kK = bt(35474);
+    const fK = "\x1floadout";
 
-    function op(bb) {
-      const wb = [];
-      for (const Mb in bb) {
-        const eb = bb[Mb].loadout;
-        eb && wb.push({
-          categoryKey: Mb,
-          config: eb
+    function wK(tt) {
+      const jt = [];
+      for (const bt in tt) {
+        const dt = tt[bt].loadout;
+        dt && jt.push({
+          categoryKey: bt,
+          config: dt
         })
       }
-      return wb.sort(((bb, wb) => Tp(bb.config) - Tp(wb.config)))
+      return jt.sort(((tt, jt) => AK(tt.config) - AK(jt.config)))
     }
 
-    function Tp(bb) {
-      return "gun" === bb.slot ? 0 : bb.tier
+    function AK(tt) {
+      return "gun" === tt.slot ? 0 : tt.tier
     }
 
-    function kp(bb) {
-      const wb = [];
-      for (const Mb of JH(bb)) bb[Mb].loadout ? wb.includes(yp) || wb.push(yp) : wb.push(Mb);
-      return wb
+    function tW(tt) {
+      const jt = [];
+      for (const bt of xq(tt)) tt[bt].loadout ? jt.includes(fK) || jt.push(fK) : jt.push(bt);
+      return jt
     }
 
-    function bV(bb, wb) {
-      const Mb = [];
-      for (const eb in bb) {
-        const Hb = bb[eb].loadout;
-        (null === Hb || void 0 === Hb ? void 0 : Hb.kind) === wb && Mb.push({
-          key: eb,
-          item: bb[eb],
-          meta: Hb
+    function jW(tt, jt) {
+      const bt = [];
+      for (const dt in tt) {
+        const qt = tt[dt].loadout;
+        (null === qt || void 0 === qt ? void 0 : qt.kind) === jt && bt.push({
+          key: dt,
+          item: tt[dt],
+          meta: qt
         })
       }
-      return Mb.sort(((bb, wb) => {
-        const Mb = MV(bb.meta) - MV(wb.meta);
-        return 0 !== Mb ? Mb : bb.meta.free !== wb.meta.free ? bb.meta.free ? -1 : 1 : bb.key.localeCompare(wb.key)
+      return bt.sort(((tt, jt) => {
+        const bt = dW(tt.meta) - dW(jt.meta);
+        return 0 !== bt ? bt : tt.meta.free !== jt.meta.free ? tt.meta.free ? -1 : 1 : tt.key.localeCompare(jt.key)
       }))
     }
-    const wV = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
+    const bW = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
 
-    function MV(bb) {
-      return "gun" === bb.kind ? wV.indexOf(bb.gunClass) : 0
+    function dW(tt) {
+      return "gun" === tt.kind ? bW.indexOf(tt.gunClass) : 0
     }
-    const eV = ["damage", "fireRate", "accuracy"];
+    const qW = ["damage", "fireRate", "accuracy"];
 
-    function HV(bb, wb) {
-      var Mb, eb, Hb;
-      const pb = np.b[bb];
-      if (!pb) return null;
-      const Vb = {
-        ...pb,
-        ...wb
+    function KW(tt, jt) {
+      var bt, dt, qt;
+      const Kt = kK.d[tt];
+      if (!Kt) return null;
+      const Wt = {
+        ...Kt,
+        ...jt
       };
       return {
-        damage: Vb.damage * (null !== (Mb = Vb.shotPelletCount) && void 0 !== Mb ? Mb : 1),
-        fireRate: pV(Vb.fireRate, null !== (eb = Vb.burstCount) && void 0 !== eb ? eb : 1, null !== (Hb = Vb.burstDelay) && void 0 !== Hb ? Hb : 0),
-        accuracy: -(Vb.altInaccuracyStanding + Vb.altInaccuracyFromShot),
-        clipSize: Vb.clipSize
+        damage: Wt.damage * (null !== (bt = Wt.shotPelletCount) && void 0 !== bt ? bt : 1),
+        fireRate: WW(Wt.fireRate, null !== (dt = Wt.burstCount) && void 0 !== dt ? dt : 1, null !== (qt = Wt.burstDelay) && void 0 !== qt ? qt : 0),
+        accuracy: -(Wt.altInaccuracyStanding + Wt.altInaccuracyFromShot),
+        clipSize: Wt.clipSize
       }
     }
 
-    function pV(bb, wb, Mb) {
-      return 6e4 * wb / (6e4 / bb + (wb - 1) * Mb)
+    function WW(tt, jt, bt) {
+      return 6e4 * jt / (6e4 / tt + (jt - 1) * bt)
     }
 
-    function VV(bb, wb, Mb, eb) {
-      if ("accuracy" !== bb) return Mb <= 0 ? 1 : wb / Mb;
-      const Hb = Math.sqrt(-eb) - Math.sqrt(-Mb);
-      return Hb <= 0 ? 1 : 1 - (Math.sqrt(-wb) - Math.sqrt(-Mb)) / Hb * .94
+    function DW(tt, jt, bt, dt) {
+      if ("accuracy" !== tt) return bt <= 0 ? 1 : jt / bt;
+      const qt = Math.sqrt(-dt) - Math.sqrt(-bt);
+      return qt <= 0 ? 1 : 1 - (Math.sqrt(-jt) - Math.sqrt(-bt)) / qt * .94
     }
 
-    function gV(bb) {
+    function aW(tt) {
       let {
-        iconName: wb
-      } = bb;
-      return sb.gameBridge.lookup("isItemName", wb) ? (0, Ob.jsx)(rH.c, {
-        itemName: wb,
+        iconName: jt
+      } = tt;
+      return it.gameBridge.lookup("isItemName", jt) ? (0, Vt.jsx)(Sq.d, {
+        itemName: jt,
         amount: 1
-      }) : (0, Ob.jsx)(gb.b, {
-        name: wb,
+      }) : (0, Vt.jsx)(Dt.d, {
+        name: jt,
         className: "2x"
       })
     }
-    const lV = {
+    const QW = {
       assaultRifle: "loadoutShop:classAssaultRifle",
       battleRifle: "loadoutShop:classBattleRifle",
       smg: "loadoutShop:classSmg",
@@ -5127,251 +5127,251 @@ export const modules = {
       machinePistol: "loadoutShop:classMachinePistol"
     };
 
-    function LV(bb) {
+    function CW(tt) {
       let {
-        entry: wb,
-        stats: Mb,
-        bars: eb,
-        compared: Hb,
-        buy: lb,
-        canAfford: Lb,
-        currency: Ib
-      } = bb;
+        entry: jt,
+        stats: bt,
+        bars: dt,
+        compared: qt,
+        buy: Qt,
+        canAfford: Ct,
+        currency: Jt
+      } = tt;
       const {
-        t: Ub
-      } = (0, Vb.C)(), {
-        meta: tb
-      } = wb;
-      return (0, Ob.jsxs)("div", {
-        className: pb()("LoadoutCard", "LoadoutGunCard", {
-          LoadoutCardEquipped: tb.equipped,
-          LoadoutCardLocked: !tb.unlocked
+        t: pt
+      } = (0, Wt.J)(), {
+        meta: It
+      } = jt;
+      return (0, Vt.jsxs)("div", {
+        className: Kt()("LoadoutCard", "LoadoutGunCard", {
+          LoadoutCardEquipped: It.equipped,
+          LoadoutCardLocked: !It.unlocked
         }),
-        children: [!tb.unlocked && (0, Ob.jsx)(gb.b, {
+        children: [!It.unlocked && (0, Vt.jsx)(Dt.d, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, Ob.jsx)("div", {
+        }), (0, Vt.jsx)("div", {
           className: "LoadoutGunArt",
-          children: (0, Ob.jsx)(rH.c, {
-            itemName: tb.gun,
+          children: (0, Vt.jsx)(Sq.d, {
+            itemName: It.gun,
             amount: 0,
             gunTransform: "none"
           })
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, Ob.jsx)("b", {
-            children: wb.key
-          }), (0, Ob.jsxs)("small", {
-            children: [Ub(lV[tb.gunClass]), Mb && (0, Ob.jsxs)(Ob.Fragment, {
-              children: [" \xb7 ", Ub("loadoutShop:rounds", {
-                count: Mb.clipSize
+          children: [(0, Vt.jsx)("b", {
+            children: jt.key
+          }), (0, Vt.jsxs)("small", {
+            children: [pt(QW[It.gunClass]), bt && (0, Vt.jsxs)(Vt.Fragment, {
+              children: [" \xb7 ", pt("loadoutShop:rounds", {
+                count: bt.clipSize
               })]
             })]
           })]
-        }), Mb && eb && (0, Ob.jsx)("div", {
+        }), bt && dt && (0, Vt.jsx)("div", {
           className: "LoadoutStats",
-          children: eV.map((bb => {
-            const wb = Hb ? function(bb, wb) {
-              const Mb = Math.max(Math.abs(bb), Math.abs(wb), 1);
-              return Math.abs(bb - wb) / Mb < .05 ? null : bb > wb ? "better" : "worse"
-            }(Mb[bb], Hb[bb]) : null;
-            return (0, Ob.jsxs)("div", {
+          children: qW.map((tt => {
+            const jt = qt ? function(tt, jt) {
+              const bt = Math.max(Math.abs(tt), Math.abs(jt), 1);
+              return Math.abs(tt - jt) / bt < .05 ? null : tt > jt ? "better" : "worse"
+            }(bt[tt], qt[tt]) : null;
+            return (0, Vt.jsxs)("div", {
               className: "LoadoutStat",
-              children: [(0, Ob.jsx)("span", {
-                children: Ub(`loadoutShop:${bb}`)
-              }), (0, Ob.jsx)("div", {
+              children: [(0, Vt.jsx)("span", {
+                children: pt(`loadoutShop:${tt}`)
+              }), (0, Vt.jsx)("div", {
                 className: "LoadoutBar",
-                children: (0, Ob.jsx)("i", {
-                  className: pb()({
-                    LoadoutBarBetter: "better" === wb,
-                    LoadoutBarWorse: "worse" === wb
+                children: (0, Vt.jsx)("i", {
+                  className: Kt()({
+                    LoadoutBarBetter: "better" === jt,
+                    LoadoutBarWorse: "worse" === jt
                   }),
                   style: {
-                    width: 100 * eb[bb] + "%"
+                    width: 100 * dt[tt] + "%"
                   }
                 })
               })]
-            }, bb)
+            }, tt)
           }))
-        }), (0, Ob.jsx)(OV, {
-          entry: wb,
-          buy: lb,
-          canAfford: Lb,
-          currency: Ib
+        }), (0, Vt.jsx)(VW, {
+          entry: jt,
+          buy: Qt,
+          canAfford: Ct,
+          currency: Jt
         })]
       })
     }
 
-    function IV(bb) {
+    function JW(tt) {
       let {
-        entry: wb,
-        buy: Mb,
-        canAfford: eb,
-        currency: Hb
-      } = bb;
+        entry: jt,
+        buy: bt,
+        canAfford: dt,
+        currency: qt
+      } = tt;
       const {
-        meta: Vb
-      } = wb;
-      return (0, Ob.jsxs)("div", {
-        className: pb()("LoadoutCard", "LoadoutPerkCard", {
-          LoadoutCardEquipped: Vb.equipped,
-          LoadoutCardLocked: !Vb.unlocked
+        meta: Wt
+      } = jt;
+      return (0, Vt.jsxs)("div", {
+        className: Kt()("LoadoutCard", "LoadoutPerkCard", {
+          LoadoutCardEquipped: Wt.equipped,
+          LoadoutCardLocked: !Wt.unlocked
         }),
-        children: [!Vb.unlocked && (0, Ob.jsx)(gb.b, {
+        children: [!Wt.unlocked && (0, Vt.jsx)(Dt.d, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, Ob.jsx)("div", {
+        }), (0, Vt.jsx)("div", {
           className: "LoadoutPerkIcon",
-          children: (0, Ob.jsx)(gb.b, {
-            name: Vb.icon
+          children: (0, Vt.jsx)(Dt.d, {
+            name: Wt.icon
           })
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, Ob.jsx)("b", {
-            children: wb.key
-          }), (0, Ob.jsx)("small", {
-            children: Vb.description
+          children: [(0, Vt.jsx)("b", {
+            children: jt.key
+          }), (0, Vt.jsx)("small", {
+            children: Wt.description
           })]
-        }), (0, Ob.jsx)(OV, {
-          entry: wb,
-          buy: Mb,
-          canAfford: eb,
-          currency: Hb
+        }), (0, Vt.jsx)(VW, {
+          entry: jt,
+          buy: bt,
+          canAfford: dt,
+          currency: qt
         })]
       })
     }
 
-    function OV(bb) {
+    function VW(tt) {
       let {
-        entry: wb,
-        buy: Mb,
-        canAfford: eb,
-        currency: Hb
-      } = bb;
+        entry: jt,
+        buy: bt,
+        canAfford: dt,
+        currency: qt
+      } = tt;
       const {
-        t: lb
-      } = (0, Vb.C)(), {
-        meta: Ib,
-        item: Ub
-      } = wb, tb = () => {
-        Mb(wb.key, Ub)
+        t: Qt
+      } = (0, Wt.J)(), {
+        meta: Jt,
+        item: pt
+      } = jt, It = () => {
+        bt(jt.key, pt)
       };
-      return (0, Ob.jsxs)("div", {
+      return (0, Vt.jsxs)("div", {
         className: "LoadoutCardFoot",
-        children: [Ib.equipped && (0, Ob.jsxs)("span", {
+        children: [Jt.equipped && (0, Vt.jsxs)("span", {
           className: "LoadoutCardState LoadoutCardStateEquipped",
-          children: [(0, Ob.jsx)(gb.b, {
+          children: [(0, Vt.jsx)(Dt.d, {
             name: "check"
-          }), lb("loadoutShop:equipped")]
-        }), Ib.unlocked && !Ib.equipped && (0, Ob.jsxs)(Ob.Fragment, {
-          children: [(0, Ob.jsx)("span", {
+          }), Qt("loadoutShop:equipped")]
+        }), Jt.unlocked && !Jt.equipped && (0, Vt.jsxs)(Vt.Fragment, {
+          children: [(0, Vt.jsx)("span", {
             className: "LoadoutCardState",
-            children: Ib.free ? lb("loadoutShop:free") : lb("loadoutShop:owned")
-          }), (0, Ob.jsx)(Lb.f, {
+            children: Jt.free ? Qt("loadoutShop:free") : Qt("loadoutShop:owned")
+          }), (0, Vt.jsx)(Ct.f, {
             className: "LoadoutCardButton",
-            disabled: !eb,
-            onClick: tb,
-            children: lb("loadoutShop:equip")
+            disabled: !dt,
+            onClick: It,
+            children: Qt("loadoutShop:equip")
           })]
-        }), !Ib.unlocked && (0, Ob.jsxs)(Ob.Fragment, {
-          children: [(0, Ob.jsxs)("span", {
-            className: pb()("LoadoutPrice", {
-              LoadoutPriceShort: !eb
+        }), !Jt.unlocked && (0, Vt.jsxs)(Vt.Fragment, {
+          children: [(0, Vt.jsxs)("span", {
+            className: Kt()("LoadoutPrice", {
+              LoadoutPriceShort: !dt
             }),
-            children: [Hb && (0, Ob.jsx)("span", {
+            children: [qt && (0, Vt.jsx)("span", {
               className: "LoadoutPriceIcon",
               style: {
-                color: Hb.iconColour
+                color: qt.iconColour
               },
-              children: (0, Ob.jsx)(gV, {
-                iconName: Hb.icon
+              children: (0, Vt.jsx)(aW, {
+                iconName: qt.icon
               })
-            }), Ub.cost]
-          }), (0, Ob.jsx)(Lb.p, {
+            }), pt.cost]
+          }), (0, Vt.jsx)(Ct.q, {
             className: "LoadoutCardButton",
-            disabled: !eb,
-            onClick: tb,
-            children: lb("loadoutShop:unlock")
+            disabled: !dt,
+            onClick: It,
+            children: Qt("loadoutShop:unlock")
           })]
         })]
       })
     }
 
-    function UV(bb) {
+    function pW(tt) {
       let {
-        shopInfo: wb,
-        selectedCategoryKey: Mb,
-        selectCategory: Hb,
-        buy: pb,
-        canAfford: gb,
-        currencyAmounts: lb
-      } = bb;
+        shopInfo: jt,
+        selectedCategoryKey: bt,
+        selectCategory: qt,
+        buy: Kt,
+        canAfford: Dt,
+        currencyAmounts: Qt
+      } = tt;
       const {
-        t: Lb
-      } = (0, Vb.C)(), Ib = op(wb), {
-        loadout: Ub,
-        items: tb
-      } = wb[Mb], Cb = bb => gb(bb, (0, xH.d)(bb, null)), Eb = {
-        buy: (bb, wb) => {
-          Cb(wb) && pb(bb, wb)
+        t: Ct
+      } = (0, Wt.J)(), Jt = wK(jt), {
+        loadout: pt,
+        items: It
+      } = jt[bt], Tt = tt => Dt(tt, (0, Nq.d)(tt, null)), nt = {
+        buy: (tt, jt) => {
+          Tt(jt) && Kt(tt, jt)
         },
-        affordable: Cb,
-        currencyAmounts: lb
+        affordable: Tt,
+        currencyAmounts: Qt
       };
-      return (0, Ob.jsx)("div", {
+      return (0, Vt.jsx)("div", {
         className: "LoadoutShopHost",
-        children: (0, Ob.jsxs)("div", {
+        children: (0, Vt.jsxs)("div", {
           className: "LoadoutShop",
-          children: [(0, Ob.jsxs)("header", {
+          children: [(0, Vt.jsxs)("header", {
             className: "LoadoutHeader",
-            children: [(0, Ob.jsx)("h2", {
-              children: Lb("loadoutShop:title")
-            }), (0, Ob.jsx)("p", {
-              children: Lb("loadoutShop:subtitle")
+            children: [(0, Vt.jsx)("h2", {
+              children: Ct("loadoutShop:title")
+            }), (0, Vt.jsx)("p", {
+              children: Ct("loadoutShop:subtitle")
             })]
-          }), (0, Ob.jsx)("nav", {
+          }), (0, Vt.jsx)("nav", {
             className: "LoadoutSlots",
             "data-pad-tabs": "3",
-            children: Ib.map((bb => {
-              var pb, Vb;
+            children: Jt.map((tt => {
+              var Kt, Wt;
               const {
-                config: gb
-              } = bb;
-              return (0, Ob.jsxs)(eb.Fragment, {
-                children: ["perk" === gb.slot && (0, Ob.jsx)(CV, {
-                  points: gb.points,
-                  reached: (null !== (pb = null === lb || void 0 === lb || null === (Vb = lb[gb.pointsCurrency]) || void 0 === Vb ? void 0 : Vb.amount) && void 0 !== pb ? pb : 0) >= gb.points
-                }), (0, Ob.jsx)(EV, {
-                  slot: bb,
-                  items: wb[bb.categoryKey].items,
-                  selected: bb.categoryKey === Mb,
+                config: Dt
+              } = tt;
+              return (0, Vt.jsxs)(dt.Fragment, {
+                children: ["perk" === Dt.slot && (0, Vt.jsx)(TW, {
+                  points: Dt.points,
+                  reached: (null !== (Kt = null === Qt || void 0 === Qt || null === (Wt = Qt[Dt.pointsCurrency]) || void 0 === Wt ? void 0 : Wt.amount) && void 0 !== Kt ? Kt : 0) >= Dt.points
+                }), (0, Vt.jsx)(nW, {
+                  slot: tt,
+                  items: jt[tt.categoryKey].items,
+                  selected: tt.categoryKey === bt,
                   onClick: () => {
-                    Hb(bb.categoryKey)
+                    qt(tt.categoryKey)
                   }
                 })]
-              }, bb.categoryKey)
+              }, tt.categoryKey)
             }))
-          }), (0, Ob.jsxs)("main", {
+          }), (0, Vt.jsxs)("main", {
             className: "LoadoutPicker",
             "data-pad-initial-area": !0,
-            children: ["gun" === (null === Ub || void 0 === Ub ? void 0 : Ub.slot) && (0, Ob.jsx)(BV, {
-              items: tb,
-              ...Eb
-            }), "perk" === (null === Ub || void 0 === Ub ? void 0 : Ub.slot) && (0, Ob.jsxs)(Ob.Fragment, {
-              children: [(0, Ob.jsx)("p", {
+            children: ["gun" === (null === pt || void 0 === pt ? void 0 : pt.slot) && (0, Vt.jsx)(rW, {
+              items: It,
+              ...nt
+            }), "perk" === (null === pt || void 0 === pt ? void 0 : pt.slot) && (0, Vt.jsxs)(Vt.Fragment, {
+              children: [(0, Vt.jsx)("p", {
                 className: "LoadoutPickerNote",
-                children: Lb("loadoutShop:tierPicker", {
-                  tier: Ub.tier,
-                  points: Ub.points
+                children: Ct("loadoutShop:tierPicker", {
+                  tier: pt.tier,
+                  points: pt.points
                 })
-              }), (0, Ob.jsx)("div", {
+              }), (0, Vt.jsx)("div", {
                 className: "LoadoutPerkGrid",
-                children: bV(tb, "perk").map((bb => (0, Ob.jsx)(IV, {
-                  entry: bb,
-                  buy: Eb.buy,
-                  canAfford: Cb(bb.item),
-                  currency: tV(lb, bb.item)
-                }, bb.key)))
+                children: jW(It, "perk").map((tt => (0, Vt.jsx)(JW, {
+                  entry: tt,
+                  buy: nt.buy,
+                  canAfford: Tt(tt.item),
+                  currency: IW(Qt, tt.item)
+                }, tt.key)))
               })]
             })]
           })]
@@ -5379,815 +5379,815 @@ export const modules = {
       })
     }
 
-    function tV(bb, wb) {
-      return wb.currency ? null === bb || void 0 === bb ? void 0 : bb[wb.currency] : void 0
+    function IW(tt, jt) {
+      return jt.currency ? null === tt || void 0 === tt ? void 0 : tt[jt.currency] : void 0
     }
 
-    function CV(bb) {
+    function TW(tt) {
       let {
-        points: wb,
-        reached: Mb
-      } = bb;
+        points: jt,
+        reached: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Vb.C)();
-      return (0, Ob.jsxs)("div", {
-        className: pb()("LoadoutStep", {
-          LoadoutStepReached: Mb
+        t: dt
+      } = (0, Wt.J)();
+      return (0, Vt.jsxs)("div", {
+        className: Kt()("LoadoutStep", {
+          LoadoutStepReached: bt
         }),
-        title: eb("loadoutShop:pointsTooltip", {
-          points: wb
+        title: dt("loadoutShop:pointsTooltip", {
+          points: jt
         }),
-        children: [(0, Ob.jsx)(gb.b, {
+        children: [(0, Vt.jsx)(Dt.d, {
           name: "arrow-right",
           className: "LoadoutStepArrow"
-        }), (0, Ob.jsxs)("span", {
-          children: [Mb && (0, Ob.jsx)(gb.b, {
+        }), (0, Vt.jsxs)("span", {
+          children: [bt && (0, Vt.jsx)(Dt.d, {
             name: "check"
-          }), eb("loadoutShop:points", {
-            points: wb
+          }), dt("loadoutShop:points", {
+            points: jt
           })]
         })]
       })
     }
 
-    function EV(bb) {
+    function nW(tt) {
       let {
-        slot: wb,
-        items: Mb,
-        selected: eb,
-        onClick: Hb
-      } = bb;
+        slot: jt,
+        items: bt,
+        selected: dt,
+        onClick: qt
+      } = tt;
       const {
-        t: lb
-      } = (0, Vb.C)(), {
-        config: Lb
-      } = wb, Ib = "gun" === Lb.slot ? FV(bV(Mb, "gun")) : FV(bV(Mb, "perk")), Ub = "gun" === Lb.slot ? lb("loadoutShop:gun") : lb("loadoutShop:tier", {
-        tier: Lb.tier
+        t: Qt
+      } = (0, Wt.J)(), {
+        config: Ct
+      } = jt, Jt = "gun" === Ct.slot ? oW(jW(bt, "gun")) : oW(jW(bt, "perk")), pt = "gun" === Ct.slot ? Qt("loadoutShop:gun") : Qt("loadoutShop:tier", {
+        tier: Ct.tier
       });
-      return (0, Ob.jsxs)("button", {
+      return (0, Vt.jsxs)("button", {
         type: "button",
-        className: pb()("LoadoutSlot", {
-          LoadoutSlotSelected: eb,
-          LoadoutSlotEmpty: !Ib
+        className: Kt()("LoadoutSlot", {
+          LoadoutSlotSelected: dt,
+          LoadoutSlotEmpty: !Jt
         }),
         "data-pad-tab": !0,
-        "data-pad-selected": eb ? "true" : void 0,
-        "aria-pressed": eb,
-        onClick: Hb,
-        children: [(0, Ob.jsxs)("span", {
+        "data-pad-selected": dt ? "true" : void 0,
+        "aria-pressed": dt,
+        onClick: qt,
+        children: [(0, Vt.jsxs)("span", {
           className: "LoadoutSlotArt",
-          children: ["gun" === (null === Ib || void 0 === Ib ? void 0 : Ib.meta.kind) && (0, Ob.jsx)(rH.c, {
-            itemName: Ib.meta.gun,
+          children: ["gun" === (null === Jt || void 0 === Jt ? void 0 : Jt.meta.kind) && (0, Vt.jsx)(Sq.d, {
+            itemName: Jt.meta.gun,
             amount: 0,
             gunTransform: "none"
-          }), "perk" === (null === Ib || void 0 === Ib ? void 0 : Ib.meta.kind) && (0, Ob.jsx)(gb.b, {
-            name: Ib.meta.icon
-          }), !Ib && (0, Ob.jsx)(gb.b, {
+          }), "perk" === (null === Jt || void 0 === Jt ? void 0 : Jt.meta.kind) && (0, Vt.jsx)(Dt.d, {
+            name: Jt.meta.icon
+          }), !Jt && (0, Vt.jsx)(Dt.d, {
             name: "plus"
           })]
-        }), (0, Ob.jsxs)("span", {
+        }), (0, Vt.jsxs)("span", {
           className: "LoadoutSlotText",
-          children: [(0, Ob.jsx)("small", {
-            children: Ub
-          }), (0, Ob.jsx)("b", {
-            children: Ib ? Ib.key : lb("gun" === Lb.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
+          children: [(0, Vt.jsx)("small", {
+            children: pt
+          }), (0, Vt.jsx)("b", {
+            children: Jt ? Jt.key : Qt("gun" === Ct.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
           })]
         })]
       })
     }
 
-    function FV(bb) {
-      var wb;
-      return null !== (wb = bb.find((bb => bb.meta.equipped))) && void 0 !== wb ? wb : null
+    function oW(tt) {
+      var jt;
+      return null !== (jt = tt.find((tt => tt.meta.equipped))) && void 0 !== jt ? jt : null
     }
 
-    function BV(bb) {
+    function rW(tt) {
       let {
-        items: wb,
-        buy: Mb,
-        affordable: eb,
-        currencyAmounts: Hb
-      } = bb;
+        items: jt,
+        buy: bt,
+        affordable: dt,
+        currencyAmounts: qt
+      } = tt;
       const {
-        t: pb
-      } = (0, Vb.C)(), gb = bV(wb, "gun"), lb = FV(gb), Lb = {};
+        t: Kt
+      } = (0, Wt.J)(), Dt = jW(jt, "gun"), Qt = oW(Dt), Ct = {};
       for (const {
-          meta: Vb
+          meta: Wt
         }
-        of gb) {
-        const bb = Pp.c.get(`${Vb.gun}GunStats`),
-          wb = HV(Vb.gun, bb);
-        wb && (Lb[Vb.gun] = wb)
+        of Dt) {
+        const tt = LK.e.get(`${Wt.gun}GunStats`),
+          jt = KW(Wt.gun, tt);
+        jt && (Ct[Wt.gun] = jt)
       }
-      const Ib = function(bb) {
-          const wb = {},
-            Mb = {};
-          for (const Hb of eV) {
-            wb[Hb] = -1 / 0, Mb[Hb] = 1 / 0;
-            for (const eb in bb) wb[Hb] = Math.max(wb[Hb], bb[eb][Hb]), Mb[Hb] = Math.min(Mb[Hb], bb[eb][Hb])
+      const Jt = function(tt) {
+          const jt = {},
+            bt = {};
+          for (const qt of qW) {
+            jt[qt] = -1 / 0, bt[qt] = 1 / 0;
+            for (const dt in tt) jt[qt] = Math.max(jt[qt], tt[dt][qt]), bt[qt] = Math.min(bt[qt], tt[dt][qt])
           }
-          const eb = {};
-          for (const Hb in bb) {
-            eb[Hb] = {};
-            for (const pb of eV) eb[Hb][pb] = Math.max(.06, VV(pb, bb[Hb][pb], wb[pb], Mb[pb]))
+          const dt = {};
+          for (const qt in tt) {
+            dt[qt] = {};
+            for (const Kt of qW) dt[qt][Kt] = Math.max(.06, DW(Kt, tt[qt][Kt], jt[Kt], bt[Kt]))
           }
-          return eb
-        }(Lb),
-        Ub = lb ? Lb[lb.meta.gun] : void 0,
-        [tb, Cb] = pb("loadoutShop:comparing", {
+          return dt
+        }(Ct),
+        pt = Qt ? Ct[Qt.meta.gun] : void 0,
+        [It, Tt] = Kt("loadoutShop:comparing", {
           gun: "\x01"
         }).split("\x01");
-      return (0, Ob.jsxs)(Ob.Fragment, {
-        children: [lb && (0, Ob.jsxs)("p", {
+      return (0, Vt.jsxs)(Vt.Fragment, {
+        children: [Qt && (0, Vt.jsxs)("p", {
           className: "LoadoutPickerNote",
-          children: [tb, (0, Ob.jsx)("b", {
+          children: [It, (0, Vt.jsx)("b", {
             className: "LoadoutGold",
-            children: lb.key
-          }), Cb]
-        }), (0, Ob.jsx)("div", {
+            children: Qt.key
+          }), Tt]
+        }), (0, Vt.jsx)("div", {
           className: "LoadoutGunGrid",
-          children: gb.map((bb => (0, Ob.jsx)(LV, {
-            entry: bb,
-            stats: Lb[bb.meta.gun],
-            bars: Ib[bb.meta.gun],
-            compared: bb.meta.equipped ? void 0 : Ub,
-            buy: Mb,
-            canAfford: eb(bb.item),
-            currency: tV(Hb, bb.item)
-          }, bb.key)))
+          children: Dt.map((tt => (0, Vt.jsx)(CW, {
+            entry: tt,
+            stats: Ct[tt.meta.gun],
+            bars: Jt[tt.meta.gun],
+            compared: tt.meta.equipped ? void 0 : pt,
+            buy: bt,
+            canAfford: dt(tt.item),
+            currency: IW(qt, tt.item)
+          }, tt.key)))
         })]
       })
     }
-    var sV = Mb(35351),
-      mV = Mb(35342);
+    var iW = bt(35485),
+      RW = bt(35476);
 
-    function hV(bb) {
+    function zW(tt) {
       let {
-        currency: wb,
-        info: Mb,
-        smaller: Hb,
-        show: Vb
-      } = bb;
-      const gb = (0, eb.useRef)(null);
-      (0, mV.d)(wb, gb, Vb);
-      const lb = (0, mV.g)(wb, Mb.amount);
-      return (0, Ob.jsxs)("div", {
-        className: pb()("ShopCurrencyDiv", {
-          SmallText: Hb
+        currency: jt,
+        info: bt,
+        smaller: qt,
+        show: Wt
+      } = tt;
+      const Dt = (0, dt.useRef)(null);
+      (0, RW.g)(jt, Dt, Wt);
+      const Qt = (0, RW.k)(jt, bt.amount);
+      return (0, Vt.jsxs)("div", {
+        className: Kt()("ShopCurrencyDiv", {
+          SmallText: qt
         }),
-        children: [(0, Ob.jsxs)("div", {
+        children: [(0, Vt.jsxs)("div", {
           className: "ShopCurrencyDetails",
-          children: [(0, Ob.jsx)("div", {
-            ref: gb,
+          children: [(0, Vt.jsx)("div", {
+            ref: Dt,
             className: "ShopCurrencyAmtIcon",
             style: {
-              color: Mb.iconColour
+              color: bt.iconColour
             },
-            children: (0, Ob.jsx)(gV, {
-              iconName: Mb.icon
+            children: (0, Vt.jsx)(aW, {
+              iconName: bt.icon
             })
-          }), "\xa0", (0, sV.b)(lb, 6)]
-        }), void 0 !== Mb.subtext && Mb.subtext.length > 0 && (0, Ob.jsx)("div", {
+          }), "\xa0", (0, iW.c)(Qt, 6)]
+        }), void 0 !== bt.subtext && bt.subtext.length > 0 && (0, Vt.jsx)("div", {
           className: "ShopCurrencySubtext",
-          children: (0, Ob.jsx)(RH.d, {
-            text: Mb.subtext
+          children: (0, Vt.jsx)(Mq.b, {
+            text: bt.subtext
           })
         })]
       })
     }
-    class zV {
-      constructor(bb) {
-        this.info = bb
+    class lW {
+      constructor(tt) {
+        this.info = tt
       }
-      static fromShopInfo(bb) {
-        const wb = {};
-        for (const Mb in bb) {
-          const eb = !0 === bb[Mb].redDot && !0 !== bb[Mb].forceRemoveRedDot;
-          wb[Mb] = {
-            redDot: eb,
+      static fromShopInfo(tt) {
+        const jt = {};
+        for (const bt in tt) {
+          const dt = !0 === tt[bt].redDot && !0 !== tt[bt].forceRemoveRedDot;
+          jt[bt] = {
+            redDot: dt,
             items: {}
           };
-          for (const Hb in bb[Mb].items) {
-            const eb = bb[Mb].items[Hb],
-              pb = !0 === eb.redDot && !0 !== eb.forceRemoveRedDot;
-            wb[Mb].items[Hb] = {
-              redDot: pb
+          for (const qt in tt[bt].items) {
+            const dt = tt[bt].items[qt],
+              Kt = !0 === dt.redDot && !0 !== dt.forceRemoveRedDot;
+            jt[bt].items[qt] = {
+              redDot: Kt
             }
           }
         }
-        return new zV(wb)
+        return new lW(jt)
       }
       anyCategoryHasRedDots() {
-        for (const bb in this.info)
-          if (this.categoryHasRedDot(bb)) return !0;
+        for (const tt in this.info)
+          if (this.categoryHasRedDot(tt)) return !0;
         return !1
       }
-      doesCategoryExist(bb) {
-        return !(0, DM.K)(this.info[bb])
+      doesCategoryExist(tt) {
+        return !(0, Sb.C)(this.info[tt])
       }
-      categoryHasRedDot(bb) {
-        return !0 === this.info[bb].redDot
+      categoryHasRedDot(tt) {
+        return !0 === this.info[tt].redDot
       }
-      updateCategoryRedDot(bb, wb) {
-        this.info[bb].redDot = wb
+      updateCategoryRedDot(tt, jt) {
+        this.info[tt].redDot = jt
       }
-      doesItemExist(bb, wb) {
-        return this.doesCategoryExist(bb) && !(0, DM.K)(this.info[bb].items[wb])
+      doesItemExist(tt, jt) {
+        return this.doesCategoryExist(tt) && !(0, Sb.C)(this.info[tt].items[jt])
       }
-      itemHasRedDot(bb, wb) {
-        return !0 === this.info[bb].items[wb].redDot
+      itemHasRedDot(tt, jt) {
+        return !0 === this.info[tt].items[jt].redDot
       }
-      updateItemRedDot(bb, wb, Mb) {
-        this.info[bb].items[wb].redDot = Mb
+      updateItemRedDot(tt, jt, bt) {
+        this.info[tt].items[jt].redDot = bt
       }
       shallowCopy() {
-        return new zV(this.info)
+        return new lW(this.info)
       }
     }
 
-    function XV(bb, wb) {
-      return `${bb}\x1f${wb}`
+    function BW(tt, jt) {
+      return `${tt}\x1f${jt}`
     }
 
-    function xV(bb, wb, Mb) {
-      const eb = zV.fromShopInfo(bb);
-      for (const gb in bb) {
-        var Hb;
-        if (Mb.doesCategoryExist(gb)) {
-          (null === (Hb = wb[gb]) || void 0 === Hb ? void 0 : Hb.redDot) === bb[gb].redDot && eb.updateCategoryRedDot(gb, Mb.categoryHasRedDot(gb));
-          for (const Hb in bb[gb].items) {
-            var pb, Vb;
-            Mb.doesItemExist(gb, Hb) && ((null === (pb = wb[gb]) || void 0 === pb || null === (Vb = pb.items[Hb]) || void 0 === Vb ? void 0 : Vb.redDot) === bb[gb].items[Hb].redDot && eb.updateItemRedDot(gb, Hb, Mb.itemHasRedDot(gb, Hb)))
+    function YW(tt, jt, bt) {
+      const dt = lW.fromShopInfo(tt);
+      for (const Dt in tt) {
+        var qt;
+        if (bt.doesCategoryExist(Dt)) {
+          (null === (qt = jt[Dt]) || void 0 === qt ? void 0 : qt.redDot) === tt[Dt].redDot && dt.updateCategoryRedDot(Dt, bt.categoryHasRedDot(Dt));
+          for (const qt in tt[Dt].items) {
+            var Kt, Wt;
+            bt.doesItemExist(Dt, qt) && ((null === (Kt = jt[Dt]) || void 0 === Kt || null === (Wt = Kt.items[qt]) || void 0 === Wt ? void 0 : Wt.redDot) === tt[Dt].items[qt].redDot && dt.updateItemRedDot(Dt, qt, bt.itemHasRedDot(Dt, qt)))
           }
         }
       }
-      return eb
+      return dt
     }
 
-    function jV(bb, wb, Mb, eb) {
-      if (null !== wb && !eb) return wb;
-      if (null === Mb || !bb[Mb]) {
-        const wb = JH(bb);
-        return wb.length > 0 ? wb[0] : null
+    function NW(tt, jt, bt, dt) {
+      if (null !== jt && !dt) return jt;
+      if (null === bt || !tt[bt]) {
+        const jt = xq(tt);
+        return jt.length > 0 ? jt[0] : null
       }
-      return Mb
+      return bt
     }
 
-    function KV(bb, wb, Mb) {
-      if ((0, DM.K)(bb) || 0 === Object.keys(bb).length) return {
+    function vW(tt, jt, bt) {
+      if ((0, Sb.C)(tt) || 0 === Object.keys(tt).length) return {
         shopInfo: {},
-        redDotInfo: zV.fromShopInfo({}),
+        redDotInfo: lW.fromShopInfo({}),
         selectedCategoryKey: null
       };
       const {
-        shopInfo: eb,
-        autoSelectCategory: Hb
-      } = function(bb) {
-        const wb = Rb.siteUsedData[Rb.siteUsed].adConfig.showRewardedAds,
-          Mb = {};
-        let eb = null;
-        for (const Hb in bb) {
-          const pb = bb[Hb],
-            Vb = {};
-          let gb = !1;
-          for (const bb in pb.items) {
-            const Mb = pb.items[bb];
-            (0, xH.i)(Mb, wb) && (Vb[bb] = Mb, gb = !0)
+        shopInfo: dt,
+        autoSelectCategory: qt
+      } = function(tt) {
+        const jt = St.siteUsedData[St.siteUsed].adConfig.showRewardedAds,
+          bt = {};
+        let dt = null;
+        for (const qt in tt) {
+          const Kt = tt[qt],
+            Wt = {};
+          let Dt = !1;
+          for (const tt in Kt.items) {
+            const bt = Kt.items[tt];
+            (0, Nq.l)(bt, jt) && (Wt[tt] = bt, Dt = !0)
           }
-          gb && (Mb[Hb] = {
-            ...pb,
-            items: Vb
-          }, !0 === pb.autoSelectCategory && (eb = Hb))
+          Dt && (bt[qt] = {
+            ...Kt,
+            items: Wt
+          }, !0 === Kt.autoSelectCategory && (dt = qt))
         }
         return {
-          shopInfo: Mb,
-          autoSelectCategory: eb
+          shopInfo: bt,
+          autoSelectCategory: dt
         }
-      }(bb);
+      }(tt);
       return {
-        shopInfo: eb,
-        redDotInfo: xV(eb, wb.shopInfo, wb.redDotInfo),
-        selectedCategoryKey: jV(eb, Hb, wb.selectedCategoryKey, Mb)
+        shopInfo: dt,
+        redDotInfo: YW(dt, jt.shopInfo, jt.redDotInfo),
+        selectedCategoryKey: NW(dt, qt, jt.selectedCategoryKey, bt)
       }
     }
 
-    function rV(bb, wb, Mb, eb, Hb) {
-      const pb = {},
-        Vb = (bb, wb, Vb, gb) => {
-          var lb, Lb;
-          const Ib = XV(bb, wb),
-            Ob = null !== (lb = Mb[Ib]) && void 0 !== lb ? lb : Mb[wb];
-          if (null !== (Lb = gb.userInput) && void 0 !== Lb && Lb.type) switch (gb.userInput.type) {
+    function OW(tt, jt, bt, dt, qt) {
+      const Kt = {},
+        Wt = (tt, jt, Wt, Dt) => {
+          var Qt, Ct;
+          const Jt = BW(tt, jt),
+            Vt = null !== (Qt = bt[Jt]) && void 0 !== Qt ? Qt : bt[jt];
+          if (null !== (Ct = Dt.userInput) && void 0 !== Ct && Ct.type) switch (Dt.userInput.type) {
             case "dropdown": {
-              var Ub;
-              const bb = !Ob || !gb.userInput.dropdownOptions.some((bb => (0, xH.f)(bb) === Ob)),
-                wb = gb.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === Vb || void 0 === Vb || null === (Ub = Vb.userInput) || void 0 === Ub ? void 0 : Ub.type) || JSON.stringify(Vb.userInput.dropdownOptions) !== JSON.stringify(gb.userInput.dropdownOptions)),
-                Mb = gb.userInput,
-                eb = !(0, DM.K)(Mb.initialValue) && Mb.dropdownOptions.some((bb => (0, xH.f)(bb) === Mb.initialValue));
-              var tb;
-              if (bb || wb)
-                if (eb) pb[Ib] = null !== (tb = gb.userInput.initialValue) && void 0 !== tb ? tb : null;
-                else gb.userInput.dropdownOptions.length > 0 ? pb[Ib] = (0, xH.f)(gb.userInput.dropdownOptions[0]) : pb[Ib] = null;
-              else pb[Ib] = Ob;
+              var pt;
+              const tt = !Vt || !Dt.userInput.dropdownOptions.some((tt => (0, Nq.f)(tt) === Vt)),
+                jt = Dt.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === Wt || void 0 === Wt || null === (pt = Wt.userInput) || void 0 === pt ? void 0 : pt.type) || JSON.stringify(Wt.userInput.dropdownOptions) !== JSON.stringify(Dt.userInput.dropdownOptions)),
+                bt = Dt.userInput,
+                dt = !(0, Sb.C)(bt.initialValue) && bt.dropdownOptions.some((tt => (0, Nq.f)(tt) === bt.initialValue));
+              var It;
+              if (tt || jt)
+                if (dt) Kt[Jt] = null !== (It = Dt.userInput.initialValue) && void 0 !== It ? It : null;
+                else Dt.userInput.dropdownOptions.length > 0 ? Kt[Jt] = (0, Nq.f)(Dt.userInput.dropdownOptions[0]) : Kt[Jt] = null;
+              else Kt[Jt] = Vt;
               return
             }
             case "text":
             case "number":
-              var Cb, Eb, Fb;
-              if ((null === Vb || void 0 === Vb ? void 0 : Vb.userInput) !== gb.userInput) pb[Ib] = null !== (Cb = null !== (Eb = gb.userInput.initialValue) && void 0 !== Eb ? Eb : Ob) && void 0 !== Cb ? Cb : "";
-              else pb[Ib] = null !== (Fb = null !== Ob && void 0 !== Ob ? Ob : gb.userInput.initialValue) && void 0 !== Fb ? Fb : "";
+              var Tt, nt, ot;
+              if ((null === Wt || void 0 === Wt ? void 0 : Wt.userInput) !== Dt.userInput) Kt[Jt] = null !== (Tt = null !== (nt = Dt.userInput.initialValue) && void 0 !== nt ? nt : Vt) && void 0 !== Tt ? Tt : "";
+              else Kt[Jt] = null !== (ot = null !== Vt && void 0 !== Vt ? Vt : Dt.userInput.initialValue) && void 0 !== ot ? ot : "";
               return;
             case "color":
-              var Bb, sb, mb;
-              if ((null === Vb || void 0 === Vb ? void 0 : Vb.userInput) !== gb.userInput) pb[Ib] = null !== (Bb = null !== (sb = gb.userInput.initialValue) && void 0 !== sb ? sb : Ob) && void 0 !== Bb ? Bb : "#000000";
-              else pb[Ib] = null !== (mb = null !== Ob && void 0 !== Ob ? Ob : gb.userInput.initialValue) && void 0 !== mb ? mb : "#000000";
+              var rt, it, Rt;
+              if ((null === Wt || void 0 === Wt ? void 0 : Wt.userInput) !== Dt.userInput) Kt[Jt] = null !== (rt = null !== (it = Dt.userInput.initialValue) && void 0 !== it ? it : Vt) && void 0 !== rt ? rt : "#000000";
+              else Kt[Jt] = null !== (Rt = null !== Vt && void 0 !== Vt ? Vt : Dt.userInput.initialValue) && void 0 !== Rt ? Rt : "#000000";
               return;
             case "player": {
-              const bb = (0, xH.g)(eb, Hb, gb.userInput);
-              return void(Ob && bb.includes(Ob) ? pb[Ib] = Ob : pb[Ib] = bb.length > 0 ? bb[0] : null)
+              const tt = (0, Nq.i)(dt, qt, Dt.userInput);
+              return void(Vt && tt.includes(Vt) ? Kt[Jt] = Vt : Kt[Jt] = tt.length > 0 ? tt[0] : null)
             }
           }
         };
-      for (const lb in bb)
-        for (const Mb in bb[lb].items) {
-          var gb;
-          const eb = bb[lb].items[Mb];
-          Vb(lb, Mb, null === (gb = wb[lb]) || void 0 === gb ? void 0 : gb.items[Mb], eb)
+      for (const Qt in tt)
+        for (const bt in tt[Qt].items) {
+          var Dt;
+          const dt = tt[Qt].items[bt];
+          Wt(Qt, bt, null === (Dt = jt[Qt]) || void 0 === Dt ? void 0 : Dt.items[bt], dt)
         }
-      return pb
+      return Kt
     }
 
-    function RV(bb, wb) {
-      return !(0, DM.K)(wb) && !(0, DM.K)(bb) && wb in bb
+    function SW(tt, jt) {
+      return !(0, Sb.C)(jt) && !(0, Sb.C)(tt) && jt in tt
     }
-    const DV = (0, eb.memo)((function(bb) {
-      var wb, Mb;
+    const MW = (0, dt.memo)((function(tt) {
+      var jt, bt;
       let {
-        show: Hb
-      } = bb;
-      const Vb = (0, yw.e)("players", WV),
-        gb = (0, yw.e)("players", JV),
-        Ib = (0, AH.c)(),
-        [tb, Cb] = (0, eb.useState)({
+        show: qt
+      } = tt;
+      const Wt = (0, kj.f)("players", UW),
+        Dt = (0, kj.f)("players", GW),
+        Jt = (0, Uq.b)(),
+        [It, Tt] = (0, dt.useState)({
           shopInfo: {},
           userInputsPerItem: {},
-          redDotInfo: zV.fromShopInfo({}),
+          redDotInfo: lW.fromShopInfo({}),
           currencyAmounts: {},
           selectedCategoryKey: null,
           onBoughtInfo: null,
           awaitingPurchase: !1
         }),
-        Fb = (0, eb.useRef)(""),
-        Bb = (0, eb.useRef)(null),
-        mb = (0, eb.useRef)(null),
-        hb = (0, eb.useRef)(0),
-        zb = (0, eb.useRef)(void 0),
-        Xb = (0, eb.useRef)(null),
-        xb = (0, eb.useRef)(tb),
-        Kb = (0, eb.useRef)(null),
-        rb = tb.redDotInfo.anyCategoryHasRedDots(),
-        [Rb, Db] = (0, eb.useState)(null),
-        cb = (0, eb.useRef)(!1);
-      let Yb = !1,
-        Zb = 0,
-        fb = 0;
-      if (tb.currencyAmounts) {
-        for (const bb in tb.currencyAmounts) {
-          var Ab;
-          const wb = tb.currencyAmounts[bb];
-          wb.hidden || (Zb++, (null === (Ab = wb.subtext) || void 0 === Ab ? void 0 : Ab.length) > 0 && fb++)
+        ot = (0, dt.useRef)(""),
+        rt = (0, dt.useRef)(null),
+        Rt = (0, dt.useRef)(null),
+        zt = (0, dt.useRef)(0),
+        lt = (0, dt.useRef)(void 0),
+        Bt = (0, dt.useRef)(null),
+        Yt = (0, dt.useRef)(It),
+        vt = (0, dt.useRef)(null),
+        Ot = It.redDotInfo.anyCategoryHasRedDots(),
+        [St, Mt] = (0, dt.useState)(null),
+        Ht = (0, dt.useRef)(!1);
+      let ct = !1,
+        st = 0,
+        mt = 0;
+      if (It.currencyAmounts) {
+        for (const tt in It.currencyAmounts) {
+          var et;
+          const jt = It.currencyAmounts[tt];
+          jt.hidden || (st++, (null === (et = jt.subtext) || void 0 === et ? void 0 : et.length) > 0 && mt++)
         }
-        Yb = Zb + fb > 4
-      }(0, eb.useEffect)((() => {
-        cM.k.iI("showShopIconRedDot", rb, !0)
-      }), [rb]), (0, eb.useEffect)((() => {
-        sb.gameBridge.send("setShopOpen", Hb), Hb || (clearTimeout(zb.current), Cb((bb => bb.awaitingPurchase ? {
-          ...bb,
+        ct = st + mt > 4
+      }(0, dt.useEffect)((() => {
+        Mb.k.kC("showShopIconRedDot", Ot, !0)
+      }), [Ot]), (0, dt.useEffect)((() => {
+        it.gameBridge.send("setShopOpen", qt), qt || (clearTimeout(lt.current), Tt((tt => tt.awaitingPurchase ? {
+          ...tt,
           awaitingPurchase: !1
-        } : bb)))
-      }), [Hb]), (0, eb.useEffect)((() => () => {
-        sb.gameBridge.send("setShopOpen", !1), clearTimeout(zb.current)
-      }), []), (0, eb.useEffect)((() => {
-        xb.current = tb
-      }), [tb]), (0, eb.useEffect)((() => {
-        if (null === Rb) return;
-        return (0, ZH.c)("pointerdown", (bb => {
-          const wb = bb.target;
-          null !== wb && void 0 !== wb && wb.closest(".ShopItem") || Db(null)
+        } : tt)))
+      }), [qt]), (0, dt.useEffect)((() => () => {
+        it.gameBridge.send("setShopOpen", !1), clearTimeout(lt.current)
+      }), []), (0, dt.useEffect)((() => {
+        Yt.current = It
+      }), [It]), (0, dt.useEffect)((() => {
+        if (null === St) return;
+        return (0, mq.d)("pointerdown", (tt => {
+          const jt = tt.target;
+          null !== jt && void 0 !== jt && jt.closest(".ShopItem") || Mt(null)
         }))
-      }), [Rb]);
-      const Wb = bb => {
-          Cb((wb => ({
-            ...wb,
-            ...bb
+      }), [St]);
+      const Ut = tt => {
+          Tt((jt => ({
+            ...jt,
+            ...tt
           })))
         },
-        Jb = bb => {
-          var wb;
-          clearTimeout(null === (wb = tb.onBoughtInfo) || void 0 === wb ? void 0 : wb.timeout);
-          const Mb = setTimeout((() => {
-            Wb({
+        Gt = tt => {
+          var jt;
+          clearTimeout(null === (jt = It.onBoughtInfo) || void 0 === jt ? void 0 : jt.timeout);
+          const bt = setTimeout((() => {
+            Ut({
               onBoughtInfo: null
             })
           }), 3e3);
-          Fb.current = bb, Wb({
+          ot.current = tt, Ut({
             onBoughtInfo: {
-              text: bb,
-              timeout: Mb,
-              categoryKey: Bb.current
+              text: tt,
+              timeout: bt,
+              categoryKey: rt.current
             }
           })
         },
-        Nb = bb => {
-          const wb = KV(bb, tb, !0);
-          return 0 === Object.keys(wb.shopInfo).length && jb.c.set({
+        ht = tt => {
+          const jt = vW(tt, It, !0);
+          return 0 === Object.keys(jt.shopInfo).length && Nt.e.set({
             openEverythingMenuName: null
           }), {
-            ...wb,
-            userInputsPerItem: rV(wb.shopInfo, tb.shopInfo, tb.userInputsPerItem, Vb, gb)
+            ...jt,
+            userInputsPerItem: OW(jt.shopInfo, It.shopInfo, It.userInputsPerItem, Wt, Dt)
           }
         },
-        vb = () => {
-          var bb;
-          return null !== (bb = Kb.current) && void 0 !== bb ? bb : tb
+        Zt = () => {
+          var tt;
+          return null !== (tt = vt.current) && void 0 !== tt ? tt : It
         },
-        Qb = bb => {
-          const wb = vb(),
-            Mb = KV(bb, wb, !1);
-          Kb.current = Mb;
-          const eb = Mb.redDotInfo.anyCategoryHasRedDots();
-          eb !== wb.redDotInfo.anyCategoryHasRedDots() && cM.k.iI("showShopIconRedDot", eb, !0)
+        Pt = tt => {
+          const jt = Zt(),
+            bt = vW(tt, jt, !1);
+          vt.current = bt;
+          const dt = bt.redDotInfo.anyCategoryHasRedDots();
+          dt !== jt.redDotInfo.anyCategoryHasRedDots() && Mb.k.kC("showShopIconRedDot", dt, !0)
         },
-        Gb = () => {
-          const bb = Kb.current;
-          null !== bb && (Kb.current = null, Cb((wb => {
-            const Mb = rV(bb.shopInfo, wb.shopInfo, wb.userInputsPerItem, Vb, gb);
+        ut = () => {
+          const tt = vt.current;
+          null !== tt && (vt.current = null, Tt((jt => {
+            const bt = OW(tt.shopInfo, jt.shopInfo, jt.userInputsPerItem, Wt, Dt);
             return {
-              ...wb,
-              ...bb,
-              userInputsPerItem: Mb
+              ...jt,
+              ...tt,
+              userInputsPerItem: bt
             }
           })))
         },
-        qb = (bb, wb, Mb) => {
-          const eb = tb.selectedCategoryKey,
-            Hb = XV(eb, bb),
-            pb = null !== Mb && void 0 !== Mb ? Mb : tb.userInputsPerItem[Hb],
-            Vb = {
-              categoryKey: eb,
-              itemKey: bb,
-              userInput: pb
+        gt = (tt, jt, bt) => {
+          const dt = It.selectedCategoryKey,
+            qt = BW(dt, tt),
+            Kt = null !== bt && void 0 !== bt ? bt : It.userInputsPerItem[qt],
+            Wt = {
+              categoryKey: dt,
+              itemKey: tt,
+              userInput: Kt
             };
-          if (Bb.current = eb, wb.isRewardedAd) {
-            if (Date.now() - hb.current < 5e3) return;
-            (0, Yw.Q)((() => {
-              var Mb, eb, pb;
+          if (rt.current = dt, jt.isRewardedAd) {
+            if (Date.now() - zt.current < 5e3) return;
+            (0, Hj.X)((() => {
+              var bt, dt, Kt;
               console.log("bought rewarded ad");
-              const gb = Kb.current,
-                lb = (null !== gb && void 0 !== gb ? gb : xb.current).shopInfo,
-                Lb = Vb.categoryKey ? null === (Mb = lb[Vb.categoryKey]) || void 0 === Mb ? void 0 : Mb.items[bb] : null;
-              if (!Lb || !Lb.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
-              if (!((null === (eb = wb.userInput) || void 0 === eb ? void 0 : eb.type) === (null === Lb || void 0 === Lb || null === (pb = Lb.userInput) || void 0 === pb ? void 0 : pb.type))) return void console.warn("Shop item input type changed, early out");
+              const Dt = vt.current,
+                Qt = (null !== Dt && void 0 !== Dt ? Dt : Yt.current).shopInfo,
+                Ct = Wt.categoryKey ? null === (bt = Qt[Wt.categoryKey]) || void 0 === bt ? void 0 : bt.items[tt] : null;
+              if (!Ct || !Ct.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
+              if (!((null === (dt = jt.userInput) || void 0 === dt ? void 0 : dt.type) === (null === Ct || void 0 === Ct || null === (Kt = Ct.userInput) || void 0 === Kt ? void 0 : Kt.type))) return void console.warn("Shop item input type changed, early out");
               const {
-                shopInfo: Ib,
-                userInputsPerItem: Ob
-              } = xb.current, Ub = ub.current;
-              Vb.userInput = (null === gb ? Ob : rV(gb.shopInfo, Ib, Ob, Ub.playerIds, Ub.localPlayerId))[Hb], sb.gameBridge.send("buyShopItem", Vb), wb.onBoughtMessage && Jb(wb.onBoughtMessage)
-            })), hb.current = Date.now()
+                shopInfo: Jt,
+                userInputsPerItem: Vt
+              } = Yt.current, pt = Ft.current;
+              Wt.userInput = (null === Dt ? Vt : OW(Dt.shopInfo, Jt, Vt, pt.playerIds, pt.localPlayerId))[qt], it.gameBridge.send("buyShopItem", Wt), jt.onBoughtMessage && Gt(jt.onBoughtMessage)
+            })), zt.current = Date.now()
           } else {
-            sb.gameBridge.send("buyShopItem", Vb), Wb({
+            it.gameBridge.send("buyShopItem", Wt), Ut({
               awaitingPurchase: !0
-            }), clearTimeout(zb.current), zb.current = setTimeout((() => {
-              Xb.current = null, Wb({
+            }), clearTimeout(lt.current), lt.current = setTimeout((() => {
+              Bt.current = null, Ut({
                 awaitingPurchase: !1
               })
             }), 1e3);
-            const bb = (0, xH.d)(wb, pb);
-            if (Xb.current = null, !isNaN(bb) && RV(tb.currencyAmounts, wb.currency)) {
-              0 !== bb && (Xb.current = {
-                currency: wb.currency,
-                amountBefore: tb.currencyAmounts[wb.currency].amount
+            const tt = (0, Nq.d)(jt, Kt);
+            if (Bt.current = null, !isNaN(tt) && SW(It.currencyAmounts, jt.currency)) {
+              0 !== tt && (Bt.current = {
+                currency: jt.currency,
+                amountBefore: It.currencyAmounts[jt.currency].amount
               });
-              const Mb = {
-                ...tb.currencyAmounts
+              const bt = {
+                ...It.currencyAmounts
               };
-              Mb[wb.currency].amount -= bb, Wb({
-                currencyAmounts: Mb
+              bt[jt.currency].amount -= tt, Ut({
+                currencyAmounts: bt
               })
             }
-            wb.onBoughtMessage && Jb(wb.onBoughtMessage)
+            jt.onBoughtMessage && Gt(jt.onBoughtMessage)
           }
         },
-        ab = (bb, wb) => {
-          if (null === wb || !bb.shopInfo[wb]) return bb;
-          let Mb = bb.redDotInfo;
-          return Mb.categoryHasRedDot(wb) && (Mb.updateCategoryRedDot(wb, !1), Mb = Mb.shallowCopy()), {
-            ...bb,
-            selectedCategoryKey: wb,
-            redDotInfo: Mb
+        Xt = (tt, jt) => {
+          if (null === jt || !tt.shopInfo[jt]) return tt;
+          let bt = tt.redDotInfo;
+          return bt.categoryHasRedDot(jt) && (bt.updateCategoryRedDot(jt, !1), bt = bt.shallowCopy()), {
+            ...tt,
+            selectedCategoryKey: jt,
+            redDotInfo: bt
           }
         },
-        ib = bb => {
-          Gb(), Cb((wb => ab(wb, bb)))
+        Et = tt => {
+          ut(), Tt((jt => Xt(jt, tt)))
         };
-      (0, HM.e)(fH.m, (() => {
-        Gb(), Cb((bb => {
-          const wb = (0, fH.n)(JH(bb.shopInfo), bb.selectedCategoryKey, (wb => (0, fH.i)(bb.shopInfo[wb].items)));
-          return wb === bb.selectedCategoryKey ? bb : ab(bb, wb)
+      (0, qb.g)(eq.j, (() => {
+        ut(), Tt((tt => {
+          const jt = (0, eq.n)(xq(tt.shopInfo), tt.selectedCategoryKey, (jt => (0, eq.g)(tt.shopInfo[jt].items)));
+          return jt === tt.selectedCategoryKey ? tt : Xt(tt, jt)
         }))
-      })), (0, HM.e)("showShopFromServer", (bb => {
+      })), (0, qb.g)("showShopFromServer", (tt => {
         let {
-          toggle: wb,
-          Zw: Mb
-        } = bb;
-        const eb = 0 !== Object.keys(vb().shopInfo).length;
-        Mb && ib(Mb), !eb || wb && Hb ? jb.c.set({
+          toggle: jt,
+          ej: bt
+        } = tt;
+        const dt = 0 !== Object.keys(Zt().shopInfo).length;
+        bt && Et(bt), !dt || jt && qt ? Nt.e.set({
           openEverythingMenuName: null
-        }) : jb.c.set({
-          openEverythingMenuName: Zw.l.SHOP
+        }) : Nt.e.set({
+          openEverythingMenuName: cj.t.SHOP
         })
-      })), (0, HM.e)("closeShopOnDamaged", (() => {
-        Hb && jb.c.set({
+      })), (0, qb.g)("closeShopOnDamaged", (() => {
+        qt && Nt.e.set({
           openEverythingMenuName: null
         })
-      })), (0, HM.e)("overShopInfo", (bb => {
-        Jb(bb)
-      })), (0, Eb.h)("currencyAmounts", (bb => {
-        var wb;
-        const Mb = Xb.current;
-        Mb && (null === bb || void 0 === bb || null === (wb = bb[Mb.currency]) || void 0 === wb ? void 0 : wb.amount) === Mb.amountBefore ? Wb({
-          currencyAmounts: bb
-        }) : (Xb.current = null, Wb({
-          currencyAmounts: bb,
+      })), (0, qb.g)("overShopInfo", (tt => {
+        Gt(tt)
+      })), (0, nt.g)("currencyAmounts", (tt => {
+        var jt;
+        const bt = Bt.current;
+        bt && (null === tt || void 0 === tt || null === (jt = tt[bt.currency]) || void 0 === jt ? void 0 : jt.amount) === bt.amountBefore ? Ut({
+          currencyAmounts: tt
+        }) : (Bt.current = null, Ut({
+          currencyAmounts: tt,
           awaitingPurchase: !1
         }))
-      })), (0, Eb.h)("shopInfo", (bb => {
-        Hb ? Wb({
-          ...Nb(bb),
+      })), (0, nt.g)("shopInfo", (tt => {
+        qt ? Ut({
+          ...ht(tt),
           awaitingPurchase: !1
-        }) : Qb(bb)
-      })), (0, eb.useLayoutEffect)((() => {
-        Hb && Gb()
-      }), [Hb]);
-      const ub = (0, eb.useRef)({
-        playerIds: Vb,
-        localPlayerId: gb
+        }) : Pt(tt)
+      })), (0, dt.useLayoutEffect)((() => {
+        qt && ut()
+      }), [qt]);
+      const Ft = (0, dt.useRef)({
+        playerIds: Wt,
+        localPlayerId: Dt
       });
-      (0, eb.useEffect)((() => {
-        ub.current.playerIds === Vb && ub.current.localPlayerId === gb || (ub.current = {
-          playerIds: Vb,
-          localPlayerId: gb
-        }, Hb ? Cb((bb => {
-          const wb = Nb(bb.shopInfo);
+      (0, dt.useEffect)((() => {
+        Ft.current.playerIds === Wt && Ft.current.localPlayerId === Dt || (Ft.current = {
+          playerIds: Wt,
+          localPlayerId: Dt
+        }, qt ? Tt((tt => {
+          const jt = ht(tt.shopInfo);
           return {
-            ...bb,
-            ...wb
+            ...tt,
+            ...jt
           }
-        })) : Qb(vb().shopInfo))
-      }), [Vb, gb]);
-      const db = tb.selectedCategoryKey,
-        Pb = (bb, wb) => {
-          var Mb, eb;
-          return (isNaN(wb) || (0, DM.K)(bb.currency) || RV(tb.currencyAmounts, bb.currency) && wb <= tb.currencyAmounts[bb.currency].amount) && (null === (Mb = bb.canBuy) || void 0 === Mb || Mb) && !(null !== (eb = bb.hidden) && void 0 !== eb && eb)
+        })) : Pt(Zt().shopInfo))
+      }), [Wt, Dt]);
+      const yt = It.selectedCategoryKey,
+        Lt = (tt, jt) => {
+          var bt, dt;
+          return (isNaN(jt) || (0, Sb.C)(tt.currency) || SW(It.currencyAmounts, tt.currency) && jt <= It.currencyAmounts[tt.currency].amount) && (null === (bt = tt.canBuy) || void 0 === bt || bt) && !(null !== (dt = tt.hidden) && void 0 !== dt && dt)
         },
-        nb = (bb, wb) => {
-          var Mb, eb, Hb;
-          const Vb = XV(db, bb),
-            gb = tb.shopInfo[db].items[bb],
-            Ib = tb.userInputsPerItem[Vb],
-            Ub = (0, xH.d)(gb, Ib),
-            Cb = Pb(gb, Ub),
-            Eb = gb.enchant,
-            Fb = Eb ? (0, Sb.Cb)(null !== (Mb = gb.customTitle) && void 0 !== Mb ? Mb : bb, {
-              colour: Sb.xb[Eb.tier]
-            }) : null !== (eb = gb.customTitle) && void 0 !== eb ? eb : bb,
-            Bb = wb => {
-              const Mb = null !== wb && void 0 !== wb ? wb : Ib,
-                eb = void 0 !== wb ? (0, xH.d)(gb, wb) : Ub;
-              Pb(gb, eb) && null !== Mb && qb(bb, gb, wb);
-              let Hb = tb.redDotInfo;
-              Hb.itemHasRedDot(db, bb) && (Hb.updateItemRedDot(db, bb, !1), Hb = Hb.shallowCopy()), Wb({
-                redDotInfo: Hb
+        kt = (tt, jt) => {
+          var bt, dt, qt;
+          const Wt = BW(yt, tt),
+            Dt = It.shopInfo[yt].items[tt],
+            Jt = It.userInputsPerItem[Wt],
+            pt = (0, Nq.d)(Dt, Jt),
+            Tt = Lt(Dt, pt),
+            nt = Dt.enchant,
+            ot = nt ? (0, xt.wb)(null !== (bt = Dt.customTitle) && void 0 !== bt ? bt : tt, {
+              colour: xt.qb[nt.tier]
+            }) : null !== (dt = Dt.customTitle) && void 0 !== dt ? dt : tt,
+            rt = jt => {
+              const bt = null !== jt && void 0 !== jt ? jt : Jt,
+                dt = void 0 !== jt ? (0, Nq.d)(Dt, jt) : pt;
+              Lt(Dt, dt) && null !== bt && gt(tt, Dt, jt);
+              let qt = It.redDotInfo;
+              qt.itemHasRedDot(yt, tt) && (qt.updateItemRedDot(yt, tt, !1), qt = qt.shallowCopy()), Ut({
+                redDotInfo: qt
               })
             };
-          return (0, Ob.jsxs)("div", {
-            className: pb()("ShopItem", {
-              ShopItemNoInput: !gb.userInput,
-              ShopItemNoInputCanBuy: !gb.userInput && Cb,
-              ShopItemNoInputSelected: gb.isSelected,
-              ShopItemEnchant: !!Eb
+          return (0, Vt.jsxs)("div", {
+            className: Kt()("ShopItem", {
+              ShopItemNoInput: !Dt.userInput,
+              ShopItemNoInputCanBuy: !Dt.userInput && Tt,
+              ShopItemNoInputSelected: Dt.isSelected,
+              ShopItemEnchant: !!nt
             }),
-            "data-pad-focusable": !gb.userInput || void 0,
-            "data-pad-unavailable": !gb.userInput && !Cb || void 0,
-            "data-pad-repeat": null !== (Hb = (0, fH.c)(gb)) && void 0 !== Hb ? Hb : void 0,
-            "data-pad-repeat-wait": tb.awaitingPurchase || void 0,
+            "data-pad-focusable": !Dt.userInput || void 0,
+            "data-pad-unavailable": !Dt.userInput && !Tt || void 0,
+            "data-pad-repeat": null !== (qt = (0, eq.c)(Dt)) && void 0 !== qt ? qt : void 0,
+            "data-pad-repeat-wait": It.awaitingPurchase || void 0,
             onClick: () => {
-              if (Eb && cb.current) {
-                if (Rb !== Vb) return void Db(Vb);
-                Db(null)
+              if (nt && Ht.current) {
+                if (St !== Wt) return void Mt(Wt);
+                Mt(null)
               }
-              gb.userInput || Bb()
+              Dt.userInput || rt()
             },
-            onPointerDown: bb => {
-              Eb && (cb.current = (0, KH.w)(bb))
+            onPointerDown: tt => {
+              nt && (Ht.current = (0, Oq.r)(tt))
             },
-            onPointerEnter: bb => {
-              Eb && !(0, KH.w)(bb) && Db(Vb)
+            onPointerEnter: tt => {
+              nt && !(0, Oq.r)(tt) && Mt(Wt)
             },
-            onPointerLeave: bb => {
-              Eb && !(0, KH.w)(bb) && Db((bb => bb === Vb ? null : bb))
+            onPointerLeave: tt => {
+              nt && !(0, Oq.r)(tt) && Mt((tt => tt === Wt ? null : tt))
             },
             style: {
-              zIndex: Object.keys(tb.shopInfo[db].items).length - wb
+              zIndex: Object.keys(It.shopInfo[yt].items).length - jt
             },
-            children: [tb.redDotInfo.itemHasRedDot(db, bb) && (0, Ob.jsx)(lb.e, {
+            children: [It.redDotInfo.itemHasRedDot(yt, tt) && (0, Vt.jsx)(Qt.e, {
               top: "-6px",
               right: "-6px"
-            }), gb.badge && (0, Ob.jsx)("div", {
+            }), Dt.badge && (0, Vt.jsx)("div", {
               className: "ShopBadgeContainer",
-              children: (0, Ob.jsx)("div", {
-                className: pb()("ShopBadgeMain", gb.badge.type),
-                children: (0, Ob.jsx)(RH.d, {
-                  text: gb.badge.text
+              children: (0, Vt.jsx)("div", {
+                className: Kt()("ShopBadgeMain", Dt.badge.type),
+                children: (0, Vt.jsx)(Mq.b, {
+                  text: Dt.badge.text
                 })
               })
-            }), (0, Ob.jsx)("div", {
+            }), (0, Vt.jsx)("div", {
               className: "ShopItemLeft",
-              children: gb.image && (0, Ob.jsx)(cV, {
-                item: gb,
+              children: Dt.image && (0, Vt.jsx)(HW, {
+                item: Dt,
                 minWidth: 5,
                 minHeight: 4.8
               })
-            }), (0, Ob.jsxs)("div", {
+            }), (0, Vt.jsxs)("div", {
               className: "ShopItemRight",
-              children: [(0, Ob.jsxs)("div", {
+              children: [(0, Vt.jsxs)("div", {
                 className: "ShopItemHeader",
-                children: [(0, Ob.jsx)("div", {
+                children: [(0, Vt.jsx)("div", {
                   className: "ShopItemHeaderTitle",
-                  children: (0, Ob.jsx)(RH.d, {
-                    text: Fb
+                  children: (0, Vt.jsx)(Mq.b, {
+                    text: ot
                   })
-                }), (0, Ob.jsx)("div", {
+                }), (0, Vt.jsx)("div", {
                   className: "ShopItemHeaderDescription",
-                  children: (0, Ob.jsx)(RH.d, {
-                    text: gb.description
+                  children: (0, Vt.jsx)(Mq.b, {
+                    text: Dt.description
                   })
                 })]
-              }), gb.userInput && (0, Ob.jsxs)("div", {
+              }), Dt.userInput && (0, Vt.jsxs)("div", {
                 className: "ShopItemInputsContainer",
-                onClick: bb => {
-                  bb.stopPropagation()
+                onClick: tt => {
+                  tt.stopPropagation()
                 },
-                children: [(0, Ob.jsx)(fV, {
-                  item: gb,
-                  currInput: Ib,
-                  updateInput: wb => {
-                    ((bb, wb, Mb) => {
-                      const eb = XV(bb, wb),
-                        Hb = {
-                          ...tb.userInputsPerItem
+                children: [(0, Vt.jsx)(mW, {
+                  item: Dt,
+                  currInput: Jt,
+                  updateInput: jt => {
+                    ((tt, jt, bt) => {
+                      const dt = BW(tt, jt),
+                        qt = {
+                          ...It.userInputsPerItem
                         };
-                      Hb[eb] = Mb, Wb({
-                        userInputsPerItem: Hb
+                      qt[dt] = bt, Ut({
+                        userInputsPerItem: qt
                       })
-                    })(db, bb, wb)
+                    })(yt, tt, jt)
                   },
-                  onSubmit: bb => {
-                    Bb(bb)
+                  onSubmit: tt => {
+                    rt(tt)
                   }
-                }), ("dropdown" !== gb.userInput.type || !gb.userInput.autoSubmit) && (0, Ob.jsx)(Lb.f, {
+                }), ("dropdown" !== Dt.userInput.type || !Dt.userInput.autoSubmit) && (0, Vt.jsx)(Ct.f, {
                   className: "ItemCostButton",
-                  disabled: !Cb && null !== Ib,
+                  disabled: !Tt && null !== Jt,
                   onClick: () => {
-                    Bb()
+                    rt()
                   },
-                  children: (0, Ob.jsx)(ZV, {
-                    item: gb,
-                    cost: Ub,
-                    currencyAmounts: tb.currencyAmounts
+                  children: (0, Vt.jsx)(sW, {
+                    item: Dt,
+                    cost: pt,
+                    currencyAmounts: It.currencyAmounts
                   })
                 })]
               })]
-            }), !gb.userInput && (0, Ob.jsx)("div", {
+            }), !Dt.userInput && (0, Vt.jsx)("div", {
               className: "ShopItemNoInputCost",
-              children: (0, Ob.jsx)(ZV, {
-                item: gb,
-                cost: Ub,
-                currencyAmounts: tb.currencyAmounts
+              children: (0, Vt.jsx)(sW, {
+                item: Dt,
+                cost: pt,
+                currencyAmounts: It.currencyAmounts
               })
-            }), Eb && Rb === Vb && (0, Ob.jsxs)("div", {
+            }), nt && St === Wt && (0, Vt.jsxs)("div", {
               className: "ShopItemEnchantInfo SmallTextBold",
-              children: [(0, Ob.jsx)(RH.d, {
-                text: Fb
-              }), (0, Ob.jsx)("div", {
+              children: [(0, Vt.jsx)(Mq.b, {
+                text: ot
+              }), (0, Vt.jsx)("div", {
                 className: "ShopItemEnchantInfoDescription",
-                children: (0, Ob.jsx)(RH.d, {
-                  text: (0, jH.d)("", Eb.enchantments, Eb.enchantmentData)
+                children: (0, Vt.jsx)(Mq.b, {
+                  text: (0, vq.b)("", nt.enchantments, nt.enchantmentData)
                 })
               })]
             })]
-          }, Vb)
+          }, Wt)
         },
-        yb = function(bb) {
-          for (const wb in bb)
-            if (bb[wb].smp) return !0;
+        ft = function(tt) {
+          for (const jt in tt)
+            if (tt[jt].smp) return !0;
           return !1
-        }(tb.shopInfo),
-        ob = wp(tb.shopInfo, db),
-        Tb = function(bb, wb) {
-          var Mb;
-          return !!wb && !(null === (Mb = bb[wb]) || void 0 === Mb || !Mb.loadout)
-        }(tb.shopInfo, db),
-        kb = (0, Ob.jsx)("div", {
-          className: pb()("ShopOnBoughtInfo", {
-            ShopOnBoughtInfoShow: null !== tb.onBoughtInfo
+        }(It.shopInfo),
+        wt = dK(It.shopInfo, yt),
+        At = function(tt, jt) {
+          var bt;
+          return !!jt && !(null === (bt = tt[jt]) || void 0 === bt || !bt.loadout)
+        }(It.shopInfo, yt),
+        tj = (0, Vt.jsx)("div", {
+          className: Kt()("ShopOnBoughtInfo", {
+            ShopOnBoughtInfoShow: null !== It.onBoughtInfo
           }),
-          children: (0, Ob.jsx)(RH.d, {
-            text: Fb.current
+          children: (0, Vt.jsx)(Mq.b, {
+            text: ot.current
           })
         });
-      return (0, Ob.jsx)(zH.e, {
+      return (0, Vt.jsx)(Bq.e, {
         className: "Menu ShopBody",
-        show: Hb,
-        children: 0 !== Object.keys(tb.shopInfo).length && (0, Ob.jsxs)(Ob.Fragment, {
-          children: [(0, Ob.jsxs)("div", {
+        show: qt,
+        children: 0 !== Object.keys(It.shopInfo).length && (0, Vt.jsxs)(Vt.Fragment, {
+          children: [(0, Vt.jsxs)("div", {
             className: "MenuSideBar",
-            children: [(0, Ob.jsx)(Ub, {
-              items: kp(tb.shopInfo).map((bb => {
-                var wb;
-                return bb === yp ? {
-                  id: bb,
+            children: [(0, Vt.jsx)(pt, {
+              items: tW(It.shopInfo).map((tt => {
+                var jt;
+                return tt === fK ? {
+                  id: tt,
                   title: "loadoutShop:title",
                   redDot: !1
                 } : {
-                  id: bb,
-                  title: null !== (wb = tb.shopInfo[bb].customTitle) && void 0 !== wb ? wb : bb,
-                  redDot: tb.redDotInfo.categoryHasRedDot(bb)
+                  id: tt,
+                  title: null !== (jt = It.shopInfo[tt].customTitle) && void 0 !== jt ? jt : tt,
+                  redDot: It.redDotInfo.categoryHasRedDot(tt)
                 }
               })),
-              link: Ib ? {
+              link: Jt ? {
                 faIcon: "users-gear",
                 title: "lobbyManageEntry:manageLobby",
                 onClick: () => {
-                  (0, WH.h)({
-                    page: (0, WH.e)(),
+                  (0, Gq.g)({
+                    page: (0, Gq.d)(),
                     source: "shop"
                   })
                 }
               } : void 0,
-              selectedItemId: Tb ? yp : db,
-              onClick: bb => {
-                bb !== yp ? ib(bb) : Tb || ib(op(tb.shopInfo)[0].categoryKey)
+              selectedItemId: At ? fK : yt,
+              onClick: tt => {
+                tt !== fK ? Et(tt) : At || Et(wK(It.shopInfo)[0].categoryKey)
               },
-              padStartsOnTab: (0, fH.e)(db)
-            }), (0, Ob.jsx)("div", {
+              padStartsOnTab: (0, eq.e)(yt)
+            }), (0, Vt.jsx)("div", {
               className: "MenuSideBarFooter",
-              children: tb.currencyAmounts && Object.keys(tb.currencyAmounts).map((bb => {
-                const wb = tb.currencyAmounts[bb];
-                return wb.hidden ? null : (0, Ob.jsx)(hV, {
-                  currency: bb,
-                  info: wb,
-                  smaller: Yb,
-                  show: Hb
-                }, bb)
+              children: It.currencyAmounts && Object.keys(It.currencyAmounts).map((tt => {
+                const jt = It.currencyAmounts[tt];
+                return jt.hidden ? null : (0, Vt.jsx)(zW, {
+                  currency: tt,
+                  info: jt,
+                  smaller: ct,
+                  show: qt
+                }, tt)
               }))
             })]
-          }), (0, Ob.jsxs)("div", {
+          }), (0, Vt.jsxs)("div", {
             className: "MenuBody ShopMenuBody",
-            children: [yb && (0, Ob.jsx)(dp, {
-              show: Hb,
-              shopInfo: tb.shopInfo,
-              selectedCategoryKey: db,
-              buy: (bb, wb, Mb) => {
-                qb(bb, wb, Mb)
+            children: [ft && (0, Vt.jsx)(yK, {
+              show: qt,
+              shopInfo: It.shopInfo,
+              selectedCategoryKey: yt,
+              buy: (tt, jt, bt) => {
+                gt(tt, jt, bt)
               },
-              canAfford: Pb,
-              message: tb.onBoughtInfo
-            }), Tb && Hb && (0, Ob.jsxs)(Ob.Fragment, {
-              children: [kb, (0, Ob.jsx)(UV, {
-                shopInfo: tb.shopInfo,
-                selectedCategoryKey: db,
-                selectCategory: ib,
-                buy: qb,
-                canAfford: Pb,
-                currencyAmounts: tb.currencyAmounts
+              canAfford: Lt,
+              message: It.onBoughtInfo
+            }), At && qt && (0, Vt.jsxs)(Vt.Fragment, {
+              children: [tj, (0, Vt.jsx)(pW, {
+                shopInfo: It.shopInfo,
+                selectedCategoryKey: yt,
+                selectCategory: Et,
+                buy: gt,
+                canAfford: Lt,
+                currencyAmounts: It.currencyAmounts
               })]
-            }), null === ob && !Tb && (0, Ob.jsxs)(Ob.Fragment, {
-              children: [kb, (0, Ob.jsx)("div", {
+            }), null === wt && !At && (0, Vt.jsxs)(Vt.Fragment, {
+              children: [tj, (0, Vt.jsx)("div", {
                 className: "ShopItemsWrapper",
-                children: (0, Ob.jsxs)("div", {
+                children: (0, Vt.jsxs)("div", {
                   className: "ShopItemsInner",
-                  children: [(null === (wb = tb.shopInfo[db]) || void 0 === wb ? void 0 : wb.description) && (0, Ob.jsx)("div", {
+                  children: [(null === (jt = It.shopInfo[yt]) || void 0 === jt ? void 0 : jt.description) && (0, Vt.jsx)("div", {
                     className: "ShopCategoryDescription",
-                    children: (0, Ob.jsx)(RH.d, {
-                      text: tb.shopInfo[db].description
+                    children: (0, Vt.jsx)(Mq.b, {
+                      text: It.shopInfo[yt].description
                     })
-                  }), Hb && (0, Ob.jsx)("div", {
+                  }), qt && (0, Vt.jsx)("div", {
                     className: "ShopItems",
-                    ref: mb,
+                    ref: Rt,
                     "data-pad-initial-area": !0,
-                    children: JH(null === (Mb = tb.shopInfo[db]) || void 0 === Mb ? void 0 : Mb.items).map(((bb, wb) => nb(bb, wb)))
+                    children: xq(null === (bt = It.shopInfo[yt]) || void 0 === bt ? void 0 : bt.items).map(((tt, jt) => kt(tt, jt)))
                   })]
                 })
               })]
@@ -6197,681 +6197,681 @@ export const modules = {
       })
     }));
 
-    function cV(bb) {
+    function HW(tt) {
       let {
-        item: wb,
-        minWidth: Mb,
-        minHeight: eb
-      } = bb;
+        item: jt,
+        minWidth: bt,
+        minHeight: dt
+      } = tt;
       const {
-        image: Hb,
-        schematicId: pb,
-        imageColour: Vb
-      } = wb;
-      if (pb) return (0, Ob.jsx)("div", {
+        image: qt,
+        schematicId: Kt,
+        imageColour: Wt
+      } = jt;
+      if (Kt) return (0, Vt.jsx)("div", {
         className: "ShopSchematic",
         style: {
-          width: `${Mb}rem`,
-          height: `${eb}rem`
+          width: `${bt}rem`,
+          height: `${dt}rem`
         },
-        children: (0, Ob.jsx)(DH.e, {
+        children: (0, Vt.jsx)(Hq.d, {
           game: {
-            schematicId: pb
+            schematicId: Kt
           }
         })
       });
-      var lb, Lb;
-      if ((0, rH.d)(Hb)) return (0, Ob.jsx)("div", {
+      var Qt, Ct;
+      if ((0, Sq.e)(qt)) return (0, Vt.jsx)("div", {
         className: "ShopBlock",
         style: {
-          minWidth: `${Mb}rem`,
+          minWidth: `${bt}rem`,
           height: "0",
-          minHeight: `${eb}rem`
+          minHeight: `${dt}rem`
         },
-        children: (0, Ob.jsx)(rH.c, {
-          itemName: Hb,
-          amount: null !== (lb = wb.amount) && void 0 !== lb ? lb : 0,
-          amountFontSize: eb / 4 + "rem",
-          enchantmentTier: null === (Lb = wb.enchant) || void 0 === Lb ? void 0 : Lb.tier
+        children: (0, Vt.jsx)(Sq.d, {
+          itemName: qt,
+          amount: null !== (Qt = jt.amount) && void 0 !== Qt ? Qt : 0,
+          amountFontSize: dt / 4 + "rem",
+          enchantmentTier: null === (Ct = jt.enchant) || void 0 === Ct ? void 0 : Ct.tier
         })
       });
-      const Ib = Hb.slice(-4);
-      return ".jpg" === Ib || ".png" === Ib ? (0, Ob.jsx)(YV, {
-        image: Hb,
-        minWidth: Mb
-      }) : (0, Ob.jsx)(gb.b, {
-        name: Hb,
+      const Jt = qt.slice(-4);
+      return ".jpg" === Jt || ".png" === Jt ? (0, Vt.jsx)(cW, {
+        image: qt,
+        minWidth: bt
+      }) : (0, Vt.jsx)(Dt.d, {
+        name: qt,
         className: "SelectedItemImage",
         style: {
-          color: Vb
+          color: Wt
         }
       })
     }
 
-    function YV(bb) {
+    function cW(tt) {
       let {
-        image: wb,
-        minWidth: Mb
-      } = bb;
+        image: jt,
+        minWidth: bt
+      } = tt;
       const {
-        gameNameWithVariation: eb
-      } = (0, yw.h)("connectedGame"), Hb = wb.endsWith(".jpg");
-      return (0, Ob.jsx)("img", {
-        className: pb()({
-          ShopPixelImage: !Hb
+        gameNameWithVariation: dt
+      } = (0, kj.g)("connectedGame"), qt = jt.endsWith(".jpg");
+      return (0, Vt.jsx)("img", {
+        className: Kt()({
+          ShopPixelImage: !qt
         }),
         style: {
-          width: `${Hb?1.6*Mb:Mb}rem`,
+          width: `${qt?1.6*bt:bt}rem`,
           height: "auto",
           fontSize: "1.25rem"
         },
-        src: `/textures/games/${(0,Sb.Zb)(eb)}/${wb}`,
-        alt: wb,
+        src: `/textures/games/${(0,xt._b)(dt)}/${jt}`,
+        alt: jt,
         draggable: !1
       })
     }
 
-    function ZV(bb) {
+    function sW(tt) {
       let {
-        item: wb,
-        cost: Mb,
-        currencyAmounts: eb
-      } = bb;
-      const Hb = !isNaN(Mb) && 0 !== Mb && RV(eb, wb.currency);
-      let pb = null;
-      return wb.buyButtonText ? pb = wb.buyButtonText : Hb ? (pb = Mb, wb.sell && (pb = -1 * Mb), pb = pb.toString()) : 0 === Mb ? pb = "Free" : wb.isRewardedAd && (pb = "Watch ad"), (0, DM.K)(pb) || " " === pb ? null : (0, Ob.jsxs)("div", {
+        item: jt,
+        cost: bt,
+        currencyAmounts: dt
+      } = tt;
+      const qt = !isNaN(bt) && 0 !== bt && SW(dt, jt.currency);
+      let Kt = null;
+      return jt.buyButtonText ? Kt = jt.buyButtonText : qt ? (Kt = bt, jt.sell && (Kt = -1 * bt), Kt = Kt.toString()) : 0 === bt ? Kt = "Free" : jt.isRewardedAd && (Kt = "Watch ad"), (0, Sb.C)(Kt) || " " === Kt ? null : (0, Vt.jsxs)("div", {
         className: "BuyItemCostAndIcon",
-        children: [Hb && (0, Ob.jsx)("div", {
+        children: [qt && (0, Vt.jsx)("div", {
           style: {
-            color: eb[wb.currency].iconColour
+            color: dt[jt.currency].iconColour
           },
           className: "BuyItemIcon",
-          children: (0, Ob.jsx)(gV, {
-            iconName: eb[wb.currency].icon
+          children: (0, Vt.jsx)(aW, {
+            iconName: dt[jt.currency].icon
           })
-        }), (0, Ob.jsx)("div", {
+        }), (0, Vt.jsx)("div", {
           className: "BuyItemCost",
-          children: (0, Ob.jsx)(RH.d, {
-            text: pb
+          children: (0, Vt.jsx)(Mq.b, {
+            text: Kt
           })
         })]
       })
     }
 
-    function fV(bb) {
+    function mW(tt) {
       let {
-        item: wb,
-        currInput: Mb,
-        updateInput: Hb,
-        onSubmit: pb
-      } = bb;
+        item: jt,
+        currInput: bt,
+        updateInput: qt,
+        onSubmit: Kt
+      } = tt;
       const {
-        t: gb
-      } = (0, Vb.C)(), lb = (0, eb.useRef)(null);
-      if ((0, eb.useEffect)((() => {
-          const bb = lb.current;
-          bb && bb.value !== Mb && document.activeElement !== bb && (bb.value = null !== Mb && void 0 !== Mb ? Mb : "")
-        }), [Mb]), !wb.userInput) return null;
-      let Lb = wb.userInput;
-      if (Bb.featureFlags.sanitizeShopInput && "text" === wb.userInput.type && (Lb = {
+        t: Dt
+      } = (0, Wt.J)(), Qt = (0, dt.useRef)(null);
+      if ((0, dt.useEffect)((() => {
+          const tt = Qt.current;
+          tt && tt.value !== bt && document.activeElement !== tt && (tt.value = null !== bt && void 0 !== bt ? bt : "")
+        }), [bt]), !jt.userInput) return null;
+      let Ct = jt.userInput;
+      if (rt.featureFlags.sanitizeShopInput && "text" === jt.userInput.type && (Ct = {
           type: "number",
           placeholderText: "Numbers Only"
-        }), "text" === Lb.type || "number" === Lb.type) {
-        var Ib, Ub;
-        console.assert(void 0 !== Mb, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(wb)}`);
-        const bb = "text" === Lb.type && Lb.wordCharsOnly;
-        return (0, Ob.jsx)("div", {
+        }), "text" === Ct.type || "number" === Ct.type) {
+        var Jt, pt;
+        console.assert(void 0 !== bt, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(jt)}`);
+        const tt = "text" === Ct.type && Ct.wordCharsOnly;
+        return (0, Vt.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputTextWrapper",
-          children: (0, Ob.jsx)(zb.d, {
+          children: (0, Vt.jsx)(lt.c, {
             className: "ShopItemUserInputText",
-            placeholderText: gb(Lb.placeholderText),
-            defaultValue: Mb,
-            domRef: lb,
-            onValueChange: (wb, Mb) => {
-              !0 === bb && (wb = (0, YH.bb)(wb)), lb.current.value = wb, Hb(wb)
+            placeholderText: Dt(Ct.placeholderText),
+            defaultValue: bt,
+            domRef: Qt,
+            onValueChange: (jt, bt) => {
+              !0 === tt && (jt = (0, sq.eb)(jt)), Qt.current.value = jt, qt(jt)
             },
-            onEnter: pb,
-            type: Lb.type
-          }, (null !== (Ib = Lb.initialValue) && void 0 !== Ib ? Ib : "") + (null !== (Ub = Lb.placeholderText) && void 0 !== Ub ? Ub : ""))
+            onEnter: Kt,
+            type: Ct.type
+          }, (null !== (Jt = Ct.initialValue) && void 0 !== Jt ? Jt : "") + (null !== (pt = Ct.placeholderText) && void 0 !== pt ? pt : ""))
         })
       }
-      if ("dropdown" === Lb.type) {
-        console.assert(void 0 !== Mb, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(wb)}`);
-        const bb = Lb.autoSubmit;
-        return (0, Ob.jsx)("div", {
+      if ("dropdown" === Ct.type) {
+        console.assert(void 0 !== bt, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(jt)}`);
+        const tt = Ct.autoSubmit;
+        return (0, Vt.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputDropdown",
-          children: (0, Ob.jsx)(Pw.c, {
-            options: Lb.dropdownOptions.map((bb => (0, xH.f)(bb))),
-            value: Mb,
-            onChange: wb => {
+          children: (0, Vt.jsx)(yj.e, {
+            options: Ct.dropdownOptions.map((tt => (0, Nq.f)(tt))),
+            value: bt,
+            onChange: jt => {
               let {
-                value: Mb
-              } = wb;
-              Hb(Mb), bb && pb(Mb)
+                value: bt
+              } = jt;
+              qt(bt), tt && Kt(bt)
             }
           })
         })
       }
-      return "player" === Lb.type ? (0, Ob.jsx)(AV, {
-        userInput: Lb,
-        currInput: Mb,
-        updateInput: Hb
-      }) : "color" === Lb.type ? (0, Ob.jsx)("div", {
+      return "player" === Ct.type ? (0, Vt.jsx)(eW, {
+        userInput: Ct,
+        currInput: bt,
+        updateInput: qt
+      }) : "color" === Ct.type ? (0, Vt.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputColor",
-        children: (0, Ob.jsx)("input", {
+        children: (0, Vt.jsx)("input", {
           type: "color",
-          value: Mb,
-          onChange: bb => {
-            Hb(bb.target.value)
+          value: bt,
+          onChange: tt => {
+            qt(tt.target.value)
           }
         })
       }) : null
     }
 
-    function AV(bb) {
+    function eW(tt) {
       let {
-        userInput: wb,
-        currInput: Mb,
-        updateInput: eb
-      } = bb;
-      const Hb = (0, yw.h)("players"),
-        pb = (0, yw.h)("hiddenPlayerNames"),
-        Vb = (0, xH.g)(Hb.ids, Hb.localId, wb);
-      return (0, Ob.jsx)("div", {
+        userInput: jt,
+        currInput: bt,
+        updateInput: dt
+      } = tt;
+      const qt = (0, kj.g)("players"),
+        Kt = (0, kj.g)("hiddenPlayerNames"),
+        Wt = (0, Nq.i)(qt.ids, qt.localId, jt);
+      return (0, Vt.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputDropdown",
-        children: (0, Ob.jsx)(Pw.c, {
-          options: Vb.map((bb => {
+        children: (0, Vt.jsx)(yj.e, {
+          options: Wt.map((tt => {
             const {
-              name: wb
-            } = Hb.byId[bb];
+              name: jt
+            } = qt.byId[tt];
             return {
-              value: bb,
-              label: null === wb ? "" : (0, cH.c)(wb, pb)
+              value: tt,
+              label: null === jt ? "" : (0, cq.g)(jt, Kt)
             }
           })),
-          value: Mb,
-          onChange: bb => {
+          value: bt,
+          onChange: tt => {
             let {
-              value: wb
-            } = bb;
-            eb(wb)
+              value: jt
+            } = tt;
+            dt(jt)
           }
         })
       })
     }
 
-    function WV(bb) {
+    function UW(tt) {
       let {
-        ids: wb
-      } = bb;
-      return wb
+        ids: jt
+      } = tt;
+      return jt
     }
 
-    function JV(bb) {
+    function GW(tt) {
       let {
-        localId: wb
-      } = bb;
-      return wb
+        localId: jt
+      } = tt;
+      return jt
     }
-    var SV = Mb(1821);
-    const NV = (0, Mb(1567).h)((bb => bb.PadLobbyShortcuts)),
-      vV = (0, eb.lazy)((() => Promise.resolve().then((() => Mb(5509))).then((bb => ({
-        default: bb.Lobbyleaderboard
+    var xW = bt(1745);
+    const hW = (0, bt(1511).j)((tt => tt.PadLobbyShortcuts)),
+      ZW = (0, dt.lazy)((() => Promise.resolve().then((() => bt(5398))).then((tt => ({
+        default: tt.Lobbyleaderboard
       }))))),
-      QV = (0, eb.lazy)((() => Mb.e(254).then((() => Mb(42746))).then((bb => ({
-        default: bb.LobbyManageView
+      PW = (0, dt.lazy)((() => bt.e(254).then((() => bt(42901))).then((tt => ({
+        default: tt.LobbyManageView
       })))));
 
-    function GV(bb) {
+    function uW(tt) {
       let {
-        show: wb
-      } = bb;
-      return wb ? (0, Ob.jsx)(qV, {}) : null
+        show: jt
+      } = tt;
+      return jt ? (0, Vt.jsx)(gW, {}) : null
     }
 
-    function qV() {
-      const bb = (0, AH.c)();
-      return (0, Ob.jsxs)(Ob.Fragment, {
-        children: [(0, Ob.jsx)(NV, {}), (0, Ob.jsxs)(eb.Suspense, {
-          fallback: (0, Ob.jsx)("div", {
+    function gW() {
+      const tt = (0, Uq.b)();
+      return (0, Vt.jsxs)(Vt.Fragment, {
+        children: [(0, Vt.jsx)(hW, {}), (0, Vt.jsxs)(dt.Suspense, {
+          fallback: (0, Vt.jsx)("div", {
             className: "CharacterCustomisationLoading",
-            children: (0, Ob.jsx)(Xb.c, {})
+            children: (0, Vt.jsx)(Bt.b, {})
           }),
-          children: [bb && (0, Ob.jsx)(QV, {
-            leaderboard: (0, Ob.jsx)(vV, {})
-          }), !bb && (0, Ob.jsx)(vV, {})]
+          children: [tt && (0, Vt.jsx)(PW, {
+            leaderboard: (0, Vt.jsx)(ZW, {})
+          }), !tt && (0, Vt.jsx)(ZW, {})]
         })]
       })
     }
-    var aV = Mb(1726),
-      iV = Mb(3372),
-      uV = Mb(1965),
-      dV = Mb(4342),
-      PV = Mb(3889),
-      nV = Mb(1672),
-      yV = Mb(1624),
-      oV = Mb(4270),
-      TV = Mb(4284),
-      kV = Mb(4411),
-      bg = Mb(3341);
-    const wg = "storeRecentGiftRecipients",
-      Mg = new Map;
+    var XW = bt(1649),
+      EW = bt(3233),
+      FW = bt(1880),
+      yW = bt(4178),
+      LW = bt(3767),
+      kW = bt(1587),
+      fW = bt(1548),
+      wW = bt(4115),
+      AW = bt(4131),
+      tD = bt(4259),
+      jD = bt(3210);
+    const bD = "storeRecentGiftRecipients",
+      dD = new Map;
 
-    function eg() {
+    function qD() {
       try {
-        const bb = tM.i.getItem(wg);
-        return Array.isArray(bb) ? bb.filter((bb => "string" === typeof(null === bb || void 0 === bb ? void 0 : bb.name) && bb.name.length > 0)).map((bb => ({
-          name: bb.name,
-          cosmetics: bb.cosmetics && "object" === typeof bb.cosmetics ? bb.cosmetics : null
+        const tt = pb.f.getItem(bD);
+        return Array.isArray(tt) ? tt.filter((tt => "string" === typeof(null === tt || void 0 === tt ? void 0 : tt.name) && tt.name.length > 0)).map((tt => ({
+          name: tt.name,
+          cosmetics: tt.cosmetics && "object" === typeof tt.cosmetics ? tt.cosmetics : null
         }))) : []
       } catch {
         return []
       }
     }
 
-    function Hg(bb, wb) {
-      var Mb;
-      const [Hb, pb] = (0, eb.useState)(""), [Vb, gb] = (0, eb.useState)("search"), [lb, Lb] = (0, eb.useState)(null), [Ib, Ob] = (0, eb.useState)(null), Ub = (0, eb.useRef)(null), tb = (0, eb.useRef)(null);
-      (0, eb.useEffect)((() => () => {
-        Ub.current && clearTimeout(Ub.current)
-      }), []), (0, eb.useEffect)((() => {
-        wb || Fb()
-      }), [wb]);
-      const Cb = null !== (Mb = null === lb || void 0 === lb ? void 0 : lb.name) && void 0 !== Mb ? Mb : null;
+    function KD(tt, jt) {
+      var bt;
+      const [qt, Kt] = (0, dt.useState)(""), [Wt, Dt] = (0, dt.useState)("search"), [Qt, Ct] = (0, dt.useState)(null), [Jt, Vt] = (0, dt.useState)(null), pt = (0, dt.useRef)(null), It = (0, dt.useRef)(null);
+      (0, dt.useEffect)((() => () => {
+        pt.current && clearTimeout(pt.current)
+      }), []), (0, dt.useEffect)((() => {
+        jt || ot()
+      }), [jt]);
+      const Tt = null !== (bt = null === Qt || void 0 === Qt ? void 0 : Qt.name) && void 0 !== bt ? bt : null;
 
-      function Eb() {
-        Ub.current && (clearTimeout(Ub.current), Ub.current = null)
+      function nt() {
+        pt.current && (clearTimeout(pt.current), pt.current = null)
       }
 
-      function Fb() {
-        Eb(), pb(""), gb("search"), Lb(null)
-      }(0, eb.useEffect)((() => {
-        if (null === Cb || bb === Db.NULL_USER_CONTEXT) return;
-        const wb = Cb.toLowerCase();
-        if (wb === bb.getPlayerName().toLowerCase()) return void Ob({
-          name: Cb,
+      function ot() {
+        nt(), Kt(""), Dt("search"), Ct(null)
+      }(0, dt.useEffect)((() => {
+        if (null === Tt || tt === Mt.NULL_USER_CONTEXT) return;
+        const jt = Tt.toLowerCase();
+        if (jt === tt.getPlayerName().toLowerCase()) return void Vt({
+          name: Tt,
           result: {
             giftRecipientFound: !1,
             giftRecipientError: "store:giftRecipientIsYou"
           }
         });
-        const Mb = Mg.get(wb);
-        if (Mb) return void Ob({
-          name: Cb,
-          result: Mb
+        const bt = dD.get(jt);
+        if (bt) return void Vt({
+          name: Tt,
+          result: bt
         });
-        let eb = !1;
-        return async function(bb, wb) {
+        let dt = !1;
+        return async function(tt, jt) {
           try {
-            const Mb = await (0, Db.postJsonWithMetricsCookiesAndJsonResponse)(`${Dw.clientSideServerUrls.indexUrl}/index/store/gift-recipient`, {
-              giftRecipientName: wb
+            const bt = await (0, Mt.postJsonWithMetricsCookiesAndJsonResponse)(`${Mj.clientSideServerUrls.indexUrl}/index/store/gift-recipient`, {
+              giftRecipientName: jt
             }, {
               retries: 1
-            }, bb.getMetricsCookies());
-            if ("boolean" !== typeof(null === Mb || void 0 === Mb ? void 0 : Mb.giftRecipientFound)) throw new Error(`Unexpected gift recipient lookup response: ${JSON.stringify(Mb)}`);
-            return Mb
-          } catch (Mb) {
-            return console.error("Failed to look up gift recipient:", Mb), {
+            }, tt.getMetricsCookies());
+            if ("boolean" !== typeof(null === bt || void 0 === bt ? void 0 : bt.giftRecipientFound)) throw new Error(`Unexpected gift recipient lookup response: ${JSON.stringify(bt)}`);
+            return bt
+          } catch (bt) {
+            return console.error("Failed to look up gift recipient:", bt), {
               giftRecipientFound: !1,
               giftRecipientError: "store:giftRecipientLookupFailed"
             }
           }
-        }(bb, Cb).catch((bb => (console.error("Gift recipient lookup failed:", bb), {
+        }(tt, Tt).catch((tt => (console.error("Gift recipient lookup failed:", tt), {
           giftRecipientFound: !1,
           giftRecipientError: "store:giftRecipientLookupFailed"
-        }))).then((bb => {
-          !0 !== bb.giftRecipientFound && "store:giftRecipientLookupFailed" === bb.giftRecipientError || Mg.set(wb, bb), eb || Ob({
-            name: Cb,
-            result: bb
+        }))).then((tt => {
+          !0 !== tt.giftRecipientFound && "store:giftRecipientLookupFailed" === tt.giftRecipientError || dD.set(jt, tt), dt || Vt({
+            name: Tt,
+            result: tt
           })
         })), () => {
-          eb = !0
+          dt = !0
         }
-      }), [Cb, bb]);
-      const Bb = (0, eb.useMemo)((() => {
-        const bb = Hb.trim();
-        if (!bb) return {
+      }), [Tt, tt]);
+      const rt = (0, dt.useMemo)((() => {
+        const tt = qt.trim();
+        if (!tt) return {
           status: "none"
         };
-        if (!lb || lb.name !== bb || (null === Ib || void 0 === Ib ? void 0 : Ib.name) !== lb.name) return {
+        if (!Qt || Qt.name !== tt || (null === Jt || void 0 === Jt ? void 0 : Jt.name) !== Qt.name) return {
           status: "pending",
-          name: bb
+          name: tt
         };
-        const wb = Ib.result;
-        return !1 === wb.giftRecipientFound ? {
+        const jt = Jt.result;
+        return !1 === jt.giftRecipientFound ? {
           status: "error",
-          name: lb.name,
-          error: wb.giftRecipientError
+          name: Qt.name,
+          error: jt.giftRecipientError
         } : {
           status: "found",
-          name: wb.giftRecipientName,
-          ownedPacks: wb.giftRecipientOwnedPacks,
-          hasSuperRank: wb.giftRecipientHasSuperRank,
-          isSubscriber: wb.giftRecipientIsSubscriber
+          name: jt.giftRecipientName,
+          ownedPacks: jt.giftRecipientOwnedPacks,
+          hasSuperRank: jt.giftRecipientHasSuperRank,
+          isSubscriber: jt.giftRecipientIsSubscriber
         }
-      }), [Hb, lb, Ib]);
-      (0, eb.useEffect)((() => {
-        "found" === Bb.status && "typed" === (null === lb || void 0 === lb ? void 0 : lb.source) && tb.current !== Bb.name && (tb.current = Bb.name, (0, Fw.reportAnalyticsClick)({
+      }), [qt, Qt, Jt]);
+      (0, dt.useEffect)((() => {
+        "found" === rt.status && "typed" === (null === Qt || void 0 === Qt ? void 0 : Qt.source) && It.current !== rt.name && (It.current = rt.name, (0, oj.reportAnalyticsClick)({
           id: "store.gift_recipient",
           value: "typed"
         }))
-      }), [Bb, lb]);
-      const sb = (null === Ib || void 0 === Ib ? void 0 : Ib.name) === (null === lb || void 0 === lb ? void 0 : lb.name) ? null === Ib || void 0 === Ib ? void 0 : Ib.result : null,
-        mb = !0 === (null === sb || void 0 === sb ? void 0 : sb.giftRecipientFound) ? sb.giftRecipientCosmetics : null;
+      }), [rt, Qt]);
+      const it = (null === Jt || void 0 === Jt ? void 0 : Jt.name) === (null === Qt || void 0 === Qt ? void 0 : Qt.name) ? null === Jt || void 0 === Jt ? void 0 : Jt.result : null,
+        Rt = !0 === (null === it || void 0 === it ? void 0 : it.giftRecipientFound) ? it.giftRecipientCosmetics : null;
       return {
-        query: Hb,
-        via: Vb,
-        recipient: Bb,
-        recipientCosmetics: mb,
-        type: function(bb) {
-          pb(bb), gb("search"), Eb();
-          const wb = bb.trim();
-          wb ? Ub.current = setTimeout((() => {
-            Lb({
-              name: wb,
+        query: qt,
+        via: Wt,
+        recipient: rt,
+        recipientCosmetics: Rt,
+        type: function(tt) {
+          Kt(tt), Dt("search"), nt();
+          const jt = tt.trim();
+          jt ? pt.current = setTimeout((() => {
+            Ct({
+              name: jt,
               source: "typed"
             })
-          }), 400) : Lb(null)
+          }), 400) : Ct(null)
         },
-        choose: function(bb, wb) {
-          Eb(), pb(bb), gb("typed" === wb ? "search" : "prefilled" === wb ? "prefilled" : "suggestion"), Lb({
-            name: bb,
-            source: wb
-          }), "typed" !== wb && "prefilled" !== wb && (0, Fw.reportAnalyticsClick)({
+        choose: function(tt, jt) {
+          nt(), Kt(tt), Dt("typed" === jt ? "search" : "prefilled" === jt ? "prefilled" : "suggestion"), Ct({
+            name: tt,
+            source: jt
+          }), "typed" !== jt && "prefilled" !== jt && (0, oj.reportAnalyticsClick)({
             id: "store.gift_recipient",
-            value: wb
+            value: jt
           })
         },
-        clear: Fb,
-        recordGift: function(bb, wb) {
-          ! function(bb) {
-            Mg.delete(bb.toLowerCase())
-          }(bb), Ob((Mb => {
-            if (!Mb || Mb.name.toLowerCase() !== bb.toLowerCase() || !0 !== Mb.result.giftRecipientFound || "superRank" === wb) return Mb;
-            const eb = Mb.result.giftRecipientOwnedPacks;
+        clear: ot,
+        recordGift: function(tt, jt) {
+          ! function(tt) {
+            dD.delete(tt.toLowerCase())
+          }(tt), Vt((bt => {
+            if (!bt || bt.name.toLowerCase() !== tt.toLowerCase() || !0 !== bt.result.giftRecipientFound || "superRank" === jt) return bt;
+            const dt = bt.result.giftRecipientOwnedPacks;
             return {
-              ...Mb,
+              ...bt,
               result: {
-                ...Mb.result,
-                giftRecipientOwnedPacks: eb.includes(wb) ? eb : [...eb, wb]
+                ...bt.result,
+                giftRecipientOwnedPacks: dt.includes(jt) ? dt : [...dt, jt]
               }
             }
           }))
         }
       }
     }
-    var pg = Mb(3334),
-      Vg = Mb(5514),
-      gg = Mb(294),
-      lg = Mb(4151);
-    const Lg = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
-    var Ig = Mb(3285),
-      Og = Mb(644),
-      Ug = Mb(3402),
-      tg = Mb(3797);
+    var WD = bt(3201),
+      DD = bt(5410),
+      aD = bt(242),
+      QD = bt(4022);
+    const CD = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
+    var JD = bt(3163),
+      VD = bt(628),
+      pD = bt(3256),
+      ID = bt(3685);
 
-    function Cg(bb) {
+    function TD(tt) {
       let {
-        cosmetics: wb
-      } = bb;
-      return (0, Ob.jsx)("span", {
+        cosmetics: jt
+      } = tt;
+      return (0, Vt.jsx)("span", {
         className: "StoreRecipientAvatar",
-        children: (0, Ob.jsx)(Ug.e, {
-          cosmetics: wb
+        children: (0, Vt.jsx)(pD.c, {
+          cosmetics: jt
         })
       })
     }
 
-    function Eg(bb, wb) {
-      var Mb, eb;
-      const Hb = null !== (Mb = bb.friend) && void 0 !== Mb ? Mb : {
+    function nD(tt, jt) {
+      var bt, dt;
+      const qt = null !== (bt = tt.friend) && void 0 !== bt ? bt : {
         isError: !1,
-        name: bb.name,
+        name: tt.name,
         ranks: [],
-        cosmetics: null !== (eb = bb.cosmetics) && void 0 !== eb ? eb : {},
-        nameColour: Og.d,
+        cosmetics: null !== (dt = tt.cosmetics) && void 0 !== dt ? dt : {},
+        nameColour: VD.e,
         location: {
           status: "noGamePlayed"
         }
       };
-      return wb ? {
-        ...Hb,
-        cosmetics: wb
-      } : Hb
+      return jt ? {
+        ...qt,
+        cosmetics: jt
+      } : qt
     }
 
-    function Fg(bb) {
+    function oD(tt) {
       let {
-        pending: wb
-      } = bb;
-      return (0, Ob.jsx)("span", {
+        pending: jt
+      } = tt;
+      return (0, Vt.jsx)("span", {
         className: "StoreRecipientLoader",
-        children: wb && (0, Ob.jsx)(Xb.c, {})
+        children: jt && (0, Vt.jsx)(Bt.b, {})
       })
     }
 
-    function Bg(bb) {
-      var wb;
+    function rD(tt) {
+      var jt;
       let {
-        selfName: Mb,
-        giftRecipient: Hb,
-        suggestionsVersion: lb,
-        pulseSignal: Ib,
-        disabled: Ub
-      } = bb;
+        selfName: bt,
+        giftRecipient: qt,
+        suggestionsVersion: Qt,
+        pulseSignal: Jt,
+        disabled: pt
+      } = tt;
       const {
-        t: tb
-      } = (0, Vb.C)(), Cb = (0, Pb.n)(), Eb = (0, eb.useRef)(null), Fb = (0, eb.useRef)(null), {
-        query: sb,
-        via: mb,
-        recipient: hb,
-        recipientCosmetics: Xb
-      } = Hb, xb = (0, bg.q)(sb), jb = (0, eb.useMemo)((() => {
-        const bb = Bb.featureFlags.useSocialFeatures ? Cb.friends.filter((bb => !bb.isError)) : [];
-        return (0, bg.k)({
-          onlineFriends: (0, Pb.i)(bb),
-          recentRecipients: eg(),
-          friends: bb,
-          selfName: Mb,
+        t: It
+      } = (0, Wt.J)(), Tt = (0, Lt.l)(), nt = (0, dt.useRef)(null), ot = (0, dt.useRef)(null), {
+        query: it,
+        via: Rt,
+        recipient: zt,
+        recipientCosmetics: Bt
+      } = qt, Yt = (0, jD.p)(it), Nt = (0, dt.useMemo)((() => {
+        const tt = rt.featureFlags.useSocialFeatures ? Tt.friends.filter((tt => !tt.isError)) : [];
+        return (0, jD.i)({
+          onlineFriends: (0, Lt.g)(tt),
+          recentRecipients: qD(),
+          friends: tt,
+          selfName: bt,
           max: 8
         })
-      }), [Cb.friends, Mb, lb]), Kb = sb.trim().toLowerCase(), rb = "search" !== mb && Kb ? jb.find((bb => bb.name.toLowerCase() === Kb)) : void 0, Rb = rb && "prefilled" === mb ? [rb, ...jb.filter((bb => bb !== rb))] : jb, Db = "" !== Kb && !rb, cb = Db ? sb : "", Yb = Rb.length > 0;
-      (0, eb.useEffect)((() => {
-        Eb.current && Eb.current.value !== cb && (Eb.current.value = cb)
-      }), [cb]), (0, eb.useEffect)((() => {
-        Eb.current && (Eb.current.disabled = Ub)
-      }), [Ub, Ib]);
-      const Zb = (0, eb.useRef)(0);
+      }), [Tt.friends, bt, Qt]), vt = it.trim().toLowerCase(), Ot = "search" !== Rt && vt ? Nt.find((tt => tt.name.toLowerCase() === vt)) : void 0, St = Ot && "prefilled" === Rt ? [Ot, ...Nt.filter((tt => tt !== Ot))] : Nt, Mt = "" !== vt && !Ot, Ht = Mt ? it : "", ct = St.length > 0;
+      (0, dt.useEffect)((() => {
+        nt.current && nt.current.value !== Ht && (nt.current.value = Ht)
+      }), [Ht]), (0, dt.useEffect)((() => {
+        nt.current && (nt.current.disabled = pt)
+      }), [pt, Jt]);
+      const st = (0, dt.useRef)(0);
 
-      function Ab() {
-        "self" !== xb && (0, Fw.reportAnalyticsClick)({
+      function et() {
+        "self" !== Yt && (0, oj.reportAnalyticsClick)({
           id: "store.mode",
           value: "self"
-        }), Hb.clear()
+        }), qt.clear()
       }
 
-      function Wb(bb) {
-        var wb, Mb;
-        if (Ub) return;
-        if (" " === bb.key || "Enter" === bb.key) return bb.preventDefault(), void bb.currentTarget.click();
-        const eb = Array.from(null !== (wb = null === (Mb = Fb.current) || void 0 === Mb ? void 0 : Mb.querySelectorAll("[role=radio]")) && void 0 !== wb ? wb : []),
-          Hb = eb.indexOf(bb.currentTarget);
-        let pb;
-        "ArrowRight" === bb.key || "ArrowDown" === bb.key ? pb = eb[(Hb + 1) % eb.length] : "ArrowLeft" === bb.key || "ArrowUp" === bb.key ? pb = eb[(Hb - 1 + eb.length) % eb.length] : "Home" === bb.key ? pb = eb[0] : "End" === bb.key && (pb = eb[eb.length - 1]), pb && (bb.preventDefault(), pb.focus(), pb.click())
-      }(0, eb.useEffect)((() => {
-        var bb;
-        Ib > Zb.current && !Ub && (Zb.current = Ib, null === (bb = Eb.current) || void 0 === bb || bb.focus())
-      }), [Ib, Ub]);
-      const Jb = "self" === xb,
-        Sb = null !== (wb = null === rb || void 0 === rb ? void 0 : rb.name) && void 0 !== wb ? wb : null,
-        Nb = "error" === hb.status ? hb.error : null,
-        vb = "store:giftRecipientLookupFailed" === Nb;
-      return (0, Ob.jsxs)("div", {
-        className: pb()("StoreRecipientStrip", {
-          StoreRecipientStripDisabled: Ub,
-          StoreRecipientStripNoChips: !Yb
+      function Ut(tt) {
+        var jt, bt;
+        if (pt) return;
+        if (" " === tt.key || "Enter" === tt.key) return tt.preventDefault(), void tt.currentTarget.click();
+        const dt = Array.from(null !== (jt = null === (bt = ot.current) || void 0 === bt ? void 0 : bt.querySelectorAll("[role=radio]")) && void 0 !== jt ? jt : []),
+          qt = dt.indexOf(tt.currentTarget);
+        let Kt;
+        "ArrowRight" === tt.key || "ArrowDown" === tt.key ? Kt = dt[(qt + 1) % dt.length] : "ArrowLeft" === tt.key || "ArrowUp" === tt.key ? Kt = dt[(qt - 1 + dt.length) % dt.length] : "Home" === tt.key ? Kt = dt[0] : "End" === tt.key && (Kt = dt[dt.length - 1]), Kt && (tt.preventDefault(), Kt.focus(), Kt.click())
+      }(0, dt.useEffect)((() => {
+        var tt;
+        Jt > st.current && !pt && (st.current = Jt, null === (tt = nt.current) || void 0 === tt || tt.focus())
+      }), [Jt, pt]);
+      const Gt = "self" === Yt,
+        xt = null !== (jt = null === Ot || void 0 === Ot ? void 0 : Ot.name) && void 0 !== jt ? jt : null,
+        ht = "error" === zt.status ? zt.error : null,
+        Zt = "store:giftRecipientLookupFailed" === ht;
+      return (0, Vt.jsxs)("div", {
+        className: Kt()("StoreRecipientStrip", {
+          StoreRecipientStripDisabled: pt,
+          StoreRecipientStripNoChips: !ct
         }),
-        children: [(0, Ob.jsx)("span", {
+        children: [(0, Vt.jsx)("span", {
           className: "StoreRecipientLabel",
           "aria-hidden": !0,
-          children: tb("store:buyingFor")
-        }), (0, Ob.jsxs)("div", {
-          ref: Fb,
+          children: It("store:buyingFor")
+        }), (0, Vt.jsxs)("div", {
+          ref: ot,
           className: "StoreRecipientRadios",
           role: "radiogroup",
-          "aria-label": tb("store:whoIsItFor"),
-          children: [(0, Ob.jsxs)("div", {
+          "aria-label": It("store:whoIsItFor"),
+          children: [(0, Vt.jsxs)("div", {
             role: "radio",
             "data-pad-focusable": !0,
-            "aria-checked": Jb,
-            tabIndex: Ub || !Jb && null !== Sb ? -1 : 0,
-            className: pb()("StoreRecipientMe", {
-              StoreRecipientChecked: Jb
+            "aria-checked": Gt,
+            tabIndex: pt || !Gt && null !== xt ? -1 : 0,
+            className: Kt()("StoreRecipientMe", {
+              StoreRecipientChecked: Gt
             }),
             onClick: () => {
-              Ub || Ab()
+              pt || et()
             },
-            onKeyDown: Wb,
-            children: [(0, Ob.jsx)(gb.b, {
+            onKeyDown: Ut,
+            children: [(0, Vt.jsx)(Dt.d, {
               name: "user"
-            }), " ", tb("store:me")]
-          }), Yb && (0, Ob.jsx)("div", {
+            }), " ", It("store:me")]
+          }), ct && (0, Vt.jsx)("div", {
             className: "StoreRecipientChips",
-            children: Rb.map((bb => {
-              const wb = bb === rb;
-              return (0, Ob.jsx)("div", {
+            children: St.map((tt => {
+              const jt = tt === Ot;
+              return (0, Vt.jsx)("div", {
                 role: "radio",
                 "data-pad-focusable": !0,
-                "aria-checked": wb,
-                tabIndex: !Ub && wb ? 0 : -1,
-                title: bb.name,
-                className: pb()("StoreRecipientChip", {
-                  StoreRecipientChecked: wb
+                "aria-checked": jt,
+                tabIndex: !pt && jt ? 0 : -1,
+                title: tt.name,
+                className: Kt()("StoreRecipientChip", {
+                  StoreRecipientChecked: jt
                 }),
                 onClick: () => {
-                  Ub || function(bb) {
-                    "gift" !== xb && (0, Fw.reportAnalyticsClick)({
+                  pt || function(tt) {
+                    "gift" !== Yt && (0, oj.reportAnalyticsClick)({
                       id: "store.mode",
                       value: "gift"
-                    }), Hb.choose(bb.name, bb.kind)
-                  }(bb)
+                    }), qt.choose(tt.name, tt.kind)
+                  }(tt)
                 },
-                onKeyDown: Wb,
-                children: (0, Ob.jsx)(tg.d, {
-                  playerSocialPreview: Eg(bb, wb ? Xb : null),
+                onKeyDown: Ut,
+                children: (0, Vt.jsx)(ID.c, {
+                  playerSocialPreview: nD(tt, jt ? Bt : null),
                   opensProfileCard: !1,
-                  isFriend: null !== bb.friend,
+                  isFriend: null !== tt.friend,
                   hideFriendBadge: !0,
-                  showLocation: null !== bb.friend,
-                  status: null === bb.friend ? null : void 0,
-                  trailing: wb ? (0, Ob.jsx)(Fg, {
-                    pending: "pending" === hb.status
+                  showLocation: null !== tt.friend,
+                  status: null === tt.friend ? null : void 0,
+                  trailing: jt ? (0, Vt.jsx)(oD, {
+                    pending: "pending" === zt.status
                   }) : void 0
                 })
-              }, bb.name)
+              }, tt.name)
             }))
           })]
-        }), (0, Ob.jsxs)("div", {
-          className: pb()("StoreRecipientSearch", {
-            StoreRecipientChecked: Db,
-            StoreRecipientSearchPulse: Ib > 0 && !Db,
-            StoreRecipientSearchError: null !== Nb && !vb
+        }), (0, Vt.jsxs)("div", {
+          className: Kt()("StoreRecipientSearch", {
+            StoreRecipientChecked: Mt,
+            StoreRecipientSearchPulse: Jt > 0 && !Mt,
+            StoreRecipientSearchError: null !== ht && !Zt
           }),
           onClick: () => {
-            var bb;
-            null === (bb = Eb.current) || void 0 === bb || bb.focus()
+            var tt;
+            null === (tt = nt.current) || void 0 === tt || tt.focus()
           },
-          children: [Db && "found" === hb.status && Xb && (0, Ob.jsx)(Cg, {
-            cosmetics: Xb
-          }), !(Db && "found" === hb.status && Xb) && (0, Ob.jsx)(gb.b, {
+          children: [Mt && "found" === zt.status && Bt && (0, Vt.jsx)(TD, {
+            cosmetics: Bt
+          }), !(Mt && "found" === zt.status && Bt) && (0, Vt.jsx)(Dt.d, {
             name: "magnifying-glass",
             className: "StoreRecipientSearchIcon"
-          }), (0, Ob.jsx)(zb.d, {
+          }), (0, Vt.jsx)(lt.c, {
             className: "StoreRecipientSearchInput",
-            domRef: Eb,
-            placeholderText: tb("store:searchName"),
-            defaultValue: cb,
-            maxLength: fb.g,
-            onValueChange: function(bb) {
-              "gift" !== xb && bb.trim() && (0, Fw.reportAnalyticsClick)({
+            domRef: nt,
+            placeholderText: It("store:searchName"),
+            defaultValue: Ht,
+            maxLength: mt.f,
+            onValueChange: function(tt) {
+              "gift" !== Yt && tt.trim() && (0, oj.reportAnalyticsClick)({
                 id: "store.mode",
                 value: "gift"
-              }), Hb.type(bb)
+              }), qt.type(tt)
             },
             onEnter: () => {
-              var bb;
-              const wb = null === (bb = Eb.current) || void 0 === bb ? void 0 : bb.value.trim();
-              wb && Hb.choose(wb, "typed")
+              var tt;
+              const jt = null === (tt = nt.current) || void 0 === tt ? void 0 : tt.value.trim();
+              jt && qt.choose(jt, "typed")
             },
             blurOnEnter: !0
-          }), Db && (0, Ob.jsx)(Fg, {
-            pending: "pending" === hb.status
-          }), Db && (0, Ob.jsx)("div", {
-            ...(0, Lb.bb)({
-              disabled: Ub
+          }), Mt && (0, Vt.jsx)(oD, {
+            pending: "pending" === zt.status
+          }), Mt && (0, Vt.jsx)("div", {
+            ...(0, Ct.V)({
+              disabled: pt
             }),
-            "aria-label": tb("store:clearRecipient"),
-            title: tb("store:clearRecipient"),
+            "aria-label": It("store:clearRecipient"),
+            title: It("store:clearRecipient"),
             className: "StoreRecipientClear",
-            onClick: bb => {
-              bb.stopPropagation(), Ub || Ab()
+            onClick: tt => {
+              tt.stopPropagation(), pt || et()
             },
-            children: (0, Ob.jsx)(gb.b, {
+            children: (0, Vt.jsx)(Dt.d, {
               name: "xmark"
             })
           })]
-        }, Ib), Nb && (0, Ob.jsx)("div", {
-          className: pb()("StoreRecipientPopover", {
-            StoreRecipientPopoverSoft: vb
+        }, Jt), ht && (0, Vt.jsx)("div", {
+          className: Kt()("StoreRecipientPopover", {
+            StoreRecipientPopoverSoft: Zt
           }),
           role: "status",
-          children: tb(Nb)
+          children: It(ht)
         })]
       })
     }
-    var sg = Mb(3208),
-      mg = Mb(3457),
-      hg = Mb(3813),
-      zg = Mb(4922),
-      Xg = Mb(3287),
-      xg = Mb(4448),
-      jg = Mb(4451),
-      Kg = Mb(4419);
-    const rg = [Og.v.yellow, Og.v.green, Og.v.aqua, Og.v.blue, Og.v.purple, Og.v.red];
+    var iD = bt(3091),
+      RD = bt(3310),
+      zD = bt(3697),
+      lD = bt(4796),
+      BD = bt(3169),
+      YD = bt(4312),
+      ND = bt(4321),
+      vD = bt(4266);
+    const OD = [VD.w.yellow, VD.w.green, VD.w.aqua, VD.w.blue, VD.w.purple, VD.w.red];
 
-    function Rg(bb) {
-      return "needsRecipient" === bb || "lookingUp" === bb || "gift" === bb || "recipientOwns" === bb || "recipientSharesOwned" === bb || "recipientSubscribed" === bb
+    function SD(tt) {
+      return "needsRecipient" === tt || "lookingUp" === tt || "gift" === tt || "recipientOwns" === tt || "recipientSharesOwned" === tt || "recipientSubscribed" === tt
     }
 
-    function Dg(bb) {
+    function MD(tt) {
       const {
-        onKeyDown: wb,
-        ...Mb
-      } = (0, Lb.bb)();
+        onKeyDown: jt,
+        ...bt
+      } = (0, Ct.V)();
       return {
-        ...Mb,
-        "aria-label": bb,
-        onKeyDown: bb => {
-          bb.target === bb.currentTarget && (null === wb || void 0 === wb || wb(bb))
+        ...bt,
+        "aria-label": tt,
+        onKeyDown: tt => {
+          tt.target === tt.currentTarget && (null === jt || void 0 === jt || jt(tt))
         }
       }
     }
 
-    function cg(bb) {
+    function HD(tt) {
       let {
-        text: wb
-      } = bb;
-      return (0, Ob.jsx)("span", {
+        text: jt
+      } = tt;
+      return (0, Vt.jsx)("span", {
         className: "StoreRainbowText",
-        children: Array.from(wb).map(((bb, wb) => (0, Ob.jsx)("span", {
+        children: Array.from(jt).map(((tt, jt) => (0, Vt.jsx)("span", {
           style: {
-            color: rg[wb % rg.length]
+            color: OD[jt % OD.length]
           },
-          children: bb
-        }, wb)))
+          children: tt
+        }, jt)))
       })
     }
-    const Yg = {
+    const cD = {
       recipientOwns: "store:alreadyOwns",
       sharesOwned: "store:sharesOwned",
       recipientSharesOwned: "store:recipientSharesOwned",
@@ -6879,81 +6879,81 @@ export const modules = {
       recipientSubscribed: "store:recipientSubscribed"
     };
 
-    function Zg(bb) {
+    function sD(tt) {
       let {
-        state: wb,
-        item: Mb,
-        price: eb,
-        busy: Hb,
-        highlight: lb = !1,
-        secondary: Ib = !1,
-        onAct: Ub,
-        onNeedRecipient: tb,
-        onLogin: Cb
-      } = bb;
+        state: jt,
+        item: bt,
+        price: dt,
+        busy: qt,
+        highlight: Qt = !1,
+        secondary: Jt = !1,
+        onAct: pt,
+        onNeedRecipient: It,
+        onLogin: Tt
+      } = tt;
       const {
-        t: Eb
-      } = (0, Vb.C)(), Fb = "superRank" === Mb ? (0, vb.v)(Date.now()).product.days : null, Bb = "superRank" === Mb && "hyper" === (0, vb.s)(Date.now()).look ? Lb.y : Lb.p, sb = Ib ? Lb.j : Bb, mb = bb => null === Fb ? Eb(bb ? "general:gift" : "general:buy") : Eb(bb ? "store:giftDays" : "store:buyDays", {
-        days: Fb
-      }), hb = (bb, wb) => {
-        const Mb = (0, Ob.jsxs)(Ob.Fragment, {
-          children: [null === bb && (0, Ob.jsx)("span", {
+        t: nt
+      } = (0, Wt.J)(), ot = "superRank" === bt ? (0, Zt.r)(Date.now()).product.days : null, rt = "superRank" === bt && "hyper" === (0, Zt.p)(Date.now()).look ? Ct.v : Ct.q, it = Jt ? Ct.j : rt, Rt = tt => null === ot ? nt(tt ? "general:gift" : "general:buy") : nt(tt ? "store:giftDays" : "store:buyDays", {
+        days: ot
+      }), zt = (tt, jt) => {
+        const bt = (0, Vt.jsxs)(Vt.Fragment, {
+          children: [null === tt && (0, Vt.jsx)("span", {
             className: "StoreCtaLabel StoreCtaLabelPending"
-          }), null !== bb && (0, Ob.jsx)("span", {
+          }), null !== tt && (0, Vt.jsx)("span", {
             className: "StoreCtaLabel",
-            title: bb,
-            children: bb
+            title: tt,
+            children: tt
           })]
         });
-        return null !== Fb ? (0, Ob.jsxs)(Ob.Fragment, {
-          children: [wb && (0, Ob.jsx)("span", {
+        return null !== ot ? (0, Vt.jsxs)(Vt.Fragment, {
+          children: [jt && (0, Vt.jsx)("span", {
             className: "StoreCtaIcon",
-            children: wb
-          }), Mb, (0, Ob.jsxs)("span", {
+            children: jt
+          }), bt, (0, Vt.jsxs)("span", {
             className: "StoreCtaPrice",
-            children: ["\xb7", (0, Ob.jsx)(mg.d, {
-              amount: eb
+            children: ["\xb7", (0, Vt.jsx)(RD.b, {
+              amount: dt
             })]
           })]
-        }) : (0, Ob.jsxs)(Ob.Fragment, {
-          children: [(0, Ob.jsxs)("span", {
+        }) : (0, Vt.jsxs)(Vt.Fragment, {
+          children: [(0, Vt.jsxs)("span", {
             className: "StoreCtaLead",
-            children: [Mb, "\xb7"]
-          }), (0, Ob.jsxs)("span", {
+            children: [bt, "\xb7"]
+          }), (0, Vt.jsxs)("span", {
             className: "StoreCtaPrice",
-            children: [wb, (0, Ob.jsx)(mg.d, {
-              amount: eb
+            children: [jt, (0, Vt.jsx)(RD.b, {
+              amount: dt
             })]
           })]
         })
       };
-      let zb;
-      switch (wb) {
+      let lt;
+      switch (jt) {
         case "pending":
-          zb = (0, Ob.jsx)(Bb, {
+          lt = (0, Vt.jsx)(rt, {
             className: "StoreCtaButton",
             disabled: !0,
-            children: hb(null)
+            children: zt(null)
           });
           break;
         case "login":
-          zb = (0, Ob.jsx)(sb, {
+          lt = (0, Vt.jsx)(it, {
             className: "StoreCtaButton",
-            onClick: Cb,
-            children: hb(mb(!1))
+            onClick: Tt,
+            children: zt(Rt(!1))
           });
           break;
         case "owned":
-          zb = (0, Ob.jsx)(Lb.j, {
+          lt = (0, Vt.jsx)(Ct.j, {
             className: "StoreCtaButton",
             onClick: () => {
-              (0, sg.c)("store")
+              (0, iD.e)("store")
             },
-            children: (0, Ob.jsxs)("span", {
+            children: (0, Vt.jsxs)("span", {
               className: "StoreCtaLabel",
-              children: [(0, Ob.jsx)(gb.b, {
+              children: [(0, Vt.jsx)(Dt.d, {
                 name: "shirt"
-              }), " ", Eb("store:equip")]
+              }), " ", nt("store:equip")]
             })
           });
           break;
@@ -6962,56 +6962,56 @@ export const modules = {
         case "recipientSharesOwned":
         case "subscribed":
         case "recipientSubscribed":
-          zb = (0, Ob.jsx)(Bb, {
+          lt = (0, Vt.jsx)(rt, {
             className: "StoreCtaButton",
             disabled: !0,
-            children: (0, Ob.jsx)("span", {
+            children: (0, Vt.jsx)("span", {
               className: "StoreCtaLabel",
-              children: Eb(Yg[wb])
+              children: nt(cD[jt])
             })
           });
           break;
         case "needsRecipient":
         case "lookingUp":
         case "gift":
-          zb = (0, Ob.jsx)(Bb, {
+          lt = (0, Vt.jsx)(rt, {
             className: "StoreCtaButton",
-            disabled: "needsRecipient" === wb || null === eb,
-            loading: "lookingUp" === wb || Hb,
-            onClick: Ub,
+            disabled: "needsRecipient" === jt || null === dt,
+            loading: "lookingUp" === jt || qt,
+            onClick: pt,
             analyticsClick: {
               id: "store.gift",
-              value: Mb
+              value: bt
             },
-            children: hb(mb(!0), bg.e)
+            children: zt(Rt(!0), jD.d)
           });
           break;
         case "buy":
         case "recharge":
-          zb = (0, Ob.jsx)(sb, {
+          lt = (0, Vt.jsx)(it, {
             className: "StoreCtaButton",
-            loading: Hb,
-            disabled: null === eb,
-            onClick: Ub,
+            loading: qt,
+            disabled: null === dt,
+            onClick: pt,
             analyticsClick: {
               id: "store.buy",
-              value: Mb
+              value: bt
             },
-            children: hb(mb(!1))
+            children: zt(Rt(!1))
           })
       }
-      return (0, Ob.jsx)("div", {
-        className: pb()("StoreCta", {
-          StoreCtaHighlight: lb,
-          StoreCtaLabelFirst: null !== Fb
+      return (0, Vt.jsx)("div", {
+        className: Kt()("StoreCta", {
+          StoreCtaHighlight: Qt,
+          StoreCtaLabelFirst: null !== ot
         }),
-        onClick: bb => {
-          bb.stopPropagation(), "needsRecipient" === wb && tb()
+        onClick: tt => {
+          tt.stopPropagation(), "needsRecipient" === jt && It()
         },
-        children: zb
+        children: lt
       })
     }
-    const fg = {
+    const mD = {
       common: "StorePackTileCommon",
       rare: "StorePackTileRare",
       epic: "StorePackTileEpic",
@@ -7019,474 +7019,474 @@ export const modules = {
       mythic: "StorePackTileMythic"
     };
 
-    function Ag(bb) {
-      var wb;
+    function eD(tt) {
+      var jt;
       let {
-        pack: Mb,
-        state: Hb,
-        busy: lb,
-        onOpen: Lb,
-        onAct: Ib,
-        onNeedRecipient: Ub,
-        onLogin: tb
-      } = bb;
+        pack: bt,
+        state: qt,
+        busy: Qt,
+        onOpen: Ct,
+        onAct: Jt,
+        onNeedRecipient: pt,
+        onLogin: It
+      } = tt;
       const {
-        t: Cb
-      } = (0, Vb.C)(), Eb = aV.c[Mb], Fb = oV.m[Mb], Bb = (0, Ig.p)(Mb), sb = (0, eb.useRef)(null);
-      (0, xg.l)(Mb, sb);
-      const mb = Rg(Hb),
-        hb = null !== (wb = Eb.displayName) && void 0 !== wb ? wb : Mb,
-        zb = (0, zg.d)((() => {
-          (0, hg.i)();
-          const bb = (0, xg.f)(Mb);
-          void 0 !== bb && (0, Xg.g)((0, xg.e)(bb))
+        t: Tt
+      } = (0, Wt.J)(), nt = XW.d[bt], ot = wW.i[bt], rt = (0, JD.n)(bt), it = (0, dt.useRef)(null);
+      (0, YD.o)(bt, it);
+      const Rt = SD(qt),
+        zt = null !== (jt = nt.displayName) && void 0 !== jt ? jt : bt,
+        lt = (0, lD.e)((() => {
+          (0, zD.f)();
+          const tt = (0, YD.i)(bt);
+          void 0 !== tt && (0, BD.h)((0, YD.e)(tt))
         })),
-        [Xb] = (0, eb.useState)(lg.k);
-      return (0, Ob.jsxs)("div", {
-        className: pb()("StoreTile StorePackTile", fg[Eb.tier], {
-          StorePackTileOwned: "owned" === Hb,
-          StorePackTileRecipientOwns: "recipientOwns" === Hb,
-          StoreTileGift: mb
+        [Bt] = (0, dt.useState)(QD.f);
+      return (0, Vt.jsxs)("div", {
+        className: Kt()("StoreTile StorePackTile", mD[nt.tier], {
+          StorePackTileOwned: "owned" === qt,
+          StorePackTileRecipientOwns: "recipientOwns" === qt,
+          StoreTileGift: Rt
         }),
-        ...Dg(hb),
-        ref: sb,
-        "data-store-item": Mb,
-        onClick: Lb,
-        onPointerMove: bb => {
-          "mouse" !== bb.pointerType || 0 === bb.movementX && 0 === bb.movementY || Xb || zb.start()
+        ...MD(zt),
+        ref: it,
+        "data-store-item": bt,
+        onClick: Ct,
+        onPointerMove: tt => {
+          "mouse" !== tt.pointerType || 0 === tt.movementX && 0 === tt.movementY || Bt || lt.start()
         },
-        onPointerLeave: zb.cancel,
-        children: [Fb && (0, Ob.jsx)(Fb, {
+        onPointerLeave: lt.cancel,
+        children: [ot && (0, Vt.jsx)(ot, {
           simple: !0
-        }), (0, Ob.jsx)("div", {
+        }), (0, Vt.jsx)("div", {
           className: "StorePackCharacters",
-          children: Bb.map((bb => (0, Ob.jsx)("div", {
+          children: rt.map((tt => (0, Vt.jsx)("div", {
             className: "StorePackCharacter",
             style: {
-              backgroundImage: `url(${(0,Ig.j)(bb)})`
+              backgroundImage: `url(${(0,JD.j)(tt)})`
             }
-          }, bb)))
-        }), (0, Ob.jsx)("div", {
+          }, tt)))
+        }), (0, Vt.jsx)("div", {
           className: "StoreTileScrim"
-        }), mb && (0, Ob.jsx)("div", {
+        }), Rt && (0, Vt.jsx)("div", {
           className: "StoreGiftRibbon"
-        }), (0, Ob.jsx)(Kg.e, {
-          pack: Mb,
-          className: pb()({
-            PackAnimatedBadgeBesideRibbon: mb
+        }), (0, Vt.jsx)(vD.d, {
+          pack: bt,
+          className: Kt()({
+            PackAnimatedBadgeBesideRibbon: Rt
           })
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "StoreTileContent",
-          children: [(0, Ob.jsx)("div", {
+          children: [(0, Vt.jsx)("div", {
             className: "StoreTileTitle",
-            children: hb
-          }), (0, Ob.jsxs)("div", {
+            children: zt
+          }), (0, Vt.jsxs)("div", {
             className: "StoreTileMeta",
-            children: [(0, Ob.jsx)(jg.b, {
-              tier: Eb.tier
-            }), " \xb7 ", Cb("store:itemCount", {
-              count: (0, IH.l)(Mb)
-            }), "owned" === Hb && (0, Ob.jsxs)("span", {
+            children: [(0, Vt.jsx)(ND.b, {
+              tier: nt.tier
+            }), " \xb7 ", Tt("store:itemCount", {
+              count: (0, Vq.n)(bt)
+            }), "owned" === qt && (0, Vt.jsxs)("span", {
               className: "StoreTileOwned",
-              children: [" \xb7 ", (0, Ob.jsx)(gb.b, {
+              children: [" \xb7 ", (0, Vt.jsx)(Dt.d, {
                 name: "check"
-              }), " ", Cb("general:owned")]
+              }), " ", Tt("general:owned")]
             })]
-          }), (0, Ob.jsx)(Zg, {
-            state: Hb,
-            item: Mb,
-            price: (0, iV.e)(Mb),
-            busy: lb,
-            onAct: Ib,
-            onNeedRecipient: Ub,
-            onLogin: tb
+          }), (0, Vt.jsx)(sD, {
+            state: qt,
+            item: bt,
+            price: (0, EW.c)(bt),
+            busy: Qt,
+            onAct: Jt,
+            onNeedRecipient: pt,
+            onLogin: It
           })]
         })]
       })
     }
-    var Wg = Mb(1741),
-      Jg = Mb(4976),
-      Sg = Mb(4478),
-      Ng = Mb(5076),
-      vg = Mb(35358),
-      Qg = Mb(5003);
-    const Gg = {
-      cape: Nb.d.cape
+    var UD = bt(1661),
+      GD = bt(4843),
+      xD = bt(4343),
+      hD = bt(4956),
+      ZD = bt(35488),
+      PD = bt(4876);
+    const uD = {
+      cape: ht.c.cape
     };
 
-    function qg(bb) {
-      var wb, Mb;
+    function gD(tt) {
+      var jt, bt;
       let {
-        wearer: Hb,
-        active: gb,
-        tryOn: lb = Gg,
-        framing: Lb = "store",
-        glow: Ib = !0,
-        turnable: Ub = !1,
-        className: tb
-      } = bb;
+        wearer: qt,
+        active: Dt,
+        tryOn: Qt = uD,
+        framing: Ct = "store",
+        glow: Jt = !0,
+        turnable: pt = !1,
+        className: It
+      } = tt;
       const {
-        t: Cb
-      } = (0, Vb.C)(), Eb = (0, eb.useRef)(null), [Fb] = (0, eb.useState)(lg.k), Bb = function(bb) {
-        const [wb, Mb] = (0, eb.useState)(!1);
-        return (0, eb.useEffect)((() => {
-          const wb = new IntersectionObserver((bb => {
-            Mb(bb[bb.length - 1].isIntersecting)
+        t: Tt
+      } = (0, Wt.J)(), nt = (0, dt.useRef)(null), [ot] = (0, dt.useState)(QD.f), rt = function(tt) {
+        const [jt, bt] = (0, dt.useState)(!1);
+        return (0, dt.useEffect)((() => {
+          const jt = new IntersectionObserver((tt => {
+            bt(tt[tt.length - 1].isIntersecting)
           }));
-          return wb.observe(bb.current), () => {
-            wb.disconnect()
+          return jt.observe(tt.current), () => {
+            jt.disconnect()
           }
-        }), [bb]), wb
-      }(Eb), sb = (0, Qg.h)("storeRank"), mb = null !== (wb = Hb.name) && void 0 !== wb ? wb : Cb(Hb.gift ? "store:hyperWearerFriend" : "store:hyperWearerYou"), hb = null !== (Mb = Hb.cosmetics) && void 0 !== Mb ? Mb : {}, zb = `${mb}|${JSON.stringify(hb)}`, Xb = gb && Bb && !Fb && !sb, [xb, jb] = (0, eb.useState)(null);
-      Xb || null === xb || jb(null);
-      const Kb = Xb && xb === zb;
-      return (0, Ob.jsxs)("div", {
-        ref: Eb,
-        className: pb()("HyperRankStage", tb, {
-          HyperRankStageDrawn: Kb
+        }), [tt]), jt
+      }(nt), it = (0, PD.e)("storeRank"), Rt = null !== (jt = qt.name) && void 0 !== jt ? jt : Tt(qt.gift ? "store:hyperWearerFriend" : "store:hyperWearerYou"), zt = null !== (bt = qt.cosmetics) && void 0 !== bt ? bt : {}, lt = `${Rt}|${JSON.stringify(zt)}`, Bt = Dt && rt && !ot && !it, [Yt, Nt] = (0, dt.useState)(null);
+      Bt || null === Yt || Nt(null);
+      const vt = Bt && Yt === lt;
+      return (0, Vt.jsxs)("div", {
+        ref: nt,
+        className: Kt()("HyperRankStage", It, {
+          HyperRankStageDrawn: vt
         }),
-        children: [Ib && (0, Ob.jsx)("div", {
+        children: [Jt && (0, Vt.jsx)("div", {
           className: "HyperRankStageGlow"
-        }), (0, Ob.jsx)(vb.c, {
+        }), (0, Vt.jsx)(Zt.d, {
           className: "HyperRankStageStandIn"
-        }), Xb && (0, Ob.jsx)(ag, {
-          name: mb,
-          cosmetics: hb,
-          tryOn: lb,
-          framing: Lb,
-          turnable: Ub,
+        }), Bt && (0, Vt.jsx)(XD, {
+          name: Rt,
+          cosmetics: zt,
+          tryOn: Qt,
+          framing: Ct,
+          turnable: pt,
           onDrawn: () => {
-            jb(zb)
+            Nt(lt)
           }
-        }, zb), (0, Ob.jsx)("div", {
+        }, lt), (0, Vt.jsx)("div", {
           className: "HyperRankStageFloor"
         })]
       })
     }
 
-    function ag(bb) {
+    function XD(tt) {
       let {
-        name: wb,
-        cosmetics: Mb,
-        tryOn: Hb,
-        framing: Vb,
-        turnable: gb,
-        onDrawn: lb
-      } = bb;
-      const Lb = (0, eb.useRef)(null),
-        Ib = (0, eb.useRef)(0),
-        Ub = (0, eb.useRef)(null),
-        tb = (0, eb.useMemo)((() => {
-          var bb;
+        name: jt,
+        cosmetics: bt,
+        tryOn: qt,
+        framing: Wt,
+        turnable: Dt,
+        onDrawn: Qt
+      } = tt;
+      const Ct = (0, dt.useRef)(null),
+        Jt = (0, dt.useRef)(0),
+        pt = (0, dt.useRef)(null),
+        It = (0, dt.useMemo)((() => {
+          var tt;
           return {
-            name: wb,
-            ranks: [Nb.d.rank],
-            nameColour: null !== (bb = Mb.nameColour) && void 0 !== bb ? bb : Og.d
+            name: jt,
+            ranks: [ht.c.rank],
+            nameColour: null !== (tt = bt.nameColour) && void 0 !== tt ? tt : VD.e
           }
-        }), [wb, Mb.nameColour]),
-        Cb = bb => {
-          var wb;
-          (null === (wb = Ub.current) || void 0 === wb ? void 0 : wb.pointerId) === bb.pointerId && (Ub.current = null)
+        }), [jt, bt.nameColour]),
+        Tt = tt => {
+          var jt;
+          (null === (jt = pt.current) || void 0 === jt ? void 0 : jt.pointerId) === tt.pointerId && (pt.current = null)
         },
-        Eb = gb ? {
-          onPointerDown: bb => {
-            0 === bb.button && (Ub.current = {
-              pointerId: bb.pointerId,
-              x: bb.clientX
-            }, bb.currentTarget.setPointerCapture(bb.pointerId))
+        nt = Dt ? {
+          onPointerDown: tt => {
+            0 === tt.button && (pt.current = {
+              pointerId: tt.pointerId,
+              x: tt.clientX
+            }, tt.currentTarget.setPointerCapture(tt.pointerId))
           },
-          onPointerMove: bb => {
-            var wb;
-            const Mb = Ub.current;
-            (null === Mb || void 0 === Mb ? void 0 : Mb.pointerId) === bb.pointerId && (Ib.current -= (bb.clientX - Mb.x) * vg.b, Mb.x = bb.clientX, null === (wb = Lb.current) || void 0 === wb || wb.turnCamera(Ib.current))
+          onPointerMove: tt => {
+            var jt;
+            const bt = pt.current;
+            (null === bt || void 0 === bt ? void 0 : bt.pointerId) === tt.pointerId && (Jt.current -= (tt.clientX - bt.x) * ZD.d, bt.x = tt.clientX, null === (jt = Ct.current) || void 0 === jt || jt.turnCamera(Jt.current))
           },
-          onPointerUp: Cb,
-          onPointerCancel: Cb
+          onPointerUp: Tt,
+          onPointerCancel: Tt
         } : {};
-      return (0, Ob.jsx)("div", {
-        className: pb()("HyperRankStageLive", {
-          HyperRankStageTurnable: gb
+      return (0, Vt.jsx)("div", {
+        className: Kt()("HyperRankStageLive", {
+          HyperRankStageTurnable: Dt
         }),
-        ...Eb,
-        children: (0, Ob.jsx)(eb.Suspense, {
+        ...nt,
+        children: (0, Vt.jsx)(dt.Suspense, {
           fallback: null,
-          children: (0, Ob.jsx)(hg.e, {
-            ref: Lb,
+          children: (0, Vt.jsx)(zD.b, {
+            ref: Ct,
             owner: "storeRank",
-            framing: Vb,
-            forcedCosmetics: Hb,
-            nametag: tb,
+            framing: Wt,
+            forcedCosmetics: qt,
+            nametag: It,
             onReady: () => {
-              var bb;
-              null === (bb = Lb.current) || void 0 === bb || bb.setAllCosmetics(Mb)
+              var tt;
+              null === (tt = Ct.current) || void 0 === tt || tt.setAllCosmetics(bt)
             },
-            onDrawn: lb
+            onDrawn: Qt
           })
         })
       })
     }
-    var ig = Mb(5080);
+    var ED = bt(4963);
 
-    function ug(bb) {
-      var wb;
-      return null !== (wb = (0, LH.k)(bb)) && void 0 !== wb ? wb : LH.p[LH.p.length - 1]
+    function FD(tt) {
+      var jt;
+      return null !== (jt = (0, Jq.j)(tt)) && void 0 !== jt ? jt : Jq.n[Jq.n.length - 1]
     }
 
-    function dg(bb, wb) {
-      return bb.tiers.flatMap((bb => {
-        var Mb;
-        return null !== (Mb = bb[wb]) && void 0 !== Mb ? Mb : []
+    function yD(tt, jt) {
+      return tt.tiers.flatMap((tt => {
+        var bt;
+        return null !== (bt = tt[jt]) && void 0 !== bt ? bt : []
       }))
     }
 
-    function Pg(bb) {
-      const wb = dg(bb, "hyper");
-      return wb.filter((bb => "cosmetic" === bb.kind && !(0, Ng.u)(bb, wb)))
+    function LD(tt) {
+      const jt = yD(tt, "hyper");
+      return jt.filter((tt => "cosmetic" === tt.kind && !(0, hD.r)(tt, jt)))
     }
 
-    function ng(bb, wb) {
-      const Mb = dg(bb, wb).find((bb => "xpBoost" === bb.kind));
-      return "xpBoost" === (null === Mb || void 0 === Mb ? void 0 : Mb.kind) ? Mb : null
+    function kD(tt, jt) {
+      const bt = yD(tt, jt).find((tt => "xpBoost" === tt.kind));
+      return "xpBoost" === (null === bt || void 0 === bt ? void 0 : bt.kind) ? bt : null
     }
 
-    function yg(bb) {
+    function fD(tt) {
       return [{
         id: "colourfulNames",
         icon: "palette",
-        title: (0, Ob.jsx)(cg, {
-          text: bb("store:colourfulNames")
+        title: (0, Vt.jsx)(HD, {
+          text: tt("store:colourfulNames")
         }),
-        detail: bb("store:perkColourfulNamesDetail")
+        detail: tt("store:perkColourfulNamesDetail")
       }, {
         id: "capes",
         icon: "shirt",
-        title: bb("store:perkCapes"),
-        detail: bb("store:perkCapesDetail")
+        title: tt("store:perkCapes"),
+        detail: tt("store:perkCapesDetail")
       }, {
         id: "nametag",
         icon: "user",
-        title: bb("store:perkNametag", {
-          rank: bb((0, vb.q)(Nb.d.id).nameKey)
+        title: tt("store:perkNametag", {
+          rank: tt((0, Zt.m)(ht.c.id).nameKey)
         }),
-        detail: bb("store:perkNametagDetail")
+        detail: tt("store:perkNametagDetail")
       }, {
         id: "noAdverts",
         icon: "eye-slash",
-        title: bb("store:perkNoAdverts"),
-        detail: bb("store:perkNoAdvertsDetail")
+        title: tt("store:perkNoAdverts"),
+        detail: tt("store:perkNoAdvertsDetail")
       }, {
         id: "friends",
         icon: "user-group",
-        title: bb("store:perkFriends", {
-          count: (0, Cw.c)([Nb.d.rank])
+        title: tt("store:perkFriends", {
+          count: (0, Tj.c)([ht.c.rank])
         }),
-        detail: bb("store:perkFriendsDetail", {
-          count: (0, Cw.c)([])
+        detail: tt("store:perkFriendsDetail", {
+          count: (0, Tj.c)([])
         })
       }]
     }
 
-    function og() {
+    function wD() {
       const {
-        t: bb
-      } = (0, Vb.C)(), wb = [{
+        t: tt
+      } = (0, Wt.J)(), jt = [{
         id: "battlePass",
         icon: "crown",
-        title: bb("store:perkBattlePassTrack")
-      }, ...yg(bb)];
-      return (0, Ob.jsx)("ul", {
+        title: tt("store:perkBattlePassTrack")
+      }, ...fD(tt)];
+      return (0, Vt.jsx)("ul", {
         className: "HyperRankTilePerks",
-        children: wb.map((bb => (0, Ob.jsxs)("li", {
-          children: [(0, Ob.jsx)("span", {
+        children: jt.map((tt => (0, Vt.jsxs)("li", {
+          children: [(0, Vt.jsx)("span", {
             className: "HyperRankPerkIcon",
-            children: (0, Ob.jsx)(gb.b, {
-              name: bb.icon
+            children: (0, Vt.jsx)(Dt.d, {
+              name: tt.icon
             })
-          }), bb.title]
-        }, bb.id)))
+          }), tt.title]
+        }, tt.id)))
       })
     }
 
-    function Tg() {
+    function AD() {
       const {
-        t: bb
-      } = (0, Vb.C)();
-      return (0, Ob.jsxs)("div", {
+        t: tt
+      } = (0, Wt.J)();
+      return (0, Vt.jsxs)("div", {
         className: "HyperRankPerkTiles",
-        children: [(0, Ob.jsx)(kg, {}), yg(bb).map((bb => (0, Ob.jsxs)("div", {
+        children: [(0, Vt.jsx)(ta, {}), fD(tt).map((tt => (0, Vt.jsxs)("div", {
           className: "HyperRankPerkTile",
-          children: [(0, Ob.jsx)("span", {
+          children: [(0, Vt.jsx)("span", {
             className: "HyperRankPerkIcon",
-            children: (0, Ob.jsx)(gb.b, {
-              name: bb.icon
+            children: (0, Vt.jsx)(Dt.d, {
+              name: tt.icon
             })
-          }), (0, Ob.jsxs)("div", {
+          }), (0, Vt.jsxs)("div", {
             className: "HyperRankPerkText",
-            children: [(0, Ob.jsx)("b", {
-              children: bb.title
-            }), (0, Ob.jsx)("small", {
-              children: bb.detail
+            children: [(0, Vt.jsx)("b", {
+              children: tt.title
+            }), (0, Vt.jsx)("small", {
+              children: tt.detail
             })]
           })]
-        }, bb.id)))]
+        }, tt.id)))]
       })
     }
 
-    function kg() {
+    function ta() {
       const {
-        t: bb,
-        selectedLanguage: wb
-      } = (0, Vb.C)(), Mb = ug(Date.now()), eb = Pg(Mb), Hb = function(bb) {
-        return Pg(bb).filter((bb => null !== (0, Ng.p)(bb) || null !== (0, Ng.r)(bb))).reverse()
-      }(Mb).slice(0, 4), pb = ng(Mb, "hyper"), lb = ng(Mb, "free"), Lb = (0, Vb.e)(wb.code, "store:battlePassTiersEnds", Mb.endsAtMs, {
+        t: tt,
+        selectedLanguage: jt
+      } = (0, Wt.J)(), bt = FD(Date.now()), dt = LD(bt), qt = function(tt) {
+        return LD(tt).filter((tt => null !== (0, hD.o)(tt) || null !== (0, hD.q)(tt))).reverse()
+      }(bt).slice(0, 4), Kt = kD(bt, "hyper"), Qt = kD(bt, "free"), Ct = (0, Wt.h)(jt.code, "store:battlePassTiersEnds", bt.endsAtMs, {
         month: "long",
         day: "numeric"
       });
-      return (0, Ob.jsxs)("div", {
+      return (0, Vt.jsxs)("div", {
         className: "HyperRankPerkTile HyperRankBattlePassPerk",
-        children: [(0, Ob.jsx)("span", {
+        children: [(0, Vt.jsx)("span", {
           className: "HyperRankPerkIcon",
-          children: (0, Ob.jsx)(gb.b, {
+          children: (0, Vt.jsx)(Dt.d, {
             name: "crown"
           })
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "HyperRankPerkText",
-          children: [(0, Ob.jsx)("b", {
-            children: bb("store:battlePassSeason", {
-              season: Mb.seasonNumber
+          children: [(0, Vt.jsx)("b", {
+            children: tt("store:battlePassSeason", {
+              season: bt.seasonNumber
             })
-          }), (0, Ob.jsx)("small", {
-            children: bb("store:battlePassTiersEnds", {
-              tiers: Mb.tierCount,
-              date: Lb
+          }), (0, Vt.jsx)("small", {
+            children: tt("store:battlePassTiersEnds", {
+              tiers: bt.tierCount,
+              date: Ct
             })
           })]
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "HyperRankBattlePassRewards",
-          children: [(0, Ob.jsx)("span", {
+          children: [(0, Vt.jsx)("span", {
             className: "HyperRankBattlePassCount",
-            children: 1 === eb.length ? bb("store:battlePassOneCosmetic") : bb("store:battlePassCosmetics", {
-              count: eb.length
+            children: 1 === dt.length ? tt("store:battlePassOneCosmetic") : tt("store:battlePassCosmetics", {
+              count: dt.length
             })
-          }), (0, Ob.jsxs)("div", {
+          }), (0, Vt.jsxs)("div", {
             className: "HyperRankBattlePassFeatured",
-            children: [Hb.map((wb => (0, Ob.jsx)("span", {
+            children: [qt.map((jt => (0, Vt.jsx)("span", {
               className: "HyperRankBattlePassReward",
-              title: (0, Ng.g)(wb, bb),
-              children: (0, Ob.jsx)(ig.b, {
-                reward: wb
+              title: (0, hD.i)(jt, tt),
+              children: (0, Vt.jsx)(ED.b, {
+                reward: jt
               })
-            }, wb.id))), eb.length > Hb.length && (0, Ob.jsx)("span", {
+            }, jt.id))), dt.length > qt.length && (0, Vt.jsx)("span", {
               className: "HyperRankBattlePassReward HyperRankBattlePassMore",
-              children: bb("store:battlePassMore", {
-                count: eb.length - Hb.length
+              children: tt("store:battlePassMore", {
+                count: dt.length - qt.length
               })
             })]
           })]
-        }), (0, Ob.jsxs)("ul", {
+        }), (0, Vt.jsxs)("ul", {
           className: "HyperRankBattlePassFacts",
-          children: [pb && lb && (0, Ob.jsxs)("li", {
-            children: [(0, Ob.jsx)(gb.b, {
+          children: [Kt && Qt && (0, Vt.jsxs)("li", {
+            children: [(0, Vt.jsx)(Dt.d, {
               name: "angles-up"
-            }), bb("store:battlePassXp", {
-              multiplier: pb.multiplier,
-              minutes: pb.minutes,
-              freeMinutes: lb.minutes
+            }), tt("store:battlePassXp", {
+              multiplier: Kt.multiplier,
+              minutes: Kt.minutes,
+              freeMinutes: Qt.minutes
             })]
-          }), (0, Ob.jsxs)("li", {
-            children: [(0, Ob.jsx)(gb.b, {
+          }), (0, Vt.jsxs)("li", {
+            children: [(0, Vt.jsx)(Dt.d, {
               name: "lock-open"
-            }), bb("store:battlePassUnlockAtOnce")]
+            }), tt("store:battlePassUnlockAtOnce")]
           })]
         })]
       })
     }
-    const bl = ["snowmanSet", "skis", "reindeerPet"];
+    const ja = ["snowmanSet", "skis", "reindeerPet"];
 
-    function wl() {
-      const bb = ug(Date.now()),
-        wb = {};
-      let Mb = 0;
-      for (const Hb of bb.tiers) {
-        const bb = Hb.hyper;
-        var eb;
-        if ("cosmetic" === (null === bb || void 0 === bb ? void 0 : bb.kind) && bl.includes(bb.id)) Object.assign(wb, null === (eb = (0, Ng.n)(bb)) || void 0 === eb ? void 0 : eb.cosmetics), Mb++
+    function ba() {
+      const tt = FD(Date.now()),
+        jt = {};
+      let bt = 0;
+      for (const qt of tt.tiers) {
+        const tt = qt.hyper;
+        var dt;
+        if ("cosmetic" === (null === tt || void 0 === tt ? void 0 : tt.kind) && ja.includes(tt.id)) Object.assign(jt, null === (dt = (0, hD.n)(tt)) || void 0 === dt ? void 0 : dt.cosmetics), bt++
       }
-      return Mb < bl.length && console.warn(`Hyper Rank's page wears ${Mb} of its ${bl.length} rewards: ${bb.seasonId} lacks the others`), {
-        ...wb,
-        cape: Nb.d.cape
+      return bt < ja.length && console.warn(`Hyper Rank's page wears ${bt} of its ${ja.length} rewards: ${tt.seasonId} lacks the others`), {
+        ...jt,
+        cape: ht.c.cape
       }
     }
 
-    function Ml(bb) {
+    function da(tt) {
       let {
-        wearer: wb
-      } = bb;
-      const Mb = (0, eb.useMemo)(wl, []);
-      return (0, Ob.jsx)(qg, {
+        wearer: jt
+      } = tt;
+      const bt = (0, dt.useMemo)(ba, []);
+      return (0, Vt.jsx)(gD, {
         className: "HyperRankShowcase",
-        wearer: wb,
+        wearer: jt,
         active: !0,
-        tryOn: Mb,
+        tryOn: bt,
         framing: "showcase",
         glow: !1,
         turnable: !0
       })
     }
-    const el = Mb.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
+    const qa = bt.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
 
-    function Hl() {
-      (0, Xg.g)(el, {
+    function Ka() {
+      (0, BD.h)(qa, {
         lowPriority: !1
       })
     }
 
-    function pl() {
+    function Wa() {
       const {
-        t: bb
-      } = (0, Vb.C)(), [wb, Mb] = (0, eb.useState)("starting"), Hb = (0, eb.useRef)(null), pb = (0, gM.d)(), lb = (0, eb.useRef)(null), Ib = (0, eb.useCallback)((() => {
-        const bb = Hb.current;
-        null !== bb.error && bb.load();
-        const wb = bb.play();
-        lb.current = wb, wb.catch((bb => {
-          (0, Jg.e)("Failed to play Super Rank video", bb), pb.current && lb.current === wb && Mb("failed")
+        t: tt
+      } = (0, Wt.J)(), [jt, bt] = (0, dt.useState)("starting"), qt = (0, dt.useRef)(null), Kt = (0, Db.e)(), Qt = (0, dt.useRef)(null), Jt = (0, dt.useCallback)((() => {
+        const tt = qt.current;
+        null !== tt.error && tt.load();
+        const jt = tt.play();
+        Qt.current = jt, jt.catch((tt => {
+          (0, GD.c)("Failed to play Super Rank video", tt), Kt.current && Qt.current === jt && bt("failed")
         }))
-      }), [pb]);
-      return (0, eb.useEffect)((() => {
-        const bb = Hb.current;
-        let wb;
+      }), [Kt]);
+      return (0, dt.useEffect)((() => {
+        const tt = qt.current;
+        let jt;
 
-        function Mb() {
-          clearTimeout(wb), wb = setTimeout(Ib, 3e3)
+        function bt() {
+          clearTimeout(jt), jt = setTimeout(Jt, 3e3)
         }
-        return Ib(), bb.addEventListener("ended", Mb), () => {
-          clearTimeout(wb), bb.removeEventListener("ended", Mb)
+        return Jt(), tt.addEventListener("ended", bt), () => {
+          clearTimeout(jt), tt.removeEventListener("ended", bt)
         }
-      }), [Ib]), (0, Ob.jsxs)("div", {
+      }), [Jt]), (0, Vt.jsxs)("div", {
         className: "StoreSuperRankVideo",
-        children: [(0, Ob.jsx)("video", {
-          ref: Hb,
-          src: `${Dw.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
-          poster: el,
+        children: [(0, Vt.jsx)("video", {
+          ref: qt,
+          src: `${Mj.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
+          poster: qa,
           muted: !0,
           playsInline: !0,
-          controls: "playing" === wb,
+          controls: "playing" === jt,
           onPlaying: () => {
-            Mb("playing")
+            bt("playing")
           },
           onError: () => {
-            Mb("failed")
+            bt("failed")
           }
-        }), ("failed" === wb || "loading" === wb) && (0, Ob.jsx)("div", {
+        }), ("failed" === jt || "loading" === jt) && (0, Vt.jsx)("div", {
           className: "StoreSuperRankPlay",
-          children: (0, Ob.jsx)(Lb.f, {
-            ariaLabel: bb("general:play"),
-            loading: "loading" === wb,
+          children: (0, Vt.jsx)(Ct.f, {
+            ariaLabel: tt("general:play"),
+            loading: "loading" === jt,
             onClick: () => {
-              Mb("loading"), Ib()
+              bt("loading"), Jt()
             },
             touchPressOn: "pointerup",
-            children: (0, Ob.jsx)(gb.b, {
+            children: (0, Vt.jsx)(Dt.d, {
               name: "play"
             })
           })
@@ -7494,76 +7494,76 @@ export const modules = {
       })
     }
 
-    function Vl(bb) {
+    function Da(tt) {
       let {
-        tierId: wb,
-        wearer: Mb,
-        onBack: eb,
-        cta: Hb,
-        recipient: gb,
-        afterCta: lb
-      } = bb;
+        tierId: jt,
+        wearer: bt,
+        onBack: dt,
+        cta: qt,
+        recipient: Dt,
+        afterCta: Qt
+      } = tt;
       const {
-        t: Ib
-      } = (0, Vb.C)(), Ub = "hyper" === (0, vb.q)(wb).look;
-      return (0, Ob.jsxs)("div", {
-        className: pb()("StoreSuperRankDetail", {
-          StoreHyperRankDetail: Ub
+        t: Jt
+      } = (0, Wt.J)(), pt = "hyper" === (0, Zt.m)(jt).look;
+      return (0, Vt.jsxs)("div", {
+        className: Kt()("StoreSuperRankDetail", {
+          StoreHyperRankDetail: pt
         }),
-        children: [(0, Ob.jsxs)("div", {
+        children: [(0, Vt.jsxs)("div", {
           className: "StoreDetailHeader",
-          children: [(0, Ob.jsx)(Lb.b, {
+          children: [(0, Vt.jsx)(Ct.d, {
             className: "StoreDetailBackButton",
-            onClick: eb,
+            onClick: dt,
             padBack: !0,
-            children: Ib("general:back")
-          }), (0, Ob.jsx)("div", {
+            children: Jt("general:back")
+          }), (0, Vt.jsx)("div", {
             className: "StoreTileTitle StoreSuperRankTitle",
-            children: (0, Ob.jsx)(vb.j, {
-              tierId: wb
+            children: (0, Vt.jsx)(Zt.h, {
+              tierId: jt
             })
-          }), gb]
-        }), (0, Ob.jsxs)("div", {
+          }), Dt]
+        }), (0, Vt.jsxs)("div", {
           className: "StoreSuperRankDetailBody",
-          children: [Ub && (0, Ob.jsx)(Ml, {
-            wearer: Mb
-          }), !Ub && (0, Ob.jsx)(pl, {}), (0, Ob.jsxs)("div", {
+          children: [pt && (0, Vt.jsx)(da, {
+            wearer: bt
+          }), !pt && (0, Vt.jsx)(Wa, {}), (0, Vt.jsxs)("div", {
             className: "StoreSuperRankDetailSide",
-            children: [Ub && (0, Ob.jsx)(Tg, {}), !Ub && (0, Ob.jsx)("div", {
+            children: [pt && (0, Vt.jsx)(AD, {}), !pt && (0, Vt.jsx)("div", {
               className: "StoreSuperRankDetailTable",
-              children: (0, Ob.jsx)(Sg.d, {
-                tierId: wb
+              children: (0, Vt.jsx)(xD.d, {
+                tierId: jt
               })
-            }), (0, Ob.jsxs)("div", {
+            }), (0, Vt.jsxs)("div", {
               className: "StoreTileActions",
-              children: [Hb, lb]
+              children: [qt, Qt]
             })]
           })]
         })]
       })
     }
-    var gl = Mb(4357),
-      ll = Mb(3822);
+    var aa = bt(4200),
+      Qa = bt(3702);
 
-    function Ll() {
+    function Ca() {
       const {
-        t: bb
-      } = (0, Vb.C)();
-      return (0, Ob.jsx)("div", {
+        t: tt
+      } = (0, Wt.J)();
+      return (0, Vt.jsx)("div", {
         className: "SmallTextBold",
-        children: bb("payments:legalDocumentLoadFailed")
+        children: tt("payments:legalDocumentLoadFailed")
       })
     }
-    const Il = (0, eb.lazy)((() => (0, ll.c)(Promise.all([Mb.e(146), Mb.e(712)]).then((() => Mb(7709))), (bb => bb.default), Ll))),
-      Ol = (0, eb.lazy)((() => (0, ll.c)(Mb.e(148).then((() => Mb(7727))), (bb => bb.default), Ll)));
+    const Ja = (0, dt.lazy)((() => (0, Qa.d)(Promise.all([bt.e(146), bt.e(712)]).then((() => bt(7470))), (tt => tt.default), Ca))),
+      Va = (0, dt.lazy)((() => (0, Qa.d)(bt.e(148).then((() => bt(7496))), (tt => tt.default), Ca)));
 
-    function Ul(bb, wb) {
-      bb.preventDefault(), Hw.NotificationProvider.showCustomPopup({
-        body: (0, Ob.jsx)("div", {
+    function pa(tt, jt) {
+      tt.preventDefault(), Kj.NotificationProvider.showCustomPopup({
+        body: (0, Vt.jsx)("div", {
           className: "AppLegalDocument",
-          children: (0, Ob.jsx)(eb.Suspense, {
-            fallback: (0, Ob.jsx)(Xb.c, {}),
-            children: (0, Ob.jsx)(wb, {})
+          children: (0, Vt.jsx)(dt.Suspense, {
+            fallback: (0, Vt.jsx)(Bt.b, {}),
+            children: (0, Vt.jsx)(jt, {})
           })
         }),
         middleScreenPopupClassName: "AppLegalDocumentPopup",
@@ -7571,137 +7571,137 @@ export const modules = {
       })
     }
 
-    function tl(bb) {
+    function Ia(tt) {
       let {
-        price: wb,
-        perks: Mb
-      } = bb;
+        price: jt,
+        perks: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Vb.C)();
-      return (0, Ob.jsxs)("div", {
+        t: dt
+      } = (0, Wt.J)();
+      return (0, Vt.jsxs)("div", {
         className: "StoreSubscriptionTerms",
-        children: [Mb, (0, Ob.jsx)("div", {
+        children: [bt, (0, Vt.jsx)("div", {
           className: "SmallTextLight",
-          children: eb("payments:subscriptionRenewsMonthly", {
-            price: wb
+          children: dt("payments:subscriptionRenewsMonthly", {
+            price: jt
           })
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "StoreSubscriptionTermsLinks SmallTextLight",
-          children: ["mobileIos" === Rb.siteUsed && (0, Ob.jsx)("a", {
+          children: ["mobileIos" === St.siteUsed && (0, Vt.jsx)("a", {
             href: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
             target: "_blank",
             rel: "noreferrer",
-            children: eb("payments:appleTermsOfUse")
-          }), "mobileIos" !== Rb.siteUsed && (0, Ob.jsx)("a", {
+            children: dt("payments:appleTermsOfUse")
+          }), "mobileIos" !== St.siteUsed && (0, Vt.jsx)("a", {
             href: "/terms-of-service",
-            onClick: bb => {
-              Ul(bb, Ol)
+            onClick: tt => {
+              pa(tt, Va)
             },
-            children: eb("homePage:termsOfService")
-          }), (0, Ob.jsx)("a", {
+            children: dt("homePage:termsOfService")
+          }), (0, Vt.jsx)("a", {
             href: "/privacy-policy",
-            onClick: bb => {
-              Ul(bb, Il)
+            onClick: tt => {
+              pa(tt, Ja)
             },
-            children: eb("homePage:privacyPolicy")
+            children: dt("homePage:privacyPolicy")
           })]
         })]
       })
     }
-    var Cl = Mb(4432),
-      El = Mb(4434),
-      Fl = Mb(4325);
+    var Ta = bt(4281),
+      na = bt(4289),
+      oa = bt(4162);
 
-    function Bl(bb) {
+    function ra(tt) {
       const {
-        userContext: wb
-      } = (0, Cb.e)(), {
-        purchaseUnderWay: Mb,
-        notice: Hb,
-        subscribe: pb
-      } = (0, Fl.b)(), [Vb, gb] = (0, eb.useState)(null), [lb, Lb] = (0, eb.useState)(0), Ib = (0, gM.d)(), Ob = wb !== Db.NULL_USER_CONTEXT, Ub = Ob && (wb.mayBuy() || (0, ab.guestsMayBuy)()), tb = null !== Vb && Vb.loadedFor === wb ? Vb.offer : null, Eb = null === Hb || void 0 === Hb ? void 0 : Hb.pendingIntentId, Fb = (0, eb.useRef)(Eb);
+        userContext: jt
+      } = (0, Tt.d)(), {
+        purchaseUnderWay: bt,
+        notice: qt,
+        subscribe: Kt
+      } = (0, oa.e)(), [Wt, Dt] = (0, dt.useState)(null), [Qt, Ct] = (0, dt.useState)(0), Jt = (0, Db.e)(), Vt = jt !== Mt.NULL_USER_CONTEXT, pt = Vt && (jt.mayBuy() || (0, Xt.guestsMayBuy)()), It = null !== Wt && Wt.loadedFor === jt ? Wt.offer : null, nt = null === qt || void 0 === qt ? void 0 : qt.pendingIntentId, ot = (0, dt.useRef)(nt);
 
-      function Bb() {
-        Lb((bb => bb + 1))
+      function rt() {
+        Ct((tt => tt + 1))
       }
-      return (0, eb.useEffect)((() => {
-        void 0 !== Fb.current && void 0 === Eb && Bb(), Fb.current = Eb
-      }), [Eb]), (0, eb.useEffect)((() => {
-        if (!Ob) return;
-        let Mb = !1;
-        return async function(bb, wb) {
+      return (0, dt.useEffect)((() => {
+        void 0 !== ot.current && void 0 === nt && rt(), ot.current = nt
+      }), [nt]), (0, dt.useEffect)((() => {
+        if (!Vt) return;
+        let bt = !1;
+        return async function(tt, jt) {
           const {
-            offering: Mb
-          } = await (0, kb.getBillingClient)().getOfferings(bb), eb = null === Mb || void 0 === Mb ? void 0 : Mb.packages.find(Tb.isPricedPackage);
-          return void 0 === eb ? {
+            offering: bt
+          } = await (0, tj.getBillingClient)().getOfferings(tt), dt = null === bt || void 0 === bt ? void 0 : bt.packages.find(At.isPricedPackage);
+          return void 0 === dt ? {
             kind: "unavailable"
-          } : wb ? {
+          } : jt ? {
             kind: "loaded",
-            pkg: eb,
-            preview: await (0, El.h)(eb.productId)
+            pkg: dt,
+            preview: await (0, na.d)(dt.productId)
           } : {
             kind: "loaded",
-            pkg: eb,
+            pkg: dt,
             preview: {
               kind: "none"
             }
           }
-        }(bb, Ub).catch((wb => (console.error(`Billing: loading the ${bb} subscription or its preview failed:`, wb), {
+        }(tt, pt).catch((jt => (console.error(`Billing: loading the ${tt} subscription or its preview failed:`, jt), {
           kind: "loadFailed"
-        }))).then((bb => {
-          Mb || gb((Mb => "loadFailed" === bb.kind && (null === Mb || void 0 === Mb ? void 0 : Mb.loadedFor) === wb ? Mb : {
-            loadedFor: wb,
-            offer: bb
+        }))).then((tt => {
+          bt || Dt((bt => "loadFailed" === tt.kind && (null === bt || void 0 === bt ? void 0 : bt.loadedFor) === jt ? bt : {
+            loadedFor: jt,
+            offer: tt
           }))
         })), () => {
-          Mb = !0
+          bt = !0
         }
-      }), [bb, wb, Ob, Ub, lb]), {
-        offer: tb,
-        purchaseUnderWay: Mb,
-        notice: Hb,
-        pendingIntentId: Eb,
-        mountedRef: Ib,
-        checkOut: async function(bb) {
-          const Mb = await pb(bb);
-          Ib.current && ("unknownPackage" === Mb.kind && gb({
-            loadedFor: wb,
+      }), [tt, jt, Vt, pt, Qt]), {
+        offer: It,
+        purchaseUnderWay: bt,
+        notice: qt,
+        pendingIntentId: nt,
+        mountedRef: Jt,
+        checkOut: async function(tt) {
+          const bt = await Kt(tt);
+          Jt.current && ("unknownPackage" === bt.kind && Dt({
+            loadedFor: jt,
             offer: {
               kind: "unavailable"
             }
-          }), Bb())
+          }), rt())
         }
       }
     }
 
-    function sl(bb) {
+    function ia(tt) {
       let {
-        onOfferedChange: wb
-      } = bb;
-      return (0, ab.usePurchasesAllowed)() && (0, ab.subscriptionsSold)() ? (0, Ob.jsx)(ml, {
-        onOfferedChange: wb
+        onOfferedChange: jt
+      } = tt;
+      return (0, Xt.usePurchasesAllowed)() && (0, Xt.subscriptionsSold)() ? (0, Vt.jsx)(Ra, {
+        onOfferedChange: jt
       }) : null
     }
 
-    function ml(bb) {
+    function Ra(tt) {
       let {
-        onOfferedChange: wb
-      } = bb;
+        onOfferedChange: jt
+      } = tt;
       const {
-        t: Mb
-      } = (0, Vb.C)(), {
-        offer: Hb,
-        purchaseUnderWay: pb,
-        notice: gb,
-        pendingIntentId: lb,
-        mountedRef: Ib,
-        checkOut: Ub
-      } = Bl((0, vb.q)(Nb.d.id).placementId), [tb, Cb] = (0, eb.useState)(!1), Eb = null === Hb || "loaded" === Hb.kind && "refused" !== Hb.preview.kind;
-      if ((0, eb.useEffect)((() => {
-          wb(Eb)
-        }), [Eb]), null === Hb || "unavailable" === Hb.kind) return null;
-      if ("loadFailed" === Hb.kind) return (0, Ob.jsx)(gl.h, {
+        t: bt
+      } = (0, Wt.J)(), {
+        offer: qt,
+        purchaseUnderWay: Kt,
+        notice: Dt,
+        pendingIntentId: Qt,
+        mountedRef: Jt,
+        checkOut: pt
+      } = ra((0, Zt.m)(ht.c.id).placementId), [It, Tt] = (0, dt.useState)(!1), nt = null === qt || "loaded" === qt.kind && "refused" !== qt.preview.kind;
+      if ((0, dt.useEffect)((() => {
+          jt(nt)
+        }), [nt]), null === qt || "unavailable" === qt.kind) return null;
+      if ("loadFailed" === qt.kind) return (0, Vt.jsx)(aa.f, {
         notice: {
           kind: "error",
           key: "payments:subscriptionLoadFailed"
@@ -7709,595 +7709,595 @@ export const modules = {
         className: "StoreSubscribe SmallTextBold"
       });
       const {
-        pkg: Fb,
-        preview: sb
-      } = Hb;
-      if ("refused" === sb.kind) return (0, Ob.jsx)(gl.h, {
+        pkg: ot,
+        preview: it
+      } = qt;
+      if ("refused" === it.kind) return (0, Vt.jsx)(aa.f, {
         notice: {
           kind: "error",
           key: "payments:subscribeRefusedGemRank",
           values: {
-            date: new Date(sb.until).toLocaleDateString()
+            date: new Date(it.until).toLocaleDateString()
           }
         },
         className: "StoreSubscribe SmallTextBold"
       });
-      const mb = (0, pw.f)(Fb);
-      return (0, Ob.jsxs)("div", {
+      const Rt = (0, Wj.g)(ot);
+      return (0, Vt.jsxs)("div", {
         className: "StoreSubscribe",
-        onClick: bb => {
-          bb.stopPropagation()
+        onClick: tt => {
+          tt.stopPropagation()
         },
-        children: [(0, Ob.jsx)(gl.h, {
-          notice: gb,
+        children: [(0, Vt.jsx)(aa.f, {
+          notice: Dt,
           className: "SmallTextBold"
-        }), (0, Ob.jsx)(gl.d, {
+        }), (0, Vt.jsx)(aa.b, {
           className: "SmallTextBold"
-        }), (0, Ob.jsx)("div", {
+        }), (0, Vt.jsx)("div", {
           className: "StoreCta",
-          children: (0, Ob.jsx)(Lb.y, {
+          children: (0, Vt.jsx)(Ct.v, {
             className: "StoreSubscribeButton",
             onClick: () => {
-              !async function(bb, wb) {
-                if ("refund" === wb.kind) {
-                  Cb(!0);
-                  const bb = await (0, Cl.d)(wb, null);
-                  if (!Ib.current) return;
-                  if (Cb(!1), !bb) return
+              !async function(tt, jt) {
+                if ("refund" === jt.kind) {
+                  Tt(!0);
+                  const tt = await (0, Ta.b)(jt, null);
+                  if (!Jt.current) return;
+                  if (Tt(!1), !tt) return
                 }
-                await Ub(bb)
-              }(Fb, sb)
+                await pt(tt)
+              }(ot, it)
             },
-            disabled: void 0 !== lb,
-            loading: pb || tb,
+            disabled: void 0 !== Qt,
+            loading: Kt || It,
             analyticsClick: {
               id: "store.buy",
               value: "subscription"
             },
-            children: (0, Ob.jsx)("span", {
+            children: (0, Vt.jsx)("span", {
               className: "StoreCtaLabel",
-              children: Mb("payments:subscribeContinue", {
-                price: mb
+              children: bt("payments:subscribeContinue", {
+                price: Rt
               })
             })
           })
-        }), (0, Bb.isMobileApp)() && (0, Ob.jsx)(tl, {
-          price: mb,
-          perks: (0, Ob.jsx)(og, {})
+        }), (0, rt.isMobileApp)() && (0, Vt.jsx)(Ia, {
+          price: Rt,
+          perks: (0, Vt.jsx)(wD, {})
         })]
       })
     }
 
-    function hl() {
+    function za() {
       const {
-        t: bb
-      } = (0, Vb.C)();
-      return (0, Ob.jsxs)("ul", {
+        t: tt
+      } = (0, Wt.J)();
+      return (0, Vt.jsxs)("ul", {
         className: "StorePerks",
-        children: [(0, Ob.jsxs)("li", {
-          children: [(0, Ob.jsx)(gb.b, {
+        children: [(0, Vt.jsxs)("li", {
+          children: [(0, Vt.jsx)(Dt.d, {
             name: "check"
-          }), (0, Ob.jsx)(cg, {
-            text: bb("store:colourfulNames")
+          }), (0, Vt.jsx)(HD, {
+            text: tt("store:colourfulNames")
           })]
-        }), (0, Ob.jsxs)("li", {
-          children: [(0, Ob.jsx)(gb.b, {
+        }), (0, Vt.jsxs)("li", {
+          children: [(0, Vt.jsx)(Dt.d, {
             name: "check"
-          }), bb("store:perkCapes")]
-        }), (0, Ob.jsxs)("li", {
-          children: [(0, Ob.jsx)(gb.b, {
+          }), tt("store:perkCapes")]
+        }), (0, Vt.jsxs)("li", {
+          children: [(0, Vt.jsx)(Dt.d, {
             name: "check"
-          }), bb("store:perkNoAdverts")]
-        }), (0, Ob.jsxs)("li", {
-          children: [(0, Ob.jsx)(gb.b, {
+          }), tt("store:perkNoAdverts")]
+        }), (0, Vt.jsxs)("li", {
+          children: [(0, Vt.jsx)(Dt.d, {
             name: "check"
-          }), bb("store:perkFriends", {
-            count: (0, Cw.c)(["super"])
+          }), tt("store:perkFriends", {
+            count: (0, Tj.c)(["super"])
           })]
         })]
       })
     }
 
-    function zl(bb, wb) {
-      return 1 === wb ? bb("store:oneDayLeft") : bb("store:daysLeft", {
-        days: wb
+    function la(tt, jt) {
+      return 1 === jt ? tt("store:oneDayLeft") : tt("store:daysLeft", {
+        days: jt
       })
     }
 
-    function Xl(bb) {
+    function Ba(tt) {
       let {
-        daysLeft: wb,
-        totalDays: Mb,
-        urgent: eb
-      } = bb;
+        daysLeft: jt,
+        totalDays: bt,
+        urgent: dt
+      } = tt;
       const {
-        t: Hb
-      } = (0, Vb.C)(), gb = Mb > 0 ? Math.min(1, Math.max(.03, wb / Mb)) : 1;
-      return (0, Ob.jsxs)("div", {
-        className: pb()("StoreSuperRankMeterArea", {
-          StoreSuperRankMeterUrgent: eb
+        t: qt
+      } = (0, Wt.J)(), Dt = bt > 0 ? Math.min(1, Math.max(.03, jt / bt)) : 1;
+      return (0, Vt.jsxs)("div", {
+        className: Kt()("StoreSuperRankMeterArea", {
+          StoreSuperRankMeterUrgent: dt
         }),
-        children: [(0, Ob.jsx)("span", {
+        children: [(0, Vt.jsx)("span", {
           className: "StoreSuperRankDaysLeft",
-          children: zl(Hb, wb)
-        }), (0, Ob.jsx)("div", {
+          children: la(qt, jt)
+        }), (0, Vt.jsx)("div", {
           className: "StoreSuperRankMeter",
-          children: (0, Ob.jsx)("i", {
+          children: (0, Vt.jsx)("i", {
             style: {
-              width: 100 * gb + "%"
+              width: 100 * Dt + "%"
             }
           })
         })]
       })
     }
 
-    function xl(bb) {
-      var wb;
+    function Ya(tt) {
+      var jt;
       let {
-        state: Mb,
-        urgent: Hb,
-        daysLeft: gb,
-        totalDays: lb,
-        recipientHasSuperRank: Lb,
-        busy: Ib,
-        highlight: Ub,
-        onOpen: tb,
-        onAct: Eb,
-        onNeedRecipient: Fb,
-        onLogin: sb,
-        wearer: mb,
-        live: hb,
-        onWake: zb
-      } = bb;
+        state: bt,
+        urgent: qt,
+        daysLeft: Dt,
+        totalDays: Qt,
+        recipientHasSuperRank: Ct,
+        busy: Jt,
+        highlight: pt,
+        onOpen: It,
+        onAct: nt,
+        onNeedRecipient: ot,
+        onLogin: it,
+        wearer: Rt,
+        live: zt,
+        onWake: lt
+      } = tt;
       const {
-        t: Xb
-      } = (0, Vb.C)(), {
-        userContext: xb
-      } = (0, Cb.e)(), jb = Date.now(), Kb = (0, vb.s)(jb), rb = "hyper" === Kb.look, Rb = rb ? void 0 : Hl, Db = Rg(Mb), cb = (0, vb.v)(jb), {
-        days: Yb
-      } = cb.product, Zb = Xb("store:recipientHasSuperRank", {
-        giftDays: Yb
-      }), fb = null === (wb = Uw("subscribed" === Mb)) || void 0 === wb ? void 0 : wb.text, Ab = Db ? null : (0, vb.r)(xb.superRankInfo, jb), Wb = rb && !Db && "subscribed" !== Mb && "pending" !== Mb && (0, ab.subscriptionsSold)() && !(0, Bb.isMobileApp)(), [Jb, Sb] = (0, eb.useState)(!0);
-      return (0, Ob.jsxs)("div", {
-        className: pb()("StoreTile StoreSuperRankTile", {
-          StoreTileGift: Db,
-          StoreSuperRankTileUrgent: "recharge" === Mb && Hb,
-          StoreSuperRankTileWithChip: Lb,
-          StoreSuperRankTileGiftReady: "gift" === Mb,
-          StoreHyperRankTile: rb
+        t: Bt
+      } = (0, Wt.J)(), {
+        userContext: Yt
+      } = (0, Tt.d)(), Nt = Date.now(), vt = (0, Zt.p)(Nt), Ot = "hyper" === vt.look, St = Ot ? void 0 : Ka, Mt = SD(bt), Ht = (0, Zt.r)(Nt), {
+        days: ct
+      } = Ht.product, st = Bt("store:recipientHasSuperRank", {
+        giftDays: ct
+      }), mt = null === (jt = pj("subscribed" === bt)) || void 0 === jt ? void 0 : jt.text, et = Mt ? null : (0, Zt.n)(Yt.superRankInfo, Nt), Ut = Ot && !Mt && "subscribed" !== bt && "pending" !== bt && (0, Xt.subscriptionsSold)() && !(0, rt.isMobileApp)(), [Gt, xt] = (0, dt.useState)(!0);
+      return (0, Vt.jsxs)("div", {
+        className: Kt()("StoreTile StoreSuperRankTile", {
+          StoreTileGift: Mt,
+          StoreSuperRankTileUrgent: "recharge" === bt && qt,
+          StoreSuperRankTileWithChip: Ct,
+          StoreSuperRankTileGiftReady: "gift" === bt,
+          StoreHyperRankTile: Ot
         }),
-        ...Dg(Xb(Kb.nameKey)),
+        ...MD(Bt(vt.nameKey)),
         "data-store-item": "superRank",
-        onPointerEnter: Rb,
-        onFocus: Rb,
-        onPointerMove: bb => {
-          !rb || hb || "mouse" !== bb.pointerType || 0 === bb.movementX && 0 === bb.movementY || zb()
+        onPointerEnter: St,
+        onFocus: St,
+        onPointerMove: tt => {
+          !Ot || zt || "mouse" !== tt.pointerType || 0 === tt.movementX && 0 === tt.movementY || lt()
         },
-        onClick: tb,
-        children: [rb && (0, Ob.jsx)(qg, {
+        onClick: It,
+        children: [Ot && (0, Vt.jsx)(gD, {
           className: "StoreHyperRankTileStage",
-          wearer: mb,
-          active: hb
-        }), !rb && (0, Ob.jsx)("div", {
+          wearer: Rt,
+          active: zt
+        }), !Ot && (0, Vt.jsx)("div", {
           className: "StoreSuperRankArt",
           style: {
-            backgroundImage: `url(${Kb.artUrl})`
+            backgroundImage: `url(${vt.artUrl})`
           }
-        }), Db && (0, Ob.jsx)("div", {
+        }), Mt && (0, Vt.jsx)("div", {
           className: "StoreGiftRibbon"
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "StoreTileContent",
-          children: [Lb && (0, Ob.jsx)("span", {
+          children: [Ct && (0, Vt.jsx)("span", {
             className: "StoreChip StoreChipGift",
-            title: Zb,
-            children: Zb
-          }), (0, Ob.jsx)("div", {
+            title: st,
+            children: st
+          }), (0, Vt.jsx)("div", {
             className: "StoreTileTitle StoreSuperRankTitle",
-            children: (0, Ob.jsx)(vb.j, {
-              tierId: (0, Qb.g)(jb).id
+            children: (0, Vt.jsx)(Zt.h, {
+              tierId: (0, Pt.i)(Nt).id
             })
-          }), Db && (0, Ob.jsx)("div", {
+          }), Mt && (0, Vt.jsx)("div", {
             className: "StoreTilePitch",
-            children: Xb("store:giftPitch", {
-              days: Yb
+            children: Bt("store:giftPitch", {
+              days: ct
             })
-          }), rb && ("buy" === Mb || "login" === Mb) && null === Ab && (0, Ob.jsx)("div", {
+          }), Ot && ("buy" === bt || "login" === bt) && null === et && (0, Vt.jsx)("div", {
             className: "StoreTilePitch",
-            children: Xb("store:hyperHook")
-          }), "recharge" === Mb && (0, Ob.jsx)(Xl, {
-            daysLeft: gb,
-            totalDays: lb,
-            urgent: Hb
-          }), fb && (0, Ob.jsx)("div", {
+            children: Bt("store:hyperHook")
+          }), "recharge" === bt && (0, Vt.jsx)(Ba, {
+            daysLeft: Dt,
+            totalDays: Qt,
+            urgent: qt
+          }), mt && (0, Vt.jsx)("div", {
             className: "StoreSuperRankMeterArea",
-            children: (0, Ob.jsx)("span", {
+            children: (0, Vt.jsx)("span", {
               className: "StoreSuperRankDaysLeft",
-              children: fb
+              children: mt
             })
-          }), null !== Ab && (0, Ob.jsx)("div", {
+          }), null !== et && (0, Vt.jsx)("div", {
             className: "StoreSuperRankMeterArea",
-            children: (0, Ob.jsx)(qb, {
+            children: (0, Vt.jsx)(gt, {
               className: "StoreSuperRankDaysLeft",
-              until: Ab
+              until: et
             })
-          }), rb && (0, Ob.jsx)(og, {}), !rb && (0, Ob.jsx)(hl, {}), (0, Ob.jsxs)("div", {
+          }), Ot && (0, Vt.jsx)(wD, {}), !Ot && (0, Vt.jsx)(za, {}), (0, Vt.jsxs)("div", {
             className: "StoreTileActions",
-            children: [Wb && (0, Ob.jsx)(sl, {
-              onOfferedChange: Sb
-            }), (0, Wg.e)(cb.product.tierId, jb) && (0, Ob.jsx)(Zg, {
-              state: Mb,
+            children: [Ut && (0, Vt.jsx)(ia, {
+              onOfferedChange: xt
+            }), (0, UD.f)(Ht.product.tierId, Nt) && (0, Vt.jsx)(sD, {
+              state: bt,
               item: "superRank",
-              price: cb.price,
-              busy: Ib,
-              highlight: Ub,
-              secondary: Wb && Jb,
-              onAct: Eb,
-              onNeedRecipient: Fb,
-              onLogin: sb
-            }), "needsRecipient" === Mb && (0, Ob.jsx)("span", {
+              price: Ht.price,
+              busy: Jt,
+              highlight: pt,
+              secondary: Ut && Gt,
+              onAct: nt,
+              onNeedRecipient: ot,
+              onLogin: it
+            }), "needsRecipient" === bt && (0, Vt.jsx)("span", {
               className: "StoreTileNote StoreTileNoteGift",
-              children: Xb("store:pickRecipientFirst")
-            }), "recharge" === Mb && Hb && (0, Ob.jsx)("span", {
+              children: Bt("store:pickRecipientFirst")
+            }), "recharge" === bt && qt && (0, Vt.jsx)("span", {
               className: "StoreTileNote StoreSuperRankEnding",
-              children: 1 === gb ? Xb("store:endsInOneDay") : Xb("store:endsInDays", {
-                days: gb
+              children: 1 === Dt ? Bt("store:endsInOneDay") : Bt("store:endsInDays", {
+                days: Dt
               })
             })]
           })]
         })]
       })
     }
-    var jl = Mb(1723),
-      Kl = Mb(1633),
-      rl = Mb(4950);
+    var Na = bt(1641),
+      va = bt(1553),
+      Oa = bt(4829);
 
-    function Rl() {
-      return (0, Ob.jsx)("span", {
+    function Sa() {
+      return (0, Vt.jsx)("span", {
         className: "NewBadge",
         children: "NEW"
       })
     }
-    var Dl = Mb(1501),
-      cl = Mb(1735),
-      Yl = Mb(35366);
+    var Ma = bt(1455),
+      Ha = bt(1653),
+      ca = bt(35503);
 
-    function Zl(bb) {
+    function sa(tt) {
       let {
-        character: wb,
-        drawn: Mb,
-        onDrawn: Hb
-      } = bb;
-      const Vb = (0, eb.useRef)(null),
-        gb = (0, Yl.f)(wb);
-      return (0, Ob.jsx)("div", {
-        className: pb()("StoreCharacterLive", {
-          StoreCharacterLiveDrawn: Mb
+        character: jt,
+        drawn: bt,
+        onDrawn: qt
+      } = tt;
+      const Wt = (0, dt.useRef)(null),
+        Dt = (0, ca.c)(jt);
+      return (0, Vt.jsx)("div", {
+        className: Kt()("StoreCharacterLive", {
+          StoreCharacterLiveDrawn: bt
         }),
-        children: (0, Ob.jsx)(eb.Suspense, {
+        children: (0, Vt.jsx)(dt.Suspense, {
           fallback: null,
-          children: (0, Ob.jsx)(hg.e, {
-            ref: Vb,
+          children: (0, Vt.jsx)(zD.b, {
+            ref: Wt,
             framing: "store",
-            turntableFromYaw: Mb ? gb.yaw : null,
+            turntableFromYaw: bt ? Dt.yaw : null,
             onReady: () => {
-              var bb, Mb;
-              null === (bb = Vb.current) || void 0 === bb || bb.setOrbit(gb), null === (Mb = Vb.current) || void 0 === Mb || Mb.setAllCosmetics(cl.d[wb].cosmetics)
+              var tt, bt;
+              null === (tt = Wt.current) || void 0 === tt || tt.setOrbit(Dt), null === (bt = Wt.current) || void 0 === bt || bt.setAllCosmetics(Ha.c[jt].cosmetics)
             },
-            onDrawn: Hb
+            onDrawn: qt
           })
         })
       })
     }
-    var fl = Mb(4427);
-    const Al = {
+    var ma = bt(4272);
+    const ea = {
         common: "StoreCharacterCardCommon",
         rare: "StoreCharacterCardRare",
         epic: "StoreCharacterCardEpic",
         legendary: "StoreCharacterCardLegendary",
         mythic: "StoreCharacterCardMythic"
       },
-      Wl = new Set(["wildSpirits"]);
+      Ua = new Set(["wildSpirits"]);
 
-    function Jl(bb) {
-      var wb;
+    function Ga(tt) {
+      var jt;
       let {
-        tile: Mb,
-        design: Hb,
-        canGoLive: lb,
-        live: Lb,
-        busy: Ib,
-        highlight: Ub,
-        onLiveStart: tb,
-        onLiveEnd: Cb,
-        onOpen: Eb,
-        onAct: Fb,
-        onNeedRecipient: Bb,
-        onLogin: sb
-      } = bb;
+        tile: bt,
+        design: qt,
+        canGoLive: Qt,
+        live: Ct,
+        busy: Jt,
+        highlight: pt,
+        onLiveStart: It,
+        onLiveEnd: Tt,
+        onOpen: nt,
+        onAct: ot,
+        onNeedRecipient: rt,
+        onLogin: it
+      } = tt;
       const {
-        t: mb
-      } = (0, Vb.C)(), {
-        pack: hb,
-        state: zb
-      } = Mb, Xb = aV.c[hb], xb = (0, aV.e)(hb), jb = (0, Ig.l)(hb), Kb = oV.m[jb], rb = Wl.has(jb), {
-        tier: Rb
-      } = Xb, Db = (0, fl.e)(hb), cb = "legendary" === Rb || "mythic" === Rb, Yb = (0, eb.useRef)(null);
-      (0, Dl.c)(Yb, "epic" === Rb || cb || rb);
-      const [fb, Ab] = (0, eb.useState)(!1);
-      return !Lb && fb && Ab(!1), (0, Ob.jsxs)("div", {
-        ref: Yb,
-        className: pb()("StoreCharacterCard", `StoreCharacterCard${Hb}`, Al[Rb], {
-          StoreCharacterCardOwned: "owned" === zb || "recipientOwns" === zb,
-          StoreCharacterCardGift: Rg(zb),
-          StoreCharacterCardItem: void 0 === xb
+        t: Rt
+      } = (0, Wt.J)(), {
+        pack: zt,
+        state: lt
+      } = bt, Bt = XW.d[zt], Yt = (0, XW.g)(zt), Nt = (0, JD.l)(zt), vt = wW.i[Nt], Ot = Ua.has(Nt), {
+        tier: St
+      } = Bt, Mt = (0, ma.f)(zt), Ht = "legendary" === St || "mythic" === St, ct = (0, dt.useRef)(null);
+      (0, Ma.b)(ct, "epic" === St || Ht || Ot);
+      const [mt, et] = (0, dt.useState)(!1);
+      return !Ct && mt && et(!1), (0, Vt.jsxs)("div", {
+        ref: ct,
+        className: Kt()("StoreCharacterCard", `StoreCharacterCard${qt}`, ea[St], {
+          StoreCharacterCardOwned: "owned" === lt || "recipientOwns" === lt,
+          StoreCharacterCardGift: SD(lt),
+          StoreCharacterCardItem: void 0 === Yt
         }),
-        onPointerMove: bb => {
-          "mouse" !== bb.pointerType || 0 === bb.movementX && 0 === bb.movementY || !lb || Lb || void 0 === xb || tb()
+        onPointerMove: tt => {
+          "mouse" !== tt.pointerType || 0 === tt.movementX && 0 === tt.movementY || !Qt || Ct || void 0 === Yt || It()
         },
-        onPointerLeave: Cb,
-        children: [(0, Ob.jsx)("div", {
+        onPointerLeave: Tt,
+        children: [(0, Vt.jsx)("div", {
           className: "StoreCharacterBackdrop",
-          children: Kb && (0, Ob.jsx)(Kb, {
+          children: vt && (0, Vt.jsx)(vt, {
             simple: !0
           })
-        }), cb && (0, Ob.jsx)("div", {
+        }), Ht && (0, Vt.jsx)("div", {
           className: "StoreCharacterRays"
-        }), (0, Ob.jsxs)(Zb.LinkPreserveSearch, {
+        }), (0, Vt.jsxs)(st.LinkPreserveSearch, {
           className: "StoreCharacterLink",
-          to: (0, jl.g)({
+          to: (0, Na.e)({
             kind: "pack",
-            pack: hb
+            pack: zt
           }, Date.now()),
-          "data-store-item": hb,
-          onClick: bb => {
-            (0, Kl.b)(bb) && (bb.preventDefault(), Eb())
+          "data-store-item": zt,
+          onClick: tt => {
+            (0, va.c)(tt) && (tt.preventDefault(), nt())
           },
-          children: [(0, Ob.jsxs)("div", {
+          children: [(0, Vt.jsxs)("div", {
             className: "StoreCharacterStage",
-            children: [(0, Ob.jsx)("div", {
+            children: [(0, Vt.jsx)("div", {
               className: "StoreCharacterHalo"
-            }), (0, Ob.jsx)("div", {
-              className: pb()("StoreCharacterFigure", {
-                StoreCharacterFigureCovered: fb
+            }), (0, Vt.jsx)("div", {
+              className: Kt()("StoreCharacterFigure", {
+                StoreCharacterFigureCovered: mt
               }),
               style: {
-                backgroundImage: `url(${(0,Ig.v)(hb)})`
+                backgroundImage: `url(${(0,JD.r)(zt)})`
               }
-            }), Lb && void 0 !== xb && (0, Ob.jsx)(Zl, {
-              character: xb,
-              drawn: fb,
+            }), Ct && void 0 !== Yt && (0, Vt.jsx)(sa, {
+              character: Yt,
+              drawn: mt,
               onDrawn: () => {
-                Ab(!0)
+                et(!0)
               }
             })]
-          }), (0, Ob.jsx)("div", {
+          }), (0, Vt.jsx)("div", {
             className: "StoreCharacterName",
-            children: null !== (wb = Xb.displayName) && void 0 !== wb ? wb : hb
-          }), (0, Ob.jsxs)("div", {
+            children: null !== (jt = Bt.displayName) && void 0 !== jt ? jt : zt
+          }), (0, Vt.jsxs)("div", {
             className: "StoreCharacterTierLine",
-            children: [(0, Ob.jsx)(jg.b, {
-              tier: Rb
-            }), Db && (0, Ob.jsxs)("span", {
+            children: [(0, Vt.jsx)(ND.b, {
+              tier: St
+            }), Mt && (0, Vt.jsxs)("span", {
               className: "StoreTierLabel StoreCharacterAnimated",
-              children: [(0, Ob.jsx)(gb.b, {
+              children: [(0, Vt.jsx)(Dt.d, {
                 name: "film"
-              }), mb("packPerks:badgeAnimated")]
+              }), Rt("packPerks:badgeAnimated")]
             })]
           })]
-        }), (0, Ob.jsx)("div", {
+        }), (0, Vt.jsx)("div", {
           className: "StoreCharacterScrim"
-        }), rb && (0, Ob.jsx)("span", {
+        }), Ot && (0, Vt.jsx)("span", {
           className: "StoreCharacterNew",
-          children: (0, Ob.jsx)(Rl, {})
-        }), (0, Ob.jsx)(Kg.e, {
-          pack: hb,
+          children: (0, Vt.jsx)(Sa, {})
+        }), (0, Vt.jsx)(vD.d, {
+          pack: zt,
           iconOnly: !0,
-          className: pb()({
-            PackAnimatedBadgeBelowOwned: "owned" === zb
+          className: Kt()({
+            PackAnimatedBadgeBelowOwned: "owned" === lt
           })
-        }), "owned" === zb && (0, Ob.jsx)("span", {
+        }), "owned" === lt && (0, Vt.jsx)("span", {
           className: "StoreCharacterOwned",
-          title: mb("general:owned"),
-          "aria-label": mb("general:owned"),
-          children: (0, Ob.jsx)(gb.b, {
+          title: Rt("general:owned"),
+          "aria-label": Rt("general:owned"),
+          children: (0, Vt.jsx)(Dt.d, {
             name: "check"
           })
-        }), (0, Ob.jsx)("div", {
+        }), (0, Vt.jsx)("div", {
           className: "StoreCharacterPlate",
-          children: (0, Ob.jsx)(Zg, {
-            state: zb,
-            item: hb,
-            price: (0, iV.e)(hb),
-            busy: Ib,
-            highlight: Ub,
-            onAct: Fb,
-            onNeedRecipient: Bb,
-            onLogin: sb
+          children: (0, Vt.jsx)(sD, {
+            state: lt,
+            item: zt,
+            price: (0, EW.c)(zt),
+            busy: Jt,
+            highlight: pt,
+            onAct: ot,
+            onNeedRecipient: rt,
+            onLogin: it
           })
         })]
       })
     }
 
-    function Sl(bb) {
+    function xa(tt) {
       let {
-        tiles: wb,
-        busy: Mb,
-        highlightItem: Hb,
-        onOpen: pb,
-        onAct: Vb,
-        onNeedRecipient: gb,
-        onLogin: lb,
-        livePack: Lb,
-        setLivePack: Ib
-      } = bb;
-      const Ub = (0, rl.o)("storeCharacterCardFoil"),
-        tb = (0, rl.o)("storeCharacterCardSpotlight"),
-        Cb = Ub ? "Foil" : tb ? "Spotlight" : "Showcase",
-        [Eb] = (0, eb.useState)(lg.k);
-      return (0, Ob.jsx)("div", {
+        tiles: jt,
+        busy: bt,
+        highlightItem: qt,
+        onOpen: Kt,
+        onAct: Wt,
+        onNeedRecipient: Dt,
+        onLogin: Qt,
+        livePack: Ct,
+        setLivePack: Jt
+      } = tt;
+      const pt = (0, Oa.x)("storeCharacterCardFoil"),
+        It = (0, Oa.x)("storeCharacterCardSpotlight"),
+        Tt = pt ? "Foil" : It ? "Spotlight" : "Showcase",
+        [nt] = (0, dt.useState)(QD.f);
+      return (0, Vt.jsx)("div", {
         className: "StoreCharacterGrid",
-        children: wb.map((bb => (0, Ob.jsx)(Jl, {
-          tile: bb,
-          design: Cb,
-          canGoLive: !Eb,
-          live: Lb === bb.pack,
-          busy: Mb,
-          highlight: Hb === bb.pack,
+        children: jt.map((tt => (0, Vt.jsx)(Ga, {
+          tile: tt,
+          design: Tt,
+          canGoLive: !nt,
+          live: Ct === tt.pack,
+          busy: bt,
+          highlight: qt === tt.pack,
           onLiveStart: () => {
-            Ib(bb.pack)
+            Jt(tt.pack)
           },
           onLiveEnd: () => {
-            Ib((wb => wb === bb.pack ? null : wb))
+            Jt((jt => jt === tt.pack ? null : jt))
           },
           onOpen: () => {
-            pb(bb.pack)
+            Kt(tt.pack)
           },
           onAct: () => {
-            Vb(bb.pack)
+            Wt(tt.pack)
           },
-          onNeedRecipient: gb,
+          onNeedRecipient: Dt,
           onLogin: () => {
-            lb(bb.pack)
+            Qt(tt.pack)
           }
-        }, bb.pack)))
+        }, tt.pack)))
       })
     }
-    var Nl = Mb(35377);
+    var ha = bt(35517);
 
-    function vl(bb) {
+    function Za(tt) {
       let {
-        title: wb
-      } = bb;
-      return (0, Ob.jsx)("h2", {
+        title: jt
+      } = tt;
+      return (0, Vt.jsx)("h2", {
         className: "StoreSectionDivider",
-        children: (0, Ob.jsx)("span", {
+        children: (0, Vt.jsx)("span", {
           className: "StoreSectionDividerTitle",
-          children: wb
+          children: jt
         })
       })
     }
 
-    function Ql(bb) {
+    function Pa(tt) {
       let {
-        mountAtOnce: wb,
-        children: Mb
-      } = bb;
-      const Hb = (0, eb.useRef)(null),
-        [pb, Vb] = (0, eb.useState)(wb),
-        gb = (0, Nl.b)();
-      return (0, eb.useLayoutEffect)((() => {
-        const bb = Hb.current;
-        bb && bb.getBoundingClientRect().top < bb.parentElement.getBoundingClientRect().bottom && Vb(!0)
-      }), []), pb || gb ? (0, Ob.jsx)(Ob.Fragment, {
-        children: Mb
-      }) : (0, Ob.jsx)("div", {
-        ref: Hb
+        mountAtOnce: jt,
+        children: bt
+      } = tt;
+      const qt = (0, dt.useRef)(null),
+        [Kt, Wt] = (0, dt.useState)(jt),
+        Dt = (0, ha.e)();
+      return (0, dt.useLayoutEffect)((() => {
+        const tt = qt.current;
+        tt && tt.getBoundingClientRect().top < tt.parentElement.getBoundingClientRect().bottom && Wt(!0)
+      }), []), Kt || Dt ? (0, Vt.jsx)(Vt.Fragment, {
+        children: bt
+      }) : (0, Vt.jsx)("div", {
+        ref: qt
       })
     }
 
-    function Gl(bb) {
+    function ua(tt) {
       let {
-        layout: wb,
-        mountAtOnce: Mb,
-        bundleGift: Hb,
-        superRankTotalDays: pb,
-        busy: gb,
-        highlightItem: lb,
-        onOpen: Lb,
-        onAct: Ib,
-        onNeedRecipient: Ub,
-        onLogin: tb,
-        dailyDropTile: Cb,
-        dealBanner: Eb,
-        rankWearer: Fb
-      } = bb;
+        layout: jt,
+        mountAtOnce: bt,
+        bundleGift: qt,
+        superRankTotalDays: Kt,
+        busy: Dt,
+        highlightItem: Qt,
+        onOpen: Ct,
+        onAct: Jt,
+        onNeedRecipient: pt,
+        onLogin: It,
+        dailyDropTile: Tt,
+        dealBanner: nt,
+        rankWearer: ot
+      } = tt;
       const {
-        t: Bb
-      } = (0, Vb.C)(), sb = wb.packs.filter((bb => void 0 === (0, aV.e)(bb.pack) && !(0, aV.j)(bb.pack))), mb = wb.packs.filter((bb => void 0 !== (0, aV.e)(bb.pack))), hb = wb.packs.filter((bb => (0, aV.j)(bb.pack))), [zb, Xb] = (0, eb.useState)(null), [xb, Kb] = (0, eb.useState)(!1), {
-        gameState: rb
-      } = (0, jb.o)(["gameState"]), Rb = null === zb && (xb || "inGame" === rb);
-      return (0, Ob.jsxs)(Ob.Fragment, {
-        children: [(0, Ob.jsx)(pw.b, {
+        t: rt
+      } = (0, Wt.J)(), it = jt.packs.filter((tt => void 0 === (0, XW.g)(tt.pack) && !(0, XW.l)(tt.pack))), Rt = jt.packs.filter((tt => void 0 !== (0, XW.g)(tt.pack))), zt = jt.packs.filter((tt => (0, XW.l)(tt.pack))), [lt, Bt] = (0, dt.useState)(null), [Yt, vt] = (0, dt.useState)(!1), {
+        gameState: Ot
+      } = (0, Nt.m)(["gameState"]), St = null === lt && (Yt || "inGame" === Ot);
+      return (0, Vt.jsxs)(Vt.Fragment, {
+        children: [(0, Vt.jsx)(Wj.c, {
           className: "StoreSuperGems",
-          gift: Hb,
-          highlightSku: lb,
-          leadingTile: Cb,
-          afterLeadingTile: Eb
-        }), null !== wb.superRank && (0, Ob.jsxs)(Ob.Fragment, {
-          children: [(0, Ob.jsx)(vl, {
-            title: Bb("store:rank")
-          }), (0, Ob.jsx)(xl, {
-            state: wb.superRank.state,
-            urgent: wb.superRank.urgent,
-            daysLeft: wb.superRankDaysLeft,
-            totalDays: pb,
-            recipientHasSuperRank: wb.recipientHasSuperRank,
-            wearer: Fb,
-            live: Rb,
+          gift: qt,
+          highlightSku: Qt,
+          leadingTile: Tt,
+          afterLeadingTile: nt
+        }), null !== jt.superRank && (0, Vt.jsxs)(Vt.Fragment, {
+          children: [(0, Vt.jsx)(Za, {
+            title: rt("store:rank")
+          }), (0, Vt.jsx)(Ya, {
+            state: jt.superRank.state,
+            urgent: jt.superRank.urgent,
+            daysLeft: jt.superRankDaysLeft,
+            totalDays: Kt,
+            recipientHasSuperRank: jt.recipientHasSuperRank,
+            wearer: ot,
+            live: St,
             onWake: () => {
-              Kb(!0)
+              vt(!0)
             },
-            busy: gb,
-            highlight: "superRank" === lb,
+            busy: Dt,
+            highlight: "superRank" === Qt,
             onOpen: () => {
-              Lb("superRank")
+              Ct("superRank")
             },
             onAct: () => {
-              Ib("superRank")
+              Jt("superRank")
             },
-            onNeedRecipient: Ub,
+            onNeedRecipient: pt,
             onLogin: () => {
-              tb("superRank")
+              It("superRank")
             }
           })]
-        }), (0, Ob.jsxs)(Ql, {
-          mountAtOnce: Mb,
-          children: [(0, Ob.jsx)(vl, {
-            title: Bb("store:bundles")
-          }), (0, Ob.jsx)("div", {
+        }), (0, Vt.jsxs)(Pa, {
+          mountAtOnce: bt,
+          children: [(0, Vt.jsx)(Za, {
+            title: rt("store:bundles")
+          }), (0, Vt.jsx)("div", {
             className: "StorePackGrid",
-            children: sb.map((bb => (0, Ob.jsx)(Ag, {
-              pack: bb.pack,
-              state: bb.state,
-              busy: gb,
+            children: it.map((tt => (0, Vt.jsx)(eD, {
+              pack: tt.pack,
+              state: tt.state,
+              busy: Dt,
               onOpen: () => {
-                Lb(bb.pack)
+                Ct(tt.pack)
               },
               onAct: () => {
-                Ib(bb.pack)
+                Jt(tt.pack)
               },
-              onNeedRecipient: Ub,
+              onNeedRecipient: pt,
               onLogin: () => {
-                tb(bb.pack)
+                It(tt.pack)
               }
-            }, bb.pack)))
-          }), (0, Ob.jsxs)(Ql, {
-            mountAtOnce: Mb,
-            children: [(0, Ob.jsx)(vl, {
-              title: Bb("store:characters")
-            }), (0, Ob.jsx)(Sl, {
-              tiles: mb,
-              busy: gb,
-              highlightItem: lb,
-              onOpen: Lb,
-              onAct: Ib,
-              onNeedRecipient: Ub,
-              onLogin: tb,
-              livePack: zb,
-              setLivePack: Xb
-            }), hb.length > 0 && (0, Ob.jsxs)(Ob.Fragment, {
-              children: [(0, Ob.jsx)(vl, {
-                title: Bb("store:premiumItems")
-              }), (0, Ob.jsx)(Sl, {
-                tiles: hb,
-                busy: gb,
-                highlightItem: lb,
-                onOpen: Lb,
-                onAct: Ib,
-                onNeedRecipient: Ub,
-                onLogin: tb,
-                livePack: zb,
-                setLivePack: Xb
+            }, tt.pack)))
+          }), (0, Vt.jsxs)(Pa, {
+            mountAtOnce: bt,
+            children: [(0, Vt.jsx)(Za, {
+              title: rt("store:characters")
+            }), (0, Vt.jsx)(xa, {
+              tiles: Rt,
+              busy: Dt,
+              highlightItem: Qt,
+              onOpen: Ct,
+              onAct: Jt,
+              onNeedRecipient: pt,
+              onLogin: It,
+              livePack: lt,
+              setLivePack: Bt
+            }), zt.length > 0 && (0, Vt.jsxs)(Vt.Fragment, {
+              children: [(0, Vt.jsx)(Za, {
+                title: rt("store:premiumItems")
+              }), (0, Vt.jsx)(xa, {
+                tiles: zt,
+                busy: Dt,
+                highlightItem: Qt,
+                onOpen: Ct,
+                onAct: Jt,
+                onNeedRecipient: pt,
+                onLogin: It,
+                livePack: lt,
+                setLivePack: Bt
               })]
             })]
           })]
@@ -8305,471 +8305,471 @@ export const modules = {
       })
     }
 
-    function ql(bb) {
+    function ga(tt) {
       let {
-        giftName: wb,
-        onChooseRecipient: Mb
-      } = bb;
+        giftName: jt,
+        onChooseRecipient: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Vb.C)();
-      return wb ? (0, Ob.jsxs)("span", {
+        t: dt
+      } = (0, Wt.J)();
+      return jt ? (0, Vt.jsxs)("span", {
         className: "StoreDetailRecipient",
-        title: eb("store:giftFor", {
-          name: wb
+        title: dt("store:giftFor", {
+          name: jt
         }),
-        children: [bg.e, " ", eb("store:giftFor", {
-          name: wb
+        children: [jD.d, " ", dt("store:giftFor", {
+          name: jt
         })]
-      }) : (0, Ob.jsxs)("div", {
-        ...(0, Lb.bb)(),
+      }) : (0, Vt.jsxs)("div", {
+        ...(0, Ct.V)(),
         className: "StoreDetailRecipient StoreDetailRecipientChoose",
-        onClick: Mb,
-        children: [bg.e, " ", eb("store:chooseRecipient")]
+        onClick: bt,
+        children: [jD.d, " ", dt("store:chooseRecipient")]
       })
     }
 
-    function al(bb) {
-      return (0, Qb.b)(Date.now()) ? (0, Ob.jsx)(ul, {
-        ...bb
-      }) : (0, Ob.jsx)(il, {
-        ...bb
+    function Xa(tt) {
+      return (0, Pt.b)(Date.now()) ? (0, Vt.jsx)(Fa, {
+        ...tt
+      }) : (0, Vt.jsx)(Ea, {
+        ...tt
       })
     }
 
-    function il(bb) {
+    function Ea(tt) {
       let {
-        state: wb,
-        wearer: Mb,
-        mode: eb,
-        giftName: Hb,
-        busy: pb,
-        highlight: gb,
-        purchaseError: lb,
-        onBack: Lb,
-        onChooseRecipient: Ib,
-        onAct: Ub,
-        onLogin: tb
-      } = bb;
+        state: jt,
+        wearer: bt,
+        mode: dt,
+        giftName: qt,
+        busy: Kt,
+        highlight: Dt,
+        purchaseError: Qt,
+        onBack: Ct,
+        onChooseRecipient: Jt,
+        onAct: pt,
+        onLogin: It
+      } = tt;
       const {
-        t: Cb
-      } = (0, Vb.C)(), Eb = Uw("gift" !== eb);
-      return (0, Ob.jsx)(Vl, {
-        tierId: Nb.n.id,
-        wearer: Mb,
-        onBack: Lb,
-        recipient: "gift" === eb && (0, Ob.jsx)(ql, {
-          giftName: Hb,
-          onChooseRecipient: Ib
+        t: Tt
+      } = (0, Wt.J)(), nt = pj("gift" !== dt);
+      return (0, Vt.jsx)(Da, {
+        tierId: ht.t.id,
+        wearer: bt,
+        onBack: Ct,
+        recipient: "gift" === dt && (0, Vt.jsx)(ga, {
+          giftName: qt,
+          onChooseRecipient: Jt
         }),
-        cta: (0, Ob.jsx)(Zg, {
-          state: wb,
+        cta: (0, Vt.jsx)(sD, {
+          state: jt,
           item: "superRank",
-          price: (0, vb.v)(Date.now()).price,
-          busy: pb,
-          highlight: gb,
-          onAct: Ub,
-          onNeedRecipient: Ib,
-          onLogin: tb
+          price: (0, Zt.r)(Date.now()).price,
+          busy: Kt,
+          highlight: Dt,
+          onAct: pt,
+          onNeedRecipient: Jt,
+          onLogin: It
         }),
-        afterCta: (0, Ob.jsxs)(Ob.Fragment, {
-          children: [Eb && (0, Ob.jsx)("span", {
+        afterCta: (0, Vt.jsxs)(Vt.Fragment, {
+          children: [nt && (0, Vt.jsx)("span", {
             className: "StoreTileNote",
-            children: Eb.text
-          }), (null === Eb || void 0 === Eb ? void 0 : Eb.manageUrl) && (0, Ob.jsx)("a", {
+            children: nt.text
+          }), (null === nt || void 0 === nt ? void 0 : nt.manageUrl) && (0, Vt.jsx)("a", {
             className: "StoreTileNote StoreManageSubscription",
-            href: Eb.manageUrl,
+            href: nt.manageUrl,
             target: "_blank",
             rel: "noreferrer",
-            children: Cb("payments:manageSubscription")
-          }), lb && (0, Ob.jsx)("span", {
+            children: Tt("payments:manageSubscription")
+          }), Qt && (0, Vt.jsx)("span", {
             className: "StoreTileNote StoreTileNoteError",
-            children: Cb(lb)
+            children: Tt(Qt)
           })]
         })
       })
     }
 
-    function ul(bb) {
+    function Fa(tt) {
       let {
-        state: wb,
-        daysLeft: Mb,
-        wearer: Hb,
-        mode: pb,
-        giftName: gb,
-        busy: lb,
-        highlight: Lb,
-        purchaseError: Ib,
-        onBack: Ub,
-        onChooseRecipient: tb,
-        onAct: Eb,
-        onLogin: Fb
-      } = bb;
+        state: jt,
+        daysLeft: bt,
+        wearer: qt,
+        mode: Kt,
+        giftName: Dt,
+        busy: Qt,
+        highlight: Ct,
+        purchaseError: Jt,
+        onBack: pt,
+        onChooseRecipient: It,
+        onAct: nt,
+        onLogin: ot
+      } = tt;
       const {
-        t: Bb
-      } = (0, Vb.C)(), {
-        userContext: sb
-      } = (0, Cb.e)(), mb = Date.now(), hb = "gift" !== pb, zb = hb && "subscribed" === wb, Xb = hb ? (0, vb.r)(sb.superRankInfo, mb) : null, xb = hb && !zb && "pending" !== wb && (0, ab.subscriptionsSold)(), [jb, Kb] = (0, eb.useState)(!0);
-      return (0, Ob.jsx)(Vl, {
-        tierId: Nb.d.id,
-        wearer: Hb,
-        onBack: Ub,
-        recipient: !hb && (0, Ob.jsx)(ql, {
-          giftName: gb,
-          onChooseRecipient: tb
+        t: rt
+      } = (0, Wt.J)(), {
+        userContext: it
+      } = (0, Tt.d)(), Rt = Date.now(), zt = "gift" !== Kt, lt = zt && "subscribed" === jt, Bt = zt ? (0, Zt.n)(it.superRankInfo, Rt) : null, Yt = zt && !lt && "pending" !== jt && (0, Xt.subscriptionsSold)(), [Nt, vt] = (0, dt.useState)(!0);
+      return (0, Vt.jsx)(Da, {
+        tierId: ht.c.id,
+        wearer: qt,
+        onBack: pt,
+        recipient: !zt && (0, Vt.jsx)(ga, {
+          giftName: Dt,
+          onChooseRecipient: It
         }),
-        cta: (0, Ob.jsxs)(Ob.Fragment, {
-          children: [null !== Xb && (0, Ob.jsx)(qb, {
+        cta: (0, Vt.jsxs)(Vt.Fragment, {
+          children: [null !== Bt && (0, Vt.jsx)(gt, {
             className: "StoreTileNote StoreDetailNote",
-            until: Xb
-          }), "recharge" === wb && Mb > 0 && (0, Ob.jsx)("span", {
+            until: Bt
+          }), "recharge" === jt && bt > 0 && (0, Vt.jsx)("span", {
             className: "StoreTileNote StoreDetailNote",
-            children: zl(Bb, Mb)
-          }), xb && (0, Ob.jsx)(sl, {
-            onOfferedChange: Kb
-          }), hb && (0, Ob.jsx)(gw, {
+            children: la(rt, bt)
+          }), Yt && (0, Vt.jsx)(ia, {
+            onOfferedChange: vt
+          }), zt && (0, Vt.jsx)(aj, {
             showing: !0
-          }), !zb && (0, Wg.e)(Nb.d.id, mb) && (0, Ob.jsx)(Zg, {
-            state: wb,
+          }), !lt && (0, UD.f)(ht.c.id, Rt) && (0, Vt.jsx)(sD, {
+            state: jt,
             item: "superRank",
-            price: (0, vb.v)(mb).price,
-            busy: lb,
-            highlight: Lb,
-            secondary: xb && jb,
-            onAct: Eb,
-            onNeedRecipient: tb,
-            onLogin: Fb
+            price: (0, Zt.r)(Rt).price,
+            busy: Qt,
+            highlight: Ct,
+            secondary: Yt && Nt,
+            onAct: nt,
+            onNeedRecipient: It,
+            onLogin: ot
           })]
         }),
-        afterCta: Ib && (0, Ob.jsx)("span", {
+        afterCta: Jt && (0, Vt.jsx)("span", {
           className: "StoreTileNote StoreDetailNote StoreTileNoteError",
-          children: Bb(Ib)
+          children: rt(Jt)
         })
       })
     }
 
-    function dl() {}
+    function ya() {}
 
-    function Pl() {
-      return "true" !== new URLSearchParams(window.location.search).get("tempSubscription") ? null : (0, Ob.jsx)("div", {
+    function La() {
+      return "true" !== new URLSearchParams(window.location.search).get("tempSubscription") ? null : (0, Vt.jsx)("div", {
         className: "StoreTempSubscribe",
-        children: (0, Ob.jsx)(sl, {
-          onOfferedChange: dl
+        children: (0, Vt.jsx)(ia, {
+          onOfferedChange: ya
         })
       })
     }
-    var nl = Mb(3732);
+    var ka = bt(3613);
 
-    function yl(bb) {
+    function fa(tt) {
       let {
-        state: wb,
-        view: Mb,
-        claiming: Hb,
-        onOpen: gb
-      } = bb;
+        state: jt,
+        view: bt,
+        claiming: qt,
+        onOpen: Dt
+      } = tt;
       const {
-        t: Ib
-      } = (0, Vb.C)(), Ub = (0, eb.useRef)(null), tb = "ready" === Mb.kind;
-      return (0, Dl.c)(Ub, tb), (0, Ob.jsxs)("div", {
-        ref: Ub,
-        className: pb()("DailyDropTile", {
-          DailyDropTileReady: tb
+        t: Jt
+      } = (0, Wt.J)(), pt = (0, dt.useRef)(null), It = "ready" === bt.kind;
+      return (0, Ma.b)(pt, It), (0, Vt.jsxs)("div", {
+        ref: pt,
+        className: Kt()("DailyDropTile", {
+          DailyDropTileReady: It
         }),
-        children: [tb && (0, Ob.jsx)(lb.e, {
+        children: [It && (0, Vt.jsx)(Qt.e, {
           top: "0.25rem",
           right: "0.25rem"
-        }), (0, Ob.jsx)("div", {
+        }), (0, Vt.jsx)("div", {
           className: "DailyDropTileTitle",
-          children: Ib("dailyDrop:name")
-        }), (0, Ob.jsxs)("div", {
+          children: Jt("dailyDrop:name")
+        }), (0, Vt.jsxs)("div", {
           className: "DailyDropTileArt",
-          children: [(0, Ob.jsx)(nl.d, {
+          children: [(0, Vt.jsx)(ka.b, {
             className: "DailyDropTileBlock"
-          }), (0, Ob.jsxs)("div", {
+          }), (0, Vt.jsxs)("div", {
             className: "DailyDropTileInfo SmallTextLight",
-            children: [(0, Ob.jsx)("span", {
-              children: Ib("dailyDrop:basicItems")
-            }), " ", (0, Ob.jsx)("span", {
-              children: Ib("dailyDrop:collected", {
-                count: wb.collected.length,
-                total: wb.total
+            children: [(0, Vt.jsx)("span", {
+              children: Jt("dailyDrop:basicItems")
+            }), " ", (0, Vt.jsx)("span", {
+              children: Jt("dailyDrop:collected", {
+                count: jt.collected.length,
+                total: jt.total
               })
             })]
           })]
-        }), "ready" === Mb.kind && (0, Ob.jsx)(Lb.p, {
+        }), "ready" === bt.kind && (0, Vt.jsx)(Ct.q, {
           className: "DailyDropTileOpen",
-          onClick: gb,
-          loading: Hb,
-          children: Ib("dailyDrop:open")
-        }), "waiting" === Mb.kind && (0, Ob.jsx)("div", {
+          onClick: Dt,
+          loading: qt,
+          children: Jt("dailyDrop:open")
+        }), "waiting" === bt.kind && (0, Vt.jsx)("div", {
           className: "DailyDropTileWait SmallTextBold",
-          children: Ib("dailyDrop:nextIn", {
-            count: Mb.hours
+          children: Jt("dailyDrop:nextIn", {
+            count: bt.hours
           })
         })]
       })
     }
-    var ol = Mb(3217);
-    const Tl = Math.PI / 180;
+    var wa = bt(3099);
+    const Aa = Math.PI / 180;
 
-    function kl(bb) {
-      return bb / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 24) * 2 * Math.PI
+    function tQ(tt) {
+      return tt / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 24) * 2 * Math.PI
     }
 
-    function bL(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
-      const eb = (bb / (2 * Math.PI / Mb) % Mb + Mb) % Mb;
-      let Hb = null,
-        pb = 1 / 0;
-      for (let Vb = 0; Vb < Mb; Vb++) {
-        if (!wb[Vb]) continue;
-        const bb = Math.abs(Vb - eb),
-          gb = Math.min(bb, Mb - bb);
-        gb < pb && (Hb = Vb, pb = gb)
+    function jQ(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
+      const dt = (tt / (2 * Math.PI / bt) % bt + bt) % bt;
+      let qt = null,
+        Kt = 1 / 0;
+      for (let Wt = 0; Wt < bt; Wt++) {
+        if (!jt[Wt]) continue;
+        const tt = Math.abs(Wt - dt),
+          Dt = Math.min(tt, bt - tt);
+        Dt < Kt && (qt = Wt, Kt = Dt)
       }
-      return Hb
+      return qt
     }
 
-    function wL(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
-      const eb = bL(bb, wb, Mb);
-      if (null === eb) return bb;
-      const Hb = kl(eb, Mb) - bb;
-      return bb + Hb - 2 * Math.PI * Math.round(Hb / (2 * Math.PI))
+    function bQ(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
+      const dt = jQ(tt, jt, bt);
+      if (null === dt) return tt;
+      const qt = tQ(dt, bt) - tt;
+      return tt + qt - 2 * Math.PI * Math.round(qt / (2 * Math.PI))
     }
-    const ML = 32;
+    const dQ = 32;
 
-    function eL(bb) {
-      if (0 === bb.width || 0 === bb.height) return !0;
-      const wb = document.createElement("canvas");
-      wb.width = ML, wb.height = ML;
-      const Mb = wb.getContext("2d", {
+    function qQ(tt) {
+      if (0 === tt.width || 0 === tt.height) return !0;
+      const jt = document.createElement("canvas");
+      jt.width = dQ, jt.height = dQ;
+      const bt = jt.getContext("2d", {
         willReadFrequently: !0
       });
-      if (!Mb) return !0;
-      Mb.drawImage(bb, 0, 0, ML, ML);
+      if (!bt) return !0;
+      bt.drawImage(tt, 0, 0, dQ, dQ);
       const {
-        data: eb
-      } = Mb.getImageData(0, 0, ML, ML);
-      for (let Hb = 3; Hb < eb.length; Hb += 4)
-        if (eb[Hb] > 0) return !1;
+        data: dt
+      } = bt.getImageData(0, 0, dQ, dQ);
+      for (let qt = 3; qt < dt.length; qt += 4)
+        if (dt[qt] > 0) return !1;
       return !0
     }
 
-    function HL(bb) {
-      bb.width = 0, bb.height = 0
+    function KQ(tt) {
+      tt.width = 0, tt.height = 0
     }
 
-    function pL() {
+    function WQ() {
       return "hidden" === document.visibilityState
     }
-    async function VL(bb) {
-      let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => 1e3;
+    async function DQ(tt) {
+      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => 1e3;
       for (;;) {
-        await (pL() ? new Promise((bb => {
-          const wb = () => {
-            pL() || (document.removeEventListener("visibilitychange", wb), bb())
+        await (WQ() ? new Promise((tt => {
+          const jt = () => {
+            WQ() || (document.removeEventListener("visibilitychange", jt), tt())
           };
-          document.addEventListener("visibilitychange", wb)
+          document.addEventListener("visibilitychange", jt)
         })) : Promise.resolve());
-        const Mb = Math.min(wb(), 1e3);
-        if (Mb <= 0) return null;
-        const eb = await bb.captureFrame(Mb);
-        if (null !== eb || !pL()) return null !== eb && eL(eb) ? (HL(eb), null) : eb
+        const bt = Math.min(jt(), 1e3);
+        if (bt <= 0) return null;
+        const dt = await tt.captureFrame(bt);
+        if (null !== dt || !WQ()) return null !== dt && qQ(dt) ? (KQ(dt), null) : dt
       }
     }
-    async function gL(bb, wb) {
-      const Mb = performance.now();
-      let eb = 0,
-        Hb = pL() ? Mb : null;
-      const pb = () => {
-          pL() ? Hb ??= performance.now() : null !== Hb && (eb += performance.now() - Hb, Hb = null)
+    async function aQ(tt, jt) {
+      const bt = performance.now();
+      let dt = 0,
+        qt = WQ() ? bt : null;
+      const Kt = () => {
+          WQ() ? qt ??= performance.now() : null !== qt && (dt += performance.now() - qt, qt = null)
         },
-        Vb = () => {
-          const bb = performance.now();
-          return 3e3 - (bb - Mb - eb - (null === Hb ? 0 : bb - Hb))
+        Wt = () => {
+          const tt = performance.now();
+          return 3e3 - (tt - bt - dt - (null === qt ? 0 : tt - qt))
         };
-      document.addEventListener("visibilitychange", pb);
+      document.addEventListener("visibilitychange", Kt);
       try {
-        let Mb = await VL(bb);
-        for (; null === Mb && wb() && Vb() > 0;) Mb = await VL(bb, Vb);
-        return Mb
+        let bt = await DQ(tt);
+        for (; null === bt && jt() && Wt() > 0;) bt = await DQ(tt, Wt);
+        return bt
       } finally {
-        document.removeEventListener("visibilitychange", pb)
+        document.removeEventListener("visibilitychange", Kt)
       }
     }
 
-    function lL(bb) {
+    function QQ(tt) {
       let {
-        cosmetics: wb
-      } = bb;
-      return (0, Ob.jsx)("div", {
+        cosmetics: jt
+      } = tt;
+      return (0, Vt.jsx)("div", {
         className: "DailyDropRevealHead",
-        children: (0, Ob.jsx)(Ug.e, {
-          cosmetics: wb
+        children: (0, Vt.jsx)(pD.c, {
+          cosmetics: jt
         })
       })
     }
 
-    function LL(bb) {
+    function CQ(tt) {
       let {
-        worn: wb,
-        gH: Mb,
-        lH: Hb,
-        prompting: lb,
-        className: Lb
-      } = bb;
+        worn: jt,
+        aq: bt,
+        Qq: qt,
+        prompting: Qt,
+        className: Ct
+      } = tt;
       const {
-        t: Ib
-      } = (0, Vb.C)(), Ub = (0, eb.useRef)(null), [tb, Cb] = (0, eb.useState)(null), [Eb, Fb] = (0, eb.useState)(!1), [Bb, sb] = (0, eb.useState)(!1), mb = (0, eb.useRef)([]), hb = (0, eb.useRef)(null), zb = (0, eb.useRef)(0), xb = (0, eb.useRef)(null), jb = (0, eb.useRef)(!0), Kb = (0, eb.useCallback)((() => {
-        const bb = hb.current,
-          wb = mb.current,
-          Mb = bL(zb.current, wb),
-          eb = null === Mb ? null : wb[Mb],
-          Hb = null === bb || void 0 === bb ? void 0 : bb.getContext("2d");
-        bb && eb && Hb && (bb.width === eb.width && bb.height === eb.height || (bb.width = eb.width, bb.height = eb.height), Hb.clearRect(0, 0, bb.width, bb.height), Hb.drawImage(eb, 0, 0))
+        t: Jt
+      } = (0, Wt.J)(), pt = (0, dt.useRef)(null), [It, Tt] = (0, dt.useState)(null), [nt, ot] = (0, dt.useState)(!1), [rt, it] = (0, dt.useState)(!1), Rt = (0, dt.useRef)([]), zt = (0, dt.useRef)(null), lt = (0, dt.useRef)(0), Yt = (0, dt.useRef)(null), Nt = (0, dt.useRef)(!0), vt = (0, dt.useCallback)((() => {
+        const tt = zt.current,
+          jt = Rt.current,
+          bt = jQ(lt.current, jt),
+          dt = null === bt ? null : jt[bt],
+          qt = null === tt || void 0 === tt ? void 0 : tt.getContext("2d");
+        tt && dt && qt && (tt.width === dt.width && tt.height === dt.height || (tt.width = dt.width, tt.height = dt.height), qt.clearRect(0, 0, tt.width, tt.height), qt.drawImage(dt, 0, 0))
       }), []);
-      async function rb(bb, wb) {
-        const Mb = performance.now(),
-          eb = () => Ub.current === bb;
-        let Hb = 0;
-        for (const pb of function() {
-            let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 24;
-            const wb = [],
-              Mb = new Set;
-            for (let eb = bb / 2; eb >= 1 && Number.isInteger(eb); eb /= 2)
-              for (let Hb = 0; Hb < bb; Hb += eb) Mb.has(Hb) || (Mb.add(Hb), wb.push(Hb));
-            for (let eb = 0; eb < bb; eb++) Mb.has(eb) || wb.push(eb);
-            return wb
+      async function Ot(tt, jt) {
+        const bt = performance.now(),
+          dt = () => pt.current === tt;
+        let qt = 0;
+        for (const Kt of function() {
+            let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 24;
+            const jt = [],
+              bt = new Set;
+            for (let dt = tt / 2; dt >= 1 && Number.isInteger(dt); dt /= 2)
+              for (let qt = 0; qt < tt; qt += dt) bt.has(qt) || (bt.add(qt), jt.push(qt));
+            for (let dt = 0; dt < tt; dt++) bt.has(dt) || jt.push(dt);
+            return jt
           }()) {
-          if (!eb()) break;
-          bb.turnCamera(kl(pb));
-          const Mb = 0 === pb ? await gL(wb, eb) : await VL(wb);
-          if (!eb()) {
-            null !== Mb && HL(Mb);
+          if (!dt()) break;
+          tt.turnCamera(tQ(Kt));
+          const bt = 0 === Kt ? await aQ(jt, dt) : await DQ(jt);
+          if (!dt()) {
+            null !== bt && KQ(bt);
             break
           }
-          if (null !== Mb) mb.current[pb] = Mb, Hb++, 0 === pb && Cb("stills");
-          else if (0 === pb) break
+          if (null !== bt) Rt.current[Kt] = bt, qt++, 0 === Kt && Tt("stills");
+          else if (0 === Kt) break
         }
-        Hb > 0 && console.info(`Lucky Skin Block's Before: ${Hb} stills in ${Math.round(performance.now()-Mb)} ms`)
+        qt > 0 && console.info(`Lucky Skin Block's Before: ${qt} stills in ${Math.round(performance.now()-bt)} ms`)
       }
 
-      function Rb(bb) {
-        var wb, Mb;
-        (null === (wb = xb.current) || void 0 === wb ? void 0 : wb.pointerId) === bb.pointerId && (xb.current = null, jb.current || (zb.current = wL(zb.current, mb.current), Kb(), null === (Mb = Ub.current) || void 0 === Mb || Mb.turnCamera(zb.current)))
-      }(0, eb.useEffect)((() => {
-        "stills" === tb && Kb()
-      }), [tb, Kb]), (0, eb.useEffect)((() => () => {
-        for (const bb of mb.current) bb && HL(bb);
-        mb.current = []
+      function St(tt) {
+        var jt, bt;
+        (null === (jt = Yt.current) || void 0 === jt ? void 0 : jt.pointerId) === tt.pointerId && (Yt.current = null, Nt.current || (lt.current = bQ(lt.current, Rt.current), vt(), null === (bt = pt.current) || void 0 === bt || bt.turnCamera(lt.current)))
+      }(0, dt.useEffect)((() => {
+        "stills" === It && vt()
+      }), [It, vt]), (0, dt.useEffect)((() => () => {
+        for (const tt of Rt.current) tt && KQ(tt);
+        Rt.current = []
       }), []);
-      const Db = lb && !Bb,
-        cb = Db ? {
-          onPointerDown: bb => {
-            null === xb.current && (bb.currentTarget.setPointerCapture(bb.pointerId), xb.current = {
-              pointerId: bb.pointerId,
-              startX: bb.clientX,
-              startTurn: zb.current
+      const Mt = Qt && !rt,
+        Ht = Mt ? {
+          onPointerDown: tt => {
+            null === Yt.current && (tt.currentTarget.setPointerCapture(tt.pointerId), Yt.current = {
+              pointerId: tt.pointerId,
+              startX: tt.clientX,
+              startTurn: lt.current
             })
           },
-          onPointerMove: bb => {
-            const wb = xb.current;
-            var Mb;
-            null !== wb && wb.pointerId === bb.pointerId && (zb.current = wb.startTurn - (bb.clientX - wb.startX) * Tl, Kb(), jb.current || null === (Mb = Ub.current) || void 0 === Mb || Mb.turnCamera(zb.current))
+          onPointerMove: tt => {
+            const jt = Yt.current;
+            var bt;
+            null !== jt && jt.pointerId === tt.pointerId && (lt.current = jt.startTurn - (tt.clientX - jt.startX) * Aa, vt(), Nt.current || null === (bt = pt.current) || void 0 === bt || bt.turnCamera(lt.current))
           },
-          onPointerUp: Rb,
-          onPointerCancel: Rb
+          onPointerUp: St,
+          onPointerCancel: St
         } : {};
-      return (0, Ob.jsxs)("div", {
-        className: pb()("DailyDropRevealFigures", {
-          DailyDropRevealFiguresTurnable: Db
-        }, Lb),
-        children: [(0, Ob.jsxs)("div", {
+      return (0, Vt.jsxs)("div", {
+        className: Kt()("DailyDropRevealFigures", {
+          DailyDropRevealFiguresTurnable: Mt
+        }, Ct),
+        children: [(0, Vt.jsxs)("div", {
           className: "DailyDropRevealFigure",
-          children: [(0, Ob.jsxs)("div", {
+          children: [(0, Vt.jsxs)("div", {
             className: "DailyDropRevealFigureArt",
-            ...cb,
-            children: ["stills" === tb && (0, Ob.jsx)("canvas", {
-              ref: hb,
+            ...Ht,
+            children: ["stills" === It && (0, Vt.jsx)("canvas", {
+              ref: zt,
               className: "DailyDropRevealBeforeStill"
-            }), "head" === tb && (0, Ob.jsx)(lL, {
-              cosmetics: wb
-            }), null === tb && (0, Ob.jsx)(Xb.c, {})]
-          }), (0, Ob.jsx)("span", {
+            }), "head" === It && (0, Vt.jsx)(QQ, {
+              cosmetics: jt
+            }), null === It && (0, Vt.jsx)(Bt.b, {})]
+          }), (0, Vt.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: Ib("dailyDrop:before")
+            children: Jt("dailyDrop:before")
           })]
-        }), (0, Ob.jsx)(gb.b, {
+        }), (0, Vt.jsx)(Dt.d, {
           name: "arrow-right",
           className: "DailyDropRevealArrow"
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "DailyDropRevealFigure DailyDropRevealAfter",
-          children: [(0, Ob.jsxs)("div", {
+          children: [(0, Vt.jsxs)("div", {
             className: "DailyDropRevealFigureArt",
-            children: [(0, Ob.jsx)("div", {
-              className: pb()("DailyDropRevealLive", {
-                DailyDropRevealLiveDrawn: Eb
+            children: [(0, Vt.jsx)("div", {
+              className: Kt()("DailyDropRevealLive", {
+                DailyDropRevealLiveDrawn: nt
               }),
-              children: (0, Ob.jsx)(eb.Suspense, {
+              children: (0, Vt.jsx)(dt.Suspense, {
                 fallback: null,
-                children: (0, Ob.jsx)(hg.e, {
+                children: (0, Vt.jsx)(zD.b, {
                   onNoWebGl: () => {
-                    Cb("head"), sb(!0)
+                    Tt("head"), it(!0)
                   },
-                  ref: Ub,
+                  ref: pt,
                   onReady: () => {
-                    var bb, Mb;
-                    null === (bb = Ub.current) || void 0 === bb || bb.resetCamera(), null === (Mb = Ub.current) || void 0 === Mb || Mb.setAllCosmetics(wb)
+                    var tt, bt;
+                    null === (tt = pt.current) || void 0 === tt || tt.resetCamera(), null === (bt = pt.current) || void 0 === bt || bt.setAllCosmetics(jt)
                   },
                   onDrawn: () => {
                     requestAnimationFrame((() => {
                       !async function() {
-                        const bb = Ub.current;
-                        if (!bb) return;
-                        const wb = bb.getDevTools();
+                        const tt = pt.current;
+                        if (!tt) return;
+                        const jt = tt.getDevTools();
                         try {
-                          wb && await rb(bb, wb)
-                        } catch (pb) {
-                          console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", pb)
+                          jt && await Ot(tt, jt)
+                        } catch (Kt) {
+                          console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", Kt)
                         } finally {
-                          jb.current = !1
+                          Nt.current = !1
                         }
-                        if (Ub.current !== bb) return;
-                        mb.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, IM.v)("daily_drop.before_head", "no_front_still"), Cb("head")), null === xb.current && (zb.current = wL(zb.current, mb.current)), bb.turnCamera(zb.current), Kb(), bb.updateCosmetic(Mb, Hb);
-                        const eb = new Promise((bb => {
-                          setTimeout(bb, 1e4)
+                        if (pt.current !== tt) return;
+                        Rt.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, Cb.v)("daily_drop.before_head", "no_front_still"), Tt("head")), null === Yt.current && (lt.current = bQ(lt.current, Rt.current)), tt.turnCamera(lt.current), vt(), tt.updateCosmetic(bt, qt);
+                        const dt = new Promise((tt => {
+                          setTimeout(tt, 1e4)
                         }));
-                        await Promise.race([bb.ensureReadyForCapture(Mb), eb]).catch((bb => {
-                          console.error("Failed to draw the Lucky Skin Block's piece on the character preview", bb)
-                        })), Ub.current === bb && Fb(!0)
+                        await Promise.race([tt.ensureReadyForCapture(bt), dt]).catch((tt => {
+                          console.error("Failed to draw the Lucky Skin Block's piece on the character preview", tt)
+                        })), pt.current === tt && ot(!0)
                       }()
                     }))
                   }
                 })
               })
-            }), Bb && (TH.N.includes(Mb) ? (0, Ob.jsx)(lL, {
+            }), rt && (tK.K.includes(bt) ? (0, Vt.jsx)(QQ, {
               cosmetics: {
-                ...wb,
-                [Mb]: Hb
+                ...jt,
+                [bt]: qt
               }
-            }) : (0, Ob.jsx)("img", {
+            }) : (0, Vt.jsx)("img", {
               className: "DailyDropRevealAfterPiece",
-              src: `/textures/charSkins/previews/${(0,ol.l)(Mb,Hb).previewTex}.png`,
+              src: `/textures/charSkins/previews/${(0,wa.n)(bt,qt).previewTex}.png`,
               alt: "",
               draggable: !1
-            })), !Eb && !Bb && (0, Ob.jsx)(Xb.c, {}), (0, Ob.jsx)("div", {
+            })), !nt && !rt && (0, Vt.jsx)(Bt.b, {}), (0, Vt.jsx)("div", {
               className: "DailyDropRevealTurn",
-              ...cb
+              ...Ht
             })]
-          }), (0, Ob.jsx)("span", {
+          }), (0, Vt.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: Ib("dailyDrop:after")
+            children: Jt("dailyDrop:after")
           })]
         })]
       })
     }
-    const IL = {
+    const JQ = {
         closed: "opening",
         opening: "revealed",
         revealed: "shrinking",
@@ -8777,211 +8777,211 @@ export const modules = {
         equip: "equip",
         remind: "remind"
       },
-      OL = {
+      VQ = {
         opening: 900,
         shrinking: 700
       };
 
-    function UL(bb) {
+    function pQ(tt) {
       let {
-        drop: wb,
-        onClose: Mb
-      } = bb;
+        drop: jt,
+        onClose: bt
+      } = tt;
       const {
-        t: Hb
-      } = (0, Vb.C)(), {
-        userContext: lb
-      } = (0, Cb.e)(), {
-        state: Ib,
-        view: Ub
-      } = (0, IM.D)(), [tb, Eb] = (0, eb.useState)("closed"), [Fb] = (0, eb.useState)((() => ({
-        ...lb.getPlayerCosmetics()
-      }))), [Bb] = (0, eb.useState)((() => (0, IM.j)(wb, Fb))), [sb, mb] = (0, eb.useState)(!1), [hb, zb] = (0, eb.useState)(!1), [Xb] = (0, eb.useState)((() => null === Ib ? Promise.resolve(null) : EM(Ib))), [xb, Kb] = (0, eb.useState)(null), rb = (0, gM.d)(), {
-        gameState: Rb
-      } = (0, jb.o)(["gameState"]);
-      async function Db() {
-        const bb = await Xb;
-        rb.current && (null === bb ? (Mb(), async function(bb) {
-          let wb = null;
+        t: qt
+      } = (0, Wt.J)(), {
+        userContext: Qt
+      } = (0, Tt.d)(), {
+        state: Jt,
+        view: pt
+      } = (0, Cb.B)(), [It, nt] = (0, dt.useState)("closed"), [ot] = (0, dt.useState)((() => ({
+        ...Qt.getPlayerCosmetics()
+      }))), [rt] = (0, dt.useState)((() => (0, Cb.k)(jt, ot))), [it, Rt] = (0, dt.useState)(!1), [zt, lt] = (0, dt.useState)(!1), [Bt] = (0, dt.useState)((() => null === Jt ? Promise.resolve(null) : Tb(Jt))), [Yt, vt] = (0, dt.useState)(null), Ot = (0, Db.e)(), {
+        gameState: St
+      } = (0, Nt.m)(["gameState"]);
+      async function Mt() {
+        const tt = await Bt;
+        Ot.current && (null === tt ? (bt(), async function(tt) {
+          let jt = null;
           try {
-            const Mb = await CM();
-            null === bb || bb.remindersOn || null !== tM.i.getItem(Mb) || (wb = Mb)
-          } catch (eb) {
-            console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", eb)
+            const bt = await Ib();
+            null === tt || tt.remindersOn || null !== pb.f.getItem(bt) || (jt = bt)
+          } catch (dt) {
+            console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", dt)
           }
-          if (null === wb) return void await (0, OM.i)("dailyDrop");
-          const Mb = wb;
-          await (0, OM.i)("dailyDrop", {
+          if (null === jt) return void await (0, Jb.j)("dailyDrop");
+          const bt = jt;
+          await (0, Jb.j)("dailyDrop", {
             copy: {
               title: "mobilePushNotifications:optInTitle",
               subtitle: "mobilePushNotifications:offerSubtitleDailyDrop"
             },
             onAllow: () => {
-              tM.i.setItem(Mb, !0), BM(null)
+              pb.f.setItem(bt, !0), ob(null)
             }
           })
-        }(Ib)) : ((0, OM.g)(), Kb(bb), Eb("remind")))
+        }(Jt)) : ((0, Jb.h)(), vt(tt), nt("remind")))
       }
 
-      function cb(bb) {
-        null !== xb && function(bb, wb) {
-          tM.i.setItem(bb.askedKey, !0), (0, VM.n)(), (0, IM.v)("daily_drop.remind", wb ? "yes" : "no"), wb && BM(bb.requester)
-        }(xb, bb), Mb()
-      }(0, eb.useEffect)((() => {
-        (0, IM.v)("daily_drop.reveal_step", tb)
-      }), [tb]), (0, eb.useEffect)((() => {
-        const bb = OL[tb];
-        if (void 0 === bb) return;
-        const wb = setTimeout((() => {
-          Eb(IL[tb])
-        }), bb);
+      function Ht(tt) {
+        null !== Yt && function(tt, jt) {
+          pb.f.setItem(tt.askedKey, !0), (0, Wb.i)(), (0, Cb.v)("daily_drop.remind", jt ? "yes" : "no"), jt && ob(tt.requester)
+        }(Yt, tt), bt()
+      }(0, dt.useEffect)((() => {
+        (0, Cb.v)("daily_drop.reveal_step", It)
+      }), [It]), (0, dt.useEffect)((() => {
+        const tt = VQ[It];
+        if (void 0 === tt) return;
+        const jt = setTimeout((() => {
+          nt(JQ[It])
+        }), tt);
         return () => {
-          clearTimeout(wb)
+          clearTimeout(jt)
         }
-      }), [tb]);
-      const Yb = Hb(`dailyDrop:kind_${Bb.gH}`),
-        Zb = Ib && Hb("dailyDrop:collected", {
-          count: Ib.collected.length,
-          total: Ib.total
+      }), [It]);
+      const ct = qt(`dailyDrop:kind_${rt.aq}`),
+        st = Jt && qt("dailyDrop:collected", {
+          count: Jt.collected.length,
+          total: Jt.total
         }),
-        fb = "revealed" === tb || "shrinking" === tb,
-        Ab = "equip" !== tb && "remind" !== tb;
-      return (0, Ob.jsx)(hH.e, {
+        mt = "revealed" === It || "shrinking" === It,
+        et = "equip" !== It && "remind" !== It;
+      return (0, Vt.jsx)(lq.b, {
         className: "DailyDropRevealScreen",
-        close: "remind" === tb ? () => {
-          cb(!1)
-        } : Mb,
+        close: "remind" === It ? () => {
+          Ht(!1)
+        } : bt,
         togglePointerLock: !1,
         closeOnPressBackground: !1,
-        children: (0, Ob.jsxs)("div", {
-          className: pb()("DailyDropReveal", {
-            DailyDropRevealOpening: "opening" === tb,
-            DailyDropRevealShrinking: "shrinking" === tb,
-            DailyDropRevealFiguresShown: "shrinking" === tb || "equip" === tb || "remind" === tb
+        children: (0, Vt.jsxs)("div", {
+          className: Kt()("DailyDropReveal", {
+            DailyDropRevealOpening: "opening" === It,
+            DailyDropRevealShrinking: "shrinking" === It,
+            DailyDropRevealFiguresShown: "shrinking" === It || "equip" === It || "remind" === It
           }),
-          children: [(0, Ob.jsxs)("div", {
+          children: [(0, Vt.jsxs)("div", {
             className: "DailyDropRevealStage",
-            children: [(0, Ob.jsx)(LL, {
+            children: [(0, Vt.jsx)(CQ, {
               className: "DailyDropRevealStageFigures",
-              worn: Fb,
-              gH: Bb.gH,
-              lH: Bb.lH,
-              prompting: !Ab
-            }), ("closed" === tb || "opening" === tb) && (0, Ob.jsx)(nl.d, {
+              worn: ot,
+              aq: rt.aq,
+              Qq: rt.Qq,
+              prompting: !et
+            }), ("closed" === It || "opening" === It) && (0, Vt.jsx)(ka.b, {
               className: "DailyDropRevealBlock",
-              open: "opening" === tb
-            }), fb && (0, Ob.jsx)("div", {
+              open: "opening" === It
+            }), mt && (0, Vt.jsx)("div", {
               className: "DailyDropRevealPiece",
-              children: (0, Ob.jsx)("img", {
-                src: `/textures/charSkins/previews/${(0,ol.l)(Bb.gH,Bb.lH).previewTex}.png`,
-                alt: Yb,
+              children: (0, Vt.jsx)("img", {
+                src: `/textures/charSkins/previews/${(0,wa.n)(rt.aq,rt.Qq).previewTex}.png`,
+                alt: ct,
                 draggable: !1
               })
             })]
-          }), Ab && (0, Ob.jsxs)(Ob.Fragment, {
-            children: [(0, Ob.jsxs)("div", {
+          }), et && (0, Vt.jsxs)(Vt.Fragment, {
+            children: [(0, Vt.jsxs)("div", {
               className: "DailyDropRevealCaption",
-              children: [(0, Ob.jsx)("div", {
+              children: [(0, Vt.jsx)("div", {
                 className: "DailyDropRevealTitle SmallTextBold",
-                children: fb ? Yb : Hb("dailyDrop:name")
-              }), "closed" === tb && (0, Ob.jsx)("div", {
+                children: mt ? ct : qt("dailyDrop:name")
+              }), "closed" === It && (0, Vt.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: Hb("dailyDrop:tapToOpen")
-              }), "revealed" === tb && (0, Ob.jsx)("div", {
+                children: qt("dailyDrop:tapToOpen")
+              }), "revealed" === It && (0, Vt.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: Hb("dailyDrop:tapToContinue")
+                children: qt("dailyDrop:tapToContinue")
               })]
-            }), (0, Ob.jsx)("button", {
+            }), (0, Vt.jsx)("button", {
               type: "button",
               className: "DailyDropRevealTap",
               "data-pad-default-focus": !0,
-              "aria-label": Hb("closed" === tb ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
+              "aria-label": qt("closed" === It ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
               onClick: () => {
-                Eb(IL[tb])
+                nt(JQ[It])
               }
             })]
-          }), "equip" === tb && (0, Ob.jsxs)("div", {
+          }), "equip" === It && (0, Vt.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, Ob.jsx)("div", {
+            children: [(0, Vt.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: Yb
-            }), (0, Ob.jsx)("div", {
+              children: ct
+            }), (0, Vt.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: Hb("dailyDrop:equipQuestion")
-            }), (0, Ob.jsxs)("div", {
+              children: qt("dailyDrop:equipQuestion")
+            }), (0, Vt.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, Ob.jsx)(Lb.f, {
+              children: [(0, Vt.jsx)(Ct.f, {
                 className: "DailyDropRevealButton",
-                disabled: sb,
+                disabled: it,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  (0, IM.v)("daily_drop.not_now", wb), Db()
+                  (0, Cb.v)("daily_drop.not_now", jt), Mt()
                 },
-                children: Hb("dailyDrop:notNow")
-              }), (0, Ob.jsx)(Lb.f, {
+                children: qt("dailyDrop:notNow")
+              }), (0, Vt.jsx)(Ct.f, {
                 className: "DailyDropRevealButton",
-                loading: sb,
+                loading: it,
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
                   !async function() {
-                    (0, IM.v)("daily_drop.equip", wb), mb(!0), zb(!1);
+                    (0, Cb.v)("daily_drop.equip", jt), Rt(!0), lt(!1);
                     try {
-                      await (0, IM.f)(lb, Bb.gH, Bb.lH)
-                    } catch (bb) {
-                      return console.error("Failed to equip the Lucky Skin Block's piece", bb), mb(!1), void zb(!0)
+                      await (0, Cb.i)(Qt, rt.aq, rt.Qq)
+                    } catch (tt) {
+                      return console.error("Failed to equip the Lucky Skin Block's piece", tt), Rt(!1), void lt(!0)
                     }
-                    await Db()
+                    await Mt()
                   }()
                 },
-                children: Hb("dailyDrop:equip")
+                children: qt("dailyDrop:equip")
               })]
-            }), hb && (0, Ob.jsx)("div", {
+            }), zt && (0, Vt.jsx)("div", {
               className: "DailyDropRevealError SmallTextBold",
-              children: Hb("dailyDrop:equipFailed")
-            }), !(0, jb.e)(Rb) && (0, Ob.jsxs)("button", {
+              children: qt("dailyDrop:equipFailed")
+            }), !(0, Nt.g)(St) && (0, Vt.jsxs)("button", {
               type: "button",
               className: "DailyDropRevealCustomise",
-              disabled: sb,
+              disabled: it,
               onClick: () => {
-                var bb;
-                (0, IM.v)("daily_drop.customise", wb), bb = Bb.gH, cM.k.iI(tH, bb), jb.c.set({
-                  openEverythingMenuName: Zw.l.CUSTOMISATION
-                }), Mb()
+                var tt;
+                (0, Cb.v)("daily_drop.customise", jt), tt = rt.aq, Mb.k.kC(Tq, tt), Nt.e.set({
+                  openEverythingMenuName: cj.t.CUSTOMISATION
+                }), bt()
               },
-              children: [Hb("dailyDrop:customise"), " ", (0, Ob.jsx)(gb.b, {
+              children: [qt("dailyDrop:customise"), " ", (0, Vt.jsx)(Dt.d, {
                 name: "arrow-right",
                 className: "DailyDropRevealCustomiseArrow"
               })]
-            }), Zb && (0, Ob.jsxs)("div", {
+            }), st && (0, Vt.jsxs)("div", {
               className: "DailyDropRevealProgress SmallTextLight",
-              children: [Zb, "waiting" === (null === Ub || void 0 === Ub ? void 0 : Ub.kind) && ` \xb7 ${Hb("dailyDrop:nextInInline",{count:Ub.hours})}`]
+              children: [st, "waiting" === (null === pt || void 0 === pt ? void 0 : pt.kind) && ` \xb7 ${qt("dailyDrop:nextInInline",{count:pt.hours})}`]
             })]
-          }), "remind" === tb && (0, Ob.jsxs)("div", {
+          }), "remind" === It && (0, Vt.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, Ob.jsx)("div", {
+            children: [(0, Vt.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: Hb("dailyDrop:remindTitle")
-            }), (0, Ob.jsx)("div", {
+              children: qt("dailyDrop:remindTitle")
+            }), (0, Vt.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: Hb("dailyDrop:remindSubtitle")
-            }), (0, Ob.jsxs)("div", {
+              children: qt("dailyDrop:remindSubtitle")
+            }), (0, Vt.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, Ob.jsx)(Lb.f, {
+              children: [(0, Vt.jsx)(Ct.f, {
                 className: "DailyDropRevealButton",
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  cb(!1)
+                  Ht(!1)
                 },
-                children: Hb("dailyDrop:remindNo")
-              }), (0, Ob.jsx)(Lb.p, {
+                children: qt("dailyDrop:remindNo")
+              }), (0, Vt.jsx)(Ct.q, {
                 className: "DailyDropRevealButton",
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  cb(!0)
+                  Ht(!0)
                 },
-                children: Hb("dailyDrop:remindYes")
+                children: qt("dailyDrop:remindYes")
               })]
             })]
           })]
@@ -8989,803 +8989,803 @@ export const modules = {
       })
     }
 
-    function tL(bb, wb) {
+    function IQ(tt, jt) {
       const {
-        t: Mb
-      } = (0, Vb.C)(), Hb = function(bb, wb) {
+        t: bt
+      } = (0, Wt.J)(), qt = function(tt, jt) {
         const {
-          state: Mb,
-          view: Hb
-        } = (0, IM.D)(), [pb, Vb] = (0, eb.useState)(!1), [gb, lb] = (0, eb.useState)(!1), [Lb, Ib] = (0, eb.useState)(null), Ob = (0, eb.useRef)(null), Ub = (0, eb.useRef)(!1), tb = wb && "ready" === (null === Hb || void 0 === Hb ? void 0 : Hb.kind);
-        (0, eb.useEffect)((() => {
-          bb ? tb && !Ub.current && (Ub.current = !0, (0, IM.v)("daily_drop.shown", "tile")) : Ub.current = !1
-        }), [bb, tb]), (0, eb.useEffect)((() => {
-          bb || (Bb(), lb(!1))
-        }), [bb]);
-        const Cb = bb && null === Lb && !(0, IM.s)(Hb);
-        (0, eb.useEffect)((() => {
-          Cb && jb.c.set({
-            openEverythingMenuName: Zw.l.CUSTOMISATION
+          state: bt,
+          view: qt
+        } = (0, Cb.B)(), [Kt, Wt] = (0, dt.useState)(!1), [Dt, Qt] = (0, dt.useState)(!1), [Ct, Jt] = (0, dt.useState)(null), Vt = (0, dt.useRef)(null), pt = (0, dt.useRef)(!1), It = jt && "ready" === (null === qt || void 0 === qt ? void 0 : qt.kind);
+        (0, dt.useEffect)((() => {
+          tt ? It && !pt.current && (pt.current = !0, (0, Cb.v)("daily_drop.shown", "tile")) : pt.current = !1
+        }), [tt, It]), (0, dt.useEffect)((() => {
+          tt || (rt(), Qt(!1))
+        }), [tt]);
+        const Tt = tt && null === Ct && !(0, Cb.r)(qt);
+        (0, dt.useEffect)((() => {
+          Tt && Nt.e.set({
+            openEverythingMenuName: cj.t.CUSTOMISATION
           })
-        }), [Cb]);
-        const Eb = (0, eb.useRef)(!1),
-          Fb = (0, eb.useRef)(bb);
+        }), [Tt]);
+        const nt = (0, dt.useRef)(!1),
+          ot = (0, dt.useRef)(tt);
 
-        function Bb() {
-          null !== Ob.current && (Ob.current = null, Ib(null))
+        function rt() {
+          null !== Vt.current && (Vt.current = null, Jt(null))
         }
-        return Fb.current = bb, {
-          state: Mb,
-          view: Hb,
-          claiming: pb,
-          claimFailed: gb,
-          reveal: Lb,
+        return ot.current = tt, {
+          state: bt,
+          view: qt,
+          claiming: Kt,
+          claimFailed: Dt,
+          reveal: Ct,
           open: async function() {
-            if (!Eb.current) {
-              Eb.current = !0, Vb(!0), lb(!1);
+            if (!nt.current) {
+              nt.current = !0, Wt(!0), Qt(!1);
               try {
                 const {
-                  state: bb,
-                  drop: wb
-                } = await (0, IM.b)();
-                if (null === bb || null === wb) return;
-                if (!Fb.current) return;
-                (0, IM.v)("daily_drop.open", wb), Ob.current = {
-                  state: bb,
-                  drop: wb
-                }, Ib(Ob.current)
-              } catch (bb) {
-                console.error("Failed to claim the Lucky Skin Block", bb), Fb.current && lb(!0)
+                  state: tt,
+                  drop: jt
+                } = await (0, Cb.e)();
+                if (null === tt || null === jt) return;
+                if (!ot.current) return;
+                (0, Cb.v)("daily_drop.open", jt), Vt.current = {
+                  state: tt,
+                  drop: jt
+                }, Jt(Vt.current)
+              } catch (tt) {
+                console.error("Failed to claim the Lucky Skin Block", tt), ot.current && Qt(!0)
               } finally {
-                Eb.current = !1, Vb(!1)
+                nt.current = !1, Wt(!1)
               }
             }
           },
-          closeReveal: Bb
+          closeReveal: rt
         }
-      }(bb, wb);
+      }(tt, jt);
       return {
-        shown: (0, IM.s)(Hb.view) || null !== Hb.reveal,
-        tile: Hb.state && Hb.view && (0, Ob.jsx)(yl, {
-          state: Hb.state,
-          view: Hb.view,
-          claiming: Hb.claiming,
-          onOpen: Hb.open
+        shown: (0, Cb.r)(qt.view) || null !== qt.reveal,
+        tile: qt.state && qt.view && (0, Vt.jsx)(fa, {
+          state: qt.state,
+          view: qt.view,
+          claiming: qt.claiming,
+          onOpen: qt.open
         }),
-        claimFailed: Hb.claimFailed && (0, Ob.jsx)("div", {
+        claimFailed: qt.claimFailed && (0, Vt.jsx)("div", {
           className: "StoreNotice StoreNoticeError",
-          children: Mb("dailyDrop:claimFailed")
+          children: bt("dailyDrop:claimFailed")
         }),
-        reveal: Hb.reveal && (0, Ob.jsx)(UL, {
-          drop: Hb.reveal.drop,
-          onClose: Hb.closeReveal
+        reveal: qt.reveal && (0, Vt.jsx)(pQ, {
+          drop: qt.reveal.drop,
+          onClose: qt.closeReveal
         })
       }
     }
 
-    function CL(bb) {
+    function TQ(tt) {
       let {
-        show: wb
-      } = bb;
-      const Mb = tL(wb, wb);
-      return (0, lw.D)(wb && Mb.shown, (0, lw.H)(), (bb => {
-        (0, IM.v)("daily_drop.store_only_open", bb)
-      })), wb && Mb.shown ? (0, Ob.jsxs)("div", {
+        show: jt
+      } = tt;
+      const bt = IQ(jt, jt);
+      return (0, Qj.u)(jt && bt.shown, (0, Qj.v)(), (tt => {
+        (0, Cb.v)("daily_drop.store_only_open", tt)
+      })), jt && bt.shown ? (0, Vt.jsxs)("div", {
         className: "Store StoreDailyDropOnly",
-        children: [Mb.claimFailed, Mb.tile && (0, Ob.jsx)("div", {
+        children: [bt.claimFailed, bt.tile && (0, Vt.jsx)("div", {
           className: "StoreDailyDropOnlyTile",
-          children: Mb.tile
-        }), Mb.reveal]
+          children: bt.tile
+        }), bt.reveal]
       }) : null
     }
-    var EL = Mb(3744),
-      FL = Mb(35384),
-      BL = Mb(35389);
+    var nQ = bt(3625),
+      oQ = bt(35521),
+      rQ = bt(35526);
 
-    function sL(bb) {
+    function iQ(tt) {
       let {
-        view: wb,
-        highlight: Mb,
-        scrollSignal: Hb,
-        onScrolledIntoView: pb
-      } = bb;
+        view: jt,
+        highlight: bt,
+        scrollSignal: qt,
+        onScrolledIntoView: Kt
+      } = tt;
       const {
-        t: gb
-      } = (0, Vb.C)(), {
-        purchaseUnderWay: lb,
-        notice: Lb,
-        needsLogin: Ib,
-        buyPack: Ub
-      } = (0, BL.f)("banner");
-      (0, EL.S)(wb.arm, "banner");
-      const tb = (0, eb.useRef)(null);
-      return (0, eb.useEffect)((() => {
-        var bb;
-        Hb > 0 && (null === (bb = tb.current) || void 0 === bb || bb.scrollIntoView({
+        t: Dt
+      } = (0, Wt.J)(), {
+        purchaseUnderWay: Qt,
+        notice: Ct,
+        needsLogin: Jt,
+        buyPack: pt
+      } = (0, rQ.h)("banner");
+      (0, nQ.T)(jt.arm, "banner");
+      const It = (0, dt.useRef)(null);
+      return (0, dt.useEffect)((() => {
+        var tt;
+        qt > 0 && (null === (tt = It.current) || void 0 === tt || tt.scrollIntoView({
           block: "nearest"
-        }), pb())
-      }), [Hb]), (0, Ob.jsxs)("div", {
-        ref: tb,
+        }), Kt())
+      }), [qt]), (0, Vt.jsxs)("div", {
+        ref: It,
         className: "NewPlayerDealBanner",
-        children: [(0, Ob.jsxs)("div", {
+        children: [(0, Vt.jsxs)("div", {
           className: "NewPlayerDealBannerHead",
-          children: [(0, Ob.jsx)("div", {
+          children: [(0, Vt.jsx)("div", {
             className: "NewPlayerDealBannerTitle",
-            children: gb("newPlayerDeal:title")
-          }), (0, Ob.jsx)(FL.b, {
-            endsAt: wb.endsAt
+            children: Dt("newPlayerDeal:title")
+          }), (0, Vt.jsx)(oQ.b, {
+            endsAt: jt.endsAt
           })]
-        }), (0, Ob.jsx)(FL.c, {
-          view: wb,
-          needsLogin: Ib,
-          busy: lb,
-          highlight: Mb,
-          onBuy: bb => {
-            Ub(wb, bb)
+        }), (0, Vt.jsx)(oQ.f, {
+          view: jt,
+          needsLogin: Jt,
+          busy: Qt,
+          highlight: bt,
+          onBuy: tt => {
+            pt(jt, tt)
           }
-        }), (0, Ob.jsx)(gl.h, {
-          notice: Lb,
+        }), (0, Vt.jsx)(aa.f, {
+          notice: Ct,
           className: "SmallTextBold NewPlayerDealNotice"
         })]
       })
     }
-    Mb(35387);
-    var mL = Mb(3750);
+    bt(35524);
+    var RQ = bt(3633);
 
-    function hL(bb) {
+    function zQ(tt) {
       let {
-        wallet: wb,
-        close: Mb
-      } = bb;
+        wallet: jt,
+        close: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Vb.C)();
-      return (0, Ob.jsxs)("div", {
+        t: dt
+      } = (0, Wt.J)();
+      return (0, Vt.jsxs)("div", {
         className: "NewPlayerDealGiftNotice",
-        children: [(0, Ob.jsxs)("div", {
+        children: [(0, Vt.jsxs)("div", {
           className: "NewPlayerDealGiftNoticeRows",
-          children: [(0, Ob.jsx)("span", {
-            children: eb("newPlayerDeal:giftable")
-          }), (0, Ob.jsx)(mg.d, {
-            amount: (0, PV.c)(wb)
-          }), (0, Ob.jsx)("span", {
-            children: eb("newPlayerDeal:ungiftable")
-          }), (0, Ob.jsx)(mg.d, {
-            amount: wb.ungiftable
+          children: [(0, Vt.jsx)("span", {
+            children: dt("newPlayerDeal:giftable")
+          }), (0, Vt.jsx)(RD.b, {
+            amount: (0, LW.d)(jt)
+          }), (0, Vt.jsx)("span", {
+            children: dt("newPlayerDeal:ungiftable")
+          }), (0, Vt.jsx)(RD.b, {
+            amount: jt.ungiftable
           })]
-        }), (0, Ob.jsx)("div", {
+        }), (0, Vt.jsx)("div", {
           className: "NewPlayerDealGiftNoticeWhy",
-          children: eb("newPlayerDeal:ungiftableWhy")
-        }), (0, Ob.jsx)(Lb.p, {
+          children: dt("newPlayerDeal:ungiftableWhy")
+        }), (0, Vt.jsx)(Ct.q, {
           className: "NewPlayerDealGiftNoticeOk",
-          onClick: Mb,
-          children: eb("general:ok")
+          onClick: bt,
+          children: dt("general:ok")
         })]
       })
     }
 
-    function zL(bb) {
-      Hw.NotificationProvider.showCustomPopup({
-        body: wb => (0, Ob.jsx)(hL, {
-          wallet: bb,
-          close: wb
+    function lQ(tt) {
+      Kj.NotificationProvider.showCustomPopup({
+        body: jt => (0, Vt.jsx)(zQ, {
+          wallet: tt,
+          close: jt
         }),
         middleScreenPopupClassName: "NewPlayerDealGiftNoticePopup",
         disableExitButton: !0
       })
     }
-    const XL = {
+    const BQ = {
       kind: "board"
     };
-    let xL = !1;
+    let YQ = !1;
 
-    function jL(bb) {
-      return "found" === bb.status || "error" === bb.status && "store:giftRecipientLookupFailed" === bb.error ? bb.name : null
-    }(0, lw.w)(Tb.prefetchBillingOfferings);
-    const KL = (0, eb.memo)((function(bb) {
-      var wb;
+    function NQ(tt) {
+      return "found" === tt.status || "error" === tt.status && "store:giftRecipientLookupFailed" === tt.error ? tt.name : null
+    }(0, Qj.q)(At.prefetchBillingOfferings);
+    const vQ = (0, dt.memo)((function(tt) {
+      var jt;
       let {
-        show: Hb
-      } = bb;
+        show: qt
+      } = tt;
       const {
-        t: gb
-      } = (0, Vb.C)(), {
-        userContext: lb
-      } = (0, Cb.e)(), Lb = (0, ab.usePurchasesAllowed)(), Ib = lb !== Db.NULL_USER_CONTEXT, Ub = Hg(lb, Hb), [tb, Eb] = (0, Fb.c)(), {
-        page: Bb,
-        urlMode: sb,
-        goTo: mb
-      } = (0, pg.f)(), hb = function(bb) {
-        return "superRank" === bb.kind ? "superRank" : "pack" === bb.kind ? bb.pack : null
-      }(Bb), {
-        openEverythingMenuName: zb,
-        gameState: Xb
-      } = (0, jb.o)(["openEverythingMenuName", "gameState"]), xb = null !== zb, Kb = "landingPage" === Xb;
-      ! function(bb, wb) {
-        const [Hb] = (0, eb.useState)(lg.k), [pb, Vb] = (0, eb.useState)(!1);
-        Hb && wb && !pb && Vb(!0);
-        const gb = (0, ie.z)(),
-          lb = Hb && pb && bb && !gb;
-        (0, eb.useEffect)((() => {
-          if (!lb) return;
-          let bb = null,
-            wb = null,
-            eb = null;
-          const Hb = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, kb.getBillingClient)().purchaseUnderWay,
-            pb = () => {
-              var Mb;
-              null === (Mb = eb) || void 0 === Mb || Mb(), eb = null, null !== bb && (clearTimeout(bb), bb = null), null !== wb && (clearTimeout(wb), wb = null)
+        t: Dt
+      } = (0, Wt.J)(), {
+        userContext: Qt
+      } = (0, Tt.d)(), Ct = (0, Xt.usePurchasesAllowed)(), Jt = Qt !== Mt.NULL_USER_CONTEXT, pt = KD(Qt, qt), [It, nt] = (0, ot.c)(), {
+        page: rt,
+        urlMode: it,
+        goTo: Rt
+      } = (0, WD.d)(), zt = function(tt) {
+        return "superRank" === tt.kind ? "superRank" : "pack" === tt.kind ? tt.pack : null
+      }(rt), {
+        openEverythingMenuName: lt,
+        gameState: Bt
+      } = (0, Nt.m)(["openEverythingMenuName", "gameState"]), Yt = null !== lt, vt = "landingPage" === Bt;
+      ! function(tt, jt) {
+        const [qt] = (0, dt.useState)(QD.f), [Kt, Wt] = (0, dt.useState)(!1);
+        qt && jt && !Kt && Wt(!0);
+        const Dt = (0, Fd.v)(),
+          Qt = qt && Kt && tt && !Dt;
+        (0, dt.useEffect)((() => {
+          if (!Qt) return;
+          let tt = null,
+            jt = null,
+            dt = null;
+          const qt = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, tj.getBillingClient)().purchaseUnderWay,
+            Kt = () => {
+              var bt;
+              null === (bt = dt) || void 0 === bt || bt(), dt = null, null !== tt && (clearTimeout(tt), tt = null), null !== jt && (clearTimeout(jt), jt = null)
             },
-            Vb = () => {
-              (0, Vg.m)(!1), (0, Vg.l)(!1), pb(), bb = setTimeout((() => {
-                bb = null, eb = (0, gg.b)((() => {
-                  eb = null, Hb() ? Vb() : ((0, Vg.m)(!0), wb = setTimeout((() => {
-                    wb = null, eb = (0, gg.b)((() => {
-                      eb = null, Hb() ? Vb() : (0, Vg.l)(!0)
+            Wt = () => {
+              (0, DD.o)(!1), (0, DD.m)(!1), Kt(), tt = setTimeout((() => {
+                tt = null, dt = (0, aD.c)((() => {
+                  dt = null, qt() ? Wt() : ((0, DD.o)(!0), jt = setTimeout((() => {
+                    jt = null, dt = (0, aD.c)((() => {
+                      dt = null, qt() ? Wt() : (0, DD.m)(!0)
                     }))
-                  }), 3e3), Promise.resolve().then((() => Mb(5509))).then((bb => {
-                    bb.startBackgroundGameSetup()
-                  }), (bb => {
-                    console.warn("Background game setup: its chunk failed to load", bb)
+                  }), 3e3), Promise.resolve().then((() => bt(5398))).then((tt => {
+                    tt.startBackgroundGameSetup()
+                  }), (tt => {
+                    console.warn("Background game setup: its chunk failed to load", tt)
                   })))
                 }))
               }), 2e3)
             };
-          for (const Mb of Lg) window.addEventListener(Mb, Vb, {
+          for (const bt of CD) window.addEventListener(bt, Wt, {
             capture: !0,
             passive: !0
           });
-          return Vb(), () => {
-            for (const bb of Lg) window.removeEventListener(bb, Vb, {
+          return Wt(), () => {
+            for (const tt of CD) window.removeEventListener(tt, Wt, {
               capture: !0
             });
-            pb(), (0, Vg.m)(!1), (0, Vg.l)(!1)
+            Kt(), (0, DD.o)(!1), (0, DD.m)(!1)
           }
-        }), [lb])
-      }(Hb && xb && Kb, "pack" === Bb.kind), (0, eb.useEffect)((() => {
-        xb && (0, Tb.prefetchBillingOfferings)()
-      }), [xb]), (0, eb.useEffect)((() => {
-        xb && !Hb && Kb && (0, Ig.x)()
-      }), [xb, Hb, Kb]);
-      const [rb, Rb] = (0, eb.useState)(0), [cb, Yb] = (0, eb.useState)(null), [Zb, fb] = (0, eb.useState)(null), [Ab, Wb] = (0, eb.useState)(null), [Jb, Sb] = (0, eb.useState)(null), [Nb, Gb] = (0, eb.useState)(0), qb = (0, eb.useRef)(null), ib = (0, eb.useRef)(null), ub = (0, eb.useRef)(null), db = (0, eb.useRef)(!1), Pb = (0, lw.H)(), nb = (0, eb.useRef)(0);
+        }), [Qt])
+      }(qt && Yt && vt, "pack" === rt.kind), (0, dt.useEffect)((() => {
+        Yt && (0, At.prefetchBillingOfferings)()
+      }), [Yt]), (0, dt.useEffect)((() => {
+        Yt && !qt && vt && (0, JD.s)()
+      }), [Yt, qt, vt]);
+      const [Ot, St] = (0, dt.useState)(0), [Ht, ct] = (0, dt.useState)(null), [st, mt] = (0, dt.useState)(null), [et, Ut] = (0, dt.useState)(null), [Gt, xt] = (0, dt.useState)(null), [ht, ut] = (0, dt.useState)(0), gt = (0, dt.useRef)(null), Et = (0, dt.useRef)(null), Ft = (0, dt.useRef)(null), yt = (0, dt.useRef)(!1), Lt = (0, Qj.v)(), kt = (0, dt.useRef)(0);
 
-      function yb() {
-        Rb((bb => bb + 1))
-      }(0, eb.useEffect)((() => {
-        if (Hb) {
-          if (xL = !0, (0, lw.n)(), Pb && Pb.seq !== nb.current) {
-            var bb;
-            nb.current = Pb.seq, "loginResume" !== Pb.source && (0, lw.A)();
-            const wb = (0, lw.d)(Pb);
-            sb || mb(wb), Sb(null !== (bb = Pb.highlight) && void 0 !== bb ? bb : null);
-            const Mb = "newPlayerDeal" === Pb.source || "loginResume" === Pb.source && void 0 !== Pb.highlight && (0, EL.f)(lb).includes(Pb.highlight);
-            Gb((bb => Mb ? bb + 1 : 0)), fb(null), "gift" === Pb.mode && Pb.giftRecipientName ? Ub.choose(Pb.giftRecipientName, "prefilled") : Ub.clear(), "gift" !== Pb.mode || Pb.giftRecipientName || yb()
+      function ft() {
+        St((tt => tt + 1))
+      }(0, dt.useEffect)((() => {
+        if (qt) {
+          if (YQ = !0, (0, Qj.j)(), Lt && Lt.seq !== kt.current) {
+            var tt;
+            kt.current = Lt.seq, "loginResume" !== Lt.source && (0, Qj.t)();
+            const jt = (0, Qj.c)(Lt);
+            it || Rt(jt), xt(null !== (tt = Lt.highlight) && void 0 !== tt ? tt : null);
+            const bt = "newPlayerDeal" === Lt.source || "loginResume" === Lt.source && void 0 !== Lt.highlight && (0, nQ.e)(Qt).includes(Lt.highlight);
+            ut((tt => bt ? tt + 1 : 0)), mt(null), "gift" === Lt.mode && Lt.giftRecipientName ? pt.choose(Lt.giftRecipientName, "prefilled") : pt.clear(), "gift" !== Lt.mode || Lt.giftRecipientName || ft()
           }
-        } else Gb(0)
-      }), [Hb, Pb]), (0, lw.D)(Hb, Pb, (bb => {
-        (0, Fw.reportAnalyticsClick)({
+        } else ut(0)
+      }), [qt, Lt]), (0, Qj.u)(qt, Lt, (tt => {
+        (0, oj.reportAnalyticsClick)({
           id: "store.open",
-          value: bb
+          value: tt
         })
       }));
-      const ob = (0, EL.O)(),
-        bw = null !== Jb && null === ob && null === (0, EL.j)((0, EL.b)(lb)) && (0, EL.f)(lb).includes(Jb);
-      (0, eb.useEffect)((() => {
-        if (!Jb) return;
-        const bb = setTimeout((() => {
-          Sb(null)
-        }), bw ? 15e3 : 4e3);
+      const wt = (0, nQ.Q)(),
+        jj = null !== Gt && null === wt && null === (0, nQ.f)((0, nQ.c)(Qt)) && (0, nQ.e)(Qt).includes(Gt);
+      (0, dt.useEffect)((() => {
+        if (!Gt) return;
+        const tt = setTimeout((() => {
+          xt(null)
+        }), jj ? 15e3 : 4e3);
         return () => {
-          clearTimeout(bb)
+          clearTimeout(tt)
         }
-      }), [Jb, bw]), (0, eb.useLayoutEffect)((() => {
-        const bb = qb.current;
-        if (!Hb || !bb) return ib.current = null, void(ub.current = null);
-        var wb;
-        if (hb) ib.current = hb, null === (wb = bb.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === wb || wb.focus();
-        else if (ib.current) {
-          const wb = ub.current;
-          null !== wb && (bb.scrollTop = wb);
-          const Mb = bb.querySelector(`[data-store-item="${ib.current}"]`);
-          if (Mb) {
-            const eb = Mb.getBoundingClientRect(),
-              Hb = bb.getBoundingClientRect();
-            Mb.focus({
-              preventScroll: null !== wb && eb.bottom > Hb.top && eb.top < Hb.bottom
+      }), [Gt, jj]), (0, dt.useLayoutEffect)((() => {
+        const tt = gt.current;
+        if (!qt || !tt) return Et.current = null, void(Ft.current = null);
+        var jt;
+        if (zt) Et.current = zt, null === (jt = tt.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === jt || jt.focus();
+        else if (Et.current) {
+          const jt = Ft.current;
+          null !== jt && (tt.scrollTop = jt);
+          const bt = tt.querySelector(`[data-store-item="${Et.current}"]`);
+          if (bt) {
+            const dt = bt.getBoundingClientRect(),
+              qt = tt.getBoundingClientRect();
+            bt.focus({
+              preventScroll: null !== jt && dt.bottom > qt.top && dt.top < qt.bottom
             })
           }
-          ib.current = null
+          Et.current = null
         }
-      }), [hb, Hb]), (0, eb.useEffect)((() => {
-        fb(null)
-      }), [Ub.query]), (0, eb.useEffect)((() => {
-        if (!Ab) return;
-        const bb = setTimeout((() => {
-          Wb(null)
+      }), [zt, qt]), (0, dt.useEffect)((() => {
+        mt(null)
+      }), [pt.query]), (0, dt.useEffect)((() => {
+        if (!et) return;
+        const tt = setTimeout((() => {
+          Ut(null)
         }), 8e3);
         return () => {
-          clearTimeout(bb)
+          clearTimeout(tt)
         }
-      }), [Ab]);
-      const ww = lb.superRankInfo,
-        Mw = lb.isLoggedIn() || (0, ab.guestsMayBuy)(),
-        ew = lb.getOwnedCosmeticPacks(),
-        Hw = (0, bg.q)(Ub.query),
-        pw = (0, bg.g)({
-          mode: Hw,
-          loggedIn: Ib ? Mw : null,
-          superRankInfo: ww,
-          soldTierId: (0, vb.v)(Date.now()).product.tierId,
+      }), [et]);
+      const bj = Qt.superRankInfo,
+        dj = Qt.isLoggedIn() || (0, Xt.guestsMayBuy)(),
+        qj = Qt.getOwnedCosmeticPacks(),
+        Kj = (0, jD.p)(pt.query),
+        Wj = (0, jD.f)({
+          mode: Kj,
+          loggedIn: Jt ? dj : null,
+          superRankInfo: bj,
+          soldTierId: (0, Zt.r)(Date.now()).product.tierId,
           now: Date.now(),
-          ownedPacks: ew,
-          packs: aV.v,
-          recipient: Ub.recipient
+          ownedPacks: qj,
+          packs: XW.t,
+          recipient: pt.recipient
         });
-      (0, eb.useEffect)((() => {
-        if (!Mw || !Hb) return;
-        const bb = (0, EL.f)(lb),
-          wb = (0, lw.A)((wb => !bb.includes(wb.item))),
-          Mb = wb && (0, bg.m)(wb, aV.v);
-        wb && Mb && ((0, Fw.reportAnalyticsClick)({
+      (0, dt.useEffect)((() => {
+        if (!dj || !qt) return;
+        const tt = (0, nQ.e)(Qt),
+          jt = (0, Qj.t)((jt => !tt.includes(jt.item))),
+          bt = jt && (0, jD.l)(jt, XW.t);
+        jt && bt && ((0, oj.reportAnalyticsClick)({
           id: "store.login_resume",
-          value: wb.item
-        }), (0, lw.r)(Mb))
-      }), [Mw, Hb]);
-      const Vw = Hb && "gift" === Hw,
-        gw = (0, eb.useRef)(Vw);
-      gw.current = Vw;
-      const Lw = "none" !== Ub.recipient.status,
-        Iw = (0, eb.useRef)(!1);
-      (0, eb.useEffect)((() => {
-        Vw ? Lw && !Iw.current && (Iw.current = !0, async function(bb) {
-          var wb;
-          if ("gift" === (null === (wb = (0, mL.l)()) || void 0 === wb ? void 0 : wb.show)) return void zL(mL.d);
-          const Mb = await (0, PV.d)();
-          null !== Mb && Mb.ungiftable > 0 && bb() && zL(Mb)
-        }((() => gw.current))) : Iw.current = !1
-      }), [Vw, Lw]);
-      const Ow = (0, bg.s)({
-        superRankDaysLeft: pw.superRankDaysLeft,
-        openedThisSession: xL || Hb,
-        seenNewItems: (0, lw.j)()
+          value: jt.item
+        }), (0, Qj.k)(bt))
+      }), [dj, qt]);
+      const Dj = qt && "gift" === Kj,
+        aj = (0, dt.useRef)(Dj);
+      aj.current = Dj;
+      const Cj = "none" !== pt.recipient.status,
+        Jj = (0, dt.useRef)(!1);
+      (0, dt.useEffect)((() => {
+        Dj ? Cj && !Jj.current && (Jj.current = !0, async function(tt) {
+          var jt;
+          if ("gift" === (null === (jt = (0, RQ.i)()) || void 0 === jt ? void 0 : jt.show)) return void lQ(RQ.b);
+          const bt = await (0, LW.f)();
+          null !== bt && bt.ungiftable > 0 && tt() && lQ(bt)
+        }((() => aj.current))) : Jj.current = !1
+      }), [Dj, Cj]);
+      const Vj = (0, jD.s)({
+        superRankDaysLeft: Wj.superRankDaysLeft,
+        openedThisSession: YQ || qt,
+        seenNewItems: (0, Qj.f)()
       });
-      (0, eb.useEffect)((() => {
-        (0, lw.x)(Ow)
-      }), [Ow]);
-      const Uw = "self" === Hw,
-        tw = tL(Hb, Hb && Uw && "board" === Bb.kind);
-      if (!Hb || !Lb) return null;
-      const Cw = Eb > tb && tb <= 700,
-        Ew = !Cw && Eb <= 420,
-        Bw = "gift" === Hw ? jL(Ub.recipient) : null,
-        sw = null !== cb,
-        mw = "gift" === Hw ? {
-          name: Bw,
-          cosmetics: Ub.recipientCosmetics,
+      (0, dt.useEffect)((() => {
+        (0, Qj.s)(Vj)
+      }), [Vj]);
+      const pj = "self" === Kj,
+        Ij = IQ(qt, qt && pj && "board" === rt.kind);
+      if (!qt || !Ct) return null;
+      const Tj = nt > It && It <= 700,
+        nj = !Tj && nt <= 420,
+        rj = "gift" === Kj ? NQ(pt.recipient) : null,
+        ij = null !== Ht,
+        Rj = "gift" === Kj ? {
+          name: rj,
+          cosmetics: pt.recipientCosmetics,
           gift: !0
         } : {
-          name: Ib && lb.getPlayerName() || null,
-          cosmetics: lb.getPlayerCosmetics(),
+          name: Jt && Qt.getPlayerName() || null,
+          cosmetics: Qt.getPlayerCosmetics(),
           gift: !1
         };
 
-      function hw(bb) {
-        (0, dV.e)(bb, "gift" === Hw ? Ub.query.trim() : null)
+      function zj(tt) {
+        (0, yW.e)(tt, "gift" === Kj ? pt.query.trim() : null)
       }
 
-      function zw(bb, wb) {
-        (0, Fw.reportAnalyticsClick)({
+      function lj(tt, jt) {
+        (0, oj.reportAnalyticsClick)({
           id: "store.purchase_done",
-          value: `${wb?"gift":"self"}:${bb}`
-        }), wb && (Ub.recordGift(wb.name, bb), Xw(wb))
+          value: `${jt?"gift":"self"}:${tt}`
+        }), jt && (pt.recordGift(jt.name, tt), Bj(jt))
       }
 
-      function Xw(bb) {
-        ! function(bb) {
+      function Bj(tt) {
+        ! function(tt) {
           try {
-            tM.i.setItem(wg, (0, bg.C)(eg(), bb))
+            pb.f.setItem(bD, (0, jD.C)(qD(), tt))
           } catch {}
         }({
-          name: bb.name,
-          cosmetics: bb.cosmetics
-        }), mb(XL), Wb((wb => {
-          var Mb;
+          name: tt.name,
+          cosmetics: tt.cosmetics
+        }), Rt(BQ), Ut((jt => {
+          var bt;
           return {
-            name: bb.name,
-            seq: (null !== (Mb = null === wb || void 0 === wb ? void 0 : wb.seq) && void 0 !== Mb ? Mb : 0) + 1
+            name: tt.name,
+            seq: (null !== (bt = null === jt || void 0 === jt ? void 0 : jt.seq) && void 0 !== bt ? bt : 0) + 1
           }
         }))
       }
-      async function xw(bb) {
-        var wb, Mb;
-        if (db.current) return;
-        if (!Mw) return void hw(bb);
-        fb(null), Sb(null);
-        const eb = "gift" === Hw ? {
-          name: jL(Ub.recipient),
-          cosmetics: Ub.recipientCosmetics
+      async function Yj(tt) {
+        var jt, bt;
+        if (yt.current) return;
+        if (!dj) return void zj(tt);
+        mt(null), xt(null);
+        const dt = "gift" === Kj ? {
+          name: NQ(pt.recipient),
+          cosmetics: pt.recipientCosmetics
         } : null;
-        if (eb && !eb.name) return void yb();
-        const Hb = "superRank" === bb ? (0, vb.v)(Date.now()).id : (0, iV.c)(bb);
-        db.current = !0;
-        const pb = await (0, TV.c)(Hb, null !== (wb = null === eb || void 0 === eb ? void 0 : eb.name) && void 0 !== wb ? wb : null);
-        if (db.current = !1, !pb) return;
-        Yb(bb);
-        const Vb = await PV.g.purchase(Hb, null !== (Mb = null === eb || void 0 === eb ? void 0 : eb.name) && void 0 !== Mb ? Mb : null, pb);
-        Yb(null), Vb ? fb(Vb) : (zw(bb, eb), eb && (0, kV.c)(Hb, pb, eb.name), eb || (await (0, nV.flushClientAnalyticsEvents)(), (0, uV.refreshWithoutConfirmation)("superRank" === bb ? "/super-rank-welcome" : `/pack-welcome/${bb}`)))
+        if (dt && !dt.name) return void ft();
+        const qt = "superRank" === tt ? (0, Zt.r)(Date.now()).id : (0, EW.b)(tt);
+        yt.current = !0;
+        const Kt = await (0, AW.e)(qt, null !== (jt = null === dt || void 0 === dt ? void 0 : dt.name) && void 0 !== jt ? jt : null);
+        if (yt.current = !1, !Kt) return;
+        ct(tt);
+        const Wt = await LW.g.purchase(qt, null !== (bt = null === dt || void 0 === dt ? void 0 : dt.name) && void 0 !== bt ? bt : null, Kt);
+        ct(null), Wt ? mt(Wt) : (lj(tt, dt), dt && (0, tD.c)(qt, Kt, dt.name), dt || (await (0, kW.flushClientAnalyticsEvents)(), (0, FW.refreshWithoutConfirmation)("superRank" === tt ? "/super-rank-welcome" : `/pack-welcome/${tt}`)))
       }
-      const jw = pb()("Store", {
-        StoreGift: "gift" === Hw,
-        StorePortrait: Cw,
-        StoreCompact: Ew
+      const Nj = Kt()("Store", {
+        StoreGift: "gift" === Kj,
+        StorePortrait: Tj,
+        StoreCompact: nj
       });
-      if ("pack" === Bb.kind) {
-        const bb = Bb.pack,
-          wb = pw.packs.find((wb => wb.pack === bb));
-        return (0, Ob.jsx)("div", {
-          ref: qb,
+      if ("pack" === rt.kind) {
+        const tt = rt.pack,
+          jt = Wj.packs.find((jt => jt.pack === tt));
+        return (0, Vt.jsx)("div", {
+          ref: gt,
           className: "CosmeticShopContainer",
-          children: (0, Ob.jsx)(oV.f, {
-            pack: bb,
+          children: (0, Vt.jsx)(wW.g, {
+            pack: tt,
             onBack: () => {
-              mb(XL)
+              Rt(BQ)
             },
-            onPurchased: wb => {
-              zw(bb, wb ? {
-                name: wb,
+            onPurchased: jt => {
+              lj(tt, jt ? {
+                name: jt,
                 cosmetics: null
               } : null)
             },
-            giftCta: "gift" === Hw && Bw && wb && (0, Ob.jsxs)(Ob.Fragment, {
-              children: [(0, Ob.jsx)(Zg, {
-                state: wb.state,
-                item: bb,
-                price: (Kw = bb, "superRank" === Kw ? (0, vb.v)(Date.now()).price : (0, iV.e)(Kw)),
-                busy: sw,
+            giftCta: "gift" === Kj && rj && jt && (0, Vt.jsxs)(Vt.Fragment, {
+              children: [(0, Vt.jsx)(sD, {
+                state: jt.state,
+                item: tt,
+                price: (vj = tt, "superRank" === vj ? (0, Zt.r)(Date.now()).price : (0, EW.c)(vj)),
+                busy: ij,
                 onAct: () => {
-                  xw(bb)
+                  Yj(tt)
                 },
                 onNeedRecipient: () => {
-                  mb(XL), yb()
+                  Rt(BQ), ft()
                 },
                 onLogin: () => {
-                  hw(bb)
+                  zj(tt)
                 },
-                highlight: Jb === bb
-              }), Zb && (0, Ob.jsx)("span", {
+                highlight: Gt === tt
+              }), st && (0, Vt.jsx)("span", {
                 className: "CosmeticShopGiftError SmallTextBold",
-                children: gb(Zb)
+                children: Dt(st)
               })]
             }),
-            ownedPacks: ew,
-            startAsGift: "gift" === Hw,
-            initialGiftRecipient: "gift" === Hw ? null !== Bw && void 0 !== Bw ? Bw : Ub.query.trim() : "",
-            highlightCta: Jb === bb
-          }, bb)
+            ownedPacks: qj,
+            startAsGift: "gift" === Kj,
+            initialGiftRecipient: "gift" === Kj ? null !== rj && void 0 !== rj ? rj : pt.query.trim() : "",
+            highlightCta: Gt === tt
+          }, tt)
         })
       }
-      var Kw;
-      return "superRank" === Bb.kind && null !== pw.superRank ? (0, Ob.jsx)("div", {
-        ref: qb,
-        className: pb()(jw, "StoreDetailView"),
-        children: (0, Ob.jsx)(al, {
-          state: pw.superRank.state,
-          daysLeft: pw.superRankDaysLeft,
-          wearer: mw,
-          mode: Hw,
-          giftName: Bw,
-          busy: sw,
-          highlight: "superRank" === Jb,
-          purchaseError: Zb,
+      var vj;
+      return "superRank" === rt.kind && null !== Wj.superRank ? (0, Vt.jsx)("div", {
+        ref: gt,
+        className: Kt()(Nj, "StoreDetailView"),
+        children: (0, Vt.jsx)(Xa, {
+          state: Wj.superRank.state,
+          daysLeft: Wj.superRankDaysLeft,
+          wearer: Rj,
+          mode: Kj,
+          giftName: rj,
+          busy: ij,
+          highlight: "superRank" === Gt,
+          purchaseError: st,
           onBack: () => {
-            mb(XL)
+            Rt(BQ)
           },
           onChooseRecipient: () => {
-            mb(XL), yb()
+            Rt(BQ), ft()
           },
           onAct: () => {
-            xw("superRank")
+            Yj("superRank")
           },
           onLogin: () => {
-            hw("superRank")
+            zj("superRank")
           }
         })
-      }) : (0, Ob.jsxs)("div", {
-        ref: qb,
-        className: jw,
-        onScroll: bb => {
-          ub.current = bb.currentTarget.scrollTop
+      }) : (0, Vt.jsxs)("div", {
+        ref: gt,
+        className: Nj,
+        onScroll: tt => {
+          Ft.current = tt.currentTarget.scrollTop
         },
-        children: [(0, Ob.jsx)("div", {
+        children: [(0, Vt.jsx)("div", {
           className: "StoreTopRow",
-          children: (0, Ob.jsx)(Bg, {
-            selfName: Ib ? lb.getPlayerName() : "",
-            giftRecipient: Ub,
-            suggestionsVersion: null !== (wb = null === Ab || void 0 === Ab ? void 0 : Ab.seq) && void 0 !== wb ? wb : 0,
-            pulseSignal: rb,
-            disabled: sw || !Ib
+          children: (0, Vt.jsx)(rD, {
+            selfName: Jt ? Qt.getPlayerName() : "",
+            giftRecipient: pt,
+            suggestionsVersion: null !== (jt = null === et || void 0 === et ? void 0 : et.seq) && void 0 !== jt ? jt : 0,
+            pulseSignal: Ot,
+            disabled: ij || !Jt
           })
-        }), Ab && (0, Ob.jsxs)("div", {
+        }), et && (0, Vt.jsxs)("div", {
           className: "StoreNotice StoreNoticeGiftSent",
           onClick: () => {
-            Wb(null)
+            Ut(null)
           },
-          children: [(0, Ob.jsx)(yV.e, {
-            showSignal: Ab.seq
-          }), bg.e, " ", gb("store:giftSent", {
-            name: Ab.name
+          children: [(0, Vt.jsx)(fW.c, {
+            showSignal: et.seq
+          }), jD.d, " ", Dt("store:giftSent", {
+            name: et.name
           })]
-        }, Ab.seq), !Ab && Zb && (0, Ob.jsx)("div", {
+        }, et.seq), !et && st && (0, Vt.jsx)("div", {
           className: "StoreNotice StoreNoticeError",
-          children: gb(Zb)
-        }), Uw && tw.claimFailed, (0, Ob.jsx)(Gl, {
-          layout: pw,
-          mountAtOnce: null !== ib.current,
-          bundleGift: "gift" === Hw ? {
-            recipientName: Bw,
-            lookingUp: "pending" === Ub.recipient.status,
-            busy: sw,
-            onNeedRecipient: yb,
-            onSent: bb => {
-              (0, Fw.reportAnalyticsClick)({
+          children: Dt(st)
+        }), pj && Ij.claimFailed, (0, Vt.jsx)(ua, {
+          layout: Wj,
+          mountAtOnce: null !== Et.current,
+          bundleGift: "gift" === Kj ? {
+            recipientName: rj,
+            lookingUp: "pending" === pt.recipient.status,
+            busy: ij,
+            onNeedRecipient: ft,
+            onSent: tt => {
+              (0, oj.reportAnalyticsClick)({
                 id: "store.purchase_done",
                 value: "gift:superGems"
-              }), Xw({
-                name: bb,
-                cosmetics: Ub.recipientCosmetics
+              }), Bj({
+                name: tt,
+                cosmetics: pt.recipientCosmetics
               })
             }
           } : null,
-          superRankTotalDays: (0, bg.u)(ww),
-          busy: sw,
-          highlightItem: Jb,
-          onOpen: function(bb) {
-            (0, Fw.reportAnalyticsClick)({
+          superRankTotalDays: (0, jD.w)(bj),
+          busy: ij,
+          highlightItem: Gt,
+          onOpen: function(tt) {
+            (0, oj.reportAnalyticsClick)({
               id: "store.item_open",
-              value: bb
-            }), mb((0, lw.h)(bb))
+              value: tt
+            }), Rt((0, Qj.d)(tt))
           },
-          onAct: xw,
-          onNeedRecipient: yb,
-          onLogin: hw,
-          dailyDropTile: Uw && tw.tile,
-          rankWearer: mw,
-          dealBanner: "self" === Hw && null !== ob && (0, Ob.jsx)(sL, {
-            view: ob,
-            highlight: Jb,
-            scrollSignal: Nb,
+          onAct: Yj,
+          onNeedRecipient: ft,
+          onLogin: zj,
+          dailyDropTile: pj && Ij.tile,
+          rankWearer: Rj,
+          dealBanner: "self" === Kj && null !== wt && (0, Vt.jsx)(iQ, {
+            view: wt,
+            highlight: Gt,
+            scrollSignal: ht,
             onScrolledIntoView: () => {
-              Gb(0)
+              ut(0)
             }
           })
-        }), "gift" !== Hw && !(0, Qb.b)(Date.now()) && (0, Ob.jsx)(Pl, {}), tw.reveal]
+        }), "gift" !== Kj && !(0, Pt.b)(Date.now()) && (0, Vt.jsx)(La, {}), Ij.reveal]
       })
     }));
-    var rL = Mb(3882),
-      RL = Mb(10170),
-      DL = Mb(10021),
-      cL = Mb(4e3),
-      YL = Mb(3781),
-      ZL = Mb(3841),
-      fL = Mb(3848),
-      AL = Mb(3856),
-      WL = Mb(3948),
-      JL = Mb(3926),
-      SL = Mb(3387),
-      NL = Mb(3459),
-      vL = Mb(3411),
-      QL = Mb(2228),
-      GL = Mb(3860),
-      qL = Mb(3467);
+    var OQ = bt(3760),
+      SQ = bt(10002),
+      MQ = bt(9816),
+      HQ = bt(3883),
+      cQ = bt(3672),
+      sQ = bt(3722),
+      mQ = bt(3728),
+      eQ = bt(3736),
+      UQ = bt(3815),
+      GQ = bt(3797),
+      xQ = bt(3246),
+      hQ = bt(3318),
+      ZQ = bt(3260),
+      PQ = bt(2167),
+      uQ = bt(3740),
+      gQ = bt(3320);
 
-    function aL(bb) {
+    function XQ(tt) {
       let {
-        show: wb
-      } = bb;
-      return wb ? (0, Ob.jsx)(iL, {}) : null
+        show: jt
+      } = tt;
+      return jt ? (0, Vt.jsx)(EQ, {}) : null
     }
 
-    function iL() {
+    function EQ() {
       const {
-        t: bb
-      } = (0, Vb.C)(), {
-        followsLeader: wb
-      } = (0, YL.f)(), {
-        loading: Mb,
-        friends: Hb,
-        requests: lb,
-        invites: Ib
-      } = (0, Pb.n)(), {
-        userContext: Ub
-      } = (0, Cb.e)(), [tb, Eb] = (0, eb.useState)(qL.l);
-      (0, eb.useEffect)((() => {
-        (0, qL.e)()
+        t: tt
+      } = (0, Wt.J)(), {
+        followsLeader: jt
+      } = (0, cQ.i)(), {
+        loading: bt,
+        friends: qt,
+        requests: Qt,
+        invites: Jt
+      } = (0, Lt.l)(), {
+        userContext: pt
+      } = (0, Tt.d)(), [It, nt] = (0, dt.useState)(gQ.i);
+      (0, dt.useEffect)((() => {
+        (0, gQ.c)()
       }), []);
-      const Fb = lb.map((bb => bb.name)),
+      const ot = Qt.map((tt => tt.name)),
         {
-          state: Bb,
-          recentRequesters: sb
-        } = (0, JL.o)(),
-        mb = new Map([...("loaded" === Bb.status ? Bb.recentPlayers : []).map((bb => [bb.preview.name, bb])), ...sb.map((bb => [bb.name, bb]))]),
-        hb = (0, eb.useRef)(null),
-        [xb, jb] = (0, eb.useState)(""),
-        [Kb, rb] = (0, eb.useState)("Enter"),
-        [Rb, Db] = (0, eb.useState)(null);
+          state: rt,
+          recentRequesters: it
+        } = (0, GQ.m)(),
+        Rt = new Map([...("loaded" === rt.status ? rt.recentPlayers : []).map((tt => [tt.preview.name, tt])), ...it.map((tt => [tt.name, tt]))]),
+        zt = (0, dt.useRef)(null),
+        [Yt, Nt] = (0, dt.useState)(""),
+        [vt, Ot] = (0, dt.useState)("Enter"),
+        [St, Mt] = (0, dt.useState)(null);
 
-      function cb() {
-        xb && (rb("Loading"), (0, vL.h)(xb, "social_menu").then((bb => {
-          if (hb.current) switch (bb.kind) {
+      function Ht() {
+        Yt && (Ot("Loading"), (0, ZQ.h)(Yt, "social_menu").then((tt => {
+          if (zt.current) switch (tt.kind) {
             case "sent":
-              rb("Success");
+              Ot("Success");
               break;
             case "becameFriends":
-              rb("BecameFriends");
+              Ot("BecameFriends");
               break;
             case "failed":
-              Db(bb.message), rb("Error")
+              Mt(tt.message), Ot("Error")
           }
         })))
       }
-      return (0, eb.useEffect)((() => {
-        if ("Enter" === Kb || "Loading" === Kb) return;
-        const bb = setTimeout((() => {
-          hb.current.value = "", jb(""), rb("Enter")
-        }), "Success" === Kb ? 1e3 : 4e3);
+      return (0, dt.useEffect)((() => {
+        if ("Enter" === vt || "Loading" === vt) return;
+        const tt = setTimeout((() => {
+          zt.current.value = "", Nt(""), Ot("Enter")
+        }), "Success" === vt ? 1e3 : 4e3);
         return () => {
-          clearTimeout(bb)
+          clearTimeout(tt)
         }
-      }), [Kb]), (0, Ob.jsx)("div", {
+      }), [vt]), (0, Vt.jsx)("div", {
         className: "SocialMenu",
-        children: (0, Ob.jsxs)("div", {
+        children: (0, Vt.jsxs)("div", {
           className: "SocialMenuInner",
-          children: [(0, Ob.jsxs)("div", {
+          children: [(0, Vt.jsxs)("div", {
             className: "SocialMenuColumn",
-            children: [(0, Ob.jsxs)("div", {
+            children: [(0, Vt.jsxs)("div", {
               className: "SocialMenuBox SocialMenuAddFriend",
-              children: [(0, Ob.jsx)(AL.d, {
-                label: bb("socialBar:addFriend")
-              }), (0, Ob.jsxs)("div", {
+              children: [(0, Vt.jsx)(eQ.e, {
+                label: tt("socialBar:addFriend")
+              }), (0, Vt.jsxs)("div", {
                 className: "AddFriendBody",
-                children: [(0, Ob.jsxs)("div", {
-                  className: pb()("AddFriendBodyOverlay", {
-                    [`AddFriendBodyOverlay${Kb}`]: !0
+                children: [(0, Vt.jsxs)("div", {
+                  className: Kt()("AddFriendBodyOverlay", {
+                    [`AddFriendBodyOverlay${vt}`]: !0
                   }),
-                  children: ["Loading" === Kb && (0, Ob.jsx)(Xb.c, {}), "Success" === Kb && (0, Ob.jsx)(gb.b, {
+                  children: ["Loading" === vt && (0, Vt.jsx)(Bt.b, {}), "Success" === vt && (0, Vt.jsx)(Dt.d, {
                     name: "check"
-                  }), "BecameFriends" === Kb && (0, Ob.jsx)(Ob.Fragment, {
-                    children: bb("socialBar:nowFriends", {
-                      playerName: xb
+                  }), "BecameFriends" === vt && (0, Vt.jsx)(Vt.Fragment, {
+                    children: tt("socialBar:nowFriends", {
+                      playerName: Yt
                     })
-                  }), "Error" === Kb && Rb && (0, Ob.jsx)(Ob.Fragment, {
-                    children: bb(Rb.translationKey, Rb.params)
+                  }), "Error" === vt && St && (0, Vt.jsx)(Vt.Fragment, {
+                    children: tt(St.translationKey, St.params)
                   })]
-                }), (0, Ob.jsxs)("div", {
+                }), (0, Vt.jsxs)("div", {
                   className: "PlayerSearch",
-                  children: [(0, Ob.jsx)(zb.d, {
+                  children: [(0, Vt.jsx)(lt.c, {
                     className: "PlayerSearchInput",
-                    placeholderText: bb("socialBar:enterPlayerName"),
-                    domRef: hb,
-                    onValueChange: bb => {
-                      jb((0, fb.m)(bb)), hb.current.value = (0, fb.m)(bb)
+                    placeholderText: tt("socialBar:enterPlayerName"),
+                    domRef: zt,
+                    onValueChange: tt => {
+                      Nt((0, mt.o)(tt)), zt.current.value = (0, mt.o)(tt)
                     },
                     onEnter: () => {
-                      xb && (0, Fw.reportAnalyticsClick)({
+                      Yt && (0, oj.reportAnalyticsClick)({
                         id: "social.add_friend",
                         value: "social_menu"
-                      }), cb()
+                      }), Ht()
                     }
-                  }), (0, Ob.jsxs)(Lb.f, {
+                  }), (0, Vt.jsxs)(Ct.f, {
                     className: "PlayerSearchInputButton SmallTextLight",
                     onClick: () => {
-                      cb()
+                      Ht()
                     },
                     analyticsClick: {
                       id: "social.add_friend",
                       value: "social_menu"
                     },
-                    children: [(0, Ob.jsx)(gb.b, {
+                    children: [(0, Vt.jsx)(Dt.d, {
                       name: "user-plus"
-                    }), " ", bb("socialBar:sendRequest")]
+                    }), " ", tt("socialBar:sendRequest")]
                   })]
                 })]
-              }), (0, Ob.jsx)(GL.d, {
+              }), (0, Vt.jsx)(uQ.d, {
                 surface: "social_menu",
                 prefetchOnMount: !0
               })]
-            }), Ib.length > 0 && (0, Ob.jsxs)("div", {
+            }), Jt.length > 0 && (0, Vt.jsxs)("div", {
               className: "SocialMenuBox SocialMenuInvites",
-              children: [(0, Ob.jsx)(AL.d, {
-                label: bb("socialBar:invites"),
-                meta: Ib.length
-              }), Ib.map((wb => (0, Ob.jsxs)("div", {
+              children: [(0, Vt.jsx)(eQ.e, {
+                label: tt("socialBar:invites"),
+                meta: Jt.length
+              }), Jt.map((jt => (0, Vt.jsxs)("div", {
                 className: "SocialMenuInvite",
-                children: [(0, Ob.jsx)("div", {
+                children: [(0, Vt.jsx)("div", {
                   className: "SocialMenuInviteIcon",
-                  children: (0, Ob.jsx)(SL.b, {
-                    invite: wb
+                  children: (0, Vt.jsx)(xQ.e, {
+                    invite: jt
                   })
-                }), (0, Ob.jsx)("div", {
+                }), (0, Vt.jsx)("div", {
                   className: "SocialMenuInviteText",
-                  children: (0, Ob.jsx)(SL.d, {
-                    invite: wb
+                  children: (0, Vt.jsx)(xQ.h, {
+                    invite: jt
                   })
-                }), (0, Ob.jsx)(Lb.p, {
+                }), (0, Vt.jsx)(Ct.q, {
                   className: "SocialMenuInviteJoin SmallTextLight",
                   onClick: () => {
-                    (0, NL.e)(wb)
+                    (0, hQ.g)(jt)
                   },
                   analyticsClick: {
                     id: "social.accept_invite",
-                    value: `social_menu:${wb.destination.kind}`
+                    value: `social_menu:${jt.destination.kind}`
                   },
-                  children: bb("general:join")
-                }), (0, Ob.jsx)(tw.d, {
-                  tooltipInner: (0, Ob.jsx)(Ob.Fragment, {
-                    children: bb("general:decline")
+                  children: tt("general:join")
+                }), (0, Vt.jsx)(Ij.f, {
+                  tooltipInner: (0, Vt.jsx)(Vt.Fragment, {
+                    children: tt("general:decline")
                   }),
                   delayShow: 0,
-                  children: (0, Ob.jsx)(Lb.j, {
+                  children: (0, Vt.jsx)(Ct.j, {
                     className: "SocialMenuInviteDecline",
-                    padDefaultFocus: "invite" === (null === tb || void 0 === tb ? void 0 : tb.kind) && tb.inviteId === wb.id,
+                    padDefaultFocus: "invite" === (null === It || void 0 === It ? void 0 : It.kind) && It.inviteId === jt.id,
                     onClick: () => {
-                      Pb.e.declineInvite(wb.id)
+                      Lt.c.declineInvite(jt.id)
                     },
                     analyticsClick: {
                       id: "social.decline_invite",
-                      value: `social_menu:${wb.destination.kind}`
+                      value: `social_menu:${jt.destination.kind}`
                     },
-                    children: (0, Ob.jsx)(gb.b, {
+                    children: (0, Vt.jsx)(Dt.d, {
                       name: "xmark"
                     })
                   })
                 })]
-              }, wb.id)))]
-            }), (0, Ob.jsxs)("div", {
-              className: pb()("SocialMenuBox SocialMenuRequests", {
-                SocialMenuBoxEmpty: !Mb && 0 === lb.length
+              }, jt.id)))]
+            }), (0, Vt.jsxs)("div", {
+              className: Kt()("SocialMenuBox SocialMenuRequests", {
+                SocialMenuBoxEmpty: !bt && 0 === Qt.length
               }),
-              children: [(0, Ob.jsx)(AL.d, {
-                label: (0, Ob.jsxs)(Ob.Fragment, {
-                  children: [(0, Ob.jsx)(gb.b, {
-                    name: QL.g
-                  }), " ", bb("socialBar:requests")]
+              children: [(0, Vt.jsx)(eQ.e, {
+                label: (0, Vt.jsxs)(Vt.Fragment, {
+                  children: [(0, Vt.jsx)(Dt.d, {
+                    name: PQ.g
+                  }), " ", tt("socialBar:requests")]
                 }),
-                meta: (0, Ob.jsxs)(Ob.Fragment, {
-                  children: [lb.length, lb.length === Cw.q && (0, Ob.jsx)("span", {
+                meta: (0, Vt.jsxs)(Vt.Fragment, {
+                  children: [Qt.length, Qt.length === Tj.o && (0, Vt.jsx)("span", {
                     className: "SocialSectionTitleLimit",
-                    children: bb("socialBar:limitReached")
+                    children: tt("socialBar:limitReached")
                   })]
                 })
-              }), Mb && (0, Ob.jsx)("div", {
+              }), bt && (0, Vt.jsx)("div", {
                 className: "SocialMenuLoading",
-                children: (0, Ob.jsx)(Xb.c, {})
-              }), !Mb && 0 === lb.length && (0, Ob.jsx)("div", {
+                children: (0, Vt.jsx)(Bt.b, {})
+              }), !bt && 0 === Qt.length && (0, Vt.jsx)("div", {
                 className: "SocialMenuEmpty",
-                children: bb("socialBar:noFriendRequests")
-              }), !Mb && lb.length > 0 && (0, Ob.jsx)("div", {
+                children: tt("socialBar:noFriendRequests")
+              }), !bt && Qt.length > 0 && (0, Vt.jsx)("div", {
                 className: "PlayerRows",
-                children: (0, Ob.jsx)(Ep.b, {
+                children: (0, Vt.jsx)(oK.e, {
                   lazyLoadedClassName: "SocialMenuRequestsLazy",
-                  observerUpdateDeps: [lb],
-                  children: lb.map(((wb, Mb) => {
-                    const eb = mb.get(wb.name);
-                    return (0, Ob.jsxs)(fL.d, {
-                      playerSocialPreview: wb,
-                      zIndex: lb.length - Mb,
-                      padDefaultFocus: (0, qL.j)(tb, wb.name, Mb),
-                      status: eb && (0, Ob.jsx)(WL.d, {
-                        gameNameWithVariation: eb.gameNameWithVariation,
-                        isPrivateLobby: eb.isPrivateLobby
+                  observerUpdateDeps: [Qt],
+                  children: Qt.map(((jt, bt) => {
+                    const dt = Rt.get(jt.name);
+                    return (0, Vt.jsxs)(mQ.d, {
+                      playerSocialPreview: jt,
+                      zIndex: Qt.length - bt,
+                      padDefaultFocus: (0, gQ.h)(It, jt.name, bt),
+                      status: dt && (0, Vt.jsx)(UQ.b, {
+                        gameNameWithVariation: dt.gameNameWithVariation,
+                        isPrivateLobby: dt.isPrivateLobby
                       }),
-                      children: [(0, Ob.jsx)(tw.d, {
-                        tooltipInner: (0, Ob.jsx)(Ob.Fragment, {
-                          children: bb("general:accept")
+                      children: [(0, Vt.jsx)(Ij.f, {
+                        tooltipInner: (0, Vt.jsx)(Vt.Fragment, {
+                          children: tt("general:accept")
                         }),
                         delayShow: 0,
-                        children: (0, Ob.jsx)(Lb.f, {
+                        children: (0, Vt.jsx)(Ct.f, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            Eb((0, qL.f)(Fb, Mb)), (0, vL.e)(wb.name, !0, {
+                            nt((0, gQ.d)(ot, bt)), (0, ZQ.g)(jt.name, !0, {
                               source: "social_menu",
                               announceFriend: !1
                             })
@@ -9794,19 +9794,19 @@ export const modules = {
                             id: "social.accept_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, Ob.jsx)(gb.b, {
+                          children: (0, Vt.jsx)(Dt.d, {
                             name: "check"
                           })
                         })
-                      }), (0, Ob.jsx)(tw.d, {
-                        tooltipInner: (0, Ob.jsx)(Ob.Fragment, {
-                          children: bb("general:decline")
+                      }), (0, Vt.jsx)(Ij.f, {
+                        tooltipInner: (0, Vt.jsx)(Vt.Fragment, {
+                          children: tt("general:decline")
                         }),
                         delayShow: 0,
-                        children: (0, Ob.jsx)(Lb.j, {
+                        children: (0, Vt.jsx)(Ct.j, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            Eb((0, qL.f)(Fb, Mb)), (0, vL.e)(wb.name, !1, {
+                            nt((0, gQ.d)(ot, bt)), (0, ZQ.g)(jt.name, !1, {
                               source: "social_menu"
                             })
                           },
@@ -9814,62 +9814,62 @@ export const modules = {
                             id: "social.decline_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, Ob.jsx)(gb.b, {
+                          children: (0, Vt.jsx)(Dt.d, {
                             name: "xmark"
                           })
                         })
                       })]
-                    }, `${wb.name}_${wb.isError}`)
+                    }, `${jt.name}_${jt.isError}`)
                   }))
                 })
               })]
-            }), (0, Ob.jsx)(WL.i, {})]
-          }), (0, Ob.jsxs)("div", {
+            }), (0, Vt.jsx)(UQ.i, {})]
+          }), (0, Vt.jsxs)("div", {
             className: "SocialMenuColumn",
-            children: [(0, Ob.jsxs)("div", {
+            children: [(0, Vt.jsxs)("div", {
               className: "SocialMenuBox SocialMenuParty",
-              children: [(0, Ob.jsx)(AL.d, {
-                label: bb("socialBar:party")
-              }), (0, Ob.jsx)(ZL.e, {})]
-            }), (0, Ob.jsxs)("div", {
+              children: [(0, Vt.jsx)(eQ.e, {
+                label: tt("socialBar:party")
+              }), (0, Vt.jsx)(sQ.b, {})]
+            }), (0, Vt.jsxs)("div", {
               className: "SocialMenuBox SocialMenuFriends",
-              children: [(0, Ob.jsx)(AL.d, {
-                label: (0, Ob.jsxs)(Ob.Fragment, {
-                  children: [(0, Ob.jsx)(gb.b, {
-                    name: QL.c
-                  }), " ", bb("socialBar:friends")]
+              children: [(0, Vt.jsx)(eQ.e, {
+                label: (0, Vt.jsxs)(Vt.Fragment, {
+                  children: [(0, Vt.jsx)(Dt.d, {
+                    name: PQ.e
+                  }), " ", tt("socialBar:friends")]
                 }),
-                meta: (0, Ob.jsxs)(Ob.Fragment, {
-                  children: [Hb.length, Hb.length >= (0, Cw.c)(Ub.getPlayerRanks()) && (0, Ob.jsx)("span", {
+                meta: (0, Vt.jsxs)(Vt.Fragment, {
+                  children: [qt.length, qt.length >= (0, Tj.c)(pt.getPlayerRanks()) && (0, Vt.jsx)("span", {
                     className: "SocialSectionTitleLimit",
-                    children: bb("socialBar:limitReached")
+                    children: tt("socialBar:limitReached")
                   })]
                 })
-              }), Mb && (0, Ob.jsx)("div", {
+              }), bt && (0, Vt.jsx)("div", {
                 className: "SocialMenuLoading",
-                children: (0, Ob.jsx)(Xb.c, {})
-              }), !Mb && 0 === Hb.length && (0, Ob.jsx)("div", {
+                children: (0, Vt.jsx)(Bt.b, {})
+              }), !bt && 0 === qt.length && (0, Vt.jsx)("div", {
                 className: "SocialMenuEmpty",
-                children: bb("socialBar:noFriends")
-              }), !Mb && Hb.length > 0 && (0, Ob.jsx)("div", {
+                children: tt("socialBar:noFriends")
+              }), !bt && qt.length > 0 && (0, Vt.jsx)("div", {
                 className: "PlayerRows",
-                children: (0, Ob.jsx)(Ep.b, {
+                children: (0, Vt.jsx)(oK.e, {
                   lazyLoadedClassName: "SocialMenuFriendsLazy",
-                  observerUpdateDeps: [Hb],
-                  children: Hb.map(((bb, Mb) => (0, Ob.jsx)(fL.d, {
-                    playerSocialPreview: bb,
+                  observerUpdateDeps: [qt],
+                  children: qt.map(((tt, bt) => (0, Vt.jsx)(mQ.d, {
+                    playerSocialPreview: tt,
                     isFriend: !0,
                     hideFriendBadge: !0,
-                    onFriendRemoved: bb => {
-                      Pb.e.removeFriendFromState(bb)
+                    onFriendRemoved: tt => {
+                      Lt.c.removeFriendFromState(tt)
                     },
-                    zIndex: Hb.length - Mb,
-                    children: (0, Ob.jsx)(fL.b, {
-                      friend: bb,
-                      followsLeader: wb,
+                    zIndex: qt.length - bt,
+                    children: (0, Vt.jsx)(mQ.b, {
+                      friend: tt,
+                      followsLeader: jt,
                       analyticsSurface: "social_menu"
                     })
-                  }, `${bb.name}_${bb.isError}`)))
+                  }, `${tt.name}_${tt.isError}`)))
                 })
               })]
             })]
@@ -9877,834 +9877,834 @@ export const modules = {
         })
       })
     }
-    var uL = Mb(3696),
-      dL = Mb(5019),
-      PL = Mb(2040),
-      nL = Mb(5011),
-      yL = Mb(5026);
+    var FQ = bt(3567),
+      yQ = bt(4887),
+      LQ = bt(1977),
+      kQ = bt(4880),
+      fQ = bt(4893);
 
-    function oL(bb) {
+    function wQ(tt) {
       let {
-        count: wb,
-        claiming: Mb
-      } = bb;
+        count: jt,
+        claiming: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Vb.C)();
-      return 0 === wb ? null : (0, Ob.jsx)(Lb.p, {
+        t: dt
+      } = (0, Wt.J)();
+      return 0 === jt ? null : (0, Vt.jsx)(Ct.q, {
         className: "SeasonPassClaimAllButton",
-        loading: Mb,
+        loading: bt,
         onClick: () => {
-          dL.f.claimAll().catch((bb => {
-            console.error("Failed to claim all season pass rewards", bb)
+          yQ.g.claimAll().catch((tt => {
+            console.error("Failed to claim all season pass rewards", tt)
           }))
         },
-        children: eb("seasonPass:claimAll", {
-          count: wb
+        children: dt("seasonPass:claimAll", {
+          count: jt
         })
       })
     }
 
-    function TL(bb) {
+    function AQ(tt) {
       let {
-        view: wb,
-        claiming: Mb
-      } = bb;
+        view: jt,
+        claiming: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Vb.C)(), {
-        userContext: Hb
-      } = (0, Cb.e)(), {
-        config: pb,
-        state: lb,
-        tier: Lb,
-        xpIntoTier: Ib,
-        xpForNextTier: Ub
-      } = wb, tb = Date.now(), Eb = (0, yL.j)(wb, tb), Fb = Lb >= pb.tierCount, Bb = Eb && !Fb && Ub > 0, sb = Ub > 0 && !Fb ? Math.min(100, Ib / Ub * 100) : 100, mb = lb.xpToday >= pb.maxXpPerDay, hb = null !== wb.xpBoost && wb.xpBoost.endsAtMs > tb && !mb ? wb.xpBoost : null;
-      return (0, Ob.jsxs)("header", {
+        t: dt
+      } = (0, Wt.J)(), {
+        userContext: qt
+      } = (0, Tt.d)(), {
+        config: Kt,
+        state: Qt,
+        tier: Ct,
+        xpIntoTier: Jt,
+        xpForNextTier: pt
+      } = jt, It = Date.now(), nt = (0, fQ.n)(jt, It), ot = Ct >= Kt.tierCount, rt = nt && !ot && pt > 0, it = pt > 0 && !ot ? Math.min(100, Jt / pt * 100) : 100, Rt = Qt.xpToday >= Kt.maxXpPerDay, zt = null !== jt.xpBoost && jt.xpBoost.endsAtMs > It && !Rt ? jt.xpBoost : null;
+      return (0, Vt.jsxs)("header", {
         className: "SeasonPassHeader",
-        children: [(0, Ob.jsx)("div", {
+        children: [(0, Vt.jsx)("div", {
           className: "SeasonPassHeaderTitleBlock",
-          children: (0, Ob.jsx)("h1", {
+          children: (0, Vt.jsx)("h1", {
             className: "SeasonPassHeaderTitle",
-            children: eb("seasonPass:title", {
-              season: lb.seasonNumber
+            children: dt("seasonPass:title", {
+              season: Qt.seasonNumber
             })
           })
-        }), (0, Ob.jsxs)("div", {
+        }), (0, Vt.jsxs)("div", {
           className: "SeasonPassHeaderProgress",
-          children: [(0, Ob.jsxs)("div", {
+          children: [(0, Vt.jsxs)("div", {
             className: "SeasonPassHeaderProgressRow",
-            children: [(0, Ob.jsx)("span", {
+            children: [(0, Vt.jsx)("span", {
               className: "SeasonPassHeaderTierBadge",
-              title: eb("seasonPass:tier"),
-              "aria-label": `${eb("seasonPass:tier")} ${Lb}`,
-              children: Lb
-            }), (0, Ob.jsxs)("div", {
+              title: dt("seasonPass:tier"),
+              "aria-label": `${dt("seasonPass:tier")} ${Ct}`,
+              children: Ct
+            }), (0, Vt.jsxs)("div", {
               className: "SeasonPassHeaderBar",
               role: "progressbar",
               "aria-valuemin": 0,
               "aria-valuemax": 100,
-              "aria-valuenow": Math.round(sb),
-              children: [(0, Ob.jsx)("div", {
+              "aria-valuenow": Math.round(it),
+              children: [(0, Vt.jsx)("div", {
                 className: "SeasonPassHeaderBarFill",
                 style: {
-                  width: `${sb}%`
+                  width: `${it}%`
                 }
-              }), (0, Ob.jsxs)("span", {
+              }), (0, Vt.jsxs)("span", {
                 className: "SeasonPassHeaderBarText SmallTextBold",
-                children: [Fb && eb("seasonPass:passComplete"), Bb && eb("seasonPass:xpProgress", {
-                  xp: Ib,
-                  xpForNextTier: Ub
+                children: [ot && dt("seasonPass:passComplete"), rt && dt("seasonPass:xpProgress", {
+                  xp: Jt,
+                  xpForNextTier: pt
                 })]
               })]
-            }), Bb && (0, Ob.jsxs)(Ob.Fragment, {
-              children: [(0, Ob.jsx)(gb.b, {
+            }), rt && (0, Vt.jsxs)(Vt.Fragment, {
+              children: [(0, Vt.jsx)(Dt.d, {
                 className: "SeasonPassHeaderNextArrow",
                 name: "caret-right"
-              }), (0, Ob.jsx)("span", {
+              }), (0, Vt.jsx)("span", {
                 className: "SeasonPassHeaderNextTier",
-                children: Lb + 1
+                children: Ct + 1
               })]
             })]
-          }), (0, Ob.jsxs)("div", {
+          }), (0, Vt.jsxs)("div", {
             className: "SeasonPassHeaderFootnotes",
-            children: [(0, Ob.jsxs)("span", {
+            children: [(0, Vt.jsxs)("span", {
               className: "SeasonPassHeaderTimeLeft",
-              children: [(0, Ob.jsx)(gb.b, {
+              children: [(0, Vt.jsx)(Dt.d, {
                 name: "hourglass"
-              }), " ", Eb ? eb("seasonPass:endsIn", {
-                time: (0, nL.c)((wb.endsAtMs - tb) / 6e4)
-              }) : (0, Ng.b)(wb.claimEndsAtMs, eb, tb)]
-            }), Eb && !Fb && (0, Ob.jsx)("span", {
-              className: mb ? "SeasonPassHeaderDailyCapped" : "SeasonPassHeaderDaily",
-              children: mb ? eb("seasonPass:dailyCapReached") : eb("seasonPass:dailyXp", {
-                xp: lb.xpToday,
-                cap: pb.maxXpPerDay
+              }), " ", nt ? dt("seasonPass:endsIn", {
+                time: (0, kQ.e)((jt.endsAtMs - It) / 6e4)
+              }) : (0, hD.d)(jt.claimEndsAtMs, dt, It)]
+            }), nt && !ot && (0, Vt.jsx)("span", {
+              className: Rt ? "SeasonPassHeaderDailyCapped" : "SeasonPassHeaderDaily",
+              children: Rt ? dt("seasonPass:dailyCapReached") : dt("seasonPass:dailyXp", {
+                xp: Qt.xpToday,
+                cap: Kt.maxXpPerDay
               })
-            }), Eb && !Fb && hb && (0, Ob.jsxs)("span", {
+            }), nt && !ot && zt && (0, Vt.jsxs)("span", {
               className: "SeasonPassHeaderBoost",
-              children: [(0, Ob.jsx)(gb.b, {
+              children: [(0, Vt.jsx)(Dt.d, {
                 name: "angles-up"
-              }), " ", eb("seasonPass:xpBoostActive", {
-                multiplier: hb.multiplier,
-                time: (0, nL.c)(Math.ceil((hb.endsAtMs - tb) / 6e4))
+              }), " ", dt("seasonPass:xpBoostActive", {
+                multiplier: zt.multiplier,
+                time: (0, kQ.e)(Math.ceil((zt.endsAtMs - It) / 6e4))
               })]
-            }), Eb && !Fb && !mb && !hb && (0, Ob.jsx)("span", {
+            }), nt && !ot && !Rt && !zt && (0, Vt.jsx)("span", {
               className: "SeasonPassHeaderHint",
-              children: eb("seasonPass:playToEarn")
-            }), Hb.type === PL.d.ANONYMOUS && (0, Ob.jsx)("span", {
+              children: dt("seasonPass:playToEarn")
+            }), qt.type === LQ.e.ANONYMOUS && (0, Vt.jsx)("span", {
               className: "SeasonPassHeaderGuest",
-              children: eb("seasonPass:logInToKeep")
+              children: dt("seasonPass:logInToKeep")
             })]
           })]
-        }), (0, Ob.jsx)(oL, {
-          count: wb.claimable.length,
-          claiming: Mb
+        }), (0, Vt.jsx)(wQ, {
+          count: jt.claimable.length,
+          claiming: bt
         })]
       })
     }
-    var kL = Mb(4443),
-      bI = Mb(4446);
+    var tC = bt(4295),
+      jC = bt(4303);
 
-    function wI(bb) {
-      return null !== (0, Ng.r)(bb) || null !== (0, Ng.n)(bb)
+    function bC(tt) {
+      return null !== (0, hD.q)(tt) || null !== (0, hD.n)(tt)
     }
-    let MI = null;
+    let dC = null;
 
-    function eI() {
-      var bb;
-      null === (bb = MI) || void 0 === bb || bb.tearDownNotification()
+    function qC() {
+      var tt;
+      null === (tt = dC) || void 0 === tt || tt.tearDownNotification()
     }
 
-    function HI(bb) {
+    function KC(tt) {
       let {
-        reward: wb
-      } = bb;
+        reward: jt
+      } = tt;
       const {
-        t: Mb
-      } = (0, Vb.C)(), {
-        userContext: eb
-      } = (0, Cb.e)(), Hb = (0, Ng.r)(wb);
-      return (0, Ob.jsxs)("div", {
+        t: bt
+      } = (0, Wt.J)(), {
+        userContext: dt
+      } = (0, Tt.d)(), qt = (0, hD.q)(jt);
+      return (0, Vt.jsxs)("div", {
         className: "PromptGenericPopup SeasonPassRewardPreview",
-        children: [(0, Ob.jsx)("div", {
+        children: [(0, Vt.jsx)("div", {
           className: "PromptGenericPopupTitle SmallTextBold",
-          children: (0, Ng.g)(wb, Mb)
-        }), null !== Hb && (0, Ob.jsx)("div", {
+          children: (0, hD.i)(jt, bt)
+        }), null !== qt && (0, Vt.jsx)("div", {
           className: "SeasonPassRewardPreviewProfileEffect",
-          children: (0, Ob.jsx)(kL.d, {
-            profileEffect: Hb,
-            name: eb.getPlayerName(),
-            cosmetics: eb.getPlayerCosmetics()
+          children: (0, Vt.jsx)(tC.d, {
+            profileEffect: qt,
+            name: dt.getPlayerName(),
+            cosmetics: dt.getPlayerCosmetics()
           })
-        }), null === Hb && (0, Ob.jsx)(pI, {
-          reward: wb
+        }), null === qt && (0, Vt.jsx)(WC, {
+          reward: jt
         })]
       })
     }
 
-    function pI(bb) {
+    function WC(tt) {
       let {
-        reward: wb
-      } = bb;
+        reward: jt
+      } = tt;
       const {
-        userContext: Mb
-      } = (0, Cb.e)(), Hb = (0, eb.useRef)(null), {
-        previewEmote: pb,
-        playEmote: Vb
-      } = (0, bI.e)(), gb = (0, eb.useMemo)((() => (0, Ng.n)(wb)), [wb]), lb = gb.emote;
-      return (0, Ob.jsx)("div", {
+        userContext: bt
+      } = (0, Tt.d)(), qt = (0, dt.useRef)(null), {
+        previewEmote: Kt,
+        playEmote: Wt
+      } = (0, jC.d)(), Dt = (0, dt.useMemo)((() => (0, hD.n)(jt)), [jt]), Qt = Dt.emote;
+      return (0, Vt.jsx)("div", {
         className: "SeasonPassRewardPreviewCharacter",
-        children: (0, Ob.jsx)(eb.Suspense, {
-          fallback: (0, Ob.jsx)(Xb.c, {}),
-          children: (0, Ob.jsx)(hg.e, {
-            ref: Hb,
+        children: (0, Vt.jsx)(dt.Suspense, {
+          fallback: (0, Vt.jsx)(Bt.b, {}),
+          children: (0, Vt.jsx)(zD.b, {
+            ref: qt,
             framing: "store",
-            forcedCosmetics: gb.cosmetics,
-            Og: pb.id,
-            emotePlaySeq: pb.seq,
+            forcedCosmetics: Dt.cosmetics,
+            aD: Kt.id,
+            emotePlaySeq: Kt.seq,
             onReady: () => {
-              var bb, wb;
-              null === (bb = Hb.current) || void 0 === bb || bb.resetCamera(), null === (wb = Hb.current) || void 0 === wb || wb.setAllCosmetics(Mb.getPlayerCosmetics())
+              var tt, jt;
+              null === (tt = qt.current) || void 0 === tt || tt.resetCamera(), null === (jt = qt.current) || void 0 === jt || jt.setAllCosmetics(bt.getPlayerCosmetics())
             },
             onDrawn: () => {
-              null !== lb && Vb(lb)
+              null !== Qt && Wt(Qt)
             }
           })
         })
       })
     }
 
-    function VI(bb) {
+    function DC(tt) {
       let {
-        waitingCount: wb
-      } = bb;
+        waitingCount: jt
+      } = tt;
       const {
-        t: Mb
-      } = (0, Vb.C)();
-      return (0, ab.usePurchasesAllowed)() ? (0, Ob.jsxs)("div", {
+        t: bt
+      } = (0, Wt.J)();
+      return (0, Xt.usePurchasesAllowed)() ? (0, Vt.jsxs)("div", {
         className: "SeasonPassHyperUpsell",
-        children: [wb > 0 && (0, Ob.jsx)("span", {
+        children: [jt > 0 && (0, Vt.jsx)("span", {
           className: "SeasonPassHyperUpsellText",
-          children: 1 === wb ? Mb("seasonPass:hyperRewardWaiting") : Mb("seasonPass:hyperRewardsWaiting", {
-            count: wb
+          children: 1 === jt ? bt("seasonPass:hyperRewardWaiting") : bt("seasonPass:hyperRewardsWaiting", {
+            count: jt
           })
-        }), (0, Ob.jsxs)("span", {
+        }), (0, Vt.jsxs)("span", {
           className: "SeasonPassHyperUpsellButtonWrapper",
-          children: [(0, Ob.jsxs)(Lb.y, {
+          children: [(0, Vt.jsxs)(Ct.v, {
             className: "SeasonPassHyperUpsellButton",
             onClick: () => {
-              (0, lw.r)({
+              (0, Qj.k)({
                 mode: "self",
                 source: "seasonPass",
                 openItem: "superRank"
               })
             },
-            children: [(0, Ob.jsx)(vb.c, {}), " ", Mb("homePage:getHyperRank")]
-          }), wb > 0 && (0, Ob.jsx)("span", {
+            children: [(0, Vt.jsx)(Zt.d, {}), " ", bt("homePage:getHyperRank")]
+          }), jt > 0 && (0, Vt.jsx)("span", {
             className: "SeasonPassHyperUpsellCount",
-            children: wb
+            children: jt
           })]
         })]
       }) : null
     }
-    var gI = Mb(35394);
+    var aC = bt(35534);
 
-    function lI(bb) {
+    function QC(tt) {
       let {
-        stub: wb,
-        name: Mb
-      } = bb;
+        stub: jt,
+        name: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Vb.C)();
-      return (0, Ob.jsxs)("span", {
+        t: dt
+      } = (0, Wt.J)();
+      return (0, Vt.jsxs)("span", {
         className: "SeasonPassTrackLabelName",
-        children: [(0, Ob.jsx)("span", {
+        children: [(0, Vt.jsx)("span", {
           className: "SeasonPassTicketStub",
-          children: wb
-        }), (0, Ob.jsxs)("span", {
+          children: jt
+        }), (0, Vt.jsxs)("span", {
           className: "SeasonPassTicketBody",
-          children: [(0, Ob.jsx)("span", {
+          children: [(0, Vt.jsx)("span", {
             className: "SeasonPassTicketPass",
-            children: eb("seasonPass:trackTicketPass")
-          }), (0, Ob.jsx)("span", {
+            children: dt("seasonPass:trackTicketPass")
+          }), (0, Vt.jsx)("span", {
             className: "SeasonPassTicketName",
-            children: Mb
+            children: bt
           })]
         })]
       })
     }
 
-    function LI(bb) {
-      var wb, Mb;
+    function CC(tt) {
+      var jt, bt;
       let {
-        view: Hb,
-        claimingKeys: pb,
-        hyperWaitingCount: lb,
-        onClaim: Lb
-      } = bb;
+        view: qt,
+        claimingKeys: Kt,
+        hyperWaitingCount: Qt,
+        onClaim: Ct
+      } = tt;
       const {
-        t: Ib
-      } = (0, Vb.C)(), Ub = (0, eb.useRef)(null), {
-        config: tb,
-        tier: Cb,
-        xpIntoTier: Eb,
-        xpForNextTier: Fb,
-        state: Bb
-      } = Hb, sb = (0, yL.j)(Hb), mb = (0, eb.useRef)(!1), hb = null !== (wb = null === (Mb = Hb.claimable[0]) || void 0 === Mb ? void 0 : Mb.tier) && void 0 !== wb ? wb : Math.min(Cb + 1, tb.tierCount);
-      (0, eb.useLayoutEffect)((() => {
-        if (mb.current) return;
-        const bb = Ub.current,
-          wb = bb.querySelector(`[data-tier="${hb}"]`).getBoundingClientRect(),
-          Mb = bb.getBoundingClientRect();
-        bb.scrollLeft += wb.left - Mb.left - .3 * bb.clientWidth, bb.scrollTop += wb.top - Mb.top - .3 * bb.clientHeight
-      }), [hb]), (0, eb.useEffect)((() => {
-        const bb = Ub.current;
+        t: Jt
+      } = (0, Wt.J)(), pt = (0, dt.useRef)(null), {
+        config: It,
+        tier: Tt,
+        xpIntoTier: nt,
+        xpForNextTier: ot,
+        state: rt
+      } = qt, it = (0, fQ.n)(qt), Rt = (0, dt.useRef)(!1), zt = null !== (jt = null === (bt = qt.claimable[0]) || void 0 === bt ? void 0 : bt.tier) && void 0 !== jt ? jt : Math.min(Tt + 1, It.tierCount);
+      (0, dt.useLayoutEffect)((() => {
+        if (Rt.current) return;
+        const tt = pt.current,
+          jt = tt.querySelector(`[data-tier="${zt}"]`).getBoundingClientRect(),
+          bt = tt.getBoundingClientRect();
+        tt.scrollLeft += jt.left - bt.left - .3 * tt.clientWidth, tt.scrollTop += jt.top - bt.top - .3 * tt.clientHeight
+      }), [zt]), (0, dt.useEffect)((() => {
+        const tt = pt.current;
 
-        function wb(wb) {
-          mb.current = !0, Math.abs(wb.deltaY) <= Math.abs(wb.deltaX) || bb.scrollWidth <= bb.clientWidth || (wb.preventDefault(), bb.scrollLeft += wb.deltaY)
+        function jt(jt) {
+          Rt.current = !0, Math.abs(jt.deltaY) <= Math.abs(jt.deltaX) || tt.scrollWidth <= tt.clientWidth || (jt.preventDefault(), tt.scrollLeft += jt.deltaY)
         }
-        return bb.addEventListener("wheel", wb, {
+        return tt.addEventListener("wheel", jt, {
           passive: !1
         }), () => {
-          bb.removeEventListener("wheel", wb)
+          tt.removeEventListener("wheel", jt)
         }
       }), []);
-      const zb = Fb > 0 ? Eb / Fb : 1;
-      return (0, Ob.jsxs)("div", {
+      const lt = ot > 0 ? nt / ot : 1;
+      return (0, Vt.jsxs)("div", {
         className: "SeasonPassTrack",
-        children: [(0, Ob.jsxs)("div", {
+        children: [(0, Vt.jsxs)("div", {
           className: "SeasonPassTrackLabels",
-          children: [(0, Ob.jsxs)("div", {
+          children: [(0, Vt.jsxs)("div", {
             className: "SeasonPassTrackLabel SeasonPassTrackLabelHyper",
-            children: [(0, Ob.jsx)(lI, {
-              stub: (0, Ob.jsx)(vb.c, {}),
-              name: Ib("seasonPass:hyperTrack")
-            }), !Bb.hasHyperRank && (0, Ob.jsx)(VI, {
-              waitingCount: lb
+            children: [(0, Vt.jsx)(QC, {
+              stub: (0, Vt.jsx)(Zt.d, {}),
+              name: Jt("seasonPass:hyperTrack")
+            }), !rt.hasHyperRank && (0, Vt.jsx)(DC, {
+              waitingCount: Qt
             })]
-          }), (0, Ob.jsxs)("div", {
+          }), (0, Vt.jsxs)("div", {
             className: "SeasonPassTrackLabel SeasonPassTrackLabelFree",
-            children: [(0, Ob.jsx)(lI, {
-              stub: (0, Ob.jsx)(gb.b, {
+            children: [(0, Vt.jsx)(QC, {
+              stub: (0, Vt.jsx)(Dt.d, {
                 name: "star"
               }),
-              name: Ib("seasonPass:freeTrack")
-            }), (0, Ob.jsx)("span", {
+              name: Jt("seasonPass:freeTrack")
+            }), (0, Vt.jsx)("span", {
               className: "SeasonPassTrackLabelHint",
-              children: Ib("seasonPass:freeTrackHint")
+              children: Jt("seasonPass:freeTrackHint")
             })]
           })]
-        }), (0, Ob.jsx)("div", {
+        }), (0, Vt.jsx)("div", {
           className: "SeasonPassTrackScroller",
-          ref: Ub,
+          ref: pt,
           onPointerDown: () => {
-            mb.current = !0
+            Rt.current = !0
           },
-          children: (0, Ob.jsx)("div", {
+          children: (0, Vt.jsx)("div", {
             className: "SeasonPassTrackRow",
-            children: tb.tiers.map((bb => {
-              const wb = bb.tier,
-                Mb = function(bb, wb, Mb) {
-                  if (bb <= wb) return "reached";
-                  return Mb && bb === wb + 1 ? "earning" : "locked"
-                }(wb, Cb, sb),
-                eb = "earning" === Mb;
-              return (0, Ob.jsx)(II, {
-                tierRewards: bb,
-                nodeState: Mb,
-                progress: eb ? zb : 0,
-                freeState: Hb.tileState({
-                  tier: wb,
+            children: It.tiers.map((tt => {
+              const jt = tt.tier,
+                bt = function(tt, jt, bt) {
+                  if (tt <= jt) return "reached";
+                  return bt && tt === jt + 1 ? "earning" : "locked"
+                }(jt, Tt, it),
+                dt = "earning" === bt;
+              return (0, Vt.jsx)(JC, {
+                tierRewards: tt,
+                nodeState: bt,
+                progress: dt ? lt : 0,
+                freeState: qt.tileState({
+                  tier: jt,
                   track: "free"
                 }),
-                hyperState: Hb.tileState({
-                  tier: wb,
+                hyperState: qt.tileState({
+                  tier: jt,
                   track: "hyper"
                 }),
-                freeClaiming: pb.has((0, yL.k)({
-                  tier: wb,
+                freeClaiming: Kt.has((0, fQ.r)({
+                  tier: jt,
                   track: "free"
                 })),
-                hyperClaiming: pb.has((0, yL.k)({
-                  tier: wb,
+                hyperClaiming: Kt.has((0, fQ.r)({
+                  tier: jt,
                   track: "hyper"
                 })),
-                hasHyperRank: Bb.hasHyperRank,
-                onClaim: Lb
-              }, wb)
+                hasHyperRank: rt.hasHyperRank,
+                onClaim: Ct
+              }, jt)
             }))
           })
         })]
       })
     }
-    const II = (0, eb.memo)((function(bb) {
+    const JC = (0, dt.memo)((function(tt) {
       let {
-        tierRewards: wb,
-        nodeState: Mb,
-        progress: eb,
-        freeState: Hb,
-        hyperState: Vb,
-        freeClaiming: gb,
-        hyperClaiming: lb,
-        hasHyperRank: Lb,
-        onClaim: Ib
-      } = bb;
+        tierRewards: jt,
+        nodeState: bt,
+        progress: dt,
+        freeState: qt,
+        hyperState: Wt,
+        freeClaiming: Dt,
+        hyperClaiming: Qt,
+        hasHyperRank: Ct,
+        onClaim: Jt
+      } = tt;
       const {
-        tier: Ub
-      } = wb;
-      return (0, Ob.jsxs)("div", {
-        className: pb()("SeasonPassTrackColumn", {
-          SeasonPassTrackColumnLocked: "reached" !== Mb
+        tier: pt
+      } = jt;
+      return (0, Vt.jsxs)("div", {
+        className: Kt()("SeasonPassTrackColumn", {
+          SeasonPassTrackColumnLocked: "reached" !== bt
         }),
-        "data-tier": Ub,
-        children: [(0, Ob.jsx)(OI, {
-          tier: Ub,
+        "data-tier": pt,
+        children: [(0, Vt.jsx)(VC, {
+          tier: pt,
           track: "hyper",
-          reward: wb.hyper,
-          tileState: Vb,
-          claiming: lb,
-          padlock: !Lb && "claimed" !== Vb,
-          onClaim: Ib
-        }), (0, Ob.jsxs)("div", {
+          reward: jt.hyper,
+          tileState: Wt,
+          claiming: Qt,
+          padlock: !Ct && "claimed" !== Wt,
+          onClaim: Jt
+        }), (0, Vt.jsxs)("div", {
           className: "SeasonPassTrackRoad",
-          children: [(0, Ob.jsx)("span", {
-            className: pb()("SeasonPassTrackRoadHalf SeasonPassTrackRoadLeft", {
-              SeasonPassTrackRoadFilled: "reached" === Mb
+          children: [(0, Vt.jsx)("span", {
+            className: Kt()("SeasonPassTrackRoadHalf SeasonPassTrackRoadLeft", {
+              SeasonPassTrackRoadFilled: "reached" === bt
             }),
-            children: "earning" === Mb && (0, Ob.jsx)("span", {
+            children: "earning" === bt && (0, Vt.jsx)("span", {
               className: "SeasonPassTrackRoadProgress",
               style: {
-                "--seasonPassRoadProgress": 100 * eb + "%"
+                "--seasonPassRoadProgress": 100 * dt + "%"
               }
             })
-          }), (0, Ob.jsx)("span", {
-            className: pb()("SeasonPassTrackRoadHalf SeasonPassTrackRoadRight", {
-              SeasonPassTrackRoadFilled: "reached" === Mb
+          }), (0, Vt.jsx)("span", {
+            className: Kt()("SeasonPassTrackRoadHalf SeasonPassTrackRoadRight", {
+              SeasonPassTrackRoadFilled: "reached" === bt
             })
-          }), (0, Ob.jsx)(gI.d, {
-            tier: Ub,
-            state: Mb,
-            progress: eb
+          }), (0, Vt.jsx)(aC.e, {
+            tier: pt,
+            state: bt,
+            progress: dt
           })]
-        }), (0, Ob.jsx)(OI, {
-          tier: Ub,
+        }), (0, Vt.jsx)(VC, {
+          tier: pt,
           track: "free",
-          reward: wb.free,
-          tileState: Hb,
-          claiming: gb,
+          reward: jt.free,
+          tileState: qt,
+          claiming: Dt,
           padlock: !1,
-          onClaim: Ib
+          onClaim: Jt
         })]
       })
     }));
 
-    function OI(bb) {
+    function VC(tt) {
       let {
-        tier: wb,
-        track: Mb,
-        reward: eb,
-        tileState: Hb,
-        claiming: pb,
-        padlock: Vb,
-        onClaim: gb
-      } = bb;
-      return eb ? (0, Ob.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${Mb}`,
-        children: (0, Ob.jsx)(ig.f, {
-          reward: eb,
-          tileState: Hb,
-          track: Mb,
+        tier: jt,
+        track: bt,
+        reward: dt,
+        tileState: qt,
+        claiming: Kt,
+        padlock: Wt,
+        onClaim: Dt
+      } = tt;
+      return dt ? (0, Vt.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${bt}`,
+        children: (0, Vt.jsx)(ED.c, {
+          reward: dt,
+          tileState: qt,
+          track: bt,
           size: "large",
           onClaim: () => {
-            gb({
-              tier: wb,
-              track: Mb
+            Dt({
+              tier: jt,
+              track: bt
             })
           },
-          claiming: pb,
-          padlock: Vb,
-          onPreview: wI(eb) ? () => {
-            ! function(bb) {
-              const wb = Hw.NotificationProvider.showCustomPopup({
-                body: (0, Ob.jsx)(HI, {
-                  reward: bb
+          claiming: Kt,
+          padlock: Wt,
+          onPreview: bC(dt) ? () => {
+            ! function(tt) {
+              const jt = Kj.NotificationProvider.showCustomPopup({
+                body: (0, Vt.jsx)(KC, {
+                  reward: tt
                 })
               });
-              MI = wb, wb.getResult().finally((() => {
-                MI === wb && (MI = null)
+              dC = jt, jt.getResult().finally((() => {
+                dC === jt && (dC = null)
               }))
-            }(eb)
+            }(dt)
           } : void 0
         })
-      }) : (0, Ob.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${Mb}`
+      }) : (0, Vt.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${bt}`
       })
     }
 
-    function UI(bb) {
+    function pC(tt) {
       let {
-        show: wb
-      } = bb;
-      return wb ? (0, Ob.jsx)(tI, {}) : null
+        show: jt
+      } = tt;
+      return jt ? (0, Vt.jsx)(IC, {}) : null
     }
 
-    function tI() {
+    function IC() {
       const {
-        t: bb
-      } = (0, Vb.C)(), wb = (0, dL.h)();
-      return (0, eb.useEffect)((() => eI), []), (0, Ob.jsxs)("div", {
+        t: tt
+      } = (0, Wt.J)(), jt = (0, yQ.j)();
+      return (0, dt.useEffect)((() => qC), []), (0, Vt.jsxs)("div", {
         className: "SeasonPassScreen",
-        children: ["loading" === wb.status && (0, Ob.jsx)(Xb.c, {}), "error" === wb.status && (0, Ob.jsxs)("div", {
+        children: ["loading" === jt.status && (0, Vt.jsx)(Bt.b, {}), "error" === jt.status && (0, Vt.jsxs)("div", {
           className: "SeasonPassScreenNotice",
-          children: [(0, Ob.jsx)("p", {
+          children: [(0, Vt.jsx)("p", {
             className: "SeasonPassScreenMessage",
-            children: bb("seasonPass:errorLoad")
-          }), (0, Ob.jsx)(Lb.f, {
+            children: tt("seasonPass:errorLoad")
+          }), (0, Vt.jsx)(Ct.f, {
             className: "SeasonPassScreenRetry",
             onClick: () => {
-              dL.f.retry()
+              yQ.g.retry()
             },
-            children: bb("seasonPass:retry")
+            children: tt("seasonPass:retry")
           })]
-        }), "noSeason" === wb.status && (0, Ob.jsx)("div", {
+        }), "noSeason" === jt.status && (0, Vt.jsx)("div", {
           className: "SeasonPassScreenNotice",
-          children: (0, Ob.jsx)("p", {
+          children: (0, Vt.jsx)("p", {
             className: "SeasonPassScreenMessage",
-            children: (0, Ng.d)(bb)
+            children: (0, hD.f)(tt)
           })
-        }), "loaded" === wb.status && (0, Ob.jsx)(CI, {
-          view: wb.view,
-          claimingKeys: wb.claimingKeys
+        }), "loaded" === jt.status && (0, Vt.jsx)(TC, {
+          view: jt.view,
+          claimingKeys: jt.claimingKeys
         })]
       })
     }
 
-    function CI(bb) {
+    function TC(tt) {
       let {
-        view: wb,
-        claimingKeys: Mb
-      } = bb;
-      const eb = wb.config.tiers.filter((bb => "needsHyper" === wb.tileState({
-          tier: bb.tier,
+        view: jt,
+        claimingKeys: bt
+      } = tt;
+      const dt = jt.config.tiers.filter((tt => "needsHyper" === jt.tileState({
+          tier: tt.tier,
           track: "hyper"
         }))).length,
-        Hb = Mb.size > 0;
-      return (0, Ob.jsxs)("div", {
+        qt = bt.size > 0;
+      return (0, Vt.jsxs)("div", {
         className: "SeasonPassScreenLoaded",
-        children: [(0, Ob.jsx)(TL, {
-          view: wb,
-          claiming: Hb
-        }), (0, Ob.jsx)(LI, {
-          view: wb,
-          claimingKeys: Mb,
-          hyperWaitingCount: eb,
-          onClaim: EI
-        }), (0, Ob.jsxs)("div", {
+        children: [(0, Vt.jsx)(AQ, {
+          view: jt,
+          claiming: qt
+        }), (0, Vt.jsx)(CC, {
+          view: jt,
+          claimingKeys: bt,
+          hyperWaitingCount: dt,
+          onClaim: nC
+        }), (0, Vt.jsxs)("div", {
           className: "SeasonPassScreenActions",
-          children: [(0, Ob.jsx)(oL, {
-            count: wb.claimable.length,
-            claiming: Hb
-          }), !wb.state.hasHyperRank && (0, Ob.jsx)(VI, {
-            waitingCount: eb
+          children: [(0, Vt.jsx)(wQ, {
+            count: jt.claimable.length,
+            claiming: qt
+          }), !jt.state.hasHyperRank && (0, Vt.jsx)(DC, {
+            waitingCount: dt
           })]
         })]
       })
     }
 
-    function EI(bb) {
-      dL.f.claim(bb).catch((bb => {
-        console.error("Failed to claim season pass reward", bb)
+    function nC(tt) {
+      yQ.g.claim(tt).catch((tt => {
+        console.error("Failed to claim season pass reward", tt)
       }))
     }
-    var FI = Mb(5601);
-    var BI = Mb(4200);
-    const sI = bb => {
+    var oC = bt(5504);
+    var rC = bt(4060);
+    const iC = tt => {
         let {
-          action: wb,
-          padAction: Mb
-        } = bb;
+          action: jt,
+          padAction: bt
+        } = tt;
         const {
-          isTouchScreen: eb
-        } = (0, jb.o)(["isTouchScreen"]), Hb = (0, ie.z)();
-        return eb && !Hb ? null : (0, Ob.jsx)(Se.e, {
+          isTouchScreen: dt
+        } = (0, Nt.m)(["isTouchScreen"]), qt = (0, Fd.v)();
+        return dt && !qt ? null : (0, Vt.jsx)(hd.c, {
           className: "EverythingMenuTabKey",
-          noaAction: wb,
+          noaAction: jt,
           padHidesKey: !0,
-          padMenuShortcut: Mb
+          padMenuShortcut: bt
         })
       },
-      mI = (0, eb.memo)((function() {
+      RC = (0, dt.memo)((function() {
         const {
-          t: bb
-        } = (0, Vb.C)(), {
-          gameState: wb,
-          openEverythingMenuName: Mb,
-          crosshairGameView: Hb,
-          everythingMenuOverLoadingScreen: gb
-        } = (0, jb.o)(["gameState", "openEverythingMenuName", "crosshairGameView", "everythingMenuOverLoadingScreen"]), {
-          userContext: lb
-        } = (0, Cb.e)(), Ib = (0, LH.k)(Date.now()), Ub = (0, ab.usePurchasesAllowed)(), tb = (0, lw.L)(), {
-          view: Eb
-        } = (0, IM.D)(), Fb = "dot" === tb || null === tb && "ready" === (null === Eb || void 0 === Eb ? void 0 : Eb.kind), sb = (bb, wb) => (0, Ob.jsx)(sI, {
-          action: bb,
-          padAction: wb
-        }), [mb, hb] = (0, eb.useState)(null), zb = (0, eb.useRef)(null), Xb = (0, eb.useRef)(null);
-        (0, eb.useEffect)((() => {
-          var bb;
-          const wb = null === (bb = Xb.current) || void 0 === bb ? void 0 : bb.querySelector(".EverythingMenuTabActive");
-          null === wb || void 0 === wb || wb.scrollIntoView({
+          t: tt
+        } = (0, Wt.J)(), {
+          gameState: jt,
+          openEverythingMenuName: bt,
+          crosshairGameView: qt,
+          everythingMenuOverLoadingScreen: Dt
+        } = (0, Nt.m)(["gameState", "openEverythingMenuName", "crosshairGameView", "everythingMenuOverLoadingScreen"]), {
+          userContext: Qt
+        } = (0, Tt.d)(), Jt = (0, Jq.j)(Date.now()), pt = (0, Xt.usePurchasesAllowed)(), It = (0, Qj.z)(), {
+          view: nt
+        } = (0, Cb.B)(), ot = "dot" === It || null === It && "ready" === (null === nt || void 0 === nt ? void 0 : nt.kind), it = (tt, jt) => (0, Vt.jsx)(iC, {
+          action: tt,
+          padAction: jt
+        }), [Rt, zt] = (0, dt.useState)(null), lt = (0, dt.useRef)(null), Bt = (0, dt.useRef)(null);
+        (0, dt.useEffect)((() => {
+          var tt;
+          const jt = null === (tt = Bt.current) || void 0 === tt ? void 0 : tt.querySelector(".EverythingMenuTabActive");
+          null === jt || void 0 === jt || jt.scrollIntoView({
             block: "nearest",
             inline: "nearest"
           })
-        }), [Mb]);
-        const xb = {
-            ..."inGame" === wb ? {} : (0, Lb.bb)({
+        }), [bt]);
+        const Yt = {
+            ..."inGame" === jt ? {} : (0, Ct.V)({
               focusOnClick: !1
             }),
-            ...BH.f
+            ...iq.g
           },
-          Kb = bb => {
-            const wb = (0, sH.e)((wb => {
-              (0, Lb.$)(wb.currentTarget), jb.c.set({
-                openEverythingMenuName: bb
+          vt = tt => {
+            const jt = (0, Rq.e)((jt => {
+              (0, Ct.T)(jt.currentTarget), Nt.e.set({
+                openEverythingMenuName: tt
               })
             }), "pointerup");
             return {
-              ...xb,
-              onPointerDown: bb => {
-                xb.onPointerDown(bb), wb.onPointerDown(bb)
+              ...Yt,
+              onPointerDown: tt => {
+                Yt.onPointerDown(tt), jt.onPointerDown(tt)
               },
-              onPointerUp: bb => {
-                xb.onPointerUp(bb), wb.onPointerUp(bb)
+              onPointerUp: tt => {
+                Yt.onPointerUp(tt), jt.onPointerUp(tt)
               },
-              onClick: wb.onClick
+              onClick: jt.onClick
             }
           },
-          rb = null !== Mb;
-        (0, eb.useEffect)((() => {
-          Mb === Zw.l.CUSTOMISATION ? (0, Fw.reportAnalyticsClick)({
+          Ot = null !== bt;
+        (0, dt.useEffect)((() => {
+          bt === cj.t.CUSTOMISATION ? (0, oj.reportAnalyticsClick)({
             id: "customise.open",
-            value: (0, sg.d)()
-          }) : null === Mb && jb.c.get("everythingMenuOverLoadingScreen") && jb.c.set({
+            value: (0, iD.g)()
+          }) : null === bt && Nt.e.get("everythingMenuOverLoadingScreen") && Nt.e.set({
             everythingMenuOverLoadingScreen: !1
           })
-        }), [Mb]);
-        const Db = Mb !== Zw.l.COSMETIC_SHOP && !Hb;
-        async function cb() {
+        }), [bt]);
+        const Mt = bt !== cj.t.COSMETIC_SHOP && !qt;
+        async function Ht() {
           await async function() {
-            if (!mb) return;
-            await mb(), hb(null)
-          }(), jb.c.set({
+            if (!Rt) return;
+            await Rt(), zt(null)
+          }(), Nt.e.set({
             openEverythingMenuName: null
           })
         }
-        const Yb = (0, eb.useRef)(null),
-          Zb = (0, eb.useCallback)((() => null !== Yb.current && (0, DL.e)(Yb.current)), []);
+        const ct = (0, dt.useRef)(null),
+          st = (0, dt.useCallback)((() => null !== ct.current && (0, MQ.e)(ct.current)), []);
 
-        function fb() {
-          Zb() || cb()
-        }(0, eb.useEffect)((() => (0, SV.v)(Zb)), [Zb]);
-        const Ab = (0, eb.useMemo)((() => "inGame" === wb ? {
-            text: bb("settingsMenu:exitGame"),
+        function mt() {
+          st() || Ht()
+        }(0, dt.useEffect)((() => (0, xW.y)(st)), [st]);
+        const et = (0, dt.useMemo)((() => "inGame" === jt ? {
+            text: tt("settingsMenu:exitGame"),
             onClick: () => {
-              (0, RL.d)()
+              (0, SQ.c)()
             }
-          } : (0, Rb.isDiscordClient)() ? {
-            text: bb("settingsMenu:exitGame"),
+          } : (0, St.isDiscordClient)() ? {
+            text: tt("settingsMenu:exitGame"),
             onClick: () => {
-              Yw.i.discordActivity().then((bb => {
-                bb.exit("User exited the game")
+              Hj.h.discordActivity().then((tt => {
+                tt.exit("User exited the game")
               }))
             }
-          } : null), [wb, bb]),
-          Wb = rb && !Hb,
-          Jb = "inGame" !== wb,
-          Sb = Wb && Jb;
-        (0, eb.useLayoutEffect)((() => {
-          if (Sb) return jb.c.set({
+          } : null), [jt, tt]),
+          Ut = Ot && !qt,
+          Gt = "inGame" !== jt,
+          xt = Ut && Gt;
+        (0, dt.useLayoutEffect)((() => {
+          if (xt) return Nt.e.set({
             menuCoversPage: !0
           }), () => {
-            jb.c.set({
+            Nt.e.set({
               menuCoversPage: !1
             })
           }
-        }), [Sb]);
-        const Nb = (0, eb.useRef)(null);
-        ! function(bb, wb) {
-          (0, eb.useEffect)((() => {
-            var Mb;
-            const eb = (0, FI.g)();
-            if (!wb || null === eb || !(0, FI.d)({
-                site: Rb.siteUsed,
-                isMobileApp: (0, Bb.isMobileApp)(),
-                isTouchScreen: jb.c.get("isTouchScreen")
+        }), [xt]);
+        const ht = (0, dt.useRef)(null);
+        ! function(tt, jt) {
+          (0, dt.useEffect)((() => {
+            var bt;
+            const dt = (0, oC.e)();
+            if (!jt || null === dt || !(0, oC.b)({
+                site: St.siteUsed,
+                isMobileApp: (0, rt.isMobileApp)(),
+                isTouchScreen: Nt.e.get("isTouchScreen")
               })) return;
-            const Hb = null === (Mb = bb.current) || void 0 === Mb ? void 0 : Mb.querySelector(".EverythingMenuBackButton");
-            return Hb ? eb(Hb) : void 0
-          }), [bb, wb])
-        }(Nb, Wb && !(0, SV.j)(Mb) && "inGame" === wb);
-        const vb = (0, Ob.jsx)("div", {
+            const qt = null === (bt = tt.current) || void 0 === bt ? void 0 : bt.querySelector(".EverythingMenuBackButton");
+            return qt ? dt(qt) : void 0
+          }), [tt, jt])
+        }(ht, Ut && !(0, xW.o)(bt) && "inGame" === jt);
+        const Zt = (0, Vt.jsx)("div", {
           className: "EverythingMenuCloseButtonClickZone",
-          onClick: fb,
-          children: (0, Ob.jsx)(Lb.l, {
+          onClick: mt,
+          children: (0, Vt.jsx)(Ct.n, {
             className: "EverythingMenuCloseButton"
           })
         });
-        return (0, Ob.jsx)(mH.c, {
-          showing: rb,
+        return (0, Vt.jsx)(zq.c, {
+          showing: Ot,
           globallyUniqueKey: "EverythingMenu",
           alwaysMountChildren: !0,
-          keepsMovement: Mb === Zw.l.SHOP,
-          doGameplayStartStopOnShow: "inGame" === wb,
-          children: (0, Ob.jsx)(zH.e, {
-            className: pb()("EverythingMenuContainer", {
-              EverythingMenuOverLoadingScreen: gb
+          keepsMovement: bt === cj.t.SHOP,
+          doGameplayStartStopOnShow: "inGame" === jt,
+          children: (0, Vt.jsx)(Bq.e, {
+            className: Kt()("EverythingMenuContainer", {
+              EverythingMenuOverLoadingScreen: Dt
             }),
-            show: Wb,
-            children: (0, Ob.jsx)(hH.e, {
-              close: fb,
+            show: Ut,
+            children: (0, Vt.jsx)(lq.b, {
+              close: mt,
               togglePointerLock: !1,
-              children: (0, Ob.jsxs)("div", {
+              children: (0, Vt.jsxs)("div", {
                 className: "EverythingMenu",
-                ref: Nb,
-                children: [!(0, SV.j)(Mb) && (0, Ob.jsxs)("div", {
+                ref: ht,
+                children: [!(0, xW.o)(bt) && (0, Vt.jsxs)("div", {
                   className: "EverythingMenuTabList",
-                  children: [(0, Ob.jsxs)("div", {
+                  children: [(0, Vt.jsxs)("div", {
                     className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerStart",
-                    children: [Ab && (0, Ob.jsx)(Lb.b, {
+                    children: [et && (0, Vt.jsx)(Ct.d, {
                       className: "EverythingMenuBackButton",
                       padDestructive: !0,
                       onClick: () => {
-                        Ab.onClick()
+                        et.onClick()
                       },
-                      children: Ab.text
-                    }), rb && Ub && (0, Ob.jsx)("div", {
-                      ...xb,
+                      children: et.text
+                    }), Ot && pt && (0, Vt.jsx)("div", {
+                      ...Yt,
                       className: "EverythingMenuWallet",
-                      title: bb("homePage:getPremiumCurrency"),
+                      title: tt("homePage:getPremiumCurrency"),
                       onClick: () => {
-                        (0, lw.r)({
+                        (0, Qj.k)({
                           mode: "self",
                           source: "menuWallet"
                         })
                       },
-                      children: (0, Ob.jsx)(rL.g, {})
+                      children: (0, Vt.jsx)(OQ.g, {})
                     })]
-                  }), (0, Ob.jsxs)("div", {
+                  }), (0, Vt.jsxs)("div", {
                     className: "EverythingMenuTabListInner",
-                    ref: Xb,
+                    ref: Bt,
                     "data-pad-tabs": "1",
-                    children: [(0, Ob.jsxs)("div", {
-                      ...Kb(Zw.l.SETTINGS),
+                    children: [(0, Vt.jsxs)("div", {
+                      ...vt(cj.t.SETTINGS),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Mb === Zw.l.SETTINGS ? "true" : void 0,
-                      className: pb()("EverythingMenuTab", {
-                        EverythingMenuTabActive: Mb === Zw.l.SETTINGS
+                      "data-pad-selected": bt === cj.t.SETTINGS ? "true" : void 0,
+                      className: Kt()("EverythingMenuTab", {
+                        EverythingMenuTabActive: bt === cj.t.SETTINGS
                       }),
-                      children: [bb("general:settings"), sb("OpenSettings", "pause")]
-                    }), (0, Ob.jsxs)("div", {
-                      ...Kb(Zw.l.CUSTOMISATION),
+                      children: [tt("general:settings"), it("OpenSettings", "pause")]
+                    }), (0, Vt.jsxs)("div", {
+                      ...vt(cj.t.CUSTOMISATION),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Mb === Zw.l.CUSTOMISATION ? "true" : void 0,
-                      className: pb()("EverythingMenuTab", {
-                        EverythingMenuTabActive: Mb === Zw.l.CUSTOMISATION
+                      "data-pad-selected": bt === cj.t.CUSTOMISATION ? "true" : void 0,
+                      className: Kt()("EverythingMenuTab", {
+                        EverythingMenuTabActive: bt === cj.t.CUSTOMISATION
                       }),
-                      children: [bb("general:player"), sb("OpenCharacterCustomization")]
-                    }), Bb.featureFlags.useSocialFeatures && (0, Ob.jsxs)("div", {
-                      ...Kb(Zw.l.SOCIAL),
+                      children: [tt("general:player"), it("OpenCharacterCustomization")]
+                    }), rt.featureFlags.useSocialFeatures && (0, Vt.jsxs)("div", {
+                      ...vt(cj.t.SOCIAL),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Mb === Zw.l.SOCIAL ? "true" : void 0,
-                      className: pb()("EverythingMenuTab", {
-                        EverythingMenuTabActive: Mb === Zw.l.SOCIAL
+                      "data-pad-selected": bt === cj.t.SOCIAL ? "true" : void 0,
+                      className: Kt()("EverythingMenuTab", {
+                        EverythingMenuTabActive: bt === cj.t.SOCIAL
                       }),
-                      ...(0, Fw.getAnalyticsClickAttributes)({
+                      ...(0, oj.getAnalyticsClickAttributes)({
                         id: "social.open_menu",
                         value: "menu_tab"
-                      }, Mb === Zw.l.SOCIAL),
-                      children: [bb("socialBar:social"), (0, Ob.jsx)(uL.c, {})]
-                    }), Ib && (0, Ob.jsx)("div", {
-                      ...Kb(Zw.l.SEASON_PASS),
+                      }, bt === cj.t.SOCIAL),
+                      children: [tt("socialBar:social"), (0, Vt.jsx)(FQ.e, {})]
+                    }), Jt && (0, Vt.jsx)("div", {
+                      ...vt(cj.t.SEASON_PASS),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Mb === Zw.l.SEASON_PASS ? "true" : void 0,
-                      className: pb()("EverythingMenuTab", {
-                        EverythingMenuTabActive: Mb === Zw.l.SEASON_PASS
+                      "data-pad-selected": bt === cj.t.SEASON_PASS ? "true" : void 0,
+                      className: Kt()("EverythingMenuTab", {
+                        EverythingMenuTabActive: bt === cj.t.SEASON_PASS
                       }),
-                      children: bb("seasonPass:title", {
-                        season: Ib.seasonNumber
+                      children: tt("seasonPass:title", {
+                        season: Jt.seasonNumber
                       })
-                    }), (0, IM.s)(Eb) && (0, Ob.jsxs)("div", {
-                      ...Kb(Zw.l.COSMETIC_SHOP),
+                    }), (0, Cb.r)(nt) && (0, Vt.jsxs)("div", {
+                      ...vt(cj.t.COSMETIC_SHOP),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Mb === Zw.l.COSMETIC_SHOP ? "true" : void 0,
-                      className: pb()("EverythingMenuTab EverythingMenuTabCosmeticShop", {
-                        EverythingMenuTabActive: Mb === Zw.l.COSMETIC_SHOP
+                      "data-pad-selected": bt === cj.t.COSMETIC_SHOP ? "true" : void 0,
+                      className: Kt()("EverythingMenuTab EverythingMenuTabCosmeticShop", {
+                        EverythingMenuTabActive: bt === cj.t.COSMETIC_SHOP
                       }),
-                      children: [(0, Ob.jsx)("span", {
+                      children: [(0, Vt.jsx)("span", {
                         className: "EverythingMenuTabCosmeticShopText",
-                        children: bb("store:title")
-                      }), "new" === tb && (0, Ob.jsx)(Rl, {}), Fb && (0, Ob.jsx)("span", {
+                        children: tt("store:title")
+                      }), "new" === It && (0, Vt.jsx)(Sa, {}), ot && (0, Vt.jsx)("span", {
                         className: "EverythingMenuTabStoreBadge EverythingMenuTabStoreDot"
                       })]
-                    }), "inGame" === wb && (0, Ob.jsxs)("div", {
-                      ...Kb(Zw.l.LOBBY_LEADERBOARD),
+                    }), "inGame" === jt && (0, Vt.jsxs)("div", {
+                      ...vt(cj.t.LOBBY_LEADERBOARD),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Mb === Zw.l.LOBBY_LEADERBOARD ? "true" : void 0,
-                      className: pb()("EverythingMenuTab", {
-                        EverythingMenuTabActive: Mb === Zw.l.LOBBY_LEADERBOARD
+                      "data-pad-selected": bt === cj.t.LOBBY_LEADERBOARD ? "true" : void 0,
+                      className: Kt()("EverythingMenuTab", {
+                        EverythingMenuTabActive: bt === cj.t.LOBBY_LEADERBOARD
                       }),
-                      children: [bb("general:lobby"), sb("OpenLobbyLeaderboard", "leaderboard")]
+                      children: [tt("general:lobby"), it("OpenLobbyLeaderboard", "leaderboard")]
                     })]
-                  }), (0, Ob.jsx)("div", {
+                  }), (0, Vt.jsx)("div", {
                     className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerEnd",
-                    children: vb
+                    children: Zt
                   })]
-                }), (0, SV.j)(Mb) && vb, (0, Ob.jsxs)("div", {
-                  ref: Yb,
+                }), (0, xW.o)(bt) && Zt, (0, Vt.jsxs)("div", {
+                  ref: ct,
                   className: "EverythingMenuBody",
                   "data-pad-initial-area": !0,
                   style: {
-                    "--everythingMenuBodyBackgroundOpacity": Jb ? "1" : "0.85"
+                    "--everythingMenuBodyBackgroundOpacity": Gt ? "1" : "0.85"
                   },
-                  children: [(0, Ob.jsx)(gH, {
-                    show: Mb === Zw.l.SETTINGS,
-                    setBeforeResumeCallback: hb
-                  }), (0, Ob.jsx)(CH, {
-                    show: Mb === Zw.l.CUSTOMISATION
-                  }), (0, Ob.jsx)(eb.Suspense, {
+                  children: [(0, Vt.jsx)(Qq, {
+                    show: bt === cj.t.SETTINGS,
+                    setBeforeResumeCallback: zt
+                  }), (0, Vt.jsx)(nq, {
+                    show: bt === cj.t.CUSTOMISATION
+                  }), (0, Vt.jsx)(dt.Suspense, {
                     fallback: null,
-                    children: (0, Ob.jsx)(DV, {
-                      show: Mb === Zw.l.SHOP
+                    children: (0, Vt.jsx)(MW, {
+                      show: bt === cj.t.SHOP
                     })
-                  }), (0, Ob.jsx)(GV, {
-                    show: Mb === Zw.l.LOBBY_LEADERBOARD
-                  }), Ub && (0, Ob.jsx)(KL, {
-                    show: Mb === Zw.l.COSMETIC_SHOP
-                  }), !Ub && (0, Ob.jsx)(CL, {
-                    show: Mb === Zw.l.COSMETIC_SHOP
-                  }), (0, Ob.jsx)(aL, {
-                    show: Mb === Zw.l.SOCIAL
-                  }), (0, Ob.jsx)(UI, {
-                    show: Mb === Zw.l.SEASON_PASS
+                  }), (0, Vt.jsx)(uW, {
+                    show: bt === cj.t.LOBBY_LEADERBOARD
+                  }), pt && (0, Vt.jsx)(vQ, {
+                    show: bt === cj.t.COSMETIC_SHOP
+                  }), !pt && (0, Vt.jsx)(TQ, {
+                    show: bt === cj.t.COSMETIC_SHOP
+                  }), (0, Vt.jsx)(XQ, {
+                    show: bt === cj.t.SOCIAL
+                  }), (0, Vt.jsx)(pC, {
+                    show: bt === cj.t.SEASON_PASS
                   })]
-                }), !(0, Bb.isMobileApp)() && (0, BI.k)() && (0, XH.e)(lb.getPlayerRanks()) && (0, Ob.jsx)(zH.e, {
-                  ref: zb,
+                }), !(0, rt.isMobileApp)() && (0, rC.j)() && (0, Yq.d)(Qt.getPlayerRanks()) && (0, Vt.jsx)(Bq.e, {
+                  ref: lt,
                   className: "EverythingMenuBannerDiv",
-                  show: Db,
+                  show: Mt,
                   "data-pad-hint-bar-avoid": !0,
                   "data-pad-no-step-in": !0,
-                  children: (0, Ob.jsx)(cL.d, {
+                  children: (0, Vt.jsx)(HQ.b, {
                     info: {
                       adId: 2,
                       adType: "leaderboard",
                       adAlias: "banner_shop"
                     },
                     sizeInfo: {
-                      parentRef: zb
+                      parentRef: lt
                     },
-                    showing: rb && Db,
+                    showing: Ot && Mt,
                     verticalAlign: "center",
                     horizontalAlign: "center",
                     noFillShowBloxdAdProbability: 1
@@ -10716,135 +10716,135 @@ export const modules = {
         })
       }))
   },
-  35327: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => pb
+  35454: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Kt
     });
-    var eb = Mb(382),
-      Hb = Mb(35329);
+    var dt = bt(348),
+      qt = bt(35462);
 
-    function pb(bb, wb, Mb) {
-      const pb = Object.entries(wb).sort(((bb, wb) => wb[1] - bb[1])),
-        Vb = (0, eb.Cb)(bb);
-      Vb.push(bb ? "\n\n" : "\n");
-      for (const [Hb, Cb] of pb) {
-        var gb, lb, Lb;
-        const bb = null !== (gb = null === Mb || void 0 === Mb || null === (lb = Mb[Hb]) || void 0 === lb ? void 0 : lb.icon) && void 0 !== gb ? gb : `${Hb} Enchantment`;
-        Vb.push({
-          icon: bb,
+    function Kt(tt, jt, bt) {
+      const Kt = Object.entries(jt).sort(((tt, jt) => jt[1] - tt[1])),
+        Wt = (0, dt.wb)(tt);
+      Wt.push(tt ? "\n\n" : "\n");
+      for (const [qt, Tt] of Kt) {
+        var Dt, Qt, Ct;
+        const tt = null !== (Dt = null === bt || void 0 === bt || null === (Qt = bt[qt]) || void 0 === Qt ? void 0 : Qt.icon) && void 0 !== Dt ? Dt : `${qt} Enchantment`;
+        Wt.push({
+          icon: tt,
           style: {
             fontSize: "1.5rem"
           }
-        }), Vb.push({
-          str: `${Hb} ${null!==(Lb=(0,eb.Y)(Cb))&&void 0!==Lb?Lb:Cb}\n`
+        }), Wt.push({
+          str: `${qt} ${null!==(Ct=(0,dt.S)(Tt))&&void 0!==Ct?Ct:Tt}\n`
         })
       }
-      Vb.push({
+      Wt.push({
         str: "\n"
       });
-      for (const [eb, Cb] of pb) {
-        var Ib, Ob, Ub, tb;
-        const bb = null !== (Ib = null === Mb || void 0 === Mb || null === (Ob = Mb[eb]) || void 0 === Ob ? void 0 : Ob.icon) && void 0 !== Ib ? Ib : `${eb} Enchantment`,
-          wb = null !== (Ub = null === Mb || void 0 === Mb || null === (tb = Mb[eb]) || void 0 === tb ? void 0 : tb.description) && void 0 !== Ub ? Ub : (0, Hb.m)(eb);
-        Vb.push({
-          icon: bb,
+      for (const [dt, Tt] of Kt) {
+        var Jt, Vt, pt, It;
+        const tt = null !== (Jt = null === bt || void 0 === bt || null === (Vt = bt[dt]) || void 0 === Vt ? void 0 : Vt.icon) && void 0 !== Jt ? Jt : `${dt} Enchantment`,
+          jt = null !== (pt = null === bt || void 0 === bt || null === (It = bt[dt]) || void 0 === It ? void 0 : It.description) && void 0 !== pt ? pt : (0, qt.g)(dt);
+        Wt.push({
+          icon: tt,
           style: {
             fontSize: "1.25rem",
             opacity: .75
           }
-        }), Vb.push({
-          str: wb,
+        }), Wt.push({
+          str: jt,
           style: {
             fontSize: "0.8em",
             fontWeight: "normal",
             opacity: .75
           }
-        }), Vb.push({
+        }), Wt.push({
           str: "\n"
         })
       }
-      return Vb
+      return Wt
     }
   },
-  35331: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      A: () => Ob,
-      b: () => Lb,
-      f: () => sb,
-      j: () => Fb,
-      m: () => lb,
-      q: () => Bb,
-      t: () => Ib,
-      w: () => Ub,
-      x: () => Eb
+  35466: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Ct,
+      f: () => it,
+      h: () => ot,
+      k: () => Qt,
+      m: () => rt,
+      n: () => Jt,
+      r: () => pt,
+      t: () => nt,
+      u: () => Vt
     });
-    var eb = Mb(366),
-      Hb = Mb(661),
-      pb = Mb(382),
-      Vb = Mb(3052),
-      gb = Mb(35327);
+    var dt = bt(331),
+      qt = bt(645),
+      Kt = bt(348),
+      Wt = bt(2951),
+      Dt = bt(35454);
 
-    function lb(bb, wb) {
-      var Mb;
+    function Qt(tt, jt) {
+      var bt;
       let {
-        player: eb,
-        chestOrCreative: Hb
-      } = bb;
-      var pb;
-      return wb < eb.length ? null !== (pb = eb[wb]) && void 0 !== pb ? pb : null : null !== (Mb = Hb[wb - eb.length]) && void 0 !== Mb ? Mb : null
+        player: dt,
+        chestOrCreative: qt
+      } = tt;
+      var Kt;
+      return jt < dt.length ? null !== (Kt = dt[jt]) && void 0 !== Kt ? Kt : null : null !== (bt = qt[jt - dt.length]) && void 0 !== bt ? bt : null
     }
 
-    function Lb(bb) {
-      var wb;
-      return null !== (wb = bb.amount) && void 0 !== wb ? wb : 0
+    function Ct(tt) {
+      var jt;
+      return null !== (jt = tt.amount) && void 0 !== jt ? jt : 0
     }
 
-    function Ib(bb) {
-      return 0 === bb.button || void 0 === bb.button
+    function Jt(tt) {
+      return 0 === tt.button || void 0 === tt.button
     }
 
-    function Ob(bb) {
-      return !!bb.shiftKey
+    function Vt(tt) {
+      return !!tt.shiftKey
     }
 
-    function Ub(bb) {
-      return "touches" in bb || "touch" === bb.pointerType || "pen" === bb.pointerType
+    function pt(tt) {
+      return "touches" in tt || "touch" === tt.pointerType || "pen" === tt.pointerType
     }
-    const tb = new Set,
-      Cb = 50;
+    const It = new Set,
+      Tt = 50;
 
-    function Eb(bb, wb) {
-      var Mb;
-      const eb = null === (Mb = bb[wb]) || void 0 === Mb ? void 0 : Mb.displayName;
-      return (0, Hb.K)(eb) ? "string" !== typeof wb ? "" : (!tb.has(wb) && tb.size < Cb && (tb.add(wb), console.warn(`No item called "${wb}", so its hover shows the name as given`)), wb) : eb
+    function nt(tt, jt) {
+      var bt;
+      const dt = null === (bt = tt[jt]) || void 0 === bt ? void 0 : bt.displayName;
+      return (0, qt.C)(dt) ? "string" !== typeof jt ? "" : (!It.has(jt) && It.size < Tt && (It.add(jt), console.warn(`No item called "${jt}", so its hover shows the name as given`)), jt) : dt
     }
 
-    function Fb(bb, wb, Mb) {
-      var lb, Lb, Ib, Ob, Ub, tb, Cb, Fb, Bb, sb, mb, hb, zb, Xb;
-      const xb = bb.attributes,
-        jb = null !== (lb = null === (Lb = wb[bb.name]) || void 0 === Lb ? void 0 : Lb.rootName) && void 0 !== lb ? lb : bb.name,
-        Kb = null !== (Ib = null !== (Ob = xb.customDisplayName) && void 0 !== Ob ? Ob : null === (Ub = wb[bb.name]) || void 0 === Ub ? void 0 : Ub.displayName) && void 0 !== Ib ? Ib : Eb(wb, jb);
-      let rb = Kb;
-      const Rb = null === (tb = xb.customAttributes) || void 0 === tb ? void 0 : tb.enchantmentTier;
-      Rb && (rb = (0, pb.Cb)(Kb, {
-        colour: pb.xb[Rb]
+    function ot(tt, jt, bt) {
+      var Qt, Ct, Jt, Vt, pt, It, Tt, ot, rt, it, Rt, zt, lt, Bt;
+      const Yt = tt.attributes,
+        Nt = null !== (Qt = null === (Ct = jt[tt.name]) || void 0 === Ct ? void 0 : Ct.rootName) && void 0 !== Qt ? Qt : tt.name,
+        vt = null !== (Jt = null !== (Vt = Yt.customDisplayName) && void 0 !== Vt ? Vt : null === (pt = jt[tt.name]) || void 0 === pt ? void 0 : pt.displayName) && void 0 !== Jt ? Jt : nt(jt, Nt);
+      let Ot = vt;
+      const St = null === (It = Yt.customAttributes) || void 0 === It ? void 0 : It.enchantmentTier;
+      St && (Ot = (0, Kt.wb)(vt, {
+        colour: Kt.qb[St]
       }));
-      const Db = null !== (Cb = null !== (Fb = null !== (Bb = function(bb, wb) {
-        var Mb;
-        if (void 0 === bb || null !== (Mb = wb.customAttributes) && void 0 !== Mb && Mb.author) return bb;
-        const Hb = (0, eb.gc)(bb);
-        return Hb.every((bb => "string" === typeof bb)) ? bb : Hb.map((bb => "string" === typeof bb ? bb : {
-          icon: bb.icon,
+      const Mt = null !== (Tt = null !== (ot = null !== (rt = function(tt, jt) {
+        var bt;
+        if (void 0 === tt || null !== (bt = jt.customAttributes) && void 0 !== bt && bt.author) return tt;
+        const qt = (0, dt.kc)(tt);
+        return qt.every((tt => "string" === typeof tt)) ? tt : qt.map((tt => "string" === typeof tt ? tt : {
+          icon: tt.icon,
           style: {
             fontSize: "1.5em"
           }
         }))
-      }(xb.customDescription, xb)) && void 0 !== Bb ? Bb : null === (sb = wb[bb.name]) || void 0 === sb ? void 0 : sb.description) && void 0 !== Fb ? Fb : null === (mb = wb[jb]) || void 0 === mb ? void 0 : mb.description) && void 0 !== Cb ? Cb : "";
-      let cb = Db;
-      if (null !== (hb = xb.customAttributes) && void 0 !== hb && hb.enchantments) cb = (0, gb.d)(Db, xb.customAttributes.enchantments, xb.customAttributes.enchantmentData);
-      else if (Mb[jb]) cb = (0, pb.Cb)(Db), cb.push({
+      }(Yt.customDescription, Yt)) && void 0 !== rt ? rt : null === (it = jt[tt.name]) || void 0 === it ? void 0 : it.description) && void 0 !== ot ? ot : null === (Rt = jt[Nt]) || void 0 === Rt ? void 0 : Rt.description) && void 0 !== Tt ? Tt : "";
+      let Ht = Mt;
+      if (null !== (zt = Yt.customAttributes) && void 0 !== zt && zt.enchantments) Ht = (0, Dt.b)(Mt, Yt.customAttributes.enchantments, Yt.customAttributes.enchantmentData);
+      else if (bt[Nt]) Ht = (0, Kt.wb)(Mt), Ht.push({
         str: "\n"
-      }), cb.push({
+      }), Ht.push({
         str: "Enchantable",
         style: {
           fontSize: "0.8em",
@@ -10852,700 +10852,700 @@ export const modules = {
           opacity: .4
         }
       });
-      else if (null !== (zb = xb.customAttributes) && void 0 !== zb && zb.mobSettings) {
-        var Yb, Zb;
-        const bb = xb.customAttributes.mobSettings;
-        var fb, Ab;
-        if (cb = [], (0, Hb.K)(xb.customAttributes.health) || (cb.push({
+      else if (null !== (lt = Yt.customAttributes) && void 0 !== lt && lt.mobSettings) {
+        var ct, st;
+        const tt = Yt.customAttributes.mobSettings;
+        var mt, et;
+        if (Ht = [], (0, qt.C)(Yt.customAttributes.health) || (Ht.push({
             str: "\n"
-          }), cb.push({
+          }), Ht.push({
             icon: "Health",
             style: {
               fontSize: "1.5em"
             }
-          }), cb.push({
+          }), Ht.push({
             str: " "
-          }), cb.push({
-            str: xb.customAttributes.health.toString()
-          }), (0, Hb.K)(bb.maxHealth) || (cb.push({
+          }), Ht.push({
+            str: Yt.customAttributes.health.toString()
+          }), (0, qt.C)(tt.maxHealth) || (Ht.push({
             str: "/"
-          }), cb.push({
-            str: bb.maxHealth.toString()
-          }))), !(0, Hb.K)(bb.attackDamage) && bb.attackDamage > 0 && (cb.push({
+          }), Ht.push({
+            str: tt.maxHealth.toString()
+          }))), !(0, qt.C)(tt.attackDamage) && tt.attackDamage > 0 && (Ht.push({
             str: "\n"
-          }), cb.push({
+          }), Ht.push({
             icon: "Iron Sword",
             style: {
               fontSize: "1.5em"
             }
-          }), cb.push({
+          }), Ht.push({
             str: " "
-          }), cb.push({
-            str: bb.attackDamage.toString()
-          })), !(0, Hb.K)(bb.secondaryAttackDamage) && bb.secondaryAttackDamage > 0 && (cb.push({
+          }), Ht.push({
+            str: tt.attackDamage.toString()
+          })), !(0, qt.C)(tt.secondaryAttackDamage) && tt.secondaryAttackDamage > 0 && (Ht.push({
             str: "\n"
-          }), cb.push({
+          }), Ht.push({
             icon: "Stone Crossbow",
             style: {
               fontSize: "1.5em"
             }
-          }), cb.push({
+          }), Ht.push({
             str: " "
-          }), cb.push({
-            str: bb.secondaryAttackDamage.toString()
-          })), (0, Hb.K)(bb.baseRunningSpeed) || (cb.push({
+          }), Ht.push({
+            str: tt.secondaryAttackDamage.toString()
+          })), (0, qt.C)(tt.baseRunningSpeed) || (Ht.push({
             str: "\n"
-          }), cb.push({
+          }), Ht.push({
             icon: "Speed",
             style: {
               fontSize: "1.5em"
             }
-          }), cb.push({
+          }), Ht.push({
             str: " "
-          }), cb.push({
-            str: bb.baseRunningSpeed.toFixed(2)
-          })), "Saddled" === bb.metaInfo) cb.push({
+          }), Ht.push({
+            str: tt.baseRunningSpeed.toFixed(2)
+          })), "Saddled" === tt.metaInfo) Ht.push({
           str: "\n"
-        }), cb.push({
+        }), Ht.push({
           str: {
             translationKey: "general:has"
           }
-        }), cb.push({
+        }), Ht.push({
           str: " "
-        }), cb.push({
-          icon: null !== (fb = null === (Ab = bb.tameInfo) || void 0 === Ab ? void 0 : Ab.saddleItemName) && void 0 !== fb ? fb : "Saddle",
+        }), Ht.push({
+          icon: null !== (mt = null === (et = tt.tameInfo) || void 0 === et ? void 0 : et.saddleItemName) && void 0 !== mt ? mt : "Saddle",
           style: {
             fontSize: "1.5em"
           }
         });
-        if (cb.push({
+        if (Ht.push({
             str: "\n"
-          }), cb.push({
+          }), Ht.push({
             str: "\n"
-          }), bb.petInfo && null !== (Yb = bb.tameInfo) && void 0 !== Yb && Yb.supportsFriendship) {
-          const wb = Vb.d.getIconsFromFriendshipPoints(bb.petInfo.friendshipPoints);
-          for (const bb of wb) cb.push({
-            icon: bb,
+          }), tt.petInfo && null !== (ct = tt.tameInfo) && void 0 !== ct && ct.supportsFriendship) {
+          const jt = Wt.c.getIconsFromFriendshipPoints(tt.petInfo.friendshipPoints);
+          for (const tt of jt) Ht.push({
+            icon: tt,
             style: {
               fontSize: "1.5em"
             }
           });
-          cb.push({
+          Ht.push({
             str: "\n"
           });
-          const Mb = Vb.d.getMobHungerLevel(bb.petInfo.lastFedAt);
-          for (const bb of Vb.d.hungerLevelIcons[Mb]) cb.push({
-            icon: bb,
+          const bt = Wt.c.getMobHungerLevel(tt.petInfo.lastFedAt);
+          for (const tt of Wt.c.hungerLevelIcons[bt]) Ht.push({
+            icon: tt,
             style: {
               fontSize: "1.5em"
             }
           });
-          cb.push({
+          Ht.push({
             str: " "
-          }), cb.push({
-            str: Vb.d.hungerLevelTranslations[Mb],
+          }), Ht.push({
+            str: Wt.c.hungerLevelTranslations[bt],
             style: {
               fontWeight: "bolder"
             }
           })
         }
-        if (bb.tameInfo && null !== (Zb = bb.tameInfo) && void 0 !== Zb && Zb.supportsFriendship) {
-          var Wb, Jb;
-          let wb = null !== (Wb = bb.tameInfo.likedFoods) && void 0 !== Wb ? Wb : [];
-          cb.push({
+        if (tt.tameInfo && null !== (st = tt.tameInfo) && void 0 !== st && st.supportsFriendship) {
+          var Ut, Gt;
+          let jt = null !== (Ut = tt.tameInfo.likedFoods) && void 0 !== Ut ? Ut : [];
+          Ht.push({
             str: "\n"
-          }), cb.push({
+          }), Ht.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Vb.d.feedTextColours[Vb.d.MobFoodType.Superliked]
+              color: Wt.c.feedTextColours[Wt.c.MobFoodType.Superliked]
             }
-          }), cb.push({
+          }), Ht.push({
             str: " "
-          }), null !== (Jb = bb.petInfo) && void 0 !== Jb && Jb.superlikedFoodKnown ? (cb.push({
-            icon: bb.petInfo.superlikedFood,
+          }), null !== (Gt = tt.petInfo) && void 0 !== Gt && Gt.superlikedFoodKnown ? (Ht.push({
+            icon: tt.petInfo.superlikedFood,
             style: {
               fontSize: "1.5em"
             }
-          }), wb = wb.filter((wb => wb !== bb.petInfo.superlikedFood))) : cb.push({
+          }), jt = jt.filter((jt => jt !== tt.petInfo.superlikedFood))) : Ht.push({
             icon: "Question Mark",
             style: {
               fontSize: "1.5em"
             }
-          }), cb.push({
+          }), Ht.push({
             str: "\n"
-          }), cb.push({
+          }), Ht.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Vb.d.feedTextColours[Vb.d.MobFoodType.Liked]
+              color: Wt.c.feedTextColours[Wt.c.MobFoodType.Liked]
             }
-          }), cb.push({
+          }), Ht.push({
             str: " "
           });
-          for (const bb of wb) cb.push({
-            icon: bb,
+          for (const tt of jt) Ht.push({
+            icon: tt,
             style: {
               fontSize: "1.5em"
             }
           });
-          cb.push({
+          Ht.push({
             str: "\n"
-          }), cb.push({
+          }), Ht.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Vb.d.feedTextColours[Vb.d.MobFoodType.Neutral]
+              color: Wt.c.feedTextColours[Wt.c.MobFoodType.Neutral]
             }
-          }), cb.push({
+          }), Ht.push({
             str: " "
           });
-          for (const Mb of null !== (Sb = bb.tameInfo.neutralFoods) && void 0 !== Sb ? Sb : []) {
-            var Sb;
-            cb.push({
-              icon: Mb,
+          for (const bt of null !== (xt = tt.tameInfo.neutralFoods) && void 0 !== xt ? xt : []) {
+            var xt;
+            Ht.push({
+              icon: bt,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
-          cb.push({
+          Ht.push({
             str: "\n"
-          }), cb.push({
+          }), Ht.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Vb.d.feedTextColours[Vb.d.MobFoodType.Disliked]
+              color: Wt.c.feedTextColours[Wt.c.MobFoodType.Disliked]
             }
-          }), cb.push({
+          }), Ht.push({
             str: " "
           });
-          for (const Mb of null !== (Nb = bb.tameInfo.dislikedFoods) && void 0 !== Nb ? Nb : []) {
-            var Nb;
-            cb.push({
-              icon: Mb,
+          for (const bt of null !== (ht = tt.tameInfo.dislikedFoods) && void 0 !== ht ? ht : []) {
+            var ht;
+            Ht.push({
+              icon: bt,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
         }
-        cb.length > 0 ? (cb.shift(), cb.unshift(...(0, pb.Cb)(Db))) : cb = (0, pb.Cb)(Db)
+        Ht.length > 0 ? (Ht.shift(), Ht.unshift(...(0, Kt.wb)(Mt))) : Ht = (0, Kt.wb)(Mt)
       }
       return {
-        name: rb,
-        desc: cb,
-        fontStyle: null !== (Xb = xb.customAttributes) && void 0 !== Xb && Xb.author ? "italic" : "normal"
+        name: Ot,
+        desc: Ht,
+        fontStyle: null !== (Bt = Yt.customAttributes) && void 0 !== Bt && Bt.author ? "italic" : "normal"
       }
     }
 
-    function Bb(bb, wb, Mb, eb) {
-      const Hb = lb(bb, Mb),
-        pb = lb(bb, eb);
-      if (!Hb) return !1;
-      const Vb = wb[Hb.name].armourReduction,
-        gb = wb[pb.name].armourReduction;
-      if (gb === Vb) {
-        var Lb, Ib, Ob, Ub;
-        const bb = null !== (Lb = null === (Ib = Hb.attributes.customAttributes) || void 0 === Ib ? void 0 : Ib.enchantmentTier) && void 0 !== Lb ? Lb : "Tier 0",
-          wb = null !== (Ob = null === (Ub = pb.attributes.customAttributes) || void 0 === Ub ? void 0 : Ub.enchantmentTier) && void 0 !== Ob ? Ob : "Tier 0";
-        return parseInt(bb.replace("Tier ", "")) >= parseInt(wb.replace("Tier ", ""))
+    function rt(tt, jt, bt, dt) {
+      const qt = Qt(tt, bt),
+        Kt = Qt(tt, dt);
+      if (!qt) return !1;
+      const Wt = jt[qt.name].armourReduction,
+        Dt = jt[Kt.name].armourReduction;
+      if (Dt === Wt) {
+        var Ct, Jt, Vt, pt;
+        const tt = null !== (Ct = null === (Jt = qt.attributes.customAttributes) || void 0 === Jt ? void 0 : Jt.enchantmentTier) && void 0 !== Ct ? Ct : "Tier 0",
+          jt = null !== (Vt = null === (pt = Kt.attributes.customAttributes) || void 0 === pt ? void 0 : pt.enchantmentTier) && void 0 !== Vt ? Vt : "Tier 0";
+        return parseInt(tt.replace("Tier ", "")) >= parseInt(jt.replace("Tier ", ""))
       }
-      return Vb > gb
+      return Wt > Dt
     }
 
-    function sb(bb) {
-      let wb;
-      if ("number" === typeof bb) {
-        const Mb = document.querySelector(`[data-inven-idx="${bb}"]`);
-        if (!Mb) return null;
-        wb = Mb.getBoundingClientRect()
-      } else wb = bb.getBoundingClientRect();
+    function it(tt) {
+      let jt;
+      if ("number" === typeof tt) {
+        const bt = document.querySelector(`[data-inven-idx="${tt}"]`);
+        if (!bt) return null;
+        jt = bt.getBoundingClientRect()
+      } else jt = tt.getBoundingClientRect();
       return {
-        x: wb.left + wb.width / 2,
-        y: wb.top + wb.height / 2
+        x: jt.left + jt.width / 2,
+        y: jt.top + jt.height / 2
       }
     }
   },
-  35232: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Fb,
-      g: () => Bb,
-      i: () => sb
+  35339: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => ot,
+      g: () => rt,
+      i: () => it
     });
-    var eb = Mb(64),
-      Hb = Mb(5185),
-      pb = Mb(1259),
-      Vb = Mb(3877),
-      gb = Mb(1616),
-      lb = Mb(1364);
+    var dt = bt(44),
+      qt = bt(5085),
+      Kt = bt(1204),
+      Wt = bt(3753),
+      Dt = bt(1545),
+      Qt = bt(1317);
 
-    function Lb(bb) {
+    function Ct(tt) {
       let {
-        text: wb
-      } = bb;
+        text: jt
+      } = tt;
       const {
-        t: Mb
-      } = (0, pb.C)(), [eb, Lb] = (0, Vb.k)();
-      return (0, lb.jsxs)("div", {
+        t: bt
+      } = (0, Kt.J)(), [dt, Ct] = (0, Wt.l)();
+      return (0, Qt.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, lb.jsx)("div", {
+        children: [(0, Qt.jsx)("div", {
           className: "CopyTextRowText",
-          children: wb
-        }), (0, lb.jsx)(gb.f, {
+          children: jt
+        }), (0, Qt.jsx)(Dt.f, {
           className: "CopyTextRowButton",
           onClick: () => {
-            (0, Hb.d)(wb).catch((bb => {
-              console.error("Failed to copy text:", bb)
-            })), Lb()
+            (0, qt.d)(jt).catch((tt => {
+              console.error("Failed to copy text:", tt)
+            })), Ct()
           },
-          disabled: eb,
-          children: Mb(eb ? "general:copied" : "general:copy")
+          disabled: dt,
+          children: bt(dt ? "general:copied" : "general:copy")
         })]
       })
     }
-    var Ib = Mb(1436),
-      Ob = Mb(5384),
-      Ub = Mb(3391),
-      tb = Mb(110),
-      Cb = Mb(2183),
-      Eb = Mb(1468);
+    var Jt = bt(1390),
+      Vt = bt(5285),
+      pt = bt(3250),
+      It = bt(75),
+      Tt = bt(2098),
+      nt = bt(1427);
 
-    function Fb(bb) {
+    function ot(tt) {
       let {
-        show: wb,
-        onClose: Mb
-      } = bb;
+        show: jt,
+        onClose: bt
+      } = tt;
       const {
-        requestedGameNameWithVariation: eb,
-        lobbyName: Hb,
-        shownLobbyName: pb
-      } = (0, Cb.h)("connectedGame"), Vb = (0, Ub.b)(eb, Hb, !1);
-      return tb.featureFlags.canUseInviteLinks && (0, lb.jsx)(Ob.e, {
-        show: wb,
-        close: Mb,
+        requestedGameNameWithVariation: dt,
+        lobbyName: qt,
+        shownLobbyName: Kt
+      } = (0, Tt.g)("connectedGame"), Wt = (0, pt.e)(dt, qt, !1);
+      return It.featureFlags.canUseInviteLinks && (0, Qt.jsx)(Vt.b, {
+        show: jt,
+        close: bt,
         padShowsHud: !0,
         togglePointerLock: !1,
         globallyUniqueKey: "InviteLinkBox",
         doGameplayStartStopOnShow: !0,
-        children: (0, lb.jsxs)("div", {
+        children: (0, Qt.jsxs)("div", {
           className: "InviteLinkBox AnimFadeInScaleUp",
-          children: [(0, lb.jsx)("div", {
+          children: [(0, Qt.jsx)("div", {
             className: "InviteLinkBoxHeader SmallTextBold",
             children: "Invite Friends"
-          }), (0, lb.jsxs)("div", {
+          }), (0, Qt.jsxs)("div", {
             className: "InviteLinkBoxDescription SmallTextLight",
-            children: [(0, lb.jsx)("div", {
+            children: [(0, Qt.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: '"Join Lobby Name" Button Info'
-            }), "Game: ", null === Vb ? (0, lb.jsx)(Eb.c, {}) : Vb, (0, lb.jsx)("br", {}), "Lobby Name: ", pb, (0, lb.jsx)("br", {}), (0, lb.jsx)("br", {}), (0, lb.jsx)("br", {}), (0, lb.jsx)("div", {
+            }), "Game: ", null === Wt ? (0, Qt.jsx)(nt.b, {}) : Wt, (0, Qt.jsx)("br", {}), "Lobby Name: ", Kt, (0, Qt.jsx)("br", {}), (0, Qt.jsx)("br", {}), (0, Qt.jsx)("br", {}), (0, Qt.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: "Link"
             })]
-          }), (0, lb.jsx)(Bb, {})]
+          }), (0, Qt.jsx)(rt, {})]
         })
       })
     }
 
-    function Bb() {
-      var bb;
-      const wb = null !== (bb = sb(tb.featureFlags.canUseInviteLinks)) && void 0 !== bb ? bb : "Loading Link...";
-      return tb.featureFlags.canUseInviteLinks && (0, lb.jsx)(Lb, {
-        text: wb
+    function rt() {
+      var tt;
+      const jt = null !== (tt = it(It.featureFlags.canUseInviteLinks)) && void 0 !== tt ? tt : "Loading Link...";
+      return It.featureFlags.canUseInviteLinks && (0, Qt.jsx)(Ct, {
+        text: jt
       })
     }
 
-    function sb(bb) {
-      const [wb, Mb] = (0, eb.useState)(null);
-      return (0, eb.useEffect)((() => {
-        if (!bb) return;
-        let wb = !0;
-        return (0, Ib.v)().then((bb => {
-          wb && Mb(bb)
-        })).catch((bb => {
-          console.error("Failed to get invite link:", bb)
+    function it(tt) {
+      const [jt, bt] = (0, dt.useState)(null);
+      return (0, dt.useEffect)((() => {
+        if (!tt) return;
+        let jt = !0;
+        return (0, Jt.x)().then((tt => {
+          jt && bt(tt)
+        })).catch((tt => {
+          console.error("Failed to get invite link:", tt)
         })), () => {
-          wb = !1
+          jt = !1
         }
-      }), [bb]), wb
+      }), [tt]), jt
     }
   },
-  35384: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Cb,
-      c: () => Fb
+  35521: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Tt,
+      f: () => ot
     });
-    Mb(35387);
-    var eb = Mb(64),
-      Hb = Mb(1159),
-      pb = Mb.n(Hb),
-      Vb = Mb(1259),
-      gb = Mb(1616),
-      lb = Mb(3770),
-      Lb = Mb(1475),
-      Ib = Mb(3457),
-      Ob = Mb(4354),
-      Ub = Mb(3285),
-      tb = Mb(1364);
+    bt(35524);
+    var dt = bt(44),
+      qt = bt(1116),
+      Kt = bt.n(qt),
+      Wt = bt(1204),
+      Dt = bt(1545),
+      Qt = bt(3651),
+      Ct = bt(1434),
+      Jt = bt(3310),
+      Vt = bt(4197),
+      pt = bt(3163),
+      It = bt(1317);
 
-    function Cb(bb) {
+    function Tt(tt) {
       let {
-        endsAt: wb,
-        className: Mb
-      } = bb;
-      return (0, tb.jsxs)("span", {
-        className: pb()("NewPlayerDealClock", Mb),
-        children: [(0, tb.jsx)(Lb.b, {
+        endsAt: jt,
+        className: bt
+      } = tt;
+      return (0, It.jsxs)("span", {
+        className: Kt()("NewPlayerDealClock", bt),
+        children: [(0, It.jsx)(Ct.d, {
           name: "hourglass"
-        }), (0, tb.jsx)(lb.h, {
-          toTime: wb
+        }), (0, It.jsx)(Qt.e, {
+          toTime: jt
         })]
       })
     }
 
-    function Eb(bb) {
+    function nt(tt) {
       let {
-        offered: wb,
-        needsLogin: Mb,
-        busy: eb,
-        highlight: Hb,
-        onBuy: lb
-      } = bb;
+        offered: jt,
+        needsLogin: bt,
+        busy: dt,
+        highlight: qt,
+        onBuy: Qt
+      } = tt;
       const {
-        t: Lb
-      } = (0, Vb.C)(), {
-        pack: Cb
-      } = wb, Eb = (0, Ob.f)(wb.package);
-      return (0, tb.jsxs)("div", {
-        className: pb()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: Hb
+        t: Ct
+      } = (0, Wt.J)(), {
+        pack: Tt
+      } = jt, nt = (0, Vt.g)(jt.package);
+      return (0, It.jsxs)("div", {
+        className: Kt()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: qt
         }),
-        children: [(0, tb.jsxs)("div", {
+        children: [(0, It.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [(0, tb.jsx)("img", {
-            src: Ub.c[wb.tier],
+          children: [(0, It.jsx)("img", {
+            src: pt.e[jt.tier],
             alt: "",
             draggable: !1
-          }), (0, tb.jsx)("span", {
+          }), (0, It.jsx)("span", {
             className: "NewPlayerDealTag",
-            children: Lb("newPlayerDeal:tag")
+            children: Ct("newPlayerDeal:tag")
           })]
-        }), (0, tb.jsxs)("div", {
+        }), (0, It.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, tb.jsx)(Ib.d, {
+          children: [(0, It.jsx)(Jt.b, {
             className: "NewPlayerDealPackAmount",
-            amount: Cb.gems
-          }), (0, tb.jsx)("span", {
+            amount: Tt.gems
+          }), (0, It.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: Lb("newPlayerDeal:split", {
-              usual: Cb.usualGems.toLocaleString(),
-              bonus: (Cb.gems - Cb.usualGems).toLocaleString()
+            children: Ct("newPlayerDeal:split", {
+              usual: Tt.usualGems.toLocaleString(),
+              bonus: (Tt.gems - Tt.usualGems).toLocaleString()
             })
           })]
-        }), (0, tb.jsx)(gb.p, {
+        }), (0, It.jsx)(Dt.q, {
           className: "NewPlayerDealBuy",
-          loading: eb,
-          onClick: lb,
-          ariaLabel: Lb("newPlayerDeal:buyLabel", {
-            amount: Cb.gems.toLocaleString(),
-            price: Eb
+          loading: dt,
+          onClick: Qt,
+          ariaLabel: Ct("newPlayerDeal:buyLabel", {
+            amount: Tt.gems.toLocaleString(),
+            price: nt
           }),
-          children: Lb(Mb ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: Eb
+          children: Ct(bt ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: nt
           })
         })]
       })
     }
 
-    function Fb(bb) {
+    function ot(tt) {
       let {
-        view: wb,
-        needsLogin: Mb,
-        busy: Hb,
-        highlight: gb,
-        onBuy: lb
-      } = bb;
+        view: jt,
+        needsLogin: bt,
+        busy: qt,
+        highlight: Dt,
+        onBuy: Qt
+      } = tt;
       const {
-        t: Lb
-      } = (0, Vb.C)();
-      return (0, tb.jsxs)("div", {
-        className: pb()("NewPlayerDealPacks", wb.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [wb.packs.map(((bb, wb) => (0, tb.jsxs)(eb.Fragment, {
-          children: [wb > 0 && (0, tb.jsx)("div", {
+        t: Ct
+      } = (0, Wt.J)();
+      return (0, It.jsxs)("div", {
+        className: Kt()("NewPlayerDealPacks", jt.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [jt.packs.map(((tt, jt) => (0, It.jsxs)(dt.Fragment, {
+          children: [jt > 0 && (0, It.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, tb.jsx)("i", {})
-          }), (0, tb.jsx)(Eb, {
-            offered: bb,
-            needsLogin: Mb,
-            busy: Hb,
-            highlight: gb === bb.pack.packageId,
+            children: (0, It.jsx)("i", {})
+          }), (0, It.jsx)(nt, {
+            offered: tt,
+            needsLogin: bt,
+            busy: qt,
+            highlight: Dt === tt.pack.packageId,
             onBuy: () => {
-              lb(bb)
+              Qt(tt)
             }
           })]
-        }, bb.pack.packageId))), (0, tb.jsx)("div", {
+        }, tt.pack.packageId))), (0, It.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, tb.jsx)("span", {
+          children: (0, It.jsx)("span", {
             className: "NewPlayerDealLimit",
-            children: Lb("newPlayerDeal:limit")
+            children: Ct("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  35389: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Kb,
-      f: () => Rb
+  35526: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => vt,
+      h: () => St
     });
-    Mb(35387);
-    var eb = Mb(4350),
-      Hb = Mb(1648),
-      pb = Mb(3263),
-      Vb = Mb(4342),
-      gb = Mb(4325),
-      lb = Mb(4344),
-      Lb = Mb(4308),
-      Ib = Mb(1259),
-      Ob = Mb(1504),
-      Ub = Mb(1179),
-      tb = Mb(1616),
-      Cb = Mb(1475),
-      Eb = Mb(3457),
-      Fb = Mb(3889),
-      Bb = Mb(3744),
-      sb = Mb(3750),
-      mb = Mb(3759),
-      hb = Mb(1364);
-    const zb = new lb.c(Lb.getBillingClient, Lb.addPurchaseRecordListener);
-    let Xb = !1;
+    bt(35524);
+    var dt = bt(4193),
+      qt = bt(1572),
+      Kt = bt(3147),
+      Wt = bt(4178),
+      Dt = bt(4162),
+      Qt = bt(4185),
+      Ct = bt(4144),
+      Jt = bt(1204),
+      Vt = bt(1461),
+      pt = bt(1136),
+      It = bt(1545),
+      Tt = bt(1434),
+      nt = bt(3310),
+      ot = bt(3767),
+      rt = bt(3625),
+      it = bt(3633),
+      Rt = bt(3635),
+      zt = bt(1317);
+    const lt = new Qt.c(Ct.getBillingClient, Ct.addPurchaseRecordListener);
+    let Bt = !1;
 
-    function xb(bb, wb) {
-      null !== bb && (0, Bb.p)(bb) || ((0, Hb.reportAnalyticsClick)({
+    function Yt(tt, jt) {
+      null !== tt && (0, rt.m)(tt) || ((0, qt.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${wb.pack.packageId}`
-      }), null !== bb && (0, Bb.t)(bb), Kb(wb.pack.gems))
+        value: `self:${jt.pack.packageId}`
+      }), null !== tt && (0, rt.u)(tt), vt(jt.pack.gems))
     }
 
-    function jb(bb, wb, Mb) {
-      const Hb = (0, Bb.b)(wb);
-      switch (bb.kind) {
+    function Nt(tt, jt, bt) {
+      const qt = (0, rt.c)(jt);
+      switch (tt.kind) {
         case "completed":
-          xb(Hb, Mb);
+          Yt(qt, bt);
           break;
         case "pending":
-          pb = bb.intentId, Vb = () => {
-            Fb.g.refresh(), xb(Hb, Mb)
-          }, Xb || (Xb = !0, zb.listen()), zb.follow(pb, Vb);
+          Kt = tt.intentId, Wt = () => {
+            ot.g.refresh(), Yt(qt, bt)
+          }, Bt || (Bt = !0, lt.listen()), lt.follow(Kt, Wt);
           break;
         case "unknownPackage":
-          (0, Bb.L)(wb, null);
+          (0, rt.I)(jt, null);
           break;
         case "failed":
-          bb.errorKey === eb.c.newPlayerDealUnavailable && (0, Bb.L)(wb, null)
+          tt.errorKey === dt.e.newPlayerDealUnavailable && (0, rt.I)(jt, null)
       }
-      var pb, Vb
+      var Kt, Wt
     }
 
-    function Kb(bb) {
-      Ob.NotificationProvider.showCustomPopup({
-        body: wb => (0, hb.jsx)(rb, {
-          gems: bb,
-          close: wb
+    function vt(tt) {
+      Vt.NotificationProvider.showCustomPopup({
+        body: jt => (0, zt.jsx)(Ot, {
+          gems: tt,
+          close: jt
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function rb(bb) {
+    function Ot(tt) {
       let {
-        gems: wb,
-        close: Mb
-      } = bb;
+        gems: jt,
+        close: bt
+      } = tt;
       const {
-        t: eb
-      } = (0, Ib.C)();
-      return (0, hb.jsxs)("div", {
+        t: dt
+      } = (0, Jt.J)();
+      return (0, zt.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, hb.jsxs)("div", {
+        children: [(0, zt.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, hb.jsx)(Cb.b, {
+          children: [(0, zt.jsx)(Tt.d, {
             name: "circle-check"
-          }), (0, hb.jsx)(Eb.d, {
-            amount: wb
-          }), (0, hb.jsx)("span", {
-            children: eb("newPlayerDeal:added")
+          }), (0, zt.jsx)(nt.b, {
+            amount: jt
+          }), (0, zt.jsx)("span", {
+            children: dt("newPlayerDeal:added")
           })]
-        }), (0, hb.jsx)(tb.p, {
+        }), (0, zt.jsx)(It.q, {
           className: "NewPlayerDealAddedOk",
-          onClick: Mb,
-          children: eb("general:ok")
+          onClick: bt,
+          children: dt("general:ok")
         })]
       })
     }
 
-    function Rb(bb) {
-      let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vb.e;
+    function St(tt) {
+      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Wt.e;
       const {
-        userContext: Mb
-      } = (0, Ub.e)(), {
-        purchaseUnderWay: eb,
-        notice: Hb,
-        buy: lb
-      } = (0, gb.b)(wb), Lb = (0, sb.l)(), Ib = Mb.mayBuy() || (0, pb.guestsMayBuy)(), Ob = null === Lb ? !Ib : Lb.guest && !Mb.isLoggedIn();
+        userContext: bt
+      } = (0, pt.d)(), {
+        purchaseUnderWay: dt,
+        notice: qt,
+        buy: Qt
+      } = (0, Dt.e)(jt), Ct = (0, it.i)(), Jt = bt.mayBuy() || (0, Kt.guestsMayBuy)(), Vt = null === Ct ? !Jt : Ct.guest && !bt.isLoggedIn();
       return {
-        purchaseUnderWay: eb,
-        notice: Hb,
-        needsLogin: Ob,
-        buyPack: function(eb, Hb) {
-          (0, Bb.A)("new_player_deal.buy", (0, mb.b)(eb.arm, bb, Hb.pack.packageId)), null === Lb ? lb(function(bb) {
+        purchaseUnderWay: dt,
+        notice: qt,
+        needsLogin: Vt,
+        buyPack: function(dt, qt) {
+          (0, rt.D)("new_player_deal.buy", (0, Rt.b)(dt.arm, tt, qt.pack.packageId)), null === Ct ? Qt(function(tt) {
             return {
-              sku: bb.pack.packageId,
-              tier: bb.tier,
-              amount: bb.pack.gems,
+              sku: tt.pack.packageId,
+              tier: tt.tier,
+              amount: tt.pack.gems,
               bonusPercent: 0,
-              package: bb.package
+              package: tt.package
             }
-          }(Hb), null, {
+          }(qt), null, {
             followPending: !1
-          }).then((bb => {
-            jb(bb, Mb, Hb)
-          })) : Ob ? wb(Hb.pack.packageId, null) : xb((0, Bb.b)(Mb), Hb)
+          }).then((tt => {
+            Nt(tt, bt, qt)
+          })) : Vt ? jt(qt.pack.packageId, null) : Yt((0, rt.c)(bt), qt)
         }
       }
     }
   },
-  35315: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Lb
+  35441: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Ct
     });
-    var eb = Mb(64),
-      Hb = Mb(1159),
-      pb = Mb.n(Hb),
-      Vb = Mb(2183),
-      gb = Mb(1364);
+    var dt = bt(44),
+      qt = bt(1116),
+      Kt = bt.n(qt),
+      Wt = bt(2098),
+      Dt = bt(1317);
 
-    function lb(bb) {
-      const wb = Math.floor(bb / 3600),
-        Mb = Math.floor(bb % 3600 / 60),
-        eb = Math.floor(bb % 60),
-        Hb = `${Mb.toString().padStart(2,"0")}:${eb.toString().padStart(2,"0")}`;
-      return wb > 0 ? `${wb}:${Hb}` : Hb
+    function Qt(tt) {
+      const jt = Math.floor(tt / 3600),
+        bt = Math.floor(tt % 3600 / 60),
+        dt = Math.floor(tt % 60),
+        qt = `${bt.toString().padStart(2,"0")}:${dt.toString().padStart(2,"0")}`;
+      return jt > 0 ? `${jt}:${qt}` : qt
     }
-    const Lb = (0, eb.memo)((function(bb) {
+    const Ct = (0, dt.memo)((function(tt) {
       let {
-        className: wb
-      } = bb;
+        className: jt
+      } = tt;
       const {
-        recording: Mb,
-        clipping: eb,
-        seconds: Hb
-      } = (0, Vb.h)("replayRecorder");
-      return Mb || eb ? (0, gb.jsxs)("div", {
-        className: pb()("RecordingIndicator", {
-          RecordingIndicatorClipping: !Mb
-        }, wb),
+        recording: bt,
+        clipping: dt,
+        seconds: qt
+      } = (0, Wt.g)("replayRecorder");
+      return bt || dt ? (0, Dt.jsxs)("div", {
+        className: Kt()("RecordingIndicator", {
+          RecordingIndicatorClipping: !bt
+        }, jt),
         "data-camera-keeper": "",
-        children: [(0, gb.jsx)("span", {
+        children: [(0, Dt.jsx)("span", {
           className: "RecordingIndicatorDot"
-        }), (0, gb.jsx)("span", {
+        }), (0, Dt.jsx)("span", {
           className: "RecordingIndicatorLabel",
-          children: Mb ? "REC" : "CLIP"
-        }), Mb && (0, gb.jsx)("span", {
+          children: bt ? "REC" : "CLIP"
+        }), bt && (0, Dt.jsx)("span", {
           className: "RecordingIndicatorTime",
-          children: lb(Hb)
+          children: Qt(qt)
         })]
       }) : null
     }))
   },
-  35394: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => lb
+  35534: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Qt
     });
-    var eb = Mb(1159),
-      Hb = Mb.n(eb),
-      pb = Mb(1364);
-    const Vb = 21,
-      gb = 2 * Math.PI * Vb;
+    var dt = bt(1116),
+      qt = bt.n(dt),
+      Kt = bt(1317);
+    const Wt = 21,
+      Dt = 2 * Math.PI * Wt;
 
-    function lb(bb) {
+    function Qt(tt) {
       let {
-        tier: wb,
-        state: Mb,
-        progress: eb,
-        size: lb = "large"
-      } = bb;
-      const Lb = Hb()("SeasonPassTierNode", {
-        SeasonPassTierNodeSmall: "small" === lb,
-        SeasonPassTierNodeLarge: "large" === lb,
-        SeasonPassTierNodeReached: "reached" === Mb,
-        SeasonPassTierNodeEarning: "earning" === Mb
+        tier: jt,
+        state: bt,
+        progress: dt,
+        size: Qt = "large"
+      } = tt;
+      const Ct = qt()("SeasonPassTierNode", {
+        SeasonPassTierNodeSmall: "small" === Qt,
+        SeasonPassTierNodeLarge: "large" === Qt,
+        SeasonPassTierNodeReached: "reached" === bt,
+        SeasonPassTierNodeEarning: "earning" === bt
       });
-      if ("earning" !== Mb || "large" === lb) return (0, pb.jsx)("span", {
-        className: Lb,
-        children: (0, pb.jsx)("span", {
+      if ("earning" !== bt || "large" === Qt) return (0, Kt.jsx)("span", {
+        className: Ct,
+        children: (0, Kt.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: wb
+          children: jt
         })
       });
-      const Ib = Math.max(0, Math.min(1, eb));
-      return (0, pb.jsxs)("span", {
-        className: Lb,
+      const Jt = Math.max(0, Math.min(1, dt));
+      return (0, Kt.jsxs)("span", {
+        className: Ct,
         role: "progressbar",
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(100 * Ib),
-        children: [(0, pb.jsxs)("svg", {
+        "aria-valuenow": Math.round(100 * Jt),
+        children: [(0, Kt.jsxs)("svg", {
           className: "SeasonPassTierNodeRing",
           viewBox: "0 0 56 56",
           "aria-hidden": "true",
-          children: [(0, pb.jsx)("circle", {
+          children: [(0, Kt.jsx)("circle", {
             className: "SeasonPassTierNodeRingEdge",
             cx: "28",
             cy: "28",
             r: "26"
-          }), (0, pb.jsx)("circle", {
+          }), (0, Kt.jsx)("circle", {
             className: "SeasonPassTierNodeRingTrack",
             cx: "28",
             cy: "28",
-            r: Vb
-          }), (0, pb.jsx)("circle", {
+            r: Wt
+          }), (0, Kt.jsx)("circle", {
             className: "SeasonPassTierNodeRingFill",
             cx: "28",
             cy: "28",
-            r: Vb,
-            strokeDasharray: `${Ib*gb} ${gb}`,
+            r: Wt,
+            strokeDasharray: `${Jt*Dt} ${Dt}`,
             transform: "rotate(-90 28 28)"
-          }), (0, pb.jsx)("circle", {
+          }), (0, Kt.jsx)("circle", {
             className: "SeasonPassTierNodeRingCore",
             cx: "28",
             cy: "28",
             r: "16"
           })]
-        }), (0, pb.jsx)("span", {
+        }), (0, Kt.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: wb
+          children: jt
         })]
       })
     }
   },
-  5789: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Fb
+  5668: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => ot
     });
-    var eb = Mb(1159),
-      Hb = Mb.n(eb),
-      pb = Mb(5480),
-      Vb = Mb(1259),
-      gb = Mb(1475),
-      lb = Mb(1616),
-      Lb = Mb(1677),
-      Ib = Mb(1504),
-      Ob = Mb(3666),
-      Ub = Mb(1364);
-    const tb = {
+    var dt = bt(1116),
+      qt = bt.n(dt),
+      Kt = bt(5374),
+      Wt = bt(1204),
+      Dt = bt(1434),
+      Qt = bt(1545),
+      Ct = bt(1590),
+      Jt = bt(1461),
+      Vt = bt(3534),
+      pt = bt(1317);
+    const It = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -11573,440 +11573,440 @@ export const modules = {
       }
     };
 
-    function Cb(bb) {
+    function Tt(tt) {
       let {
-        platform: wb
-      } = bb;
-      const Mb = "youtube" === wb;
-      return (0, Ub.jsxs)("span", {
-        className: Hb()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: Mb
+        platform: jt
+      } = tt;
+      const bt = "youtube" === jt;
+      return (0, pt.jsxs)("span", {
+        className: qt()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: bt
         }),
-        children: [Mb && (0, Ub.jsx)(Ob.e, {
+        children: [bt && (0, pt.jsx)(Vt.b, {
           variant: "white"
-        }), !Mb && (0, Ub.jsx)(gb.b, {
-          name: tb[wb].icon,
+        }), !bt && (0, pt.jsx)(Dt.d, {
+          name: It[jt].icon,
           kit: "brands"
         })]
       })
     }
 
-    function Eb(bb) {
+    function nt(tt) {
       let {
-        platform: wb,
-        link: Mb,
-        editable: eb,
-        userContext: Hb,
-        onLinksUpdated: Ob
-      } = bb;
+        platform: jt,
+        link: bt,
+        editable: dt,
+        userContext: qt,
+        onLinksUpdated: Vt
+      } = tt;
       const {
-        t: Eb
-      } = (0, Vb.C)(), Fb = tb[wb];
-      if (!Mb && !eb) return null;
+        t: nt
+      } = (0, Wt.J)(), ot = It[jt];
+      if (!bt && !dt) return null;
 
-      function Bb() {
-        var bb;
-        if (!Hb || !Ob) return;
-        Ib.NotificationProvider.showInputPopup({
+      function rt() {
+        var tt;
+        if (!qt || !Vt) return;
+        Jt.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: Fb.name
+              platform: ot.name
             }
           },
-          prefixText: pb.B[wb],
+          prefixText: Kt.s[jt],
           placeholderText: "playBloxd",
-          initialValue: null !== (bb = null === Mb || void 0 === Mb ? void 0 : Mb.handle) && void 0 !== bb ? bb : "",
+          initialValue: null !== (tt = null === bt || void 0 === bt ? void 0 : bt.handle) && void 0 !== tt ? tt : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: Mb ? "general:remove" : void 0
-        }).getResult().then((async bb => {
-          if ("notificationTornDown" !== bb && null !== bb) try {
-            "submit" === bb.type ? await Lb.e.setSocialLink(Hb, wb, bb.value) : await Lb.e.clearSocialLink(Hb, wb), Ob()
-          } catch (Mb) {
-            console.error("Failed to update social link", Mb), Ib.NotificationProvider.showAlertPopup({
-              title: Mb.errorMessageForUser,
+          secondaryButtonText: bt ? "general:remove" : void 0
+        }).getResult().then((async tt => {
+          if ("notificationTornDown" !== tt && null !== tt) try {
+            "submit" === tt.type ? await Ct.c.setSocialLink(qt, jt, tt.value) : await Ct.c.clearSocialLink(qt, jt), Vt()
+          } catch (bt) {
+            console.error("Failed to update social link", bt), Jt.NotificationProvider.showAlertPopup({
+              title: bt.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (Mb) {
-        const bb = `@${Mb.handle}`;
-        return (0, Ub.jsxs)("a", {
+      if (bt) {
+        const tt = `@${bt.handle}`;
+        return (0, pt.jsxs)("a", {
           className: "PlayerProfileSocialLink",
           style: {
-            background: Fb.color
+            background: ot.color
           },
-          href: Mb.profileUrl,
+          href: bt.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, Ub.jsxs)("div", {
+          children: [(0, pt.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, Ub.jsx)(Cb, {
-              platform: wb
-            }), (0, Ub.jsx)("span", {
+            children: [(0, pt.jsx)(Tt, {
+              platform: jt
+            }), (0, pt.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, Ub.jsx)("span", {
+              children: (0, pt.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: bb
+                children: tt
               })
             })]
-          }), eb && (0, Ub.jsx)("button", {
+          }), dt && (0, pt.jsx)("button", {
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, lb.bb)({
+            ...(0, Qt.V)({
               stopPropagation: !0
             }),
-            onClick: bb => {
-              bb.stopPropagation(), bb.preventDefault(), Bb()
+            onClick: tt => {
+              tt.stopPropagation(), tt.preventDefault(), rt()
             },
-            children: (0, Ub.jsx)(gb.b, {
+            children: (0, pt.jsx)(Dt.d, {
               name: "pen-to-square"
             })
-          }), !eb && (0, Ub.jsx)("span", {
+          }), !dt && (0, pt.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, Ub.jsx)(gb.b, {
+            children: (0, pt.jsx)(Dt.d, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, Ub.jsxs)("button", {
+      return (0, pt.jsxs)("button", {
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          background: Fb.color
+          background: ot.color
         },
-        ...(0, lb.bb)(),
+        ...(0, Qt.V)(),
         onClick: () => {
-          Bb()
+          rt()
         },
-        children: [(0, Ub.jsx)(Cb, {
-          platform: wb
-        }), (0, Ub.jsxs)("span", {
+        children: [(0, pt.jsx)(Tt, {
+          platform: jt
+        }), (0, pt.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, Ub.jsx)("span", {
+          children: [(0, pt.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: Fb.name
-          }), (0, Ub.jsx)("span", {
+            children: ot.name
+          }), (0, pt.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: Eb("homePage:profileSocialLinkAdd")
+            children: nt("homePage:profileSocialLinkAdd")
           })]
-        }), (0, Ub.jsx)("span", {
+        }), (0, pt.jsx)("span", {
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, Ub.jsx)(gb.b, {
+          children: (0, pt.jsx)(Dt.d, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function Fb(bb) {
+    function ot(tt) {
       let {
-        socialLinks: wb,
-        editable: Mb = !1,
-        userContext: eb,
-        onLinksUpdated: Hb
-      } = bb;
-      if (!Mb && 0 === wb.length) return null;
-      const Vb = new Map(wb.map((bb => [bb.platform, bb]))),
-        gb = Mb ? pb.y : wb.map((bb => bb.platform));
-      return (0, Ub.jsx)("div", {
+        socialLinks: jt,
+        editable: bt = !1,
+        userContext: dt,
+        onLinksUpdated: qt
+      } = tt;
+      if (!bt && 0 === jt.length) return null;
+      const Wt = new Map(jt.map((tt => [tt.platform, tt]))),
+        Dt = bt ? Kt.q : jt.map((tt => tt.platform));
+      return (0, pt.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, Ub.jsx)("div", {
+        children: (0, pt.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: gb.map((bb => (0, Ub.jsx)(Eb, {
-            platform: bb,
-            link: Vb.get(bb),
-            editable: Mb,
-            userContext: eb,
-            onLinksUpdated: Hb
-          }, bb)))
+          children: Dt.map((tt => (0, pt.jsx)(nt, {
+            platform: tt,
+            link: Wt.get(tt),
+            editable: bt,
+            userContext: dt,
+            onLinksUpdated: qt
+          }, tt)))
         })
       })
     }
   },
-  35320: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => pb
+  35445: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Kt
     });
-    var eb = Mb(5387),
-      Hb = Mb(5395);
+    var dt = bt(5287),
+      qt = bt(5289);
 
-    function pb(bb) {
+    function Kt(tt) {
       let {
-        children: wb,
-        showing: Mb,
-        globallyUniqueKey: pb,
-        alwaysMountChildren: Vb = !1,
-        doGameplayStartStopOnShow: gb = !0,
-        keepsMovement: lb = !1
-      } = bb;
-      return (0, Hb.d)(!0, Mb, pb, lb), (0, eb.b)(gb, Mb), Mb || Vb ? wb : null
+        children: jt,
+        showing: bt,
+        globallyUniqueKey: Kt,
+        alwaysMountChildren: Wt = !1,
+        doGameplayStartStopOnShow: Dt = !0,
+        keepsMovement: Qt = !1
+      } = tt;
+      return (0, qt.c)(!0, bt, Kt, Qt), (0, dt.e)(Dt, bt), bt || Wt ? jt : null
     }
   },
-  35377: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => pb
+  35517: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Kt
     });
-    var eb = Mb(64),
-      Hb = Mb(4835);
+    var dt = bt(44),
+      qt = bt(4690);
 
-    function pb() {
-      const [bb, wb] = (0, eb.useState)(!1);
-      return (0, eb.useLayoutEffect)((() => {
-        let bb = !0;
-        return (0, Hb.e)().then((() => {
-          bb && wb(!0)
+    function Kt() {
+      const [tt, jt] = (0, dt.useState)(!1);
+      return (0, dt.useLayoutEffect)((() => {
+        let tt = !0;
+        return (0, qt.c)().then((() => {
+          tt && jt(!0)
         })), () => {
-          bb = !1
+          tt = !1
         }
-      }), []), bb
+      }), []), tt
     }
   },
-  7771: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => pb
+  7541: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Kt
     });
-    var eb = Mb(64),
-      Hb = Mb(43);
+    var dt = bt(44),
+      qt = bt(27);
 
-    function pb(bb, wb) {
-      var Mb;
-      const [pb, Vb] = (0, eb.useState)(null !== (Mb = Hb.i.getItem(bb)) && void 0 !== Mb ? Mb : wb);
-      return [pb, wb => {
-        Hb.i.setItem(bb, wb), Vb(wb)
+    function Kt(tt, jt) {
+      var bt;
+      const [Kt, Wt] = (0, dt.useState)(null !== (bt = qt.f.getItem(tt)) && void 0 !== bt ? bt : jt);
+      return [Kt, jt => {
+        qt.f.setItem(tt, jt), Wt(jt)
       }]
     }
   },
-  35294: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Eb,
-      c: () => Cb
+  35420: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => nt,
+      h: () => Tt
     });
-    Mb(35298);
-    var eb = Mb(1159),
-      Hb = Mb.n(eb),
-      pb = Mb(64),
-      Vb = Mb(35291);
+    bt(35424);
+    var dt = bt(1116),
+      qt = bt.n(dt),
+      Kt = bt(44),
+      Wt = bt(35412);
 
-    function gb(bb, wb) {
-      return Math.max(1, Math.round(bb * wb))
+    function Dt(tt, jt) {
+      return Math.max(1, Math.round(tt * jt))
     }
 
-    function lb(bb, wb) {
-      const Mb = wb * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        eb = function(bb, wb) {
-          if (bb.lines) return gb(bb.lineThickness, wb) % 2;
-          if (bb.dot) return gb(bb.dotSize, wb) % 2;
-          return Lb(bb, wb) % 2
-        }(bb, wb),
-        Hb = Ib(bb.lineThickness * Mb, eb),
-        pb = gb(bb.lineLength, Mb),
-        Vb = Math.round(bb.gap * Mb),
-        lb = bb.outline > 0 ? gb(bb.outline, Mb) : 0,
-        Ub = [];
-      if (bb.lines && (Ub.push({
-          x: Hb + Vb,
+    function Qt(tt, jt) {
+      const bt = jt * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        dt = function(tt, jt) {
+          if (tt.lines) return Dt(tt.lineThickness, jt) % 2;
+          if (tt.dot) return Dt(tt.dotSize, jt) % 2;
+          return Ct(tt, jt) % 2
+        }(tt, jt),
+        qt = Jt(tt.lineThickness * bt, dt),
+        Kt = Dt(tt.lineLength, bt),
+        Wt = Math.round(tt.gap * bt),
+        Qt = tt.outline > 0 ? Dt(tt.outline, bt) : 0,
+        pt = [];
+      if (tt.lines && (pt.push({
+          x: qt + Wt,
           y: 0,
-          w: pb,
-          h: Hb,
+          w: Kt,
+          h: qt,
           arm: "right"
-        }), Ub.push({
-          x: -Vb - pb,
+        }), pt.push({
+          x: -Wt - Kt,
           y: 0,
-          w: pb,
-          h: Hb,
+          w: Kt,
+          h: qt,
           arm: "left"
-        }), Ub.push({
+        }), pt.push({
           x: 0,
-          y: Hb + Vb,
-          w: Hb,
-          h: pb,
+          y: qt + Wt,
+          w: qt,
+          h: Kt,
           arm: "down"
-        }), bb.tStyle || Ub.push({
+        }), tt.tStyle || pt.push({
           x: 0,
-          y: -Vb - pb,
-          w: Hb,
-          h: pb,
+          y: -Wt - Kt,
+          w: qt,
+          h: Kt,
           arm: "up"
-        }), 0 === Vb && Ub.push({
+        }), 0 === Wt && pt.push({
           x: 0,
           y: 0,
-          w: Hb,
-          h: Hb
-        })), bb.dot) {
-        const wb = Ib(bb.dotSize * Mb, eb),
-          pb = bb.lines && 0 === Vb && bb.dotSize > bb.lineThickness ? Math.max(wb, Hb + 2) : wb,
-          gb = (Hb - pb) / 2;
-        Ub.push({
-          x: gb,
-          y: gb,
-          w: pb,
-          h: pb
+          w: qt,
+          h: qt
+        })), tt.dot) {
+        const jt = Jt(tt.dotSize * bt, dt),
+          Kt = tt.lines && 0 === Wt && tt.dotSize > tt.lineThickness ? Math.max(jt, qt + 2) : jt,
+          Dt = (qt - Kt) / 2;
+        pt.push({
+          x: Dt,
+          y: Dt,
+          w: Kt,
+          h: Kt
         })
       }
-      const tb = Ub.map((bb => ({
-        ...bb,
-        x: bb.x - lb,
-        y: bb.y - lb,
-        w: bb.w + 2 * lb,
-        h: bb.h + 2 * lb
+      const It = pt.map((tt => ({
+        ...tt,
+        x: tt.x - Qt,
+        y: tt.y - Qt,
+        w: tt.w + 2 * Qt,
+        h: tt.h + 2 * Qt
       })));
-      let Cb = null,
-        Eb = null;
-      if (bb.circle) {
-        const wb = gb(bb.circleThickness, Mb),
-          pb = function(bb, wb) {
-            return bb + (bb % 2 === wb ? 0 : 1)
-          }(Lb(bb, Mb), eb),
-          Vb = (Hb - pb) / 2;
-        Cb = Ob(Vb, pb, wb), lb > 0 && (Eb = Ob(Vb - lb, pb + 2 * lb, wb + 2 * lb))
+      let Tt = null,
+        nt = null;
+      if (tt.circle) {
+        const jt = Dt(tt.circleThickness, bt),
+          Kt = function(tt, jt) {
+            return tt + (tt % 2 === jt ? 0 : 1)
+          }(Ct(tt, bt), dt),
+          Wt = (qt - Kt) / 2;
+        Tt = Vt(Wt, Kt, jt), Qt > 0 && (nt = Vt(Wt - Qt, Kt + 2 * Qt, jt + 2 * Qt))
       }
       return {
-        cell: Hb,
-        fills: Ub,
-        outlines: lb > 0 ? tb : [],
-        ring: Cb,
-        ringOutline: Eb
+        cell: qt,
+        fills: pt,
+        outlines: Qt > 0 ? It : [],
+        ring: Tt,
+        ringOutline: nt
       }
     }
 
-    function Lb(bb, wb) {
-      return Math.round(bb.circleRadius * wb * 2 + gb(bb.circleThickness, wb))
+    function Ct(tt, jt) {
+      return Math.round(tt.circleRadius * jt * 2 + Dt(tt.circleThickness, jt))
     }
 
-    function Ib(bb, wb) {
-      return Math.max(2 - wb, 2 * Math.round((bb - wb) / 2) + wb)
+    function Jt(tt, jt) {
+      return Math.max(2 - jt, 2 * Math.round((tt - jt) / 2) + jt)
     }
 
-    function Ob(bb, wb, Mb) {
-      const eb = 2 * Mb >= wb - 1;
+    function Vt(tt, jt, bt) {
+      const dt = 2 * bt >= jt - 1;
       return {
-        x: bb,
-        y: bb,
-        size: wb,
-        border: Math.min(Mb, Math.floor(wb / 2)),
-        filled: eb
+        x: tt,
+        y: tt,
+        size: jt,
+        border: Math.min(bt, Math.floor(jt / 2)),
+        filled: dt
       }
     }
-    var Ub = Mb(1364);
-    const tb = 1.4;
+    var pt = bt(1317);
+    const It = 1.4;
 
-    function Cb(bb, wb) {
-      return bb && wb ? `scale(${tb})` : "scale(1)"
+    function Tt(tt, jt) {
+      return tt && jt ? `scale(${It})` : "scale(1)"
     }
 
-    function Eb(bb) {
-      return "classic" === bb.settings.style ? (0, Ub.jsx)(sb, {
-        ...bb
-      }) : (0, Ub.jsx)(Kb, {
-        ...bb
+    function nt(tt) {
+      return "classic" === tt.settings.style ? (0, pt.jsx)(it, {
+        ...tt
+      }) : (0, pt.jsx)(vt, {
+        ...tt
       })
     }
-    const Fb = .125;
+    const ot = .125;
 
-    function Bb(bb, wb) {
-      const Mb = {};
-      if (bb.color !== Vb.e.color && (Mb.color = (0, Vb.h)(bb.color)), bb.opacity !== Vb.e.opacity && (Mb.opacity = bb.opacity / 100), bb.outline !== Vb.e.outline || bb.outlineColor !== Vb.e.outlineColor) {
-        const wb = bb.outline,
-          eb = (0, Vb.h)(bb.outlineColor);
-        Mb.textShadow = wb > 0 ? `-${wb}px 0 ${eb}, 0 ${wb}px ${eb}, ${wb}px 0 ${eb}, 0 -${wb}px ${eb}` : "none"
+    function rt(tt, jt) {
+      const bt = {};
+      if (tt.color !== Wt.h.color && (bt.color = (0, Wt.o)(tt.color)), tt.opacity !== Wt.h.opacity && (bt.opacity = tt.opacity / 100), tt.outline !== Wt.h.outline || tt.outlineColor !== Wt.h.outlineColor) {
+        const jt = tt.outline,
+          dt = (0, Wt.o)(tt.outlineColor);
+        bt.textShadow = jt > 0 ? `-${jt}px 0 ${dt}, 0 ${jt}px ${dt}, ${jt}px 0 ${dt}, 0 -${jt}px ${dt}` : "none"
       }
-      if (bb.size !== Vb.e.size) {
-        const eb = bb.size / 100;
-        Mb.fontSize = wb ? `calc(max(1.3rem, 18px) * ${eb})` : `calc(1.3rem * ${eb})`, Mb.marginTop = `-${Fb}em`, Mb.transformOrigin = `50% calc(50% + ${Fb}em)`
+      if (tt.size !== Wt.h.size) {
+        const dt = tt.size / 100;
+        bt.fontSize = jt ? `calc(max(1.3rem, 18px) * ${dt})` : `calc(1.3rem * ${dt})`, bt.marginTop = `-${ot}em`, bt.transformOrigin = `50% calc(50% + ${ot}em)`
       }
-      return Mb
+      return bt
     }
 
-    function sb(bb) {
+    function it(tt) {
       let {
-        settings: wb,
-        touch: Mb,
-        inPreview: eb,
-        inEditor: pb,
-        pressed: Vb = !1,
-        pressRef: gb
-      } = bb;
-      return (0, Ub.jsx)("div", {
-        className: Hb()("Crosshair", {
-          Touch: Mb,
-          CrosshairInPreview: eb,
-          CrosshairInEditor: pb || eb
+        settings: jt,
+        touch: bt,
+        inPreview: dt,
+        inEditor: Kt,
+        pressed: Wt = !1,
+        pressRef: Dt
+      } = tt;
+      return (0, pt.jsx)("div", {
+        className: qt()("Crosshair", {
+          Touch: bt,
+          CrosshairInPreview: dt,
+          CrosshairInEditor: Kt || dt
         }),
-        ref: gb,
+        ref: Dt,
         style: {
-          transform: Cb(Vb, wb.growOnClick),
-          ...Bb(wb, Mb)
+          transform: Tt(Wt, jt.growOnClick),
+          ...rt(jt, bt)
         },
         children: "+"
       })
     }
 
-    function mb(bb, wb) {
-      return bb / wb + "px"
+    function Rt(tt, jt) {
+      return tt / jt + "px"
     }
 
-    function hb(bb, wb, Mb, eb) {
+    function zt(tt, jt, bt, dt) {
       return {
-        ...xb(bb, wb, Mb),
-        width: mb(bb.w, Mb),
-        height: mb(bb.h, Mb),
-        background: eb
+        ...Yt(tt, jt, bt),
+        width: Rt(tt.w, bt),
+        height: Rt(tt.h, bt),
+        background: dt
       }
     }
 
-    function zb(bb, wb, Mb) {
+    function lt(tt, jt, bt) {
       return {
-        left: mb(bb.x, wb),
-        top: mb(bb.y, wb),
-        width: mb(bb.size, wb),
-        height: mb(bb.size, wb),
-        borderWidth: mb(bb.border, wb),
-        borderColor: Mb,
-        background: bb.filled ? Mb : void 0
+        left: Rt(tt.x, jt),
+        top: Rt(tt.y, jt),
+        width: Rt(tt.size, jt),
+        height: Rt(tt.size, jt),
+        borderWidth: Rt(tt.border, jt),
+        borderColor: bt,
+        background: tt.filled ? bt : void 0
       }
     }
-    const Xb = {
+    const Bt = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function xb(bb, wb, Mb) {
-      const [eb, Hb] = bb.arm ? Xb[bb.arm] : [0, 0], pb = Math.round(wb * Mb);
+    function Yt(tt, jt, bt) {
+      const [dt, qt] = tt.arm ? Bt[tt.arm] : [0, 0], Kt = Math.round(jt * bt);
       return {
-        left: mb(bb.x + eb * pb, Mb),
-        top: mb(bb.y + Hb * pb, Mb)
+        left: Rt(tt.x + dt * Kt, bt),
+        top: Rt(tt.y + qt * Kt, bt)
       }
     }
 
-    function jb(bb) {
-      return bb.arm ? {
-        "data-arm": bb.arm,
-        "data-x": bb.x,
-        "data-y": bb.y
+    function Nt(tt) {
+      return tt.arm ? {
+        "data-arm": tt.arm,
+        "data-x": tt.x,
+        "data-y": tt.y
       } : {}
     }
 
-    function Kb(bb) {
+    function vt(tt) {
       let {
-        settings: wb,
-        inPreview: Mb,
-        inEditor: eb,
-        pressed: gb = !1,
-        spread: Lb,
-        spreadRef: Ib
-      } = bb;
-      const Ob = (0, pb.useRef)(null),
+        settings: jt,
+        inPreview: bt,
+        inEditor: dt,
+        pressed: Dt = !1,
+        spread: Ct,
+        spreadRef: Jt
+      } = tt;
+      const Vt = (0, Kt.useRef)(null),
         {
-          box: Cb,
-          dpr: Eb
-        } = function(bb) {
-          const [wb, Mb] = (0, pb.useState)({
+          box: Tt,
+          dpr: nt
+        } = function(tt) {
+          const [jt, bt] = (0, Kt.useState)({
             box: {
               left: 0,
               top: 0,
@@ -12015,200 +12015,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, pb.useLayoutEffect)((() => {
-            const wb = bb.current;
-            if (!wb) return;
-            const eb = () => {
-              const bb = wb.getBoundingClientRect(),
-                eb = window.devicePixelRatio || 1;
-              Mb((wb => wb.dpr === eb && wb.box.left === bb.left && wb.box.top === bb.top && wb.box.width === bb.width && wb.box.height === bb.height ? wb : {
+          return (0, Kt.useLayoutEffect)((() => {
+            const jt = tt.current;
+            if (!jt) return;
+            const dt = () => {
+              const tt = jt.getBoundingClientRect(),
+                dt = window.devicePixelRatio || 1;
+              bt((jt => jt.dpr === dt && jt.box.left === tt.left && jt.box.top === tt.top && jt.box.width === tt.width && jt.box.height === tt.height ? jt : {
                 box: {
-                  left: bb.left,
-                  top: bb.top,
-                  width: bb.width,
-                  height: bb.height
+                  left: tt.left,
+                  top: tt.top,
+                  width: tt.width,
+                  height: tt.height
                 },
-                dpr: eb
+                dpr: dt
               }))
             };
-            eb();
-            const Hb = new ResizeObserver(eb);
-            return Hb.observe(wb), window.addEventListener("resize", eb), window.addEventListener("scroll", eb, !0), () => {
-              Hb.disconnect(), window.removeEventListener("resize", eb), window.removeEventListener("scroll", eb, !0)
+            dt();
+            const qt = new ResizeObserver(dt);
+            return qt.observe(jt), window.addEventListener("resize", dt), window.addEventListener("scroll", dt, !0), () => {
+              qt.disconnect(), window.removeEventListener("resize", dt), window.removeEventListener("scroll", dt, !0)
             }
-          }), [bb]), wb
-        }(Ob),
-        Fb = (0, pb.useRef)(Eb);
-      Fb.current = Eb;
-      const Bb = lb(wb, Eb, gb && wb.growOnClick ? tb : 1),
-        sb = function(bb, wb, Mb) {
-          const eb = Math.round((bb.left + bb.width / 2) * Mb - wb / 2),
-            Hb = Math.round((bb.top + bb.height / 2) * Mb - wb / 2);
+          }), [tt]), jt
+        }(Vt),
+        ot = (0, Kt.useRef)(nt);
+      ot.current = nt;
+      const rt = Qt(jt, nt, Dt && jt.growOnClick ? It : 1),
+        it = function(tt, jt, bt) {
+          const dt = Math.round((tt.left + tt.width / 2) * bt - jt / 2),
+            qt = Math.round((tt.top + tt.height / 2) * bt - jt / 2);
           return {
-            x: eb / Mb - bb.left,
-            y: Hb / Mb - bb.top
+            x: dt / bt - tt.left,
+            y: qt / bt - tt.top
           }
-        }(Cb, Bb.cell, Eb),
-        mb = (0, Vb.h)(wb.color),
-        Xb = (0, Vb.h)(wb.outlineColor),
-        Kb = (0, pb.useRef)(0);
-      (0, pb.useLayoutEffect)((() => {
-        if (Ib) return Ib.current = bb => {
-          var wb;
-          Kb.current = bb, null === (wb = Ob.current) || void 0 === wb || wb.querySelectorAll("[data-arm]").forEach((wb => {
-            Object.assign(wb.style, xb(function(bb) {
+        }(Tt, rt.cell, nt),
+        Rt = (0, Wt.o)(jt.color),
+        Bt = (0, Wt.o)(jt.outlineColor),
+        vt = (0, Kt.useRef)(0);
+      (0, Kt.useLayoutEffect)((() => {
+        if (Jt) return Jt.current = tt => {
+          var jt;
+          vt.current = tt, null === (jt = Vt.current) || void 0 === jt || jt.querySelectorAll("[data-arm]").forEach((jt => {
+            Object.assign(jt.style, Yt(function(tt) {
               return {
-                x: Number(bb.dataset.x),
-                y: Number(bb.dataset.y),
-                arm: bb.dataset.arm
+                x: Number(tt.dataset.x),
+                y: Number(tt.dataset.y),
+                arm: tt.dataset.arm
               }
-            }(wb), bb, Fb.current))
+            }(jt), tt, ot.current))
           }))
         }, () => {
-          Ib.current = null
+          Jt.current = null
         }
-      }), [Ib]);
-      const rb = null !== Lb && void 0 !== Lb ? Lb : Kb.current;
-      return (0, Ub.jsx)("div", {
-        ref: Ob,
-        className: Hb()("CrosshairShapes", {
-          CrosshairInPreview: Mb,
-          CrosshairInEditor: eb || Mb,
-          CrosshairSpreads: void 0 !== Ib
+      }), [Jt]);
+      const Ot = null !== Ct && void 0 !== Ct ? Ct : vt.current;
+      return (0, pt.jsx)("div", {
+        ref: Vt,
+        className: qt()("CrosshairShapes", {
+          CrosshairInPreview: bt,
+          CrosshairInEditor: dt || bt,
+          CrosshairSpreads: void 0 !== Jt
         }),
-        children: (0, Ub.jsx)("div", {
+        children: (0, pt.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: sb.x,
-            top: sb.y,
-            opacity: wb.opacity / 100
+            left: it.x,
+            top: it.y,
+            opacity: jt.opacity / 100
           },
-          children: (0, Ub.jsxs)("div", {
+          children: (0, pt.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [Bb.ringOutline && (0, Ub.jsx)("div", {
+            children: [rt.ringOutline && (0, pt.jsx)("div", {
               className: "CrosshairRing",
-              style: zb(Bb.ringOutline, Eb, Xb)
-            }), Bb.outlines.map(((bb, wb) => (0, Ub.jsx)("div", {
+              style: lt(rt.ringOutline, nt, Bt)
+            }), rt.outlines.map(((tt, jt) => (0, pt.jsx)("div", {
               className: "CrosshairPart",
-              ...jb(bb),
-              style: hb(bb, rb, Eb, Xb)
-            }, `o${wb}`))), Bb.ring && (0, Ub.jsx)("div", {
+              ...Nt(tt),
+              style: zt(tt, Ot, nt, Bt)
+            }, `o${jt}`))), rt.ring && (0, pt.jsx)("div", {
               className: "CrosshairRing",
-              style: zb(Bb.ring, Eb, mb)
-            }), Bb.fills.map(((bb, wb) => (0, Ub.jsx)("div", {
+              style: lt(rt.ring, nt, Rt)
+            }), rt.fills.map(((tt, jt) => (0, pt.jsx)("div", {
               className: "CrosshairPart",
-              ...jb(bb),
-              style: hb(bb, rb, Eb, mb)
-            }, `f${wb}`)))]
+              ...Nt(tt),
+              style: zt(tt, Ot, nt, Rt)
+            }, `f${jt}`)))]
           })
         })
       })
     }
   },
-  35305: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Ib,
-      e: () => Fb,
-      g: () => Eb
+  35426: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Jt,
+      f: () => ot,
+      h: () => nt
     });
-    var eb = Mb(35291);
-    const Hb = "XH1-",
-      pb = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      Vb = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      gb = ["color", "outlineColor"],
-      lb = 1 + 3 * gb.length + Vb.length + 1,
-      Lb = Math.ceil(8 * lb / Math.log2(62)),
-      Ib = Hb.length + Lb;
+    var dt = bt(35412);
+    const qt = "XH1-",
+      Kt = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      Wt = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      Dt = ["color", "outlineColor"],
+      Qt = 1 + 3 * Dt.length + Wt.length + 1,
+      Ct = Math.ceil(8 * Qt / Math.log2(62)),
+      Jt = qt.length + Ct;
 
-    function Ob(bb) {
-      let wb = 90;
-      for (const Mb of bb) wb = 31 * wb + Mb & 255;
-      return wb
+    function Vt(tt) {
+      let jt = 90;
+      for (const bt of tt) jt = 31 * jt + bt & 255;
+      return jt
     }
-    const Ub = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      tb = BigInt(Ub.length);
+    const pt = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      It = BigInt(pt.length);
 
-    function Cb(bb, wb) {
-      let Mb = 0n;
-      for (const Hb of bb) {
-        const bb = Ub.indexOf(Hb);
-        if (bb < 0) return null;
-        Mb = Mb * tb + BigInt(bb)
+    function Tt(tt, jt) {
+      let bt = 0n;
+      for (const qt of tt) {
+        const tt = pt.indexOf(qt);
+        if (tt < 0) return null;
+        bt = bt * It + BigInt(tt)
       }
-      if (Mb >> BigInt(8 * wb) !== 0n) return null;
-      const eb = [];
-      for (let Hb = 0; Hb < wb; Hb++) eb.unshift(Number(0xffn & Mb)), Mb >>= 8n;
-      return eb
+      if (bt >> BigInt(8 * jt) !== 0n) return null;
+      const dt = [];
+      for (let qt = 0; qt < jt; qt++) dt.unshift(Number(0xffn & bt)), bt >>= 8n;
+      return dt
     }
 
-    function Eb(bb) {
-      let wb = "shapes" === bb.style ? 1 : 0;
-      pb.forEach(((Mb, eb) => {
-        bb[Mb] && (wb |= 1 << eb + 1)
+    function nt(tt) {
+      let jt = "shapes" === tt.style ? 1 : 0;
+      Kt.forEach(((bt, dt) => {
+        tt[bt] && (jt |= 1 << dt + 1)
       }));
-      const Mb = [wb];
-      for (const Hb of gb) {
-        const wb = (0, eb.f)(Hb, bb[Hb]);
-        Mb.push(wb >> 16 & 255, wb >> 8 & 255, 255 & wb)
+      const bt = [jt];
+      for (const qt of Dt) {
+        const jt = (0, dt.k)(qt, tt[qt]);
+        bt.push(jt >> 16 & 255, jt >> 8 & 255, 255 & jt)
       }
-      for (const Hb of Vb) {
+      for (const qt of Wt) {
         const {
-          min: wb,
-          step: pb
-        } = eb.c[Hb];
-        Mb.push(Math.round(((0, eb.f)(Hb, bb[Hb]) - wb) / pb))
+          min: jt,
+          step: Kt
+        } = dt.d[qt];
+        bt.push(Math.round(((0, dt.k)(qt, tt[qt]) - jt) / Kt))
       }
-      return Mb.push(Ob(Mb)), Hb + function(bb, wb) {
-        let Mb = 0n;
-        for (const Hb of bb) Mb = Mb << 8n | BigInt(Hb);
-        let eb = "";
-        for (let Hb = 0; Hb < wb; Hb++) eb = Ub[Number(Mb % tb)] + eb, Mb /= tb;
-        return eb
-      }(Mb, Lb)
+      return bt.push(Vt(bt)), qt + function(tt, jt) {
+        let bt = 0n;
+        for (const qt of tt) bt = bt << 8n | BigInt(qt);
+        let dt = "";
+        for (let qt = 0; qt < jt; qt++) dt = pt[Number(bt % It)] + dt, bt /= It;
+        return dt
+      }(bt, Ct)
     }
 
-    function Fb(bb) {
-      for (const wb of bb.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${Lb}})`, "gi"))) {
-        const bb = Bb(Cb(wb[1], lb));
-        if (bb) return bb
+    function ot(tt) {
+      for (const jt of tt.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${Ct}})`, "gi"))) {
+        const tt = rt(Tt(jt[1], Qt));
+        if (tt) return tt
       }
       return null
     }
 
-    function Bb(bb) {
-      if (!bb || bb.length !== lb || Ob(bb.slice(0, -1)) !== bb[bb.length - 1]) return null;
-      const wb = bb[0],
-        Mb = {
-          ...eb.e,
-          style: 1 & wb ? "shapes" : "classic"
+    function rt(tt) {
+      if (!tt || tt.length !== Qt || Vt(tt.slice(0, -1)) !== tt[tt.length - 1]) return null;
+      const jt = tt[0],
+        bt = {
+          ...dt.h,
+          style: 1 & jt ? "shapes" : "classic"
         };
-      pb.forEach(((bb, eb) => {
-        Mb[bb] = 0 !== (wb & 1 << eb + 1)
+      Kt.forEach(((tt, dt) => {
+        bt[tt] = 0 !== (jt & 1 << dt + 1)
       }));
-      let Hb = 1;
-      for (const eb of gb) Mb[eb] = bb[Hb] << 16 | bb[Hb + 1] << 8 | bb[Hb + 2], Hb += 3;
-      for (const pb of Vb) {
+      let qt = 1;
+      for (const dt of Dt) bt[dt] = tt[qt] << 16 | tt[qt + 1] << 8 | tt[qt + 2], qt += 3;
+      for (const Kt of Wt) {
         const {
-          min: wb,
-          step: Vb
-        } = eb.c[pb];
-        Mb[pb] = (0, eb.f)(pb, wb + bb[Hb] * Vb), Hb++
+          min: jt,
+          step: Wt
+        } = dt.d[Kt];
+        bt[Kt] = (0, dt.k)(Kt, jt + tt[qt] * Wt), qt++
       }
-      return Mb
+      return bt
     }
   },
-  35291: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => eb,
-      e: () => Hb,
-      f: () => pb,
-      h: () => Lb,
-      k: () => lb,
-      n: () => Ib,
-      p: () => gb,
-      q: () => Vb
+  35412: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => dt,
+      h: () => qt,
+      k: () => Kt,
+      o: () => Ct,
+      s: () => Qt,
+      t: () => Jt,
+      x: () => Dt,
+      z: () => Wt
     });
-    const eb = {
+    const dt = {
         opacity: {
           min: 5,
           max: 100,
@@ -12265,7 +12265,7 @@ export const modules = {
           step: 1
         }
       },
-      Hb = Object.freeze({
+      qt = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -12286,415 +12286,415 @@ export const modules = {
         forGuns: !1
       });
 
-    function pb(bb, wb) {
-      var Mb;
+    function Kt(tt, jt) {
+      var bt;
       const {
-        min: pb,
-        max: Vb,
-        step: gb
-      } = eb[bb];
-      if (!Number.isFinite(wb)) return Hb[bb];
-      const lb = (null !== (Mb = String(gb).split(".")[1]) && void 0 !== Mb ? Mb : "").length,
-        Lb = Number((Math.round(wb / gb) * gb).toFixed(lb));
-      return Math.min(Vb, Math.max(pb, Lb))
+        min: Kt,
+        max: Wt,
+        step: Dt
+      } = dt[tt];
+      if (!Number.isFinite(jt)) return qt[tt];
+      const Qt = (null !== (bt = String(Dt).split(".")[1]) && void 0 !== bt ? bt : "").length,
+        Ct = Number((Math.round(jt / Dt) * Dt).toFixed(Qt));
+      return Math.min(Wt, Math.max(Kt, Ct))
     }
 
-    function Vb(bb, wb, Mb) {
-      const eb = "number" === typeof Mb ? pb(wb, Mb) : Mb;
+    function Wt(tt, jt, bt) {
+      const dt = "number" === typeof bt ? Kt(jt, bt) : bt;
       return {
-        ...bb,
-        [wb]: eb
+        ...tt,
+        [jt]: dt
       }
     }
 
-    function gb(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(Hb).every((eb => Mb.includes(eb) || bb[eb] === wb[eb]))
+    function Dt(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(qt).every((dt => bt.includes(dt) || tt[dt] === jt[dt]))
     }
 
-    function lb(bb) {
-      return gb(bb, Hb)
+    function Qt(tt) {
+      return Dt(tt, qt)
     }
 
-    function Lb(bb) {
-      return `#${bb.toString(16).padStart(6,"0")}`
+    function Ct(tt) {
+      return `#${tt.toString(16).padStart(6,"0")}`
     }
 
-    function Ib(bb) {
-      const wb = /^#?([0-9a-f]{6})$/i.exec(bb.trim());
-      return wb ? parseInt(wb[1], 16) : null
+    function Jt(tt) {
+      const jt = /^#?([0-9a-f]{6})$/i.exec(tt.trim());
+      return jt ? parseInt(jt[1], 16) : null
     }
   },
-  35309: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Ob,
-      f: () => Ub
+  35434: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Vt,
+      e: () => pt
     });
-    var eb = Mb(64),
-      Hb = Mb(43),
-      pb = Mb(35305),
-      Vb = Mb(35291);
-    const gb = "crosshairCode";
-    let lb = null;
-    const Lb = new Set;
+    var dt = bt(44),
+      qt = bt(27),
+      Kt = bt(35426),
+      Wt = bt(35412);
+    const Dt = "crosshairCode";
+    let Qt = null;
+    const Ct = new Set;
 
-    function Ib() {
-      if (null === lb) {
-        var bb;
-        const wb = Hb.i.getItem(gb);
-        lb = null !== (bb = "string" === typeof wb ? (0, pb.e)(wb) : null) && void 0 !== bb ? bb : Vb.e
+    function Jt() {
+      if (null === Qt) {
+        var tt;
+        const jt = qt.f.getItem(Dt);
+        Qt = null !== (tt = "string" === typeof jt ? (0, Kt.f)(jt) : null) && void 0 !== tt ? tt : Wt.h
       }
-      return lb
+      return Qt
     }
 
-    function Ob(bb) {
-      lb = bb, (0, Vb.k)(bb) ? Hb.i.removeItem(gb) : Hb.i.setItem(gb, (0, pb.g)(bb));
-      for (const wb of Lb) wb()
+    function Vt(tt) {
+      Qt = tt, (0, Wt.s)(tt) ? qt.f.removeItem(Dt) : qt.f.setItem(Dt, (0, Kt.h)(tt));
+      for (const jt of Ct) jt()
     }
 
-    function Ub() {
-      const [bb, wb] = (0, eb.useState)(Ib);
-      return (0, eb.useEffect)((() => {
-        const bb = () => {
-          wb(Ib())
+    function pt() {
+      const [tt, jt] = (0, dt.useState)(Jt);
+      return (0, dt.useEffect)((() => {
+        const tt = () => {
+          jt(Jt())
         };
-        return bb(), Mb = bb, Lb.add(Mb), () => {
-          Lb.delete(Mb)
+        return tt(), bt = tt, Ct.add(bt), () => {
+          Ct.delete(bt)
         };
-        var Mb
-      }), []), bb
+        var bt
+      }), []), tt
     }
   },
-  35342: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Hb,
-      d: () => Vb,
-      g: () => pb
+  35476: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => qt,
+      g: () => Wt,
+      k: () => Kt
     });
-    var eb = Mb(64);
-    const Hb = new class {
+    var dt = bt(44);
+    const qt = new class {
       constructor() {
         this.inFlight = new Map, this.landings = new Map, this.listeners = new Set
       }
-      getInFlight(bb) {
-        var wb;
-        return null !== (wb = this.inFlight.get(bb)) && void 0 !== wb ? wb : 0
+      getInFlight(tt) {
+        var jt;
+        return null !== (jt = this.inFlight.get(tt)) && void 0 !== jt ? jt : 0
       }
-      setInFlight(bb, wb) {
-        this.getInFlight(bb) !== wb && (this.inFlight.set(bb, wb), this.notify())
+      setInFlight(tt, jt) {
+        this.getInFlight(tt) !== jt && (this.inFlight.set(tt, jt), this.notify())
       }
-      subscribe(bb) {
-        return this.listeners.add(bb), () => {
-          this.listeners.delete(bb)
+      subscribe(tt) {
+        return this.listeners.add(tt), () => {
+          this.listeners.delete(tt)
         }
       }
-      getLanding(bb) {
-        var wb, Mb;
-        return null !== (wb = null === (Mb = this.landings.get(bb)) || void 0 === Mb ? void 0 : Mb.at(-1)) && void 0 !== wb ? wb : null
+      getLanding(tt) {
+        var jt, bt;
+        return null !== (jt = null === (bt = this.landings.get(tt)) || void 0 === bt ? void 0 : bt.at(-1)) && void 0 !== jt ? jt : null
       }
-      hasLanding(bb, wb) {
-        var Mb, eb;
-        return null !== (Mb = null === (eb = this.landings.get(bb)) || void 0 === eb ? void 0 : eb.includes(wb)) && void 0 !== Mb && Mb
+      hasLanding(tt, jt) {
+        var bt, dt;
+        return null !== (bt = null === (dt = this.landings.get(tt)) || void 0 === dt ? void 0 : dt.includes(jt)) && void 0 !== bt && bt
       }
-      addLanding(bb, wb) {
-        var Mb;
-        const eb = null !== (Mb = this.landings.get(bb)) && void 0 !== Mb ? Mb : [];
-        return this.landings.set(bb, [...eb, wb]), this.notify(), () => {
-          this.landings.set(bb, this.landings.get(bb).filter((bb => bb !== wb))), this.notify()
+      addLanding(tt, jt) {
+        var bt;
+        const dt = null !== (bt = this.landings.get(tt)) && void 0 !== bt ? bt : [];
+        return this.landings.set(tt, [...dt, jt]), this.notify(), () => {
+          this.landings.set(tt, this.landings.get(tt).filter((tt => tt !== jt))), this.notify()
         }
       }
       notify() {
-        for (const bb of this.listeners) bb()
+        for (const tt of this.listeners) tt()
       }
     };
 
-    function pb(bb, wb) {
-      const [Mb, pb] = (0, eb.useState)((() => Hb.getInFlight(bb)));
-      return (0, eb.useLayoutEffect)((() => {
-        const wb = () => {
-          pb(Hb.getInFlight(bb))
+    function Kt(tt, jt) {
+      const [bt, Kt] = (0, dt.useState)((() => qt.getInFlight(tt)));
+      return (0, dt.useLayoutEffect)((() => {
+        const jt = () => {
+          Kt(qt.getInFlight(tt))
         };
-        return wb(), Hb.subscribe(wb)
-      }), [bb]), Math.max(0, wb - Mb)
+        return jt(), qt.subscribe(jt)
+      }), [tt]), Math.max(0, jt - bt)
     }
 
-    function Vb(bb, wb) {
-      let Mb = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-      (0, eb.useLayoutEffect)((() => {
-        if (Mb) return Hb.addLanding(bb, wb.current)
-      }), [bb, wb, Mb])
+    function Wt(tt, jt) {
+      let bt = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+      (0, dt.useLayoutEffect)((() => {
+        if (bt) return qt.addLanding(tt, jt.current)
+      }), [tt, jt, bt])
     }
   },
-  35253: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Hb,
-      g: () => eb
+  35364: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => qt,
+      g: () => dt
     });
-    const eb = "image/jpeg",
-      Hb = "jpg"
+    const dt = "image/jpeg",
+      qt = "jpg"
   },
-  35258: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => lb,
-      g: () => Lb,
-      i: () => Ib
+  35366: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Qt,
+      d: () => Ct,
+      g: () => Jt
     });
-    var eb = Mb(1889),
-      Hb = Mb(4574),
-      pb = Mb(110),
-      Vb = Mb(1980),
-      gb = Mb(35253);
+    var dt = bt(1819),
+      qt = bt(4431),
+      Kt = bt(75),
+      Wt = bt(1893),
+      Dt = bt(35364);
 
-    function lb() {
-      return !(0, pb.isMobileApp)() || eb.e.supports("photos")
+    function Qt() {
+      return !(0, Kt.isMobileApp)() || dt.c.supports("photos")
     }
-    async function Lb(bb) {
-      var wb, Mb;
-      if ((0, pb.isMobileApp)()) {
+    async function Ct(tt) {
+      var jt, bt;
+      if ((0, Kt.isMobileApp)()) {
         const {
-          saved: wb
-        } = await eb.e.request("photos.save", {
-          data: await (0, Hb.f)(bb),
-          mimeType: gb.g
+          saved: jt
+        } = await dt.c.request("photos.save", {
+          data: await (0, qt.d)(tt),
+          mimeType: Dt.g
         });
-        return wb ? "saved" : "denied"
+        return jt ? "saved" : "denied"
       }
-      return (0, pb.isIOS)() && null !== (wb = (Mb = navigator).canShare) && void 0 !== wb && wb.call(Mb, {
-        files: [bb]
-      }) ? Ib(bb) : ((0, Vb.d)(bb, bb.name), "saved")
+      return (0, Kt.isIOS)() && null !== (jt = (bt = navigator).canShare) && void 0 !== jt && jt.call(bt, {
+        files: [tt]
+      }) ? Jt(tt) : ((0, Wt.e)(tt, tt.name), "saved")
     }
-    async function Ib(bb) {
+    async function Jt(tt) {
       try {
         return await navigator.share({
-          files: [bb]
+          files: [tt]
         }), "shared"
-      } catch (wb) {
-        if (wb instanceof DOMException && "AbortError" === wb.name) return "Yb";
-        if (wb instanceof DOMException && "NotAllowedError" === wb.name) return "needsTap";
-        throw wb
+      } catch (jt) {
+        if (jt instanceof DOMException && "AbortError" === jt.name) return "Gt";
+        if (jt instanceof DOMException && "NotAllowedError" === jt.name) return "needsTap";
+        throw jt
       }
     }
   },
-  35237: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Cb,
-      f: () => Eb,
-      j: () => Fb,
-      n: () => Bb
+  35348: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Tt,
+      e: () => nt,
+      h: () => ot,
+      k: () => rt
     });
-    var eb = Mb(26),
-      Hb = Mb(35213),
-      pb = Mb(1821),
-      Vb = Mb(35246);
-    const gb = 64,
-      lb = 8;
-    async function Lb(bb) {
+    var dt = bt(16),
+      qt = bt(35321),
+      Kt = bt(1745),
+      Wt = bt(35355);
+    const Dt = 64,
+      Qt = 8;
+    async function Ct(tt) {
       try {
-        const wb = await createImageBitmap(bb, {
-          resizeWidth: gb,
-          resizeHeight: gb,
+        const jt = await createImageBitmap(tt, {
+          resizeWidth: Dt,
+          resizeHeight: Dt,
           resizeQuality: "high"
         });
         try {
-          const bb = document.createElement("canvas");
-          bb.width = gb, bb.height = gb;
-          const Mb = bb.getContext("2d", {
+          const tt = document.createElement("canvas");
+          tt.width = Dt, tt.height = Dt;
+          const bt = tt.getContext("2d", {
             willReadFrequently: !0
           });
-          return Mb.drawImage(wb, 0, 0, gb, gb),
-            function(bb) {
-              for (let wb = 0; wb < bb.length; wb += 4)
-                if (bb[wb] > lb || bb[wb + 1] > lb || bb[wb + 2] > lb) return !1;
+          return bt.drawImage(jt, 0, 0, Dt, Dt),
+            function(tt) {
+              for (let jt = 0; jt < tt.length; jt += 4)
+                if (tt[jt] > Qt || tt[jt + 1] > Qt || tt[jt + 2] > Qt) return !1;
               return !0
-            }(Mb.getImageData(0, 0, gb, gb).data)
+            }(bt.getImageData(0, 0, Dt, Dt).data)
         } finally {
-          wb.close()
+          jt.close()
         }
-      } catch (wb) {
-        return console.warn("Screenshot mode: couldn't check whether a photo is blank", wb), !1
+      } catch (jt) {
+        return console.warn("Screenshot mode: couldn't check whether a photo is blank", jt), !1
       }
     }
-    var Ib = Mb(35253);
-    const Ob = 8294400,
-      Ub = .92,
-      tb = 3;
-    class Cb extends Error {
-      constructor(bb) {
-        super(`The photo came out blank ${bb} times`), this.name = "BlankPhotoError"
+    var Jt = bt(35364);
+    const Vt = 8294400,
+      pt = .92,
+      It = 3;
+    class Tt extends Error {
+      constructor(tt) {
+        super(`The photo came out blank ${tt} times`), this.name = "BlankPhotoError"
       }
     }
 
-    function Eb() {
-      (0, pb.g)(), eb.c.set({
+    function nt() {
+      (0, Kt.i)(), dt.e.set({
         screenshotMode: !0
       })
     }
 
-    function Fb() {
-      eb.c.set({
+    function ot() {
+      dt.e.set({
         screenshotMode: !1
       })
     }
-    async function Bb() {
-      const bb = performance.now(),
-        wb = await async function(bb, wb) {
-          let Mb = 0;
-          for (; Mb < tb;) {
-            let Hb;
+    async function rt() {
+      const tt = performance.now(),
+        jt = await async function(tt, jt) {
+          let bt = 0;
+          for (; bt < It;) {
+            let qt;
             try {
-              Hb = await bb()
-            } catch (eb) {
-              if (0 === Mb) throw eb;
+              qt = await tt()
+            } catch (dt) {
+              if (0 === bt) throw dt;
               return {
                 outcome: "failed",
-                error: eb,
-                blanks: Mb
+                error: dt,
+                blanks: bt
               }
             }
-            if (!await wb(Hb)) return {
+            if (!await jt(qt)) return {
               outcome: "saved",
-              blob: Hb,
-              blanks: Mb
+              blob: qt,
+              blanks: bt
             };
-            Mb++
+            bt++
           }
           return {
             outcome: "refused",
-            blanks: Mb
+            blanks: bt
           }
         }((async () => {
           const {
-            width: bb,
-            height: wb,
-            scale: Mb
-          } = function(bb, wb, Mb) {
-            const eb = Math.max(1, bb),
-              Hb = Math.max(1, wb),
-              pb = Math.min(Math.max(1, Mb), Math.sqrt(Ob / (eb * Hb)));
+            width: tt,
+            height: jt,
+            scale: bt
+          } = function(tt, jt, bt) {
+            const dt = Math.max(1, tt),
+              qt = Math.max(1, jt),
+              Kt = Math.min(Math.max(1, bt), Math.sqrt(Vt / (dt * qt)));
             return {
-              width: Math.round(eb * pb),
-              height: Math.round(Hb * pb),
-              scale: pb
+              width: Math.round(dt * Kt),
+              height: Math.round(qt * Kt),
+              scale: Kt
             }
           }(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-          return (await Hb.devTools.capturePhoto(bb, wb, {
-            scale: Mb,
-            type: Ib.g,
-            quality: Ub
+          return (await qt.devTools.capturePhoto(tt, jt, {
+            scale: bt,
+            type: Jt.g,
+            quality: pt
           })).blob
-        }), Lb);
-      if (wb.blanks > 0) {
-        const eb = (0, Vb.b)();
-        Mb.e(310).then((() => Mb(42736))).then((Mb => {
+        }), Ct);
+      if (jt.blanks > 0) {
+        const dt = (0, Wt.c)();
+        bt.e(310).then((() => bt(42891))).then((bt => {
           let {
-            reportBlankPhoto: Hb
-          } = Mb;
-          Hb(wb.blanks, wb.outcome, bb, eb)
-        })).catch((bb => {
-          console.warn("Screenshot mode: couldn't report a blank photo", bb)
+            reportBlankPhoto: qt
+          } = bt;
+          qt(jt.blanks, jt.outcome, tt, dt)
+        })).catch((tt => {
+          console.warn("Screenshot mode: couldn't report a blank photo", tt)
         }))
       }
-      switch (wb.outcome) {
+      switch (jt.outcome) {
         case "saved":
-          return new File([wb.blob], function(bb) {
-            const wb = bb => String(bb).padStart(2, "0"),
-              Mb = `${bb.getFullYear()}${wb(bb.getMonth()+1)}${wb(bb.getDate())}`,
-              eb = `${wb(bb.getHours())}${wb(bb.getMinutes())}${wb(bb.getSeconds())}`;
-            return `bloxd-${Mb}-${eb}.${Ib.d}`
+          return new File([jt.blob], function(tt) {
+            const jt = tt => String(tt).padStart(2, "0"),
+              bt = `${tt.getFullYear()}${jt(tt.getMonth()+1)}${jt(tt.getDate())}`,
+              dt = `${jt(tt.getHours())}${jt(tt.getMinutes())}${jt(tt.getSeconds())}`;
+            return `bloxd-${bt}-${dt}.${Jt.c}`
           }(new Date), {
-            type: Ib.g
+            type: Jt.g
           });
         case "refused":
-          throw new Cb(wb.blanks);
+          throw new Tt(jt.blanks);
         case "failed":
-          throw wb.error
+          throw jt.error
       }
     }
   },
-  35289: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => pb,
-      i: () => Hb
+  35406: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Kt,
+      e: () => qt
     });
-    var eb = Mb(26);
+    var dt = bt(16);
 
-    function Hb(bb, wb) {
-      return bb && !wb
+    function qt(tt, jt) {
+      return tt && !jt
     }
 
-    function pb() {
-      return Hb(eb.c.get("isTouchScreen"), eb.c.get("clientEscMenuOptions").touchActionButtons)
+    function Kt() {
+      return qt(dt.e.get("isTouchScreen"), dt.e.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  5601: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Vb,
-      g: () => pb,
-      k: () => Hb
+  5504: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Wt,
+      e: () => Kt,
+      f: () => qt
     });
-    let eb = null;
+    let dt = null;
 
-    function Hb(bb) {
-      eb = bb
+    function qt(tt) {
+      dt = tt
     }
 
-    function pb() {
-      return eb
+    function Kt() {
+      return dt
     }
 
-    function Vb(bb) {
-      return "bloxd" === bb.site && !bb.isMobileApp && !bb.isTouchScreen
+    function Wt(tt) {
+      return "bloxd" === tt.site && !tt.isMobileApp && !tt.isTouchScreen
     }
   },
-  35221: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => eb
+  35330: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => dt
     });
-    const eb = new Set(["chunkBorders"])
+    const dt = new Set(["chunkBorders"])
   },
-  35213: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      ALL_DEV_TOOLS: () => Vb,
-      coreDevTools: () => Lb,
-      devTools: () => lb
+  35321: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      ALL_DEV_TOOLS: () => Wt,
+      coreDevTools: () => Ct,
+      devTools: () => Qt
     });
-    var eb = Mb(698),
-      Hb = Mb(1391),
-      pb = Mb(35221);
-    const Vb = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function gb() {
+    var dt = bt(670),
+      qt = bt(1340),
+      Kt = bt(35330);
+    const Wt = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
+    async function Dt() {
       const {
-        noaDevTools: bb
-      } = await Mb.e(270).then((() => Mb(42733)));
-      return bb
+        noaDevTools: tt
+      } = await bt.e(270).then((() => bt(42889)));
+      return tt
     }
-    const lb = new class {
+    const Qt = new class {
         constructor() {
-          this.loadHost = gb, this.tools = Vb
+          this.loadHost = Dt, this.tools = Wt
         }
-        setHost(bb) {
-          this.tools = null === bb ? Vb : bb.tools, this.loadHost = null === bb ? gb : async () => bb
+        setHost(tt) {
+          this.tools = null === tt ? Wt : tt.tools, this.loadHost = null === tt ? Dt : async () => tt
         }
-        supports(bb) {
-          return this.tools.has(bb)
+        supports(tt) {
+          return this.tools.has(tt)
         }
-        async downloadScene(bb, wb) {
-          const Mb = await this.loadHost();
-          await Mb.downloadScene(bb, wb)
+        async downloadScene(tt, jt) {
+          const bt = await this.loadHost();
+          await bt.downloadScene(tt, jt)
         }
-        async setAmbientLightIntensity(bb) {
-          const wb = await this.loadHost();
-          await wb.setAmbientLightIntensity(bb)
+        async setAmbientLightIntensity(tt) {
+          const jt = await this.loadHost();
+          await jt.setAmbientLightIntensity(tt)
         }
-        async capturePhoto(bb, wb, Mb) {
-          return (await this.loadHost()).capturePhoto(bb, wb, Mb)
+        async capturePhoto(tt, jt, bt) {
+          return (await this.loadHost()).capturePhoto(tt, jt, bt)
         }
         async snapshotNextFrame() {
           return (await this.loadHost()).snapshotNextFrame()
         }
       },
-      Lb = {
-        tools: pb.b,
+      Ct = {
+        tools: Kt.d,
         downloadScene: async () => {
           throw new Error("This client can't download the scene")
         },
@@ -12708,130 +12708,130 @@ export const modules = {
           throw new Error("No game is drawing yet")
         }
       };
-    eb.I && lb.setHost(Lb), (0, Hb.F)((() => {
-      lb.setHost(Lb)
+    dt.C && Qt.setHost(Ct), (0, qt.D)((() => {
+      Qt.setHost(Ct)
     }))
   },
-  35370: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => gb,
-      c: () => Hb,
-      f: () => Ob
+  35510: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Dt,
+      e: () => qt,
+      g: () => Vt
     });
-    var eb = Mb(1735);
+    var dt = bt(1653);
 
-    function Hb(bb) {
-      var wb;
+    function qt(tt) {
+      var jt;
       return {
-        ...gb.store,
-        yaw: gb.store.yaw + (null !== (wb = eb.d[bb].previewYaw) && void 0 !== wb ? wb : 0)
+        ...Dt.store,
+        yaw: Dt.store.yaw + (null !== (jt = dt.c[tt].previewYaw) && void 0 !== jt ? jt : 0)
       }
     }
-    const pb = {
+    const Kt = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      Vb = {
-        ...pb,
+      Wt = {
+        ...Kt,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      gb = {
-        player: pb,
-        store: Vb,
+      Dt = {
+        player: Kt,
+        store: Wt,
         showcase: {
-          ...Vb,
+          ...Wt,
           target: [0, 1.9, 0]
         }
       };
 
-    function lb(bb, wb) {
-      bb instanceof Promise ? bb.then(wb).catch((bb => {
-        console.error("Couldn't open the preview", bb)
-      })) : wb(bb)
+    function Qt(tt, jt) {
+      tt instanceof Promise ? tt.then(jt).catch((tt => {
+        console.error("Couldn't open the preview", tt)
+      })) : jt(tt)
     }
-    class Lb {
-      constructor(bb) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, lb(bb, (bb => {
-          this.closed ? bb.close() : (this.opened = bb, null !== this.size && bb.resize(this.size.width, this.size.height), null !== this.view && bb.show(this.view))
+    class Ct {
+      constructor(tt) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Qt(tt, (tt => {
+          this.closed ? tt.close() : (this.opened = tt, null !== this.size && tt.resize(this.size.width, this.size.height), null !== this.view && tt.show(this.view))
         }))
       }
-      show(bb) {
-        var wb;
-        this.view = bb, null === (wb = this.opened) || void 0 === wb || wb.show(bb)
+      show(tt) {
+        var jt;
+        this.view = tt, null === (jt = this.opened) || void 0 === jt || jt.show(tt)
       }
-      resize(bb, wb) {
-        var Mb;
+      resize(tt, jt) {
+        var bt;
         this.size = {
-          width: bb,
-          height: wb
-        }, null === (Mb = this.opened) || void 0 === Mb || Mb.resize(bb, wb)
+          width: tt,
+          height: jt
+        }, null === (bt = this.opened) || void 0 === bt || bt.resize(tt, jt)
       }
       close() {
-        var bb;
-        this.closed = !0, null === (bb = this.opened) || void 0 === bb || bb.close(), this.opened = null
+        var tt;
+        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
       }
     }
-    class Ib {
-      constructor(bb) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(bb).then((bb => bb.ready)), lb(bb, (bb => {
-          this.closed ? bb.close() : (this.opened = bb, null !== this.size && bb.resize(this.size.width, this.size.height))
+    class Jt {
+      constructor(tt) {
+        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(tt).then((tt => tt.ready)), Qt(tt, (tt => {
+          this.closed ? tt.close() : (this.opened = tt, null !== this.size && tt.resize(this.size.width, this.size.height))
         }))
       }
       get dev() {
         return this.opened.dev
       }
       isReady() {
-        var bb, wb;
-        return null !== (bb = null === (wb = this.opened) || void 0 === wb ? void 0 : wb.isReady()) && void 0 !== bb && bb
+        var tt, jt;
+        return null !== (tt = null === (jt = this.opened) || void 0 === jt ? void 0 : jt.isReady()) && void 0 !== tt && tt
       }
-      setCosmetic(bb, wb) {
-        var Mb;
-        null === (Mb = this.opened) || void 0 === Mb || Mb.setCosmetic(bb, wb)
+      setCosmetic(tt, jt) {
+        var bt;
+        null === (bt = this.opened) || void 0 === bt || bt.setCosmetic(tt, jt)
       }
-      setNametag(bb) {
-        var wb;
-        null === (wb = this.opened) || void 0 === wb || wb.setNametag(bb)
+      setNametag(tt) {
+        var jt;
+        null === (jt = this.opened) || void 0 === jt || jt.setNametag(tt)
       }
-      playEmote(bb) {
-        var wb;
-        null === (wb = this.opened) || void 0 === wb || wb.playEmote(bb)
+      playEmote(tt) {
+        var jt;
+        null === (jt = this.opened) || void 0 === jt || jt.playEmote(tt)
       }
-      setOrbit(bb) {
-        var wb;
-        null === (wb = this.opened) || void 0 === wb || wb.setOrbit(bb)
+      setOrbit(tt) {
+        var jt;
+        null === (jt = this.opened) || void 0 === jt || jt.setOrbit(tt)
       }
       resetCamera() {
-        var bb;
-        null === (bb = this.opened) || void 0 === bb || bb.resetCamera()
+        var tt;
+        null === (tt = this.opened) || void 0 === tt || tt.resetCamera()
       }
-      async untilDrawn(bb) {
-        var wb;
-        await this.ready, await (null === (wb = this.opened) || void 0 === wb ? void 0 : wb.untilDrawn(bb))
+      async untilDrawn(tt) {
+        var jt;
+        await this.ready, await (null === (jt = this.opened) || void 0 === jt ? void 0 : jt.untilDrawn(tt))
       }
-      resize(bb, wb) {
-        var Mb;
+      resize(tt, jt) {
+        var bt;
         this.size = {
-          width: bb,
-          height: wb
-        }, null === (Mb = this.opened) || void 0 === Mb || Mb.resize(bb, wb)
+          width: tt,
+          height: jt
+        }, null === (bt = this.opened) || void 0 === bt || bt.resize(tt, jt)
       }
       close() {
-        var bb;
-        this.closed = !0, null === (bb = this.opened) || void 0 === bb || bb.close(), this.opened = null
+        var tt;
+        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
       }
     }
-    const Ob = new class {
+    const Vt = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(bb) {
-        this.host = bb
+      setHost(tt) {
+        this.host = tt
       }
-      setDefaultHost(bb) {
-        this.makeDefault = bb
+      setDefaultHost(tt) {
+        this.makeDefault = tt
       }
       current() {
         if (null === this.host) {
@@ -12840,102 +12840,102 @@ export const modules = {
         }
         return this.host
       }
-      openMob(bb) {
-        return new Lb(this.current().openMob(bb))
+      openMob(tt) {
+        return new Ct(this.current().openMob(tt))
       }
-      openPet(bb) {
-        return new Lb(this.current().openPet(bb))
+      openPet(tt) {
+        return new Ct(this.current().openPet(tt))
       }
-      openMobLineup(bb) {
-        return new Lb(this.current().openMobLineup(bb))
+      openMobLineup(tt) {
+        return new Ct(this.current().openMobLineup(tt))
       }
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(bb, wb) {
-        return new Ib(this.current().openCharacter(bb, wb))
+      openCharacter(tt, jt) {
+        return new Jt(this.current().openCharacter(tt, jt))
       }
     }
   },
-  35366: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => eb.b,
-      f: () => eb.c,
-      i: () => eb.f
+  35503: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => dt.b,
+      c: () => dt.e,
+      g: () => dt.g
     });
-    var eb = Mb(35370);
-    class Hb {
-      constructor(bb) {
-        this.load = bb, this.loaded = null, this.loading = null
+    var dt = bt(35510);
+    class qt {
+      constructor(tt) {
+        this.load = tt, this.loaded = null, this.loading = null
       }
-      run(bb) {
-        return null !== this.loaded ? bb(this.loaded) : (this.loading ??= this.load().then((bb => (this.loaded = bb, bb)), (bb => {
-          throw this.loading = null, bb
-        })), this.loading.then(bb))
+      run(tt) {
+        return null !== this.loaded ? tt(this.loaded) : (this.loading ??= this.load().then((tt => (this.loaded = tt, tt)), (tt => {
+          throw this.loading = null, tt
+        })), this.loading.then(tt))
       }
     }
-    class pb {
+    class Kt {
       constructor() {
-        this.sharesCharacter = !0, this.mobScene = new Hb((() => Promise.all([Mb.e(85), Mb.e(265), Mb.e(264), Mb.e(290), Mb.e(113), Mb.e(291), Mb.e(89), Mb.e(86), Mb.e(288), Mb.e(87), Mb.e(88), Mb.e(298), Mb.e(292), Mb.e(297), Mb.e(295), Mb.e(287), Mb.e(312), Mb.e(261), Mb.e(279), Mb.e(293), Mb.e(296), Mb.e(91), Mb.e(253), Mb.e(267), Mb.e(112), Mb.e(124), Mb.e(258), Mb.e(142), Mb.e(90), Mb.e(122), Mb.e(311)]).then((() => Mb(42755))))), this.characterScene = new Hb((() => Promise.all([Mb.e(85), Mb.e(265), Mb.e(264), Mb.e(290), Mb.e(113), Mb.e(291), Mb.e(89), Mb.e(86), Mb.e(288), Mb.e(87), Mb.e(88), Mb.e(298), Mb.e(292), Mb.e(297), Mb.e(295), Mb.e(287), Mb.e(312), Mb.e(177), Mb.e(261), Mb.e(279), Mb.e(293), Mb.e(296), Mb.e(91), Mb.e(225), Mb.e(253), Mb.e(267), Mb.e(112), Mb.e(124), Mb.e(258), Mb.e(142), Mb.e(90), Mb.e(122), Mb.e(280), Mb.e(184)]).then((() => Mb(42854)))))
+        this.sharesCharacter = !0, this.mobScene = new qt((() => Promise.all([bt.e(85), bt.e(265), bt.e(264), bt.e(290), bt.e(113), bt.e(291), bt.e(89), bt.e(86), bt.e(288), bt.e(87), bt.e(88), bt.e(298), bt.e(292), bt.e(297), bt.e(295), bt.e(287), bt.e(312), bt.e(261), bt.e(279), bt.e(293), bt.e(296), bt.e(91), bt.e(253), bt.e(267), bt.e(112), bt.e(124), bt.e(258), bt.e(142), bt.e(90), bt.e(122), bt.e(311)]).then((() => bt(42909))))), this.characterScene = new qt((() => Promise.all([bt.e(85), bt.e(265), bt.e(264), bt.e(290), bt.e(113), bt.e(291), bt.e(89), bt.e(86), bt.e(288), bt.e(87), bt.e(88), bt.e(298), bt.e(292), bt.e(297), bt.e(295), bt.e(287), bt.e(312), bt.e(177), bt.e(261), bt.e(279), bt.e(293), bt.e(296), bt.e(91), bt.e(225), bt.e(253), bt.e(267), bt.e(112), bt.e(124), bt.e(258), bt.e(142), bt.e(90), bt.e(122), bt.e(280), bt.e(184)]).then((() => bt(43012)))))
       }
-      openMob(bb) {
-        return this.mobScene.run((wb => wb.openMobPreview(bb)))
+      openMob(tt) {
+        return this.mobScene.run((jt => jt.openMobPreview(tt)))
       }
-      openPet(bb) {
-        return this.mobScene.run((wb => wb.openPetPreview(bb)))
+      openPet(tt) {
+        return this.mobScene.run((jt => jt.openPetPreview(tt)))
       }
-      openMobLineup(bb) {
-        return this.mobScene.run((wb => wb.openMobLineupPreview(bb)))
+      openMobLineup(tt) {
+        return this.mobScene.run((jt => jt.openMobLineupPreview(tt)))
       }
-      openCharacter(bb, wb) {
-        return this.characterScene.run((Mb => Mb.openCharacterPreview(bb, wb)))
+      openCharacter(tt, jt) {
+        return this.characterScene.run((bt => bt.openCharacterPreview(tt, jt)))
       }
     }
-    eb.f.setDefaultHost((() => new pb))
+    dt.g.setDefaultHost((() => new Kt))
   },
-  7848: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Hb,
-      g: () => pb
+  7629: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => qt,
+      h: () => Kt
     });
-    var eb = Mb(43);
-    const Hb = "shaderPack";
-    async function pb() {
-      var bb;
-      let wb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (bb = await eb.h.getItem(Hb, wb)) && void 0 !== bb ? bb : null
+    var dt = bt(27);
+    const qt = "shaderPack";
+    async function Kt() {
+      var tt;
+      let jt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (tt = await dt.e.getItem(qt, jt)) && void 0 !== tt ? tt : null
     }
   },
-  35260: (bb, wb, Mb) => {
-    function eb(bb, wb) {
-      return bb && !wb
+  35372: (tt, jt, bt) => {
+    function dt(tt, jt) {
+      return tt && !jt
     }
-    Mb.d(wb, {
-      e: () => eb
+    bt.d(jt, {
+      d: () => dt
     })
   },
-  35281: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => pb
+  35396: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Kt
     });
-    var eb = Mb(1400);
+    var dt = bt(1344);
 
-    function Hb() {
-      var bb, wb;
-      return null !== (bb = null === (wb = screen.orientation) || void 0 === wb ? void 0 : wb.type) && void 0 !== bb ? bb : innerWidth > innerHeight ? "landscape" : "portrait"
+    function qt() {
+      var tt, jt;
+      return null !== (tt = null === (jt = screen.orientation) || void 0 === jt ? void 0 : jt.type) && void 0 !== tt ? tt : innerWidth > innerHeight ? "landscape" : "portrait"
     }
-    const pb = new class {
+    const Kt = new class {
       constructor() {
         this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
           document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
         }
       }
       isHeld() {
-        return this.holding && Hb() !== this.heldOrientation && (this.holding = !1), this.holding
+        return this.holding && qt() !== this.heldOrientation && (this.holding = !1), this.holding
       }
       hold() {
-        this.heldOrientation = Hb(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
-          this.holding && (0, eb.mE)(new Error("Game view size held for 60 s"))
+        this.heldOrientation = qt(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
+          this.holding && (0, dt.zT)(new Error("Game view size held for 60 s"))
         }), 6e4)
       }
       release() {
@@ -12943,260 +12943,260 @@ export const modules = {
           if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
           else {
             this.holding = !1;
-            for (const bb of this.resizers) bb()
+            for (const tt of this.resizers) tt()
           }
         }), 1e3)
       }
-      heldSizer(bb) {
-        let wb = !1;
+      heldSizer(tt) {
+        let jt = !1;
         return () => {
-          if (wb && this.isHeld()) return null;
-          const Mb = bb();
-          return wb ||= null !== Mb, Mb
+          if (jt && this.isHeld()) return null;
+          const bt = tt();
+          return jt ||= null !== bt, bt
         }
       }
-      onRelease(bb) {
-        return this.resizers.add(bb), () => {
-          this.resizers.delete(bb)
+      onRelease(tt) {
+        return this.resizers.add(tt), () => {
+          this.resizers.delete(tt)
         }
       }
     }
   },
-  35223: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => sb,
-      g: () => Lb,
-      j: () => Eb,
-      k: () => Cb
+  35333: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => it,
+      e: () => Ct,
+      h: () => nt,
+      j: () => Tt
     });
-    var eb = Mb(192),
-      Hb = Mb(1333),
-      pb = Mb(1271),
-      Vb = Mb(1186),
-      gb = Mb(1958);
-    const lb = {
+    var dt = bt(142),
+      qt = bt(1295),
+      Kt = bt(1215),
+      Wt = bt(1145),
+      Dt = bt(1873);
+    const Qt = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function Lb(bb) {
-      return lb[bb]
+    function Ct(tt) {
+      return Qt[tt]
     }
 
-    function Ib(bb) {
-      return (0, gb.b)(bb) ? "outdated" : bb instanceof eb.b ? 429 === bb.httpCode ? "busy" : "server" : "offline"
+    function Jt(tt) {
+      return (0, Dt.c)(tt) ? "outdated" : tt instanceof dt.e ? 429 === tt.httpCode ? "busy" : "server" : "offline"
     }
 
-    function Ob(bb, wb, Mb) {
-      return (0, Vb.postJsonWithMetricsCookiesAndJsonResponse)(`${pb.clientSideServerUrls.indexUrl}${wb}`, Mb, {
+    function Vt(tt, jt, bt) {
+      return (0, Wt.postJsonWithMetricsCookiesAndJsonResponse)(`${Kt.clientSideServerUrls.indexUrl}${jt}`, bt, {
         retries: 3
-      }, bb.getMetricsCookies()).catch((bb => (console.error("Bad response from the server when trying to change name:", wb, bb), {
+      }, tt.getMetricsCookies()).catch((tt => (console.error("Bad response from the server when trying to change name:", jt, tt), {
         outcome: "failed",
-        failure: Ib(bb)
+        failure: Jt(tt)
       })))
     }
 
-    function Ub(bb) {
-      return "outcome" in bb && "failed" === bb.outcome
+    function pt(tt) {
+      return "outcome" in tt && "failed" === tt.outcome
     }
 
-    function tb(bb) {
-      return console.error("Error when trying to get with new name from DB", bb), {
+    function It(tt) {
+      return console.error("Error when trying to get with new name from DB", tt), {
         outcome: "refused",
-        message: bb
+        message: tt
       }
     }
-    async function Cb(bb) {
-      const wb = await Ob(bb, "/index/name/random", {});
-      return Ub(wb) ? wb : "err" in wb ? tb(wb.err) : (bb.setPlayerName(wb.name), {
+    async function Tt(tt) {
+      const jt = await Vt(tt, "/index/name/random", {});
+      return pt(jt) ? jt : "err" in jt ? It(jt.err) : (tt.setPlayerName(jt.name), {
         outcome: "changed",
-        name: wb.name
+        name: jt.name
       })
     }
-    async function Eb(bb, wb) {
-      const Mb = await Ob(bb, "/index/name/update", {
-        name: wb
+    async function nt(tt, jt) {
+      const bt = await Vt(tt, "/index/name/update", {
+        name: jt
       });
-      return Ub(Mb) ? Mb : "err" in Mb ? tb(Mb.err) : Mb.nameExists ? {
+      return pt(bt) ? bt : "err" in bt ? It(bt.err) : bt.nameExists ? {
         outcome: "taken"
-      } : (bb.setPlayerName(wb), {
+      } : (tt.setPlayerName(jt), {
         outcome: "changed",
-        name: wb
+        name: jt
       })
     }
 
-    function Fb(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const eb = 1 === wb ? 1 : 10 ** (wb - 1),
-        pb = String(eb + Math.floor(Mb() * (10 ** wb - eb)));
-      return `${bb.slice(0,Hb.g-wb)}${pb}`
+    function ot(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const dt = 1 === jt ? 1 : 10 ** (jt - 1),
+        Kt = String(dt + Math.floor(bt() * (10 ** jt - dt)));
+      return `${tt.slice(0,qt.f-jt)}${Kt}`
     }
-    const Bb = [1, 2, 3, 4];
-    async function sb(bb, wb) {
-      const Mb = await Eb(bb, wb);
-      if ("taken" !== Mb.outcome) return Mb;
-      for (const eb of Bb) {
-        const Mb = Fb(wb, eb),
-          Hb = await Eb(bb, Mb);
-        if ("taken" !== Hb.outcome) return Hb
+    const rt = [1, 2, 3, 4];
+    async function it(tt, jt) {
+      const bt = await nt(tt, jt);
+      if ("taken" !== bt.outcome) return bt;
+      for (const dt of rt) {
+        const bt = ot(jt, dt),
+          qt = await nt(tt, bt);
+        if ("taken" !== qt.outcome) return qt
       }
       return {
         outcome: "taken"
       }
     }
   },
-  35246: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => pb,
-      c: () => Hb
+  35355: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Kt,
+      f: () => qt
     });
-    let eb = null;
+    let dt = null;
 
-    function Hb() {
-      eb = performance.now()
+    function qt() {
+      dt = performance.now()
     }
 
-    function pb() {
-      return eb
+    function Kt() {
+      return dt
     }
   },
-  35266: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => gb,
-      d: () => lb
+  35377: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Dt,
+      e: () => Qt
     });
-    var eb = Mb(26);
-    const Hb = 24,
-      pb = "farNametags",
-      Vb = 1e5;
+    var dt = bt(16);
+    const qt = 24,
+      Kt = "farNametags",
+      Wt = 1e5;
 
-    function gb() {
-      var bb;
-      return null === (bb = eb.c.get("showDistantNametags")) || void 0 === bb || bb
+    function Dt() {
+      var tt;
+      return null === (tt = dt.e.get("showDistantNametags")) || void 0 === tt || tt
     }
 
-    function lb() {
-      var bb;
-      return null !== (bb = function() {
-        const bb = new URLSearchParams(window.location.search).get(pb),
-          wb = null === bb || "" === bb ? NaN : Number(bb);
-        return Number.isFinite(wb) && wb >= 0 ? Math.min(wb, Vb) : null
-      }()) && void 0 !== bb ? bb : gb() ? 0 : Hb
+    function Qt() {
+      var tt;
+      return null !== (tt = function() {
+        const tt = new URLSearchParams(window.location.search).get(Kt),
+          jt = null === tt || "" === tt ? NaN : Number(tt);
+        return Number.isFinite(jt) && jt >= 0 ? Math.min(jt, Wt) : null
+      }()) && void 0 !== tt ? tt : Dt() ? 0 : qt
     }
   },
-  35358: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => eb,
-      f: () => Ib
+  35488: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => dt,
+      g: () => Jt
     });
-    const eb = .01,
-      Hb = .08,
-      pb = .01,
-      Vb = 5,
-      gb = 100,
-      lb = 40,
-      Lb = 800;
+    const dt = .01,
+      qt = .08,
+      Kt = .01,
+      Wt = 5,
+      Dt = 100,
+      Qt = 40,
+      Ct = 800;
 
-    function Ib(bb) {
+    function Jt(tt) {
       const {
-        canvas: wb
-      } = bb;
-      let Mb = null;
-      const Ib = bb => {
-          var eb;
-          Mb = {
-            pointer: bb.pointerId,
-            x: bb.clientX,
-            y: bb.clientY
-          }, null === (eb = wb.setPointerCapture) || void 0 === eb || eb.call(wb, bb.pointerId)
+        canvas: jt
+      } = tt;
+      let bt = null;
+      const Jt = tt => {
+          var dt;
+          bt = {
+            pointer: tt.pointerId,
+            x: tt.clientX,
+            y: tt.clientY
+          }, null === (dt = jt.setPointerCapture) || void 0 === dt || dt.call(jt, tt.pointerId)
         },
-        Ob = wb => {
-          var Hb;
-          const Vb = bb.orbit;
-          if ((null === (Hb = Mb) || void 0 === Hb ? void 0 : Hb.pointer) !== wb.pointerId || null === Vb) return;
-          const gb = wb.clientX - Mb.x,
-            lb = wb.clientY - Mb.y;
-          Mb = {
-            ...Mb,
-            x: wb.clientX,
-            y: wb.clientY
-          }, bb.setOrbit({
-            alpha: Vb.alpha - gb * eb,
-            beta: Math.min(Math.PI - pb, Math.max(pb, Vb.beta - lb * eb)),
-            radius: Vb.radius
+        Vt = jt => {
+          var qt;
+          const Wt = tt.orbit;
+          if ((null === (qt = bt) || void 0 === qt ? void 0 : qt.pointer) !== jt.pointerId || null === Wt) return;
+          const Dt = jt.clientX - bt.x,
+            Qt = jt.clientY - bt.y;
+          bt = {
+            ...bt,
+            x: jt.clientX,
+            y: jt.clientY
+          }, tt.setOrbit({
+            alpha: Wt.alpha - Dt * dt,
+            beta: Math.min(Math.PI - Kt, Math.max(Kt, Wt.beta - Qt * dt)),
+            radius: Wt.radius
           })
         },
-        Ub = bb => {
-          var wb;
-          (null === (wb = Mb) || void 0 === wb ? void 0 : wb.pointer) === bb.pointerId && (Mb = null)
+        pt = tt => {
+          var jt;
+          (null === (jt = bt) || void 0 === jt ? void 0 : jt.pointer) === tt.pointerId && (bt = null)
         },
-        tb = wb => {
-          const Mb = bb.orbit;
-          if (null === Mb) return;
-          wb.preventDefault();
-          const eb = wb.deltaY * (wb.deltaMode === WheelEvent.DOM_DELTA_LINE ? lb : wb.deltaMode === WheelEvent.DOM_DELTA_PAGE ? Lb : 1),
-            pb = Math.min(gb, Math.max(Vb, Mb.radius + eb * Hb));
-          bb.setOrbit({
-            ...Mb,
-            radius: pb
+        It = jt => {
+          const bt = tt.orbit;
+          if (null === bt) return;
+          jt.preventDefault();
+          const dt = jt.deltaY * (jt.deltaMode === WheelEvent.DOM_DELTA_LINE ? Qt : jt.deltaMode === WheelEvent.DOM_DELTA_PAGE ? Ct : 1),
+            Kt = Math.min(Dt, Math.max(Wt, bt.radius + dt * qt));
+          tt.setOrbit({
+            ...bt,
+            radius: Kt
           })
         };
-      return wb.style.touchAction = "none", wb.addEventListener("pointerdown", Ib), wb.addEventListener("pointermove", Ob), wb.addEventListener("pointerup", Ub), wb.addEventListener("pointercancel", Ub), wb.addEventListener("wheel", tb, {
+      return jt.style.touchAction = "none", jt.addEventListener("pointerdown", Jt), jt.addEventListener("pointermove", Vt), jt.addEventListener("pointerup", pt), jt.addEventListener("pointercancel", pt), jt.addEventListener("wheel", It, {
         passive: !1
       }), () => {
-        wb.removeEventListener("pointerdown", Ib), wb.removeEventListener("pointermove", Ob), wb.removeEventListener("pointerup", Ub), wb.removeEventListener("pointercancel", Ub), wb.removeEventListener("wheel", tb)
+        jt.removeEventListener("pointerdown", Jt), jt.removeEventListener("pointermove", Vt), jt.removeEventListener("pointerup", pt), jt.removeEventListener("pointercancel", pt), jt.removeEventListener("wheel", It)
       }
     }
   },
-  35285: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Lb,
-      g: () => Ob,
-      h: () => Ib
+  35399: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Ct,
+      f: () => Vt,
+      j: () => Jt
     });
-    var eb = Mb(309),
-      Hb = Mb(110),
-      pb = Mb(153),
-      Vb = Mb(144),
-      gb = Mb(689);
-    const lb = new Set(["mali_bifrost"]);
+    var dt = bt(261),
+      qt = bt(75),
+      Kt = bt(108),
+      Wt = bt(106),
+      Dt = bt(665);
+    const Qt = new Set(["mali_bifrost"]);
 
-    function Lb() {
-      if (gb.f) return;
-      const bb = (0, Hb.pageOperatingSystem)();
-      if ("android" !== bb && "windows" !== bb || (0, gb.c)("webgl_default")) return;
-      if ("windows" === bb) return bb => "qualcomm" === (0, Hb.normaliseGpuVendor)((0, Vb.d)(bb).vendor);
-      const wb = (0, pb.n)(),
-        Mb = null === wb ? (0, eb.x)() : (0, eb.k)(wb.vendor, wb.renderer);
-      return null !== Mb && lb.has(Mb) ? bb => (0, eb.r)((0, Vb.d)(bb).vendor, Mb) : void 0
+    function Ct() {
+      if (Dt.e) return;
+      const tt = (0, qt.pageOperatingSystem)();
+      if ("android" !== tt && "windows" !== tt || (0, Dt.d)("webgl_default")) return;
+      if ("windows" === tt) return tt => "qualcomm" === (0, qt.normaliseGpuVendor)((0, Wt.e)(tt).vendor);
+      const jt = (0, Kt.l)(),
+        bt = null === jt ? (0, dt.r)() : (0, dt.f)(jt.vendor, jt.renderer);
+      return null !== bt && Qt.has(bt) ? tt => (0, dt.l)((0, Wt.e)(tt).vendor, bt) : void 0
     }
 
-    function Ib(bb, wb) {
-      return bb ? () => !0 : wb()
+    function Jt(tt, jt) {
+      return tt ? () => !0 : jt()
     }
-    async function Ob(bb) {
+    async function Vt(tt) {
       try {
-        const wb = Ib(bb, Lb),
-          Mb = navigator.gpu;
-        if (void 0 === wb || void 0 === Mb) return !1;
-        const eb = await (0, Vb.k)(Mb, {
+        const jt = Jt(tt, Ct),
+          bt = navigator.gpu;
+        if (void 0 === jt || void 0 === bt) return !1;
+        const dt = await (0, Wt.p)(bt, {
           seed: !1,
-          compatibility: wb
+          compatibility: jt
         });
-        return "string" !== typeof eb && eb.compatibility && !(0, Vb.h)(eb.adapter)
-      } catch (wb) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", wb), !1
+        return "string" !== typeof dt && dt.compatibility && !(0, Wt.j)(dt.adapter)
+      } catch (jt) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", jt), !1
       }
     }
   },
-  35351: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Hb,
-      d: () => Vb
+  35485: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => qt,
+      g: () => Wt
     });
-    const eb = [{
+    const dt = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -13378,79 +13378,79 @@ export const modules = {
       suffix: "K"
     }];
 
-    function Hb(bb) {
-      let wb, Mb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof bb) {
-        if (!Number.isFinite(bb)) return "0";
-        if (Math.abs(bb) < 100) {
-          const wb = bb < 0 ? "-" : "",
-            Mb = Math.abs(bb);
-          return Mb >= 10 ? `${wb}${Mb.toFixed(1).replace(/\.0$/,"")}` : `${wb}${Mb.toFixed(2).replace(/\.?0+$/,"")}`
+    function qt(tt) {
+      let jt, bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof tt) {
+        if (!Number.isFinite(tt)) return "0";
+        if (Math.abs(tt) < 100) {
+          const jt = tt < 0 ? "-" : "",
+            bt = Math.abs(tt);
+          return bt >= 10 ? `${jt}${bt.toFixed(1).replace(/\.0$/,"")}` : `${jt}${bt.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        wb = BigInt(Math.floor(bb))
-      } else wb = bb;
-      const Hb = wb < 0n ? -wb : wb,
-        pb = wb < 0n ? "-" : "",
-        Vb = Hb.toString();
-      if (Vb.length <= Mb) return `${pb}${Vb}`;
-      const gb = 3 * Math.floor((Vb.length - 1) / 3);
-      if (gb < 3) return `${pb}${Vb}`;
-      if (gb > 3 * eb.length) {
-        const bb = Vb[0],
-          wb = Vb.slice(1, 3).replace(/0+$/, "");
-        return `${pb}${wb?`${bb}.${wb}`:bb}e${Vb.length-1}`
+        jt = BigInt(Math.floor(tt))
+      } else jt = tt;
+      const qt = jt < 0n ? -jt : jt,
+        Kt = jt < 0n ? "-" : "",
+        Wt = qt.toString();
+      if (Wt.length <= bt) return `${Kt}${Wt}`;
+      const Dt = 3 * Math.floor((Wt.length - 1) / 3);
+      if (Dt < 3) return `${Kt}${Wt}`;
+      if (Dt > 3 * dt.length) {
+        const tt = Wt[0],
+          jt = Wt.slice(1, 3).replace(/0+$/, "");
+        return `${Kt}${jt?`${tt}.${jt}`:tt}e${Wt.length-1}`
       }
       const {
-        threshold: lb,
-        suffix: Lb
-      } = eb[eb.length - gb / 3], Ib = Hb / lb, Ob = Number(1000n * (Hb % lb) / lb), Ub = Number(Ib) + Ob / 1e3;
-      let tb;
-      return tb = Ub >= 100 ? Math.floor(Ub).toString() : Ub >= 10 ? Ub.toFixed(1).replace(/\.0$/, "") : Ub.toFixed(2).replace(/\.?0+$/, ""), `${pb}${tb}${Lb}`
+        threshold: Qt,
+        suffix: Ct
+      } = dt[dt.length - Dt / 3], Jt = qt / Qt, Vt = Number(1000n * (qt % Qt) / Qt), pt = Number(Jt) + Vt / 1e3;
+      let It;
+      return It = pt >= 100 ? Math.floor(pt).toString() : pt >= 10 ? pt.toFixed(1).replace(/\.0$/, "") : pt.toFixed(2).replace(/\.?0+$/, ""), `${Kt}${It}${Ct}`
     }
-    const pb = eb.map((bb => {
+    const Kt = dt.map((tt => {
       let {
-        threshold: wb,
-        suffix: Mb
-      } = bb;
+        threshold: jt,
+        suffix: bt
+      } = tt;
       return {
-        threshold: Number(wb),
-        suffix: Mb
+        threshold: Number(jt),
+        suffix: bt
       }
-    })).filter((bb => {
+    })).filter((tt => {
       let {
-        threshold: wb
-      } = bb;
-      return Number.isFinite(wb)
+        threshold: jt
+      } = tt;
+      return Number.isFinite(jt)
     }));
 
-    function Vb(bb) {
-      const wb = Math.abs(bb),
-        Mb = bb < 0 ? "-" : "";
+    function Wt(tt) {
+      const jt = Math.abs(tt),
+        bt = tt < 0 ? "-" : "";
       for (const {
-          threshold: eb,
-          suffix: Hb
+          threshold: dt,
+          suffix: qt
         }
-        of pb)
-        if (wb >= eb) {
-          const bb = wb / eb;
-          if (bb >= 1e3) return `${Mb}${wb.toExponential(2).replace("e+","e")}`;
-          let pb;
-          return pb = bb >= 100 ? Math.floor(bb).toString() : bb >= 10 ? bb.toFixed(1).replace(/\.0$/, "") : bb.toFixed(2).replace(/\.?0+$/, ""), `${Mb}${pb}${Hb}`
-        } return `${Mb}${wb}`
+        of Kt)
+        if (jt >= dt) {
+          const tt = jt / dt;
+          if (tt >= 1e3) return `${bt}${jt.toExponential(2).replace("e+","e")}`;
+          let Kt;
+          return Kt = tt >= 100 ? Math.floor(tt).toString() : tt >= 10 ? tt.toFixed(1).replace(/\.0$/, "") : tt.toFixed(2).replace(/\.?0+$/, ""), `${bt}${Kt}${qt}`
+        } return `${bt}${jt}`
     }
   },
-  35329: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Ib,
-      g: () => Ub,
-      i: () => Ob,
-      m: () => Vb,
-      p: () => Lb,
-      s: () => lb
+  35462: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Jt,
+      e: () => pt,
+      f: () => Vt,
+      g: () => Wt,
+      i: () => Ct,
+      l: () => Qt
     });
-    var eb = Mb(382);
-    const Hb = ["Wood Enchanting Table", "Stone Enchanting Table", "Iron Enchanting Table", "Gold Enchanting Table", "Diamond Enchanting Table"],
-      pb = {
+    var dt = bt(348);
+    const qt = ["Wood Enchanting Table", "Stone Enchanting Table", "Iron Enchanting Table", "Gold Enchanting Table", "Diamond Enchanting Table"],
+      Kt = {
         Damage: {
           translationKey: "enchantments:damageDescription"
         },
@@ -13525,13 +13525,13 @@ export const modules = {
         }
       };
 
-    function Vb(bb) {
-      var wb;
-      return null !== (wb = pb[bb]) && void 0 !== wb ? wb : {
+    function Wt(tt) {
+      var jt;
+      return null !== (jt = Kt[tt]) && void 0 !== jt ? jt : {
         translationKey: ""
       }
     }
-    const gb = {
+    const Dt = {
       "Wood Enchanting Table": [{
         min: 1,
         max: 2
@@ -13584,77 +13584,77 @@ export const modules = {
       }]
     };
 
-    function lb(bb) {
-      return Hb.includes(bb)
+    function Qt(tt) {
+      return qt.includes(tt)
     }
 
-    function Lb(bb) {
-      var wb;
-      return !0 === (null === bb || void 0 === bb || null === (wb = bb.customAttributes) || void 0 === wb ? void 0 : wb.cannotEnchant)
+    function Ct(tt) {
+      var jt;
+      return !0 === (null === tt || void 0 === tt || null === (jt = tt.customAttributes) || void 0 === jt ? void 0 : jt.cannotEnchant)
     }
 
-    function Ib(bb, wb) {
+    function Jt(tt, jt) {
       const {
-        max: Mb
-      } = gb[bb].at(-1);
-      return wb <= Mb
+        max: bt
+      } = Dt[tt].at(-1);
+      return jt <= bt
     }
 
-    function Ob(bb) {
-      const wb = Math.sin(bb / 80),
-        Mb = bb => {
-          if (bb <= 0) return 0;
-          if (bb > 1) return 1;
-          let wb = 0;
-          const Mb = [1, 7, 21, 35, 35, 21, 7, 1];
-          for (let eb = 0; eb < Mb.length; eb++) {
-            wb += (eb % 2 === 0 ? 1 : -1) * Mb[eb] * Math.pow(bb, 2 + eb) / (2 + eb)
+    function Vt(tt) {
+      const jt = Math.sin(tt / 80),
+        bt = tt => {
+          if (tt <= 0) return 0;
+          if (tt > 1) return 1;
+          let jt = 0;
+          const bt = [1, 7, 21, 35, 35, 21, 7, 1];
+          for (let dt = 0; dt < bt.length; dt++) {
+            jt += (dt % 2 === 0 ? 1 : -1) * bt[dt] * Math.pow(tt, 2 + dt) / (2 + dt)
           }
-          return 72 * wb
+          return 72 * jt
         },
-        eb = .3 - .78 * wb,
-        Hb = .5 - .78 * wb,
-        pb = .6 - .7 * wb,
-        Vb = .8 - .6 * wb;
-      let gb = Mb(eb),
-        lb = Mb(Hb) - gb,
-        Lb = Mb(pb) - lb - gb,
-        Ib = Mb(Vb) - Lb - lb - gb;
-      eb < .041 && (lb /= 1 - gb, Lb /= 1 - gb, Ib /= 1 - gb, gb = 0), Hb < .041 && (gb /= 1 - lb, Lb /= 1 - lb, Ib /= 1 - lb, lb = 0), pb < .041 && (gb /= 1 - Lb, lb /= 1 - Lb, Ib /= 1 - Lb, Lb = 0), Vb < .041 && (gb /= 1 - Ib, lb /= 1 - Ib, Lb /= 1 - Ib, Ib = 0);
+        dt = .3 - .78 * jt,
+        qt = .5 - .78 * jt,
+        Kt = .6 - .7 * jt,
+        Wt = .8 - .6 * jt;
+      let Dt = bt(dt),
+        Qt = bt(qt) - Dt,
+        Ct = bt(Kt) - Qt - Dt,
+        Jt = bt(Wt) - Ct - Qt - Dt;
+      dt < .041 && (Qt /= 1 - Dt, Ct /= 1 - Dt, Jt /= 1 - Dt, Dt = 0), qt < .041 && (Dt /= 1 - Qt, Ct /= 1 - Qt, Jt /= 1 - Qt, Qt = 0), Kt < .041 && (Dt /= 1 - Ct, Qt /= 1 - Ct, Jt /= 1 - Ct, Ct = 0), Wt < .041 && (Dt /= 1 - Jt, Qt /= 1 - Jt, Ct /= 1 - Jt, Jt = 0);
       return {
-        commonProb: gb,
-        uncommonProb: lb,
-        rareProb: Lb,
-        epicProb: Ib,
-        legendaryProb: 1 - (Ib + Lb + lb + gb)
+        commonProb: Dt,
+        uncommonProb: Qt,
+        rareProb: Ct,
+        epicProb: Jt,
+        legendaryProb: 1 - (Jt + Ct + Qt + Dt)
       }
     }
 
-    function Ub(bb, wb) {
+    function pt(tt, jt) {
       const {
-        min: Mb,
-        max: Hb
-      } = gb[bb][wb], pb = eb.e.sampleUniformIntDistribution(Mb, Hb, "includeMax");
+        min: bt,
+        max: qt
+      } = Dt[tt][jt], Kt = dt.e.sampleUniformIntDistribution(bt, qt, "includeMax");
       return {
-        ...Ob(pb),
-        level: pb
+        ...Vt(Kt),
+        level: Kt
       }
     }
   },
-  35298: () => {},
-  35387: () => {},
-  14099: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAaUlEQVR4AWyOQQ6AIAwECwGNr/HkYzz4Hy9+WEkq01BDDCRDy3ZbGo9rU2c/V+1Bj9JOeW7RokaTBO0zpDxJXmYJKXjdohlwOqbWi4YaJFIgcYEIaGAT+JvHCDNQ8El9ziQz/BdzE00vAAAA//+cTXaSAAAABklEQVQDAHI9N5g1NM74AAAAAElFTkSuQmCC"
+  35424: () => {},
+  35524: () => {},
+  13903: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAaUlEQVR4AWyOQQ6AIAwECwGNr/HkYzz4Hy9+WEkq01BDDCRDy3ZbGo9rU2c/V+1Bj9JOeW7RokaTBO0zpDxJXmYJKXjdohlwOqbWi4YaJFIgcYEIaGAT+JvHCDNQ8El9ziQz/BdzE00vAAAA//+cTXaSAAAABklEQVQDAHI9N5g1NM74AAAAAElFTkSuQmCC"
   },
-  15258: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAAXNSR0IArs4c6QAAAGBJREFUGJVNjjEOxEAIA+dW22Rpk2+nSndPZFtMewU6FBdIjJHx536+ABARUl7XCbjvyV9mJqX7BtY6RkS0t9bRc0op5ZuaGTAqtPZCpfG+AqSs8FFlulh7s6j7rh9d9wclFjd0V4Z2HAAAAABJRU5ErkJggg=="
+  15089: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAAXNSR0IArs4c6QAAAGBJREFUGJVNjjEOxEAIA+dW22Rpk2+nSndPZFtMewU6FBdIjJHx536+ABARUl7XCbjvyV9mJqX7BtY6RkS0t9bRc0op5ZuaGTAqtPZCpfG+AqSs8FFlulh7s6j7rh9d9wclFjd0V4Z2HAAAAABJRU5ErkJggg=="
   },
-  16665: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAbUlEQVR4nESOSwqAMAxEow0pive/gIcTBBdSsZh+NG20DlnkM8MLhnXuzHSnAwBaI8LIV2RXOiIkaGfMKfXGyByZparbyQZpGNUV/KaHGrWowZKVgSx8Qr8vzdXgAkYFCIn9mZP7E8pQ1Q9fzAMAAP//PTNTFgAAAAZJREFUAwAk1D9dXrbJngAAAABJRU5ErkJggg=="
+  16556: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAbUlEQVR4nESOSwqAMAxEow0pive/gIcTBBdSsZh+NG20DlnkM8MLhnXuzHSnAwBaI8LIV2RXOiIkaGfMKfXGyByZparbyQZpGNUV/KaHGrWowZKVgSx8Qr8vzdXgAkYFCIn9mZP7E8pQ1Q9fzAMAAP//PTNTFgAAAAZJREFUAwAk1D9dXrbJngAAAABJRU5ErkJggg=="
   },
-  17203: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAAXNSR0IArs4c6QAAAE1JREFUGJVNjsEOwDAIQp/GZv3/j+xx5zVbsh0wZFxEImCsc88RRwHsB5OaI8SA636hjwosNXSUWuRTphxp5iahHX+pozQs+Yt0rU1SPg0CIfgDMgomAAAAAElFTkSuQmCC"
+  17044: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAAXNSR0IArs4c6QAAAE1JREFUGJVNjsEOwDAIQp/GZv3/j+xx5zVbsh0wZFxEImCsc88RRwHsB5OaI8SA636hjwosNXSUWuRTphxp5iahHX+pozQs+Yt0rU1SPg0CIfgDMgomAAAAAElFTkSuQmCC"
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

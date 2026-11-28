@@ -1,701 +1,701 @@
 export const id = 281;
 export const ids = [281];
 export const modules = {
-  42714: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => pb,
-      g: () => Vb
+  42869: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Kt,
+      e: () => Wt
     });
-    var eb = Mb(2150);
-    let Hb = !1;
+    var dt = bt(2067);
+    let qt = !1;
 
-    function pb() {
-      Hb = !0
+    function Kt() {
+      qt = !0
     }
 
-    function Vb() {
-      Hb && (Hb = !1, (0, eb.d)())
+    function Wt() {
+      qt && (qt = !1, (0, dt.b)())
     }
   },
-  42561: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      C: () => yb,
-      D: () => Jb,
-      F: () => cb,
-      I: () => Wb,
-      M: () => Db,
-      Q: () => ib,
-      R: () => ab,
-      T: () => Zb,
-      b: () => ub,
-      e: () => Nb,
-      g: () => rb,
-      j: () => db,
-      k: () => Rb,
-      m: () => Kb,
-      p: () => Sb,
-      t: () => Yb,
-      x: () => Ab,
-      y: () => fb
+  42724: (tt, jt, bt) => {
+    bt.d(jt, {
+      B: () => et,
+      C: () => mt,
+      D: () => ft,
+      H: () => Gt,
+      I: () => Ht,
+      L: () => Ut,
+      N: () => Mt,
+      R: () => Et,
+      S: () => Xt,
+      U: () => st,
+      d: () => Ft,
+      h: () => ht,
+      l: () => Ot,
+      m: () => yt,
+      p: () => St,
+      r: () => vt,
+      v: () => xt,
+      z: () => ct
     });
-    var eb = Mb(1549),
-      Hb = Mb(29),
-      pb = Mb(1373),
-      Vb = Mb(3470),
-      gb = Mb(5706),
-      lb = Mb(5672);
-    let Lb, Ib = !1,
-      Ob = !1,
-      Ub = !1,
-      tb = !1;
-    const Cb = 1300,
-      Eb = 3e3;
-    let Fb = 0,
-      Bb = !1,
-      sb = !1,
-      mb = 0;
-    const hb = 2;
-    let zb = !1,
-      Xb = !1;
-    const xb = new Set,
-      jb = new Set;
+    var dt = bt(1490),
+      qt = bt(19),
+      Kt = bt(1328),
+      Wt = bt(3329),
+      Dt = bt(5609),
+      Qt = bt(5581);
+    let Ct, Jt = !1,
+      Vt = !1,
+      pt = !1,
+      It = !1;
+    const Tt = 1300,
+      nt = 3e3;
+    let ot = 0,
+      rt = !1,
+      it = !1,
+      Rt = 0;
+    const zt = 2;
+    let lt = !1,
+      Bt = !1;
+    const Yt = new Set,
+      Nt = new Set;
 
-    function Kb() {
-      return Ib
+    function vt() {
+      return Jt
     }
 
-    function rb() {
-      return sb
+    function Ot() {
+      return it
     }
 
-    function Rb() {
-      return Xb
+    function St() {
+      return Bt
     }
 
-    function Db() {
-      return (0, pb.B)() && !Xb
+    function Mt() {
+      return (0, Kt.z)() && !Bt
     }
 
-    function cb(bb) {
-      let wb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      if (bb !== Xb) {
-        Xb = bb;
-        for (const bb of [...jb]) bb(Xb);
-        wb && ab()
+    function Ht(tt) {
+      let jt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      if (tt !== Bt) {
+        Bt = tt;
+        for (const tt of [...Nt]) tt(Bt);
+        jt && Xt()
       }
     }
 
-    function Yb(bb) {
-      return jb.add(bb), () => {
-        jb.delete(bb)
+    function ct(tt) {
+      return Nt.add(tt), () => {
+        Nt.delete(tt)
       }
     }
 
-    function Zb() {
-      (0, gb.h)(Vb.y.Menu, (0, pb.B)() ? 0 : Vb.y.Menu)
+    function st() {
+      (0, Dt.i)(Wt.s.Menu, (0, Kt.z)() ? 0 : Wt.s.Menu)
     }
 
-    function fb() {
-      sb = !1, mb = 0, Zb(), ab()
+    function mt() {
+      it = !1, Rt = 0, st(), Xt()
     }
 
-    function Ab(bb) {
-      return xb.add(bb), () => {
-        xb.delete(bb)
+    function et(tt) {
+      return Yt.add(tt), () => {
+        Yt.delete(tt)
       }
     }
 
-    function Wb(bb) {
-      Ob = !1, bb !== Ib && (Ib = bb, tb = !1, clearTimeout(Lb), Ub = !Ib && zb, Ib ? (Bb = !1, sb = !1, mb = 0) : Db() && !zb && (sb = !0), zb = !1, Ib && !Db() && nb(), ob(), Ub && ab())
+    function Ut(tt) {
+      Vt = !1, tt !== Jt && (Jt = tt, It = !1, clearTimeout(Ct), pt = !Jt && lt, Jt ? (rt = !1, it = !1, Rt = 0) : Mt() && !lt && (it = !0), lt = !1, Jt && !Mt() && kt(), wt(), pt && Xt())
     }
 
-    function Jb(bb) {
-      bb !== Bb && (Bb = bb, bb || ab())
+    function Gt(tt) {
+      tt !== rt && (rt = tt, tt || Xt())
     }
 
-    function Sb() {
-      Ob = !1, tb || !0 !== Gb() || (tb = !0, clearTimeout(Lb), Lb = setTimeout(vb, Cb))
+    function xt() {
+      Vt = !1, It || !0 !== ut() || (It = !0, clearTimeout(Ct), Ct = setTimeout(Zt, Tt))
     }
 
-    function Nb() {
-      return (!Ob || performance.now() - Fb > Eb) && (Ob = (0, lb.O)().lockPointer(), Fb = performance.now()), Ob
+    function ht() {
+      return (!Vt || performance.now() - ot > nt) && (Vt = (0, Qt.H)().lockPointer(), ot = performance.now()), Vt
     }
 
-    function vb() {
-      Qb() && qb() && Nb()
+    function Zt() {
+      Pt() && gt() && ht()
     }
 
-    function Qb() {
-      return Db() && !Ib && !Bb && !(0, eb.j)()
+    function Pt() {
+      return Mt() && !Jt && !rt && !(0, dt.i)()
     }
 
-    function Gb() {
-      var bb;
-      return "undefined" === typeof navigator || null === (bb = navigator.userActivation) || void 0 === bb ? void 0 : bb.isActive
+    function ut() {
+      var tt;
+      return "undefined" === typeof navigator || null === (tt = navigator.userActivation) || void 0 === tt ? void 0 : tt.isActive
     }
 
-    function qb() {
-      return Ub && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || !1 !== Gb()
+    function gt() {
+      return pt && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || !1 !== ut()
     }
 
-    function ab() {
-      Db() ? Qb() && !sb && qb() && Nb() : Ib && !zb && nb()
+    function Xt() {
+      Mt() ? Pt() && !it && gt() && ht() : Jt && !lt && kt()
     }
 
-    function ib() {
-      sb ? navigator.vendor.startsWith("Apple") ? Pb() : mb = hb : ab()
+    function Et() {
+      it ? navigator.vendor.startsWith("Apple") ? Lt() : Rt = zt : Xt()
     }
 
-    function ub() {
-      mb > 0 && 0 === --mb && Pb()
+    function Ft() {
+      Rt > 0 && 0 === --Rt && Lt()
     }
 
-    function db() {
-      mb = 0
+    function yt() {
+      Rt = 0
     }
 
-    function Pb() {
-      Qb() && !0 === Gb() && Nb()
+    function Lt() {
+      Pt() && !0 === ut() && ht()
     }
 
-    function nb() {
-      zb = !0, (0, lb.O)().unlockPointer()
+    function kt() {
+      lt = !0, (0, Qt.H)().unlockPointer()
     }
 
-    function yb() {
-      Ob = !1, Ub = !1, tb = !1, clearTimeout(Lb), Bb = !1, sb = !1, mb = 0, zb = !1;
-      const bb = Ib;
-      Ib = !1, bb && ob()
+    function ft() {
+      Vt = !1, pt = !1, It = !1, clearTimeout(Ct), rt = !1, it = !1, Rt = 0, lt = !1;
+      const tt = Jt;
+      Jt = !1, tt && wt()
     }
 
-    function ob() {
-      for (const bb of [...xb]) bb(Ib);
-      Hb.k.iI("pointerLockUpdate", Ib)
+    function wt() {
+      for (const tt of [...Yt]) tt(Jt);
+      qt.k.kC("pointerLockUpdate", Jt)
     }
   },
-  42535: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Ub,
-      e: () => gb,
-      i: () => Ob,
-      m: () => Lb,
-      o: () => Vb,
-      p: () => Ib,
-      s: () => lb
+  42702: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => pt,
+      e: () => Dt,
+      g: () => Vt,
+      k: () => Ct,
+      n: () => Wt,
+      o: () => Jt,
+      r: () => Qt
     });
-    let eb = null,
-      Hb = null,
-      pb = null;
+    let dt = null,
+      qt = null,
+      Kt = null;
 
-    function Vb(bb) {
-      eb = bb
+    function Wt(tt) {
+      dt = tt
     }
 
-    function gb() {
-      return eb
+    function Dt() {
+      return dt
     }
 
-    function lb(bb) {
-      Hb = bb
+    function Qt(tt) {
+      qt = tt
     }
 
-    function Lb() {
-      return Hb
+    function Ct() {
+      return qt
     }
 
-    function Ib(bb) {
-      pb = bb
+    function Jt(tt) {
+      Kt = tt
     }
 
-    function Ob() {
-      return pb
+    function Vt() {
+      return Kt
     }
 
-    function Ub() {
-      var bb, wb;
-      return !0 === (null === (bb = Hb) || void 0 === bb || null === (wb = bb.currentViewer) || void 0 === wb ? void 0 : wb.inPlayback)
+    function pt() {
+      var tt, jt;
+      return !0 === (null === (tt = qt) || void 0 === tt || null === (jt = tt.currentViewer) || void 0 === jt ? void 0 : jt.inPlayback)
     }
   },
-  42705: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Vb,
-      d: () => pb,
-      g: () => gb
+  42864: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Wt,
+      c: () => Kt,
+      f: () => Dt
     });
-    var eb = Mb(42253),
-      Hb = Mb(42263);
+    var dt = bt(42419),
+      qt = bt(42435);
 
-    function pb(bb) {
-      if (bb.queries.drawCensus() < eb.tb.BYTES) return null;
-      const wb = bb.memoryData(bb.scratch(), eb.tb.BYTES, 4, "the draw census");
-      return null === wb ? null : {
-        terrainOpaque: eb.tb.terrainOpaque(wb, 0),
-        terrainTransparent: eb.tb.terrainTransparent(wb, 0),
-        terrainPack: eb.tb.terrainPack(wb, 0),
-        earthSky: eb.tb.earthSky(wb, 0),
-        skyMeshes: eb.tb.skyMeshes(wb, 0),
-        regular: eb.tb.regular(wb, 0),
-        thin: eb.tb.thin(wb, 0),
-        line: eb.tb.line(wb, 0),
-        text: eb.tb.text(wb, 0),
-        particles: eb.tb.particles(wb, 0),
-        terrainParts: eb.tb.terrainParts(wb, 0),
-        terrainCompiling: eb.tb.terrainCompiling(wb, 0),
-        ringCopiesMax: eb.tb.ringCopiesMax(wb, 0),
-        ringBusyWrites: eb.tb.ringBusyWrites(wb, 0)
+    function Kt(tt) {
+      if (tt.queries.drawCensus() < dt.Hb.BYTES) return null;
+      const jt = tt.memoryData(tt.scratch(), dt.Hb.BYTES, 4, "the draw census");
+      return null === jt ? null : {
+        terrainOpaque: dt.Hb.terrainOpaque(jt, 0),
+        terrainTransparent: dt.Hb.terrainTransparent(jt, 0),
+        terrainPack: dt.Hb.terrainPack(jt, 0),
+        earthSky: dt.Hb.earthSky(jt, 0),
+        skyMeshes: dt.Hb.skyMeshes(jt, 0),
+        regular: dt.Hb.regular(jt, 0),
+        thin: dt.Hb.thin(jt, 0),
+        line: dt.Hb.line(jt, 0),
+        text: dt.Hb.text(jt, 0),
+        particles: dt.Hb.particles(jt, 0),
+        terrainParts: dt.Hb.terrainParts(jt, 0),
+        terrainCompiling: dt.Hb.terrainCompiling(jt, 0),
+        ringCopiesMax: dt.Hb.ringCopiesMax(jt, 0),
+        ringBusyWrites: dt.Hb.ringBusyWrites(jt, 0)
       }
     }
 
-    function Vb(bb) {
+    function Wt(tt) {
       const {
-        terrainOpaque: wb,
-        terrainTransparent: Mb,
-        earthSky: eb,
-        skyMeshes: Hb,
-        regular: pb,
-        thin: Vb,
-        line: gb,
-        text: lb,
-        particles: Lb
-      } = bb;
-      return wb + Mb + eb + Hb + pb + Vb + gb + lb + Lb
+        terrainOpaque: jt,
+        terrainTransparent: bt,
+        earthSky: dt,
+        skyMeshes: qt,
+        regular: Kt,
+        thin: Wt,
+        line: Dt,
+        text: Qt,
+        particles: Ct
+      } = tt;
+      return jt + bt + dt + qt + Kt + Wt + Dt + Qt + Ct
     }
 
-    function gb() {
-      const bb = (0, Hb.m)();
-      return !0 === (null === bb || void 0 === bb ? void 0 : bb.isCoreRunning) ? function(bb) {
-        const wb = pb(bb);
-        if (null === wb) return [];
+    function Dt() {
+      const tt = (0, qt.k)();
+      return !0 === (null === tt || void 0 === tt ? void 0 : tt.isCoreRunning) ? function(tt) {
+        const jt = Kt(tt);
+        if (null === jt) return [];
         const {
-          terrainOpaque: Mb,
-          terrainTransparent: eb,
-          terrainPack: Hb,
-          earthSky: gb,
-          skyMeshes: lb,
-          regular: Lb,
-          thin: Ib,
-          line: Ob,
-          text: Ub,
-          particles: tb
-        } = wb;
+          terrainOpaque: bt,
+          terrainTransparent: dt,
+          terrainPack: qt,
+          earthSky: Dt,
+          skyMeshes: Qt,
+          regular: Ct,
+          thin: Jt,
+          line: Vt,
+          text: pt,
+          particles: It
+        } = jt;
         return [{
           label: "Drawn",
-          value: `${Vb(wb)}`
+          value: `${Wt(jt)}`
         }, {
           label: "Terrain",
-          value: `${Mb} opaque / ${eb} transparent (${Hb} shader pack)`
+          value: `${bt} opaque / ${dt} transparent (${qt} shader pack)`
         }, {
           label: "Meshes / Thin bases",
-          value: `${Lb} / ${Ib}`
+          value: `${Ct} / ${Jt}`
         }, {
           label: "Text / Lines",
-          value: `${Ub} / ${Ob}`
+          value: `${pt} / ${Vt}`
         }, {
           label: "Sky / Particles",
-          value: `${gb+lb} / ${tb}`
+          value: `${Dt+Qt} / ${It}`
         }]
-      }(bb.api) : []
+      }(tt.api) : []
     }
   },
-  42688: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Cb,
-      f: () => Ub,
-      j: () => tb
+  42844: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Tt,
+      h: () => pt,
+      k: () => It
     });
-    var eb = Mb(2153),
-      Hb = Mb(1382),
-      pb = Mb(42263),
-      Vb = Mb(42274),
-      gb = Mb(42277),
-      lb = Mb(42295);
-    const Lb = new Hb.b;
-    let Ib = !1;
+    var dt = bt(2073),
+      qt = bt(1333),
+      Kt = bt(42435),
+      Wt = bt(42456),
+      Dt = bt(42463),
+      Qt = bt(42483);
+    const Ct = new qt.c;
+    let Jt = !1;
 
-    function Ob(bb) {
-      const wb = (0, pb.m)();
-      return null !== wb && +bb === wb.api.localId
+    function Vt(tt) {
+      const jt = (0, Kt.k)();
+      return null !== jt && +tt === jt.api.localId
     }
 
-    function Ub() {
-      Ib || (Ib = !0, (0, lb.m)(Vb.l, (bb => {
-        var wb, Mb;
-        const eb = (0, gb.d)(Vb.l, bb);
-        if (!(0, gb.c)(eb)) return;
-        const Hb = eb;
-        Ob(Hb.bV) && tb(Hb.wV, {
-          icon: Hb.eV,
-          level: Hb.pV,
-          displayName: null !== (wb = Hb.MV) && void 0 !== wb ? wb : null,
-          durationMs: null !== (Mb = Hb.HV) && void 0 !== Mb ? Mb : null
+    function pt() {
+      Jt || (Jt = !0, (0, Qt.m)(Wt.n, (tt => {
+        var jt, bt;
+        const dt = (0, Dt.f)(Wt.n, tt);
+        if (!(0, Dt.d)(dt)) return;
+        const qt = dt;
+        Vt(qt.AK) && It(qt.tW, {
+          icon: qt.bW,
+          level: qt.qW,
+          displayName: null !== (jt = qt.jW) && void 0 !== jt ? jt : null,
+          durationMs: null !== (bt = qt.dW) && void 0 !== bt ? bt : null
         })
-      })), (0, lb.m)(Vb.M, (bb => {
-        const wb = (0, gb.d)(Vb.M, bb);
-        if (!(0, gb.c)(wb)) return;
-        const Mb = wb;
-        Ob(Mb.bV) && eb.d.remove(Mb.wV)
-      })), (0, lb.f)((() => {
-        eb.d.clear()
+      })), (0, Qt.m)(Wt.T, (tt => {
+        const jt = (0, Dt.f)(Wt.T, tt);
+        if (!(0, Dt.d)(jt)) return;
+        const bt = jt;
+        Vt(bt.AK) && dt.e.remove(bt.tW)
+      })), (0, Qt.g)((() => {
+        dt.e.clear()
       })))
     }
 
-    function tb(bb, wb) {
-      eb.d.update(bb, wb), Lb.forEach((wb => {
-        wb(bb)
+    function It(tt, jt) {
+      dt.e.update(tt, jt), Ct.forEach((jt => {
+        jt(tt)
       }))
     }
-    const Cb = {
+    const Tt = {
       localEffectUpdated: {
-        watch: bb => Lb.add(bb)
+        watch: tt => Ct.add(tt)
       }
     }
   },
-  42691: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Ib
+  42849: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Jt
     });
-    var eb = Mb(5685),
-      Hb = Mb(5678),
-      pb = Mb(42284),
-      Vb = Mb(42295);
-    const gb = new Set(eb.Q),
-      lb = eb.Q.map((bb => (new TextEncoder).encode(bb))),
-      Lb = new Map;
+    var dt = bt(5593),
+      qt = bt(5589),
+      Kt = bt(42472),
+      Wt = bt(42483);
+    const Dt = new Set(dt.M),
+      Qt = dt.M.map((tt => (new TextEncoder).encode(tt))),
+      Ct = new Map;
 
-    function Ib(bb, wb) {
-      var Mb;
-      return null === (Mb = Lb.get(bb)) || void 0 === Mb ? void 0 : Mb[wb]
-    }(0, Vb.m)(eb.nc.NewOtherEntitySettings, (bb => {
-      bb.payloadKind === Hb.hc.Msgpack && lb.some((wb => function(bb, wb) {
-        const Mb = wb[0];
-        for (let eb = bb.indexOf(Mb); - 1 !== eb && eb + wb.length <= bb.length; eb = bb.indexOf(Mb, eb + 1)) {
-          let Mb = 1;
-          for (; Mb < wb.length && bb[eb + Mb] === wb[Mb];) Mb++;
-          if (Mb === wb.length) return !0
+    function Jt(tt, jt) {
+      var bt;
+      return null === (bt = Ct.get(tt)) || void 0 === bt ? void 0 : bt[jt]
+    }(0, Wt.m)(dt.kc.NewOtherEntitySettings, (tt => {
+      tt.payloadKind === qt.xc.Msgpack && Qt.some((jt => function(tt, jt) {
+        const bt = jt[0];
+        for (let dt = tt.indexOf(bt); - 1 !== dt && dt + jt.length <= tt.length; dt = tt.indexOf(bt, dt + 1)) {
+          let bt = 1;
+          for (; bt < jt.length && tt[dt + bt] === jt[bt];) bt++;
+          if (bt === jt.length) return !0
         }
         return !1
-      }(bb.payload, wb))) && function(bb) {
-        if (null === bb || "object" !== typeof bb || null === bb.settings || "object" !== typeof bb.settings) return;
-        const wb = String(bb.eId),
-          Mb = bb.settings;
-        let eb = Lb.get(wb);
-        for (const Hb in Mb) {
-          if (!gb.has(Hb)) continue;
-          const bb = Mb[Hb];
-          null === bb || void 0 === bb ? eb && delete eb[Hb] : (eb ??= {}, eb[Hb] = bb)
+      }(tt.payload, jt))) && function(tt) {
+        if (null === tt || "object" !== typeof tt || null === tt.settings || "object" !== typeof tt.settings) return;
+        const jt = String(tt.eId),
+          bt = tt.settings;
+        let dt = Ct.get(jt);
+        for (const qt in bt) {
+          if (!Dt.has(qt)) continue;
+          const tt = bt[qt];
+          null === tt || void 0 === tt ? dt && delete dt[qt] : (dt ??= {}, dt[qt] = tt)
         }
-        eb && Lb.set(wb, eb)
-      }((0, pb.d)(bb.payload))
-    })), (0, Vb.f)((() => {
-      Lb.clear()
+        dt && Ct.set(jt, dt)
+      }((0, Kt.b)(tt.payload))
+    })), (0, Wt.g)((() => {
+      Ct.clear()
     }))
   },
-  42685: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => tb,
-      f: () => Lb,
-      h: () => Ob
+  42839: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => It,
+      d: () => Ct,
+      g: () => Vt
     });
-    var eb = Mb(40306),
-      Hb = Mb(2146),
-      pb = Mb(1382),
-      Vb = Mb(42274),
-      gb = Mb(42277),
-      lb = Mb(42295);
-    const Lb = new eb.c;
-    let Ib = {};
+    var dt = bt(40491),
+      qt = bt(2065),
+      Kt = bt(1333),
+      Wt = bt(42456),
+      Dt = bt(42463),
+      Qt = bt(42483);
+    const Ct = new dt.c;
+    let Jt = {};
 
-    function Ob(bb) {
-      return Ib[bb]
+    function Vt(tt) {
+      return Jt[tt]
     }
-    const Ub = new pb.b;
+    const pt = new Kt.c;
 
-    function tb(bb) {
-      return Ub.add(bb)
+    function It(tt) {
+      return pt.add(tt)
     }
 
-    function Cb(bb) {
-      Ub.callEach(bb, "a roster listener")
-    }(0, lb.m)(Vb.W, (bb => {
-      const wb = (0, gb.d)(Vb.W, bb);
-      if (void 0 === wb) return;
-      const Mb = wb.KH.some((bb => {
+    function Tt(tt) {
+      pt.callEach(tt, "a roster listener")
+    }(0, Qt.m)(Wt.cb, (tt => {
+      const jt = (0, Dt.f)(Wt.cb, tt);
+      if (void 0 === jt) return;
+      const bt = jt.vq.some((tt => {
           let {
-            rH: wb,
-            RH: Mb
-          } = bb;
-          return null !== Mb && Lb.has(wb) && Lb.getName(wb) !== Mb
+            Oq: jt,
+            Sq: bt
+          } = tt;
+          return null !== bt && Ct.has(jt) && Ct.getName(jt) !== bt
         })),
         {
-          added: eb,
-          removed: pb,
-          settingChanges: lb
-        } = Lb.apply(wb),
-        Ib = new Set;
-      for (const Hb of lb)
-        for (const bb in Hb.settings) Ib.add(bb);
-      const Ob = Mb || eb.length > 0 || pb.length > 0;
-      (Ob || Ib.has("hideNameSeed")) && function() {
-        const bb = new Map;
-        for (const wb of Lb.ids()) {
-          const Mb = Lb.getName(wb),
-            eb = Lb.getSetting(wb, "hideNameSeed");
-          void 0 !== Mb && void 0 !== eb && null !== eb && bb.set(Mb, eb)
+          added: dt,
+          removed: Kt,
+          settingChanges: Qt
+        } = Ct.apply(jt),
+        Jt = new Set;
+      for (const qt of Qt)
+        for (const tt in qt.settings) Jt.add(tt);
+      const Vt = bt || dt.length > 0 || Kt.length > 0;
+      (Vt || Jt.has("hideNameSeed")) && function() {
+        const tt = new Map;
+        for (const jt of Ct.ids()) {
+          const bt = Ct.getName(jt),
+            dt = Ct.getSetting(jt, "hideNameSeed");
+          void 0 !== bt && void 0 !== dt && null !== dt && tt.set(bt, dt)
         }
-        Hb.d.replaceAll(bb)
-      }(), Cb({
+        qt.d.replaceAll(tt)
+      }(), Tt({
         kind: "roster",
-        members: Ob,
-        settings: Ib
+        members: Vt,
+        settings: Jt
       })
-    })), (0, lb.m)(Vb.L, (bb => {
-      const wb = (0, gb.d)(Vb.L, bb);
-      if (void 0 !== wb) {
+    })), (0, Qt.m)(Wt.Q, (tt => {
+      const jt = (0, Dt.f)(Wt.Q, tt);
+      if (void 0 !== jt) {
         for (const {
-            VH: bb,
-            gH: Mb,
-            lH: eb
+            Dq: tt,
+            aq: bt,
+            Qq: dt
           }
-          of wb) Ib[bb] = {
-          ...Ib[bb],
-          [Mb]: eb
+          of jt) Jt[tt] = {
+          ...Jt[tt],
+          [bt]: dt
         };
-        Cb({
+        Tt({
           kind: "cosmetics",
-          updates: wb
+          updates: jt
         })
       }
-    })), (0, lb.f)((() => {
-      Lb.clear(), Ib = {}, Hb.d.clear(), Cb({
+    })), (0, Qt.g)((() => {
+      Ct.clear(), Jt = {}, qt.d.clear(), Tt({
         kind: "reset"
       })
-    })), (0, lb.i)((() => {
-      Lb.clear(), Cb({
+    })), (0, Qt.i)((() => {
+      Ct.clear(), Tt({
         kind: "reset"
       })
     }))
   },
-  42699: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Rb,
-      e: () => Fb,
-      f: () => Zb,
-      j: () => fb
+  42856: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => St,
+      f: () => ot,
+      i: () => st,
+      k: () => mt
     });
-    var eb = Mb(1333),
-      Hb = Mb(648),
-      pb = Mb(110),
-      Vb = Mb(5685),
-      gb = Mb(42253),
-      lb = Mb(42272),
-      Lb = Mb(42263),
-      Ib = Mb(42691),
-      Ob = Mb(42685),
-      Ub = Mb(42277),
-      tb = Mb(42295);
+    var dt = bt(1295),
+      qt = bt(635),
+      Kt = bt(75),
+      Wt = bt(5593),
+      Dt = bt(42419),
+      Qt = bt(42454),
+      Ct = bt(42435),
+      Jt = bt(42849),
+      Vt = bt(42839),
+      pt = bt(42463),
+      It = bt(42483);
 
-    function Cb(bb) {
+    function Tt(tt) {
       let {
-        deadEId: wb,
-        killerEId: Mb,
-        killerLifeformType: eb,
-        withItem: Hb,
-        killstreak: pb
-      } = bb;
+        deadEId: jt,
+        killerEId: bt,
+        killerLifeformType: dt,
+        withItem: qt,
+        killstreak: Kt
+      } = tt;
       return {
-        killer: hb({
-          eId: Mb,
-          lifeformType: eb
+        killer: zt({
+          eId: bt,
+          lifeformType: dt
         }),
-        victim: hb({
-          eId: wb
+        victim: zt({
+          eId: jt
         }),
-        withItem: Hb,
-        killstreak: pb
+        withItem: qt,
+        killstreak: Kt
       }
     }
 
-    function Eb(bb) {
+    function nt(tt) {
       let {
-        killer: wb,
-        victim: Mb,
-        withItem: eb
-      } = bb;
+        killer: jt,
+        victim: bt,
+        withItem: dt
+      } = tt;
       return {
-        killer: hb(wb),
-        victim: hb(Mb),
-        withItem: eb,
+        killer: zt(jt),
+        victim: zt(bt),
+        withItem: dt,
         killstreak: 0
       }
     }
 
-    function Fb(bb) {
-      jb && rb((() => "killed" === bb.kind ? Cb(bb.body) : Eb(bb.body)))
+    function ot(tt) {
+      Nt && Ot((() => "killed" === tt.kind ? Tt(tt.body) : nt(tt.body)))
     }
-    const Bb = "#2727f1",
-      sb = "#912c2c";
+    const rt = "#2727f1",
+      it = "#912c2c";
 
-    function mb(bb, wb) {
-      var Mb;
-      return Ob.f.has(bb) ? null === (Mb = Ob.f.getSettings(bb)) || void 0 === Mb ? void 0 : Mb[wb] : (0, Ib.e)(bb, wb)
+    function Rt(tt, jt) {
+      var bt;
+      return Vt.d.has(tt) ? null === (bt = Vt.d.getSettings(tt)) || void 0 === bt ? void 0 : bt[jt] : (0, Jt.c)(tt, jt)
     }
 
-    function hb(bb) {
-      var wb, Mb, Vb, gb, Ib;
+    function zt(tt) {
+      var jt, bt, Wt, Dt, Jt;
       let {
-        eId: Ub,
-        name: tb,
-        colour: Cb,
-        lifeformType: Eb
-      } = bb;
-      if (void 0 === Ub || null === Ub || "" === Ub) {
-        const bb = tb || null;
+        eId: pt,
+        name: It,
+        colour: Tt,
+        lifeformType: nt
+      } = tt;
+      if (void 0 === pt || null === pt || "" === pt) {
+        const tt = It || null;
         return {
           id: null,
-          shownName: bb,
-          lifeformType: null === bb && null !== Eb && void 0 !== Eb ? Eb : null,
-          colour: Cb || null,
+          shownName: tt,
+          lifeformType: null === tt && null !== nt && void 0 !== nt ? nt : null,
+          colour: Tt || null,
           local: !1,
           realName: null
         }
       }
-      const Fb = String(Ub),
-        hb = null === (wb = (0, Lb.m)()) || void 0 === wb ? void 0 : wb.api,
-        zb = void 0 !== hb && String(hb.localId) === Fb,
-        Xb = null !== (Mb = Ob.f.getName(Fb)) && void 0 !== Mb ? Mb : null,
-        xb = null !== (Vb = mb(Fb, "hideNameSeed")) && void 0 !== Vb ? Vb : null;
-      let jb = null === Xb ? null : (0, eb.b)(Xb, !pb.featureFlags.canSeeRealPlayerNames, xb) || null,
-        Kb = null;
-      if (null === jb && void 0 !== hb) {
-        const bb = hb.getEntityType(Fb);
-        "Player" !== bb && (jb = (0, lb.l)(hb, +Fb) || null), Kb = Hb.j.includes(bb) ? bb : null
+      const ot = String(pt),
+        zt = null === (jt = (0, Ct.k)()) || void 0 === jt ? void 0 : jt.api,
+        lt = void 0 !== zt && String(zt.localId) === ot,
+        Bt = null !== (bt = Vt.d.getName(ot)) && void 0 !== bt ? bt : null,
+        Yt = null !== (Wt = Rt(ot, "hideNameSeed")) && void 0 !== Wt ? Wt : null;
+      let Nt = null === Bt ? null : (0, dt.d)(Bt, !Kt.featureFlags.canSeeRealPlayerNames, Yt) || null,
+        vt = null;
+      if (null === Nt && void 0 !== zt) {
+        const tt = zt.getEntityType(ot);
+        "Player" !== tt && (Nt = (0, Qt.h)(zt, +ot) || null), vt = qt.l.includes(tt) ? tt : null
       }
       return {
-        id: Fb,
-        shownName: jb,
-        lifeformType: null === jb && null !== (gb = null !== (Ib = Kb) && void 0 !== Ib ? Ib : Eb) && void 0 !== gb ? gb : null,
-        colour: Cb || mb(Fb, "killfeedColour") || (zb ? Bb : sb),
-        local: zb,
-        realName: Xb
+        id: ot,
+        shownName: Nt,
+        lifeformType: null === Nt && null !== (Dt = null !== (Jt = vt) && void 0 !== Jt ? Jt : nt) && void 0 !== Dt ? Dt : null,
+        colour: Tt || Rt(ot, "killfeedColour") || (lt ? rt : it),
+        local: lt,
+        realName: Bt
       }
     }
-    const zb = 32;
-    let Xb = [],
-      xb = null,
-      jb = !1,
-      Kb = !1;
+    const lt = 32;
+    let Bt = [],
+      Yt = null,
+      Nt = !1,
+      vt = !1;
 
-    function rb(bb) {
-      null === xb ? (Xb.length === zb && Xb.shift(), Xb.push(bb)) : xb(bb())
+    function Ot(tt) {
+      null === Yt ? (Bt.length === lt && Bt.shift(), Bt.push(tt)) : Yt(tt())
     }
 
-    function Rb() {
-      Kb || (Kb = !0, (0, tb.m)(Vb.nc.PlayerKilled, (bb => {
-        const wb = (0, Ub.g)(bb);
-        (0, Ub.c)(wb) && rb((() => Cb(wb)))
-      })), (0, tb.m)(Vb.nc.CustomKillfeed, (bb => {
-        const wb = (0, Ub.g)(bb);
-        (0, Ub.c)(wb) && (0, Ub.c)(wb.killer) && (0, Ub.c)(wb.victim) && rb((() => Eb(wb)))
-      })), (0, tb.f)((() => {
-        Xb = []
+    function St() {
+      vt || (vt = !0, (0, It.m)(Wt.kc.PlayerKilled, (tt => {
+        const jt = (0, pt.i)(tt);
+        (0, pt.d)(jt) && Ot((() => Tt(jt)))
+      })), (0, It.m)(Wt.kc.CustomKillfeed, (tt => {
+        const jt = (0, pt.i)(tt);
+        (0, pt.d)(jt) && (0, pt.d)(jt.killer) && (0, pt.d)(jt.victim) && Ot((() => nt(jt)))
+      })), (0, It.g)((() => {
+        Bt = []
       })))
     }
-    const Db = Object.freeze([0, 0, 0]),
-      cb = [0, 0, 0],
-      Yb = [0, 0, 0],
-      Zb = {
+    const Mt = Object.freeze([0, 0, 0]),
+      Ht = [0, 0, 0],
+      ct = [0, 0, 0],
+      st = {
         kill: {
-          watch(bb) {
-            if (jb = !0, 0 === Xb.length) return xb = bb, () => {
-              jb = !1, xb = null
+          watch(tt) {
+            if (Nt = !0, 0 === Bt.length) return Yt = tt, () => {
+              Nt = !1, Yt = null
             };
-            const wb = setTimeout((() => {
-              const wb = Xb;
-              Xb = [], xb = bb;
-              for (const eb of wb) try {
-                bb(eb())
-              } catch (Mb) {
-                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", Mb)
+            const jt = setTimeout((() => {
+              const jt = Bt;
+              Bt = [], Yt = tt;
+              for (const dt of jt) try {
+                tt(dt())
+              } catch (bt) {
+                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", bt)
               }
             }), 0);
             return () => {
-              clearTimeout(wb), jb = !1, xb = null
+              clearTimeout(jt), Nt = !1, Yt = null
             }
           }
         }
       },
-      fb = {
+      mt = {
         localPos() {
-          const bb = (0, Lb.m)();
-          if (null === bb) return Db;
-          const wb = bb.api.apiView;
-          for (let Mb = 0; Mb < 3; Mb++) cb[Mb] = gb.q.localPos(wb, 0, Mb);
-          return cb
+          const tt = (0, Ct.k)();
+          if (null === tt) return Mt;
+          const jt = tt.api.apiView;
+          for (let bt = 0; bt < 3; bt++) Ht[bt] = Dt.u.localPos(jt, 0, bt);
+          return Ht
         },
         targetedBlockPos() {
-          const bb = (0, Lb.m)();
-          if (null === bb || gb.q.targetBlockId(bb.api.apiView, 0) === gb.Tc) return null;
-          for (let wb = 0; wb < 3; wb++) Yb[wb] = gb.q.targetBlock(bb.api.apiView, 0, wb);
-          return Yb
+          const tt = (0, Ct.k)();
+          if (null === tt || Dt.u.targetBlockId(tt.api.apiView, 0) === Dt.kd) return null;
+          for (let jt = 0; jt < 3; jt++) ct[jt] = Dt.u.targetBlock(tt.api.apiView, 0, jt);
+          return ct
         }
       }
   },
-  40306: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => eb
+  40491: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => dt
     });
-    class eb {
+    class dt {
       constructor() {
         this.members = new Map
       }
-      apply(bb) {
-        const wb = {
+      apply(tt) {
+        const jt = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const eb of bb.KH) {
-          let bb = this.members.get(eb.rH);
-          if (bb || (bb = {
+        for (const dt of tt.vq) {
+          let tt = this.members.get(dt.Oq);
+          if (tt || (tt = {
               name: null,
               settings: {}
-            }, this.members.set(eb.rH, bb), wb.added.push(eb.rH)), null !== eb.RH && (bb.name = eb.RH), null !== eb.DH || eb.cH.length > 0) {
-            const Mb = null === eb.DH ? {} : JSON.parse(eb.DH);
-            Object.assign(bb.settings, Mb);
-            for (const wb of eb.cH) delete bb.settings[wb], Mb[wb] = void 0;
-            wb.settingChanges.push({
-              playerId: eb.rH,
-              settings: Mb
+            }, this.members.set(dt.Oq, tt), jt.added.push(dt.Oq)), null !== dt.Sq && (tt.name = dt.Sq), null !== dt.Mq || dt.Hq.length > 0) {
+            const bt = null === dt.Mq ? {} : JSON.parse(dt.Mq);
+            Object.assign(tt.settings, bt);
+            for (const jt of dt.Hq) delete tt.settings[jt], bt[jt] = void 0;
+            jt.settingChanges.push({
+              playerId: dt.Oq,
+              settings: bt
             })
           }
         }
-        for (const eb of bb.YH) {
-          const bb = this.members.get(eb);
-          var Mb;
-          if (bb) this.members.delete(eb), wb.removed.push({
-            playerId: eb,
-            name: null !== (Mb = bb.name) && void 0 !== Mb ? Mb : void 0
+        for (const dt of tt.cq) {
+          const tt = this.members.get(dt);
+          var bt;
+          if (tt) this.members.delete(dt), jt.removed.push({
+            playerId: dt,
+            name: null !== (bt = tt.name) && void 0 !== bt ? bt : void 0
           })
         }
-        return wb
+        return jt
       }
-      has(bb) {
-        return this.members.has(bb)
+      has(tt) {
+        return this.members.has(tt)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(bb) {
-        var wb, Mb;
-        return null !== (wb = null === (Mb = this.members.get(bb)) || void 0 === Mb ? void 0 : Mb.name) && void 0 !== wb ? wb : void 0
+      getName(tt) {
+        var jt, bt;
+        return null !== (jt = null === (bt = this.members.get(tt)) || void 0 === bt ? void 0 : bt.name) && void 0 !== jt ? jt : void 0
       }
-      getSettings(bb) {
-        var wb;
-        return null === (wb = this.members.get(bb)) || void 0 === wb ? void 0 : wb.settings
+      getSettings(tt) {
+        var jt;
+        return null === (jt = this.members.get(tt)) || void 0 === jt ? void 0 : jt.settings
       }
-      getSetting(bb, wb) {
-        var Mb;
-        return null === (Mb = this.members.get(bb)) || void 0 === Mb ? void 0 : Mb.settings[wb]
+      getSetting(tt, jt) {
+        var bt;
+        return null === (bt = this.members.get(tt)) || void 0 === bt ? void 0 : bt.settings[jt]
       }
       clear() {
         this.members.clear()
@@ -704,4 +704,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,83 +1,83 @@
 export const id = 290;
 export const ids = [290];
 export const modules = {
-  41740: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Ub,
-      g: () => Ob,
-      i: () => lb,
-      m: () => tb,
-      q: () => Lb,
-      r: () => gb,
-      s: () => Ib
+  41873: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => pt,
+      e: () => Vt,
+      g: () => Qt,
+      j: () => It,
+      l: () => Ct,
+      o: () => Dt,
+      r: () => Jt
     });
-    var eb = Mb(39971),
-      Hb = Mb(41742);
+    var dt = bt(40187),
+      qt = bt(41882);
 
-    function pb(bb, wb, Mb, eb) {
-      switch (wb) {
+    function Kt(tt, jt, bt, dt) {
+      switch (jt) {
         case 5120: {
-          let wb = bb.getInt8(Mb);
-          return eb && (wb = Math.max(wb / 127, -1)), wb
+          let jt = tt.getInt8(bt);
+          return dt && (jt = Math.max(jt / 127, -1)), jt
         }
         case 5121: {
-          let wb = bb.getUint8(Mb);
-          return eb && (wb /= 255), wb
+          let jt = tt.getUint8(bt);
+          return dt && (jt /= 255), jt
         }
         case 5122: {
-          let wb = bb.getInt16(Mb, !0);
-          return eb && (wb = Math.max(wb / 32767, -1)), wb
+          let jt = tt.getInt16(bt, !0);
+          return dt && (jt = Math.max(jt / 32767, -1)), jt
         }
         case 5123: {
-          let wb = bb.getUint16(Mb, !0);
-          return eb && (wb /= 65535), wb
+          let jt = tt.getUint16(bt, !0);
+          return dt && (jt /= 65535), jt
         }
         case 5131:
-          return (0, Hb.c)(bb.getUint16(Mb, !0));
+          return (0, qt.c)(tt.getUint16(bt, !0));
         case 5124:
-          return bb.getInt32(Mb, !0);
+          return tt.getInt32(bt, !0);
         case 5125:
-          return bb.getUint32(Mb, !0);
+          return tt.getUint32(bt, !0);
         case 5126:
-          return bb.getFloat32(Mb, !0);
+          return tt.getFloat32(bt, !0);
         default:
-          throw new Error(`Invalid component type ${wb}`)
+          throw new Error(`Invalid component type ${jt}`)
       }
     }
 
-    function Vb(bb, wb, Mb, eb, pb) {
-      switch (wb) {
+    function Wt(tt, jt, bt, dt, Kt) {
+      switch (jt) {
         case 5120:
-          eb && (pb = Math.round(127 * pb)), bb.setInt8(Mb, pb);
+          dt && (Kt = Math.round(127 * Kt)), tt.setInt8(bt, Kt);
           break;
         case 5121:
-          eb && (pb = Math.round(255 * pb)), bb.setUint8(Mb, pb);
+          dt && (Kt = Math.round(255 * Kt)), tt.setUint8(bt, Kt);
           break;
         case 5122:
-          eb && (pb = Math.round(32767 * pb)), bb.setInt16(Mb, pb, !0);
+          dt && (Kt = Math.round(32767 * Kt)), tt.setInt16(bt, Kt, !0);
           break;
         case 5123:
-          eb && (pb = Math.round(65535 * pb)), bb.setUint16(Mb, pb, !0);
+          dt && (Kt = Math.round(65535 * Kt)), tt.setUint16(bt, Kt, !0);
           break;
         case 5131:
-          bb.setUint16(Mb, (0, Hb.i)(pb), !0);
+          tt.setUint16(bt, (0, qt.g)(Kt), !0);
           break;
         case 5124:
-          bb.setInt32(Mb, pb, !0);
+          tt.setInt32(bt, Kt, !0);
           break;
         case 5125:
-          bb.setUint32(Mb, pb, !0);
+          tt.setUint32(bt, Kt, !0);
           break;
         case 5126:
-          bb.setFloat32(Mb, pb, !0);
+          tt.setFloat32(bt, Kt, !0);
           break;
         default:
-          throw new Error(`Invalid component type ${wb}`)
+          throw new Error(`Invalid component type ${jt}`)
       }
     }
 
-    function gb(bb) {
-      switch (bb) {
+    function Dt(tt) {
+      switch (tt) {
         case 5120:
         case 5121:
           return 1;
@@ -90,61 +90,61 @@ export const modules = {
         case 5126:
           return 4;
         default:
-          throw new Error(`Invalid type '${bb}'`)
+          throw new Error(`Invalid type '${tt}'`)
       }
     }
 
-    function lb(bb, wb, Mb, eb, Hb, lb, Lb, Ib) {
-      const Ob = new Array(eb),
-        Ub = new Array(eb);
-      if (bb instanceof Array) {
-        let Hb = wb / 4;
-        const pb = Mb / 4;
-        for (let wb = 0; wb < lb; wb += eb) {
-          for (let wb = 0; wb < eb; wb++) Ob[wb] = Ub[wb] = bb[Hb + wb];
-          Ib(Ub, wb);
-          for (let wb = 0; wb < eb; wb++) Ob[wb] !== Ub[wb] && (bb[Hb + wb] = Ub[wb]);
-          Hb += pb
+    function Qt(tt, jt, bt, dt, qt, Qt, Ct, Jt) {
+      const Vt = new Array(dt),
+        pt = new Array(dt);
+      if (tt instanceof Array) {
+        let qt = jt / 4;
+        const Kt = bt / 4;
+        for (let jt = 0; jt < Qt; jt += dt) {
+          for (let jt = 0; jt < dt; jt++) Vt[jt] = pt[jt] = tt[qt + jt];
+          Jt(pt, jt);
+          for (let jt = 0; jt < dt; jt++) Vt[jt] !== pt[jt] && (tt[qt + jt] = pt[jt]);
+          qt += Kt
         }
       } else {
-        const tb = ArrayBuffer.isView(bb) ? new DataView(bb.buffer, bb.byteOffset, bb.byteLength) : new DataView(bb),
-          Cb = gb(Hb);
-        for (let bb = 0; bb < lb; bb += eb) {
-          for (let bb = 0, Mb = wb; bb < eb; bb++, Mb += Cb) Ob[bb] = Ub[bb] = pb(tb, Hb, Mb, Lb);
-          Ib(Ub, bb);
-          for (let bb = 0, Mb = wb; bb < eb; bb++, Mb += Cb) Ob[bb] !== Ub[bb] && Vb(tb, Hb, Mb, Lb, Ub[bb]);
-          wb += Mb
+        const It = ArrayBuffer.isView(tt) ? new DataView(tt.buffer, tt.byteOffset, tt.byteLength) : new DataView(tt),
+          Tt = Dt(qt);
+        for (let tt = 0; tt < Qt; tt += dt) {
+          for (let tt = 0, bt = jt; tt < dt; tt++, bt += Tt) Vt[tt] = pt[tt] = Kt(It, qt, bt, Ct);
+          Jt(pt, tt);
+          for (let tt = 0, bt = jt; tt < dt; tt++, bt += Tt) Vt[tt] !== pt[tt] && Wt(It, qt, bt, Ct, pt[tt]);
+          jt += bt
         }
       }
     }
 
-    function Lb(bb, wb, Mb, Hb, pb, Vb, Lb, Ib) {
-      const Ob = wb * gb(Mb),
-        Ub = Lb * wb;
-      if (5126 !== Mb || pb !== Ob) {
-        const eb = new Float32Array(Ub);
-        return lb(bb, Hb, pb, wb, Mb, Ub, Vb, ((bb, Mb) => {
-          for (let Hb = 0; Hb < wb; Hb++) eb[Mb + Hb] = bb[Hb]
-        })), eb
+    function Ct(tt, jt, bt, qt, Kt, Wt, Ct, Jt) {
+      const Vt = jt * Dt(bt),
+        pt = Ct * jt;
+      if (5126 !== bt || Kt !== Vt) {
+        const dt = new Float32Array(pt);
+        return Qt(tt, qt, Kt, jt, bt, pt, Wt, ((tt, bt) => {
+          for (let qt = 0; qt < jt; qt++) dt[bt + qt] = tt[qt]
+        })), dt
       }
-      if (!(bb instanceof Array || bb instanceof Float32Array) || 0 !== Hb || bb.length !== Ub) {
-        if (bb instanceof Array) {
-          const wb = Hb / 4;
-          return bb.slice(wb, wb + Ub)
+      if (!(tt instanceof Array || tt instanceof Float32Array) || 0 !== qt || tt.length !== pt) {
+        if (tt instanceof Array) {
+          const jt = qt / 4;
+          return tt.slice(jt, jt + pt)
         }
-        if (ArrayBuffer.isView(bb)) {
-          const wb = bb.byteOffset + Hb;
-          return 0 !== (3 & wb) && (eb.b.Warn("Float array must be aligned to 4-bytes border"), Ib = !0), Ib ? new Float32Array(bb.buffer.slice(wb, wb + Ub * Float32Array.BYTES_PER_ELEMENT)) : new Float32Array(bb.buffer, wb, Ub)
+        if (ArrayBuffer.isView(tt)) {
+          const jt = tt.byteOffset + qt;
+          return 0 !== (3 & jt) && (dt.d.Warn("Float array must be aligned to 4-bytes border"), Jt = !0), Jt ? new Float32Array(tt.buffer.slice(jt, jt + pt * Float32Array.BYTES_PER_ELEMENT)) : new Float32Array(tt.buffer, jt, pt)
         }
-        return new Float32Array(bb, Hb, Ub)
+        return new Float32Array(tt, qt, pt)
       }
-      return Ib ? bb.slice() : bb
+      return Jt ? tt.slice() : tt
     }
 
-    function Ib(bb, wb, Mb, Hb, pb, Vb, Lb) {
-      const Ib = gb(Mb),
-        Ob = function(bb) {
-          switch (bb) {
+    function Jt(tt, jt, bt, qt, Kt, Wt, Ct) {
+      const Jt = Dt(bt),
+        Vt = function(tt) {
+          switch (tt) {
             case 5120:
               return Int8Array;
             case 5121:
@@ -161,120 +161,120 @@ export const modules = {
             case 5126:
               return Float32Array;
             default:
-              throw new Error(`Invalid component type '${bb}'`)
+              throw new Error(`Invalid component type '${tt}'`)
           }
-        }(Mb),
-        Ub = Vb * wb;
-      if (Array.isArray(bb)) {
-        if (0 !== (3 & Hb) || 0 !== (3 & pb)) throw new Error("byteOffset and byteStride must be a multiple of 4 for number[] data.");
-        const eb = Hb / 4,
-          gb = pb / 4;
-        if (eb + (Vb - 1) * gb + wb > bb.length) throw new Error("Last accessed index is out of bounds.");
-        if (gb < wb) throw new Error("Data stride cannot be smaller than the component size.");
-        if (gb !== wb) {
-          const eb = new Ob(Ub);
-          return lb(bb, Hb, pb, wb, Mb, Ub, !1, ((bb, Mb) => {
-            for (let Hb = 0; Hb < wb; Hb++) eb[Mb + Hb] = bb[Hb]
-          })), eb
+        }(bt),
+        pt = Wt * jt;
+      if (Array.isArray(tt)) {
+        if (0 !== (3 & qt) || 0 !== (3 & Kt)) throw new Error("byteOffset and byteStride must be a multiple of 4 for number[] data.");
+        const dt = qt / 4,
+          Dt = Kt / 4;
+        if (dt + (Wt - 1) * Dt + jt > tt.length) throw new Error("Last accessed index is out of bounds.");
+        if (Dt < jt) throw new Error("Data stride cannot be smaller than the component size.");
+        if (Dt !== jt) {
+          const dt = new Vt(pt);
+          return Qt(tt, qt, Kt, jt, bt, pt, !1, ((tt, bt) => {
+            for (let qt = 0; qt < jt; qt++) dt[bt + qt] = tt[qt]
+          })), dt
         }
-        return new Ob(bb.slice(eb, eb + Ub))
+        return new Vt(tt.slice(dt, dt + pt))
       }
-      let tb, Cb = Hb;
-      ArrayBuffer.isView(bb) ? (tb = bb.buffer, Cb += bb.byteOffset) : tb = bb;
-      if (Cb + (Vb - 1) * pb + wb * Ib > tb.byteLength) throw new Error("Last accessed byte is out of bounds.");
-      const Eb = wb * Ib;
-      if (pb < Eb) throw new Error("Byte stride cannot be smaller than the component's byte size.");
-      if (pb !== Eb) {
-        const bb = new Ob(Ub),
-          Mb = new Uint8Array(tb, Cb),
-          eb = new Uint8Array(bb.buffer),
-          Hb = wb * Ib;
-        for (let wb = 0, gb = 0, lb = 0; wb < Vb; wb++, gb += pb, lb += Hb) eb.set(Mb.subarray(gb, gb + Hb), lb);
-        return bb
+      let It, Tt = qt;
+      ArrayBuffer.isView(tt) ? (It = tt.buffer, Tt += tt.byteOffset) : It = tt;
+      if (Tt + (Wt - 1) * Kt + jt * Jt > It.byteLength) throw new Error("Last accessed byte is out of bounds.");
+      const nt = jt * Jt;
+      if (Kt < nt) throw new Error("Byte stride cannot be smaller than the component's byte size.");
+      if (Kt !== nt) {
+        const tt = new Vt(pt),
+          bt = new Uint8Array(It, Tt),
+          dt = new Uint8Array(tt.buffer),
+          qt = jt * Jt;
+        for (let jt = 0, Dt = 0, Qt = 0; jt < Wt; jt++, Dt += Kt, Qt += qt) dt.set(bt.subarray(Dt, Dt + qt), Qt);
+        return tt
       }
-      return 1 !== Ib && 0 !== (Cb & Ib - 1) && (eb.b.Warn("Array must be aligned to border of element size. Data will be copied."), Lb = !0), Lb ? new Ob(tb.slice(Cb, Cb + Ub * Ib)) : new Ob(tb, Cb, Ub)
+      return 1 !== Jt && 0 !== (Tt & Jt - 1) && (dt.d.Warn("Array must be aligned to border of element size. Data will be copied."), Ct = !0), Ct ? new Vt(It.slice(Tt, Tt + pt * Jt)) : new Vt(It, Tt, pt)
     }
 
-    function Ob(bb, wb, Mb, Hb, pb, Vb, Lb, Ib) {
-      const Ob = wb * gb(Mb),
-        Ub = Lb * wb;
-      if (Ib.length !== Ub) throw new Error("Output length is not valid");
-      if (5126 === Mb && pb === Ob)
-        if (bb instanceof Array) {
-          const wb = Hb / 4;
-          Ib.set(bb, wb)
-        } else if (ArrayBuffer.isView(bb)) {
-        const wb = bb.byteOffset + Hb;
-        if (0 !== (3 & wb)) return eb.b.Warn("Float array must be aligned to 4-bytes border"), void Ib.set(new Float32Array(bb.buffer.slice(wb, wb + Ub * Float32Array.BYTES_PER_ELEMENT)));
-        const Mb = new Float32Array(bb.buffer, wb, Ub);
-        Ib.set(Mb)
+    function Vt(tt, jt, bt, qt, Kt, Wt, Ct, Jt) {
+      const Vt = jt * Dt(bt),
+        pt = Ct * jt;
+      if (Jt.length !== pt) throw new Error("Output length is not valid");
+      if (5126 === bt && Kt === Vt)
+        if (tt instanceof Array) {
+          const jt = qt / 4;
+          Jt.set(tt, jt)
+        } else if (ArrayBuffer.isView(tt)) {
+        const jt = tt.byteOffset + qt;
+        if (0 !== (3 & jt)) return dt.d.Warn("Float array must be aligned to 4-bytes border"), void Jt.set(new Float32Array(tt.buffer.slice(jt, jt + pt * Float32Array.BYTES_PER_ELEMENT)));
+        const bt = new Float32Array(tt.buffer, jt, pt);
+        Jt.set(bt)
       } else {
-        const wb = new Float32Array(bb, Hb, Ub);
-        Ib.set(wb)
-      } else lb(bb, Hb, pb, wb, Mb, Ub, Vb, ((bb, Mb) => {
-        for (let eb = 0; eb < wb; eb++) Ib[Mb + eb] = bb[eb]
+        const jt = new Float32Array(tt, qt, pt);
+        Jt.set(jt)
+      } else Qt(tt, qt, Kt, jt, bt, pt, Wt, ((tt, bt) => {
+        for (let dt = 0; dt < jt; dt++) Jt[bt + dt] = tt[dt]
       }))
     }
 
-    function Ub(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      if (Array.isArray(bb)) {
-        for (let Hb = 0; Hb < wb; Hb++)
-          if (bb[Mb + Hb] - eb > 65535) return !0;
+    function pt(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      if (Array.isArray(tt)) {
+        for (let qt = 0; qt < jt; qt++)
+          if (tt[bt + qt] - dt > 65535) return !0;
         return !1
       }
-      return 4 === bb.BYTES_PER_ELEMENT
+      return 4 === tt.BYTES_PER_ELEMENT
     }
 
-    function tb(bb) {
-      const wb = bb.buffer;
-      if (wb instanceof ArrayBuffer) return bb;
-      const Mb = new ArrayBuffer(bb.byteLength);
-      return new Uint8Array(Mb).set(new Uint8Array(wb, bb.byteOffset, bb.byteLength)), Mb
+    function It(tt) {
+      const jt = tt.buffer;
+      if (jt instanceof ArrayBuffer) return tt;
+      const bt = new ArrayBuffer(tt.byteLength);
+      return new Uint8Array(bt).set(new Uint8Array(jt, tt.byteOffset, tt.byteLength)), bt
     }
   },
-  41562: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => jb,
-      g: () => Xb,
-      l: () => xb,
-      i: () => Zb,
-      m: () => fb
+  41711: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Nt,
+      d: () => Bt,
+      i: () => Yt,
+      f: () => st,
+      l: () => mt
     });
-    class eb {
+    class dt {
       constructor() {
         this.children = []
       }
-      isValid(bb) {
+      isValid(tt) {
         return !0
       }
-      process(bb, wb, Mb) {
-        let eb = "";
+      process(tt, jt, bt) {
+        let dt = "";
         if (this.line) {
-          let Mb = this.line;
-          const Hb = wb.processor;
-          if (Hb) {
-            Hb.lineProcessor && (Mb = Hb.lineProcessor(Mb, wb.isFragment, wb.processingContext));
-            const eb = wb.processor?.attributeKeywordName ?? "attribute",
-              pb = wb.isFragment && wb.processor?.varyingFragmentKeywordName ? wb.processor?.varyingFragmentKeywordName : !wb.isFragment && wb.processor?.varyingVertexKeywordName ? wb.processor?.varyingVertexKeywordName : "varying";
-            if (!wb.isFragment && Hb.attributeProcessor && this.line.startsWith(eb)) Mb = Hb.attributeProcessor(this.line, bb, wb.processingContext);
-            else if (Hb.varyingProcessor && (Hb.varyingCheck?.(this.line, wb.isFragment) || !Hb.varyingCheck && this.line.startsWith(pb))) Mb = Hb.varyingProcessor(this.line, wb.isFragment, bb, wb.processingContext);
-            else if (Hb.uniformProcessor && Hb.uniformRegexp && Hb.uniformRegexp.test(this.line)) wb.lookForClosingBracketForUniformBuffer || (Mb = Hb.uniformProcessor(this.line, wb.isFragment, bb, wb.processingContext));
-            else if (Hb.uniformBufferProcessor && Hb.uniformBufferRegexp && Hb.uniformBufferRegexp.test(this.line)) wb.lookForClosingBracketForUniformBuffer || (Mb = Hb.uniformBufferProcessor(this.line, wb.isFragment, wb.processingContext), wb.lookForClosingBracketForUniformBuffer = !0);
-            else if (Hb.textureProcessor && Hb.textureRegexp && Hb.textureRegexp.test(this.line)) Mb = Hb.textureProcessor(this.line, wb.isFragment, bb, wb.processingContext);
-            else if ((Hb.uniformProcessor || Hb.uniformBufferProcessor) && this.line.startsWith("uniform") && !wb.lookForClosingBracketForUniformBuffer) {
-              /uniform\s+(?:(?:highp)?|(?:lowp)?)\s*(\S+)\s+(\S+)\s*;/.test(this.line) ? Hb.uniformProcessor && (Mb = Hb.uniformProcessor(this.line, wb.isFragment, bb, wb.processingContext)) : Hb.uniformBufferProcessor && (Mb = Hb.uniformBufferProcessor(this.line, wb.isFragment, wb.processingContext), wb.lookForClosingBracketForUniformBuffer = !0)
+          let bt = this.line;
+          const qt = jt.processor;
+          if (qt) {
+            qt.lineProcessor && (bt = qt.lineProcessor(bt, jt.isFragment, jt.processingContext));
+            const dt = jt.processor?.attributeKeywordName ?? "attribute",
+              Kt = jt.isFragment && jt.processor?.varyingFragmentKeywordName ? jt.processor?.varyingFragmentKeywordName : !jt.isFragment && jt.processor?.varyingVertexKeywordName ? jt.processor?.varyingVertexKeywordName : "varying";
+            if (!jt.isFragment && qt.attributeProcessor && this.line.startsWith(dt)) bt = qt.attributeProcessor(this.line, tt, jt.processingContext);
+            else if (qt.varyingProcessor && (qt.varyingCheck?.(this.line, jt.isFragment) || !qt.varyingCheck && this.line.startsWith(Kt))) bt = qt.varyingProcessor(this.line, jt.isFragment, tt, jt.processingContext);
+            else if (qt.uniformProcessor && qt.uniformRegexp && qt.uniformRegexp.test(this.line)) jt.lookForClosingBracketForUniformBuffer || (bt = qt.uniformProcessor(this.line, jt.isFragment, tt, jt.processingContext));
+            else if (qt.uniformBufferProcessor && qt.uniformBufferRegexp && qt.uniformBufferRegexp.test(this.line)) jt.lookForClosingBracketForUniformBuffer || (bt = qt.uniformBufferProcessor(this.line, jt.isFragment, jt.processingContext), jt.lookForClosingBracketForUniformBuffer = !0);
+            else if (qt.textureProcessor && qt.textureRegexp && qt.textureRegexp.test(this.line)) bt = qt.textureProcessor(this.line, jt.isFragment, tt, jt.processingContext);
+            else if ((qt.uniformProcessor || qt.uniformBufferProcessor) && this.line.startsWith("uniform") && !jt.lookForClosingBracketForUniformBuffer) {
+              /uniform\s+(?:(?:highp)?|(?:lowp)?)\s*(\S+)\s+(\S+)\s*;/.test(this.line) ? qt.uniformProcessor && (bt = qt.uniformProcessor(this.line, jt.isFragment, tt, jt.processingContext)) : qt.uniformBufferProcessor && (bt = qt.uniformBufferProcessor(this.line, jt.isFragment, jt.processingContext), jt.lookForClosingBracketForUniformBuffer = !0)
             }
-            wb.lookForClosingBracketForUniformBuffer && -1 !== this.line.indexOf("}") && (wb.lookForClosingBracketForUniformBuffer = !1, Hb.endOfUniformBufferProcessor && (Mb = Hb.endOfUniformBufferProcessor(this.line, wb.isFragment, wb.processingContext)))
+            jt.lookForClosingBracketForUniformBuffer && -1 !== this.line.indexOf("}") && (jt.lookForClosingBracketForUniformBuffer = !1, qt.endOfUniformBufferProcessor && (bt = qt.endOfUniformBufferProcessor(this.line, jt.isFragment, jt.processingContext)))
           }
-          eb += Mb + "\n"
+          dt += bt + "\n"
         }
-        for (const Hb of this.children) eb += Hb.process(bb, wb, Mb);
-        return this.additionalDefineKey && (bb[this.additionalDefineKey] = this.additionalDefineValue || "true", Mb[this.additionalDefineKey] = bb[this.additionalDefineKey]), eb
+        for (const qt of this.children) dt += qt.process(tt, jt, bt);
+        return this.additionalDefineKey && (tt[this.additionalDefineKey] = this.additionalDefineValue || "true", bt[this.additionalDefineKey] = tt[this.additionalDefineKey]), dt
       }
     }
-    class Hb {
+    class qt {
       constructor() {
         this._lines = []
       }
@@ -284,273 +284,273 @@ export const modules = {
       get canRead() {
         return this.lineIndex < this._lines.length - 1
       }
-      set lines(bb) {
+      set lines(tt) {
         this._lines.length = 0;
-        for (const wb of bb) {
-          if (!wb || "\r" === wb) continue;
-          if ("#" === wb[0]) {
-            this._lines.push(wb);
+        for (const jt of tt) {
+          if (!jt || "\r" === jt) continue;
+          if ("#" === jt[0]) {
+            this._lines.push(jt);
             continue
           }
-          const bb = wb.trim();
-          if (!bb) continue;
-          if (bb.startsWith("//")) {
-            this._lines.push(wb);
+          const tt = jt.trim();
+          if (!tt) continue;
+          if (tt.startsWith("//")) {
+            this._lines.push(jt);
             continue
           }
-          const Mb = bb.indexOf(";");
-          if (-1 === Mb) this._lines.push(bb);
-          else if (Mb === bb.length - 1) bb.length > 1 && this._lines.push(bb);
+          const bt = tt.indexOf(";");
+          if (-1 === bt) this._lines.push(tt);
+          else if (bt === tt.length - 1) tt.length > 1 && this._lines.push(tt);
           else {
-            const bb = wb.split(";");
-            for (let wb = 0; wb < bb.length; wb++) {
-              let Mb = bb[wb];
-              Mb && (Mb = Mb.trim(), Mb && this._lines.push(Mb + (wb !== bb.length - 1 ? ";" : "")))
+            const tt = jt.split(";");
+            for (let jt = 0; jt < tt.length; jt++) {
+              let bt = tt[jt];
+              bt && (bt = bt.trim(), bt && this._lines.push(bt + (jt !== tt.length - 1 ? ";" : "")))
             }
           }
         }
       }
     }
-    class pb extends eb {
-      process(bb, wb, Mb) {
-        for (let eb = 0; eb < this.children.length; eb++) {
-          const Hb = this.children[eb];
-          if (Hb.isValid(bb)) return Hb.process(bb, wb, Mb)
+    class Kt extends dt {
+      process(tt, jt, bt) {
+        for (let dt = 0; dt < this.children.length; dt++) {
+          const qt = this.children[dt];
+          if (qt.isValid(tt)) return qt.process(tt, jt, bt)
         }
         return ""
       }
     }
-    class Vb extends eb {
-      isValid(bb) {
-        return this.testExpression.isTrue(bb)
+    class Wt extends dt {
+      isValid(tt) {
+        return this.testExpression.isTrue(tt)
       }
     }
-    class gb {
-      isTrue(bb) {
+    class Dt {
+      isTrue(tt) {
         return !0
       }
-      static postfixToInfix(bb) {
-        const wb = [];
-        for (const Mb of bb)
-          if (void 0 === gb._OperatorPriority[Mb]) wb.push(Mb);
+      static postfixToInfix(tt) {
+        const jt = [];
+        for (const bt of tt)
+          if (void 0 === Dt._OperatorPriority[bt]) jt.push(bt);
           else {
-            const bb = wb[wb.length - 1],
-              eb = wb[wb.length - 2];
-            wb.length -= 2, wb.push(`(${eb}${Mb}${bb})`)
-          } return wb[wb.length - 1]
+            const tt = jt[jt.length - 1],
+              dt = jt[jt.length - 2];
+            jt.length -= 2, jt.push(`(${dt}${bt}${tt})`)
+          } return jt[jt.length - 1]
       }
-      static infixToPostfix(bb) {
-        const wb = gb._InfixToPostfixCache.get(bb);
-        if (wb) return wb.accessTime = Date.now(), wb.result;
-        if (!bb.includes("&&") && !bb.includes("||") && !bb.includes(")") && !bb.includes("(")) return [bb];
-        const Mb = [];
-        let eb = -1;
-        const Hb = () => {
-            Ib = Ib.trim(), "" !== Ib && (Mb.push(Ib), Ib = "")
+      static infixToPostfix(tt) {
+        const jt = Dt._InfixToPostfixCache.get(tt);
+        if (jt) return jt.accessTime = Date.now(), jt.result;
+        if (!tt.includes("&&") && !tt.includes("||") && !tt.includes(")") && !tt.includes("(")) return [tt];
+        const bt = [];
+        let dt = -1;
+        const qt = () => {
+            Jt = Jt.trim(), "" !== Jt && (bt.push(Jt), Jt = "")
           },
-          pb = bb => {
-            eb < gb._Stack.length - 1 && (gb._Stack[++eb] = bb)
+          Kt = tt => {
+            dt < Dt._Stack.length - 1 && (Dt._Stack[++dt] = tt)
           },
-          Vb = () => gb._Stack[eb],
-          lb = () => -1 === eb ? "!!INVALID EXPRESSION!!" : gb._Stack[eb--];
-        let Lb = 0,
-          Ib = "";
-        for (; Lb < bb.length;) {
-          const wb = bb.charAt(Lb),
-            Ob = Lb < bb.length - 1 ? bb.substring(Lb, 2 + Lb) : "";
-          if ("(" === wb) Ib = "", pb(wb);
-          else if (")" === wb) {
-            for (Hb(); - 1 !== eb && "(" !== Vb();) Mb.push(lb());
-            lb()
-          } else if (gb._OperatorPriority[Ob] > 1) {
-            for (Hb(); - 1 !== eb && gb._OperatorPriority[Vb()] >= gb._OperatorPriority[Ob];) Mb.push(lb());
-            pb(Ob), Lb++
-          } else Ib += wb;
-          Lb++
+          Wt = () => Dt._Stack[dt],
+          Qt = () => -1 === dt ? "!!INVALID EXPRESSION!!" : Dt._Stack[dt--];
+        let Ct = 0,
+          Jt = "";
+        for (; Ct < tt.length;) {
+          const jt = tt.charAt(Ct),
+            Vt = Ct < tt.length - 1 ? tt.substring(Ct, 2 + Ct) : "";
+          if ("(" === jt) Jt = "", Kt(jt);
+          else if (")" === jt) {
+            for (qt(); - 1 !== dt && "(" !== Wt();) bt.push(Qt());
+            Qt()
+          } else if (Dt._OperatorPriority[Vt] > 1) {
+            for (qt(); - 1 !== dt && Dt._OperatorPriority[Wt()] >= Dt._OperatorPriority[Vt];) bt.push(Qt());
+            Kt(Vt), Ct++
+          } else Jt += jt;
+          Ct++
         }
-        for (Hb(); - 1 !== eb;) "(" === Vb() ? lb() : Mb.push(lb());
-        return gb._InfixToPostfixCache.size >= gb.InfixToPostfixCacheLimitSize && gb.ClearCache(), gb._InfixToPostfixCache.set(bb, {
-          result: Mb,
+        for (qt(); - 1 !== dt;) "(" === Wt() ? Qt() : bt.push(Qt());
+        return Dt._InfixToPostfixCache.size >= Dt.InfixToPostfixCacheLimitSize && Dt.ClearCache(), Dt._InfixToPostfixCache.set(tt, {
+          result: bt,
           accessTime: Date.now()
-        }), Mb
+        }), bt
       }
       static ClearCache() {
-        const bb = Array.from(gb._InfixToPostfixCache.entries()).sort(((bb, wb) => bb[1].accessTime - wb[1].accessTime));
-        for (let wb = 0; wb < gb.InfixToPostfixCacheCleanupSize; wb++) gb._InfixToPostfixCache.delete(bb[wb][0])
+        const tt = Array.from(Dt._InfixToPostfixCache.entries()).sort(((tt, jt) => tt[1].accessTime - jt[1].accessTime));
+        for (let jt = 0; jt < Dt.InfixToPostfixCacheCleanupSize; jt++) Dt._InfixToPostfixCache.delete(tt[jt][0])
       }
     }
-    gb.InfixToPostfixCacheLimitSize = 5e4, gb.InfixToPostfixCacheCleanupSize = 25e3, gb._InfixToPostfixCache = new Map, gb._OperatorPriority = {
+    Dt.InfixToPostfixCacheLimitSize = 5e4, Dt.InfixToPostfixCacheCleanupSize = 25e3, Dt._InfixToPostfixCache = new Map, Dt._OperatorPriority = {
       ")": 0,
       "(": 1,
       "||": 2,
       "&&": 3
-    }, gb._Stack = ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
-    class lb extends gb {
-      constructor(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        super(), this.define = bb, this.not = wb
+    }, Dt._Stack = ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
+    class Qt extends Dt {
+      constructor(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        super(), this.define = tt, this.not = jt
       }
-      isTrue(bb) {
-        let wb = void 0 !== bb[this.define];
-        return this.not && (wb = !wb), wb
-      }
-    }
-    class Lb extends gb {
-      isTrue(bb) {
-        return this.leftOperand.isTrue(bb) || this.rightOperand.isTrue(bb)
+      isTrue(tt) {
+        let jt = void 0 !== tt[this.define];
+        return this.not && (jt = !jt), jt
       }
     }
-    class Ib extends gb {
-      isTrue(bb) {
-        return this.leftOperand.isTrue(bb) && this.rightOperand.isTrue(bb)
+    class Ct extends Dt {
+      isTrue(tt) {
+        return this.leftOperand.isTrue(tt) || this.rightOperand.isTrue(tt)
       }
     }
-    class Ob extends gb {
-      constructor(bb, wb, Mb) {
-        super(), this.define = bb, this.operand = wb, this.testValue = Mb
+    class Jt extends Dt {
+      isTrue(tt) {
+        return this.leftOperand.isTrue(tt) && this.rightOperand.isTrue(tt)
+      }
+    }
+    class Vt extends Dt {
+      constructor(tt, jt, bt) {
+        super(), this.define = tt, this.operand = jt, this.testValue = bt
       }
       toString() {
         return `${this.define} ${this.operand} ${this.testValue}`
       }
-      isTrue(bb) {
-        let wb = !1;
-        const Mb = parseInt(void 0 != bb[this.define] ? bb[this.define] : this.define),
-          eb = parseInt(void 0 != bb[this.testValue] ? bb[this.testValue] : this.testValue);
-        if (isNaN(Mb) || isNaN(eb)) return !1;
+      isTrue(tt) {
+        let jt = !1;
+        const bt = parseInt(void 0 != tt[this.define] ? tt[this.define] : this.define),
+          dt = parseInt(void 0 != tt[this.testValue] ? tt[this.testValue] : this.testValue);
+        if (isNaN(bt) || isNaN(dt)) return !1;
         switch (this.operand) {
           case ">":
-            wb = Mb > eb;
+            jt = bt > dt;
             break;
           case "<":
-            wb = Mb < eb;
+            jt = bt < dt;
             break;
           case "<=":
-            wb = Mb <= eb;
+            jt = bt <= dt;
             break;
           case ">=":
-            wb = Mb >= eb;
+            jt = bt >= dt;
             break;
           case "==":
-            wb = Mb === eb;
+            jt = bt === dt;
             break;
           case "!=":
-            wb = Mb !== eb
+            jt = bt !== dt
         }
-        return wb
+        return jt
       }
     }
-    var Ub = Mb(41554),
-      tb = Mb(41548);
-    const Cb = /defined\s*?\((.+?)\)/g,
-      Eb = /defined\s*?\[(.+?)\]/g,
-      Fb = /#include\s?<(.+)>(\((.*)\))*(\[(.*)\])*/g,
-      Bb = /__decl__/,
-      sb = /light\{X\}.(\w*)/g,
-      mb = /\{X\}/g,
-      hb = [],
-      zb = /(#ifdef)|(#else)|(#elif)|(#endif)|(#ifndef)|(#if)/;
+    var pt = bt(41707),
+      It = bt(41702);
+    const Tt = /defined\s*?\((.+?)\)/g,
+      nt = /defined\s*?\[(.+?)\]/g,
+      ot = /#include\s?<(.+)>(\((.*)\))*(\[(.*)\])*/g,
+      rt = /__decl__/,
+      it = /light\{X\}.(\w*)/g,
+      Rt = /\{X\}/g,
+      zt = [],
+      lt = /(#ifdef)|(#else)|(#elif)|(#endif)|(#ifndef)|(#if)/;
 
-    function Xb(bb) {
-      bb.processor && bb.processor.initializeShaders && bb.processor.initializeShaders(bb.processingContext)
+    function Bt(tt) {
+      tt.processor && tt.processor.initializeShaders && tt.processor.initializeShaders(tt.processingContext)
     }
 
-    function xb(bb, wb, Mb, eb) {
-      wb.processor?.preProcessShaderCode && (bb = wb.processor.preProcessShaderCode(bb, wb.isFragment)), Zb(bb, wb, (bb => {
-        wb.processCodeAfterIncludes && (bb = wb.processCodeAfterIncludes(wb.isFragment ? "fragment" : "vertex", bb, wb.defines));
-        const Hb = function(bb, wb, Mb) {
-          let eb = function(bb, wb) {
-            if (wb.processor?.noPrecision) return bb;
-            const Mb = wb.shouldUseHighPrecisionShader; - 1 === bb.indexOf("precision highp float") ? bb = Mb ? "precision highp float;\n" + bb : "precision mediump float;\n" + bb : Mb || (bb = bb.replace("precision highp float", "precision mediump float"));
-            return bb
-          }(bb, wb);
-          if (!wb.processor) return eb;
-          if (0 === wb.processor.shaderLanguage && -1 !== eb.indexOf("#version 3") && (eb = eb.replace("#version 300 es", ""), !wb.processor.parseGLES3)) return eb;
-          const Hb = wb.defines,
-            pb = Yb(wb, Mb);
-          wb.processor.preProcessor && (eb = wb.processor.preProcessor(eb, Hb, pb, wb.isFragment, wb.processingContext));
-          const Vb = {};
-          eb = cb(eb, pb, wb, Vb), wb.processor.postProcessor && (eb = wb.processor.postProcessor(eb, Hb, wb.isFragment, wb.processingContext, Mb ? {
-            drawBuffersExtensionDisabled: !Mb.getCaps().drawBuffersExtension
-          } : {}, pb, Vb));
-          Mb?._features.needShaderCodeInlining && (eb = Mb.inlineShaderCode(eb));
-          return eb
-        }(bb, wb, eb);
-        Mb(Hb, bb)
+    function Yt(tt, jt, bt, dt) {
+      jt.processor?.preProcessShaderCode && (tt = jt.processor.preProcessShaderCode(tt, jt.isFragment)), st(tt, jt, (tt => {
+        jt.processCodeAfterIncludes && (tt = jt.processCodeAfterIncludes(jt.isFragment ? "fragment" : "vertex", tt, jt.defines));
+        const qt = function(tt, jt, bt) {
+          let dt = function(tt, jt) {
+            if (jt.processor?.noPrecision) return tt;
+            const bt = jt.shouldUseHighPrecisionShader; - 1 === tt.indexOf("precision highp float") ? tt = bt ? "precision highp float;\n" + tt : "precision mediump float;\n" + tt : bt || (tt = tt.replace("precision highp float", "precision mediump float"));
+            return tt
+          }(tt, jt);
+          if (!jt.processor) return dt;
+          if (0 === jt.processor.shaderLanguage && -1 !== dt.indexOf("#version 3") && (dt = dt.replace("#version 300 es", ""), !jt.processor.parseGLES3)) return dt;
+          const qt = jt.defines,
+            Kt = ct(jt, bt);
+          jt.processor.preProcessor && (dt = jt.processor.preProcessor(dt, qt, Kt, jt.isFragment, jt.processingContext));
+          const Wt = {};
+          dt = Ht(dt, Kt, jt, Wt), jt.processor.postProcessor && (dt = jt.processor.postProcessor(dt, qt, jt.isFragment, jt.processingContext, bt ? {
+            drawBuffersExtensionDisabled: !bt.getCaps().drawBuffersExtension
+          } : {}, Kt, Wt));
+          bt?._features.needShaderCodeInlining && (dt = bt.inlineShaderCode(dt));
+          return dt
+        }(tt, jt, dt);
+        bt(qt, tt)
       }))
     }
 
-    function jb(bb, wb, Mb) {
-      return Mb.processor && Mb.processor.finalizeShaders ? Mb.processor.finalizeShaders(bb, wb, Mb.processingContext) : {
-        vertexCode: bb,
-        fragmentCode: wb
+    function Nt(tt, jt, bt) {
+      return bt.processor && bt.processor.finalizeShaders ? bt.processor.finalizeShaders(tt, jt, bt.processingContext) : {
+        vertexCode: tt,
+        fragmentCode: jt
       }
     }
 
-    function Kb(bb) {
-      const wb = /defined\((.+)\)/.exec(bb);
-      if (wb && wb.length) return new lb(wb[1].trim(), "!" === bb[0]);
-      const Mb = ["==", "!=", ">=", "<=", "<", ">"];
-      let eb = "",
-        Hb = 0;
-      for (eb of Mb)
-        if (Hb = bb.indexOf(eb), Hb > -1) break;
-      if (-1 === Hb) return new lb(bb);
-      const pb = bb.substring(0, Hb).trim(),
-        Vb = bb.substring(Hb + eb.length).trim();
-      return new Ob(pb, eb, Vb)
+    function vt(tt) {
+      const jt = /defined\((.+)\)/.exec(tt);
+      if (jt && jt.length) return new Qt(jt[1].trim(), "!" === tt[0]);
+      const bt = ["==", "!=", ">=", "<=", "<", ">"];
+      let dt = "",
+        qt = 0;
+      for (dt of bt)
+        if (qt = tt.indexOf(dt), qt > -1) break;
+      if (-1 === qt) return new Qt(tt);
+      const Kt = tt.substring(0, qt).trim(),
+        Wt = tt.substring(qt + dt.length).trim();
+      return new Vt(Kt, dt, Wt)
     }
 
-    function rb(bb, wb) {
-      const Mb = new Vb,
-        eb = bb.substring(0, wb);
-      let Hb = bb.substring(wb);
-      return Hb = Hb.substring(0, (Hb.indexOf("//") + 1 || Hb.length + 1) - 1).trim(), Mb.testExpression = "#ifdef" === eb ? new lb(Hb) : "#ifndef" === eb ? new lb(Hb, !0) : function(bb) {
-        bb = bb.replace(Cb, "defined[$1]");
-        const wb = gb.infixToPostfix(bb),
-          Mb = [];
-        for (const Hb of wb)
-          if ("||" !== Hb && "&&" !== Hb) Mb.push(Hb);
-          else if (Mb.length >= 2) {
-          let bb = Mb[Mb.length - 1],
-            wb = Mb[Mb.length - 2];
-          Mb.length -= 2;
-          const eb = "&&" == Hb ? new Ib : new Lb;
-          "string" === typeof bb && (bb = bb.replace(Eb, "defined($1)")), "string" === typeof wb && (wb = wb.replace(Eb, "defined($1)")), eb.leftOperand = "string" === typeof wb ? Kb(wb) : wb, eb.rightOperand = "string" === typeof bb ? Kb(bb) : bb, Mb.push(eb)
+    function Ot(tt, jt) {
+      const bt = new Wt,
+        dt = tt.substring(0, jt);
+      let qt = tt.substring(jt);
+      return qt = qt.substring(0, (qt.indexOf("//") + 1 || qt.length + 1) - 1).trim(), bt.testExpression = "#ifdef" === dt ? new Qt(qt) : "#ifndef" === dt ? new Qt(qt, !0) : function(tt) {
+        tt = tt.replace(Tt, "defined[$1]");
+        const jt = Dt.infixToPostfix(tt),
+          bt = [];
+        for (const qt of jt)
+          if ("||" !== qt && "&&" !== qt) bt.push(qt);
+          else if (bt.length >= 2) {
+          let tt = bt[bt.length - 1],
+            jt = bt[bt.length - 2];
+          bt.length -= 2;
+          const dt = "&&" == qt ? new Jt : new Ct;
+          "string" === typeof tt && (tt = tt.replace(nt, "defined($1)")), "string" === typeof jt && (jt = jt.replace(nt, "defined($1)")), dt.leftOperand = "string" === typeof jt ? vt(jt) : jt, dt.rightOperand = "string" === typeof tt ? vt(tt) : tt, bt.push(dt)
         }
-        let eb = Mb[Mb.length - 1];
-        return "string" === typeof eb && (eb = eb.replace(Eb, "defined($1)")), "string" === typeof eb ? Kb(eb) : eb
-      }(Hb), Mb
+        let dt = bt[bt.length - 1];
+        return "string" === typeof dt && (dt = dt.replace(nt, "defined($1)")), "string" === typeof dt ? vt(dt) : dt
+      }(qt), bt
     }
 
-    function Rb(bb, wb, Mb, Hb) {
-      let pb;
-      for (; Db(bb, Mb, Hb);) {
-        pb = bb.currentLine;
-        const Vb = pb.substring(0, 5).toLowerCase();
-        if ("#else" === Vb) {
-          const Mb = new eb;
-          return wb.children.push(Mb), void Db(bb, Mb, Hb)
+    function St(tt, jt, bt, qt) {
+      let Kt;
+      for (; Mt(tt, bt, qt);) {
+        Kt = tt.currentLine;
+        const Wt = Kt.substring(0, 5).toLowerCase();
+        if ("#else" === Wt) {
+          const bt = new dt;
+          return jt.children.push(bt), void Mt(tt, bt, qt)
         }
-        if ("#elif" === Vb) {
-          const bb = rb(pb, 5);
-          wb.children.push(bb), Mb = bb
+        if ("#elif" === Wt) {
+          const tt = Ot(Kt, 5);
+          jt.children.push(tt), bt = tt
         }
       }
     }
 
-    function Db(bb, wb, Mb) {
-      for (; bb.canRead;) {
-        bb.lineIndex++;
-        const Hb = bb.currentLine;
-        if (Hb.indexOf("#") >= 0) {
-          const eb = zb.exec(Hb);
-          if (eb && eb.length) {
-            switch (eb[0]) {
+    function Mt(tt, jt, bt) {
+      for (; tt.canRead;) {
+        tt.lineIndex++;
+        const qt = tt.currentLine;
+        if (qt.indexOf("#") >= 0) {
+          const dt = lt.exec(qt);
+          if (dt && dt.length) {
+            switch (dt[0]) {
               case "#ifdef": {
-                const eb = new pb;
-                wb.children.push(eb);
-                const Vb = rb(Hb, 6);
-                eb.children.push(Vb), Rb(bb, eb, Vb, Mb);
+                const dt = new Kt;
+                jt.children.push(dt);
+                const Wt = Ot(qt, 6);
+                dt.children.push(Wt), St(tt, dt, Wt, bt);
                 break
               }
               case "#else":
@@ -559,155 +559,155 @@ export const modules = {
               case "#endif":
                 return !1;
               case "#ifndef": {
-                const eb = new pb;
-                wb.children.push(eb);
-                const Vb = rb(Hb, 7);
-                eb.children.push(Vb), Rb(bb, eb, Vb, Mb);
+                const dt = new Kt;
+                jt.children.push(dt);
+                const Wt = Ot(qt, 7);
+                dt.children.push(Wt), St(tt, dt, Wt, bt);
                 break
               }
               case "#if": {
-                const eb = new pb,
-                  Vb = rb(Hb, 3);
-                wb.children.push(eb), eb.children.push(Vb), Rb(bb, eb, Vb, Mb);
+                const dt = new Kt,
+                  Wt = Ot(qt, 3);
+                jt.children.push(dt), dt.children.push(Wt), St(tt, dt, Wt, bt);
                 break
               }
             }
             continue
           }
         }
-        const Vb = new eb;
-        if (Vb.line = Hb, wb.children.push(Vb), "#" === Hb[0] && "d" === Hb[1]) {
-          const bb = Hb.replace(";", "").split(" ");
-          Vb.additionalDefineKey = bb[1], 3 === bb.length && (Vb.additionalDefineValue = bb[2])
+        const Wt = new dt;
+        if (Wt.line = qt, jt.children.push(Wt), "#" === qt[0] && "d" === qt[1]) {
+          const tt = qt.replace(";", "").split(" ");
+          Wt.additionalDefineKey = tt[1], 3 === tt.length && (Wt.additionalDefineValue = tt[2])
         }
       }
       return !1
     }
 
-    function cb(bb, wb, Mb, pb) {
-      const Vb = new eb,
-        gb = new Hb;
-      return gb.lineIndex = -1, gb.lines = bb.split("\n"), Db(gb, Vb, pb), Vb.process(wb, Mb, pb)
+    function Ht(tt, jt, bt, Kt) {
+      const Wt = new dt,
+        Dt = new qt;
+      return Dt.lineIndex = -1, Dt.lines = tt.split("\n"), Mt(Dt, Wt, Kt), Wt.process(jt, bt, Kt)
     }
 
-    function Yb(bb, wb) {
-      const Mb = bb.defines,
-        eb = {};
-      for (const Hb of Mb) {
-        const bb = Hb.replace("#define", "").replace(";", "").trim().split(" ");
-        eb[bb[0]] = bb.length > 1 ? bb[1] : ""
+    function ct(tt, jt) {
+      const bt = tt.defines,
+        dt = {};
+      for (const qt of bt) {
+        const tt = qt.replace("#define", "").replace(";", "").trim().split(" ");
+        dt[tt[0]] = tt.length > 1 ? tt[1] : ""
       }
-      return 0 === bb.processor?.shaderLanguage && (eb.GL_ES = "true"), eb.__VERSION__ = bb.version, eb[bb.platformName] = "true", (0, tb.j)(eb, wb?.isNDCHalfZRange, wb?.rHb, wb?.useExactSrgbConversions), eb
+      return 0 === tt.processor?.shaderLanguage && (dt.GL_ES = "true"), dt.__VERSION__ = tt.version, dt[tt.platformName] = "true", (0, It.k)(dt, jt?.isNDCHalfZRange, jt?.Pqt, jt?.useExactSrgbConversions), dt
     }
 
-    function Zb(bb, wb, Mb) {
-      let eb;
-      for (hb.length = 0; null !== (eb = Fb.exec(bb));) hb.push(eb);
-      let Hb = [bb],
-        pb = !1;
-      for (const gb of hb) {
-        let bb = gb[1];
-        if (-1 !== bb.indexOf("__decl__") && (bb = bb.replace(Bb, ""), wb.supportsUniformBuffers && (bb = bb.replace("Vertex", "Ubo").replace("Fragment", "Ubo")), bb += "Declaration"), !wb.includesShadersStore[bb]) {
-          const eb = wb.shadersRepository + "ShadersInclude/" + bb + ".fx";
-          return void fb.loadFile(eb, (eb => {
-            wb.includesShadersStore[bb] = eb, Zb(Hb.join(""), wb, Mb)
+    function st(tt, jt, bt) {
+      let dt;
+      for (zt.length = 0; null !== (dt = ot.exec(tt));) zt.push(dt);
+      let qt = [tt],
+        Kt = !1;
+      for (const Dt of zt) {
+        let tt = Dt[1];
+        if (-1 !== tt.indexOf("__decl__") && (tt = tt.replace(rt, ""), jt.supportsUniformBuffers && (tt = tt.replace("Vertex", "Ubo").replace("Fragment", "Ubo")), tt += "Declaration"), !jt.includesShadersStore[tt]) {
+          const dt = jt.shadersRepository + "ShadersInclude/" + tt + ".fx";
+          return void mt.loadFile(dt, (dt => {
+            jt.includesShadersStore[tt] = dt, st(qt.join(""), jt, bt)
           }))
         } {
-          let Mb = wb.includesShadersStore[bb];
-          if (gb[2]) {
-            const bb = gb[3].split(",");
-            for (let wb = 0; wb < bb.length; wb += 2) {
-              const eb = new RegExp(bb[wb], "g"),
-                Hb = bb[wb + 1];
-              Mb = Mb.replace(eb, Hb)
+          let bt = jt.includesShadersStore[tt];
+          if (Dt[2]) {
+            const tt = Dt[3].split(",");
+            for (let jt = 0; jt < tt.length; jt += 2) {
+              const dt = new RegExp(tt[jt], "g"),
+                qt = tt[jt + 1];
+              bt = bt.replace(dt, qt)
             }
           }
-          if (gb[4]) {
-            const bb = gb[5];
-            if (-1 !== bb.indexOf("..")) {
-              const eb = bb.split(".."),
-                Hb = parseInt(eb[0]);
-              let pb = parseInt(eb[1]),
-                Vb = Mb.slice(0);
-              Mb = "", isNaN(pb) && (pb = wb.indexParameters[eb[1]]);
-              for (let bb = Hb; bb < pb; bb++) wb.supportsUniformBuffers || (Vb = Vb.replace(sb, ((bb, wb) => wb + "{X}"))), Mb += Vb.replace(mb, bb.toString()) + "\n"
-            } else wb.supportsUniformBuffers || (Mb = Mb.replace(sb, ((bb, wb) => wb + "{X}"))), Mb = Mb.replace(mb, bb)
+          if (Dt[4]) {
+            const tt = Dt[5];
+            if (-1 !== tt.indexOf("..")) {
+              const dt = tt.split(".."),
+                qt = parseInt(dt[0]);
+              let Kt = parseInt(dt[1]),
+                Wt = bt.slice(0);
+              bt = "", isNaN(Kt) && (Kt = jt.indexParameters[dt[1]]);
+              for (let tt = qt; tt < Kt; tt++) jt.supportsUniformBuffers || (Wt = Wt.replace(it, ((tt, jt) => jt + "{X}"))), bt += Wt.replace(Rt, tt.toString()) + "\n"
+            } else jt.supportsUniformBuffers || (bt = bt.replace(it, ((tt, jt) => jt + "{X}"))), bt = bt.replace(Rt, tt)
           }
-          const eb = [];
-          for (const bb of Hb) {
-            const wb = bb.split(gb[0]);
-            for (let bb = 0; bb < wb.length - 1; bb++) eb.push(wb[bb]), eb.push(Mb);
-            eb.push(wb[wb.length - 1])
+          const dt = [];
+          for (const tt of qt) {
+            const jt = tt.split(Dt[0]);
+            for (let tt = 0; tt < jt.length - 1; tt++) dt.push(jt[tt]), dt.push(bt);
+            dt.push(jt[jt.length - 1])
           }
-          Hb = eb, pb = pb || Mb.indexOf("#include<") >= 0 || Mb.indexOf("#include <") >= 0
+          qt = dt, Kt = Kt || bt.indexOf("#include<") >= 0 || bt.indexOf("#include <") >= 0
         }
       }
-      hb.length = 0;
-      const Vb = Hb.join("");
-      pb ? Zb(Vb.toString(), wb, Mb) : Mb(Vb)
+      zt.length = 0;
+      const Wt = qt.join("");
+      Kt ? st(Wt.toString(), jt, bt) : bt(Wt)
     }
-    const fb = {
-      loadFile: (bb, wb, Mb, eb, Hb, pb) => {
-        throw (0, Ub.k)("FileTools")
+    const mt = {
+      loadFile: (tt, jt, bt, dt, qt, Kt) => {
+        throw (0, pt.m)("FileTools")
       }
     }
   },
-  41548: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Hb,
-      h: () => pb,
-      j: () => gb,
-      l: () => Vb,
-      m: () => lb
+  41702: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => qt,
+      g: () => Kt,
+      k: () => Dt,
+      l: () => Wt,
+      o: () => Qt
     });
-    var eb = Mb(41554);
-    const Hb = {};
+    var dt = bt(41707);
+    const qt = {};
 
-    function pb(bb, wb) {
-      return (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "") + (wb ? wb + "\n" : "") + bb
+    function Kt(tt, jt) {
+      return (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "") + (jt ? jt + "\n" : "") + tt
     }
 
-    function Vb(bb, wb, Mb, pb, Vb, gb, lb) {
-      const Lb = lb || Hb.loadFile;
-      if (!Lb) throw (0, eb.k)("FileTools");
-      return Lb(bb, wb, Mb, pb, Vb, gb)
+    function Wt(tt, jt, bt, Kt, Wt, Dt, Qt) {
+      const Ct = Qt || qt.loadFile;
+      if (!Ct) throw (0, dt.m)("FileTools");
+      return Ct(tt, jt, bt, Kt, Wt, Dt)
     }
 
-    function gb(bb, wb, Mb, eb) {
-      if (bb) return wb ? bb.IS_NDC_HALF_ZRANGE = "" : delete bb.IS_NDC_HALF_ZRANGE, Mb ? bb.USE_REVERSE_DEPTHBUFFER = "" : delete bb.USE_REVERSE_DEPTHBUFFER, void(eb ? bb.USE_EXACT_SRGB_CONVERSIONS = "" : delete bb.USE_EXACT_SRGB_CONVERSIONS);
+    function Dt(tt, jt, bt, dt) {
+      if (tt) return jt ? tt.IS_NDC_HALF_ZRANGE = "" : delete tt.IS_NDC_HALF_ZRANGE, bt ? tt.USE_REVERSE_DEPTHBUFFER = "" : delete tt.USE_REVERSE_DEPTHBUFFER, void(dt ? tt.USE_EXACT_SRGB_CONVERSIONS = "" : delete tt.USE_EXACT_SRGB_CONVERSIONS);
       {
-        let bb = "";
-        return wb && (bb += "#define IS_NDC_HALF_ZRANGE"), Mb && (bb && (bb += "\n"), bb += "#define USE_REVERSE_DEPTHBUFFER"), eb && (bb && (bb += "\n"), bb += "#define USE_EXACT_SRGB_CONVERSIONS"), bb
+        let tt = "";
+        return jt && (tt += "#define IS_NDC_HALF_ZRANGE"), bt && (tt && (tt += "\n"), tt += "#define USE_REVERSE_DEPTHBUFFER"), dt && (tt && (tt += "\n"), tt += "#define USE_EXACT_SRGB_CONVERSIONS"), tt
       }
     }
 
-    function lb(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        eb = arguments.length > 3 ? arguments[3] : void 0;
-      switch (bb) {
+    function Qt(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        dt = arguments.length > 3 ? arguments[3] : void 0;
+      switch (tt) {
         case 3: {
-          const bb = new Int8Array(wb);
-          return eb && bb.set(new Int8Array(eb)), bb
+          const tt = new Int8Array(jt);
+          return dt && tt.set(new Int8Array(dt)), tt
         }
         case 0: {
-          const bb = new Uint8Array(wb);
-          return eb && bb.set(new Uint8Array(eb)), bb
+          const tt = new Uint8Array(jt);
+          return dt && tt.set(new Uint8Array(dt)), tt
         }
         case 4: {
-          const bb = "number" !== typeof wb ? new Int16Array(wb) : new Int16Array(Mb ? wb / 2 : wb);
-          return eb && bb.set(new Int16Array(eb)), bb
+          const tt = "number" !== typeof jt ? new Int16Array(jt) : new Int16Array(bt ? jt / 2 : jt);
+          return dt && tt.set(new Int16Array(dt)), tt
         }
         case 5:
         case 8:
         case 9:
         case 10:
         case 2: {
-          const bb = "number" !== typeof wb ? new Uint16Array(wb) : new Uint16Array(Mb ? wb / 2 : wb);
-          return eb && bb.set(new Uint16Array(eb)), bb
+          const tt = "number" !== typeof jt ? new Uint16Array(jt) : new Uint16Array(bt ? jt / 2 : jt);
+          return dt && tt.set(new Uint16Array(dt)), tt
         }
         case 6: {
-          const bb = "number" !== typeof wb ? new Int32Array(wb) : new Int32Array(Mb ? wb / 4 : wb);
-          return eb && bb.set(new Int32Array(eb)), bb
+          const tt = "number" !== typeof jt ? new Int32Array(jt) : new Int32Array(bt ? jt / 4 : jt);
+          return dt && tt.set(new Int32Array(dt)), tt
         }
         case 7:
         case 11:
@@ -715,55 +715,55 @@ export const modules = {
         case 13:
         case 14:
         case 15: {
-          const bb = "number" !== typeof wb ? new Uint32Array(wb) : new Uint32Array(Mb ? wb / 4 : wb);
-          return eb && bb.set(new Uint32Array(eb)), bb
+          const tt = "number" !== typeof jt ? new Uint32Array(jt) : new Uint32Array(bt ? jt / 4 : jt);
+          return dt && tt.set(new Uint32Array(dt)), tt
         }
         case 1: {
-          const bb = "number" !== typeof wb ? new Float32Array(wb) : new Float32Array(Mb ? wb / 4 : wb);
-          return eb && bb.set(new Float32Array(eb)), bb
+          const tt = "number" !== typeof jt ? new Float32Array(jt) : new Float32Array(bt ? jt / 4 : jt);
+          return dt && tt.set(new Float32Array(dt)), tt
         }
       }
-      const Hb = new Uint8Array(wb);
-      return eb && Hb.set(new Uint8Array(eb)), Hb
+      const qt = new Uint8Array(jt);
+      return dt && qt.set(new Uint8Array(dt)), qt
     }
   },
-  41554: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Lb,
-      g: () => Ib,
-      h: () => lb,
-      k: () => Hb
+  41707: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Ct,
+      f: () => Jt,
+      j: () => Qt,
+      m: () => qt
     });
-    const eb = {};
+    const dt = {};
 
-    function Hb(bb) {
-      if (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || !eb[bb]) return eb[bb] = !0, `${bb} needs to be imported before as it contains a side-effect required by your code.`
+    function qt(tt) {
+      if (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || !dt[tt]) return dt[tt] = !0, `${tt} needs to be imported before as it contains a side-effect required by your code.`
     }
-    const pb = {};
-    let Vb = !1,
-      gb = 0;
+    const Kt = {};
+    let Wt = !1,
+      Dt = 0;
 
-    function lb(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const eb = function() {
-        if ((Mb || Vb) && 0 === gb) {
-          const Mb = `${bb}.${wb}`;
-          pb[Mb] || (pb[Mb] = !0, console.warn(`[Babylon.js] ${Mb}() requires a side-effect import. See: https://doc.babylonjs.com/setup/treeshaking`))
+    function Qt(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const dt = function() {
+        if ((bt || Wt) && 0 === Dt) {
+          const bt = `${tt}.${jt}`;
+          Kt[bt] || (Kt[bt] = !0, console.warn(`[Babylon.js] ${bt}() requires a side-effect import. See: https://doc.babylonjs.com/setup/treeshaking`))
         }
       };
-      return eb.__isSideEffectStub = !0, eb
+      return dt.__isSideEffectStub = !0, dt
     }
 
-    function Lb(bb) {
-      return !!bb && !bb.__isSideEffectStub
+    function Ct(tt) {
+      return !!tt && !tt.__isSideEffectStub
     }
 
-    function Ib(bb, wb) {
+    function Jt(tt, jt) {
       return {
         get() {},
-        set(bb) {
-          Object.defineProperty(this, wb, {
-            value: bb,
+        set(tt) {
+          Object.defineProperty(this, jt, {
+            value: tt,
             writable: !0,
             configurable: !0,
             enumerable: !0
@@ -774,41 +774,41 @@ export const modules = {
       }
     }
   },
-  41535: (bb, wb, Mb) => {
-    function eb() {
+  41688: (tt, jt, bt) => {
+    function dt() {
       return "undefined" !== typeof window
     }
 
-    function Hb() {
+    function qt() {
       return "undefined" !== typeof navigator
     }
 
-    function pb() {
+    function Kt() {
       return "undefined" !== typeof document
     }
 
-    function Vb(bb) {
-      let wb = "",
-        Mb = bb.firstChild;
-      for (; Mb;) 3 === Mb.nodeType && (wb += Mb.textContent), Mb = Mb.nextSibling;
-      return wb
+    function Wt(tt) {
+      let jt = "",
+        bt = tt.firstChild;
+      for (; bt;) 3 === bt.nodeType && (jt += bt.textContent), bt = bt.nextSibling;
+      return jt
     }
-    Mb.d(wb, {
-      e: () => Vb,
-      f: () => pb,
-      g: () => Hb,
-      j: () => eb
+    bt.d(jt, {
+      e: () => Wt,
+      f: () => Kt,
+      j: () => qt,
+      k: () => dt
     })
   },
-  41730: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => eb,
-      g: () => Hb,
-      j: () => pb
+  41857: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => dt,
+      e: () => qt,
+      i: () => Kt
     });
-    class eb extends Error {}
-    eb._setPrototypeOf = Object.setPrototypeOf || ((bb, wb) => (bb.__proto__ = wb, bb));
-    const Hb = {
+    class dt extends Error {}
+    dt._setPrototypeOf = Object.setPrototypeOf || ((tt, jt) => (tt.__proto__ = jt, tt));
+    const qt = {
       MeshInvalidPositionsError: 0,
       UnsupportedTextureError: 1e3,
       GLTFLoaderUnexpectedMagicError: 2e3,
@@ -817,339 +817,339 @@ export const modules = {
       RequestFileError: 4001,
       ReadFileError: 4002
     };
-    class pb extends eb {
-      constructor(bb, wb, Mb) {
-        super(bb), this.errorCode = wb, this.innerError = Mb, this.name = "RuntimeError", eb._setPrototypeOf(this, pb.prototype)
+    class Kt extends dt {
+      constructor(tt, jt, bt) {
+        super(tt), this.errorCode = jt, this.innerError = bt, this.name = "RuntimeError", dt._setPrototypeOf(this, Kt.prototype)
       }
     }
   },
-  41722: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Yb,
-      c: () => mb,
-      d: () => rb,
-      g: () => Db,
-      k: () => jb,
-      o: () => Xb,
-      p: () => xb,
-      t: () => Jb,
-      w: () => Kb,
-      x: () => hb
+  41846: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => ct,
+      g: () => Rt,
+      h: () => Ot,
+      l: () => Mt,
+      p: () => Nt,
+      q: () => Bt,
+      r: () => Yt,
+      v: () => Gt,
+      z: () => vt,
+      A: () => zt
     });
-    var eb = Mb(41727),
-      Hb = Mb(41535),
-      pb = Mb(38318);
-    class Vb {}
-    Vb.FilesToLoad = {};
-    var gb = Mb(41730),
-      lb = Mb(41734),
-      Lb = Mb(38313),
-      Ib = Mb(41548),
-      Ob = Mb(41562),
-      Ub = Mb(39971),
-      tb = Mb(41565),
-      Cb = Mb(41740);
-    const Eb = new RegExp(/^data:([^,]+\/[^,]+)?;base64,/i);
-    class Fb extends gb.j {
-      constructor(bb, wb) {
-        super(bb, gb.g.LoadFileError), this.name = "LoadFileError", gb.d._setPrototypeOf(this, Fb.prototype), wb instanceof eb.b ? this.request = wb : this.file = wb
+    var dt = bt(41849),
+      qt = bt(41688),
+      Kt = bt(38578);
+    class Wt {}
+    Wt.FilesToLoad = {};
+    var Dt = bt(41857),
+      Qt = bt(41865),
+      Ct = bt(38570),
+      Jt = bt(41702),
+      Vt = bt(41711),
+      pt = bt(40187),
+      It = bt(41713),
+      Tt = bt(41873);
+    const nt = new RegExp(/^data:([^,]+\/[^,]+)?;base64,/i);
+    class ot extends Dt.i {
+      constructor(tt, jt) {
+        super(tt, Dt.e.LoadFileError), this.name = "LoadFileError", Dt.d._setPrototypeOf(this, ot.prototype), jt instanceof dt.b ? this.request = jt : this.file = jt
       }
     }
-    class Bb extends gb.j {
-      constructor(bb, wb) {
-        super(bb, gb.g.RequestFileError), this.request = wb, this.name = "RequestFileError", gb.d._setPrototypeOf(this, Bb.prototype)
+    class rt extends Dt.i {
+      constructor(tt, jt) {
+        super(tt, Dt.e.RequestFileError), this.request = jt, this.name = "RequestFileError", Dt.d._setPrototypeOf(this, rt.prototype)
       }
     }
-    class sb extends gb.j {
-      constructor(bb, wb) {
-        super(bb, gb.g.ReadFileError), this.file = wb, this.name = "ReadFileError", gb.d._setPrototypeOf(this, sb.prototype)
+    class it extends Dt.i {
+      constructor(tt, jt) {
+        super(tt, Dt.e.ReadFileError), this.file = jt, this.name = "ReadFileError", Dt.d._setPrototypeOf(this, it.prototype)
       }
     }
-    const mb = {
+    const Rt = {
         DefaultRetryStrategy: class {
           static ExponentialBackoff() {
-            let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 3,
-              wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500;
-            return (Mb, eb, Hb) => 0 !== eb.status || Hb >= bb || -1 !== Mb.indexOf("file:") ? -1 : Math.pow(2, Hb) * wb
+            let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 3,
+              jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500;
+            return (bt, dt, qt) => 0 !== dt.status || qt >= tt || -1 !== bt.indexOf("file:") ? -1 : Math.pow(2, qt) * jt
           }
         }.ExponentialBackoff(),
         BaseUrl: "",
         CorsBehavior: "anonymous",
-        PreprocessUrl: bb => bb,
+        PreprocessUrl: tt => tt,
         ScriptBaseUrl: "",
-        ScriptPreprocessUrl: bb => bb,
-        CleanUrl: bb => bb = bb.replace(/#/gm, "%23")
+        ScriptPreprocessUrl: tt => tt,
+        CleanUrl: tt => tt = tt.replace(/#/gm, "%23")
       },
-      hb = (bb, wb) => {
-        if ((!bb || 0 !== bb.indexOf("data:")) && mb.CorsBehavior)
-          if ("string" === typeof mb.CorsBehavior || mb.CorsBehavior instanceof String) wb.crossOrigin = mb.CorsBehavior;
+      zt = (tt, jt) => {
+        if ((!tt || 0 !== tt.indexOf("data:")) && Rt.CorsBehavior)
+          if ("string" === typeof Rt.CorsBehavior || Rt.CorsBehavior instanceof String) jt.crossOrigin = Rt.CorsBehavior;
           else {
-            const Mb = mb.CorsBehavior(bb);
-            Mb && (wb.crossOrigin = Mb)
+            const bt = Rt.CorsBehavior(tt);
+            bt && (jt.crossOrigin = bt)
           }
       },
-      zb = {
+      lt = {
         getRequiredSize: null
       },
-      Xb = function(bb, wb, Mb, Hb) {
-        let pb, gb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
-          Ib = arguments.length > 5 ? arguments[5] : void 0,
-          Ob = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : Lb.e.LastCreatedEngine;
-        if ("undefined" === typeof HTMLImageElement && !Ob?._features.forceBitmapOverHTMLImageElement) return Mb("LoadImage is only supported in web or BabylonNative environments."), null;
-        if (Ob?._features.forceBitmapOverHTMLImageElement && "string" !== typeof bb && "undefined" !== typeof Blob) {
-          let eb;
-          if (bb instanceof Blob) eb = bb;
+      Bt = function(tt, jt, bt, qt) {
+        let Kt, Dt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
+          Jt = arguments.length > 5 ? arguments[5] : void 0,
+          Vt = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : Ct.d.LastCreatedEngine;
+        if ("undefined" === typeof HTMLImageElement && !Vt?._features.forceBitmapOverHTMLImageElement) return bt("LoadImage is only supported in web or BabylonNative environments."), null;
+        if (Vt?._features.forceBitmapOverHTMLImageElement && "string" !== typeof tt && "undefined" !== typeof Blob) {
+          let dt;
+          if (tt instanceof Blob) dt = tt;
           else {
-            const wb = bb instanceof ArrayBuffer ? bb : (0, Cb.m)(bb);
-            eb = new Blob([wb], {
-              type: gb
+            const jt = tt instanceof ArrayBuffer ? tt : (0, Tt.j)(tt);
+            dt = new Blob([jt], {
+              type: Dt
             })
           }
-          return Ob.createImageBitmap(eb, {
+          return Vt.createImageBitmap(dt, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            ...Ib
-          }).then(wb).catch((wb => {
-            Mb && Mb("Error while trying to load image: " + bb, wb)
+            ...Jt
+          }).then(jt).catch((jt => {
+            bt && bt("Error while trying to load image: " + tt, jt)
           })), null
         }
-        let Ub = !1;
-        if (bb instanceof ArrayBuffer || ArrayBuffer.isView(bb))
+        let pt = !1;
+        if (tt instanceof ArrayBuffer || ArrayBuffer.isView(tt))
           if ("undefined" !== typeof Blob && "undefined" !== typeof URL) {
-            let wb;
-            wb = bb instanceof ArrayBuffer ? bb : (0, Cb.m)(bb), pb = URL.createObjectURL(new Blob([wb], {
-              type: gb
-            })), Ub = !0
-          } else pb = `data:${gb};base64,` + (0, lb.h)(bb);
-        else bb instanceof Blob ? (pb = URL.createObjectURL(bb), Ub = !0) : (pb = mb.CleanUrl(bb), pb = mb.PreprocessUrl(pb));
-        const tb = wb => {
-          if (Mb) {
-            const eb = pb || bb.toString();
-            Mb(`Error while trying to load image: ${0===eb.indexOf("http")||eb.length<=128?eb:eb.slice(0,128)+"..."}`, wb)
+            let jt;
+            jt = tt instanceof ArrayBuffer ? tt : (0, Tt.j)(tt), Kt = URL.createObjectURL(new Blob([jt], {
+              type: Dt
+            })), pt = !0
+          } else Kt = `data:${Dt};base64,` + (0, Qt.h)(tt);
+        else tt instanceof Blob ? (Kt = URL.createObjectURL(tt), pt = !0) : (Kt = Rt.CleanUrl(tt), Kt = Rt.PreprocessUrl(Kt));
+        const It = jt => {
+          if (bt) {
+            const dt = Kt || tt.toString();
+            bt(`Error while trying to load image: ${0===dt.indexOf("http")||dt.length<=128?dt:dt.slice(0,128)+"..."}`, jt)
           }
         };
-        if (Ob?._features.forceBitmapOverHTMLImageElement) return jb(pb, (eb => {
-          Ob.createImageBitmap(new Blob([eb], {
-            type: gb
+        if (Vt?._features.forceBitmapOverHTMLImageElement) return Nt(Kt, (dt => {
+          Vt.createImageBitmap(new Blob([dt], {
+            type: Dt
           }), {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            ...Ib
-          }).then((bb => {
-            wb(bb), Ub && URL.revokeObjectURL(pb)
-          })).catch((wb => {
-            Mb && Mb("Error while trying to load image: " + bb, wb)
+            ...Jt
+          }).then((tt => {
+            jt(tt), pt && URL.revokeObjectURL(Kt)
+          })).catch((jt => {
+            bt && bt("Error while trying to load image: " + tt, jt)
           }))
-        }), void 0, Hb || void 0, !0, ((bb, wb) => {
-          tb(wb)
+        }), void 0, qt || void 0, !0, ((tt, jt) => {
+          It(jt)
         })), null;
-        const Eb = new Image;
-        if (zb.getRequiredSize) {
-          const wb = zb.getRequiredSize(bb);
-          wb.width && (Eb.width = wb.width), wb.height && (Eb.height = wb.height)
+        const nt = new Image;
+        if (lt.getRequiredSize) {
+          const jt = lt.getRequiredSize(tt);
+          jt.width && (nt.width = jt.width), jt.height && (nt.height = jt.height)
         }
-        hb(pb, Eb);
-        const Fb = [],
-          Bb = () => {
-            for (const bb of Fb) bb.target.removeEventListener(bb.name, bb.handler);
-            Fb.length = 0
+        zt(Kt, nt);
+        const ot = [],
+          rt = () => {
+            for (const tt of ot) tt.target.removeEventListener(tt.name, tt.handler);
+            ot.length = 0
           };
-        Fb.push({
-          target: Eb,
+        ot.push({
+          target: nt,
           name: "load",
           handler: () => {
-            Bb(), wb(Eb), Ub && Eb.src && URL.revokeObjectURL(Eb.src)
+            rt(), jt(nt), pt && nt.src && URL.revokeObjectURL(nt.src)
           }
-        }), Fb.push({
-          target: Eb,
+        }), ot.push({
+          target: nt,
           name: "error",
-          handler: bb => {
-            Bb(), tb(bb), Ub && Eb.src && URL.revokeObjectURL(Eb.src)
+          handler: tt => {
+            rt(), It(tt), pt && nt.src && URL.revokeObjectURL(nt.src)
           }
-        }), Fb.push({
+        }), ot.push({
           target: document,
           name: "securitypolicyviolation",
-          handler: bb => {
-            if (bb.blockedURI !== Eb.src || "bO" === bb.disposition) return;
-            Bb();
-            const wb = new Error(`CSP violation of policy ${bb.effectiveDirective} ${bb.blockedURI}. Current policy is ${bb.originalPolicy}`);
-            Lb.e.UseFallbackTexture = !1, tb(wb), Ub && Eb.src && URL.revokeObjectURL(Eb.src), Eb.src = ""
+          handler: tt => {
+            if (tt.blockedURI !== nt.src || "KJ" === tt.disposition) return;
+            rt();
+            const jt = new Error(`CSP violation of policy ${tt.effectiveDirective} ${tt.blockedURI}. Current policy is ${tt.originalPolicy}`);
+            Ct.d.UseFallbackTexture = !1, It(jt), pt && nt.src && URL.revokeObjectURL(nt.src), nt.src = ""
           }
         }), (() => {
-          for (const bb of Fb) bb.target.addEventListener(bb.name, bb.handler)
+          for (const tt of ot) tt.target.addEventListener(tt.name, tt.handler)
         })();
-        const sb = "blob:" === pb.substring(0, 5),
-          Xb = "data:" === pb.substring(0, 5),
-          xb = () => {
-            sb || Xb || !eb.b.IsCustomRequestAvailable ? Eb.src = pb : jb(pb, ((bb, wb, Mb) => {
-              const eb = new Blob([bb], {
-                  type: !gb && Mb ? Mb : gb
+        const it = "blob:" === Kt.substring(0, 5),
+          Bt = "data:" === Kt.substring(0, 5),
+          Yt = () => {
+            it || Bt || !dt.b.IsCustomRequestAvailable ? nt.src = Kt : Nt(Kt, ((tt, jt, bt) => {
+              const dt = new Blob([tt], {
+                  type: !Dt && bt ? bt : Dt
                 }),
-                Hb = URL.createObjectURL(eb);
-              Ub = !0, Eb.src = Hb
-            }), void 0, Hb || void 0, !0, ((bb, wb) => {
-              tb(wb)
+                qt = URL.createObjectURL(dt);
+              pt = !0, nt.src = qt
+            }), void 0, qt || void 0, !0, ((tt, jt) => {
+              It(jt)
             }))
           },
-          Kb = () => {
-            Hb && Hb.loadImage(pb, Eb)
+          vt = () => {
+            qt && qt.loadImage(Kt, nt)
           };
-        if (!sb && !Xb && Hb && Hb.enableTexturesOffline) Hb.open(Kb, xb);
+        if (!it && !Bt && qt && qt.enableTexturesOffline) qt.open(vt, Yt);
         else {
-          if (-1 !== pb.indexOf("file:")) {
-            const bb = decodeURIComponent(pb.substring(5).toLowerCase());
-            if (Vb.FilesToLoad[bb] && "undefined" !== typeof URL) {
+          if (-1 !== Kt.indexOf("file:")) {
+            const tt = decodeURIComponent(Kt.substring(5).toLowerCase());
+            if (Wt.FilesToLoad[tt] && "undefined" !== typeof URL) {
               try {
-                let wb;
+                let jt;
                 try {
-                  wb = URL.createObjectURL(Vb.FilesToLoad[bb])
-                } catch (rb) {
-                  wb = URL.createObjectURL(Vb.FilesToLoad[bb])
+                  jt = URL.createObjectURL(Wt.FilesToLoad[tt])
+                } catch (Ot) {
+                  jt = URL.createObjectURL(Wt.FilesToLoad[tt])
                 }
-                Eb.src = wb, Ub = !0
-              } catch (Rb) {
-                Eb.src = ""
+                nt.src = jt, pt = !0
+              } catch (St) {
+                nt.src = ""
               }
-              return Eb
+              return nt
             }
           }
-          xb()
+          Yt()
         }
-        return Eb
+        return nt
       },
-      xb = (bb, wb, Mb, eb, Hb) => {
-        const Vb = new FileReader,
-          gb = {
-            onCompleteObservable: new pb.b,
-            abort: () => Vb.abort()
+      Yt = (tt, jt, bt, dt, qt) => {
+        const Wt = new FileReader,
+          Dt = {
+            onCompleteObservable: new Kt.d,
+            abort: () => Wt.abort()
           };
-        return Vb.onloadend = () => gb.onCompleteObservable.notifyObservers(gb), Hb && (Vb.onerror = () => {
-          Hb(new sb(`Unable to read ${bb.name}`, bb))
-        }), Vb.onload = bb => {
-          wb(bb.target.result)
-        }, Mb && (Vb.onprogress = Mb), eb ? Vb.readAsArrayBuffer(bb) : Vb.readAsText(bb), gb
+        return Wt.onloadend = () => Dt.onCompleteObservable.notifyObservers(Dt), qt && (Wt.onerror = () => {
+          qt(new it(`Unable to read ${tt.name}`, tt))
+        }), Wt.onload = tt => {
+          jt(tt.target.result)
+        }, bt && (Wt.onprogress = bt), dt ? Wt.readAsArrayBuffer(tt) : Wt.readAsText(tt), Dt
       },
-      jb = (bb, wb, Mb, eb, Hb, lb, Lb) => {
-        if (bb.name) return xb(bb, wb, Mb, Hb, lb ? bb => {
-          lb(void 0, bb)
+      Nt = (tt, jt, bt, dt, qt, Qt, Ct) => {
+        if (tt.name) return Yt(tt, jt, bt, qt, Qt ? tt => {
+          Qt(void 0, tt)
         } : void 0);
-        const Ib = bb;
-        if (-1 !== Ib.indexOf("file:")) {
-          let bb = decodeURIComponent(Ib.substring(5).toLowerCase());
-          0 === bb.indexOf("./") && (bb = bb.substring(2));
-          const eb = Vb.FilesToLoad[bb];
-          if (eb) return xb(eb, wb, Mb, Hb, lb ? bb => lb(void 0, new Fb(bb.message, bb.file)) : void 0)
+        const Jt = tt;
+        if (-1 !== Jt.indexOf("file:")) {
+          let tt = decodeURIComponent(Jt.substring(5).toLowerCase());
+          0 === tt.indexOf("./") && (tt = tt.substring(2));
+          const dt = Wt.FilesToLoad[tt];
+          if (dt) return Yt(dt, jt, bt, qt, Qt ? tt => Qt(void 0, new ot(tt.message, tt.file)) : void 0)
         }
         const {
-          match: Ob,
-          type: Cb
-        } = cb(Ib);
-        if (Ob) {
-          const bb = {
-            onCompleteObservable: new pb.b,
+          match: Vt,
+          type: Tt
+        } = Ht(Jt);
+        if (Vt) {
+          const tt = {
+            onCompleteObservable: new Kt.d,
             abort: () => () => {}
           };
           try {
-            const bb = Hb ? Yb(Ib) : Zb(Ib);
-            wb(bb, void 0, Cb)
-          } catch (gb) {
-            lb ? lb(void 0, gb) : Ub.b.Error(gb.message || "Failed to parse the Data URL")
+            const tt = qt ? ct(Jt) : st(Jt);
+            jt(tt, void 0, Tt)
+          } catch (Dt) {
+            Qt ? Qt(void 0, Dt) : pt.d.Error(Dt.message || "Failed to parse the Data URL")
           }
-          return tb.d.SetImmediate((() => {
-            bb.onCompleteObservable.notifyObservers(bb)
-          })), bb
+          return It.e.SetImmediate((() => {
+            tt.onCompleteObservable.notifyObservers(tt)
+          })), tt
         }
-        return Kb(Ib, ((bb, Mb) => {
-          wb(bb, Mb?.responseURL, Mb?.getResponseHeader("content-type"))
-        }), Mb, eb, Hb, lb ? bb => {
-          lb(bb.request, new Fb(bb.message, bb.request))
-        } : void 0, Lb)
+        return vt(Jt, ((tt, bt) => {
+          jt(tt, bt?.responseURL, bt?.getResponseHeader("content-type"))
+        }), bt, dt, qt, Qt ? tt => {
+          Qt(tt.request, new ot(tt.message, tt.request))
+        } : void 0, Ct)
       },
-      Kb = (bb, wb, Mb, Vb, gb, lb, Ib) => {
-        null !== Vb && (Vb ?? (Vb = Lb.e.LastCreatedScene?.offlineProvider)), bb = mb.CleanUrl(bb), bb = mb.PreprocessUrl(bb);
-        const Ob = mb.BaseUrl + bb;
-        let tb = !1;
-        const Cb = {
-            onCompleteObservable: new pb.b,
-            abort: () => tb = !0
+      vt = (tt, jt, bt, Wt, Dt, Qt, Jt) => {
+        null !== Wt && (Wt ?? (Wt = Ct.d.LastCreatedScene?.offlineProvider)), tt = Rt.CleanUrl(tt), tt = Rt.PreprocessUrl(tt);
+        const Vt = Rt.BaseUrl + tt;
+        let It = !1;
+        const Tt = {
+            onCompleteObservable: new Kt.d,
+            abort: () => It = !0
           },
-          Eb = () => {
-            let bb, pb = new eb.b,
-              Vb = null;
-            const Lb = () => {
-              pb && (Mb && pb.removeEventListener("progress", Mb), bb && pb.removeEventListener("readystatechange", bb), pb.removeEventListener("loadend", Eb))
+          nt = () => {
+            let tt, Kt = new dt.b,
+              Wt = null;
+            const Ct = () => {
+              Kt && (bt && Kt.removeEventListener("progress", bt), tt && Kt.removeEventListener("readystatechange", tt), Kt.removeEventListener("loadend", nt))
             };
-            let Eb = () => {
-              Lb(), Cb.onCompleteObservable.notifyObservers(Cb), Cb.onCompleteObservable.clear(), Mb = void 0, bb = null, Eb = null, lb = void 0, Ib = void 0, wb = void 0
+            let nt = () => {
+              Ct(), Tt.onCompleteObservable.notifyObservers(Tt), Tt.onCompleteObservable.clear(), bt = void 0, tt = null, nt = null, Qt = void 0, Jt = void 0, jt = void 0
             };
-            Cb.abort = () => {
-              tb = !0, Eb && Eb(), pb && pb.readyState !== (XMLHttpRequest.DONE || 4) && pb.abort(), null !== Vb && (clearTimeout(Vb), Vb = null), pb = null
+            Tt.abort = () => {
+              It = !0, nt && nt(), Kt && Kt.readyState !== (XMLHttpRequest.DONE || 4) && Kt.abort(), null !== Wt && (clearTimeout(Wt), Wt = null), Kt = null
             };
-            const Fb = bb => {
-                const wb = bb.message || "Unknown error";
-                lb && pb ? lb(new Bb(wb, pb)) : Ub.b.Error(wb)
+            const ot = tt => {
+                const jt = tt.message || "Unknown error";
+                Qt && Kt ? Qt(new rt(jt, Kt)) : pt.d.Error(jt)
               },
-              sb = Ub => {
-                if (pb) {
-                  if (pb.open("GET", Ob), Ib) try {
-                    Ib(pb)
-                  } catch (Cb) {
-                    return void Fb(Cb)
+              it = pt => {
+                if (Kt) {
+                  if (Kt.open("GET", Vt), Jt) try {
+                    Jt(Kt)
+                  } catch (Tt) {
+                    return void ot(Tt)
                   }
-                  gb && (pb.responseType = "arraybuffer"), Mb && pb.addEventListener("progress", Mb), Eb && pb.addEventListener("loadend", Eb), bb = () => {
-                    if (!tb && pb && pb.readyState === (XMLHttpRequest.DONE || 4)) {
-                      if (bb && pb.removeEventListener("readystatechange", bb), pb.status >= 200 && pb.status < 300 || 0 === pb.status && (!(0, Hb.j)() || Rb())) {
-                        const bb = gb ? pb.response : pb.responseText;
-                        if (null !== bb) {
+                  Dt && (Kt.responseType = "arraybuffer"), bt && Kt.addEventListener("progress", bt), nt && Kt.addEventListener("loadend", nt), tt = () => {
+                    if (!It && Kt && Kt.readyState === (XMLHttpRequest.DONE || 4)) {
+                      if (tt && Kt.removeEventListener("readystatechange", tt), Kt.status >= 200 && Kt.status < 300 || 0 === Kt.status && (!(0, qt.k)() || St())) {
+                        const tt = Dt ? Kt.response : Kt.responseText;
+                        if (null !== tt) {
                           try {
-                            wb && wb(bb, pb)
-                          } catch (Cb) {
-                            Fb(Cb)
+                            jt && jt(tt, Kt)
+                          } catch (Tt) {
+                            ot(Tt)
                           }
                           return
                         }
                       }
-                      const Mb = mb.DefaultRetryStrategy;
-                      if (Mb) {
-                        const bb = Mb(Ob, pb, Ub);
-                        if (-1 !== bb) return Lb(), pb = new eb.b, void(Vb = setTimeout((() => sb(Ub + 1)), bb))
+                      const bt = Rt.DefaultRetryStrategy;
+                      if (bt) {
+                        const tt = bt(Vt, Kt, pt);
+                        if (-1 !== tt) return Ct(), Kt = new dt.b, void(Wt = setTimeout((() => it(pt + 1)), tt))
                       }
-                      const Ib = new Bb("Error status: " + pb.status + " " + pb.statusText + " - Unable to load " + Ob, pb);
-                      lb && lb(Ib)
+                      const Jt = new rt("Error status: " + Kt.status + " " + Kt.statusText + " - Unable to load " + Vt, Kt);
+                      Qt && Qt(Jt)
                     }
-                  }, pb.addEventListener("readystatechange", bb), pb.send()
+                  }, Kt.addEventListener("readystatechange", tt), Kt.send()
                 }
               };
-            sb(0)
+            it(0)
           };
-        if (Vb && Vb.enableSceneOffline && !bb.startsWith("blob:")) {
-          const eb = bb => {
-              bb && bb.status > 400 ? lb && lb(bb) : Eb()
+        if (Wt && Wt.enableSceneOffline && !tt.startsWith("blob:")) {
+          const dt = tt => {
+              tt && tt.status > 400 ? Qt && Qt(tt) : nt()
             },
-            Hb = () => {
-              Vb && Vb.loadFile(mb.BaseUrl + bb, (bb => {
-                !tb && wb && wb(bb), Cb.onCompleteObservable.notifyObservers(Cb)
-              }), Mb ? bb => {
-                !tb && Mb && Mb(bb)
-              } : void 0, eb, gb)
+            qt = () => {
+              Wt && Wt.loadFile(Rt.BaseUrl + tt, (tt => {
+                !It && jt && jt(tt), Tt.onCompleteObservable.notifyObservers(Tt)
+              }), bt ? tt => {
+                !It && bt && bt(tt)
+              } : void 0, dt, Dt)
             };
-          Vb.open(Hb, eb)
-        } else Eb();
-        return Cb
+          Wt.open(qt, dt)
+        } else nt();
+        return Tt
       },
-      rb = bb => {
+      Ot = tt => {
         const {
-          match: wb,
-          type: Mb
-        } = cb(bb);
-        if (wb) return Mb || void 0;
-        const eb = bb.lastIndexOf(".");
-        switch (bb.substring(eb + 1).toLowerCase()) {
+          match: jt,
+          type: bt
+        } = Ht(tt);
+        if (jt) return bt || void 0;
+        const dt = tt.lastIndexOf(".");
+        switch (tt.substring(dt + 1).toLowerCase()) {
           case "glb":
             return "model/gltf-binary";
           case "bin":
             return "application/octet-stream";
-          case "dW":
+          case "iG":
             return "model/gltf+json";
           case "jpg":
           case "jpeg":
@@ -1168,275 +1168,275 @@ export const modules = {
             return
         }
       },
-      Rb = () => "undefined" !== typeof location && "file:" === location.protocol,
-      Db = bb => Eb.test(bb),
-      cb = bb => {
-        const wb = Eb.exec(bb);
-        if (null === wb || 0 === wb.length) return {
+      St = () => "undefined" !== typeof location && "file:" === location.protocol,
+      Mt = tt => nt.test(tt),
+      Ht = tt => {
+        const jt = nt.exec(tt);
+        if (null === jt || 0 === jt.length) return {
           match: !1,
           type: ""
         };
         return {
           match: !0,
-          type: wb[0].replace("data:", "").replace(";base64,", "")
+          type: jt[0].replace("data:", "").replace(";base64,", "")
         }
       };
 
-    function Yb(bb) {
-      return (0, lb.b)(bb.split(",")[1])
+    function ct(tt) {
+      return (0, Qt.b)(tt.split(",")[1])
     }
-    const Zb = bb => (0, lb.e)(bb.split(",")[1]);
-    let fb;
-    const Ab = (bb, wb, Mb, eb, Hb, pb, Vb, gb, lb, Lb) => {
-      fb = {
-        DecodeBase64UrlToBinary: bb,
-        DecodeBase64UrlToString: wb,
-        DefaultRetryStrategy: Mb.DefaultRetryStrategy,
-        BaseUrl: Mb.BaseUrl,
-        CorsBehavior: Mb.CorsBehavior,
-        PreprocessUrl: Mb.PreprocessUrl,
-        IsBase64DataUrl: eb,
-        IsFileURL: Hb,
-        LoadFile: pb,
-        LoadImage: Vb,
-        ReadFile: gb,
-        RequestFile: lb,
-        SetCorsBehavior: Lb
-      }, Object.defineProperty(fb, "DefaultRetryStrategy", {
+    const st = tt => (0, Qt.d)(tt.split(",")[1]);
+    let mt;
+    const et = (tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt, Ct) => {
+      mt = {
+        DecodeBase64UrlToBinary: tt,
+        DecodeBase64UrlToString: jt,
+        DefaultRetryStrategy: bt.DefaultRetryStrategy,
+        BaseUrl: bt.BaseUrl,
+        CorsBehavior: bt.CorsBehavior,
+        PreprocessUrl: bt.PreprocessUrl,
+        IsBase64DataUrl: dt,
+        IsFileURL: qt,
+        LoadFile: Kt,
+        LoadImage: Wt,
+        ReadFile: Dt,
+        RequestFile: Qt,
+        SetCorsBehavior: Ct
+      }, Object.defineProperty(mt, "DefaultRetryStrategy", {
         get: function() {
-          return Mb.DefaultRetryStrategy
+          return bt.DefaultRetryStrategy
         },
-        set: function(bb) {
-          Mb.DefaultRetryStrategy = bb
+        set: function(tt) {
+          bt.DefaultRetryStrategy = tt
         }
-      }), Object.defineProperty(fb, "BaseUrl", {
+      }), Object.defineProperty(mt, "BaseUrl", {
         get: function() {
-          return Mb.BaseUrl
+          return bt.BaseUrl
         },
-        set: function(bb) {
-          Mb.BaseUrl = bb
+        set: function(tt) {
+          bt.BaseUrl = tt
         }
-      }), Object.defineProperty(fb, "PreprocessUrl", {
+      }), Object.defineProperty(mt, "PreprocessUrl", {
         get: function() {
-          return Mb.PreprocessUrl
+          return bt.PreprocessUrl
         },
-        set: function(bb) {
-          Mb.PreprocessUrl = bb
+        set: function(tt) {
+          bt.PreprocessUrl = tt
         }
-      }), Object.defineProperty(fb, "CorsBehavior", {
+      }), Object.defineProperty(mt, "CorsBehavior", {
         get: function() {
-          return Mb.CorsBehavior
+          return bt.CorsBehavior
         },
-        set: function(bb) {
-          Mb.CorsBehavior = bb
+        set: function(tt) {
+          bt.CorsBehavior = tt
         }
       })
     };
-    let Wb = !1;
+    let Ut = !1;
 
-    function Jb() {
-      Wb || (Wb = !0, Ab(Yb, Zb, mb, Db, Rb, jb, Xb, xb, Kb, hb), Ib.d.loadFile = jb, Ib.d.loadImage = Xb, Ob.m.loadFile = jb)
+    function Gt() {
+      Ut || (Ut = !0, et(ct, st, Rt, Mt, St, Nt, Bt, Yt, vt, zt), Jt.e.loadFile = Nt, Jt.e.loadImage = Bt, Vt.l.loadFile = Nt)
     }
   },
-  41742: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => gb,
-      e: () => pb,
-      i: () => Vb
+  41882: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Dt,
+      f: () => Kt,
+      g: () => Wt
     });
-    let eb = null;
+    let dt = null;
 
-    function Hb() {
-      if (eb) return eb;
-      const bb = new ArrayBuffer(4),
-        wb = new Float32Array(bb),
-        Mb = new Uint32Array(bb),
-        Hb = new Uint32Array(512),
-        pb = new Uint32Array(512);
-      for (let eb = 0; eb < 256; ++eb) {
-        const bb = eb - 127;
-        bb < -24 ? (Hb[eb] = 0, Hb[256 | eb] = 32768, pb[eb] = 24, pb[256 | eb] = 24) : bb < -14 ? (Hb[eb] = 1024 >> -bb - 14, Hb[256 | eb] = 1024 >> -bb - 14 | 32768, pb[eb] = -bb - 1, pb[256 | eb] = -bb - 1) : bb <= 15 ? (Hb[eb] = bb + 15 << 10, Hb[256 | eb] = bb + 15 << 10 | 32768, pb[eb] = 13, pb[256 | eb] = 13) : bb < 128 ? (Hb[eb] = 31744, Hb[256 | eb] = 64512, pb[eb] = 24, pb[256 | eb] = 24) : (Hb[eb] = 31744, Hb[256 | eb] = 64512, pb[eb] = 13, pb[256 | eb] = 13)
+    function qt() {
+      if (dt) return dt;
+      const tt = new ArrayBuffer(4),
+        jt = new Float32Array(tt),
+        bt = new Uint32Array(tt),
+        qt = new Uint32Array(512),
+        Kt = new Uint32Array(512);
+      for (let dt = 0; dt < 256; ++dt) {
+        const tt = dt - 127;
+        tt < -24 ? (qt[dt] = 0, qt[256 | dt] = 32768, Kt[dt] = 24, Kt[256 | dt] = 24) : tt < -14 ? (qt[dt] = 1024 >> -tt - 14, qt[256 | dt] = 1024 >> -tt - 14 | 32768, Kt[dt] = -tt - 1, Kt[256 | dt] = -tt - 1) : tt <= 15 ? (qt[dt] = tt + 15 << 10, qt[256 | dt] = tt + 15 << 10 | 32768, Kt[dt] = 13, Kt[256 | dt] = 13) : tt < 128 ? (qt[dt] = 31744, qt[256 | dt] = 64512, Kt[dt] = 24, Kt[256 | dt] = 24) : (qt[dt] = 31744, qt[256 | dt] = 64512, Kt[dt] = 13, Kt[256 | dt] = 13)
       }
-      const Vb = new Uint32Array(2048),
-        gb = new Uint32Array(64),
-        lb = new Uint32Array(64);
-      for (let eb = 1; eb < 1024; ++eb) {
-        let bb = eb << 13,
-          wb = 0;
-        for (; 0 === (8388608 & bb);) bb <<= 1, wb -= 8388608;
-        bb &= -8388609, wb += 947912704, Vb[eb] = bb | wb
+      const Wt = new Uint32Array(2048),
+        Dt = new Uint32Array(64),
+        Qt = new Uint32Array(64);
+      for (let dt = 1; dt < 1024; ++dt) {
+        let tt = dt << 13,
+          jt = 0;
+        for (; 0 === (8388608 & tt);) tt <<= 1, jt -= 8388608;
+        tt &= -8388609, jt += 947912704, Wt[dt] = tt | jt
       }
-      for (let eb = 1024; eb < 2048; ++eb) Vb[eb] = 939524096 + (eb - 1024 << 13);
-      for (let eb = 1; eb < 31; ++eb) gb[eb] = eb << 23;
-      gb[31] = 1199570944, gb[32] = 2147483648;
-      for (let eb = 33; eb < 63; ++eb) gb[eb] = 2147483648 + (eb - 32 << 23);
-      gb[63] = 3347054592;
-      for (let eb = 1; eb < 64; ++eb) 32 !== eb && (lb[eb] = 1024);
-      return eb = {
-        floatView: wb,
-        uint32View: Mb,
-        baseTable: Hb,
-        shiftTable: pb,
-        mantissaTable: Vb,
-        exponentTable: gb,
-        offsetTable: lb
-      }, eb
+      for (let dt = 1024; dt < 2048; ++dt) Wt[dt] = 939524096 + (dt - 1024 << 13);
+      for (let dt = 1; dt < 31; ++dt) Dt[dt] = dt << 23;
+      Dt[31] = 1199570944, Dt[32] = 2147483648;
+      for (let dt = 33; dt < 63; ++dt) Dt[dt] = 2147483648 + (dt - 32 << 23);
+      Dt[63] = 3347054592;
+      for (let dt = 1; dt < 64; ++dt) 32 !== dt && (Qt[dt] = 1024);
+      return dt = {
+        floatView: jt,
+        uint32View: bt,
+        baseTable: qt,
+        shiftTable: Kt,
+        mantissaTable: Wt,
+        exponentTable: Dt,
+        offsetTable: Qt
+      }, dt
     }
-    const pb = 65504;
+    const Kt = 65504;
 
-    function Vb(bb) {
-      const wb = Hb();
-      wb.floatView[0] = bb;
-      const Mb = wb.uint32View[0],
-        eb = Mb >> 23 & 511;
-      return wb.baseTable[eb] + ((8388607 & Mb) >> wb.shiftTable[eb])
+    function Wt(tt) {
+      const jt = qt();
+      jt.floatView[0] = tt;
+      const bt = jt.uint32View[0],
+        dt = bt >> 23 & 511;
+      return jt.baseTable[dt] + ((8388607 & bt) >> jt.shiftTable[dt])
     }
 
-    function gb(bb) {
-      const wb = Hb();
-      return wb.uint32View[0] = wb.mantissaTable[wb.offsetTable[bb >> 10] + (1023 & bb)] + wb.exponentTable[bb >> 10], wb.floatView[0]
+    function Dt(tt) {
+      const jt = qt();
+      return jt.uint32View[0] = jt.mantissaTable[jt.offsetTable[tt >> 10] + (1023 & tt)] + jt.exponentTable[tt >> 10], jt.floatView[0]
     }
   },
-  41734: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => pb,
-      e: () => Hb,
-      h: () => eb
+  41865: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Kt,
+      d: () => qt,
+      h: () => dt
     });
-    const eb = bb => {
-        const wb = ArrayBuffer.isView(bb) ? new Uint8Array(bb.buffer, bb.byteOffset, bb.byteLength) : new Uint8Array(bb);
-        return "function" === typeof wb.toBase64 ? wb.toBase64() : function(bb) {
-          const wb = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
-          let Mb, eb, Hb, pb, Vb, gb, lb, Lb = "",
-            Ib = 0;
-          for (; Ib < bb.length;) Mb = bb[Ib++], eb = Ib < bb.length ? bb[Ib++] : Number.NaN, Hb = Ib < bb.length ? bb[Ib++] : Number.NaN, pb = Mb >> 2, Vb = (3 & Mb) << 4 | eb >> 4, gb = (15 & eb) << 2 | Hb >> 6, lb = 63 & Hb, isNaN(eb) ? gb = lb = 64 : isNaN(Hb) && (lb = 64), Lb += wb.charAt(pb) + wb.charAt(Vb) + wb.charAt(gb) + wb.charAt(lb);
-          return Lb
-        }(wb)
+    const dt = tt => {
+        const jt = ArrayBuffer.isView(tt) ? new Uint8Array(tt.buffer, tt.byteOffset, tt.byteLength) : new Uint8Array(tt);
+        return "function" === typeof jt.toBase64 ? jt.toBase64() : function(tt) {
+          const jt = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
+          let bt, dt, qt, Kt, Wt, Dt, Qt, Ct = "",
+            Jt = 0;
+          for (; Jt < tt.length;) bt = tt[Jt++], dt = Jt < tt.length ? tt[Jt++] : Number.NaN, qt = Jt < tt.length ? tt[Jt++] : Number.NaN, Kt = bt >> 2, Wt = (3 & bt) << 4 | dt >> 4, Dt = (15 & dt) << 2 | qt >> 6, Qt = 63 & qt, isNaN(dt) ? Dt = Qt = 64 : isNaN(qt) && (Qt = 64), Ct += jt.charAt(Kt) + jt.charAt(Wt) + jt.charAt(Dt) + jt.charAt(Qt);
+          return Ct
+        }(jt)
       },
-      Hb = bb => atob(bb),
-      pb = bb => "function" === typeof Uint8Array.fromBase64 ? Uint8Array.fromBase64(bb).buffer : function(bb) {
-        const wb = Hb(bb),
-          Mb = wb.length,
-          eb = new Uint8Array(new ArrayBuffer(Mb));
-        for (let Hb = 0; Hb < Mb; Hb++) eb[Hb] = wb.charCodeAt(Hb);
-        return eb.buffer
-      }(bb)
+      qt = tt => atob(tt),
+      Kt = tt => "function" === typeof Uint8Array.fromBase64 ? Uint8Array.fromBase64(tt).buffer : function(tt) {
+        const jt = qt(tt),
+          bt = jt.length,
+          dt = new Uint8Array(new ArrayBuffer(bt));
+        for (let qt = 0; qt < bt; qt++) dt[qt] = jt.charCodeAt(qt);
+        return dt.buffer
+      }(tt)
   },
-  41565: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Hb,
-      e: () => Vb
+  41713: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => qt,
+      g: () => Wt
     });
-    let eb = [];
-    class Hb {
-      static SetImmediate(bb) {
-        0 === eb.length && setTimeout((() => {
-          const bb = eb;
-          eb = [];
-          for (const wb of bb) wb()
-        }), 1), eb.push(bb)
+    let dt = [];
+    class qt {
+      static SetImmediate(tt) {
+        0 === dt.length && setTimeout((() => {
+          const tt = dt;
+          dt = [];
+          for (const jt of tt) jt()
+        }), 1), dt.push(tt)
       }
     }
 
-    function pb(bb, wb, Mb) {
+    function Kt(tt, jt, bt) {
       try {
-        if (bb()) return wb(), !0
-      } catch (eb) {
-        return Mb?.(eb), !0
+        if (tt()) return jt(), !0
+      } catch (dt) {
+        return bt?.(dt), !0
       }
       return !1
     }
-    const Vb = function(bb, wb, Mb) {
-      let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 16,
-        Hb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3e4,
-        Vb = arguments.length > 6 ? arguments[6] : void 0;
-      if ((!(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5]) && pb(bb, wb, Mb)) return null;
-      const gb = setInterval((() => {
-        pb(bb, wb, Mb) ? clearInterval(gb) : (Hb -= eb, Hb < 0 && (clearInterval(gb), Mb?.(new Error("Operation timed out after maximum retries. " + (Vb || "")), !0)))
-      }), eb);
-      return () => clearInterval(gb)
+    const Wt = function(tt, jt, bt) {
+      let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 16,
+        qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3e4,
+        Wt = arguments.length > 6 ? arguments[6] : void 0;
+      if ((!(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5]) && Kt(tt, jt, bt)) return null;
+      const Dt = setInterval((() => {
+        Kt(tt, jt, bt) ? clearInterval(Dt) : (qt -= dt, qt < 0 && (clearInterval(Dt), bt?.(new Error("Operation timed out after maximum retries. " + (Wt || "")), !0)))
+      }), dt);
+      return () => clearInterval(Dt)
     }
   },
-  41727: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => eb
+  41849: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => dt
     });
-    class eb {
+    class dt {
       constructor() {
         this._xhr = "undefined" !== typeof _native && _native.XMLHttpRequest ? new _native.XMLHttpRequest : new XMLHttpRequest, this._requestURL = ""
       }
       static get IsCustomRequestAvailable() {
-        return Object.keys(eb.CustomRequestHeaders).length > 0 || eb.CustomRequestModifiers.length > 0
+        return Object.keys(dt.CustomRequestHeaders).length > 0 || dt.CustomRequestModifiers.length > 0
       }
-      static _CleanUrl(bb) {
-        return bb = (bb = bb.replace("file:http:", "http:")).replace("file:https:", "https:")
+      static _CleanUrl(tt) {
+        return tt = (tt = tt.replace("file:http:", "http:")).replace("file:https:", "https:")
       }
-      static _ShouldSkipRequestModifications(bb) {
-        return eb.SkipRequestModificationForBabylonCDN && (bb.includes("preview.babylonjs.com") || bb.includes("cdn.babylonjs.com"))
+      static _ShouldSkipRequestModifications(tt) {
+        return dt.SkipRequestModificationForBabylonCDN && (tt.includes("preview.babylonjs.com") || tt.includes("cdn.babylonjs.com"))
       }
-      static _CollectCustomizations(bb) {
-        const wb = {
+      static _CollectCustomizations(tt) {
+        const jt = {
           ...arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}
         };
-        if (eb._ShouldSkipRequestModifications(bb)) return {
-          url: bb,
-          headers: wb
+        if (dt._ShouldSkipRequestModifications(tt)) return {
+          url: tt,
+          headers: jt
         };
-        for (const Hb in eb.CustomRequestHeaders) {
-          const bb = eb.CustomRequestHeaders[Hb];
-          bb && (wb[Hb] = bb)
+        for (const qt in dt.CustomRequestHeaders) {
+          const tt = dt.CustomRequestHeaders[qt];
+          tt && (jt[qt] = tt)
         }
-        const Mb = {
-          setRequestHeader: (bb, Mb) => {
-            wb[bb] = Mb
+        const bt = {
+          setRequestHeader: (tt, bt) => {
+            jt[tt] = bt
           }
         };
-        for (const Hb of eb.CustomRequestModifiers) {
-          if (eb._ShouldSkipRequestModifications(bb)) break;
-          const wb = Hb(Mb, bb);
-          "string" === typeof wb && (bb = wb)
+        for (const qt of dt.CustomRequestModifiers) {
+          if (dt._ShouldSkipRequestModifications(tt)) break;
+          const jt = qt(bt, tt);
+          "string" === typeof jt && (tt = jt)
         }
         return {
-          url: bb,
-          headers: wb
+          url: tt,
+          headers: jt
         }
       }
-      static async FetchAsync(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const Mb = wb.method ?? "GET";
+      static async FetchAsync(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const bt = jt.method ?? "GET";
         if ("undefined" !== typeof fetch) {
           const {
-            url: Hb,
-            headers: pb
-          } = eb._CollectCustomizations(eb._CleanUrl(bb), wb.headers ?? {});
-          return await fetch(Hb, {
-            method: Mb,
-            headers: pb,
-            body: wb.body ?? void 0
+            url: qt,
+            headers: Kt
+          } = dt._CollectCustomizations(dt._CleanUrl(tt), jt.headers ?? {});
+          return await fetch(qt, {
+            method: bt,
+            headers: Kt,
+            body: jt.body ?? void 0
           })
         }
-        return await new Promise(((Hb, pb) => {
-          const Vb = new eb;
-          Vb.responseType = "arraybuffer", Vb.addEventListener("readystatechange", (() => {
-            if (4 === Vb.readyState)
-              if (Vb.status >= 200 && Vb.status < 300) {
-                const bb = "undefined" !== typeof Headers ? new Headers : void 0,
-                  wb = Vb.getResponseHeader("Content-Type");
-                wb && bb && bb.set("Content-Type", wb), "undefined" !== typeof Response ? Hb(new Response(Vb.response, {
-                  status: Vb.status,
-                  statusText: Vb.statusText,
-                  headers: bb
-                })) : Hb({
+        return await new Promise(((qt, Kt) => {
+          const Wt = new dt;
+          Wt.responseType = "arraybuffer", Wt.addEventListener("readystatechange", (() => {
+            if (4 === Wt.readyState)
+              if (Wt.status >= 200 && Wt.status < 300) {
+                const tt = "undefined" !== typeof Headers ? new Headers : void 0,
+                  jt = Wt.getResponseHeader("Content-Type");
+                jt && tt && tt.set("Content-Type", jt), "undefined" !== typeof Response ? qt(new Response(Wt.response, {
+                  status: Wt.status,
+                  statusText: Wt.statusText,
+                  headers: tt
+                })) : qt({
                   ok: !0,
-                  status: Vb.status,
-                  statusText: Vb.statusText,
+                  status: Wt.status,
+                  statusText: Wt.statusText,
                   headers: {
-                    get: bb => Vb.getResponseHeader(bb)
+                    get: tt => Wt.getResponseHeader(tt)
                   },
-                  arrayBuffer: async () => await Promise.resolve(Vb.response)
+                  arrayBuffer: async () => await Promise.resolve(Wt.response)
                 })
-              } else pb(new Error(`HTTP ${Vb.status} loading '${Vb.requestURL}': ${Vb.statusText}`))
-          })), Vb.open(Mb, bb, wb.headers), Vb.send(wb.body ?? null)
+              } else Kt(new Error(`HTTP ${Wt.status} loading '${Wt.requestURL}': ${Wt.statusText}`))
+          })), Wt.open(bt, tt, jt.headers), Wt.send(jt.body ?? null)
         }))
       }
       get requestURL() {
@@ -1445,8 +1445,8 @@ export const modules = {
       get onprogress() {
         return this._xhr.onprogress
       }
-      set onprogress(bb) {
-        this._xhr.onprogress = bb
+      set onprogress(tt) {
+        this._xhr.onprogress = tt
       }
       get readyState() {
         return this._xhr.readyState
@@ -1469,44 +1469,44 @@ export const modules = {
       get responseType() {
         return this._xhr.responseType
       }
-      set responseType(bb) {
-        this._xhr.responseType = bb
+      set responseType(tt) {
+        this._xhr.responseType = tt
       }
       get timeout() {
         return this._xhr.timeout
       }
-      set timeout(bb) {
-        this._xhr.timeout = bb
+      set timeout(tt) {
+        this._xhr.timeout = tt
       }
-      addEventListener(bb, wb, Mb) {
-        this._xhr.addEventListener(bb, wb, Mb)
+      addEventListener(tt, jt, bt) {
+        this._xhr.addEventListener(tt, jt, bt)
       }
-      removeEventListener(bb, wb, Mb) {
-        this._xhr.removeEventListener(bb, wb, Mb)
+      removeEventListener(tt, jt, bt) {
+        this._xhr.removeEventListener(tt, jt, bt)
       }
       abort() {
         this._xhr.abort()
       }
-      send(bb) {
-        this._xhr.send(bb)
+      send(tt) {
+        this._xhr.send(tt)
       }
-      open(bb, wb, Mb) {
+      open(tt, jt, bt) {
         const {
-          url: Hb,
-          headers: pb
-        } = eb._CollectCustomizations(wb, Mb);
-        this._requestURL = eb._CleanUrl(Hb), this._xhr.open(bb, this._requestURL, !0);
-        for (const eb in pb) this._xhr.setRequestHeader(eb, pb[eb])
+          url: qt,
+          headers: Kt
+        } = dt._CollectCustomizations(jt, bt);
+        this._requestURL = dt._CleanUrl(qt), this._xhr.open(tt, this._requestURL, !0);
+        for (const dt in Kt) this._xhr.setRequestHeader(dt, Kt[dt])
       }
-      setRequestHeader(bb, wb) {
-        this._xhr.setRequestHeader(bb, wb)
+      setRequestHeader(tt, jt) {
+        this._xhr.setRequestHeader(tt, jt)
       }
-      getResponseHeader(bb) {
-        return this._xhr.getResponseHeader(bb)
+      getResponseHeader(tt) {
+        return this._xhr.getResponseHeader(tt)
       }
     }
-    eb.CustomRequestHeaders = {}, eb.CustomRequestModifiers = new Array, eb.SkipRequestModificationForBabylonCDN = !0
+    dt.CustomRequestHeaders = {}, dt.CustomRequestModifiers = new Array, dt.SkipRequestModificationForBabylonCDN = !0
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

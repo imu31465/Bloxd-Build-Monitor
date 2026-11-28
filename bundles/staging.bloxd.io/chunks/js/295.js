@@ -1,174 +1,174 @@
 export const id = 295;
 export const ids = [295];
 export const modules = {
-  41931: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Ub
+  42073: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => pt
     });
-    var eb = Mb(41675),
-      Hb = Mb(41679),
-      pb = Mb(38285),
-      Vb = Mb(38406),
-      gb = Mb(41886),
-      lb = Mb(41806),
-      Lb = Mb(38333),
-      Ib = Mb(41858),
-      Ob = Mb(41697);
-    let Ub = (() => {
-      var bb, wb;
-      let Mb, Ub, tb, Cb, Eb, Fb, Bb, sb, mb, hb, zb, Xb, xb, jb = gb.d,
-        Kb = [],
-        rb = [],
-        Rb = [],
-        Db = [],
-        cb = [],
-        Yb = [],
-        Zb = [],
-        fb = [],
-        Ab = [],
-        Wb = [],
-        Jb = [],
-        Sb = [],
-        Nb = [],
-        vb = [],
-        Qb = [],
-        Gb = [],
-        qb = [],
-        ab = [],
-        ib = [],
-        ub = [],
-        db = [];
-      return bb = class extends jb {
+    var dt = bt(41802),
+      qt = bt(41805),
+      Kt = bt(38548),
+      Wt = bt(38663),
+      Dt = bt(42037),
+      Qt = bt(41940),
+      Ct = bt(38591),
+      Jt = bt(42014),
+      Vt = bt(41818);
+    let pt = (() => {
+      var tt, jt;
+      let bt, pt, It, Tt, nt, ot, rt, it, Rt, zt, lt, Bt, Yt, Nt = Dt.b,
+        vt = [],
+        Ot = [],
+        St = [],
+        Mt = [],
+        Ht = [],
+        ct = [],
+        st = [],
+        mt = [],
+        et = [],
+        Ut = [],
+        Gt = [],
+        xt = [],
+        ht = [],
+        Zt = [],
+        Pt = [],
+        ut = [],
+        gt = [],
+        Xt = [],
+        Et = [],
+        Ft = [],
+        yt = [];
+      return tt = class extends Nt {
         get range() {
           return this._range
         }
-        set range(bb) {
-          this._range = bb, this._inverseSquaredRange = 1 / (this.range * this.range)
+        set range(tt) {
+          this._range = tt, this._inverseSquaredRange = 1 / (this.range * this.range)
         }
         get intensityMode() {
           return this._intensityMode
         }
-        set intensityMode(bb) {
-          this._intensityMode = bb, this._computePhotometricScale()
+        set intensityMode(tt) {
+          this._intensityMode = tt, this._computePhotometricScale()
         }
         get radius() {
           return this._radius
         }
-        set radius(bb) {
-          this._radius = bb, this._computePhotometricScale()
+        set radius(tt) {
+          this._radius = tt, this._computePhotometricScale()
         }
         get renderPriority() {
-          return (0, eb.b)(this, wb, "f")
+          return (0, dt.c)(this, jt, "f")
         }
-        set renderPriority(bb) {
-          (0, eb.f)(this, wb, bb, "f")
+        set renderPriority(tt) {
+          (0, dt.e)(this, jt, tt, "f")
         }
         get shadowEnabled() {
           return this._shadowEnabled
         }
-        set shadowEnabled(bb) {
-          this._shadowEnabled !== bb && (this._shadowEnabled = bb, this._markMeshesAsLightDirty())
+        set shadowEnabled(tt) {
+          this._shadowEnabled !== tt && (this._shadowEnabled = tt, this._markMeshesAsLightDirty())
         }
         get includedOnlyMeshes() {
           return this._includedOnlyMeshes
         }
-        set includedOnlyMeshes(bb) {
-          this._includedOnlyMeshes = bb, this._hookArrayForIncludedOnly(bb)
+        set includedOnlyMeshes(tt) {
+          this._includedOnlyMeshes = tt, this._hookArrayForIncludedOnly(tt)
         }
         get excludedMeshes() {
           return this._excludedMeshes
         }
-        set excludedMeshes(bb) {
-          this._excludedMeshes = bb, this._hookArrayForExcluded(bb)
+        set excludedMeshes(tt) {
+          this._excludedMeshes = tt, this._hookArrayForExcluded(tt)
         }
         get excludeWithLayerMask() {
           return this._excludeWithLayerMask
         }
-        set excludeWithLayerMask(bb) {
-          this._excludeWithLayerMask = bb, this._resyncMeshes()
+        set excludeWithLayerMask(tt) {
+          this._excludeWithLayerMask = tt, this._resyncMeshes()
         }
         get includeOnlyWithLayerMask() {
           return this._includeOnlyWithLayerMask
         }
-        set includeOnlyWithLayerMask(bb) {
-          this._includeOnlyWithLayerMask = bb, this._resyncMeshes()
+        set includeOnlyWithLayerMask(tt) {
+          this._includeOnlyWithLayerMask = tt, this._resyncMeshes()
         }
         get lightmapMode() {
           return this._lightmapMode
         }
-        set lightmapMode(bb) {
-          this._lightmapMode !== bb && (this._lightmapMode = bb, this._markMeshesAsLightDirty())
+        set lightmapMode(tt) {
+          this._lightmapMode !== tt && (this._lightmapMode = tt, this._markMeshesAsLightDirty())
         }
-        getViewMatrix(bb) {
+        getViewMatrix(tt) {
           return null
         }
-        getProjectionMatrix(bb, wb) {
+        getProjectionMatrix(tt, jt) {
           return null
         }
-        constructor(Mb, Hb, pb) {
-          super(Mb, Hb, !1), this.diffuse = ((0, eb.m)(this, Kb), (0, eb.m)(this, rb, new Vb.e(1, 1, 1))), this.specular = ((0, eb.m)(this, Rb), (0, eb.m)(this, Db, new Vb.e(1, 1, 1))), this.falloffType = ((0, eb.m)(this, cb), (0, eb.m)(this, Yb, bb.FALLOFF_DEFAULT)), this.intensity = ((0, eb.m)(this, Zb), (0, eb.m)(this, fb, 1)), this._range = ((0, eb.m)(this, Ab), Number.MAX_VALUE), this._inverseSquaredRange = 0, this._photometricScale = 1, this._intensityMode = bb.INTENSITYMODE_AUTOMATIC, this._radius = 1e-5, this._renderPriority = (0, eb.m)(this, Wb, void 0), wb.set(this, ((0, eb.m)(this, Jb), (0, eb.m)(this, Sb, 0))), this._shadowEnabled = ((0, eb.m)(this, Nb), (0, eb.m)(this, vb, !0)), this._includedOnlyMeshes = (0, eb.m)(this, Qb), this._excludeWithLayerMask = (0, eb.m)(this, Gb, 0), this._includeOnlyWithLayerMask = ((0, eb.m)(this, qb), (0, eb.m)(this, ab, 0)), this._lightmapMode = ((0, eb.m)(this, ib), (0, eb.m)(this, ub, 0)), this._shadowGenerators = ((0, eb.m)(this, db), null), this._excludedMeshesIds = new Array, this._includedOnlyMeshesIds = new Array, this._currentViewDepth = 0, this._clusteredContainer = null, this._isLight = !0, pb || this.RJ().addLight(this), this._uniformBuffer = new lb.c(this.RJ().DC(), void 0, void 0, Mb), this._buildUniformLayout(), this.includedOnlyMeshes = [], this.excludedMeshes = [], pb || this._resyncMeshes()
+        constructor(bt, qt, Kt) {
+          super(bt, qt, !1), this.diffuse = ((0, dt.l)(this, vt), (0, dt.l)(this, Ot, new Wt.b(1, 1, 1))), this.specular = ((0, dt.l)(this, St), (0, dt.l)(this, Mt, new Wt.b(1, 1, 1))), this.falloffType = ((0, dt.l)(this, Ht), (0, dt.l)(this, ct, tt.FALLOFF_DEFAULT)), this.intensity = ((0, dt.l)(this, st), (0, dt.l)(this, mt, 1)), this._range = ((0, dt.l)(this, et), Number.MAX_VALUE), this._inverseSquaredRange = 0, this._photometricScale = 1, this._intensityMode = tt.INTENSITYMODE_AUTOMATIC, this._radius = 1e-5, this._renderPriority = (0, dt.l)(this, Ut, void 0), jt.set(this, ((0, dt.l)(this, Gt), (0, dt.l)(this, xt, 0))), this._shadowEnabled = ((0, dt.l)(this, ht), (0, dt.l)(this, Zt, !0)), this._includedOnlyMeshes = (0, dt.l)(this, Pt), this._excludeWithLayerMask = (0, dt.l)(this, ut, 0), this._includeOnlyWithLayerMask = ((0, dt.l)(this, gt), (0, dt.l)(this, Xt, 0)), this._lightmapMode = ((0, dt.l)(this, Et), (0, dt.l)(this, Ft, 0)), this._shadowGenerators = ((0, dt.l)(this, yt), null), this._excludedMeshesIds = new Array, this._includedOnlyMeshesIds = new Array, this._currentViewDepth = 0, this._clusteredContainer = null, this._isLight = !0, Kt || this.Hx().addLight(this), this._uniformBuffer = new Qt.d(this.Hx().HI(), void 0, void 0, bt), this._buildUniformLayout(), this.includedOnlyMeshes = [], this.excludedMeshes = [], Kt || this._resyncMeshes()
         }
-        transferTexturesToEffect(bb, wb) {
+        transferTexturesToEffect(tt, jt) {
           return this
         }
-        _bindLight(bb, wb, Mb, eb) {
-          let Hb = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-          const pb = bb.toString();
-          let gb = !1;
-          if (this._uniformBuffer.bindToEffect(Mb, "Light" + pb), this._renderId !== wb.getRenderId() || this._lastUseSpecular !== eb || !this._uniformBuffer.useUbo) {
-            this._renderId = wb.getRenderId(), this._lastUseSpecular = eb;
-            const bb = this.getScaledIntensity();
-            this.transferToEffect(Mb, pb), this.diffuse.scaleToRef(bb, Vb.k.Color3[0]), this._uniformBuffer.updateColor4("vLightDiffuse", Vb.k.Color3[0], this.range, pb), eb && (this.specular.scaleToRef(bb, Vb.k.Color3[1]), this._uniformBuffer.updateColor4("vLightSpecular", Vb.k.Color3[1], this.radius, pb)), gb = !0
+        _bindLight(tt, jt, bt, dt) {
+          let qt = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+          const Kt = tt.toString();
+          let Dt = !1;
+          if (this._uniformBuffer.bindToEffect(bt, "Light" + Kt), this._renderId !== jt.getRenderId() || this._lastUseSpecular !== dt || !this._uniformBuffer.useUbo) {
+            this._renderId = jt.getRenderId(), this._lastUseSpecular = dt;
+            const tt = this.getScaledIntensity();
+            this.transferToEffect(bt, Kt), this.diffuse.scaleToRef(tt, Wt.i.Color3[0]), this._uniformBuffer.updateColor4("vLightDiffuse", Wt.i.Color3[0], this.range, Kt), dt && (this.specular.scaleToRef(tt, Wt.i.Color3[1]), this._uniformBuffer.updateColor4("vLightSpecular", Wt.i.Color3[1], this.radius, Kt)), Dt = !0
           }
-          if (this.transferTexturesToEffect(Mb, pb), wb.shadowsEnabled && this.shadowEnabled && Hb) {
-            const bb = this.getShadowGenerator(wb.activeCamera) ?? this.getShadowGenerator();
-            bb && (bb.bindShadowLight(pb, Mb), gb = !0)
+          if (this.transferTexturesToEffect(bt, Kt), jt.shadowsEnabled && this.shadowEnabled && qt) {
+            const tt = this.getShadowGenerator(jt.activeCamera) ?? this.getShadowGenerator();
+            tt && (tt.bindShadowLight(Kt, bt), Dt = !0)
           }
-          gb ? this._uniformBuffer.update() : this._uniformBuffer.bindUniformBuffer()
+          Dt ? this._uniformBuffer.update() : this._uniformBuffer.bindUniformBuffer()
         }
         getClassName() {
           return "Light"
         }
-        toString(bb) {
-          let wb = "Name: " + this.name;
-          if (wb += ", type: " + ["Point", "Directional", "Spot", "Hemispheric", "Clustered"][this.getTypeID()], this.animations)
-            for (let Mb = 0; Mb < this.animations.length; Mb++) wb += ", animation[0]: " + this.animations[Mb].toString(bb);
-          return wb
+        toString(tt) {
+          let jt = "Name: " + this.name;
+          if (jt += ", type: " + ["Point", "Directional", "Spot", "Hemispheric", "Clustered"][this.getTypeID()], this.animations)
+            for (let bt = 0; bt < this.animations.length; bt++) jt += ", animation[0]: " + this.animations[bt].toString(tt);
+          return jt
         }
         _syncParentEnabledState() {
-          super._syncParentEnabledState(), this.RD() || this._resyncMeshes()
+          super._syncParentEnabledState(), this.bM() || this._resyncMeshes()
         }
-        Bx(bb) {
-          super.Bx(bb), this._resyncMeshes()
+        TY(tt) {
+          super.TY(tt), this._resyncMeshes()
         }
         getShadowGenerator() {
-          let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-          return null === this._shadowGenerators ? null : this._shadowGenerators.get(bb) ?? null
+          let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+          return null === this._shadowGenerators ? null : this._shadowGenerators.get(tt) ?? null
         }
         getShadowGenerators() {
           return this._shadowGenerators
         }
         getAbsolutePosition() {
-          return pb.o.Zero()
+          return Kt.o.Zero()
         }
-        canAffectMesh(bb) {
-          return !bb || !(this.includedOnlyMeshes && this.includedOnlyMeshes.length > 0 && -1 === this.includedOnlyMeshes.indexOf(bb)) && (!(this.excludedMeshes && this.excludedMeshes.length > 0 && -1 !== this.excludedMeshes.indexOf(bb)) && ((0 === this.includeOnlyWithLayerMask || 0 !== (this.includeOnlyWithLayerMask & bb.layerMask)) && !(0 !== this.excludeWithLayerMask && this.excludeWithLayerMask & bb.layerMask)))
+        canAffectMesh(tt) {
+          return !tt || !(this.includedOnlyMeshes && this.includedOnlyMeshes.length > 0 && -1 === this.includedOnlyMeshes.indexOf(tt)) && (!(this.excludedMeshes && this.excludedMeshes.length > 0 && -1 !== this.excludedMeshes.indexOf(tt)) && ((0 === this.includeOnlyWithLayerMask || 0 !== (this.includeOnlyWithLayerMask & tt.layerMask)) && !(0 !== this.excludeWithLayerMask && this.excludeWithLayerMask & tt.layerMask)))
         }
-        dispose(bb) {
-          let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        dispose(tt) {
+          let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
           if (this._shadowGenerators) {
-            const bb = this._shadowGenerators.values();
-            for (let wb = bb.next(); !0 !== wb.done; wb = bb.next()) {
-              wb.value.dispose()
+            const tt = this._shadowGenerators.values();
+            for (let jt = tt.next(); !0 !== jt.done; jt = tt.next()) {
+              jt.value.dispose()
             }
             this._shadowGenerators = null
           }
-          if (this.RJ().stopAnimation(this), this._parentContainer) {
-            const bb = this._parentContainer.lights.indexOf(this);
-            bb > -1 && this._parentContainer.lights.splice(bb, 1), this._parentContainer = null
+          if (this.Hx().stopAnimation(this), this._parentContainer) {
+            const tt = this._parentContainer.lights.indexOf(this);
+            tt > -1 && this._parentContainer.lights.splice(tt, 1), this._parentContainer = null
           }
-          for (const Mb of this.RJ().meshes) Mb._removeLightSource(this, !0);
-          this._uniformBuffer.dispose(), this.RJ().removeLight(this), super.dispose(bb, wb)
+          for (const bt of this.Hx().meshes) bt._removeLightSource(this, !0);
+          this._uniformBuffer.dispose(), this.Hx().removeLight(this), super.dispose(tt, jt)
         }
         getTypeID() {
           return 0
@@ -176,127 +176,127 @@ export const modules = {
         getScaledIntensity() {
           return this._photometricScale * this.intensity
         }
-        clone(wb) {
-          let Mb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          const eb = bb.GetConstructorFromName(this.getTypeID(), wb, this.RJ());
-          if (!eb) return null;
-          const Hb = Ob.d.Clone(eb, this);
-          return wb && (Hb.name = wb), Mb && (Hb.parent = Mb), Hb.Bx(this.isEnabled()), this.onClonedObservable.notifyObservers(Hb), Hb
+        clone(jt) {
+          let bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          const dt = tt.GetConstructorFromName(this.getTypeID(), jt, this.Hx());
+          if (!dt) return null;
+          const qt = Vt.e.Clone(dt, this);
+          return jt && (qt.name = jt), bt && (qt.parent = bt), qt.TY(this.isEnabled()), this.onClonedObservable.notifyObservers(qt), qt
         }
         serialize() {
-          const bb = Ob.d.Serialize(this);
-          if (bb.uniqueId = this.uniqueId, bb.type = this.getTypeID(), this.parent && this.parent._serializeAsParent(bb), this.excludedMeshes.length > 0) {
-            bb.excludedMeshesIds = [];
-            for (const wb of this.excludedMeshes) bb.excludedMeshesIds.push(wb.id)
+          const tt = Vt.e.Serialize(this);
+          if (tt.uniqueId = this.uniqueId, tt.type = this.getTypeID(), this.parent && this.parent._serializeAsParent(tt), this.excludedMeshes.length > 0) {
+            tt.excludedMeshesIds = [];
+            for (const jt of this.excludedMeshes) tt.excludedMeshesIds.push(jt.id)
           }
           if (this.includedOnlyMeshes.length > 0) {
-            bb.includedOnlyMeshesIds = [];
-            for (const wb of this.includedOnlyMeshes) bb.includedOnlyMeshesIds.push(wb.id)
+            tt.includedOnlyMeshesIds = [];
+            for (const jt of this.includedOnlyMeshes) tt.includedOnlyMeshesIds.push(jt.id)
           }
-          return Ob.d.AppendSerializedAnimations(this, bb), bb.gF = this.serializeAnimationRanges(), bb.isEnabled = this.isEnabled(), bb
+          return Vt.e.AppendSerializedAnimations(this, tt), tt.Dn = this.serializeAnimationRanges(), tt.isEnabled = this.isEnabled(), tt
         }
-        static GetConstructorFromName(bb, wb, Mb) {
-          const eb = gb.d.Construct("Light_Type_" + bb, wb, Mb);
-          return eb || null
+        static GetConstructorFromName(tt, jt, bt) {
+          const dt = Dt.b.Construct("Light_Type_" + tt, jt, bt);
+          return dt || null
         }
-        static Parse(wb, Mb) {
-          let eb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-          const Hb = bb.GetConstructorFromName(wb.type, wb.name, Mb);
-          if (!Hb) return null;
-          const pb = Ob.d.Parse(Hb, wb, Mb, eb);
-          if (wb.excludedMeshesIds && (pb._excludedMeshesIds = wb.excludedMeshesIds), wb.includedOnlyMeshesIds && (pb._includedOnlyMeshesIds = wb.includedOnlyMeshesIds), void 0 !== wb.parentId && (pb._waitingParentId = wb.parentId), void 0 !== wb.parentInstanceIndex && (pb._waitingParentInstanceIndex = wb.parentInstanceIndex), void 0 !== wb.falloffType && (pb.falloffType = wb.falloffType), void 0 !== wb.lightmapMode && (pb.lightmapMode = wb.lightmapMode), wb.animations) {
-            for (let bb = 0; bb < wb.animations.length; bb++) {
-              const Mb = wb.animations[bb],
-                eb = (0, Lb.c)("BABYLON.Animation");
-              eb && pb.animations.push(eb.Parse(Mb))
+        static Parse(jt, bt) {
+          let dt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+          const qt = tt.GetConstructorFromName(jt.type, jt.name, bt);
+          if (!qt) return null;
+          const Kt = Vt.e.Parse(qt, jt, bt, dt);
+          if (jt.excludedMeshesIds && (Kt._excludedMeshesIds = jt.excludedMeshesIds), jt.includedOnlyMeshesIds && (Kt._includedOnlyMeshesIds = jt.includedOnlyMeshesIds), void 0 !== jt.parentId && (Kt._waitingParentId = jt.parentId), void 0 !== jt.parentInstanceIndex && (Kt._waitingParentInstanceIndex = jt.parentInstanceIndex), void 0 !== jt.falloffType && (Kt.falloffType = jt.falloffType), void 0 !== jt.lightmapMode && (Kt.lightmapMode = jt.lightmapMode), jt.animations) {
+            for (let tt = 0; tt < jt.animations.length; tt++) {
+              const bt = jt.animations[tt],
+                dt = (0, Ct.c)("BABYLON.Animation");
+              dt && Kt.animations.push(dt.Parse(bt))
             }
-            gb.d.ParseAnimationRanges(pb, wb, Mb)
+            Dt.b.ParseAnimationRanges(Kt, jt, bt)
           }
-          return wb.autoAnimate && Mb.beginAnimation(pb, wb.autoAnimateFrom, wb.autoAnimateTo, wb.autoAnimateLoop, wb.autoAnimateSpeed || 1), void 0 !== wb.isEnabled && pb.Bx(wb.isEnabled), pb._onParsed(wb, Mb, eb), pb
+          return jt.autoAnimate && bt.beginAnimation(Kt, jt.autoAnimateFrom, jt.autoAnimateTo, jt.autoAnimateLoop, jt.autoAnimateSpeed || 1), void 0 !== jt.isEnabled && Kt.TY(jt.isEnabled), Kt._onParsed(jt, bt, dt), Kt
         }
-        _onParsed(bb, wb) {}
-        _hookArrayForExcluded(bb) {
-          var wb = this;
-          const Mb = bb.push;
-          bb.push = function() {
-            for (var eb = arguments.length, Hb = new Array(eb), pb = 0; pb < eb; pb++) Hb[pb] = arguments[pb];
-            const Vb = Mb.apply(bb, Hb);
-            if (wb._clusteredContainer) return Vb;
-            for (const bb of Hb) bb._resyncLightSource(wb);
-            return Vb
+        _onParsed(tt, jt) {}
+        _hookArrayForExcluded(tt) {
+          var jt = this;
+          const bt = tt.push;
+          tt.push = function() {
+            for (var dt = arguments.length, qt = new Array(dt), Kt = 0; Kt < dt; Kt++) qt[Kt] = arguments[Kt];
+            const Wt = bt.apply(tt, qt);
+            if (jt._clusteredContainer) return Wt;
+            for (const tt of qt) tt._resyncLightSource(jt);
+            return Wt
           };
-          const eb = bb.splice;
-          bb.splice = (wb, Mb) => {
-            const Hb = eb.call(bb, wb, Mb ?? bb.length);
-            if (this._clusteredContainer) return Hb;
-            for (const bb of Hb) bb._resyncLightSource(this);
-            return Hb
+          const dt = tt.splice;
+          tt.splice = (jt, bt) => {
+            const qt = dt.call(tt, jt, bt ?? tt.length);
+            if (this._clusteredContainer) return qt;
+            for (const tt of qt) tt._resyncLightSource(this);
+            return qt
           }, this._resyncMeshes()
         }
-        _hookArrayForIncludedOnly(bb) {
-          var wb = this;
-          const Mb = bb.push;
-          bb.push = function() {
-            for (var eb = arguments.length, Hb = new Array(eb), pb = 0; pb < eb; pb++) Hb[pb] = arguments[pb];
-            const Vb = Mb.apply(bb, Hb);
-            return wb._resyncMeshes(), Vb
+        _hookArrayForIncludedOnly(tt) {
+          var jt = this;
+          const bt = tt.push;
+          tt.push = function() {
+            for (var dt = arguments.length, qt = new Array(dt), Kt = 0; Kt < dt; Kt++) qt[Kt] = arguments[Kt];
+            const Wt = bt.apply(tt, qt);
+            return jt._resyncMeshes(), Wt
           };
-          const eb = bb.splice;
-          bb.splice = (wb, Mb) => {
-            const Hb = eb.call(bb, wb, Mb ?? bb.length);
-            return this._resyncMeshes(), Hb
+          const dt = tt.splice;
+          tt.splice = (jt, bt) => {
+            const qt = dt.call(tt, jt, bt ?? tt.length);
+            return this._resyncMeshes(), qt
           }, this._resyncMeshes()
         }
         _resyncMeshes() {
           if (!this._clusteredContainer)
-            for (const bb of this.RJ().meshes) bb._resyncLightSource(this)
+            for (const tt of this.Hx().meshes) tt._resyncLightSource(this)
         }
         _markMeshesAsLightDirty() {
-          for (const bb of this.RJ().meshes) - 1 !== bb.lightSources.indexOf(this) && bb._markSubMeshesAsLightDirty()
+          for (const tt of this.Hx().meshes) - 1 !== tt.lightSources.indexOf(this) && tt._markSubMeshesAsLightDirty()
         }
         _computePhotometricScale() {
-          this._photometricScale = this._getPhotometricScale(), this.RJ().resetCachedMaterial()
+          this._photometricScale = this._getPhotometricScale(), this.Hx().resetCachedMaterial()
         }
         _getPhotometricScale() {
-          let wb = 0;
-          const Mb = this.getTypeID();
-          let eb = this.intensityMode;
-          switch (eb === bb.INTENSITYMODE_AUTOMATIC && (eb = Mb === bb.LIGHTTYPEID_DIRECTIONALLIGHT ? bb.INTENSITYMODE_ILLUMINANCE : bb.INTENSITYMODE_LUMINOUSINTENSITY), Mb) {
-            case bb.LIGHTTYPEID_POINTLIGHT:
-            case bb.LIGHTTYPEID_SPOTLIGHT:
-              switch (eb) {
-                case bb.INTENSITYMODE_LUMINOUSPOWER:
-                  wb = 1 / (4 * Math.PI);
+          let jt = 0;
+          const bt = this.getTypeID();
+          let dt = this.intensityMode;
+          switch (dt === tt.INTENSITYMODE_AUTOMATIC && (dt = bt === tt.LIGHTTYPEID_DIRECTIONALLIGHT ? tt.INTENSITYMODE_ILLUMINANCE : tt.INTENSITYMODE_LUMINOUSINTENSITY), bt) {
+            case tt.LIGHTTYPEID_POINTLIGHT:
+            case tt.LIGHTTYPEID_SPOTLIGHT:
+              switch (dt) {
+                case tt.INTENSITYMODE_LUMINOUSPOWER:
+                  jt = 1 / (4 * Math.PI);
                   break;
-                case bb.INTENSITYMODE_LUMINOUSINTENSITY:
-                  wb = 1;
+                case tt.INTENSITYMODE_LUMINOUSINTENSITY:
+                  jt = 1;
                   break;
-                case bb.INTENSITYMODE_LUMINANCE:
-                  wb = this.radius * this.radius
+                case tt.INTENSITYMODE_LUMINANCE:
+                  jt = this.radius * this.radius
               }
               break;
-            case bb.LIGHTTYPEID_DIRECTIONALLIGHT:
-              switch (eb) {
-                case bb.INTENSITYMODE_ILLUMINANCE:
-                  wb = 1;
+            case tt.LIGHTTYPEID_DIRECTIONALLIGHT:
+              switch (dt) {
+                case tt.INTENSITYMODE_ILLUMINANCE:
+                  jt = 1;
                   break;
-                case bb.INTENSITYMODE_LUMINANCE: {
-                  let bb = this.radius;
-                  bb = Math.max(bb, .001);
-                  wb = 2 * Math.PI * (1 - Math.cos(bb));
+                case tt.INTENSITYMODE_LUMINANCE: {
+                  let tt = this.radius;
+                  tt = Math.max(tt, .001);
+                  jt = 2 * Math.PI * (1 - Math.cos(tt));
                   break
                 }
               }
               break;
-            case bb.LIGHTTYPEID_HEMISPHERICLIGHT:
-            case bb.LIGHTTYPEID_RECT_AREALIGHT:
-              wb = 1
+            case tt.LIGHTTYPEID_HEMISPHERICLIGHT:
+            case tt.LIGHTTYPEID_RECT_AREALIGHT:
+              jt = 1
           }
-          return wb
+          return jt
         }
         _reorderLightsInScene() {
-          const bb = this.RJ();
-          0 != this._renderPriority && (bb.requireLightSorting = !0), this.RJ().sortLightsByPriority()
+          const tt = this.Hx();
+          0 != this._renderPriority && (tt.requireLightSorting = !0), this.Hx().sortLightsByPriority()
         }
         areLightTexturesReady() {
           return !0
@@ -304,215 +304,215 @@ export const modules = {
         _isReady() {
           return !0
         }
-      }, wb = new WeakMap, (() => {
-        const wb = "function" === typeof Symbol && Symbol.metadata ? Object.create(jb[Symbol.metadata] ?? null) : void 0;
-        Mb = [(0, Hb.i)()], Ub = [(0, Hb.i)()], tb = [(0, Hb.E)()], Cb = [(0, Hb.E)()], Eb = [(0, Hb.E)()], Fb = [(0, Hb.E)()], Bb = [(0, Hb.E)()], sb = [(0, Hb.E)()], mb = [(0, Hb.d)("_reorderLightsInScene")], hb = [(0, Hb.E)("shadowEnabled")], zb = [(0, Hb.E)("excludeWithLayerMask")], Xb = [(0, Hb.E)("includeOnlyWithLayerMask")], xb = [(0, Hb.E)("lightmapMode")], (0, eb.i)(bb, null, Eb, {
+      }, jt = new WeakMap, (() => {
+        const jt = "function" === typeof Symbol && Symbol.metadata ? Object.create(Nt[Symbol.metadata] ?? null) : void 0;
+        bt = [(0, qt.n)()], pt = [(0, qt.n)()], It = [(0, qt.J)()], Tt = [(0, qt.J)()], nt = [(0, qt.J)()], ot = [(0, qt.J)()], rt = [(0, qt.J)()], it = [(0, qt.J)()], Rt = [(0, qt.f)("_reorderLightsInScene")], zt = [(0, qt.J)("shadowEnabled")], lt = [(0, qt.J)("excludeWithLayerMask")], Bt = [(0, qt.J)("includeOnlyWithLayerMask")], Yt = [(0, qt.J)("lightmapMode")], (0, dt.i)(tt, null, nt, {
           kind: "getter",
           name: "range",
           static: !1,
           private: !1,
           access: {
-            has: bb => "range" in bb,
-            get: bb => bb.range
+            has: tt => "range" in tt,
+            get: tt => tt.range
           },
-          metadata: wb
-        }, null, Kb), (0, eb.i)(bb, null, Fb, {
+          metadata: jt
+        }, null, vt), (0, dt.i)(tt, null, ot, {
           kind: "getter",
           name: "intensityMode",
           static: !1,
           private: !1,
           access: {
-            has: bb => "intensityMode" in bb,
-            get: bb => bb.intensityMode
+            has: tt => "intensityMode" in tt,
+            get: tt => tt.intensityMode
           },
-          metadata: wb
-        }, null, Kb), (0, eb.i)(bb, null, Bb, {
+          metadata: jt
+        }, null, vt), (0, dt.i)(tt, null, rt, {
           kind: "getter",
           name: "radius",
           static: !1,
           private: !1,
           access: {
-            has: bb => "radius" in bb,
-            get: bb => bb.radius
+            has: tt => "radius" in tt,
+            get: tt => tt.radius
           },
-          metadata: wb
-        }, null, Kb), (0, eb.i)(bb, null, mb, {
+          metadata: jt
+        }, null, vt), (0, dt.i)(tt, null, Rt, {
           kind: "accessor",
           name: "renderPriority",
           static: !1,
           private: !1,
           access: {
-            has: bb => "renderPriority" in bb,
-            get: bb => bb.renderPriority,
-            set: (bb, wb) => {
-              bb.renderPriority = wb
+            has: tt => "renderPriority" in tt,
+            get: tt => tt.renderPriority,
+            set: (tt, jt) => {
+              tt.renderPriority = jt
             }
           },
-          metadata: wb
-        }, Sb, Nb), (0, eb.i)(null, null, Mb, {
+          metadata: jt
+        }, xt, ht), (0, dt.i)(null, null, bt, {
           kind: "field",
           name: "diffuse",
           static: !1,
           private: !1,
           access: {
-            has: bb => "diffuse" in bb,
-            get: bb => bb.diffuse,
-            set: (bb, wb) => {
-              bb.diffuse = wb
+            has: tt => "diffuse" in tt,
+            get: tt => tt.diffuse,
+            set: (tt, jt) => {
+              tt.diffuse = jt
             }
           },
-          metadata: wb
-        }, rb, Rb), (0, eb.i)(null, null, Ub, {
+          metadata: jt
+        }, Ot, St), (0, dt.i)(null, null, pt, {
           kind: "field",
           name: "specular",
           static: !1,
           private: !1,
           access: {
-            has: bb => "specular" in bb,
-            get: bb => bb.specular,
-            set: (bb, wb) => {
-              bb.specular = wb
+            has: tt => "specular" in tt,
+            get: tt => tt.specular,
+            set: (tt, jt) => {
+              tt.specular = jt
             }
           },
-          metadata: wb
-        }, Db, cb), (0, eb.i)(null, null, tb, {
+          metadata: jt
+        }, Mt, Ht), (0, dt.i)(null, null, It, {
           kind: "field",
           name: "falloffType",
           static: !1,
           private: !1,
           access: {
-            has: bb => "falloffType" in bb,
-            get: bb => bb.falloffType,
-            set: (bb, wb) => {
-              bb.falloffType = wb
+            has: tt => "falloffType" in tt,
+            get: tt => tt.falloffType,
+            set: (tt, jt) => {
+              tt.falloffType = jt
             }
           },
-          metadata: wb
-        }, Yb, Zb), (0, eb.i)(null, null, Cb, {
+          metadata: jt
+        }, ct, st), (0, dt.i)(null, null, Tt, {
           kind: "field",
           name: "intensity",
           static: !1,
           private: !1,
           access: {
-            has: bb => "intensity" in bb,
-            get: bb => bb.intensity,
-            set: (bb, wb) => {
-              bb.intensity = wb
+            has: tt => "intensity" in tt,
+            get: tt => tt.intensity,
+            set: (tt, jt) => {
+              tt.intensity = jt
             }
           },
-          metadata: wb
-        }, fb, Ab), (0, eb.i)(null, null, sb, {
+          metadata: jt
+        }, mt, et), (0, dt.i)(null, null, it, {
           kind: "field",
           name: "_renderPriority",
           static: !1,
           private: !1,
           access: {
-            has: bb => "_renderPriority" in bb,
-            get: bb => bb._renderPriority,
-            set: (bb, wb) => {
-              bb._renderPriority = wb
+            has: tt => "_renderPriority" in tt,
+            get: tt => tt._renderPriority,
+            set: (tt, jt) => {
+              tt._renderPriority = jt
             }
           },
-          metadata: wb
-        }, Wb, Jb), (0, eb.i)(null, null, hb, {
+          metadata: jt
+        }, Ut, Gt), (0, dt.i)(null, null, zt, {
           kind: "field",
           name: "_shadowEnabled",
           static: !1,
           private: !1,
           access: {
-            has: bb => "_shadowEnabled" in bb,
-            get: bb => bb._shadowEnabled,
-            set: (bb, wb) => {
-              bb._shadowEnabled = wb
+            has: tt => "_shadowEnabled" in tt,
+            get: tt => tt._shadowEnabled,
+            set: (tt, jt) => {
+              tt._shadowEnabled = jt
             }
           },
-          metadata: wb
-        }, vb, Qb), (0, eb.i)(null, null, zb, {
+          metadata: jt
+        }, Zt, Pt), (0, dt.i)(null, null, lt, {
           kind: "field",
           name: "_excludeWithLayerMask",
           static: !1,
           private: !1,
           access: {
-            has: bb => "_excludeWithLayerMask" in bb,
-            get: bb => bb._excludeWithLayerMask,
-            set: (bb, wb) => {
-              bb._excludeWithLayerMask = wb
+            has: tt => "_excludeWithLayerMask" in tt,
+            get: tt => tt._excludeWithLayerMask,
+            set: (tt, jt) => {
+              tt._excludeWithLayerMask = jt
             }
           },
-          metadata: wb
-        }, Gb, qb), (0, eb.i)(null, null, Xb, {
+          metadata: jt
+        }, ut, gt), (0, dt.i)(null, null, Bt, {
           kind: "field",
           name: "_includeOnlyWithLayerMask",
           static: !1,
           private: !1,
           access: {
-            has: bb => "_includeOnlyWithLayerMask" in bb,
-            get: bb => bb._includeOnlyWithLayerMask,
-            set: (bb, wb) => {
-              bb._includeOnlyWithLayerMask = wb
+            has: tt => "_includeOnlyWithLayerMask" in tt,
+            get: tt => tt._includeOnlyWithLayerMask,
+            set: (tt, jt) => {
+              tt._includeOnlyWithLayerMask = jt
             }
           },
-          metadata: wb
-        }, ab, ib), (0, eb.i)(null, null, xb, {
+          metadata: jt
+        }, Xt, Et), (0, dt.i)(null, null, Yt, {
           kind: "field",
           name: "_lightmapMode",
           static: !1,
           private: !1,
           access: {
-            has: bb => "_lightmapMode" in bb,
-            get: bb => bb._lightmapMode,
-            set: (bb, wb) => {
-              bb._lightmapMode = wb
+            has: tt => "_lightmapMode" in tt,
+            get: tt => tt._lightmapMode,
+            set: (tt, jt) => {
+              tt._lightmapMode = jt
             }
           },
-          metadata: wb
-        }, ub, db), wb && Object.defineProperty(bb, Symbol.metadata, {
+          metadata: jt
+        }, Ft, yt), jt && Object.defineProperty(tt, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: wb
+          value: jt
         })
-      })(), bb.FALLOFF_DEFAULT = Ib.c.FALLOFF_DEFAULT, bb.FALLOFF_PHYSICAL = Ib.c.FALLOFF_PHYSICAL, bb.FALLOFF_GLTF = Ib.c.FALLOFF_GLTF, bb.FALLOFF_STANDARD = Ib.c.FALLOFF_STANDARD, bb.LIGHTMAP_DEFAULT = Ib.c.LIGHTMAP_DEFAULT, bb.LIGHTMAP_SPECULAR = Ib.c.LIGHTMAP_SPECULAR, bb.LIGHTMAP_SHADOWSONLY = Ib.c.LIGHTMAP_SHADOWSONLY, bb.INTENSITYMODE_AUTOMATIC = Ib.c.INTENSITYMODE_AUTOMATIC, bb.INTENSITYMODE_LUMINOUSPOWER = Ib.c.INTENSITYMODE_LUMINOUSPOWER, bb.INTENSITYMODE_LUMINOUSINTENSITY = Ib.c.INTENSITYMODE_LUMINOUSINTENSITY, bb.INTENSITYMODE_ILLUMINANCE = Ib.c.INTENSITYMODE_ILLUMINANCE, bb.INTENSITYMODE_LUMINANCE = Ib.c.INTENSITYMODE_LUMINANCE, bb.LIGHTTYPEID_POINTLIGHT = Ib.c.LIGHTTYPEID_POINTLIGHT, bb.LIGHTTYPEID_DIRECTIONALLIGHT = Ib.c.LIGHTTYPEID_DIRECTIONALLIGHT, bb.LIGHTTYPEID_SPOTLIGHT = Ib.c.LIGHTTYPEID_SPOTLIGHT, bb.LIGHTTYPEID_HEMISPHERICLIGHT = Ib.c.LIGHTTYPEID_HEMISPHERICLIGHT, bb.LIGHTTYPEID_RECT_AREALIGHT = Ib.c.LIGHTTYPEID_RECT_AREALIGHT, bb
+      })(), tt.FALLOFF_DEFAULT = Jt.b.FALLOFF_DEFAULT, tt.FALLOFF_PHYSICAL = Jt.b.FALLOFF_PHYSICAL, tt.FALLOFF_GLTF = Jt.b.FALLOFF_GLTF, tt.FALLOFF_STANDARD = Jt.b.FALLOFF_STANDARD, tt.LIGHTMAP_DEFAULT = Jt.b.LIGHTMAP_DEFAULT, tt.LIGHTMAP_SPECULAR = Jt.b.LIGHTMAP_SPECULAR, tt.LIGHTMAP_SHADOWSONLY = Jt.b.LIGHTMAP_SHADOWSONLY, tt.INTENSITYMODE_AUTOMATIC = Jt.b.INTENSITYMODE_AUTOMATIC, tt.INTENSITYMODE_LUMINOUSPOWER = Jt.b.INTENSITYMODE_LUMINOUSPOWER, tt.INTENSITYMODE_LUMINOUSINTENSITY = Jt.b.INTENSITYMODE_LUMINOUSINTENSITY, tt.INTENSITYMODE_ILLUMINANCE = Jt.b.INTENSITYMODE_ILLUMINANCE, tt.INTENSITYMODE_LUMINANCE = Jt.b.INTENSITYMODE_LUMINANCE, tt.LIGHTTYPEID_POINTLIGHT = Jt.b.LIGHTTYPEID_POINTLIGHT, tt.LIGHTTYPEID_DIRECTIONALLIGHT = Jt.b.LIGHTTYPEID_DIRECTIONALLIGHT, tt.LIGHTTYPEID_SPOTLIGHT = Jt.b.LIGHTTYPEID_SPOTLIGHT, tt.LIGHTTYPEID_HEMISPHERICLIGHT = Jt.b.LIGHTTYPEID_HEMISPHERICLIGHT, tt.LIGHTTYPEID_RECT_AREALIGHT = Jt.b.LIGHTTYPEID_RECT_AREALIGHT, tt
     })()
   },
-  41886: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Ob
+  42037: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Vt
     });
-    var eb = Mb(41675),
-      Hb = Mb(38285),
-      pb = Mb(41679),
-      Vb = Mb(38318),
-      gb = Mb(38313),
-      lb = Mb(41554),
-      Lb = Mb(41697);
-    class Ib {
+    var dt = bt(41802),
+      qt = bt(38548),
+      Kt = bt(41805),
+      Wt = bt(38578),
+      Dt = bt(38570),
+      Qt = bt(41707),
+      Ct = bt(41818);
+    class Jt {
       constructor() {
-        this._doNotSerialize = !1, this._isDisposed = !1, this._sceneRootNodesIndex = -1, this._isEnabled = !0, this._isParentEnabled = !0, this._isReady = !0, this._onEnabledStateChangedObservable = new Vb.b, this._onEffectiveEnabledStateChangedObservable = null, this._onClonedObservable = new Vb.b, this._inheritVisibility = !1, this._isVisible = !0
+        this._doNotSerialize = !1, this._isDisposed = !1, this._sceneRootNodesIndex = -1, this._isEnabled = !0, this._isParentEnabled = !0, this._isReady = !0, this._onEnabledStateChangedObservable = new Wt.d, this._onEffectiveEnabledStateChangedObservable = null, this._onClonedObservable = new Wt.d, this._inheritVisibility = !1, this._isVisible = !0
       }
     }
-    let Ob = (() => {
-      var bb;
-      let wb, Mb, Ob, Ub, tb, Cb = [],
-        Eb = [],
-        Fb = [],
-        Bb = [],
-        sb = [],
-        mb = [],
-        hb = [],
-        zb = [],
-        Xb = [],
-        xb = [];
-      return bb = class {
-        static AddNodeConstructor(bb, wb) {
-          this._NodeConstructors[bb] = wb
+    let Vt = (() => {
+      var tt;
+      let jt, bt, Vt, pt, It, Tt = [],
+        nt = [],
+        ot = [],
+        rt = [],
+        it = [],
+        Rt = [],
+        zt = [],
+        lt = [],
+        Bt = [],
+        Yt = [];
+      return tt = class {
+        static AddNodeConstructor(tt, jt) {
+          this._NodeConstructors[tt] = jt
         }
-        static Construct(bb, wb, Mb, eb) {
-          const Hb = this._NodeConstructors[bb];
-          return Hb ? Hb(wb, Mb, eb) : null
+        static Construct(tt, jt, bt, dt) {
+          const qt = this._NodeConstructors[tt];
+          return qt ? qt(jt, bt, dt) : null
         }
-        set accessibilityTag(bb) {
-          this._accessibilityTag = bb, this.onAccessibilityTagChangedObservable.notifyObservers(bb)
+        set accessibilityTag(tt) {
+          this._accessibilityTag = tt, this.onAccessibilityTagChangedObservable.notifyObservers(tt)
         }
         get accessibilityTag() {
           return this._accessibilityTag
@@ -520,19 +520,19 @@ export const modules = {
         get doNotSerialize() {
           return !!this._nodeDataStorage._doNotSerialize || !!this._parentNode && this._parentNode.doNotSerialize
         }
-        set doNotSerialize(bb) {
-          this._nodeDataStorage._doNotSerialize = bb
+        set doNotSerialize(tt) {
+          this._nodeDataStorage._doNotSerialize = tt
         }
-        RD() {
+        bM() {
           return this._nodeDataStorage._isDisposed
         }
-        set parent(bb) {
-          if (this._parentNode === bb) return;
-          const wb = this._parentNode;
+        set parent(tt) {
+          if (this._parentNode === tt) return;
+          const jt = this._parentNode;
           if (this._parentNode && void 0 !== this._parentNode._children && null !== this._parentNode._children) {
-            const wb = this._parentNode._children.indexOf(this); - 1 !== wb && this._parentNode._children.splice(wb, 1), bb || this._nodeDataStorage._isDisposed || this._addToSceneRootNodes()
+            const jt = this._parentNode._children.indexOf(this); - 1 !== jt && this._parentNode._children.splice(jt, 1), tt || this._nodeDataStorage._isDisposed || this._addToSceneRootNodes()
           }
-          this._parentNode = bb, this._isDirty = !0, this._parentNode && (void 0 !== this._parentNode._children && null !== this._parentNode._children || (this._parentNode._children = new Array), this._parentNode._children.push(this), wb || this._removeFromSceneRootNodes()), this._syncParentEnabledState()
+          this._parentNode = tt, this._isDirty = !0, this._parentNode && (void 0 !== this._parentNode._children && null !== this._parentNode._children || (this._parentNode._children = new Array), this._parentNode._children.push(this), jt || this._removeFromSceneRootNodes()), this._syncParentEnabledState()
         }
         get parent() {
           return this._parentNode
@@ -540,77 +540,77 @@ export const modules = {
         get inheritVisibility() {
           return this._nodeDataStorage._inheritVisibility
         }
-        set inheritVisibility(bb) {
-          this._nodeDataStorage._inheritVisibility = bb
+        set inheritVisibility(tt) {
+          this._nodeDataStorage._inheritVisibility = tt
         }
         get isVisible() {
           return !(this.inheritVisibility && this._parentNode && !this._parentNode.isVisible) && this._nodeDataStorage._isVisible
         }
-        set isVisible(bb) {
-          this._nodeDataStorage._isVisible = bb
+        set isVisible(tt) {
+          this._nodeDataStorage._isVisible = tt
         }
-        _serializeAsParent(bb) {
-          bb.parentId = this.uniqueId
+        _serializeAsParent(tt) {
+          tt.parentId = this.uniqueId
         }
         _addToSceneRootNodes() {
           -1 === this._nodeDataStorage._sceneRootNodesIndex && (this._nodeDataStorage._sceneRootNodesIndex = this._scene.rootNodes.length, this._scene.rootNodes.push(this))
         }
         _removeFromSceneRootNodes() {
           if (-1 !== this._nodeDataStorage._sceneRootNodesIndex) {
-            const bb = this._scene.rootNodes,
-              wb = bb.length - 1;
-            bb[this._nodeDataStorage._sceneRootNodesIndex] = bb[wb], bb[this._nodeDataStorage._sceneRootNodesIndex]._nodeDataStorage._sceneRootNodesIndex = this._nodeDataStorage._sceneRootNodesIndex, this._scene.rootNodes.pop(), this._nodeDataStorage._sceneRootNodesIndex = -1
+            const tt = this._scene.rootNodes,
+              jt = tt.length - 1;
+            tt[this._nodeDataStorage._sceneRootNodesIndex] = tt[jt], tt[this._nodeDataStorage._sceneRootNodesIndex]._nodeDataStorage._sceneRootNodesIndex = this._nodeDataStorage._sceneRootNodesIndex, this._scene.rootNodes.pop(), this._nodeDataStorage._sceneRootNodesIndex = -1
           }
         }
         get animationPropertiesOverride() {
           return this._animationPropertiesOverride ? this._animationPropertiesOverride : this._scene.animationPropertiesOverride
         }
-        set animationPropertiesOverride(bb) {
-          this._animationPropertiesOverride = bb
+        set animationPropertiesOverride(tt) {
+          this._animationPropertiesOverride = tt
         }
         getClassName() {
           return "Node"
         }
-        set onDispose(bb) {
-          this._onDisposeObserver && this.vJ.remove(this._onDisposeObserver), this._onDisposeObserver = this.vJ.add(bb)
+        set onDispose(tt) {
+          this._onDisposeObserver && this.Zx.remove(this._onDisposeObserver), this._onDisposeObserver = this.Zx.add(tt)
         }
         get onEnabledStateChangedObservable() {
           return this._nodeDataStorage._onEnabledStateChangedObservable
         }
         get onEffectiveEnabledStateChangedObservable() {
-          var bb;
-          return (bb = this._nodeDataStorage)._onEffectiveEnabledStateChangedObservable ?? (bb._onEffectiveEnabledStateChangedObservable = new Vb.b)
+          var tt;
+          return (tt = this._nodeDataStorage)._onEffectiveEnabledStateChangedObservable ?? (tt._onEffectiveEnabledStateChangedObservable = new Wt.d)
         }
         get onClonedObservable() {
           return this._nodeDataStorage._onClonedObservable
         }
-        constructor(bb) {
-          let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-            Mb = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-          this._isDirty = !1, this._nodeDataStorage = new Ib, this.name = (0, eb.m)(this, Cb, void 0), this.id = ((0, eb.m)(this, Eb), (0, eb.m)(this, Fb, void 0)), this.uniqueId = ((0, eb.m)(this, Bb), (0, eb.m)(this, sb, void 0)), this.state = ((0, eb.m)(this, mb), (0, eb.m)(this, hb, "")), this.metadata = ((0, eb.m)(this, zb), (0, eb.m)(this, Xb, null)), this._internalMetadata = (0, eb.m)(this, xb), this.reservedDataStore = null, this._accessibilityTag = null, this.onAccessibilityTagChangedObservable = new Vb.b, this._parentContainer = null, this.animations = [], this._ranges = {}, this.onReady = null, this._currentRenderId = -1, this._parentUpdateId = -1, this._childUpdateId = -1, this._waitingParentId = null, this._waitingParentInstanceIndex = null, this._waitingParsedUniqueId = null, this._cache = {}, this._parentNode = null, this._children = null, this._worldMatrix = Hb.b.Identity(), this._worldMatrixDeterminant = 0, this._worldMatrixDeterminantIsDirty = !0, this._animationPropertiesOverride = null, this._isNode = !0, this.vJ = new Vb.b, this._onDisposeObserver = null, this._behaviors = new Array, this.name = bb, this.id = bb, this._scene = wb || gb.e.LastCreatedScene, this.uniqueId = this._scene.getUniqueId(), this._initCache(), Mb && this._addToSceneRootNodes()
+        constructor(tt) {
+          let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+            bt = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+          this._isDirty = !1, this._nodeDataStorage = new Jt, this.name = (0, dt.l)(this, Tt, void 0), this.id = ((0, dt.l)(this, nt), (0, dt.l)(this, ot, void 0)), this.uniqueId = ((0, dt.l)(this, rt), (0, dt.l)(this, it, void 0)), this.state = ((0, dt.l)(this, Rt), (0, dt.l)(this, zt, "")), this.metadata = ((0, dt.l)(this, lt), (0, dt.l)(this, Bt, null)), this._internalMetadata = (0, dt.l)(this, Yt), this.reservedDataStore = null, this._accessibilityTag = null, this.onAccessibilityTagChangedObservable = new Wt.d, this._parentContainer = null, this.animations = [], this._ranges = {}, this.onReady = null, this._currentRenderId = -1, this._parentUpdateId = -1, this._childUpdateId = -1, this._waitingParentId = null, this._waitingParentInstanceIndex = null, this._waitingParsedUniqueId = null, this._cache = {}, this._parentNode = null, this._children = null, this._worldMatrix = qt.c.Identity(), this._worldMatrixDeterminant = 0, this._worldMatrixDeterminantIsDirty = !0, this._animationPropertiesOverride = null, this._isNode = !0, this.Zx = new Wt.d, this._onDisposeObserver = null, this._behaviors = new Array, this.name = tt, this.id = tt, this._scene = jt || Dt.d.LastCreatedScene, this.uniqueId = this._scene.getUniqueId(), this._initCache(), bt && this._addToSceneRootNodes()
         }
-        RJ() {
+        Hx() {
           return this._scene
         }
-        DC() {
-          return this._scene.DC()
+        HI() {
+          return this._scene.HI()
         }
-        addBehavior(bb) {
-          let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          return -1 !== this._behaviors.indexOf(bb) || (bb.init(), this._scene.isLoading && !wb ? this._scene.onDataLoadedObservable.addOnce((() => {
-            this._behaviors.includes(bb) && bb.attach(this)
-          })) : bb.attach(this), this._behaviors.push(bb)), this
+        addBehavior(tt) {
+          let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          return -1 !== this._behaviors.indexOf(tt) || (tt.init(), this._scene.isLoading && !jt ? this._scene.onDataLoadedObservable.addOnce((() => {
+            this._behaviors.includes(tt) && tt.attach(this)
+          })) : tt.attach(this), this._behaviors.push(tt)), this
         }
-        removeBehavior(bb) {
-          const wb = this._behaviors.indexOf(bb);
-          return -1 === wb || (this._behaviors.splice(wb, 1), bb.detach()), this
+        removeBehavior(tt) {
+          const jt = this._behaviors.indexOf(tt);
+          return -1 === jt || (this._behaviors.splice(jt, 1), tt.detach()), this
         }
         get behaviors() {
           return this._behaviors
         }
-        getBehaviorByName(bb) {
-          for (const wb of this._behaviors)
-            if (wb.name === bb) return wb;
+        getBehaviorByName(tt) {
+          for (const jt of this._behaviors)
+            if (jt.name === tt) return jt;
           return null
         }
         getWorldMatrix() {
@@ -625,13 +625,13 @@ export const modules = {
         _initCache() {
           this._cache = {}
         }
-        updateCache(bb) {
-          !bb && this.isSynchronized() || this._updateCache()
+        updateCache(tt) {
+          !tt && this.isSynchronized() || this._updateCache()
         }
-        _getActionManagerForTrigger(bb) {
-          return this.parent ? this.parent._getActionManagerForTrigger(bb, !1) : null
+        _getActionManagerForTrigger(tt) {
+          return this.parent ? this.parent._getActionManagerForTrigger(tt, !1) : null
         }
-        _updateCache(bb) {}
+        _updateCache(tt) {}
         _isSynchronized() {
           return !0
         }
@@ -647,238 +647,238 @@ export const modules = {
         isReady() {
           return this._nodeDataStorage._isReady
         }
-        eeb(bb) {
+        idt(tt) {
           return this._currentRenderId = Number.MAX_VALUE, this._isDirty = !0, this
         }
         isEnabled() {
           return !1 === (!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0]) ? this._nodeDataStorage._isEnabled : !!this._nodeDataStorage._isEnabled && this._nodeDataStorage._isParentEnabled
         }
         _hasEffectiveEnabledStateObservers() {
-          const bb = this._nodeDataStorage._onEffectiveEnabledStateChangedObservable;
-          return !!bb && bb.hasObservers()
+          const tt = this._nodeDataStorage._onEffectiveEnabledStateChangedObservable;
+          return !!tt && tt.hasObservers()
         }
         _syncParentEnabledState() {
-          const bb = this._hasEffectiveEnabledStateObservers(),
-            wb = bb ? this.isEnabled() : null;
+          const tt = this._hasEffectiveEnabledStateObservers(),
+            jt = tt ? this.isEnabled() : null;
           if (this._nodeDataStorage._isParentEnabled = !this._parentNode || this._parentNode.isEnabled(), this._children)
-            for (const Mb of this._children) Mb._syncParentEnabledState();
-          if (bb) {
-            const bb = this.isEnabled();
-            bb !== wb && this._nodeDataStorage._onEffectiveEnabledStateChangedObservable.notifyObservers(bb)
+            for (const bt of this._children) bt._syncParentEnabledState();
+          if (tt) {
+            const tt = this.isEnabled();
+            tt !== jt && this._nodeDataStorage._onEffectiveEnabledStateChangedObservable.notifyObservers(tt)
           }
         }
-        Bx(bb) {
-          if (this._nodeDataStorage._isEnabled === bb) return;
-          const wb = this._hasEffectiveEnabledStateObservers(),
-            Mb = wb ? this.isEnabled() : null;
-          if (this._nodeDataStorage._isEnabled = bb, this._syncParentEnabledState(), this._nodeDataStorage._onEnabledStateChangedObservable.notifyObservers(bb), wb) {
-            const bb = this.isEnabled();
-            bb !== Mb && this._nodeDataStorage._onEffectiveEnabledStateChangedObservable.notifyObservers(bb)
+        TY(tt) {
+          if (this._nodeDataStorage._isEnabled === tt) return;
+          const jt = this._hasEffectiveEnabledStateObservers(),
+            bt = jt ? this.isEnabled() : null;
+          if (this._nodeDataStorage._isEnabled = tt, this._syncParentEnabledState(), this._nodeDataStorage._onEnabledStateChangedObservable.notifyObservers(tt), jt) {
+            const tt = this.isEnabled();
+            tt !== bt && this._nodeDataStorage._onEffectiveEnabledStateChangedObservable.notifyObservers(tt)
           }
         }
-        isDescendantOf(bb) {
-          return !!this.parent && (this.parent === bb || this.parent.isDescendantOf(bb))
+        isDescendantOf(tt) {
+          return !!this.parent && (this.parent === tt || this.parent.isDescendantOf(tt))
         }
-        _getDescendants(bb) {
-          let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-            Mb = arguments.length > 2 ? arguments[2] : void 0;
+        _getDescendants(tt) {
+          let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+            bt = arguments.length > 2 ? arguments[2] : void 0;
           if (this._children)
-            for (let eb = 0; eb < this._children.length; eb++) {
-              const Hb = this._children[eb];
-              Mb && !Mb(Hb) || bb.push(Hb), wb || Hb._getDescendants(bb, !1, Mb)
+            for (let dt = 0; dt < this._children.length; dt++) {
+              const qt = this._children[dt];
+              bt && !bt(qt) || tt.push(qt), jt || qt._getDescendants(tt, !1, bt)
             }
         }
-        getDescendants(bb, wb) {
-          const Mb = [];
-          return this._getDescendants(Mb, bb, wb), Mb
+        getDescendants(tt, jt) {
+          const bt = [];
+          return this._getDescendants(bt, tt, jt), bt
         }
-        getChildMeshes(bb, wb) {
-          const Mb = [];
-          return this._getDescendants(Mb, bb, (bb => (!wb || wb(bb)) && void 0 !== bb.cullingStrategy)), Mb
+        getChildMeshes(tt, jt) {
+          const bt = [];
+          return this._getDescendants(bt, tt, (tt => (!jt || jt(tt)) && void 0 !== tt.cullingStrategy)), bt
         }
-        getChildren(bb) {
-          let wb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          return this.getDescendants(wb, bb)
+        getChildren(tt) {
+          let jt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          return this.getDescendants(jt, tt)
         }
-        _setReady(bb) {
-          bb !== this._nodeDataStorage._isReady && (bb ? (this.onReady && this.onReady(this), this._nodeDataStorage._isReady = !0) : this._nodeDataStorage._isReady = !1)
+        _setReady(tt) {
+          tt !== this._nodeDataStorage._isReady && (tt ? (this.onReady && this.onReady(this), this._nodeDataStorage._isReady = !0) : this._nodeDataStorage._isReady = !1)
         }
-        getAnimationByName(bb) {
-          for (let wb = 0; wb < this.animations.length; wb++) {
-            const Mb = this.animations[wb];
-            if (Mb.name === bb) return Mb
+        getAnimationByName(tt) {
+          for (let jt = 0; jt < this.animations.length; jt++) {
+            const bt = this.animations[jt];
+            if (bt.name === tt) return bt
           }
           return null
         }
-        createAnimationRange(wb, Mb, eb) {
-          if (!this._ranges[wb]) {
-            this._ranges[wb] = bb._AnimationRangeFactory(wb, Mb, eb);
-            for (let bb = 0, Hb = this.animations.length; bb < Hb; bb++) this.animations[bb] && this.animations[bb].createRange(wb, Mb, eb)
+        createAnimationRange(jt, bt, dt) {
+          if (!this._ranges[jt]) {
+            this._ranges[jt] = tt._AnimationRangeFactory(jt, bt, dt);
+            for (let tt = 0, qt = this.animations.length; tt < qt; tt++) this.animations[tt] && this.animations[tt].createRange(jt, bt, dt)
           }
         }
-        deleteAnimationRange(bb) {
-          let wb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          for (let Mb = 0, eb = this.animations.length; Mb < eb; Mb++) this.animations[Mb] && this.animations[Mb].deleteRange(bb, wb);
-          this._ranges[bb] = null
+        deleteAnimationRange(tt) {
+          let jt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          for (let bt = 0, dt = this.animations.length; bt < dt; bt++) this.animations[bt] && this.animations[bt].deleteRange(tt, jt);
+          this._ranges[tt] = null
         }
-        getAnimationRange(bb) {
-          return this._ranges[bb] || null
+        getAnimationRange(tt) {
+          return this._ranges[tt] || null
         }
-        clone(wb, Mb, eb) {
-          const Hb = Lb.d.Clone((() => new bb(wb, this.RJ())), this);
-          if (Mb && (Hb.parent = Mb), !eb) {
-            const bb = this.getDescendants(!0);
-            for (let Mb = 0; Mb < bb.length; Mb++) {
-              const eb = bb[Mb];
-              eb.clone(wb + "." + eb.name, Hb)
+        clone(jt, bt, dt) {
+          const qt = Ct.e.Clone((() => new tt(jt, this.Hx())), this);
+          if (bt && (qt.parent = bt), !dt) {
+            const tt = this.getDescendants(!0);
+            for (let bt = 0; bt < tt.length; bt++) {
+              const dt = tt[bt];
+              dt.clone(jt + "." + dt.name, qt)
             }
           }
-          return Hb
+          return qt
         }
         getAnimationRanges() {
-          const bb = [];
-          let wb;
-          for (wb in this._ranges) bb.push(this._ranges[wb]);
-          return bb
+          const tt = [];
+          let jt;
+          for (jt in this._ranges) tt.push(this._ranges[jt]);
+          return tt
         }
-        beginAnimation(bb, wb, Mb, eb) {
-          const Hb = this.getAnimationRange(bb);
-          return Hb ? this._scene.beginAnimation(this, Hb.from, Hb.to, wb, Mb, eb) : null
+        beginAnimation(tt, jt, bt, dt) {
+          const qt = this.getAnimationRange(tt);
+          return qt ? this._scene.beginAnimation(this, qt.from, qt.to, jt, bt, dt) : null
         }
         serializeAnimationRanges() {
-          const bb = [];
-          for (const wb in this._ranges) {
-            const Mb = this._ranges[wb];
-            if (!Mb) continue;
-            const eb = {};
-            eb.name = wb, eb.from = Mb.from, eb.to = Mb.to, bb.push(eb)
+          const tt = [];
+          for (const jt in this._ranges) {
+            const bt = this._ranges[jt];
+            if (!bt) continue;
+            const dt = {};
+            dt.name = jt, dt.from = bt.from, dt.to = bt.to, tt.push(dt)
           }
-          return bb
+          return tt
         }
-        computeWorldMatrix(bb) {
-          return this._worldMatrix || (this._worldMatrix = Hb.b.Identity()), this._worldMatrix
+        computeWorldMatrix(tt) {
+          return this._worldMatrix || (this._worldMatrix = qt.c.Identity()), this._worldMatrix
         }
-        dispose(bb) {
-          let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          if (this._nodeDataStorage._isDisposed = !0, !bb) {
-            const Mb = this.getDescendants(!0);
-            for (const eb of Mb) eb.dispose(bb, wb)
+        dispose(tt) {
+          let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          if (this._nodeDataStorage._isDisposed = !0, !tt) {
+            const bt = this.getDescendants(!0);
+            for (const dt of bt) dt.dispose(tt, jt)
           }
-          this.parent ? this.parent = null : this._removeFromSceneRootNodes(), this.vJ.notifyObservers(this), this.vJ.clear(), this.onEnabledStateChangedObservable.clear(), this._nodeDataStorage._onEffectiveEnabledStateChangedObservable?.clear(), this.onClonedObservable.clear();
-          for (const Mb of this._behaviors) Mb.detach();
+          this.parent ? this.parent = null : this._removeFromSceneRootNodes(), this.Zx.notifyObservers(this), this.Zx.clear(), this.onEnabledStateChangedObservable.clear(), this._nodeDataStorage._onEffectiveEnabledStateChangedObservable?.clear(), this.onClonedObservable.clear();
+          for (const bt of this._behaviors) bt.detach();
           this._behaviors.length = 0, this.metadata = null
         }
-        static ParseAnimationRanges(bb, wb, Mb) {
-          if (wb.gF)
-            for (let eb = 0; eb < wb.gF.length; eb++) {
-              const Mb = wb.gF[eb];
-              bb.createAnimationRange(Mb.name, Mb.from, Mb.to)
+        static ParseAnimationRanges(tt, jt, bt) {
+          if (jt.Dn)
+            for (let dt = 0; dt < jt.Dn.length; dt++) {
+              const bt = jt.Dn[dt];
+              tt.createAnimationRange(bt.name, bt.from, bt.to)
             }
         }
         getHierarchyBoundingVectors() {
-          let bb, wb, Mb = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-            eb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          this.RJ().incrementRenderId(), this.computeWorldMatrix(!0);
-          const pb = this;
-          if (pb.XN && pb.oR) {
-            const Mb = pb.XN();
-            bb = Mb.boundingBox.minimumWorld.clone(), wb = Mb.boundingBox.maximumWorld.clone()
-          } else bb = new Hb.o(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), wb = new Hb.o(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
-          if (Mb) {
-            const Mb = this.getDescendants(!1);
-            for (const pb of Mb) {
-              const Mb = pb;
-              if (Mb.computeWorldMatrix(!0), eb && !eb(Mb)) continue;
-              if (!Mb.XN || 0 === Mb.getTotalVertices()) continue;
-              const Vb = Mb.XN().boundingBox,
-                gb = Vb.minimumWorld,
-                lb = Vb.maximumWorld;
-              Hb.o.CheckExtends(gb, bb, wb), Hb.o.CheckExtends(lb, bb, wb)
+          let tt, jt, bt = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
+            dt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          this.Hx().incrementRenderId(), this.computeWorldMatrix(!0);
+          const Kt = this;
+          if (Kt.aE && Kt.kN) {
+            const bt = Kt.aE();
+            tt = bt.boundingBox.minimumWorld.clone(), jt = bt.boundingBox.maximumWorld.clone()
+          } else tt = new qt.o(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), jt = new qt.o(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
+          if (bt) {
+            const bt = this.getDescendants(!1);
+            for (const Kt of bt) {
+              const bt = Kt;
+              if (bt.computeWorldMatrix(!0), dt && !dt(bt)) continue;
+              if (!bt.aE || 0 === bt.getTotalVertices()) continue;
+              const Wt = bt.aE().boundingBox,
+                Dt = Wt.minimumWorld,
+                Qt = Wt.maximumWorld;
+              qt.o.CheckExtends(Dt, tt, jt), qt.o.CheckExtends(Qt, tt, jt)
             }
           }
           return {
-            min: bb,
-            max: wb
+            min: tt,
+            max: jt
           }
         }
       }, (() => {
-        const Hb = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        wb = [(0, pb.E)()], Mb = [(0, pb.E)()], Ob = [(0, pb.E)()], Ub = [(0, pb.E)()], tb = [(0, pb.E)()], (0, eb.i)(null, null, wb, {
+        const qt = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        jt = [(0, Kt.J)()], bt = [(0, Kt.J)()], Vt = [(0, Kt.J)()], pt = [(0, Kt.J)()], It = [(0, Kt.J)()], (0, dt.i)(null, null, jt, {
           kind: "field",
           name: "name",
           static: !1,
           private: !1,
           access: {
-            has: bb => "name" in bb,
-            get: bb => bb.name,
-            set: (bb, wb) => {
-              bb.name = wb
+            has: tt => "name" in tt,
+            get: tt => tt.name,
+            set: (tt, jt) => {
+              tt.name = jt
             }
           },
-          metadata: Hb
-        }, Cb, Eb), (0, eb.i)(null, null, Mb, {
+          metadata: qt
+        }, Tt, nt), (0, dt.i)(null, null, bt, {
           kind: "field",
           name: "id",
           static: !1,
           private: !1,
           access: {
-            has: bb => "id" in bb,
-            get: bb => bb.id,
-            set: (bb, wb) => {
-              bb.id = wb
+            has: tt => "id" in tt,
+            get: tt => tt.id,
+            set: (tt, jt) => {
+              tt.id = jt
             }
           },
-          metadata: Hb
-        }, Fb, Bb), (0, eb.i)(null, null, Ob, {
+          metadata: qt
+        }, ot, rt), (0, dt.i)(null, null, Vt, {
           kind: "field",
           name: "uniqueId",
           static: !1,
           private: !1,
           access: {
-            has: bb => "uniqueId" in bb,
-            get: bb => bb.uniqueId,
-            set: (bb, wb) => {
-              bb.uniqueId = wb
+            has: tt => "uniqueId" in tt,
+            get: tt => tt.uniqueId,
+            set: (tt, jt) => {
+              tt.uniqueId = jt
             }
           },
-          metadata: Hb
-        }, sb, mb), (0, eb.i)(null, null, Ub, {
+          metadata: qt
+        }, it, Rt), (0, dt.i)(null, null, pt, {
           kind: "field",
           name: "state",
           static: !1,
           private: !1,
           access: {
-            has: bb => "state" in bb,
-            get: bb => bb.state,
-            set: (bb, wb) => {
-              bb.state = wb
+            has: tt => "state" in tt,
+            get: tt => tt.state,
+            set: (tt, jt) => {
+              tt.state = jt
             }
           },
-          metadata: Hb
-        }, hb, zb), (0, eb.i)(null, null, tb, {
+          metadata: qt
+        }, zt, lt), (0, dt.i)(null, null, It, {
           kind: "field",
           name: "metadata",
           static: !1,
           private: !1,
           access: {
-            has: bb => "metadata" in bb,
-            get: bb => bb.metadata,
-            set: (bb, wb) => {
-              bb.metadata = wb
+            has: tt => "metadata" in tt,
+            get: tt => tt.metadata,
+            set: (tt, jt) => {
+              tt.metadata = jt
             }
           },
-          metadata: Hb
-        }, Xb, xb), Hb && Object.defineProperty(bb, Symbol.metadata, {
+          metadata: qt
+        }, Bt, Yt), qt && Object.defineProperty(tt, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: Hb
+          value: qt
         })
-      })(), bb._AnimationRangeFactory = (bb, wb, Mb) => {
-        throw (0, lb.k)("AnimationRange")
-      }, bb._NodeConstructors = {}, bb
+      })(), tt._AnimationRangeFactory = (tt, jt, bt) => {
+        throw (0, Qt.m)("AnimationRange")
+      }, tt._NodeConstructors = {}, tt
     })()
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

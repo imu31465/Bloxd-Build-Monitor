@@ -1,759 +1,759 @@
 export const id = 157;
 export const ids = [157];
 export const modules = {
-  7798: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      loadPageShaderPackCompiler: () => tw
+  7575: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      loadPageShaderPackCompiler: () => Ij
     });
-    var eb = {};
-    Mb.r(eb), Mb.d(eb, {
-      bVb: () => Hb,
-      Xwb: () => pb,
-      default: () => ib,
-      wVb: () => Vb,
-      MVb: () => gb,
-      initSync: () => ab,
-      jO: () => lb,
-      FHb: () => Lb,
-      eVb: () => Ib,
-      HVb: () => Ob,
-      eJ: () => Ub,
-      pVb: () => tb,
-      MJ: () => Cb,
-      VVb: () => Eb
+    var dt = {};
+    bt.r(dt), bt.d(dt, {
+      TWt: () => qt,
+      Hjt: () => Kt,
+      default: () => Et,
+      nWt: () => Wt,
+      rWt: () => Dt,
+      initSync: () => Xt,
+      SJ: () => Qt,
+      Hqt: () => Ct,
+      iWt: () => Jt,
+      RWt: () => Vt,
+      sG: () => pt,
+      zWt: () => It,
+      vG: () => Tt,
+      lWt: () => nt
     });
-    class Hb {
-      static __wrap(bb) {
-        const wb = Object.create(Hb.prototype);
-        return wb.__wbg_ptr = bb, Bb.register(wb, wb.__wbg_ptr, wb), wb
+    class qt {
+      static __wrap(tt) {
+        const jt = Object.create(qt.prototype);
+        return jt.__wbg_ptr = tt, rt.register(jt, jt.__wbg_ptr, jt), jt
       }
       __destroy_into_raw() {
-        const bb = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Bb.unregister(this), bb
+        const tt = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, rt.unregister(this), tt
       }
       free() {
-        const bb = this.__destroy_into_raw();
-        Qb.IwNy(bb, 0)
+        const tt = this.__destroy_into_raw();
+        Pt.Hp2V(tt, 0)
       }
-      get gVb() {
-        let bb, wb;
+      get BWt() {
+        let tt, jt;
         try {
-          const Mb = Qb.WrWA(this.__wbg_ptr);
-          return bb = Mb[0], wb = Mb[1], xb(Mb[0], Mb[1])
+          const bt = Pt.yZLf(this.__wbg_ptr);
+          return tt = bt[0], jt = bt[1], Yt(bt[0], bt[1])
         } finally {
-          Qb.ferq(bb, wb, 1)
+          Pt.eQoZ(tt, jt, 1)
         }
       }
       get features() {
-        const bb = Qb.NaU3(this.__wbg_ptr);
-        var wb = mb(bb[0], bb[1]);
-        return Qb.ferq(bb[0], 4 * bb[1], 4), wb
+        const tt = Pt.K8sX(this.__wbg_ptr);
+        var jt = Rt(tt[0], tt[1]);
+        return Pt.eQoZ(tt[0], 4 * tt[1], 4), jt
       }
       get hooks() {
-        const bb = Qb.OONZ(this.__wbg_ptr);
-        var wb = hb(bb[0], bb[1]).slice();
-        return Qb.ferq(bb[0], 1 * bb[1], 1), wb
+        const tt = Pt.C4yU(this.__wbg_ptr);
+        var jt = zt(tt[0], tt[1]).slice();
+        return Pt.eQoZ(tt[0], 1 * tt[1], 1), jt
       }
-      mapValidationMessage(bb, wb, Mb, eb, Hb) {
-        let pb, Vb;
+      mapValidationMessage(tt, jt, bt, dt, qt) {
+        let Kt, Wt;
         try {
-          const Lb = Qb.Ey3v(this.__wbg_ptr, bb, wb, Mb, sb(eb), sb(Hb));
-          var gb = Lb[0],
-            lb = Lb[1];
-          if (Lb[3]) throw gb = 0, lb = 0, fb(Lb[2]);
-          return pb = gb, Vb = lb, xb(gb, lb)
+          const Ct = Pt.D61m(this.__wbg_ptr, tt, jt, bt, it(dt), it(qt));
+          var Dt = Ct[0],
+            Qt = Ct[1];
+          if (Ct[3]) throw Dt = 0, Qt = 0, mt(Ct[2]);
+          return Kt = Dt, Wt = Qt, Yt(Dt, Qt)
         } finally {
-          Qb.ferq(pb, Vb, 1)
+          Pt.eQoZ(Kt, Wt, 1)
         }
       }
       get moduleCodes() {
-        const bb = Qb.pg9N(this.__wbg_ptr);
-        var wb = mb(bb[0], bb[1]);
-        return Qb.ferq(bb[0], 4 * bb[1], 4), wb
+        const tt = Pt.nxLx(this.__wbg_ptr);
+        var jt = Rt(tt[0], tt[1]);
+        return Pt.eQoZ(tt[0], 4 * tt[1], 4), jt
       }
-      get lVb() {
-        let bb, wb;
+      get YWt() {
+        let tt, jt;
         try {
-          const Mb = Qb.p0GL(this.__wbg_ptr);
-          return bb = Mb[0], wb = Mb[1], xb(Mb[0], Mb[1])
+          const bt = Pt.NnbI(this.__wbg_ptr);
+          return tt = bt[0], jt = bt[1], Yt(bt[0], bt[1])
         } finally {
-          Qb.ferq(bb, wb, 1)
+          Pt.eQoZ(tt, jt, 1)
         }
       }
       get reads() {
-        const bb = Qb.V8PM(this.__wbg_ptr);
-        var wb = mb(bb[0], bb[1]);
-        return Qb.ferq(bb[0], 4 * bb[1], 4), wb
+        const tt = Pt.Ol3J(this.__wbg_ptr);
+        var jt = Rt(tt[0], tt[1]);
+        return Pt.eQoZ(tt[0], 4 * tt[1], 4), jt
       }
       get validationModuleCodes() {
-        const bb = Qb.uhjV(this.__wbg_ptr);
-        var wb = mb(bb[0], bb[1]);
-        return Qb.ferq(bb[0], 4 * bb[1], 4), wb
+        const tt = Pt.hTTN(this.__wbg_ptr);
+        var jt = Rt(tt[0], tt[1]);
+        return Pt.eQoZ(tt[0], 4 * tt[1], 4), jt
       }
       get validationModuleKeys() {
-        const bb = Qb.bKrn(this.__wbg_ptr);
-        var wb = hb(bb[0], bb[1]).slice();
-        return Qb.ferq(bb[0], 1 * bb[1], 1), wb
+        const tt = Pt.gkwc(this.__wbg_ptr);
+        var jt = zt(tt[0], tt[1]).slice();
+        return Pt.eQoZ(tt[0], 1 * tt[1], 1), jt
       }
       get variantFlags() {
-        const bb = Qb.ieR8(this.__wbg_ptr);
-        var wb = hb(bb[0], bb[1]).slice();
-        return Qb.ferq(bb[0], 1 * bb[1], 1), wb
+        const tt = Pt.Jsq9(this.__wbg_ptr);
+        var jt = zt(tt[0], tt[1]).slice();
+        return Pt.eQoZ(tt[0], 1 * tt[1], 1), jt
       }
     }
 
-    function pb(bb, wb, Mb, eb, pb, Vb, gb) {
-      const lb = Zb(bb, Qb.Rgnb),
-        Lb = Gb,
-        Ib = Zb(wb, Qb.Rgnb),
-        Ob = Gb,
-        Ub = Zb(Mb, Qb.Rgnb),
-        tb = Gb,
-        Cb = Yb(eb, Qb.Rgnb),
-        Eb = Gb,
-        Fb = Zb(pb, Qb.Rgnb),
-        Bb = Gb,
-        sb = Zb(Vb, Qb.Rgnb),
-        mb = Gb,
-        hb = Zb(gb, Qb.Rgnb),
-        zb = Gb,
-        Xb = Qb.gCei(lb, Lb, Ib, Ob, Ub, tb, Cb, Eb, Fb, Bb, sb, mb, hb, zb);
-      if (Xb[2]) throw fb(Xb[1]);
-      return Hb.__wrap(Xb[0])
+    function Kt(tt, jt, bt, dt, Kt, Wt, Dt) {
+      const Qt = st(tt, Pt.SR3H),
+        Ct = ut,
+        Jt = st(jt, Pt.SR3H),
+        Vt = ut,
+        pt = st(bt, Pt.SR3H),
+        It = ut,
+        Tt = ct(dt, Pt.SR3H),
+        nt = ut,
+        ot = st(Kt, Pt.SR3H),
+        rt = ut,
+        it = st(Wt, Pt.SR3H),
+        Rt = ut,
+        zt = st(Dt, Pt.SR3H),
+        lt = ut,
+        Bt = Pt.sr6y(Qt, Ct, Jt, Vt, pt, It, Tt, nt, ot, rt, it, Rt, zt, lt);
+      if (Bt[2]) throw mt(Bt[1]);
+      return qt.__wrap(Bt[0])
     }
 
-    function Vb() {
-      const bb = Qb.CS1y();
-      var wb = mb(bb[0], bb[1]);
-      return Qb.ferq(bb[0], 4 * bb[1], 4), wb
+    function Wt() {
+      const tt = Pt.T4SP();
+      var jt = Rt(tt[0], tt[1]);
+      return Pt.eQoZ(tt[0], 4 * tt[1], 4), jt
     }
 
-    function gb() {
-      const bb = Qb.wWht();
-      var wb = mb(bb[0], bb[1]);
-      return Qb.ferq(bb[0], 4 * bb[1], 4), wb
+    function Dt() {
+      const tt = Pt.IyMU();
+      var jt = Rt(tt[0], tt[1]);
+      return Pt.eQoZ(tt[0], 4 * tt[1], 4), jt
     }
 
-    function lb() {
-      Qb.sr8s()
+    function Qt() {
+      Pt.sFgi()
     }
 
-    function Lb(bb, wb, Mb, eb, Hb) {
-      let pb, Vb;
+    function Ct(tt, jt, bt, dt, qt) {
+      let Kt, Wt;
       try {
-        const Lb = Zb(bb, Qb.Rgnb),
-          Ib = Gb,
-          Ob = Yb(wb, Qb.Rgnb),
-          Ub = Gb,
-          tb = Zb(Mb, Qb.Rgnb),
-          Cb = Gb,
-          Eb = Yb(eb, Qb.Rgnb),
-          Fb = Gb,
-          Bb = function(bb, wb) {
-            const Mb = wb(1 * bb.length, 1) >>> 0;
-            return rb().set(bb, Mb / 1), Gb = bb.length, Mb
-          }(Hb, Qb.Rgnb),
-          sb = Gb,
-          mb = Qb.OO3O(Lb, Ib, Ob, Ub, tb, Cb, Eb, Fb, Bb, sb);
-        var gb = mb[0],
-          lb = mb[1];
-        if (mb[3]) throw gb = 0, lb = 0, fb(mb[2]);
-        return pb = gb, Vb = lb, xb(gb, lb)
+        const Ct = st(tt, Pt.SR3H),
+          Jt = ut,
+          Vt = ct(jt, Pt.SR3H),
+          pt = ut,
+          It = st(bt, Pt.SR3H),
+          Tt = ut,
+          nt = ct(dt, Pt.SR3H),
+          ot = ut,
+          rt = function(tt, jt) {
+            const bt = jt(1 * tt.length, 1) >>> 0;
+            return Ot().set(tt, bt / 1), ut = tt.length, bt
+          }(qt, Pt.SR3H),
+          it = ut,
+          Rt = Pt.lKpG(Ct, Jt, Vt, pt, It, Tt, nt, ot, rt, it);
+        var Dt = Rt[0],
+          Qt = Rt[1];
+        if (Rt[3]) throw Dt = 0, Qt = 0, mt(Rt[2]);
+        return Kt = Dt, Wt = Qt, Yt(Dt, Qt)
       } finally {
-        Qb.ferq(pb, Vb, 1)
+        Pt.eQoZ(Kt, Wt, 1)
       }
     }
 
-    function Ib() {
-      let bb, wb;
+    function Jt() {
+      let tt, jt;
       try {
-        const Mb = Qb.VFy9();
-        return bb = Mb[0], wb = Mb[1], xb(Mb[0], Mb[1])
+        const bt = Pt.v2Xr();
+        return tt = bt[0], jt = bt[1], Yt(bt[0], bt[1])
       } finally {
-        Qb.ferq(bb, wb, 1)
+        Pt.eQoZ(tt, jt, 1)
       }
     }
 
-    function Ob(bb) {
-      let wb, Mb;
+    function Vt(tt) {
+      let jt, bt;
       try {
-        const pb = Qb.HgEV(bb);
-        var eb = pb[0],
-          Hb = pb[1];
-        if (pb[3]) throw eb = 0, Hb = 0, fb(pb[2]);
-        return wb = eb, Mb = Hb, xb(eb, Hb)
+        const Kt = Pt.WsQX(tt);
+        var dt = Kt[0],
+          qt = Kt[1];
+        if (Kt[3]) throw dt = 0, qt = 0, mt(Kt[2]);
+        return jt = dt, bt = qt, Yt(dt, qt)
       } finally {
-        Qb.ferq(wb, Mb, 1)
+        Pt.eQoZ(jt, bt, 1)
       }
     }
 
-    function Ub() {
-      return Qb.hG6W() >>> 0
+    function pt() {
+      return Pt.zol6() >>> 0
     }
 
-    function tb() {
-      let bb, wb;
+    function It() {
+      let tt, jt;
       try {
-        const Mb = Qb.uws2();
-        return bb = Mb[0], wb = Mb[1], xb(Mb[0], Mb[1])
+        const bt = Pt.tMDn();
+        return tt = bt[0], jt = bt[1], Yt(bt[0], bt[1])
       } finally {
-        Qb.ferq(bb, wb, 1)
+        Pt.eQoZ(tt, jt, 1)
       }
     }
 
-    function Cb(bb, wb) {
-      let Mb, eb;
+    function Tt(tt, jt) {
+      let bt, dt;
       try {
-        const Vb = Zb(bb, Qb.Rgnb),
-          gb = Gb,
-          lb = Yb(wb, Qb.Rgnb),
-          Lb = Gb,
-          Ib = Qb.Kam3(Vb, gb, lb, Lb);
-        var Hb = Ib[0],
-          pb = Ib[1];
-        if (Ib[3]) throw Hb = 0, pb = 0, fb(Ib[2]);
-        return Mb = Hb, eb = pb, xb(Hb, pb)
+        const Wt = st(tt, Pt.SR3H),
+          Dt = ut,
+          Qt = ct(jt, Pt.SR3H),
+          Ct = ut,
+          Jt = Pt.ckDw(Wt, Dt, Qt, Ct);
+        var qt = Jt[0],
+          Kt = Jt[1];
+        if (Jt[3]) throw qt = 0, Kt = 0, mt(Jt[2]);
+        return bt = qt, dt = Kt, Yt(qt, Kt)
       } finally {
-        Qb.ferq(Mb, eb, 1)
+        Pt.eQoZ(bt, dt, 1)
       }
     }
 
-    function Eb(bb) {
-      let wb, Mb;
+    function nt(tt) {
+      let jt, bt;
       try {
-        const pb = Qb.sk9e(sb(bb));
-        var eb = pb[0],
-          Hb = pb[1];
-        if (pb[3]) throw eb = 0, Hb = 0, fb(pb[2]);
-        return wb = eb, Mb = Hb, xb(eb, Hb)
+        const Kt = Pt.qKxM(it(tt));
+        var dt = Kt[0],
+          qt = Kt[1];
+        if (Kt[3]) throw dt = 0, qt = 0, mt(Kt[2]);
+        return jt = dt, bt = qt, Yt(dt, qt)
       } finally {
-        Qb.ferq(wb, Mb, 1)
+        Pt.eQoZ(jt, bt, 1)
       }
     }
 
-    function Fb() {
+    function ot() {
       return {
         __proto__: null,
-        mYmI: {
+        lZFg: {
           __proto__: null,
-          cYhY: function(bb, wb) {
-            return sb(Error(xb(bb, wb)))
+          EWCJ: function(tt, jt) {
+            return it(Error(Yt(tt, jt)))
           },
-          E9pG: function(bb) {
-            return null === Rb(bb)
+          srhx: function(tt) {
+            return null === St(tt)
           },
-          xFp6: function(bb) {
-            return "string" === typeof Rb(bb)
+          rPEi: function(tt) {
+            return "string" === typeof St(tt)
           },
-          JNq9: function(bb, wb) {
-            const Mb = Rb(wb),
-              eb = "string" === typeof Mb ? Mb : void 0;
-            var Hb, pb = void 0 === (Hb = eb) || null === Hb ? 0 : function(bb, wb, Mb) {
-                if (void 0 === Mb) {
-                  const Mb = Sb.encode(bb),
-                    eb = wb(Mb.length, 1) >>> 0;
-                  return rb().subarray(eb, eb + Mb.length).set(Mb), Gb = Mb.length, eb
+          Lpy7: function(tt, jt) {
+            const bt = St(jt),
+              dt = "string" === typeof bt ? bt : void 0;
+            var qt, Kt = void 0 === (qt = dt) || null === qt ? 0 : function(tt, jt, bt) {
+                if (void 0 === bt) {
+                  const bt = xt.encode(tt),
+                    dt = jt(bt.length, 1) >>> 0;
+                  return Ot().subarray(dt, dt + bt.length).set(bt), ut = bt.length, dt
                 }
-                let eb = bb.length,
-                  Hb = wb(eb, 1) >>> 0;
-                const pb = rb();
-                let Vb = 0;
-                for (; Vb < eb; Vb++) {
-                  const wb = bb.charCodeAt(Vb);
-                  if (wb > 127) break;
-                  pb[Hb + Vb] = wb
+                let dt = tt.length,
+                  qt = jt(dt, 1) >>> 0;
+                const Kt = Ot();
+                let Wt = 0;
+                for (; Wt < dt; Wt++) {
+                  const jt = tt.charCodeAt(Wt);
+                  if (jt > 127) break;
+                  Kt[qt + Wt] = jt
                 }
-                if (Vb !== eb) {
-                  0 !== Vb && (bb = bb.slice(Vb)), Hb = Mb(Hb, eb, eb = Vb + 3 * bb.length, 1) >>> 0;
-                  const wb = rb().subarray(Hb + Vb, Hb + eb);
-                  Vb += Sb.encodeInto(bb, wb).written, Hb = Mb(Hb, eb, Vb, 1) >>> 0
+                if (Wt !== dt) {
+                  0 !== Wt && (tt = tt.slice(Wt)), qt = bt(qt, dt, dt = Wt + 3 * tt.length, 1) >>> 0;
+                  const jt = Ot().subarray(qt + Wt, qt + dt);
+                  Wt += xt.encodeInto(tt, jt).written, qt = bt(qt, dt, Wt, 1) >>> 0
                 }
-                return Gb = Vb, Hb
-              }(eb, Qb.Rgnb, Qb.Y0I6),
-              Vb = Gb;
-            Xb().setInt32(bb + 4, Vb, !0), Xb().setInt32(bb + 0, pb, !0)
+                return ut = Wt, qt
+              }(dt, Pt.SR3H, Pt.S0HY),
+              Wt = ut;
+            Bt().setInt32(tt + 4, Wt, !0), Bt().setInt32(tt + 0, Kt, !0)
           },
-          iY5A: function(bb, wb) {
-            throw new Error(xb(bb, wb))
+          cBuo: function(tt, jt) {
+            throw new Error(Yt(tt, jt))
           },
-          oIc4: function(bb, wb) {
-            return Rb(bb).charCodeAt(wb >>> 0)
+          NxEP: function(tt, jt) {
+            return St(tt).charCodeAt(jt >>> 0)
           },
-          HdTO: function(bb, wb) {
-            console.error(xb(bb, wb))
+          XMep: function(tt, jt) {
+            console.error(Yt(tt, jt))
           },
-          fb78: function(bb) {
-            return Rb(bb).length
+          yqVv: function(tt) {
+            return St(tt).length
           },
-          PNFe: function(bb, wb) {
-            return sb(xb(bb, wb))
+          K2e6: function(tt, jt) {
+            return it(Yt(tt, jt))
           },
-          pmvE: function(bb) {
-            fb(bb)
+          jqar: function(tt) {
+            mt(tt)
           }
         }
       }
     }
-    Symbol.dispose && (Hb.prototype[Symbol.dispose] = Hb.prototype.free);
-    const Bb = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (qt.prototype[Symbol.dispose] = qt.prototype.free);
+    const rt = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((bb => Qb.IwNy(bb, 1)));
+    } : new FinalizationRegistry((tt => Pt.Hp2V(tt, 1)));
 
-    function sb(bb) {
-      cb === Db.length && Db.push(Db.length + 1);
-      const wb = cb;
-      return cb = Db[wb], Db[wb] = bb, wb
+    function it(tt) {
+      Ht === Mt.length && Mt.push(Mt.length + 1);
+      const jt = Ht;
+      return Ht = Mt[jt], Mt[jt] = tt, jt
     }
 
-    function mb(bb, wb) {
-      bb >>>= 0;
-      const Mb = Xb(),
-        eb = [];
-      for (let Hb = bb; Hb < bb + 4 * wb; Hb += 4) eb.push(fb(Mb.getUint32(Hb, !0)));
-      return eb
+    function Rt(tt, jt) {
+      tt >>>= 0;
+      const bt = Bt(),
+        dt = [];
+      for (let qt = tt; qt < tt + 4 * jt; qt += 4) dt.push(mt(bt.getUint32(qt, !0)));
+      return dt
     }
 
-    function hb(bb, wb) {
-      return bb >>>= 0, rb().subarray(bb / 1, bb / 1 + wb)
+    function zt(tt, jt) {
+      return tt >>>= 0, Ot().subarray(tt / 1, tt / 1 + jt)
     }
-    let zb = null;
+    let lt = null;
 
-    function Xb() {
-      return null !== zb && zb.buffer === Qb.memory.buffer || (zb = new DataView(Qb.memory.buffer)), zb
+    function Bt() {
+      return null !== lt && lt.buffer === Pt.memory.buffer || (lt = new DataView(Pt.memory.buffer)), lt
     }
 
-    function xb(bb, wb) {
-      return function(bb, wb) {
-        Jb += wb, Jb >= Wb && (Ab = new TextDecoder("utf-8", {
+    function Yt(tt, jt) {
+      return function(tt, jt) {
+        Gt += jt, Gt >= Ut && (et = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), Ab.decode(), Jb = wb);
-        return Ab.decode(rb().subarray(bb, bb + wb))
-      }(bb >>> 0, wb)
+        }), et.decode(), Gt = jt);
+        return et.decode(Ot().subarray(tt, tt + jt))
+      }(tt >>> 0, jt)
     }
-    let jb = null;
-    let Kb = null;
+    let Nt = null;
+    let vt = null;
 
-    function rb() {
-      return null !== Kb && 0 !== Kb.byteLength || (Kb = new Uint8Array(Qb.memory.buffer)), Kb
-    }
-
-    function Rb(bb) {
-      return Db[bb]
-    }
-    let Db = new Array(1024).fill(void 0);
-    Db.push(void 0, null, !0, !1);
-    let cb = Db.length;
-
-    function Yb(bb, wb) {
-      const Mb = wb(4 * bb.length, 4) >>> 0;
-      return (null !== jb && 0 !== jb.byteLength || (jb = new Uint32Array(Qb.memory.buffer)), jb).set(bb, Mb / 4), Gb = bb.length, Mb
+    function Ot() {
+      return null !== vt && 0 !== vt.byteLength || (vt = new Uint8Array(Pt.memory.buffer)), vt
     }
 
-    function Zb(bb, wb) {
-      const Mb = wb(4 * bb.length, 4) >>> 0,
-        eb = Xb();
-      for (let Hb = 0; Hb < bb.length; Hb++) eb.setUint32(Mb + 4 * Hb, sb(bb[Hb]), !0);
-      return Gb = bb.length, Mb
+    function St(tt) {
+      return Mt[tt]
+    }
+    let Mt = new Array(1024).fill(void 0);
+    Mt.push(void 0, null, !0, !1);
+    let Ht = Mt.length;
+
+    function ct(tt, jt) {
+      const bt = jt(4 * tt.length, 4) >>> 0;
+      return (null !== Nt && 0 !== Nt.byteLength || (Nt = new Uint32Array(Pt.memory.buffer)), Nt).set(tt, bt / 4), ut = tt.length, bt
     }
 
-    function fb(bb) {
-      const wb = Rb(bb);
-      return function(bb) {
-        bb < 1028 || (Db[bb] = cb, cb = bb)
-      }(bb), wb
+    function st(tt, jt) {
+      const bt = jt(4 * tt.length, 4) >>> 0,
+        dt = Bt();
+      for (let qt = 0; qt < tt.length; qt++) dt.setUint32(bt + 4 * qt, it(tt[qt]), !0);
+      return ut = tt.length, bt
     }
-    let Ab = new TextDecoder("utf-8", {
+
+    function mt(tt) {
+      const jt = St(tt);
+      return function(tt) {
+        tt < 1028 || (Mt[tt] = Ht, Ht = tt)
+      }(tt), jt
+    }
+    let et = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    Ab.decode();
-    const Wb = 2146435072;
-    let Jb = 0;
-    const Sb = new TextEncoder;
-    "encodeInto" in Sb || (Sb.encodeInto = function(bb, wb) {
-      const Mb = Sb.encode(bb);
-      return wb.set(Mb), {
-        read: bb.length,
-        written: Mb.length
+    et.decode();
+    const Ut = 2146435072;
+    let Gt = 0;
+    const xt = new TextEncoder;
+    "encodeInto" in xt || (xt.encodeInto = function(tt, jt) {
+      const bt = xt.encode(tt);
+      return jt.set(bt), {
+        read: tt.length,
+        written: bt.length
       }
     });
-    let Nb, vb, Qb, Gb = 0;
+    let ht, Zt, Pt, ut = 0;
 
-    function qb(bb, wb) {
-      return vb = bb, Qb = bb.exports, Nb = wb, zb = null, jb = null, Kb = null, Qb.osWt(), Qb
+    function gt(tt, jt) {
+      return Zt = tt, Pt = tt.exports, ht = jt, lt = null, Nt = null, vt = null, Pt.qJnN(), Pt
     }
 
-    function ab(bb) {
-      if (void 0 !== Qb) return Qb;
-      void 0 !== bb && (Object.getPrototypeOf(bb) === Object.prototype ? ({
-        module: bb
-      } = bb) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const wb = Fb();
-      bb instanceof WebAssembly.Module || (bb = new WebAssembly.Module(bb));
-      return qb(new WebAssembly.Instance(bb, wb), bb)
+    function Xt(tt) {
+      if (void 0 !== Pt) return Pt;
+      void 0 !== tt && (Object.getPrototypeOf(tt) === Object.prototype ? ({
+        module: tt
+      } = tt) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const jt = ot();
+      tt instanceof WebAssembly.Module || (tt = new WebAssembly.Module(tt));
+      return gt(new WebAssembly.Instance(tt, jt), tt)
     }
-    async function ib(bb) {
-      if (void 0 !== Qb) return Qb;
-      void 0 !== bb && (Object.getPrototypeOf(bb) === Object.prototype ? ({
-        module_or_path: bb
-      } = bb) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const wb = Fb();
-      ("string" === typeof bb || "function" === typeof Request && bb instanceof Request || "function" === typeof URL && bb instanceof URL) && (bb = fetch(bb));
+    async function Et(tt) {
+      if (void 0 !== Pt) return Pt;
+      void 0 !== tt && (Object.getPrototypeOf(tt) === Object.prototype ? ({
+        module_or_path: tt
+      } = tt) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const jt = ot();
+      ("string" === typeof tt || "function" === typeof Request && tt instanceof Request || "function" === typeof URL && tt instanceof URL) && (tt = fetch(tt));
       const {
-        instance: Mb,
-        module: eb
-      } = await async function(bb, wb) {
-        if ("function" === typeof Response && bb instanceof Response) {
-          if (!bb.ok) throw new Error(`failed to fetch Wasm: ${bb.status} ${bb.statusText} fetching '${bb.url}'`);
+        instance: bt,
+        module: dt
+      } = await async function(tt, jt) {
+        if ("function" === typeof Response && tt instanceof Response) {
+          if (!tt.ok) throw new Error(`failed to fetch Wasm: ${tt.status} ${tt.statusText} fetching '${tt.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(bb, wb)
-          } catch (Mb) {
-            if (! function(bb) {
-                switch (bb) {
+            return await WebAssembly.instantiateStreaming(tt, jt)
+          } catch (bt) {
+            if (! function(tt) {
+                switch (tt) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(bb.type) || "application/wasm" === bb.headers.get("Content-Type")) throw Mb;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", Mb)
+              }(tt.type) || "application/wasm" === tt.headers.get("Content-Type")) throw bt;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", bt)
           }
-          const eb = await bb.arrayBuffer();
-          return await WebAssembly.instantiate(eb, wb)
+          const dt = await tt.arrayBuffer();
+          return await WebAssembly.instantiate(dt, jt)
         } {
-          const Mb = await WebAssembly.instantiate(bb, wb);
-          return Mb instanceof WebAssembly.Instance ? {
-            instance: Mb,
-            module: bb
-          } : Mb
+          const bt = await WebAssembly.instantiate(tt, jt);
+          return bt instanceof WebAssembly.Instance ? {
+            instance: bt,
+            module: tt
+          } : bt
         }
-      }(await bb, wb);
-      return qb(Mb, eb)
+      }(await tt, jt);
+      return gt(bt, dt)
     }
-    var ub = Mb(2471),
-      db = Mb(7804);
-    class Pb extends Error {
+    var Ft = bt(2404),
+      yt = bt(7578);
+    class Lt extends Error {
       stage;
-      constructor(bb, wb) {
-        super((0, ub.x)(bb, wb), {
-          cause: wb
-        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = bb
+      constructor(tt, jt) {
+        super((0, Ft.B)(tt, jt), {
+          cause: jt
+        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = tt
       }
     }
-    let nb = null,
-      yb = null;
+    let kt = null,
+      ft = null;
 
-    function ob() {
-      return nb ? Promise.resolve(nb) : (yb || (yb = async function() {
-        let bb;
+    function wt() {
+      return kt ? Promise.resolve(kt) : (ft || (ft = async function() {
+        let tt;
         try {
-          bb = await (0, ub.y)(new Mb.U(Mb(7810)), (0, db.e)("bloxd_wasm_shader_pack"))
-        } catch (wb) {
-          throw new Pb((0, ub.E)(wb), wb)
+          tt = await (0, Ft.F)(new bt.U(bt(7585)), (0, yt.b)("bloxd_wasm_shader_pack"))
+        } catch (jt) {
+          throw new Lt((0, Ft.K)(jt), jt)
         }
         try {
-          await ib({
-            module_or_path: bb
+          await Et({
+            module_or_path: tt
           })
-        } catch (wb) {
-          throw new Pb("instantiate", wb)
+        } catch (jt) {
+          throw new Lt("instantiate", jt)
         }
-        return nb = eb, nb
-      }(), yb.then(void 0, (() => {
-        yb = null
-      }))), yb)
+        return kt = dt, kt
+      }(), ft.then(void 0, (() => {
+        ft = null
+      }))), ft)
     }
-    var Tb = Mb(7821);
+    var At = bt(7597);
 
-    function kb(bb) {
-      let [wb, Mb, eb, Hb] = bb;
-      const pb = {
-        file: wb,
-        line: Mb,
-        message: eb
+    function tj(tt) {
+      let [jt, bt, dt, qt] = tt;
+      const Kt = {
+        file: jt,
+        line: bt,
+        message: dt
       };
-      return Hb && (pb.variants = Hb.map(Tb.n)), pb
+      return qt && (Kt.variants = qt.map(At.m)), Kt
     }
 
-    function bw(bb) {
-      return JSON.parse(bb).map(kb)
+    function jj(tt) {
+      return JSON.parse(tt).map(tj)
     }
 
-    function ww(bb, wb) {
-      if (!Number.isInteger(bb) || bb < 0 || bb > 4294967295) throw new Error(`${wb} ${bb} is not a whole number from 0 to 4294967295`);
-      return bb
+    function bj(tt, jt) {
+      if (!Number.isInteger(tt) || tt < 0 || tt > 4294967295) throw new Error(`${jt} ${tt} is not a whole number from 0 to 4294967295`);
+      return tt
     }
 
-    function Mw(bb) {
-      return [bb.named.map((bb => bb.name)), Uint32Array.from(bb.named, (bb => ww(bb.id, "Texture ID")))]
+    function dj(tt) {
+      return [tt.named.map((tt => tt.name)), Uint32Array.from(tt.named, (tt => bj(tt.id, "Texture ID")))]
     }
-    const ew = new WeakMap;
-    const Hw = new WeakMap,
-      pw = new WeakSet;
+    const qj = new WeakMap;
+    const Kj = new WeakMap,
+      Wj = new WeakSet;
 
-    function Vw(bb, wb) {
-      if (pw.has(bb)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
+    function Dj(tt, jt) {
+      if (Wj.has(tt)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
       try {
-        return wb()
-      } catch (Mb) {
-        throw Mb instanceof WebAssembly.RuntimeError && pw.add(bb), Mb
+        return jt()
+      } catch (bt) {
+        throw bt instanceof WebAssembly.RuntimeError && Wj.add(tt), bt
       }
     }
 
-    function gw(bb) {
-      let wb = Hw.get(bb);
-      if (!wb) {
-        let Mb, eb;
-        wb = {
-          Xwb: (wb, Mb) => Vw(bb, (() => function(bb, wb, Mb) {
-            const eb = bb.Xwb(wb.map((bb => bb.path)), wb.map((bb => bb.source)), ...Mw(Mb), Mb.aliases.map((bb => bb.name)), Mb.aliases.map((bb => bb.texture)), Mb.aliases.map((bb => bb.kind)));
-            let Hb = !1;
+    function aj(tt) {
+      let jt = Kj.get(tt);
+      if (!jt) {
+        let bt, dt;
+        jt = {
+          Hjt: (jt, bt) => Dj(tt, (() => function(tt, jt, bt) {
+            const dt = tt.Hjt(jt.map((tt => tt.path)), jt.map((tt => tt.source)), ...dj(bt), bt.aliases.map((tt => tt.name)), bt.aliases.map((tt => tt.texture)), bt.aliases.map((tt => tt.kind)));
+            let qt = !1;
             try {
-              const bb = eb.validationModuleCodes,
-                wb = Array.from(eb.validationModuleKeys, ((wb, Mb) => ({
-                  key: (0, Tb.n)(wb),
-                  code: bb[Mb]
+              const tt = dt.validationModuleCodes,
+                jt = Array.from(dt.validationModuleKeys, ((jt, bt) => ({
+                  key: (0, At.m)(jt),
+                  code: tt[bt]
                 }))),
-                Mb = {
-                  errors: bw(eb.gVb),
-                  offInStrict: bw(eb.lVb),
-                  variants: (0, Tb.i)(eb),
-                  validationModules: wb,
-                  features: eb.features
+                bt = {
+                  errors: jj(dt.BWt),
+                  offInStrict: jj(dt.YWt),
+                  variants: (0, At.h)(dt),
+                  validationModules: jt,
+                  features: dt.features
                 };
-              return wb.forEach(((bb, wb) => {
-                ew.set(bb, {
-                  pack: eb,
-                  index: wb
+              return jt.forEach(((tt, jt) => {
+                qj.set(tt, {
+                  pack: dt,
+                  index: jt
                 })
-              })), Hb = wb.length > 0, Mb
+              })), qt = jt.length > 0, bt
             } finally {
-              Hb || eb.free()
+              qt || dt.free()
             }
-          }(bb, wb, Mb))),
-          mapValidationMessage: (wb, Mb) => {
-            const eb = ew.get(wb);
-            if (!eb) throw new Error("mapValidationMessage takes a validation module this compiler made");
-            return kb(JSON.parse(Vw(bb, (() => eb.pack.mapValidationMessage(eb.index, Mb.lineNum, Mb.linePos, Mb.message, Mb.type)))))
+          }(tt, jt, bt))),
+          mapValidationMessage: (jt, bt) => {
+            const dt = qj.get(jt);
+            if (!dt) throw new Error("mapValidationMessage takes a validation module this compiler made");
+            return tj(JSON.parse(Dj(tt, (() => dt.pack.mapValidationMessage(dt.index, bt.lineNum, bt.linePos, bt.message, bt.type)))))
           },
-          FHb: wb => Vw(bb, (() => function(bb, wb) {
-            const Mb = new Int32Array(wb.length),
-              eb = [];
-            return wb.forEach(((bb, wb) => {
-              Mb[wb] = bb.variants ? bb.variants.length : -1;
-              for (const Mb of bb.variants ?? []) eb.push((0, Tb.l)(Mb))
-            })), bw(bb.FHb(wb.map((bb => bb.file)), Uint32Array.from(wb, (bb => ww(bb.line, "Diagnostic line"))), wb.map((bb => bb.message)), Mb, Uint8Array.from(eb)))
-          }(bb, wb))),
-          MJ: wb => Vw(bb, (() => bb.MJ(...Mw(wb)))),
+          Hqt: jt => Dj(tt, (() => function(tt, jt) {
+            const bt = new Int32Array(jt.length),
+              dt = [];
+            return jt.forEach(((tt, jt) => {
+              bt[jt] = tt.variants ? tt.variants.length : -1;
+              for (const bt of tt.variants ?? []) dt.push((0, At.k)(bt))
+            })), jj(tt.Hqt(jt.map((tt => tt.file)), Uint32Array.from(jt, (tt => bj(tt.line, "Diagnostic line"))), jt.map((tt => tt.message)), bt, Uint8Array.from(dt)))
+          }(tt, jt))),
+          vG: jt => Dj(tt, (() => tt.vG(...dj(jt)))),
           get SHADER_PACK_HEADER_VERSION() {
-            return Mb ??= Vw(bb, (() => bb.pVb())), Mb
+            return bt ??= Dj(tt, (() => tt.zWt())), bt
           },
           get DEFAULT_SHADER_PACK_FILES() {
-            return eb ??= Vw(bb, (() => {
-              const wb = bb.MVb();
-              return bb.wVb().map(((bb, Mb) => ({
-                path: bb,
-                source: wb[Mb]
+            return dt ??= Dj(tt, (() => {
+              const jt = tt.rWt();
+              return tt.nWt().map(((tt, bt) => ({
+                path: tt,
+                source: jt[bt]
               })))
-            })), eb
+            })), dt
           },
-          VVb: wb => Vw(bb, (() => bb.VVb(wb))),
-          resolveHeader: wb => Vw(bb, (() => bb.HVb((0, Tb.l)(wb)))),
-          eVb: () => Vw(bb, (() => bb.eVb()))
-        }, Hw.set(bb, wb)
+          lWt: jt => Dj(tt, (() => tt.lWt(jt))),
+          resolveHeader: jt => Dj(tt, (() => tt.RWt((0, At.k)(jt)))),
+          iWt: () => Dj(tt, (() => tt.iWt()))
+        }, Kj.set(tt, jt)
       }
-      return wb
+      return jt
     }
-    var lw = Mb(4589),
-      Lw = Mb(352),
-      Iw = Mb(7819);
-    const Ow = "bloxdShaderPackWasmFailureReported";
-    let Uw = null;
+    var Qj = bt(4448),
+      Cj = bt(307),
+      Jj = bt(7588);
+    const Vj = "bloxdShaderPackWasmFailureReported";
+    let pj = null;
 
-    function tw() {
-      return Uw ??= async function() {
-        if ("undefined" === typeof WebAssembly) return Cw("unsupported", "This browser has no WebAssembly"), null;
-        const bb = (0, Iw.loadShaderPackTextures)().then((() => !0), (bb => (console.error("Could not load the shader pack textures, so shader packs can't run", bb), !1)));
+    function Ij() {
+      return pj ??= async function() {
+        if ("undefined" === typeof WebAssembly) return Tj("unsupported", "This browser has no WebAssembly"), null;
+        const tt = (0, Jj.loadShaderPackTextures)().then((() => !0), (tt => (console.error("Could not load the shader pack textures, so shader packs can't run", tt), !1)));
         try {
-          await (0, Lw.l)();
-          const wb = await async function() {
-            let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ob;
-            return gw(await bb())
+          await (0, Cj.n)();
+          const jt = await async function() {
+            let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : wt;
+            return aj(await tt())
           }();
-          return await bb ? wb : null
-        } catch (wb) {
-          const bb = wb instanceof Error ? wb.message : String(wb);
-          return Cw(lw.c[wb instanceof Pb ? wb.stage : "instantiate"], bb), null
+          return await tt ? jt : null
+        } catch (jt) {
+          const tt = jt instanceof Error ? jt.message : String(jt);
+          return Tj(Qj.d[jt instanceof Lt ? jt.stage : "instantiate"], tt), null
         }
-      }(), Uw
+      }(), pj
     }
 
-    function Cw(bb, wb) {
-      (0, lw.g)(Ow, `Shader pack wasm ${bb}, so shader packs can't run: ${wb}`, wb, `shader_pack_${bb}`)
+    function Tj(tt, jt) {
+      (0, Qj.l)(Vj, `Shader pack wasm ${tt}, so shader packs can't run: ${jt}`, jt, `shader_pack_${tt}`)
     }
   },
-  7810: (bb, wb, Mb) => {
-    bb.exports = Mb.p + "static/media/bloxd_wasm_shader_pack_bg.b1d69c6d09b5cb98cd5a.wasm"
+  7585: (tt, jt, bt) => {
+    tt.exports = bt.p + "static/media/bloxd_wasm_shader_pack_bg.526919920543a473ca40.wasm"
   },
-  7804: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Vb
+  7578: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Wt
     });
-    var eb = Mb(2471);
-    const Hb = {
-      bloxd_wasm: () => "0021d096c0b495869173e1bf089a555fc306fc598e02546bb9c216172e53332d",
-      bloxd_wasm_client: () => "6a63b6c47ad21756d57227bbac24ae049881afbff210f713c0b0aeaceae2e102",
-      bloxd_wasm_workers: () => "68ec8fbb485ec5b7fcde94a988fa5914ddd0a7f0de80b29453220567a879b36d",
-      bloxd_wasm_models: () => "6bd85ee20b75ed8b1a8a698da23b9eff9236c4776496360982bd2c00ace99b99",
-      bloxd_wasm_webgpu: () => "d8909c14a3b536315fb7502719927466cd7873d70297d564639a12b8734d8f30",
-      bloxd_wasm_webgl: () => "c49c3dd2ef01f7ca5d6fe08e3373b8ab934ecbd11c01d27eab1ada606f835e3e",
-      bloxd_wasm_webgl1: () => "d98f1a2e5f8bf52c5604e5bd19ba8dfbee684e74c8841277cf32d7be7bdc3226",
-      bloxd_wasm_replay: () => "5a90bae27ebce9aceafb0b6ee704660127b6865c72068e5cc9c9ddbab78d8239",
-      bloxd_wasm_recorder: () => "4a0b3b1fe1477637cddb48ba5d0f06c50cb40ec42c31a1b963b0e14a086c2590",
-      bloxd_wasm_anim: () => "c4812501582860f01a67ad5cb5cac665ddfc865a422d1a2d38caef1ad60a0c73",
-      bloxd_wasm_textures: () => "4df5cb3be0ab097262d9f7d404625e34c0cb698b3c1c16687afeb13ba867808d",
-      bloxd_wasm_shader_pack: () => "ce62ad8f961659fd0f926ef62c3463ae7aefa972b86660e6c0f3e3f0bab25ee6"
+    var dt = bt(2404);
+    const qt = {
+      bloxd_wasm: () => "50c7085a2399dca97e37e05c069f99aea0d205a5cceca6908ba771d57b684cd0",
+      bloxd_wasm_client: () => "7f9fa7f7318503b0f90e18aba9bc237b2148c6e02a8767a3f372026555d16915",
+      bloxd_wasm_workers: () => "5b8ce2faefe4d1651937185e995819aa8fd159a28fc27c6b5156db62a351275b",
+      bloxd_wasm_models: () => "8abf2c6aeb2d0a9aaacd1c7a5230ca6e5d1053d2490209aa140f84f841eb6e6d",
+      bloxd_wasm_webgpu: () => "995d22dd3af3a8508fe9766eafb529048d340b73d22416112fb8ad68aff198d0",
+      bloxd_wasm_webgl: () => "29f96392c66b8acd61d7701a96daa6e26403d380a4f4d666f55ee9e25e8ee301",
+      bloxd_wasm_webgl1: () => "91d48e1a6299074394bcb41a399932e56ab19b62a83d2142ddee4aaef6534208",
+      bloxd_wasm_replay: () => "cab7a914a58948ac85cf84508104813afa67486331775c97d2e65379d9a4669b",
+      bloxd_wasm_recorder: () => "217e4540fa3c9ec64a17b147583aafdb444cd2ebb5b8142ac0011448d2e2960a",
+      bloxd_wasm_anim: () => "94666bb0633e6d863f815a7e664f8cbe73980916aa10f88eeef725e4ec6e39c4",
+      bloxd_wasm_textures: () => "8f214bd6926344a2a048132f501b86de56a0136bc3cff1fe098114c6d31f5b1e",
+      bloxd_wasm_shader_pack: () => "cfea49348eb36e65c5c344edbd940df3dbe50189242f85b89df8fb789fb588e3"
     };
-    var pb = Mb(5587);
+    var Kt = bt(5479);
 
-    function Vb(bb) {
-      const wb = Object.prototype.hasOwnProperty.call(Hb, bb) ? Hb[bb]() : void 0;
-      if (void 0 !== wb) return {
-        sha256: wb,
-        onMismatch: pb.B
+    function Wt(tt) {
+      const jt = Object.prototype.hasOwnProperty.call(qt, tt) ? qt[tt]() : void 0;
+      if (void 0 !== jt) return {
+        sha256: jt,
+        onMismatch: Kt.C
       };
-      throw new eb.j(`${bb} has no release digest, so this build refuses it`)
+      throw new dt.i(`${tt} has no release digest, so this build refuses it`)
     }
   },
-  7821: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => hb,
-      i: () => zb,
-      l: () => sb,
-      n: () => Bb
+  7597: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => zt,
+      h: () => lt,
+      k: () => it,
+      m: () => rt
     });
-    var eb = Mb(7825);
-    const Hb = 6,
-      pb = 3,
-      Vb = 1,
-      gb = 2,
-      lb = 4,
-      Lb = 8,
-      Ib = 16,
-      Ob = 32,
-      Ub = 64,
-      tb = 128,
-      Cb = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight"];
+    var dt = bt(7605);
+    const qt = 6,
+      Kt = 3,
+      Wt = 1,
+      Dt = 2,
+      Qt = 4,
+      Ct = 8,
+      Jt = 16,
+      Vt = 32,
+      pt = 64,
+      It = 128,
+      Tt = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight"];
 
-    function Eb(bb) {
-      if (!bb) return 0;
-      const wb = Cb.indexOf(bb);
-      if (wb <= 0) throw new Error(`"${bb}" is not a shader pack hook function`);
-      return wb
+    function nt(tt) {
+      if (!tt) return 0;
+      const jt = Tt.indexOf(tt);
+      if (jt <= 0) throw new Error(`"${tt}" is not a shader pack hook function`);
+      return jt
     }
 
-    function Fb(bb) {
-      if (0 === bb) return null;
-      const wb = Cb[bb];
-      if (void 0 === wb) throw new Error(`${bb} is not a shader pack hook function id`);
-      return wb
+    function ot(tt) {
+      if (0 === tt) return null;
+      const jt = Tt[tt];
+      if (void 0 === jt) throw new Error(`${tt} is not a shader pack hook function id`);
+      return jt
     }
 
-    function Bb(bb) {
-      const wb = eb.d.length;
+    function rt(tt) {
+      const jt = dt.e.length;
       return {
-        strict: bb >= wb,
-        program: eb.d[bb % wb]
+        strict: tt >= jt,
+        program: dt.e[tt % jt]
       }
     }
 
-    function sb(bb) {
-      return Number(bb.strict) * eb.d.length + eb.d.indexOf(bb.program)
+    function it(tt) {
+      return Number(tt.strict) * dt.e.length + dt.e.indexOf(tt.program)
     }
 
-    function mb(bb) {
-      return "" === bb ? [] : bb.split(" ")
+    function Rt(tt) {
+      return "" === tt ? [] : tt.split(" ")
     }
 
-    function hb(bb) {
-      const wb = {
-        variantFlags: new Uint8Array(Hb),
-        hooks: new Uint8Array(Hb * pb),
-        moduleCodes: Array(Hb).fill(""),
-        reads: Array(2 * Hb).fill("")
+    function zt(tt) {
+      const jt = {
+        variantFlags: new Uint8Array(qt),
+        hooks: new Uint8Array(qt * Kt),
+        moduleCodes: Array(qt).fill(""),
+        reads: Array(2 * qt).fill("")
       };
-      for (const Mb of bb) {
-        const bb = sb(Mb.key),
-          eb = (bb, wb) => null === Mb.hooks.surface || Mb.reads.fragment.includes(bb) ? 0 : wb;
-        wb.variantFlags[bb] = (Mb.sceneDepth ? Vb : 0) | (Mb.movesVertices ? gb : 0) | (Mb.sunShadow ? lb : 0) | (Mb.airShadow ? Lb : 0) | (Mb.discards ? Ib : 0) | eb("localPosition", Ob) | eb("enchantSpeed", Ub) | eb("enchantTier", tb), wb.hooks[bb * pb] = Eb(Mb.hooks.vertex), wb.hooks[bb * pb + 1] = Eb(Mb.hooks.surface), wb.hooks[bb * pb + 2] = Eb(Mb.hooks.light), wb.moduleCodes[bb] = Mb.moduleCode, wb.reads[2 * bb] = Mb.reads.vertex.join(" "), wb.reads[2 * bb + 1] = Mb.reads.fragment.join(" ")
+      for (const bt of tt) {
+        const tt = it(bt.key),
+          dt = (tt, jt) => null === bt.hooks.surface || bt.reads.fragment.includes(tt) ? 0 : jt;
+        jt.variantFlags[tt] = (bt.sceneDepth ? Wt : 0) | (bt.movesVertices ? Dt : 0) | (bt.sunShadow ? Qt : 0) | (bt.airShadow ? Ct : 0) | (bt.discards ? Jt : 0) | dt("localPosition", Vt) | dt("enchantSpeed", pt) | dt("enchantTier", It), jt.hooks[tt * Kt] = nt(bt.hooks.vertex), jt.hooks[tt * Kt + 1] = nt(bt.hooks.surface), jt.hooks[tt * Kt + 2] = nt(bt.hooks.light), jt.moduleCodes[tt] = bt.moduleCode, jt.reads[2 * tt] = bt.reads.vertex.join(" "), jt.reads[2 * tt + 1] = bt.reads.fragment.join(" ")
       }
-      return wb
+      return jt
     }
 
-    function zb(bb) {
+    function lt(tt) {
       const {
-        hooks: wb,
-        moduleCodes: Mb,
-        reads: eb
-      } = bb;
-      return Array.from(bb.variantFlags, ((bb, Hb) => {
-        const Ob = Hb * pb;
+        hooks: jt,
+        moduleCodes: bt,
+        reads: dt
+      } = tt;
+      return Array.from(tt.variantFlags, ((tt, qt) => {
+        const Vt = qt * Kt;
         return {
-          key: Bb(Hb),
+          key: rt(qt),
           hooks: {
-            vertex: Fb(wb[Ob]),
-            surface: Fb(wb[Ob + 1]),
-            light: Fb(wb[Ob + 2])
+            vertex: ot(jt[Vt]),
+            surface: ot(jt[Vt + 1]),
+            light: ot(jt[Vt + 2])
           },
-          moduleCode: Mb[Hb],
-          sceneDepth: 0 !== (bb & Vb),
-          sunShadow: 0 !== (bb & lb),
-          airShadow: 0 !== (bb & Lb),
-          movesVertices: 0 !== (bb & gb),
-          discards: 0 !== (bb & Ib),
+          moduleCode: bt[qt],
+          sceneDepth: 0 !== (tt & Wt),
+          sunShadow: 0 !== (tt & Qt),
+          airShadow: 0 !== (tt & Ct),
+          movesVertices: 0 !== (tt & Dt),
+          discards: 0 !== (tt & Jt),
           reads: {
-            vertex: mb(eb[2 * Hb]),
-            fragment: mb(eb[2 * Hb + 1])
+            vertex: Rt(dt[2 * qt]),
+            fragment: Rt(dt[2 * qt + 1])
           }
         }
       }))
     }
   },
-  7825: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => eb,
-      f: () => Vb,
-      i: () => gb,
-      l: () => Hb,
-      o: () => pb
+  7605: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => dt,
+      i: () => Wt,
+      m: () => Dt,
+      n: () => qt,
+      p: () => Kt
     });
-    const eb = ["terrain", "liquid", "model"];
+    const dt = ["terrain", "liquid", "model"];
 
-    function Hb() {
-      const bb = [];
-      for (const wb of [!1, !0])
-        for (const Mb of eb) bb.push({
-          strict: wb,
-          program: Mb
+    function qt() {
+      const tt = [];
+      for (const jt of [!1, !0])
+        for (const bt of dt) tt.push({
+          strict: jt,
+          program: bt
         });
-      return bb
+      return tt
     }
 
-    function pb(bb) {
-      return `${bb.strict?"strict":"allow"}.${bb.program}`
+    function Kt(tt) {
+      return `${tt.strict?"strict":"allow"}.${tt.program}`
     }
 
-    function Vb(bb) {
-      return !bb.hooks.vertex && !bb.hooks.surface && !bb.hooks.light
+    function Wt(tt) {
+      return !tt.hooks.vertex && !tt.hooks.surface && !tt.hooks.light
     }
 
-    function gb(bb, wb) {
-      return "off" !== wb && (null === bb || bb.some((bb => bb.key.strict === ("strict" === wb) && !Vb(bb))))
+    function Dt(tt, jt) {
+      return "off" !== jt && (null === tt || tt.some((tt => tt.key.strict === ("strict" === jt) && !Wt(tt))))
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

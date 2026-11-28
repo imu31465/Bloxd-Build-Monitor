@@ -1,66 +1,66 @@
 export const id = 48;
 export const ids = [48];
 export const modules = {
-  5603: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      startMemoryDebug: () => Ib
+  5506: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      startMemoryDebug: () => Jt
     });
-    var eb = Mb(2463),
-      Hb = Mb(4060);
-    const pb = 6e4,
-      Vb = 5,
-      gb = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS"];
-    var lb = Mb(700);
-    const Lb = [];
+    var dt = bt(2395),
+      qt = bt(3942);
+    const Kt = 6e4,
+      Wt = 5,
+      Dt = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS"];
+    var Qt = bt(672);
+    const Ct = [];
 
-    function Ib() {
-      (0, Hb.n)() && (0, Hb.y)(Ub), Ob(), setInterval(Ob, pb)
+    function Jt() {
+      (0, qt.t)() && (0, qt.y)(pt), Vt(), setInterval(Vt, Kt)
     }
 
-    function Ob() {
-      var bb;
+    function Vt() {
+      var tt;
       const {
-        client: wb,
-        playedS: Mb,
-        snapshot: pb
-      } = (0, lb.n)(), Ib = null !== (bb = pb.wasmMainMiB) && void 0 !== bb ? bb : function() {
+        client: jt,
+        playedS: bt,
+        snapshot: Kt
+      } = (0, Qt.p)(), Jt = null !== (tt = Kt.wasmMainMiB) && void 0 !== tt ? tt : function() {
         try {
-          return (0, lb.U)((0, eb.t)().buffer.byteLength)
+          return (0, Qt.Q)((0, dt.x)().buffer.byteLength)
         } catch {
           return null
         }
-      }(), Ob = function(bb) {
+      }(), Vt = function(tt) {
         let {
-          client: wb,
-          playedS: Mb,
-          hidden: eb,
-          snapshot: Hb
-        } = bb;
-        const pb = [`client=${null!==wb&&void 0!==wb?wb:"none"}`];
-        null !== Mb && pb.push(`playedS=${Mb}`);
-        const Vb = Hb.pageAgeS;
-        "number" === typeof Vb && pb.push(`pageAgeS=${Vb}`), pb.push("hidden=" + (eb ? 1 : 0));
-        for (const lb of gb) {
-          const bb = Hb[lb];
-          "number" === typeof bb && Number.isFinite(bb) && pb.push(`${lb}=${bb}`)
+          client: jt,
+          playedS: bt,
+          hidden: dt,
+          snapshot: qt
+        } = tt;
+        const Kt = [`client=${null!==jt&&void 0!==jt?jt:"none"}`];
+        null !== bt && Kt.push(`playedS=${bt}`);
+        const Wt = qt.pageAgeS;
+        "number" === typeof Wt && Kt.push(`pageAgeS=${Wt}`), Kt.push("hidden=" + (dt ? 1 : 0));
+        for (const Qt of Dt) {
+          const tt = qt[Qt];
+          "number" === typeof tt && Number.isFinite(tt) && Kt.push(`${Qt}=${tt}`)
         }
-        return pb.join(" ")
+        return Kt.join(" ")
       }({
-        client: wb,
-        playedS: Mb,
+        client: jt,
+        playedS: bt,
         hidden: document.hidden,
         snapshot: {
-          ...pb,
-          wasmMainMiB: Ib
+          ...Kt,
+          wasmMainMiB: Jt
         }
       });
-      (0, Hb.n)() ? (Lb.push(Ob), Lb.length >= Vb && Ub()) : (0, Hb.j)("memory", Ob)
+      (0, qt.t)() ? (Ct.push(Vt), Ct.length >= Wt && pt()) : (0, qt.k)("memory", Vt)
     }
 
-    function Ub() {
-      for (const bb of Lb.splice(0))(0, Hb.j)("memory", bb)
+    function pt() {
+      for (const tt of Ct.splice(0))(0, qt.k)("memory", tt)
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

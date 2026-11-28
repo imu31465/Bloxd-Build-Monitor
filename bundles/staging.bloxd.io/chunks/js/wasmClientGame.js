@@ -1,145 +1,145 @@
 export const id = 69;
 export const ids = [69];
 export const modules = {
-  40341: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => pb,
-      e: () => Hb
+  40515: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Kt,
+      e: () => qt
     });
-    var eb = Mb(29);
+    var dt = bt(19);
 
-    function Hb(bb) {
-      return "refetchCode" === bb || "devDownloadJson" === bb || bb.startsWith("Plugin")
+    function qt(tt) {
+      return "refetchCode" === tt || "devDownloadJson" === tt || tt.startsWith("Plugin")
     }
 
-    function pb(bb, wb) {
-      "refetchCode" !== bb ? "Plugin|MobAiPlugin|ShowPetUi" !== bb ? Promise.all([Mb.e(128), Mb.e(129), Mb.e(118), Mb.e(120), Mb.e(248)]).then((() => Mb(53958))).then((Mb => {
+    function Kt(tt, jt) {
+      "refetchCode" !== tt ? "Plugin|MobAiPlugin|ShowPetUi" !== tt ? Promise.all([bt.e(128), bt.e(129), bt.e(118), bt.e(120), bt.e(248)]).then((() => bt(54106))).then((bt => {
         let {
-          runClientGameMessage: eb
-        } = Mb;
-        eb(bb, wb)
-      })).catch((wb => {
-        console.error(`Game message ${bb} failed`, wb)
-      })) : eb.k.iI("showPetUi", wb) : eb.k.iI("refetchCode")
+          runClientGameMessage: dt
+        } = bt;
+        dt(tt, jt)
+      })).catch((jt => {
+        console.error(`Game message ${tt} failed`, jt)
+      })) : dt.k.kC("showPetUi", jt) : dt.k.kC("refetchCode")
     }
   },
-  10207: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Hb,
-      g: () => Vb,
-      k: () => gb,
-      o: () => lb
+  10040: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => qt,
+      h: () => Wt,
+      i: () => Dt,
+      m: () => Qt
     });
-    var eb = Mb(29);
-    const Hb = "touchSprintChanged";
-    let pb = !0;
+    var dt = bt(19);
+    const qt = "touchSprintChanged";
+    let Kt = !0;
 
-    function Vb() {
-      return pb
+    function Wt() {
+      return Kt
     }
 
-    function gb(bb) {
-      bb !== pb && (pb = bb, eb.k.iI(Hb, bb))
+    function Dt(tt) {
+      tt !== Kt && (Kt = tt, dt.k.kC(qt, tt))
     }
 
-    function lb(bb, wb) {
-      return null !== bb && null !== wb && bb > wb
+    function Qt(tt, jt) {
+      return null !== tt && null !== jt && tt > jt
     }
   },
-  54816: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => eb,
-      f: () => Hb
+  54962: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => dt,
+      e: () => qt
     });
-    const eb = ["recording", "freecam", "keyframe"];
+    const dt = ["recording", "freecam", "keyframe"];
 
-    function Hb() {
-      const bb = crypto.getRandomValues(new Uint32Array(2));
-      return BigInt(bb[1]) << 32n | BigInt(bb[0])
+    function qt() {
+      const tt = crypto.getRandomValues(new Uint32Array(2));
+      return BigInt(tt[1]) << 32n | BigInt(tt[0])
     }
   },
-  35266: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => gb,
-      d: () => lb
+  35377: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Dt,
+      e: () => Qt
     });
-    var eb = Mb(26);
-    const Hb = 24,
-      pb = "farNametags",
-      Vb = 1e5;
+    var dt = bt(16);
+    const qt = 24,
+      Kt = "farNametags",
+      Wt = 1e5;
 
-    function gb() {
-      var bb;
-      return null === (bb = eb.c.get("showDistantNametags")) || void 0 === bb || bb
+    function Dt() {
+      var tt;
+      return null === (tt = dt.e.get("showDistantNametags")) || void 0 === tt || tt
     }
 
-    function lb() {
-      var bb;
-      return null !== (bb = function() {
-        const bb = new URLSearchParams(window.location.search).get(pb),
-          wb = null === bb || "" === bb ? NaN : Number(bb);
-        return Number.isFinite(wb) && wb >= 0 ? Math.min(wb, Vb) : null
-      }()) && void 0 !== bb ? bb : gb() ? 0 : Hb
+    function Qt() {
+      var tt;
+      return null !== (tt = function() {
+        const tt = new URLSearchParams(window.location.search).get(Kt),
+          jt = null === tt || "" === tt ? NaN : Number(tt);
+        return Number.isFinite(jt) && jt >= 0 ? Math.min(jt, Wt) : null
+      }()) && void 0 !== tt ? tt : Dt() ? 0 : qt
     }
   },
-  54811: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      blockIdOf: () => lL.d,
-      clearWasmCameraScreen: () => sH,
-      creativeItemIds: () => Be.creativeItemIds,
-      decodeMapSettings: () => OL,
-      drainTextRerasters: () => wl.c,
-      enchantmentPerksOf: () => Be.enchantmentPerksOf,
-      endGameHost: () => XL,
-      followCursorAim: () => IL,
-      followMenuPrefs: () => Bp,
-      loadAudio: () => BL,
-      loadClientGame: () => FL,
-      loadTextIcons: () => wl.e,
-      rasterText: () => bl.g,
-      readBoardToEdit: () => gL,
-      readDrawCensus: () => UL.d,
-      setTextHost: () => wl.n,
-      setTextLocalPlayer: () => wl.r,
-      showInCreativeInvenOf: () => Be.showInCreativeInvenOf,
-      startGameHost: () => zL,
-      startShellAnalytics: () => HL,
-      startSkyFeed: () => xl,
-      textChanged: () => wl.x,
-      warmText: () => bl.l,
-      wasmCameraScreen: () => BH
+  54958: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      blockIdOf: () => QQ.b,
+      clearWasmCameraScreen: () => Rq,
+      creativeItemIds: () => rd.creativeItemIds,
+      decodeMapSettings: () => VQ,
+      drainTextRerasters: () => ba.e,
+      enchantmentPerksOf: () => rd.enchantmentPerksOf,
+      endGameHost: () => BQ,
+      followCursorAim: () => JQ,
+      followMenuPrefs: () => iK,
+      loadAudio: () => rQ,
+      loadClientGame: () => oQ,
+      loadTextIcons: () => ba.h,
+      rasterText: () => ja.e,
+      readBoardToEdit: () => aQ,
+      readDrawCensus: () => pQ.c,
+      setTextHost: () => ba.o,
+      setTextLocalPlayer: () => ba.s,
+      showInCreativeInvenOf: () => rd.showInCreativeInvenOf,
+      startGameHost: () => lQ,
+      startShellAnalytics: () => KQ,
+      startSkyFeed: () => Ya,
+      textChanged: () => ba.x,
+      warmText: () => ja.g,
+      wasmCameraScreen: () => iq
     });
-    Mb(37791);
-    var eb = Mb(26),
-      Hb = Mb(38032),
-      pb = Mb(40517),
-      Vb = Mb(29),
-      gb = Mb(4788),
-      lb = Mb(38024),
-      Lb = Mb(1373),
-      Ib = Mb(648),
-      Ob = Mb(39463),
-      Ub = Mb(5678),
-      tb = Mb(42303),
-      Cb = Mb(42253);
-    const Eb = Cb.zb / 4,
-      Fb = Cb.l.PlaySound,
-      Bb = Cb.l.SoundReset,
-      sb = Ub.W.ReplayFailed,
-      mb = Ub.W.RecorderEvent;
-    class hb {
-      constructor(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.core = bb, this.memory = wb, this.audio = Mb, this.serverIds = new Int32Array(256).fill(Cb.Sc), this.kinds = new Uint16Array(256), this.idStr = new Array(256).fill(null), this.indexById = new Map, this.queries = void 0, this.buffer = null, this.viewPtr = -1, this.view = new DataView(new ArrayBuffer(Cb.q.BYTES)), this.renderPtr = 0, this.qO = 0, this.renderCapacity = 0, this.render = new Float32Array(0), this.visPtr = 0, this.vis = new Uint8Array(0), this.renderBuffer = null, this.eventsBuffer = null, this.eventsPtr = 0, this.eventsLen = 0, this.events = new DataView(new ArrayBuffer(0)), this.audioView = null, this.scratchPtr = -1, this.scratchView = null, this.corruption = null, this.replay = null, this.queries = new Cb.T(bb, (() => {
+    bt(38017);
+    var dt = bt(16),
+      qt = bt(38262),
+      Kt = bt(40657),
+      Wt = bt(19),
+      Dt = bt(4651),
+      Qt = bt(38259),
+      Ct = bt(1328),
+      Jt = bt(635),
+      Vt = bt(39727),
+      pt = bt(5589),
+      It = bt(42485),
+      Tt = bt(42419);
+    const nt = Tt.Qb / 4,
+      ot = Tt.p.PlaySound,
+      rt = Tt.p.SoundReset,
+      it = pt.cb.ReplayFailed,
+      Rt = pt.cb.RecorderEvent;
+    class zt {
+      constructor(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        this.core = tt, this.memory = jt, this.audio = bt, this.serverIds = new Int32Array(256).fill(Tt.jd), this.kinds = new Uint16Array(256), this.idStr = new Array(256).fill(null), this.indexById = new Map, this.queries = void 0, this.buffer = null, this.viewPtr = -1, this.view = new DataView(new ArrayBuffer(Tt.u.BYTES)), this.renderPtr = 0, this.EJ = 0, this.renderCapacity = 0, this.render = new Float32Array(0), this.visPtr = 0, this.vis = new Uint8Array(0), this.renderBuffer = null, this.eventsBuffer = null, this.eventsPtr = 0, this.eventsLen = 0, this.events = new DataView(new ArrayBuffer(0)), this.audioView = null, this.scratchPtr = -1, this.scratchView = null, this.corruption = null, this.replay = null, this.queries = new Tt.eb(tt, (() => {
           this.scratchPtr = -1, this.ensureViews()
         }))
       }
       scratch() {
-        return this.scratchPtr < 0 && (this.scratchPtr = this.core.LVb(), this.ensureViews()), this.scratchPtr
+        return this.scratchPtr < 0 && (this.scratchPtr = this.core.NWt(), this.ensureViews()), this.scratchPtr
       }
-      eventBytes(bb, wb) {
-        const Mb = this.eventView();
-        return new Uint8Array(Mb.buffer, Mb.byteOffset + bb, wb)
+      eventBytes(tt, jt) {
+        const bt = this.eventView();
+        return new Uint8Array(bt.buffer, bt.byteOffset + tt, jt)
       }
       get apiView() {
         return this.ensureViews(), this.view
@@ -148,364 +148,364 @@ export const modules = {
         this.memory().buffer !== this.buffer && this.reView()
       }
       get localId() {
-        return Cb.q.localId(this.apiView, 0)
+        return Tt.u.localId(this.apiView, 0)
       }
       localDeaths() {
-        return Cb.q.localDeaths(this.apiView, 0)
+        return Tt.u.localDeaths(this.apiView, 0)
       }
       rereadDirectory() {
-        const bb = this.apiView,
-          wb = Cb.q.entRenderPtr(bb, 0),
-          Mb = Cb.q.entVisPtr(bb, 0),
-          eb = Cb.q.entCapacity(bb, 0);
-        if (wb !== this.renderPtr || Mb !== this.visPtr || eb !== this.qO || this.renderBuffer !== this.buffer) {
-          this.renderPtr = wb, this.visPtr = Mb, this.qO = eb, this.renderBuffer = this.buffer;
-          const bb = this.memoryView(Float32Array, wb, eb * Eb, "the render array"),
-            Hb = this.memoryView(Uint8Array, Mb, eb, "the visibility array");
-          this.renderCapacity = bb && Hb ? eb : 0, this.render = bb && Hb ? bb : new Float32Array(0), this.vis = bb && Hb ? Hb : new Uint8Array(0)
+        const tt = this.apiView,
+          jt = Tt.u.entRenderPtr(tt, 0),
+          bt = Tt.u.entVisPtr(tt, 0),
+          dt = Tt.u.entCapacity(tt, 0);
+        if (jt !== this.renderPtr || bt !== this.visPtr || dt !== this.EJ || this.renderBuffer !== this.buffer) {
+          this.renderPtr = jt, this.visPtr = bt, this.EJ = dt, this.renderBuffer = this.buffer;
+          const tt = this.memoryView(Float32Array, jt, dt * nt, "the render array"),
+            qt = this.memoryView(Uint8Array, bt, dt, "the visibility array");
+          this.renderCapacity = tt && qt ? dt : 0, this.render = tt && qt ? tt : new Float32Array(0), this.vis = tt && qt ? qt : new Uint8Array(0)
         }
       }
-      memoryView(bb, wb, Mb, eb) {
+      memoryView(tt, jt, bt, dt) {
         try {
-          return (0, tb.o)(bb, this.memory().buffer, wb, Mb, eb)
-        } catch (Hb) {
-          return this.keepCorruption(Hb), null
+          return (0, It.m)(tt, this.memory().buffer, jt, bt, dt)
+        } catch (qt) {
+          return this.keepCorruption(qt), null
         }
       }
-      memoryData(bb, wb, Mb, eb) {
+      memoryData(tt, jt, bt, dt) {
         try {
-          return (0, tb.e)(this.memory().buffer, bb, wb, Mb, eb)
-        } catch (Hb) {
-          return this.keepCorruption(Hb), null
+          return (0, It.c)(this.memory().buffer, tt, jt, bt, dt)
+        } catch (qt) {
+          return this.keepCorruption(qt), null
         }
       }
-      scratchData(bb, wb) {
-        const Mb = this.scratch(),
-          eb = this.scratchView;
-        return (null === eb || void 0 === eb ? void 0 : eb.buffer) === this.memory().buffer && eb.byteOffset === Mb && eb.byteLength >= bb ? eb : (this.scratchView = this.memoryData(Mb, bb, 8, wb), this.scratchView)
+      scratchData(tt, jt) {
+        const bt = this.scratch(),
+          dt = this.scratchView;
+        return (null === dt || void 0 === dt ? void 0 : dt.buffer) === this.memory().buffer && dt.byteOffset === bt && dt.byteLength >= tt ? dt : (this.scratchView = this.memoryData(bt, tt, 8, jt), this.scratchView)
       }
-      reportCorruption(bb) {
-        this.keepCorruption(new tb.d(bb))
+      reportCorruption(tt) {
+        this.keepCorruption(new It.b(tt))
       }
-      keepCorruption(bb) {
-        if (!(bb instanceof tb.d)) throw bb;
-        this.corruption ??= bb
+      keepCorruption(tt) {
+        if (!(tt instanceof It.b)) throw tt;
+        this.corruption ??= tt
       }
       throwCorruption() {
         if (this.corruption) throw this.corruption
       }
-      walk(bb, wb, Mb) {
+      walk(tt, jt, bt) {
         this.rereadDirectory(), this.throwCorruption();
         const {
-          ptr: eb,
-          len: Hb
-        } = bb;
-        this.eventsPtr = eb, this.eventsLen = Hb, this.eventsBuffer = null;
-        const pb = this.eventView();
-        for (let Lb = 0; Lb < Hb;) {
-          const bb = pb.getUint32(Lb, !0),
-            Mb = 65535 & bb,
-            eb = bb >>> 16,
-            Hb = Lb + Ub.V;
-          if (Mb === Cb.l.EntitySpawned) {
-            var Vb;
-            if (eb !== Cb.Gb.BYTES) throw Kb(Mb, Lb, eb);
-            const bb = Cb.Gb.serverId(pb, Hb);
-            this.spawned(bb, Cb.Gb.index(pb, Hb), Cb.Gb.kind(pb, Hb)), null === (Vb = wb.entityAdded) || void 0 === Vb || Vb.call(wb, bb)
-          } else if ((Mb === Cb.l.ChunkSlot || Mb === Cb.l.EntityInfoChanged) && !(0, Cb.de)(Mb, pb, Hb, eb, wb)) throw Kb(Mb, Lb, eb);
-          Lb = Hb + (0, Ub.Be)(eb)
+          ptr: dt,
+          len: qt
+        } = tt;
+        this.eventsPtr = dt, this.eventsLen = qt, this.eventsBuffer = null;
+        const Kt = this.eventView();
+        for (let Ct = 0; Ct < qt;) {
+          const tt = Kt.getUint32(Ct, !0),
+            bt = 65535 & tt,
+            dt = tt >>> 16,
+            qt = Ct + pt.bb;
+          if (bt === Tt.p.EntitySpawned) {
+            var Wt;
+            if (dt !== Tt.Vb.BYTES) throw vt(bt, Ct, dt);
+            const tt = Tt.Vb.serverId(Kt, qt);
+            this.spawned(tt, Tt.Vb.index(Kt, qt), Tt.Vb.kind(Kt, qt)), null === (Wt = jt.entityAdded) || void 0 === Wt || Wt.call(jt, tt)
+          } else if ((bt === Tt.p.ChunkSlot || bt === Tt.p.EntityInfoChanged) && !(0, Tt.me)(bt, Kt, qt, dt, jt)) throw vt(bt, Ct, dt);
+          Ct = qt + (0, pt.Ce)(dt)
         }
         try {
-          var gb;
-          null === (gb = wb.afterPrescan) || void 0 === gb || gb.call(wb), this.throwCorruption(), !Mb() && this.dispatch(bb, wb, Mb) && (this.throwCorruption(), this.applyListener(), wb.afterWalk(bb.kind)), this.throwCorruption()
-        } catch (lb) {
-          throw lb instanceof tb.d && (this.corruption ??= lb), lb
+          var Dt;
+          null === (Dt = jt.afterPrescan) || void 0 === Dt || Dt.call(jt), this.throwCorruption(), !bt() && this.dispatch(tt, jt, bt) && (this.throwCorruption(), this.applyListener(), jt.afterWalk(tt.kind)), this.throwCorruption()
+        } catch (Qt) {
+          throw Qt instanceof It.b && (this.corruption ??= Qt), Qt
         } finally {
-          Mb() || null !== this.corruption || this.applyDespawns(Hb, wb)
+          bt() || null !== this.corruption || this.applyDespawns(qt, jt)
         }
       }
-      applyDespawns(bb, wb) {
-        const Mb = this.eventView();
-        for (let Hb = 0; Hb < bb;) {
-          const bb = Mb.getUint32(Hb, !0),
-            pb = Hb + Ub.V;
-          if ((65535 & bb) === Cb.l.EntityDespawned && bb >>> 16 === Cb.Gb.BYTES) {
-            const bb = Cb.Gb.serverId(Mb, pb);
-            var eb;
-            if (this.despawned(bb, Cb.Gb.index(Mb, pb))) null === (eb = wb.entityRemoved) || void 0 === eb || eb.call(wb, bb)
+      applyDespawns(tt, jt) {
+        const bt = this.eventView();
+        for (let qt = 0; qt < tt;) {
+          const tt = bt.getUint32(qt, !0),
+            Kt = qt + pt.bb;
+          if ((65535 & tt) === Tt.p.EntityDespawned && tt >>> 16 === Tt.Vb.BYTES) {
+            const tt = Tt.Vb.serverId(bt, Kt);
+            var dt;
+            if (this.despawned(tt, Tt.Vb.index(bt, Kt))) null === (dt = jt.entityRemoved) || void 0 === dt || dt.call(jt, tt)
           }
-          Hb = pb + (0, Ub.Be)(bb >>> 16)
+          qt = Kt + (0, pt.Ce)(tt >>> 16)
         }
         this.rereadDirectory()
       }
-      dispatch(bb, wb, Mb) {
+      dispatch(tt, jt, bt) {
         const {
-          len: eb,
-          net: Hb,
-          netOffsets: pb
-        } = bb;
-        let Vb = this.eventView(),
-          gb = 0;
-        for (let xb = 0; xb < eb;) {
-          const bb = Vb.getUint32(xb, !0),
-            eb = 65535 & bb,
-            rb = bb >>> 16,
-            Rb = xb + Ub.V;
-          let Db = !1;
-          if (gb < Hb.length && pb[gb] === xb) wb.netEvent(Hb[gb]), gb++, Db = !0;
-          else if (eb === Ub.W.LocalPlayerBound) {
-            var lb;
-            if (rb !== Ub.Fb) throw Kb(eb, xb, rb);
-            null === (lb = wb.localPlayerBound) || void 0 === lb || lb.call(wb, Vb.getInt32(Rb, !0)), Db = !0
-          } else if (eb === Ub.W.LocalHurt) {
-            var Lb;
-            if (rb !== Ub.Db) throw Kb(eb, xb, rb);
-            null === (Lb = wb.localHurt) || void 0 === Lb || Lb.call(wb, Vb.getInt32(Rb, !0), Vb.getFloat32(Rb + 4, !0), Vb.getUint32(Rb + 8, !0)), Db = !0
-          } else if (eb === Ub.W.AttackHit) {
-            var Ib;
-            if (rb !== Ub.e) throw Kb(eb, xb, rb);
-            const bb = Vb.getFloat32(Rb, !0),
-              Mb = Vb.getFloat32(Rb + 4, !0),
-              Hb = Vb.getFloat32(Rb + 8, !0),
-              pb = Vb.getUint32(Rb + 12, !0);
-            null === (Ib = wb.attackHit) || void 0 === Ib || Ib.call(wb, bb, Mb, Hb, 0 !== (pb & Ub.k.Crit), 0 !== (pb & Ub.k.HitSelf))
-          } else if (eb === Ub.W.PhysicsType) {
-            var Ob;
-            if (rb !== Ub.fc) throw Kb(eb, xb, rb);
-            null === (Ob = wb.physicsType) || void 0 === Ob || Ob.call(wb, Vb.getUint32(Rb, !0), Vb.getInt32(Rb + 4, !0)), Db = !0
-          } else if (eb === Ub.W.VehicleEffect) {
-            var tb;
-            const bb = jb(Vb, Rb, rb);
-            if (null === bb) throw Kb(eb, xb, rb);
-            null === (tb = wb.vehicleEffect) || void 0 === tb || tb.call(wb, bb.op, bb.name, bb.icon, bb.level, bb.durationMs), Db = !0
-          } else if (eb === Ub.W.ZoomChanged) {
-            var Eb;
-            if (rb !== Ub.ce) throw Kb(eb, xb, rb);
-            null === (Eb = wb.zoomChanged) || void 0 === Eb || Eb.call(wb, Vb.getFloat32(Rb, !0), Vb.getUint8(Rb + 4)), Db = !0
-          } else if (eb === Ub.W.ZoomDisabled) {
-            var hb;
-            if (0 !== rb) throw Kb(eb, xb, rb);
-            null === (hb = wb.zoomDisabled) || void 0 === hb || hb.call(wb), Db = !0
-          } else if (eb === Ub.W.BhopDisabled) {
-            var zb;
-            if (0 !== rb) throw Kb(eb, xb, rb);
-            null === (zb = wb.bhopDisabled) || void 0 === zb || zb.call(wb), Db = !0
-          } else if (eb === Ub.W.GameCamera) {
-            var Xb;
-            null === (Xb = wb.gameCamera) || void 0 === Xb || Xb.call(wb, new Uint8Array(Vb.buffer, Vb.byteOffset + Rb, rb).slice()), Db = !0
-          } else if (eb === Cb.l.ChunkSlot || eb === Cb.l.EntityInfoChanged);
-          else if (eb >= Fb && eb <= Bb) {
-            if (this.audio && !this.audio.onAudioEvent(eb, Vb, Rb, rb)) throw Kb(eb, xb, rb)
-          } else if (eb >= sb && eb <= mb) {
+          len: dt,
+          net: qt,
+          netOffsets: Kt
+        } = tt;
+        let Wt = this.eventView(),
+          Dt = 0;
+        for (let Yt = 0; Yt < dt;) {
+          const tt = Wt.getUint32(Yt, !0),
+            dt = 65535 & tt,
+            Ot = tt >>> 16,
+            St = Yt + pt.bb;
+          let Mt = !1;
+          if (Dt < qt.length && Kt[Dt] === Yt) jt.netEvent(qt[Dt]), Dt++, Mt = !0;
+          else if (dt === pt.cb.LocalPlayerBound) {
+            var Qt;
+            if (Ot !== pt.Ub) throw vt(dt, Yt, Ot);
+            null === (Qt = jt.localPlayerBound) || void 0 === Qt || Qt.call(jt, Wt.getInt32(St, !0)), Mt = !0
+          } else if (dt === pt.cb.LocalHurt) {
+            var Ct;
+            if (Ot !== pt.Sb) throw vt(dt, Yt, Ot);
+            null === (Ct = jt.localHurt) || void 0 === Ct || Ct.call(jt, Wt.getInt32(St, !0), Wt.getFloat32(St + 4, !0), Wt.getUint32(St + 8, !0)), Mt = !0
+          } else if (dt === pt.cb.AttackHit) {
+            var Jt;
+            if (Ot !== pt.e) throw vt(dt, Yt, Ot);
+            const tt = Wt.getFloat32(St, !0),
+              bt = Wt.getFloat32(St + 4, !0),
+              qt = Wt.getFloat32(St + 8, !0),
+              Kt = Wt.getUint32(St + 12, !0);
+            null === (Jt = jt.attackHit) || void 0 === Jt || Jt.call(jt, tt, bt, qt, 0 !== (Kt & pt.m.Crit), 0 !== (Kt & pt.m.HitSelf))
+          } else if (dt === pt.cb.PhysicsType) {
+            var Vt;
+            if (Ot !== pt.rc) throw vt(dt, Yt, Ot);
+            null === (Vt = jt.physicsType) || void 0 === Vt || Vt.call(jt, Wt.getUint32(St, !0), Wt.getInt32(St + 4, !0)), Mt = !0
+          } else if (dt === pt.cb.VehicleEffect) {
+            var It;
+            const tt = Nt(Wt, St, Ot);
+            if (null === tt) throw vt(dt, Yt, Ot);
+            null === (It = jt.vehicleEffect) || void 0 === It || It.call(jt, tt.op, tt.name, tt.icon, tt.level, tt.durationMs), Mt = !0
+          } else if (dt === pt.cb.ZoomChanged) {
+            var nt;
+            if (Ot !== pt.ie) throw vt(dt, Yt, Ot);
+            null === (nt = jt.zoomChanged) || void 0 === nt || nt.call(jt, Wt.getFloat32(St, !0), Wt.getUint8(St + 4)), Mt = !0
+          } else if (dt === pt.cb.ZoomDisabled) {
+            var zt;
+            if (0 !== Ot) throw vt(dt, Yt, Ot);
+            null === (zt = jt.zoomDisabled) || void 0 === zt || zt.call(jt), Mt = !0
+          } else if (dt === pt.cb.BhopDisabled) {
+            var lt;
+            if (0 !== Ot) throw vt(dt, Yt, Ot);
+            null === (lt = jt.bhopDisabled) || void 0 === lt || lt.call(jt), Mt = !0
+          } else if (dt === pt.cb.GameCamera) {
+            var Bt;
+            null === (Bt = jt.gameCamera) || void 0 === Bt || Bt.call(jt, new Uint8Array(Wt.buffer, Wt.byteOffset + St, Ot).slice()), Mt = !0
+          } else if (dt === Tt.p.ChunkSlot || dt === Tt.p.EntityInfoChanged);
+          else if (dt >= ot && dt <= rt) {
+            if (this.audio && !this.audio.onAudioEvent(dt, Wt, St, Ot)) throw vt(dt, Yt, Ot)
+          } else if (dt >= it && dt <= Rt) {
             if (this.replay) {
-              if (!this.replay.onReplayEvent(eb, Vb, Rb, rb)) throw Kb(eb, xb, rb);
-              Db = !0
+              if (!this.replay.onReplayEvent(dt, Wt, St, Ot)) throw vt(dt, Yt, Ot);
+              Mt = !0
             }
-          } else if (eb >= Cb.hd && eb <= Cb.ld && eb !== Ub.W.EnvLighting) {
-            if (!(0, Cb.de)(eb, Vb, Rb, rb, wb)) throw Kb(eb, xb, rb);
-            Db = !0
+          } else if (dt >= Tt.vd && dt <= Tt.wd && dt !== pt.cb.EnvLighting) {
+            if (!(0, Tt.me)(dt, Wt, St, Ot, jt)) throw vt(dt, Yt, Ot);
+            Mt = !0
           }
-          if (Db) {
-            if (Mb()) return !1;
-            Vb = this.eventView()
+          if (Mt) {
+            if (bt()) return !1;
+            Wt = this.eventView()
           }
-          xb = Rb + (0, Ub.Be)(rb)
+          Yt = St + (0, pt.Ce)(Ot)
         }
-        return !Mb()
+        return !bt()
       }
       applyListener() {
-        var bb;
+        var tt;
         if (!this.audio) return;
-        const wb = Cb.q.audioViewPtr(this.apiView, 0),
-          Mb = this.memory().buffer;
-        let eb = this.audioView;
-        (null === (bb = eb) || void 0 === bb ? void 0 : bb.buffer) === Mb && eb.byteOffset === wb || (eb = (0, tb.e)(Mb, wb, Cb.t.BYTES, 8, "the audio view"), this.audioView = eb), eb && this.audio.applyListener(eb)
+        const jt = Tt.u.audioViewPtr(this.apiView, 0),
+          bt = this.memory().buffer;
+        let dt = this.audioView;
+        (null === (tt = dt) || void 0 === tt ? void 0 : tt.buffer) === bt && dt.byteOffset === jt || (dt = (0, It.c)(bt, jt, Tt.v.BYTES, 8, "the audio view"), this.audioView = dt), dt && this.audio.applyListener(dt)
       }
-      indexOf(bb) {
-        return this.indexById.get("number" === typeof bb ? bb : +bb)
+      indexOf(tt) {
+        return this.indexById.get("number" === typeof tt ? tt : +tt)
       }
-      isLocal(bb) {
-        return bb !== Cb.Sc && bb === Cb.q.localId(this.apiView, 0)
+      isLocal(tt) {
+        return tt !== Tt.jd && tt === Tt.u.localId(this.apiView, 0)
       }
-      Qm(bb) {
-        const wb = [0, 0, 0];
-        return this.readPosition("number" === typeof bb ? bb : +bb, wb) ? wb : null
+      zB(tt) {
+        const jt = [0, 0, 0];
+        return this.readPosition("number" === typeof tt ? tt : +tt, jt) ? jt : null
       }
-      readPosition(bb, wb) {
-        const Mb = this.apiView;
-        if (void 0 !== this.indexById.get(bb) && this.isLocal(bb)) {
-          for (let bb = 0; bb < 3; bb++) wb[bb] = Cb.q.localPos(Mb, 0, bb);
+      readPosition(tt, jt) {
+        const bt = this.apiView;
+        if (void 0 !== this.indexById.get(tt) && this.isLocal(tt)) {
+          for (let tt = 0; tt < 3; tt++) jt[tt] = Tt.u.localPos(bt, 0, tt);
           return !0
         }
-        return this.readDrawnPosition(bb, wb)
+        return this.readDrawnPosition(tt, jt)
       }
-      readDrawnPosition(bb, wb) {
-        const Mb = this.apiView,
-          eb = this.indexById.get(bb);
-        if (void 0 === eb || eb >= this.renderCapacity) return wb[0] = wb[1] = wb[2] = NaN, !1;
-        const Hb = eb * Eb;
-        for (let pb = 0; pb < 3; pb++) wb[pb] = this.render[Hb + pb] + Cb.q.origin(Mb, 0, pb);
+      readDrawnPosition(tt, jt) {
+        const bt = this.apiView,
+          dt = this.indexById.get(tt);
+        if (void 0 === dt || dt >= this.renderCapacity) return jt[0] = jt[1] = jt[2] = NaN, !1;
+        const qt = dt * nt;
+        for (let Kt = 0; Kt < 3; Kt++) jt[Kt] = this.render[qt + Kt] + Tt.u.origin(bt, 0, Kt);
         return !0
       }
-      checkValid(bb) {
-        return void 0 !== this.indexOf(bb)
+      checkValid(tt) {
+        return void 0 !== this.indexOf(tt)
       }
-      isAlive(bb) {
-        const wb = this.indexOf(bb);
-        if (void 0 === wb) return null;
-        if (this.ensureViews(), wb >= this.renderCapacity) return null;
-        const Mb = this.vis[wb];
-        return 0 === Mb ? null : 0 !== (Mb & Cb.be.Alive)
+      isAlive(tt) {
+        const jt = this.indexOf(tt);
+        if (void 0 === jt) return null;
+        if (this.ensureViews(), jt >= this.renderCapacity) return null;
+        const bt = this.vis[jt];
+        return 0 === bt ? null : 0 !== (bt & Tt.ie.Alive)
       }
-      getEntityType(bb) {
-        const wb = this.indexOf(bb);
-        return void 0 === wb ? this.isLocal("number" === typeof bb ? bb : +bb) ? "Player" : null : Xb(this.kinds[wb])
+      getEntityType(tt) {
+        const jt = this.indexOf(tt);
+        return void 0 === jt ? this.isLocal("number" === typeof tt ? tt : +tt) ? "Player" : null : Bt(this.kinds[jt])
       }
-      spawned(bb, wb, Mb) {
-        if (wb >= 1048576) throw new tb.d(`entity ${bb} spawned at index ${wb}`);
-        this.ensureIndex(wb), this.serverIds[wb] === bb && null !== this.idStr[wb] || (this.idStr[wb] = String(bb)), this.serverIds[wb] = bb, this.kinds[wb] = Mb, this.indexById.set(bb, wb)
+      spawned(tt, jt, bt) {
+        if (jt >= 1048576) throw new It.b(`entity ${tt} spawned at index ${jt}`);
+        this.ensureIndex(jt), this.serverIds[jt] === tt && null !== this.idStr[jt] || (this.idStr[jt] = String(tt)), this.serverIds[jt] = tt, this.kinds[jt] = bt, this.indexById.set(tt, jt)
       }
-      despawned(bb, wb) {
-        let Mb = !1;
-        return this.indexById.get(bb) === wb && (this.indexById.delete(bb), Mb = !0), wb < this.serverIds.length && this.serverIds[wb] === bb && (this.serverIds[wb] = Cb.Sc, this.kinds[wb] = 0, this.idStr[wb] = null), Mb
+      despawned(tt, jt) {
+        let bt = !1;
+        return this.indexById.get(tt) === jt && (this.indexById.delete(tt), bt = !0), jt < this.serverIds.length && this.serverIds[jt] === tt && (this.serverIds[jt] = Tt.jd, this.kinds[jt] = 0, this.idStr[jt] = null), bt
       }
-      ensureIndex(bb) {
-        const wb = this.serverIds.length;
-        if (bb < wb) return;
-        let Mb = 2 * wb;
-        for (; Mb <= bb;) Mb *= 2;
-        const eb = new Int32Array(Mb).fill(Cb.Sc);
-        eb.set(this.serverIds), this.serverIds = eb;
-        const Hb = new Uint16Array(Mb);
-        Hb.set(this.kinds), this.kinds = Hb;
-        for (let pb = wb; pb < Mb; pb++) this.idStr.push(null)
+      ensureIndex(tt) {
+        const jt = this.serverIds.length;
+        if (tt < jt) return;
+        let bt = 2 * jt;
+        for (; bt <= tt;) bt *= 2;
+        const dt = new Int32Array(bt).fill(Tt.jd);
+        dt.set(this.serverIds), this.serverIds = dt;
+        const qt = new Uint16Array(bt);
+        qt.set(this.kinds), this.kinds = qt;
+        for (let Kt = jt; Kt < bt; Kt++) this.idStr.push(null)
       }
       eventView() {
-        const bb = this.memory().buffer;
-        return bb !== this.eventsBuffer && (this.eventsBuffer = bb, this.events = new DataView(bb, this.eventsPtr, this.eventsLen)), this.events
+        const tt = this.memory().buffer;
+        return tt !== this.eventsBuffer && (this.eventsBuffer = tt, this.events = new DataView(tt, this.eventsPtr, this.eventsLen)), this.events
       }
       reView() {
-        const bb = this.memory().buffer;
-        this.buffer = bb, this.viewPtr < 0 && (this.viewPtr = this.core.IVb()), this.view = new DataView(bb, this.viewPtr, Cb.q.BYTES), this.rereadDirectory()
+        const tt = this.memory().buffer;
+        this.buffer = tt, this.viewPtr < 0 && (this.viewPtr = this.core.vWt()), this.view = new DataView(tt, this.viewPtr, Tt.u.BYTES), this.rereadDirectory()
       }
     }
 
-    function zb(bb) {
-      return bb >>> Cb.b === Cb.o.Item
+    function lt(tt) {
+      return tt >>> Tt.e === Tt.t.Item
     }
 
-    function Xb(bb) {
-      var wb, Mb;
-      const eb = bb & Cb.d;
-      switch (bb >>> Cb.b) {
-        case Cb.o.Lifeform:
-          return null !== (wb = Ib.j[eb]) && void 0 !== wb ? wb : null;
-        case Cb.o.Throwable:
-          return null !== (Mb = Ob.n[eb]) && void 0 !== Mb ? Mb : null;
-        case Cb.o.Mesh:
+    function Bt(tt) {
+      var jt, bt;
+      const dt = tt & Tt.g;
+      switch (tt >>> Tt.e) {
+        case Tt.t.Lifeform:
+          return null !== (jt = Jt.l[dt]) && void 0 !== jt ? jt : null;
+        case Tt.t.Throwable:
+          return null !== (bt = Vt.k[dt]) && void 0 !== bt ? bt : null;
+        case Tt.t.Mesh:
           return "Mesh";
-        case Cb.o.Audio:
+        case Tt.t.Audio:
           return "AudioEntity";
-        case Cb.o.Item:
+        case Tt.t.Item:
           return "Item";
         default:
           return null
       }
     }
-    const xb = new TextDecoder;
+    const Yt = new TextDecoder;
 
-    function jb(bb, wb, Mb) {
-      if (Mb < Ub.Fd.HEAD_BYTES) return null;
-      const eb = bb.getUint32(wb, !0),
-        Hb = bb.getUint32(wb + 20, !0),
-        pb = bb.getUint32(wb + 24, !0),
-        Vb = Ub.Fd.HEAD_BYTES + (0, Ub.Be)(Hb);
-      if (eb !== Ub.Fd.UPDATE && eb !== Ub.Fd.REMOVE || Hb > Mb || Vb + pb > Mb) return null;
-      const gb = (Mb, eb) => xb.decode(new Uint8Array(bb.buffer, bb.byteOffset + wb + Mb, eb)),
-        lb = bb.getFloat64(wb + 12, !0);
+    function Nt(tt, jt, bt) {
+      if (bt < pt.Pd.HEAD_BYTES) return null;
+      const dt = tt.getUint32(jt, !0),
+        qt = tt.getUint32(jt + 20, !0),
+        Kt = tt.getUint32(jt + 24, !0),
+        Wt = pt.Pd.HEAD_BYTES + (0, pt.Ce)(qt);
+      if (dt !== pt.Pd.UPDATE && dt !== pt.Pd.REMOVE || qt > bt || Wt + Kt > bt) return null;
+      const Dt = (bt, dt) => Yt.decode(new Uint8Array(tt.buffer, tt.byteOffset + jt + bt, dt)),
+        Qt = tt.getFloat64(jt + 12, !0);
       return {
-        op: eb,
-        level: bb.getFloat64(wb + 4, !0),
-        durationMs: Number.isNaN(lb) ? null : lb,
-        name: gb(Ub.Fd.HEAD_BYTES, Hb),
-        icon: gb(Vb, pb)
+        op: dt,
+        level: tt.getFloat64(jt + 4, !0),
+        durationMs: Number.isNaN(Qt) ? null : Qt,
+        name: Dt(pt.Pd.HEAD_BYTES, qt),
+        icon: Dt(Wt, Kt)
       }
     }
 
-    function Kb(bb, wb, Mb) {
-      return new tb.d(`event ${bb} at ${wb} of ${Mb} bytes`)
+    function vt(tt, jt, bt) {
+      return new It.b(`event ${tt} at ${jt} of ${bt} bytes`)
     }
-    var rb = Mb(7634),
-      Rb = Mb(382),
-      Db = Mb(1301),
-      cb = Mb(40514),
-      Yb = Mb(40341),
-      Zb = Mb(2153),
-      fb = Mb(42688),
-      Ab = Mb(2107),
-      Wb = Mb(37947),
-      Jb = Mb(40555),
-      Sb = Mb(40542),
-      Nb = Mb(40530),
-      vb = Mb(42284),
-      Qb = Mb(3479),
-      Gb = Mb(40553);
+    var Ot = bt(7407),
+      St = bt(348),
+      Mt = bt(1246),
+      Ht = bt(40649),
+      ct = bt(40515),
+      st = bt(2073),
+      mt = bt(42844),
+      et = bt(2031),
+      Ut = bt(38172),
+      Gt = bt(40695),
+      xt = bt(40677),
+      ht = bt(40669),
+      Zt = bt(42472),
+      Pt = bt(3335),
+      ut = bt(40693);
 
-    function qb(bb) {
-      if (!(0, Gb.f)(bb)) return null;
-      const wb = Number(bb);
-      return (0 | wb) === wb ? wb : null
+    function gt(tt) {
+      if (!(0, ut.d)(tt)) return null;
+      const jt = Number(tt);
+      return (0 | jt) === jt ? jt : null
     }
-    class ab {
-      constructor(bb) {
-        this.api = bb, this.bodyHeading = 0, this.viewHeading = 0, this.defaultPose = (0, Nb.o)(), this.defaultPoseRead = !1, this.defaultFov = 0, this.baseFov = 0, this.aspect = 1, this.IM = null, this.entityLive = !1, this.entityFeet = [0, 0, 0], this.entityAim = [0, 0, 0], this.entityHeading = 0, this.entityPitch = null, this.entityLookHeading = null, this.localId = Cb.Sc, this.localName = String(Cb.Sc)
+    class Xt {
+      constructor(tt) {
+        this.api = tt, this.bodyHeading = 0, this.viewHeading = 0, this.defaultPose = (0, ht.o)(), this.defaultPoseRead = !1, this.defaultFov = 0, this.baseFov = 0, this.aspect = 1, this.pb = null, this.entityLive = !1, this.entityFeet = [0, 0, 0], this.entityAim = [0, 0, 0], this.entityHeading = 0, this.entityPitch = null, this.entityLookHeading = null, this.localId = Tt.jd, this.localName = String(Tt.jd)
       }
       readView() {
-        this.defaultPoseRead = !1, this.IM = null;
-        const bb = this.api.queries.directorView() >= Cb.qb.BYTES ? this.api.scratchData(Cb.qb.BYTES, "the director's view") : null;
-        null !== bb && (this.defaultFov = (0, Ab.E)(Cb.qb.fov(bb, 0)), this.baseFov = (0, Ab.E)(Cb.qb.baseFov(bb, 0)), this.aspect = Cb.qb.aspect(bb, 0), this.bodyHeading = Cb.qb.bodyHeading(bb, 0))
+        this.defaultPoseRead = !1, this.pb = null;
+        const tt = this.api.queries.directorView() >= Tt.Eb.BYTES ? this.api.scratchData(Tt.Eb.BYTES, "the director's view") : null;
+        null !== tt && (this.defaultFov = (0, et.y)(Tt.Eb.fov(tt, 0)), this.baseFov = (0, et.y)(Tt.Eb.baseFov(tt, 0)), this.aspect = Tt.Eb.aspect(tt, 0), this.bodyHeading = Tt.Eb.bodyHeading(tt, 0))
       }
       getViewHeading() {
         return this.viewHeading
       }
-      setViewHeading(bb) {
-        this.viewHeading = bb
+      setViewHeading(tt) {
+        this.viewHeading = tt
       }
       get localPlayerId() {
-        const bb = Cb.q.localId(this.api.apiView, 0);
-        return bb !== this.localId && (this.localId = bb, this.localName = String(bb)), this.localName
+        const tt = Tt.u.localId(this.api.apiView, 0);
+        return tt !== this.localId && (this.localId = tt, this.localName = String(tt)), this.localName
       }
-      getEntityPosition(bb) {
-        return this.readEntity(bb) ? this.entityFeet : null
+      getEntityPosition(tt) {
+        return this.readEntity(tt) ? this.entityFeet : null
       }
-      getEntityAimPoint(bb) {
-        return this.readEntity(bb) ? this.entityAim : null
+      getEntityAimPoint(tt) {
+        return this.readEntity(tt) ? this.entityAim : null
       }
-      getEntityHeading(bb) {
-        const wb = qb(bb);
-        if (null === wb) return null;
-        const Mb = Cb.q.localId(this.api.apiView, 0);
-        return wb === Mb && Mb !== Cb.Sc ? this.viewHeading : this.readEntity(bb) ? this.entityHeading : null
+      getEntityHeading(tt) {
+        const jt = gt(tt);
+        if (null === jt) return null;
+        const bt = Tt.u.localId(this.api.apiView, 0);
+        return jt === bt && bt !== Tt.jd ? this.viewHeading : this.readEntity(tt) ? this.entityHeading : null
       }
-      getEntityPitch(bb) {
-        return this.readEntity(bb) ? this.entityPitch : null
+      getEntityPitch(tt) {
+        return this.readEntity(tt) ? this.entityPitch : null
       }
-      getEntityLookHeading(bb) {
-        return this.readEntity(bb) ? this.entityLookHeading : null
+      getEntityLookHeading(tt) {
+        return this.readEntity(tt) ? this.entityLookHeading : null
       }
-      raycastTerrain(bb, wb, Mb) {
-        const eb = this.api.queries.cameraSweep(bb[0], bb[1], bb[2], wb[0], wb[1], wb[2], Mb);
-        return eb < Mb - 1e-6 ? eb : null
+      raycastTerrain(tt, jt, bt) {
+        const dt = this.api.queries.cameraSweep(tt[0], tt[1], tt[2], jt[0], jt[1], jt[2], bt);
+        return dt < bt - 1e-6 ? dt : null
       }
       getDefaultPose() {
         if (this.defaultPoseRead) return this.defaultPose;
         this.defaultPoseRead = !0;
-        const bb = this.defaultPose;
-        bb.fov = this.defaultFov;
-        const wb = this.api.queries.directorDefaultPose() >= Cb.jb.BYTES ? this.api.scratchData(Cb.jb.BYTES, "the director's default pose") : null;
-        if (null === wb) return bb;
-        for (let Mb = 0; Mb < 3; Mb++) bb.position[Mb] = Cb.jb.eye(wb, 0, Mb);
-        return bb.heading = Cb.jb.heading(wb, 0), bb.pitch = Cb.jb.pitch(wb, 0), bb
+        const tt = this.defaultPose;
+        tt.fov = this.defaultFov;
+        const jt = this.api.queries.directorDefaultPose() >= Tt.wb.BYTES ? this.api.scratchData(Tt.wb.BYTES, "the director's default pose") : null;
+        if (null === jt) return tt;
+        for (let bt = 0; bt < 3; bt++) tt.position[bt] = Tt.wb.eye(jt, 0, bt);
+        return tt.heading = Tt.wb.heading(jt, 0), tt.pitch = Tt.wb.pitch(jt, 0), tt
       }
       getDefaultFov() {
         return this.defaultFov
@@ -516,37 +516,37 @@ export const modules = {
       getAspectRatio() {
         return this.aspect
       }
-      readEntity(bb) {
-        const wb = qb(bb);
-        if (null === wb) return !1;
-        if (wb === this.IM) return this.entityLive;
-        this.IM = wb;
-        const Mb = this.api.queries.directorEntity(wb) >= Cb.kb.BYTES ? this.api.scratchData(Cb.kb.BYTES, "the director's entity") : null;
-        if (this.entityLive = null !== Mb, null === Mb) return !1;
-        for (let pb = 0; pb < 3; pb++) this.entityFeet[pb] = Cb.kb.feet(Mb, 0, pb), this.entityAim[pb] = this.entityFeet[pb];
-        this.entityAim[1] += Cb.kb.eyeHeight(Mb, 0), this.entityHeading = Cb.kb.heading(Mb, 0);
-        const eb = Cb.kb.pitch(Mb, 0);
-        this.entityPitch = Number.isNaN(eb) ? null : eb;
-        const Hb = Cb.kb.lookHeading(Mb, 0);
-        return this.entityLookHeading = Number.isNaN(Hb) ? null : Hb, !0
+      readEntity(tt) {
+        const jt = gt(tt);
+        if (null === jt) return !1;
+        if (jt === this.pb) return this.entityLive;
+        this.pb = jt;
+        const bt = this.api.queries.directorEntity(jt) >= Tt.zb.BYTES ? this.api.scratchData(Tt.zb.BYTES, "the director's entity") : null;
+        if (this.entityLive = null !== bt, null === bt) return !1;
+        for (let Kt = 0; Kt < 3; Kt++) this.entityFeet[Kt] = Tt.zb.feet(bt, 0, Kt), this.entityAim[Kt] = this.entityFeet[Kt];
+        this.entityAim[1] += Tt.zb.eyeHeight(bt, 0), this.entityHeading = Tt.zb.heading(bt, 0);
+        const dt = Tt.zb.pitch(bt, 0);
+        this.entityPitch = Number.isNaN(dt) ? null : dt;
+        const qt = Tt.zb.lookHeading(bt, 0);
+        return this.entityLookHeading = Number.isNaN(qt) ? null : qt, !0
       }
     }
-    const ib = {
+    const Et = {
         mode: "default"
       },
-      ub = {
+      Ft = {
         show: () => {},
         clear: () => {}
       };
 
-    function db() {
+    function yt() {
       return "undefined" !== typeof document && "hidden" === document.visibilityState
     }
-    class Pb {
-      constructor(bb) {
-        this.options = bb, this.XO = void 0, this.director = void 0, this.latest = ib, this.pending = void 0, this.shownSettings = null, this.facing = "movement", this.mouseTurns = "view", this.look = {
-          DW: 0,
-          cW: 0
+    class Lt {
+      constructor(tt) {
+        this.options = tt, this.OJ = void 0, this.director = void 0, this.latest = Et, this.pending = void 0, this.shownSettings = null, this.facing = "movement", this.mouseTurns = "view", this.look = {
+          QG: 0,
+          JG: 0
         }, this.pointedAt = {
           heading: 0,
           pitch: 0
@@ -555,342 +555,342 @@ export const modules = {
           heading: 0,
           pitch: 0,
           fovRadians: 0
-        }, this.lastAnswer = Cb.ib.None, this.threw = !1, this.lastCallMs = 0, this.answeredPose = !1, this.wF = new Int32Array(3 * Cb.Md), this.centresLen = 0, this.centresUnsent = !1, this.next = new Int32Array(3 * Cb.Md), this.XO = new ab(bb.api), this.director = new Sb.b(this.XO)
+        }, this.lastAnswer = Tt.sb.None, this.threw = !1, this.lastCallMs = 0, this.answeredPose = !1, this.jn = new Int32Array(3 * Tt.Ud), this.centresLen = 0, this.centresUnsent = !1, this.next = new Int32Array(3 * Tt.Ud), this.OJ = new Xt(tt.api), this.director = new xt.b(this.OJ)
       }
-      settingsChanged(bb) {
-        let wb = ib;
-        if (bb.length > 0) try {
-          wb = (0, vb.d)(bb)
+      settingsChanged(tt) {
+        let jt = Et;
+        if (tt.length > 0) try {
+          jt = (0, Zt.b)(tt)
         } catch {}
-        this.latest = wb, this.pending = wb
+        this.latest = jt, this.pending = jt
       }
-      call(bb, wb, Mb, eb, Hb, pb) {
-        var Vb, gb;
+      call(tt, jt, bt, dt, qt, Kt) {
+        var Wt, Dt;
         this.holding = !1;
-        const lb = this.answeredPose && 0 === (eb & Cb.nb.Held);
-        let Lb;
+        const Qt = this.answeredPose && 0 === (dt & Tt.Db.Held);
+        let Ct;
         try {
-          Lb = this.answer(bb, wb, Mb, eb, Hb, pb), this.threw = !1
-        } catch (Ib) {
-          this.options.reportError(Ib);
-          Lb = !this.threw && this.answeredPose && !lb ? this.sendLastPose() : Cb.ib.None, this.threw = !0
+          Ct = this.answer(tt, jt, bt, dt, qt, Kt), this.threw = !1
+        } catch (Jt) {
+          this.options.reportError(Jt);
+          Ct = !this.threw && this.answeredPose && !Qt ? this.sendLastPose() : Tt.sb.None, this.threw = !0
         }
-        return this.answeredPose = Lb !== Cb.ib.None, this.holding = this.answeredPose && !lb, null === (Vb = (gb = this.options).showFacing) || void 0 === Vb || Vb.call(gb, this.holding ? this.facing : null), Lb
+        return this.answeredPose = Ct !== Tt.sb.None, this.holding = this.answeredPose && !Qt, null === (Wt = (Dt = this.options).showFacing) || void 0 === Wt || Wt.call(Dt, this.holding ? this.facing : null), Ct
       }
       holdsView() {
         return this.holding
       }
-      answer(bb, wb, Mb, eb, Hb, pb) {
+      answer(tt, jt, bt, dt, qt, Kt) {
         this.calledThisFrame = !0, this.engaged = !0, this.lastCallMs = this.now();
         const {
-          XO: Vb
+          OJ: Wt
         } = this;
-        Vb.readView();
-        if (0 !== (eb & Cb.nb.Held) || Vb.setViewHeading((0, Wb.u)(Vb.bodyHeading)), void 0 !== this.pending) {
-          const bb = this.pending;
-          this.pending = void 0, this.director.setSettings(bb), this.syncShownSettings()
+        Wt.readView();
+        if (0 !== (dt & Tt.Db.Held) || Wt.setViewHeading((0, Ut.s)(Wt.bodyHeading)), void 0 !== this.pending) {
+          const tt = this.pending;
+          this.pending = void 0, this.director.setSettings(tt), this.syncShownSettings()
         }
-        this.readLook((0, Qb.e)(wb), (0, Qb.e)(Mb), eb, (0, Qb.e)(Hb), (0, Qb.e)(pb));
-        const gb = this.director.update(bb / 1e3, this.look);
-        if (this.syncShownSettings(), this.writeCentres(this.director.getLoadingPositions()), this.hidden() || this.screen().show(this.director.getScreenFade(), this.director.getSettings()), !gb) return Cb.ib.None;
-        const lb = this.lastPose;
-        return (0, Nb.k)(gb.position, lb.position), lb.heading = (0, Wb.u)(gb.heading), lb.pitch = (0, Wb.f)(gb.pitch), lb.fovRadians = (0, Ab.o)(gb.fov), this.lastAnswer = this.facingAnswer(), this.sendLastPose()
+        this.readLook((0, Pt.d)(jt), (0, Pt.d)(bt), dt, (0, Pt.d)(qt), (0, Pt.d)(Kt));
+        const Dt = this.director.update(tt / 1e3, this.look);
+        if (this.syncShownSettings(), this.writeCentres(this.director.getLoadingPositions()), this.hidden() || this.screen().show(this.director.getScreenFade(), this.director.getSettings()), !Dt) return Tt.sb.None;
+        const Qt = this.lastPose;
+        return (0, ht.k)(Dt.position, Qt.position), Qt.heading = (0, Ut.s)(Dt.heading), Qt.pitch = (0, Ut.h)(Dt.pitch), Qt.fovRadians = (0, et.k)(Dt.fov), this.lastAnswer = this.facingAnswer(), this.sendLastPose()
       }
       facingAnswer() {
-        if ("default" === this.director.getSettings().mode) return Cb.ib.Pose;
+        if ("default" === this.director.getSettings().mode) return Tt.sb.Pose;
         switch (this.facing) {
           case "camera":
-            return Cb.ib.FaceCamera;
+            return Tt.sb.FaceCamera;
           case "cursor":
-            return Cb.ib.FaceCursor;
+            return Tt.sb.FaceCursor;
           default:
-            return Cb.ib.FaceMovement
+            return Tt.sb.FaceMovement
         }
       }
       sendLastPose() {
         const {
-          position: bb,
-          heading: wb,
-          pitch: Mb,
-          fovRadians: eb
+          position: tt,
+          heading: jt,
+          pitch: bt,
+          fovRadians: dt
         } = this.lastPose;
-        return 0 === this.options.api.queries.directorPose(bb[0], bb[1], bb[2], wb, Mb, eb) ? Cb.ib.None : this.lastAnswer
+        return 0 === this.options.api.queries.directorPose(tt[0], tt[1], tt[2], jt, bt, dt) ? Tt.sb.None : this.lastAnswer
       }
-      afterFrame(bb) {
-        bb ? (this.calledThisFrame || (this.holding = !1, this.engaged && this.idle()), this.calledThisFrame = !1) : this.centresLen > 0 && this.hidden() && this.now() - this.lastCallMs > 1e3 && this.setCentres(0), this.centresUnsent && this.sendCentres()
+      afterFrame(tt) {
+        tt ? (this.calledThisFrame || (this.holding = !1, this.engaged && this.idle()), this.calledThisFrame = !1) : this.centresLen > 0 && this.hidden() && this.now() - this.lastCallMs > 1e3 && this.setCentres(0), this.centresUnsent && this.sendCentres()
       }
       reset() {
-        this.latest = ib, this.idle()
+        this.latest = Et, this.idle()
       }
       restart() {
-        const bb = this.holding;
-        this.idle(), this.holding = bb
+        const tt = this.holding;
+        this.idle(), this.holding = tt
       }
       idle() {
-        var bb, wb;
-        this.engaged && this.screen().clear(), this.engaged = !1, this.holding = !1, this.director = new Sb.b(this.XO), this.pending = this.latest, this.shownSettings = null, this.facing = "movement", this.mouseTurns = "view", this.answeredPose = !1, this.threw = !1, null === (bb = (wb = this.options).showFacing) || void 0 === bb || bb.call(wb, null), this.setCentres(0)
+        var tt, jt;
+        this.engaged && this.screen().clear(), this.engaged = !1, this.holding = !1, this.director = new xt.b(this.OJ), this.pending = this.latest, this.shownSettings = null, this.facing = "movement", this.mouseTurns = "view", this.answeredPose = !1, this.threw = !1, null === (tt = (jt = this.options).showFacing) || void 0 === tt || tt.call(jt, null), this.setCentres(0)
       }
       syncShownSettings() {
-        const bb = this.director.getSettings();
-        if (bb === this.shownSettings) return;
-        this.shownSettings = bb;
-        const wb = (0, Jb.f)(bb);
-        this.facing = wb.facing, this.mouseTurns = wb.mouseTurns
+        const tt = this.director.getSettings();
+        if (tt === this.shownSettings) return;
+        this.shownSettings = tt;
+        const jt = (0, Gt.g)(tt);
+        this.facing = jt.facing, this.mouseTurns = jt.mouseTurns
       }
-      readLook(bb, wb, Mb, eb, Hb) {
-        const pb = this.look,
-          Vb = 0 !== (Mb & Cb.nb.LookPointed);
-        if (null === this.mouseTurns && !Vb) return pb.DW = 0, pb.cW = 0, void(pb.pointedAt = void 0);
-        let gb;
-        Vb && (this.pointedAt.heading = eb, this.pointedAt.pitch = Hb, gb = this.pointedAt);
+      readLook(tt, jt, bt, dt, qt) {
+        const Kt = this.look,
+          Wt = 0 !== (bt & Tt.Db.LookPointed);
+        if (null === this.mouseTurns && !Wt) return Kt.QG = 0, Kt.JG = 0, void(Kt.pointedAt = void 0);
+        let Dt;
+        Wt && (this.pointedAt.heading = dt, this.pointedAt.pitch = qt, Dt = this.pointedAt);
         const {
-          XO: lb
+          OJ: Qt
         } = this;
-        lb.setViewHeading((0, Jb.e)(lb.getViewHeading(), bb, wb, gb, "look" === this.mouseTurns, pb))
+        Qt.setViewHeading((0, Gt.e)(Qt.getViewHeading(), tt, jt, Dt, "look" === this.mouseTurns, Kt))
       }
-      writeCentres(bb) {
-        const wb = this.next,
-          Mb = Math.min(bb.length, Cb.Md);
-        for (let eb = 0; eb < Mb; eb++)
-          for (let Mb = 0; Mb < 3; Mb++) wb[3 * eb + Mb] = Math.floor(bb[eb][Mb] / Cb.y);
-        this.setCentres(Mb)
+      writeCentres(tt) {
+        const jt = this.next,
+          bt = Math.min(tt.length, Tt.Ud);
+        for (let dt = 0; dt < bt; dt++)
+          for (let bt = 0; bt < 3; bt++) jt[3 * dt + bt] = Math.floor(tt[dt][bt] / Tt.E);
+        this.setCentres(bt)
       }
-      setCentres(bb) {
+      setCentres(tt) {
         const {
-          wF: wb,
-          next: Mb
+          jn: jt,
+          next: bt
         } = this;
-        let eb = bb === this.centresLen;
-        for (let Hb = 0; eb && Hb < 3 * bb; Hb++) eb = wb[Hb] === Mb[Hb];
-        eb || (wb.fill(0), wb.set(Mb.subarray(0, 3 * bb)), this.centresLen = bb, this.centresUnsent = !0, this.sendCentres())
+        let dt = tt === this.centresLen;
+        for (let qt = 0; dt && qt < 3 * tt; qt++) dt = jt[qt] === bt[qt];
+        dt || (jt.fill(0), jt.set(bt.subarray(0, 3 * tt)), this.centresLen = tt, this.centresUnsent = !0, this.sendCentres())
       }
       sendCentres() {
-        const bb = this.options.cmd();
-        null !== bb && (0, Cb.wf)(bb, 0, this.wF, this.centresLen) && (this.centresUnsent = !1)
+        const tt = this.options.cmd();
+        null !== tt && (0, Tt.Ff)(tt, 0, this.jn, this.centresLen) && (this.centresUnsent = !1)
       }
       screen() {
-        var bb, wb, Mb;
-        return null !== (bb = null === (wb = (Mb = this.options).screen) || void 0 === wb ? void 0 : wb.call(Mb)) && void 0 !== bb ? bb : ub
+        var tt, jt, bt;
+        return null !== (tt = null === (jt = (bt = this.options).screen) || void 0 === jt ? void 0 : jt.call(bt)) && void 0 !== tt ? tt : Ft
       }
       hidden() {
-        var bb;
-        return (null !== (bb = this.options.isPageHidden) && void 0 !== bb ? bb : db)()
+        var tt;
+        return (null !== (tt = this.options.isPageHidden) && void 0 !== tt ? tt : yt)()
       }
       now() {
-        var bb, wb, Mb;
-        return null !== (bb = null === (wb = (Mb = this.options).now) || void 0 === wb ? void 0 : wb.call(Mb)) && void 0 !== bb ? bb : performance.now()
+        var tt, jt, bt;
+        return null !== (tt = null === (jt = (bt = this.options).now) || void 0 === jt ? void 0 : jt.call(bt)) && void 0 !== tt ? tt : performance.now()
       }
     }
-    var nb = Mb(40446),
-      yb = Mb(42413);
-    const ob = Cb.y * Cb.y * Cb.y,
-      Tb = Math.log2(Cb.y),
-      kb = Cb.y - 1,
-      bw = 65535,
-      ww = Cb.L.BYTES / 4,
-      Mw = new Uint16Array(ob);
+    var kt = bt(40595),
+      ft = bt(42583);
+    const wt = Tt.E * Tt.E * Tt.E,
+      At = Math.log2(Tt.E),
+      tj = Tt.E - 1,
+      jj = 65535,
+      bj = Tt.U.BYTES / 4,
+      dj = new Uint16Array(wt);
 
-    function ew(bb, wb, Mb) {
-      return bb * Cb.y * Cb.y + wb * Cb.y + Mb
+    function qj(tt, jt, bt) {
+      return tt * Tt.E * Tt.E + jt * Tt.E + bt
     }
-    class Hw {
-      constructor(bb) {
-        this.chunk = bb
+    class Kj {
+      constructor(tt) {
+        this.chunk = tt
       }
       get data() {
         return this.chunk.gameVoxels()
       }
-      index(bb, wb, Mb) {
-        return ew(bb, wb, Mb)
+      index(tt, jt, bt) {
+        return qj(tt, jt, bt)
       }
     }
-    class pw {
+    class Wj {
       constructor() {
         this.ids = new Map, this.cleared = new Set, this.layers = 0, this.patched = null, this.from = null
       }
     }
-    class Vw {
-      constructor(bb, wb, Mb, eb) {
-        this.table = bb, this.slot = wb, this.generation = Mb, this.epoch = eb, this.GU = new Hw(this), this.writes = null, this.writeCount = 0, this.shownVersion = 0, this.shownCore = -1, this.shownWrites = -1, this.data = Mw, this.dataPtr = 0, this.dataBuffer = null, this.dataStamp = -1, this.version = 0, this.layers = null, this.layersVersion = -1, this.layersPtr = -1, this.staleLayers = 0
+    class Dj {
+      constructor(tt, jt, bt, dt) {
+        this.table = tt, this.slot = jt, this.generation = bt, this.epoch = dt, this.XV = new Kj(this), this.writes = null, this.writeCount = 0, this.shownVersion = 0, this.shownCore = -1, this.shownWrites = -1, this.data = dj, this.dataPtr = 0, this.dataBuffer = null, this.dataStamp = -1, this.version = 0, this.layers = null, this.layersVersion = -1, this.layersPtr = -1, this.staleLayers = 0
       }
-      get dC() {
+      get LI() {
         return this.voxelData(), this.version === this.shownCore && this.writeCount === this.shownWrites || (this.shownCore = this.version, this.shownWrites = this.writeCount, this.shownVersion = this.table.nextVersion()), this.shownVersion
       }
-      get vt() {
-        const bb = this.gameVoxels(),
-          wb = this.layers ??= new Uint16Array(Cb.y);
+      get Zp() {
+        const tt = this.gameVoxels(),
+          jt = this.layers ??= new Uint16Array(Tt.E);
         this.layersVersion === this.version && this.layersPtr === this.dataPtr || (this.layersVersion = this.version, this.layersPtr = this.dataPtr, this.staleLayers = -1);
-        for (let Mb = 0; 0 !== this.staleLayers; Mb++) {
-          const eb = 1 << Mb;
-          0 !== (this.staleLayers & eb) && (this.staleLayers &= ~eb, wb[Mb] = gw(bb, Mb))
+        for (let bt = 0; 0 !== this.staleLayers; bt++) {
+          const dt = 1 << bt;
+          0 !== (this.staleLayers & dt) && (this.staleLayers &= ~dt, jt[bt] = aj(tt, bt))
         }
-        return wb
+        return jt
       }
       voxelData() {
         return this.dataStamp === this.table.stamp && 0 !== this.data.length ? this.data : this.reread()
       }
       gameVoxels() {
-        const bb = this.voxelData(),
-          wb = this.writes;
-        if (null === wb || 0 === wb.ids.size) return bb;
-        if (wb.from !== bb) {
-          const Mb = wb.patched ??= new Uint16Array(ob);
-          Mb.set(bb);
-          for (const [bb, eb] of wb.ids) Mb[bb] = eb;
-          wb.from = bb
+        const tt = this.voxelData(),
+          jt = this.writes;
+        if (null === jt || 0 === jt.ids.size) return tt;
+        if (jt.from !== tt) {
+          const bt = jt.patched ??= new Uint16Array(wt);
+          bt.set(tt);
+          for (const [tt, dt] of jt.ids) bt[tt] = dt;
+          jt.from = tt
         }
-        return wb.patched
+        return jt.patched
       }
-      written(bb) {
-        var wb;
-        return null === (wb = this.writes) || void 0 === wb ? void 0 : wb.ids.get(bb)
+      written(tt) {
+        var jt;
+        return null === (jt = this.writes) || void 0 === jt ? void 0 : jt.ids.get(tt)
       }
       hasWrites() {
         return null !== this.writes && 0 !== this.writes.ids.size
       }
-      write(bb, wb, Mb) {
-        const eb = this.writes ??= new pw;
-        eb.ids.set(bb, wb), Mb && eb.cleared.add(bb), null !== eb.from && (eb.patched[bb] = wb);
-        const Hb = 1 << (bb >> Tb & kb);
-        eb.layers |= Hb, this.staleLayers |= Hb, this.writeCount++
+      write(tt, jt, bt) {
+        const dt = this.writes ??= new Wj;
+        dt.ids.set(tt, jt), bt && dt.cleared.add(tt), null !== dt.from && (dt.patched[tt] = jt);
+        const qt = 1 << (tt >> At & tj);
+        dt.layers |= qt, this.staleLayers |= qt, this.writeCount++
       }
       clearWrites() {
-        const bb = this.writes;
-        null !== bb && (this.staleLayers |= bb.layers, bb.ids.clear(), bb.cleared.clear(), bb.layers = 0, bb.from = null)
+        const tt = this.writes;
+        null !== tt && (this.staleLayers |= tt.layers, tt.ids.clear(), tt.cleared.clear(), tt.layers = 0, tt.from = null)
       }
-      dataCleared(bb) {
-        var wb;
-        return !0 === (null === (wb = this.writes) || void 0 === wb ? void 0 : wb.cleared.has(bb))
+      dataCleared(tt) {
+        var jt;
+        return !0 === (null === (jt = this.writes) || void 0 === jt ? void 0 : jt.cleared.has(tt))
       }
       reread() {
         this.dataStamp = this.table.stamp;
-        const bb = this.table.slotWords(),
-          wb = this.slot * ww;
-        if (this.epoch !== this.table.epoch || wb + ww > bb.length || 0 === bb[wb + 3] || bb[wb + 2] !== this.generation) return this.data = Mw, this.dataPtr = 0, Mw;
-        this.version = bb[wb + 1];
-        const Mb = bb[wb + 0],
-          eb = bb.buffer;
-        return Mb === this.dataPtr && eb === this.dataBuffer || (this.dataPtr = Mb, this.dataBuffer = eb, this.data = this.table.voxelsAt(eb, Mb)), this.data
+        const tt = this.table.slotWords(),
+          jt = this.slot * bj;
+        if (this.epoch !== this.table.epoch || jt + bj > tt.length || 0 === tt[jt + 3] || tt[jt + 2] !== this.generation) return this.data = dj, this.dataPtr = 0, dj;
+        this.version = tt[jt + 1];
+        const bt = tt[jt + 0],
+          dt = tt.buffer;
+        return bt === this.dataPtr && dt === this.dataBuffer || (this.dataPtr = bt, this.dataBuffer = dt, this.data = this.table.voxelsAt(dt, bt)), this.data
       }
     }
 
-    function gw(bb, wb) {
-      const Mb = bb[wb * Cb.y];
-      for (let eb = 0; eb < Cb.y; eb++) {
-        const Hb = ew(eb, wb, 0);
-        for (let wb = 0; wb < Cb.y; wb++)
-          if (bb[Hb + wb] !== Mb) return bw
+    function aj(tt, jt) {
+      const bt = tt[jt * Tt.E];
+      for (let dt = 0; dt < Tt.E; dt++) {
+        const qt = qj(dt, jt, 0);
+        for (let jt = 0; jt < Tt.E; jt++)
+          if (tt[qt + jt] !== bt) return jj
       }
-      return Mb
+      return bt
     }
-    const lw = new Uint32Array(0);
+    const Qj = new Uint32Array(0);
 
-    function Lw(bb, wb, Mb) {
-      return ew(bb & kb, wb & kb, Mb & kb)
+    function Cj(tt, jt, bt) {
+      return qj(tt & tj, jt & tj, bt & tj)
     }
-    class Iw {
-      constructor(bb, wb) {
-        this.memory = bb, this.apiView = wb, this.chunks = new Map, this.written = [], this.lastKey = -1, this.lastChunk = void 0, this.slotsPtr = 0, this.slotsLen = 0, this.slotsBuffer = null, this.slots = lw, this.walkPtr = 0, this.walkLen = 0, this.walkBuffer = null, this.walk = lw, this.epoch = 0, this.stamp = 0, this.versions = 0, this.corruption = null
+    class Jj {
+      constructor(tt, jt) {
+        this.memory = tt, this.apiView = jt, this.chunks = new Map, this.written = [], this.lastKey = -1, this.lastChunk = void 0, this.slotsPtr = 0, this.slotsLen = 0, this.slotsBuffer = null, this.slots = Qj, this.walkPtr = 0, this.walkLen = 0, this.walkBuffer = null, this.walk = Qj, this.epoch = 0, this.stamp = 0, this.versions = 0, this.corruption = null
       }
-      apply(bb, wb, Mb, eb, Hb, pb) {
-        if (this.lastKey = -1, this.lastChunk = void 0, this.stamp++, pb === Cb.M.ResetAll) return this.chunks.clear(), void this.epoch++;
-        if (pb !== Cb.M.Stored && pb !== Cb.M.Unloaded) throw new tb.d(`ChunkSlot flags ${pb}`);
-        const Vb = (0, yb.e)(bb, wb, Mb);
-        if (Vb < 0) return;
-        if (pb === Cb.M.Unloaded) return void this.chunks.delete(Vb);
-        const gb = this.chunks.get(Vb);
-        (null === gb || void 0 === gb ? void 0 : gb.slot) === eb && gb.generation === Hb || this.chunks.set(Vb, new Vw(this, eb, Hb, this.epoch))
+      apply(tt, jt, bt, dt, qt, Kt) {
+        if (this.lastKey = -1, this.lastChunk = void 0, this.stamp++, Kt === Tt.Y.ResetAll) return this.chunks.clear(), void this.epoch++;
+        if (Kt !== Tt.Y.Stored && Kt !== Tt.Y.Unloaded) throw new It.b(`ChunkSlot flags ${Kt}`);
+        const Wt = (0, ft.e)(tt, jt, bt);
+        if (Wt < 0) return;
+        if (Kt === Tt.Y.Unloaded) return void this.chunks.delete(Wt);
+        const Dt = this.chunks.get(Wt);
+        (null === Dt || void 0 === Dt ? void 0 : Dt.slot) === dt && Dt.generation === qt || this.chunks.set(Wt, new Dj(this, dt, qt, this.epoch))
       }
       touch() {
         this.stamp++, this.clearOverlay(), this.viewWalkThrough()
       }
       refresh() {
         if (this.stamp++, this.corruption) throw this.corruption;
-        const bb = this.apiView(),
-          wb = Cb.q.chunkSlotsPtr(bb, 0),
-          Mb = Cb.q.chunkSlotsLen(bb, 0);
-        wb === this.slotsPtr && Mb === this.slotsLen || (this.slotsPtr = wb, this.slotsLen = Mb, this.slotsBuffer = null, this.slotWords()), this.viewWalkThrough(), this.clearOverlay()
+        const tt = this.apiView(),
+          jt = Tt.u.chunkSlotsPtr(tt, 0),
+          bt = Tt.u.chunkSlotsLen(tt, 0);
+        jt === this.slotsPtr && bt === this.slotsLen || (this.slotsPtr = jt, this.slotsLen = bt, this.slotsBuffer = null, this.slotWords()), this.viewWalkThrough(), this.clearOverlay()
       }
       viewWalkThrough() {
-        const bb = this.apiView(),
-          wb = Cb.q.walkThroughPtr(bb, 0),
-          Mb = Cb.q.walkThroughLen(bb, 0);
-        wb === this.walkPtr && Mb === this.walkLen || (this.walkPtr = wb, this.walkLen = Mb, this.walkBuffer = null, this.walkWords())
+        const tt = this.apiView(),
+          jt = Tt.u.walkThroughPtr(tt, 0),
+          bt = Tt.u.walkThroughLen(tt, 0);
+        jt === this.walkPtr && bt === this.walkLen || (this.walkPtr = jt, this.walkLen = bt, this.walkBuffer = null, this.walkWords())
       }
       clearOverlay() {
-        for (const bb of this.written) bb.clearWrites();
+        for (const tt of this.written) tt.clearWrites();
         this.written.length = 0
       }
       nextVersion() {
         return ++this.versions
       }
       slotWords() {
-        const bb = this.memory().buffer;
-        var wb;
-        bb !== this.slotsBuffer && (this.slotsBuffer = bb, this.slots = null !== (wb = (0, tb.o)(Uint32Array, bb, this.slotsPtr, this.slotsLen * ww, "the chunk directory")) && void 0 !== wb ? wb : lw);
+        const tt = this.memory().buffer;
+        var jt;
+        tt !== this.slotsBuffer && (this.slotsBuffer = tt, this.slots = null !== (jt = (0, It.m)(Uint32Array, tt, this.slotsPtr, this.slotsLen * bj, "the chunk directory")) && void 0 !== jt ? jt : Qj);
         return this.slots
       }
-      voxelsAt(bb, wb) {
+      voxelsAt(tt, jt) {
         try {
-          var Mb;
-          return null !== (Mb = (0, tb.o)(Uint16Array, bb, wb, ob, "a chunk's voxels")) && void 0 !== Mb ? Mb : Mw
-        } catch (eb) {
-          if (!(eb instanceof tb.d)) throw eb;
-          return this.corruption ??= eb, Mw
+          var bt;
+          return null !== (bt = (0, It.m)(Uint16Array, tt, jt, wt, "a chunk's voxels")) && void 0 !== bt ? bt : dj
+        } catch (dt) {
+          if (!(dt instanceof It.b)) throw dt;
+          return this.corruption ??= dt, dj
         }
       }
-      chunk(bb, wb, Mb) {
-        var eb;
-        return null !== (eb = this.chunks.get((0, yb.e)(bb, wb, Mb))) && void 0 !== eb ? eb : null
+      chunk(tt, jt, bt) {
+        var dt;
+        return null !== (dt = this.chunks.get((0, ft.e)(tt, jt, bt))) && void 0 !== dt ? dt : null
       }
-      isLoaded(bb, wb, Mb) {
-        return void 0 !== this.chunkAt(Math.floor(bb), Math.floor(wb), Math.floor(Mb))
+      isLoaded(tt, jt, bt) {
+        return void 0 !== this.chunkAt(Math.floor(tt), Math.floor(jt), Math.floor(bt))
       }
-      Lg(bb, wb, Mb) {
-        var eb;
-        const Hb = Math.floor(bb),
-          pb = Math.floor(wb),
-          Vb = Math.floor(Mb),
-          gb = this.chunkAt(Hb, pb, Vb);
-        if (!gb) return 0;
-        const lb = Lw(Hb, pb, Vb);
-        return null !== (eb = gb.written(lb)) && void 0 !== eb ? eb : gb.voxelData()[lb]
+      WD(tt, jt, bt) {
+        var dt;
+        const qt = Math.floor(tt),
+          Kt = Math.floor(jt),
+          Wt = Math.floor(bt),
+          Dt = this.chunkAt(qt, Kt, Wt);
+        if (!Dt) return 0;
+        const Qt = Cj(qt, Kt, Wt);
+        return null !== (dt = Dt.written(Qt)) && void 0 !== dt ? dt : Dt.voxelData()[Qt]
       }
-      setOverlay(bb, wb, Mb, eb) {
-        let Hb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const pb = this.chunkAt(bb, wb, Mb);
-        return !!pb && (pb.hasWrites() || this.written.push(pb), pb.write(Lw(bb, wb, Mb), eb, Hb), !0)
+      setOverlay(tt, jt, bt, dt) {
+        let qt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Kt = this.chunkAt(tt, jt, bt);
+        return !!Kt && (Kt.hasWrites() || this.written.push(Kt), Kt.write(Cj(tt, jt, bt), dt, qt), !0)
       }
-      version(bb, wb, Mb) {
-        var eb, Hb;
-        return null !== (eb = null === (Hb = this.chunks.get((0, yb.e)(bb, wb, Mb))) || void 0 === Hb ? void 0 : Hb.dC) && void 0 !== eb ? eb : null
+      version(tt, jt, bt) {
+        var dt, qt;
+        return null !== (dt = null === (qt = this.chunks.get((0, ft.e)(tt, jt, bt))) || void 0 === qt ? void 0 : qt.LI) && void 0 !== dt ? dt : null
       }
-      scan(bb, wb, Mb, eb, Hb, pb, Vb, gb) {
-        const lb = Cb.y;
-        let Lb = 0;
-        for (let Ib = Math.floor(wb / lb); Ib * lb < Hb; Ib++) {
-          const Ob = Ib * lb,
-            Ub = Math.min(Hb - Ob, lb);
-          for (let Hb = Math.floor(bb / lb); Hb * lb < eb; Hb++) {
-            const tb = Hb * lb,
-              Cb = Math.min(eb - tb, lb);
-            for (let eb = Math.floor(Mb / lb); eb * lb < pb; eb++) {
-              const Eb = this.chunks.get((0, yb.e)(Hb, Ib, eb));
-              if (!Eb) continue;
-              const Fb = eb * lb,
-                Bb = Math.max(Mb - Fb, 0),
-                sb = Math.min(pb - Fb, lb),
-                mb = Eb.vt,
-                hb = Eb.gameVoxels();
-              for (let Mb = Math.max(wb - Ob, 0); Mb < Ub; Mb++) {
-                const wb = mb[Mb];
-                if (wb === bw || 0 !== Vb[wb]) {
-                  Lb++;
-                  for (let wb = Math.max(bb - tb, 0); wb < Cb; wb++) {
-                    const bb = ew(wb, Mb, 0);
-                    for (let eb = Bb; eb < sb; eb++) {
-                      const Hb = hb[bb + eb];
-                      0 !== Vb[Hb] && gb.push(tb + wb, Ob + Mb, Fb + eb, Hb)
+      scan(tt, jt, bt, dt, qt, Kt, Wt, Dt) {
+        const Qt = Tt.E;
+        let Ct = 0;
+        for (let Jt = Math.floor(jt / Qt); Jt * Qt < qt; Jt++) {
+          const Vt = Jt * Qt,
+            pt = Math.min(qt - Vt, Qt);
+          for (let qt = Math.floor(tt / Qt); qt * Qt < dt; qt++) {
+            const It = qt * Qt,
+              Tt = Math.min(dt - It, Qt);
+            for (let dt = Math.floor(bt / Qt); dt * Qt < Kt; dt++) {
+              const nt = this.chunks.get((0, ft.e)(qt, Jt, dt));
+              if (!nt) continue;
+              const ot = dt * Qt,
+                rt = Math.max(bt - ot, 0),
+                it = Math.min(Kt - ot, Qt),
+                Rt = nt.Zp,
+                zt = nt.gameVoxels();
+              for (let bt = Math.max(jt - Vt, 0); bt < pt; bt++) {
+                const jt = Rt[bt];
+                if (jt === jj || 0 !== Wt[jt]) {
+                  Ct++;
+                  for (let jt = Math.max(tt - It, 0); jt < Tt; jt++) {
+                    const tt = qj(jt, bt, 0);
+                    for (let dt = rt; dt < it; dt++) {
+                      const qt = zt[tt + dt];
+                      0 !== Wt[qt] && Dt.push(It + jt, Vt + bt, ot + dt, qt)
                     }
                   }
                 }
@@ -898,49 +898,49 @@ export const modules = {
             }
           }
         }
-        return Lb
+        return Ct
       }
-      columnTops(bb, wb, Mb, eb, Hb, pb, Vb, gb, lb) {
-        (0, nb.c)(((bb, wb, Mb) => {
-          var eb;
-          return null !== (eb = this.chunks.get((0, yb.e)(bb, wb, Mb))) && void 0 !== eb ? eb : null
-        }), bw, bb, wb, Mb, eb, Hb, pb, Vb, gb, lb)
+      columnTops(tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt) {
+        (0, kt.e)(((tt, jt, bt) => {
+          var dt;
+          return null !== (dt = this.chunks.get((0, ft.e)(tt, jt, bt))) && void 0 !== dt ? dt : null
+        }), jj, tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt)
       }
-      dataCleared(bb, wb, Mb) {
-        var eb;
-        const Hb = Math.floor(bb),
-          pb = Math.floor(wb),
-          Vb = Math.floor(Mb);
-        return !0 === (null === (eb = this.chunkAt(Hb, pb, Vb)) || void 0 === eb ? void 0 : eb.dataCleared(Lw(Hb, pb, Vb)))
+      dataCleared(tt, jt, bt) {
+        var dt;
+        const qt = Math.floor(tt),
+          Kt = Math.floor(jt),
+          Wt = Math.floor(bt);
+        return !0 === (null === (dt = this.chunkAt(qt, Kt, Wt)) || void 0 === dt ? void 0 : dt.dataCleared(Cj(qt, Kt, Wt)))
       }
-      isWalkThrough(bb) {
-        if (!Number.isInteger(bb) || bb < 0 || bb > 65535) return !1;
-        const wb = this.walkWords(),
-          Mb = bb >>> 5;
-        return Mb < wb.length && 1 === (wb[Mb] >>> (31 & bb) & 1)
+      isWalkThrough(tt) {
+        if (!Number.isInteger(tt) || tt < 0 || tt > 65535) return !1;
+        const jt = this.walkWords(),
+          bt = tt >>> 5;
+        return bt < jt.length && 1 === (jt[bt] >>> (31 & tt) & 1)
       }
       walkWords() {
-        const bb = this.memory().buffer;
-        var wb;
-        bb !== this.walkBuffer && (this.walkBuffer = bb, this.walk = null !== (wb = (0, tb.o)(Uint32Array, bb, this.walkPtr, this.walkLen, "the walk-through bits")) && void 0 !== wb ? wb : lw);
+        const tt = this.memory().buffer;
+        var jt;
+        tt !== this.walkBuffer && (this.walkBuffer = tt, this.walk = null !== (jt = (0, It.m)(Uint32Array, tt, this.walkPtr, this.walkLen, "the walk-through bits")) && void 0 !== jt ? jt : Qj);
         return this.walk
       }
-      chunkAt(bb, wb, Mb) {
-        if ((0 | bb) !== bb || (0 | wb) !== wb || (0 | Mb) !== Mb) return;
-        const eb = (0, yb.e)(bb >> Tb, wb >> Tb, Mb >> Tb);
-        return eb !== this.lastKey && (this.lastKey = eb, this.lastChunk = this.chunks.get(eb)), this.lastChunk
+      chunkAt(tt, jt, bt) {
+        if ((0 | tt) !== tt || (0 | jt) !== jt || (0 | bt) !== bt) return;
+        const dt = (0, ft.e)(tt >> At, jt >> At, bt >> At);
+        return dt !== this.lastKey && (this.lastKey = dt, this.lastChunk = this.chunks.get(dt)), this.lastChunk
       }
     }
-    var Ow = Mb(39744),
-      Uw = Mb(39047),
-      tw = Mb(39443),
-      Cw = Mb(37691),
-      Ew = Mb(37933),
-      Fw = Mb(35289),
-      Bw = Mb(40451),
-      sw = Mb(225);
-    const mw = ["ambient", "cars", "crowd", "customGame_horror", "dig", "fire", "fishing", "gameStart", "gunMisc", "gunPistol", "gunRifle", "gunSemiAutomatic", "gunShotgun", "gunSubmachineGun", "mobBear", "mobCat", "mobCow", "mobCrone", "mobDeer", "mobDog", "mobFennec", "mobGolem", "mobGorilla", "mobHorse", "mobKnight", "mobPig", "mobReaver", "mobSheep", "mobSkeleton", "mobStag", "mobStalker", "mobWarper", "mobWraith", "mobZombie", "note", "phoneAndMoney", "police", "randomBeep", "randomCannon", "randomCash", "randomExp", "randomFallsmall", "randomFire", "randomFirecracker", "randomItems", "randomLaugh", "randomMagic", "randomSplash", "rpg", "step", "survivalFactory", "town"],
-      hw = [
+    var Vj = bt(39977),
+      pj = bt(39297),
+      Ij = bt(39719),
+      Tj = bt(37864),
+      nj = bt(38155),
+      oj = bt(35406),
+      rj = bt(40600),
+      ij = bt(182);
+    const Rj = ["ambient", "cars", "crowd", "customGame_horror", "dig", "fire", "fishing", "gameStart", "gunMisc", "gunPistol", "gunRifle", "gunSemiAutomatic", "gunShotgun", "gunSubmachineGun", "mobBear", "mobCat", "mobCow", "mobCrone", "mobDeer", "mobDog", "mobFennec", "mobGolem", "mobGorilla", "mobHorse", "mobKnight", "mobPig", "mobReaver", "mobSheep", "mobSkeleton", "mobStag", "mobStalker", "mobWarper", "mobWraith", "mobZombie", "note", "phoneAndMoney", "police", "randomBeep", "randomCannon", "randomCash", "randomExp", "randomFallsmall", "randomFire", "randomFirecracker", "randomItems", "randomLaugh", "randomMagic", "randomSplash", "rpg", "step", "survivalFactory", "town"],
+      zj = [
         ["ZombieGrunt1", 33],
         ["ZombieGrunt2", 33],
         ["ZombieGrunt3", 33],
@@ -1385,23 +1385,23 @@ export const modules = {
         ["zapAccent1", 3],
         ["zapAccent2", 3]
       ],
-      zw = hw.map((bb => {
-        let [wb] = bb;
-        return wb
+      lj = zj.map((tt => {
+        let [jt] = tt;
+        return jt
       })),
-      Xw = Uint8Array.from(hw, (bb => {
-        let [, wb] = bb;
-        return wb
+      Bj = Uint8Array.from(zj, (tt => {
+        let [, jt] = tt;
+        return jt
       })),
-      xw = {
+      Yj = {
         semi_automatic: 11,
         submachine: 13,
         rifle: 10,
         pistol: 9,
         shotgun: 12
       },
-      jw = 8,
-      Kw = [
+      Nj = 8,
+      vj = [
         [20, 3],
         [23, 3],
         [26, 2],
@@ -1444,93 +1444,93 @@ export const modules = {
         [404, 9],
         [434, 4]
       ];
-    var rw = Mb(37634),
-      Rw = Mb(37659),
-      Dw = Mb(37687),
-      Yw = Mb(37653),
-      Zw = Mb(294);
-    class fw {
-      constructor(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Zw.b;
-        this.sound = bb, this.onError = wb, this.idle = Mb, this.queue = [], this.asked = new Set, this.cancelIdle = null, this.gen = 0, this.onIdle = bb => {
+    var Oj = bt(37825),
+      Sj = bt(37840),
+      Mj = bt(37856),
+      Hj = bt(37836),
+      cj = bt(242);
+    class sj {
+      constructor(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : cj.c;
+        this.sound = tt, this.onError = jt, this.idle = bt, this.queue = [], this.asked = new Set, this.cancelIdle = null, this.gen = 0, this.onIdle = tt => {
           this.cancelIdle = null;
           try {
-            if (bb.timeRemaining() >= 1) {
-              let bb = this.queue.shift();
-              for (; void 0 !== bb && !this.load(bb);) bb = this.queue.shift()
+            if (tt.timeRemaining() >= 1) {
+              let tt = this.queue.shift();
+              for (; void 0 !== tt && !this.load(tt);) tt = this.queue.shift()
             }
-          } catch (wb) {
-            this.onError(wb)
+          } catch (jt) {
+            this.onError(jt)
           } finally {
             this.schedule()
           }
         }
       }
-      preload(bb) {
-        const wb = [...bb].sort(((bb, wb) => bb - wb));
-        for (const Mb of wb) this.asked.has(Mb) || (this.asked.add(Mb), this.queue.push(Mb));
+      preload(tt) {
+        const jt = [...tt].sort(((tt, jt) => tt - jt));
+        for (const bt of jt) this.asked.has(bt) || (this.asked.add(bt), this.queue.push(bt));
         this.schedule()
       }
       cancel() {
-        var bb;
-        this.queue.length = 0, this.asked.clear(), this.gen++, null === (bb = this.cancelIdle) || void 0 === bb || bb.call(this), this.cancelIdle = null
+        var tt;
+        this.queue.length = 0, this.asked.clear(), this.gen++, null === (tt = this.cancelIdle) || void 0 === tt || tt.call(this), this.cancelIdle = null
       }
       schedule() {
         null === this.cancelIdle && this.queue.length > 0 && (this.cancelIdle = this.idle(this.onIdle))
       }
-      load(bb) {
-        const wb = this.sound(bb, !1),
-          Mb = this.sound(bb, !0),
-          [eb, Hb] = "unloaded" === wb.state() && "unloaded" !== Mb.state() ? [Mb, wb] : [wb, Mb],
-          pb = this.gen,
-          Vb = () => {
+      load(tt) {
+        const jt = this.sound(tt, !1),
+          bt = this.sound(tt, !0),
+          [dt, qt] = "unloaded" === jt.state() && "unloaded" !== bt.state() ? [bt, jt] : [jt, bt],
+          Kt = this.gen,
+          Wt = () => {
             try {
-              pb === this.gen && "unloaded" === Hb.state() && Hb.load()
-            } catch (bb) {
-              this.onError(bb)
+              Kt === this.gen && "unloaded" === qt.state() && qt.load()
+            } catch (tt) {
+              this.onError(tt)
             }
           },
-          gb = eb.state();
-        return "unloaded" === gb ? (eb.once("load", Vb), eb.load(), !0) : "unloaded" === Hb.state() && ("loading" === gb ? (eb.once("load", Vb), !1) : (Hb.load(), !0))
+          Dt = dt.state();
+        return "unloaded" === Dt ? (dt.once("load", Wt), dt.load(), !0) : "unloaded" === qt.state() && ("loading" === Dt ? (dt.once("load", Wt), !1) : (qt.load(), !0))
       }
     }
-    var Aw = Mb(42575);
+    var mj = bt(42732);
 
-    function Ww(bb) {
-      var wb;
-      const Mb = function(bb) {
-        let wb = 0,
-          Mb = zw.length;
-        for (; wb < Mb;) {
-          const eb = wb + Mb >>> 1;
-          zw[eb] < bb ? wb = eb + 1 : Mb = eb
+    function ej(tt) {
+      var jt;
+      const bt = function(tt) {
+        let jt = 0,
+          bt = lj.length;
+        for (; jt < bt;) {
+          const dt = jt + bt >>> 1;
+          lj[dt] < tt ? jt = dt + 1 : bt = dt
         }
-        return wb
-      }(bb);
-      if ("" === bb || null === (wb = zw[Mb]) || void 0 === wb || !wb.startsWith(bb)) return null;
-      if (zw[Mb] === bb) return [Mb, 1];
-      let eb = Mb + 1;
-      for (; eb < zw.length && zw[eb].startsWith(bb);) eb++;
-      return [Mb, eb - Mb]
+        return jt
+      }(tt);
+      if ("" === tt || null === (jt = lj[bt]) || void 0 === jt || !jt.startsWith(tt)) return null;
+      if (lj[bt] === tt) return [bt, 1];
+      let dt = bt + 1;
+      for (; dt < lj.length && lj[dt].startsWith(tt);) dt++;
+      return [bt, dt - bt]
     }
 
-    function Jw(bb) {
-      let [wb, Mb] = bb, eb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.random;
-      return 1 === Mb ? wb : wb + Math.floor(eb() * Mb)
+    function Uj(tt) {
+      let [jt, bt] = tt, dt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.random;
+      return 1 === bt ? jt : jt + Math.floor(dt() * bt)
     }
 
-    function Sw(bb) {
-      for (const wb of Kw)
-        if (wb[0] <= bb && bb < wb[0] + wb[1]) return wb;
+    function Gj(tt) {
+      for (const jt of vj)
+        if (jt[0] <= tt && tt < jt[0] + jt[1]) return jt;
       return null
     }
 
-    function Nw(bb) {
-      const wb = [];
-      for (let Mb = 0; Mb < Xw.length; Mb++) Xw[Mb] === bb && wb.push(Mb);
-      return wb
+    function xj(tt) {
+      const jt = [];
+      for (let bt = 0; bt < Bj.length; bt++) Bj[bt] === tt && jt.push(bt);
+      return jt
     }
-    const vw = {
+    const hj = {
         coneInnerAngle: 360,
         coneOuterAngle: 360,
         coneOuterGain: 0,
@@ -1539,20 +1539,20 @@ export const modules = {
         panningModel: "HRTF",
         rolloffFactor: 1
       },
-      Qw = sw.e.oF * sw.e.playerEyeToHeightRatio,
-      Gw = [0, 0, -1, 0, 1, 0],
-      qw = mw.indexOf("note");
+      Zj = ij.e.ao * ij.e.playerEyeToHeightRatio,
+      Pj = [0, 0, -1, 0, 1, 0],
+      uj = Rj.indexOf("note");
 
-    function aw(bb) {
-      return bb >= 0 ? Math.min(1, bb) : 0
+    function gj(tt) {
+      return tt >= 0 ? Math.min(1, tt) : 0
     }
-    class iw {
-      constructor(bb, wb, Mb, eb, Hb) {
-        this.group = bb, this.loudness = wb, this.startMs = Mb, this.howl = eb, this.host = Hb, this.id = 0, this.direct = !1
+    class Xj {
+      constructor(tt, jt, bt, dt, qt) {
+        this.group = tt, this.loudness = jt, this.startMs = bt, this.howl = dt, this.host = qt, this.id = 0, this.direct = !1
       }
       getDurationMs() {
-        const bb = this.host.alive(this.id);
-        return bb ? 1e3 * this.howl.duration(this.id) / bb.rate : 0
+        const tt = this.host.alive(this.id);
+        return tt ? 1e3 * this.howl.duration(this.id) / tt.rate : 0
       }
       isAlive() {
         return void 0 !== this.host.alive(this.id)
@@ -1564,1091 +1564,1091 @@ export const modules = {
         this.host.drop(this.id)
       }
     }
-    class uw {
-      constructor(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now(),
-          eb = arguments.length > 3 ? arguments[3] : void 0;
-        this.createHowl = bb, this.listener = wb, this.now = Mb, this.errors = 0, this.howls = new Map, this.live = new Map, this.core = new Map, this.level = 1, this.master = 1, this.pose = new Float64Array(9), this.nextPose = new Float64Array(9), this.posed = !1, this.loader = void 0, this.voices = new Yw.d, this.failed = new Set, this.started = new Set, this.voiceHost = {
-          alive: bb => this.aliveVoice(bb),
-          started: bb => this.started.has(bb),
-          drop: bb => {
-            var wb;
-            null === (wb = this.live.get(bb)) || void 0 === wb || wb.howl.stop(bb), this.forget(bb)
+    class Ej {
+      constructor(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now(),
+          dt = arguments.length > 3 ? arguments[3] : void 0;
+        this.createHowl = tt, this.listener = jt, this.now = bt, this.errors = 0, this.howls = new Map, this.live = new Map, this.core = new Map, this.level = 1, this.master = 1, this.pose = new Float64Array(9), this.nextPose = new Float64Array(9), this.posed = !1, this.loader = void 0, this.voices = new Hj.b, this.failed = new Set, this.started = new Set, this.voiceHost = {
+          alive: tt => this.aliveVoice(tt),
+          started: tt => this.started.has(tt),
+          drop: tt => {
+            var jt;
+            null === (jt = this.live.get(tt)) || void 0 === jt || jt.howl.stop(tt), this.forget(tt)
           }
         }, this.handlers = {
-          playSound: (bb, wb, Mb, eb, Hb, pb, Vb, gb, lb) => {
-            if (eb >= zw.length) return;
-            const Lb = 0 !== (Hb & Cb.Ud.Loop);
-            Hb & Cb.Ud.TwoD ? this.start(eb, !1, Vb, pb, gb, Lb, Sw(eb)) : this.startSpatial(eb, Vb, pb, gb, Lb, bb, wb, Mb, lb, this.earDistSq(bb, wb, Mb), Sw(eb))
+          playSound: (tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt) => {
+            if (dt >= lj.length) return;
+            const Ct = 0 !== (qt & Tt.de.Loop);
+            qt & Tt.de.TwoD ? this.start(dt, !1, Wt, Kt, Dt, Ct, Gj(dt)) : this.startSpatial(dt, Wt, Kt, Dt, Ct, tt, jt, bt, Qt, this.earDistSq(tt, jt, bt), Gj(dt))
           },
-          soundPos: (bb, wb, Mb, eb) => {
-            const Hb = this.core.get(eb);
-            var pb;
-            void 0 !== Hb && (null === (pb = this.live.get(Hb)) || void 0 === pb || pb.howl.pos(Mb, wb, bb, Hb))
+          soundPos: (tt, jt, bt, dt) => {
+            const qt = this.core.get(dt);
+            var Kt;
+            void 0 !== qt && (null === (Kt = this.live.get(qt)) || void 0 === Kt || Kt.howl.pos(bt, jt, tt, qt))
           },
-          soundSet: (bb, wb, Mb, eb) => {
-            const Hb = this.core.get(bb),
-              pb = void 0 === Hb ? void 0 : this.live.get(Hb);
-            void 0 !== Hb && pb && (this.setRel(Hb, wb), pb.rate = Mb, pb.howl.rate(Mb, Hb), pb.spatial && pb.howl.pannerAttr({
-              refDistance: eb
-            }, Hb))
+          soundSet: (tt, jt, bt, dt) => {
+            const qt = this.core.get(tt),
+              Kt = void 0 === qt ? void 0 : this.live.get(qt);
+            void 0 !== qt && Kt && (this.setRel(qt, jt), Kt.rate = bt, Kt.howl.rate(bt, qt), Kt.spatial && Kt.howl.pannerAttr({
+              refDistance: dt
+            }, qt))
           },
-          soundFade: (bb, wb, Mb, eb) => {
-            const Hb = this.core.get(bb);
-            void 0 !== Hb && this.fade(Hb, wb, Mb, 0 !== (eb & Cb.Td.StopAfter))
+          soundFade: (tt, jt, bt, dt) => {
+            const qt = this.core.get(tt);
+            void 0 !== qt && this.fade(qt, jt, bt, 0 !== (dt & Tt.ae.StopAfter))
           },
-          soundStop: bb => {
-            const wb = this.core.get(bb);
-            var Mb;
-            void 0 !== wb && (null === (Mb = this.live.get(wb)) || void 0 === Mb || Mb.howl.stop(wb), this.forget(wb))
+          soundStop: tt => {
+            const jt = this.core.get(tt);
+            var bt;
+            void 0 !== jt && (null === (bt = this.live.get(jt)) || void 0 === bt || bt.howl.stop(jt), this.forget(jt))
           },
           soundReset: () => {
             this.stopCore()
           }
-        }, this.loader = new fw(((bb, wb) => this.howl(bb, wb)), (bb => {
-          this.errors++, console.error("Audio preload failed", bb)
-        }), eb)
+        }, this.loader = new sj(((tt, jt) => this.howl(tt, jt)), (tt => {
+          this.errors++, console.error("Audio preload failed", tt)
+        }), dt)
       }
-      preload(bb) {
-        this.loader.preload(bb)
+      preload(tt) {
+        this.loader.preload(tt)
       }
       cancelPreload() {
         this.loader.cancel()
       }
       freeSoundsAfterGame() {
-        for (let bb = 0; bb < zw.length; bb++) {
-          if (Rw.d.has(mw[Xw[bb]])) continue;
-          const wb = [];
-          for (const Mb of [!1, !0]) {
-            const eb = dw(bb, Mb),
-              Hb = this.howls.get(eb);
-            void 0 !== Hb && "loading" !== Hb.state() && wb.push({
-              key: eb,
-              howl: Hb
+        for (let tt = 0; tt < lj.length; tt++) {
+          if (Sj.b.has(Rj[Bj[tt]])) continue;
+          const jt = [];
+          for (const bt of [!1, !0]) {
+            const dt = Fj(tt, bt),
+              qt = this.howls.get(dt);
+            void 0 !== qt && "loading" !== qt.state() && jt.push({
+              key: dt,
+              howl: qt
             })
           }
-          if (wb.some((bb => {
+          if (jt.some((tt => {
               let {
-                howl: wb
-              } = bb;
-              return "loaded" === wb.state()
+                howl: jt
+              } = tt;
+              return "loaded" === jt.state()
             })))
             for (const {
-                key: bb,
-                howl: Mb
+                key: tt,
+                howl: bt
               }
-              of wb) this.howls.delete(bb), "loaded" === Mb.state() ? (0, rw.d)(Mb) : Mb.unload()
+              of jt) this.howls.delete(tt), "loaded" === bt.state() ? (0, Oj.g)(bt) : bt.unload()
         }
       }
-      onAudioEvent(bb, wb, Mb, eb) {
-        if (bb < Cb.l.PlaySound || bb > Cb.l.SoundReset) return !1;
+      onAudioEvent(tt, jt, bt, dt) {
+        if (tt < Tt.p.PlaySound || tt > Tt.p.SoundReset) return !1;
         try {
-          return (0, Cb.de)(bb, wb, Mb, eb, this.handlers)
-        } catch (Hb) {
-          return this.errors++, console.error("Audio event failed", Hb), !0
+          return (0, Tt.me)(tt, jt, bt, dt, this.handlers)
+        } catch (qt) {
+          return this.errors++, console.error("Audio event failed", qt), !0
         }
       }
-      applyListener(bb) {
-        const wb = this.nextPose;
-        for (let eb = 0; eb < 3; eb++) wb[2 - eb] = Cb.t.listener(bb, 0, eb), wb[5 - eb] = Cb.t.forward(bb, 0, eb), wb[8 - eb] = Cb.t.up(bb, 0, eb);
-        0 === wb[3] && 0 === wb[4] && 0 === wb[5] && wb.set(this.posed ? this.pose.subarray(3) : Gw, 3);
-        for (let eb = 0; eb < 9; eb++)
-          if (!Number.isFinite(wb[eb])) return;
-        const Mb = this.pose;
+      applyListener(tt) {
+        const jt = this.nextPose;
+        for (let dt = 0; dt < 3; dt++) jt[2 - dt] = Tt.v.listener(tt, 0, dt), jt[5 - dt] = Tt.v.forward(tt, 0, dt), jt[8 - dt] = Tt.v.up(tt, 0, dt);
+        0 === jt[3] && 0 === jt[4] && 0 === jt[5] && jt.set(this.posed ? this.pose.subarray(3) : Pj, 3);
+        for (let dt = 0; dt < 9; dt++)
+          if (!Number.isFinite(jt[dt])) return;
+        const bt = this.pose;
         if (this.posed) {
-          let bb = !0;
-          for (let eb = 0; eb < 9 && bb; eb++) bb = wb[eb] === Mb[eb];
-          if (bb) return
+          let tt = !0;
+          for (let dt = 0; dt < 9 && tt; dt++) tt = jt[dt] === bt[dt];
+          if (tt) return
         }
-        this.listener.apply(wb) && (Mb.set(wb), this.posed = !0)
+        this.listener.apply(jt) && (bt.set(jt), this.posed = !0)
       }
-      playGame(bb, wb, Mb, eb, Hb, pb, Vb) {
-        const gb = Ww(bb);
-        if (null === gb) return Aw.d;
-        const lb = Jw(gb),
-          Lb = gb[1] > 1 ? gb : null;
-        if (!Mb) {
+      playGame(tt, jt, bt, dt, qt, Kt, Wt) {
+        const Dt = ej(tt);
+        if (null === Dt) return mj.d;
+        const Qt = Uj(Dt),
+          Ct = Dt[1] > 1 ? Dt : null;
+        if (!bt) {
           const {
-            howl: bb,
-            id: Mb
-          } = this.start(lb, !1, wb, 0, 1, Vb, Lb);
-          return this.gameSound(bb, Mb, !1)
+            howl: tt,
+            id: bt
+          } = this.start(Qt, !1, jt, 0, 1, Wt, Ct);
+          return this.gameSound(tt, bt, !1)
         }
-        const Ib = Mb[0],
-          Ob = Mb[1] + Qw,
-          Ub = Mb[2];
-        if (!Number.isFinite(Ib) || !Number.isFinite(Ob) || !Number.isFinite(Ub)) return Aw.d;
-        let tb;
-        if (eb) {
-          const bb = Ib - eb[0],
-            wb = Ob - eb[1],
-            Mb = Ub - eb[2];
-          if (tb = bb * bb + wb * wb + Mb * Mb, tb > Hb * Hb) return Aw.d
-        } else tb = this.earDistSq(Ib, Ob, Ub);
-        const Cb = this.startSpatial(lb, wb, 0, 1, Vb, Ib, Ob, Ub, pb, tb, Lb);
-        return Cb ? this.gameSound(Cb.howl, Cb.id, !0) : Aw.d
+        const Jt = bt[0],
+          Vt = bt[1] + Zj,
+          pt = bt[2];
+        if (!Number.isFinite(Jt) || !Number.isFinite(Vt) || !Number.isFinite(pt)) return mj.d;
+        let It;
+        if (dt) {
+          const tt = Jt - dt[0],
+            jt = Vt - dt[1],
+            bt = pt - dt[2];
+          if (It = tt * tt + jt * jt + bt * bt, It > qt * qt) return mj.d
+        } else It = this.earDistSq(Jt, Vt, pt);
+        const Tt = this.startSpatial(Qt, jt, 0, 1, Wt, Jt, Vt, pt, Kt, It, Ct);
+        return Tt ? this.gameSound(Tt.howl, Tt.id, !0) : mj.d
       }
-      setMaster(bb, wb) {
-        this.level = aw(bb);
-        const Mb = wb ? this.level : 0;
-        if (Mb !== this.master) {
-          this.master = Mb;
-          for (const [bb, wb] of this.live) wb.fadeMs = 0, wb.gain = wb.rel * this.master, wb.howl.volume(wb.gain, bb)
+      setMaster(tt, jt) {
+        this.level = gj(tt);
+        const bt = jt ? this.level : 0;
+        if (bt !== this.master) {
+          this.master = bt;
+          for (const [tt, jt] of this.live) jt.fadeMs = 0, jt.gain = jt.rel * this.master, jt.howl.volume(jt.gain, tt)
         }
       }
       stopCore() {
-        for (const wb of [...this.core.values()]) {
-          var bb;
-          null === (bb = this.live.get(wb)) || void 0 === bb || bb.howl.stop(wb)
+        for (const jt of [...this.core.values()]) {
+          var tt;
+          null === (tt = this.live.get(jt)) || void 0 === tt || tt.howl.stop(jt)
         }
         this.core.clear()
       }
       stopAll() {
         this.cancelPreload();
-        for (const [bb, wb] of [...this.live]) wb.howl.stop(bb), this.forget(bb);
+        for (const [tt, jt] of [...this.live]) jt.howl.stop(tt), this.forget(tt);
         this.core.clear()
       }
-      gameSound(bb, wb, Mb) {
-        const eb = {
-          stop: () => (this.live.has(wb) && bb.stop(wb), eb),
-          fade: (bb, Mb, Hb) => {
-            var pb, Vb;
-            const gb = this.level > 0 ? Mb / this.level : Mb > 0 && null !== (pb = null === (Vb = this.live.get(wb)) || void 0 === Vb ? void 0 : Vb.rel) && void 0 !== pb ? pb : 0;
-            return this.fade(wb, gb, Hb, !1), eb
+      gameSound(tt, jt, bt) {
+        const dt = {
+          stop: () => (this.live.has(jt) && tt.stop(jt), dt),
+          fade: (tt, bt, qt) => {
+            var Kt, Wt;
+            const Dt = this.level > 0 ? bt / this.level : bt > 0 && null !== (Kt = null === (Wt = this.live.get(jt)) || void 0 === Wt ? void 0 : Wt.rel) && void 0 !== Kt ? Kt : 0;
+            return this.fade(jt, Dt, qt, !1), dt
           },
-          rate: Mb => {
-            const Hb = this.live.get(wb);
-            return Hb && (Hb.rate = function(bb) {
-              return bb > 0 && bb < 1 / 0 ? bb : 1
-            }(Mb), bb.rate(Hb.rate, wb)), eb
+          rate: bt => {
+            const qt = this.live.get(jt);
+            return qt && (qt.rate = function(tt) {
+              return tt > 0 && tt < 1 / 0 ? tt : 1
+            }(bt), tt.rate(qt.rate, jt)), dt
           },
           getVolume: () => {
-            var bb, Mb;
-            return (null !== (bb = null === (Mb = this.live.get(wb)) || void 0 === Mb ? void 0 : Mb.rel) && void 0 !== bb ? bb : 0) * this.level
+            var tt, bt;
+            return (null !== (tt = null === (bt = this.live.get(jt)) || void 0 === bt ? void 0 : bt.rel) && void 0 !== tt ? tt : 0) * this.level
           },
           getRelativeVolume: () => {
-            var bb, Mb;
-            return null !== (bb = null === (Mb = this.live.get(wb)) || void 0 === Mb ? void 0 : Mb.rel) && void 0 !== bb ? bb : 0
+            var tt, bt;
+            return null !== (tt = null === (bt = this.live.get(jt)) || void 0 === bt ? void 0 : bt.rel) && void 0 !== tt ? tt : 0
           },
-          setRelativeVolume: bb => (this.setRel(wb, bb), eb),
-          setPannerAttr: Hb => {
-            if (Mb && this.live.has(wb)) {
-              const Mb = {
-                ...vw,
-                refDistance: Cw.j
+          setRelativeVolume: tt => (this.setRel(jt, tt), dt),
+          setPannerAttr: qt => {
+            if (bt && this.live.has(jt)) {
+              const bt = {
+                ...hj,
+                refDistance: Tj.k
               };
-              for (const [bb, wb] of Object.entries(Hb)) "number" !== typeof wb && "string" !== typeof wb || (Mb[bb] = wb);
-              bb.pannerAttr({
-                coneOuterAngle: Mb.coneOuterAngle
-              }, wb), bb.pannerAttr(Mb, wb)
+              for (const [tt, jt] of Object.entries(qt)) "number" !== typeof jt && "string" !== typeof jt || (bt[tt] = jt);
+              tt.pannerAttr({
+                coneOuterAngle: bt.coneOuterAngle
+              }, jt), tt.pannerAttr(bt, jt)
             }
-            return eb
+            return dt
           },
-          setPosition: Hb => (Mb && this.live.has(wb) && Number.isFinite(Hb[0] + Hb[1] + Hb[2]) && bb.pos(Hb[2], Hb[1], Hb[0], wb), eb)
+          setPosition: qt => (bt && this.live.has(jt) && Number.isFinite(qt[0] + qt[1] + qt[2]) && tt.pos(qt[2], qt[1], qt[0], jt), dt)
         };
-        return eb
+        return dt
       }
-      startSpatial(bb, wb, Mb, eb, Hb, pb, Vb, gb, lb, Lb, Ib) {
-        const Ob = this.howl(bb, !0);
-        let Ub = null;
-        if (!Hb) {
-          if (this.failed.has(Ob)) return null;
-          const Mb = Xw[bb] === qw ? null : (0, Yw.i)(zw[bb]),
-            eb = (0, Yw.f)(aw(wb), Math.sqrt(Lb), lb);
-          if (Ub = new iw(Mb, eb, this.now(), Ob, this.voiceHost), !this.voices.admit(Ub)) return null
+      startSpatial(tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt, Ct, Jt) {
+        const Vt = this.howl(tt, !0);
+        let pt = null;
+        if (!qt) {
+          if (this.failed.has(Vt)) return null;
+          const bt = Bj[tt] === uj ? null : (0, Hj.g)(lj[tt]),
+            dt = (0, Hj.c)(gj(jt), Math.sqrt(Ct), Qt);
+          if (pt = new Xj(bt, dt, this.now(), Vt, this.voiceHost), !this.voices.admit(pt)) return null
         }
-        const tb = this.start(bb, !0, wb, Mb, eb, Hb, Ib);
-        return Ub && (Ub.id = tb.id, Ub.direct = "loaded" === Ob.state() && !Ob._playLock), Ob.pannerAttr({
+        const It = this.start(tt, !0, jt, bt, dt, qt, Jt);
+        return pt && (pt.id = It.id, pt.direct = "loaded" === Vt.state() && !Vt._playLock), Vt.pannerAttr({
           coneOuterAngle: 360
-        }, tb.id), Ob.pannerAttr({
-          ...vw,
-          refDistance: lb
-        }, tb.id), Ob.pos(gb, Vb, pb, tb.id), !Hb && this.posed && (0, Dw.e)() && (0, Dw.d)(mw[Xw[bb]], zw[bb], pb - this.pose[2], gb - this.pose[0]), tb
+        }, It.id), Vt.pannerAttr({
+          ...hj,
+          refDistance: Qt
+        }, It.id), Vt.pos(Dt, Wt, Kt, It.id), !qt && this.posed && (0, Mj.f)() && (0, Mj.e)(Rj[Bj[tt]], lj[tt], Kt - this.pose[2], Dt - this.pose[0]), It
       }
-      aliveVoice(bb) {
-        const wb = this.live.get(bb);
-        if (!wb) return;
-        const Mb = wb.howl._soundById(bb);
-        if (Mb && !Mb._ended) return wb;
-        this.forget(bb)
+      aliveVoice(tt) {
+        const jt = this.live.get(tt);
+        if (!jt) return;
+        const bt = jt.howl._soundById(tt);
+        if (bt && !bt._ended) return jt;
+        this.forget(tt)
       }
-      earDistSq(bb, wb, Mb) {
+      earDistSq(tt, jt, bt) {
         if (!this.posed) return 0;
-        const eb = bb - this.pose[2],
-          Hb = wb - this.pose[1],
-          pb = Mb - this.pose[0];
-        return eb * eb + Hb * Hb + pb * pb
+        const dt = tt - this.pose[2],
+          qt = jt - this.pose[1],
+          Kt = bt - this.pose[0];
+        return dt * dt + qt * qt + Kt * Kt
       }
-      start(bb, wb, Mb, eb, Hb, pb, Vb) {
-        const gb = aw(Mb),
-          lb = this.howl(bb, wb);
-        "unloaded" === lb.state() && (lb.load(), null !== Vb && this.loadPick(Vb, wb));
-        const Lb = lb.play(rw.b),
-          Ib = gb * this.master;
-        return lb.volume(Ib, Lb), this.live.set(Lb, {
-          howl: lb,
-          rel: gb,
-          gain: Ib,
-          fadeFrom: Ib,
+      start(tt, jt, bt, dt, qt, Kt, Wt) {
+        const Dt = gj(bt),
+          Qt = this.howl(tt, jt);
+        "unloaded" === Qt.state() && (Qt.load(), null !== Wt && this.loadPick(Wt, jt));
+        const Ct = Qt.play(Oj.d),
+          Jt = Dt * this.master;
+        return Qt.volume(Jt, Ct), this.live.set(Ct, {
+          howl: Qt,
+          rel: Dt,
+          gain: Jt,
+          fadeFrom: Jt,
           fadeAt: 0,
           fadeMs: 0,
-          rate: Hb,
-          handle: eb,
-          spatial: wb,
+          rate: qt,
+          handle: dt,
+          spatial: jt,
           stopTimer: void 0
-        }), 0 !== eb && this.core.set(eb, Lb), 1 !== Hb && lb.rate(Hb, Lb), pb && lb.loop(!0, Lb), {
-          howl: lb,
-          id: Lb
+        }), 0 !== dt && this.core.set(dt, Ct), 1 !== qt && Qt.rate(qt, Ct), Kt && Qt.loop(!0, Ct), {
+          howl: Qt,
+          id: Ct
         }
       }
-      loadPick(bb, wb) {
-        let [Mb, eb] = bb;
-        for (let pb = Mb; pb < Mb + eb; pb++) {
-          var Hb;
-          const bb = this.howl(pb, wb);
-          "unloaded" === bb.state() && "loading" !== (null === (Hb = this.howls.get(dw(pb, !wb))) || void 0 === Hb ? void 0 : Hb.state()) && bb.load()
+      loadPick(tt, jt) {
+        let [bt, dt] = tt;
+        for (let Kt = bt; Kt < bt + dt; Kt++) {
+          var qt;
+          const tt = this.howl(Kt, jt);
+          "unloaded" === tt.state() && "loading" !== (null === (qt = this.howls.get(Fj(Kt, !jt))) || void 0 === qt ? void 0 : qt.state()) && tt.load()
         }
       }
-      howl(bb, wb) {
-        const Mb = dw(bb, wb);
-        let eb = this.howls.get(Mb);
-        if (!eb) {
-          const Hb = this.createHowl(zw[bb], wb);
-          Hb.on("end", (bb => {
-            Hb.loop(bb) || this.forget(bb)
-          })), Hb.on("stop", (bb => {
-            this.forget(bb)
-          })), Hb.on("play", (bb => {
-            this.live.has(bb) && this.started.add(bb)
-          })), Hb.on("loaderror", (bb => {
-            if ("loaded" !== Hb.state()) {
-              this.failed.add(Hb);
-              for (const [bb, wb] of this.live) wb.howl === Hb && this.forget(bb)
-            } else "number" === typeof bb && this.forget(bb)
-          })), this.howls.set(Mb, Hb), eb = Hb
+      howl(tt, jt) {
+        const bt = Fj(tt, jt);
+        let dt = this.howls.get(bt);
+        if (!dt) {
+          const qt = this.createHowl(lj[tt], jt);
+          qt.on("end", (tt => {
+            qt.loop(tt) || this.forget(tt)
+          })), qt.on("stop", (tt => {
+            this.forget(tt)
+          })), qt.on("play", (tt => {
+            this.live.has(tt) && this.started.add(tt)
+          })), qt.on("loaderror", (tt => {
+            if ("loaded" !== qt.state()) {
+              this.failed.add(qt);
+              for (const [tt, jt] of this.live) jt.howl === qt && this.forget(tt)
+            } else "number" === typeof tt && this.forget(tt)
+          })), this.howls.set(bt, qt), dt = qt
         }
-        return eb
+        return dt
       }
-      setRel(bb, wb) {
-        const Mb = this.live.get(bb);
-        Mb && (Pw(Mb), Mb.fadeMs = 0, Mb.rel = aw(wb), Mb.gain = Mb.rel * this.master, Mb.howl.volume(Mb.gain, bb))
+      setRel(tt, jt) {
+        const bt = this.live.get(tt);
+        bt && (yj(bt), bt.fadeMs = 0, bt.rel = gj(jt), bt.gain = bt.rel * this.master, bt.howl.volume(bt.gain, tt))
       }
-      fade(bb, wb, Mb, eb) {
-        const Hb = this.live.get(bb);
-        if (!Hb) return;
-        Pw(Hb);
+      fade(tt, jt, bt, dt) {
+        const qt = this.live.get(tt);
+        if (!qt) return;
+        yj(qt);
         const {
-          howl: pb
-        } = Hb, Vb = this.gainNow(Hb);
-        Hb.rel = aw(wb), Hb.gain = Hb.rel * this.master;
-        const gb = Mb > 0 ? Math.min(Mb, 65535) : 0,
-          lb = 0 === gb || Vb === Hb.gain;
-        Hb.fadeMs = lb ? 0 : gb, lb ? pb.volume(Hb.gain, bb) : (Hb.fadeFrom = Vb, Hb.fadeAt = this.now(), pb.fade(Vb, Hb.gain, gb, bb)), eb && (lb ? pb.stop(bb) : Hb.stopTimer = setTimeout((() => {
-          Hb.stopTimer = void 0, pb.stop(bb)
-        }), gb))
+          howl: Kt
+        } = qt, Wt = this.gainNow(qt);
+        qt.rel = gj(jt), qt.gain = qt.rel * this.master;
+        const Dt = bt > 0 ? Math.min(bt, 65535) : 0,
+          Qt = 0 === Dt || Wt === qt.gain;
+        qt.fadeMs = Qt ? 0 : Dt, Qt ? Kt.volume(qt.gain, tt) : (qt.fadeFrom = Wt, qt.fadeAt = this.now(), Kt.fade(Wt, qt.gain, Dt, tt)), dt && (Qt ? Kt.stop(tt) : qt.stopTimer = setTimeout((() => {
+          qt.stopTimer = void 0, Kt.stop(tt)
+        }), Dt))
       }
-      gainNow(bb) {
-        if (bb.fadeMs > 0) {
-          const wb = (this.now() - bb.fadeAt) / bb.fadeMs;
-          if (wb < 1) return bb.fadeFrom + (bb.gain - bb.fadeFrom) * Math.max(0, wb);
-          bb.fadeMs = 0
+      gainNow(tt) {
+        if (tt.fadeMs > 0) {
+          const jt = (this.now() - tt.fadeAt) / tt.fadeMs;
+          if (jt < 1) return tt.fadeFrom + (tt.gain - tt.fadeFrom) * Math.max(0, jt);
+          tt.fadeMs = 0
         }
-        return bb.gain
+        return tt.gain
       }
-      forget(bb) {
-        this.started.delete(bb);
-        const wb = this.live.get(bb);
-        wb && (Pw(wb), this.live.delete(bb), 0 !== wb.handle && this.core.get(wb.handle) === bb && this.core.delete(wb.handle))
+      forget(tt) {
+        this.started.delete(tt);
+        const jt = this.live.get(tt);
+        jt && (yj(jt), this.live.delete(tt), 0 !== jt.handle && this.core.get(jt.handle) === tt && this.core.delete(jt.handle))
       }
     }
 
-    function dw(bb, wb) {
-      return 2 * bb + (wb ? 1 : 0)
+    function Fj(tt, jt) {
+      return 2 * tt + (jt ? 1 : 0)
     }
 
-    function Pw(bb) {
-      void 0 !== bb.stopTimer && (clearTimeout(bb.stopTimer), bb.stopTimer = void 0)
+    function yj(tt) {
+      void 0 !== tt.stopTimer && (clearTimeout(tt.stopTimer), tt.stopTimer = void 0)
     }
-    var nw = Mb(42272),
-      yw = Mb(40457);
-    class ow {
-      constructor(bb, wb, Mb, eb) {
-        this.key = bb, this.model = wb, this.host = eb, this.qO = void 0, this.records = void 0, this.origin = [0, 0, 0], this.count = 0, this.BVb = Number.NaN, this.sentOrigin = [Number.NaN, Number.NaN, Number.NaN], this.dirtyList = [], this.isDirty = void 0, this.tail = void 0, this.tailView = void 0, this.tailCut = new Uint8Array(0), this.made = !1, this.BC = !1, this.qO = Math.max(1, Math.ceil(Mb)), this.records = new Float32Array(this.qO * Ow.e), this.isDirty = new Uint8Array(this.qO), this.tail = new Uint8Array(this.qO * Cb.jc.Bytes), this.tailView = new DataView(this.tail.buffer), this.make(eb.cmd())
+    var Lj = bt(42454),
+      kj = bt(40604);
+    class fj {
+      constructor(tt, jt, bt, dt) {
+        this.key = tt, this.model = jt, this.host = dt, this.EJ = void 0, this.records = void 0, this.origin = [0, 0, 0], this.count = 0, this.sWt = Number.NaN, this.sentOrigin = [Number.NaN, Number.NaN, Number.NaN], this.dirtyList = [], this.isDirty = void 0, this.tail = void 0, this.tailView = void 0, this.tailCut = new Uint8Array(0), this.made = !1, this.iI = !1, this.EJ = Math.max(1, Math.ceil(bt)), this.records = new Float32Array(this.EJ * Vj.b), this.isDirty = new Uint8Array(this.EJ), this.tail = new Uint8Array(this.EJ * Tt.Cc.Bytes), this.tailView = new DataView(this.tail.buffer), this.make(dt.cmd())
       }
-      setOrigin(bb, wb, Mb) {
-        this.origin[0] = bb, this.origin[1] = wb, this.origin[2] = Mb
+      setOrigin(tt, jt, bt) {
+        this.origin[0] = tt, this.origin[1] = jt, this.origin[2] = bt
       }
-      markDirty(bb) {
-        !this.BC && bb >= 0 && bb < this.qO && bb < Cb.jc.Max && this.JC(bb, bb + 1)
+      markDirty(tt) {
+        !this.iI && tt >= 0 && tt < this.EJ && tt < Tt.Cc.Max && this.xI(tt, tt + 1)
       }
-      commit(bb) {
-        if (this.BC) return;
-        (bb = Math.min(Math.max(Math.floor(bb), 0), this.qO, Cb.jc.Max)) > this.count && this.JC(this.count, bb), this.count = bb;
+      commit(tt) {
+        if (this.iI) return;
+        (tt = Math.min(Math.max(Math.floor(tt), 0), this.EJ, Tt.Cc.Max)) > this.count && this.xI(this.count, tt), this.count = tt;
         const {
-          origin: wb,
-          sentOrigin: Mb,
-          dirtyList: eb
-        } = this, Hb = this.BVb !== bb, pb = Mb[0] !== wb[0] || Mb[1] !== wb[1] || Mb[2] !== wb[2];
-        if (0 === eb.length && !Hb && !pb) return;
-        const Vb = this.host.cmd();
-        if (!Vb || !this.make(Vb)) return;
-        const gb = eb.length,
+          origin: jt,
+          sentOrigin: bt,
+          dirtyList: dt
+        } = this, qt = this.sWt !== tt, Kt = bt[0] !== jt[0] || bt[1] !== jt[1] || bt[2] !== jt[2];
+        if (0 === dt.length && !qt && !Kt) return;
+        const Wt = this.host.cmd();
+        if (!Wt || !this.make(Wt)) return;
+        const Dt = dt.length,
           {
-            records: lb,
-            tailView: Lb
+            records: Qt,
+            tailView: Ct
           } = this;
-        for (let Ib = 0; Ib < gb; Ib++) {
-          const bb = eb[Ib],
-            wb = bb * Ow.e,
-            Mb = Ib * Cb.jc.Bytes,
-            Hb = 0 !== lb[wb + Ow.h] ? Cb.jc.Hidden : 0;
-          Lb.setUint32(Mb, (bb | Hb) >>> 0, !0), Lb.setFloat32(Mb + 4, lb[wb], !0), Lb.setFloat32(Mb + 8, lb[wb + 1], !0), Lb.setFloat32(Mb + 12, lb[wb + 2], !0)
+        for (let Jt = 0; Jt < Dt; Jt++) {
+          const tt = dt[Jt],
+            jt = tt * Vj.b,
+            bt = Jt * Tt.Cc.Bytes,
+            qt = 0 !== Qt[jt + Vj.d] ? Tt.Cc.Hidden : 0;
+          Ct.setUint32(bt, (tt | qt) >>> 0, !0), Ct.setFloat32(bt + 4, Qt[jt], !0), Ct.setFloat32(bt + 8, Qt[jt + 1], !0), Ct.setFloat32(bt + 12, Qt[jt + 2], !0)
         }
-        if ((0, Cb.Je)(Vb, 0, this.key, bb, wb, gb, this.tailOf(gb))) {
-          for (let bb = 0; bb < gb; bb++) this.isDirty[eb[bb]] = 0;
-          eb.length = 0, this.BVb = bb, Mb[0] = wb[0], Mb[1] = wb[1], Mb[2] = wb[2]
+        if ((0, Tt.Re)(Wt, 0, this.key, tt, jt, Dt, this.tailOf(Dt))) {
+          for (let tt = 0; tt < Dt; tt++) this.isDirty[dt[tt]] = 0;
+          dt.length = 0, this.sWt = tt, bt[0] = jt[0], bt[1] = jt[1], bt[2] = jt[2]
         }
       }
-      grow(bb) {
-        (bb = Math.ceil(bb)) <= this.qO || this.BC || (this.records = (0, yw.c)(this.records, new Float32Array(bb * Ow.e)), this.isDirty = (0, yw.c)(this.isDirty, new Uint8Array(bb)), this.tail = new Uint8Array(bb * Cb.jc.Bytes), this.tailView = new DataView(this.tail.buffer), this.qO = bb)
+      grow(tt) {
+        (tt = Math.ceil(tt)) <= this.EJ || this.iI || (this.records = (0, kj.e)(this.records, new Float32Array(tt * Vj.b)), this.isDirty = (0, kj.e)(this.isDirty, new Uint8Array(tt)), this.tail = new Uint8Array(tt * Tt.Cc.Bytes), this.tailView = new DataView(this.tail.buffer), this.EJ = tt)
       }
       dispose() {
-        this.BC || (this.BC = !0, this.host.BC(this, this.made ? this.key : null))
+        this.iI || (this.iI = !0, this.host.iI(this, this.made ? this.key : null))
       }
-      make(bb) {
-        if (!this.made && bb) {
+      make(tt) {
+        if (!this.made && tt) {
           const {
-            item: wb,
-            scale: Mb,
-            yaw: eb
+            item: jt,
+            scale: bt,
+            yaw: dt
           } = this.model;
-          this.made = (0, Cb.Pe)(bb, 0, this.key, wb, Mb, eb)
+          this.made = (0, Tt.Ve)(tt, 0, this.key, jt, bt, dt)
         }
         return this.made
       }
-      tailOf(bb) {
-        const wb = bb * Cb.jc.Bytes;
-        return this.tailCut.buffer === this.tail.buffer && this.tailCut.length === wb || (this.tailCut = this.tail.subarray(0, wb)), this.tailCut
+      tailOf(tt) {
+        const jt = tt * Tt.Cc.Bytes;
+        return this.tailCut.buffer === this.tail.buffer && this.tailCut.length === jt || (this.tailCut = this.tail.subarray(0, jt)), this.tailCut
       }
-      JC(bb, wb) {
+      xI(tt, jt) {
         const {
-          dirtyList: Mb,
-          isDirty: eb
+          dirtyList: bt,
+          isDirty: dt
         } = this;
-        for (let Hb = bb; Hb < wb; Hb++) 0 === eb[Hb] && (eb[Hb] = 1, Mb.push(Hb))
+        for (let qt = tt; qt < jt; qt++) 0 === dt[qt] && (dt[qt] = 1, bt.push(qt))
       }
     }
-    var Tw = Mb(655),
-      kw = Mb(45181);
-    const bM = new TextEncoder,
-      wM = new Uint8Array(0),
-      MM = [0, 0, 0];
-    class eM {
-      constructor(bb, wb) {
+    var wj = bt(637),
+      Aj = bt(45300);
+    const tb = new TextEncoder,
+      jb = new Uint8Array(0),
+      bb = [0, 0, 0];
+    class db {
+      constructor(tt, jt) {
         this.keys = 0, this.live = new Set, this.owing = new Set, this.host = void 0, this.host = {
-          cmd: bb,
-          serverId: wb,
-          owes: bb => {
-            this.owing.add(bb)
+          cmd: tt,
+          serverId: jt,
+          owes: tt => {
+            this.owing.add(tt)
           },
-          settled: (bb, wb) => {
-            this.owing.delete(bb), wb && this.live.delete(bb)
+          settled: (tt, jt) => {
+            this.owing.delete(tt), jt && this.live.delete(tt)
           }
         }
       }
-      create(bb, wb) {
-        return Mb = bb, Tw.n.includes(Mb) ? this.add({
-          lifeform: Ib.j.indexOf(bb)
-        }, wb) : null;
-        var Mb
+      create(tt, jt) {
+        return bt = tt, wj.n.includes(bt) ? this.add({
+          lifeform: Jt.l.indexOf(tt)
+        }, jt) : null;
+        var bt
       }
-      createCosmetic(bb, wb) {
-        const Mb = kw.COSMETIC_MODEL_KEYS.get(bb);
-        return void 0 === Mb ? null : this.add({
-          attachment: Mb
-        }, wb)
+      createCosmetic(tt, jt) {
+        const bt = Aj.COSMETIC_MODEL_KEYS.get(tt);
+        return void 0 === bt ? null : this.add({
+          attachment: bt
+        }, jt)
       }
-      add(bb, wb) {
-        const Mb = new HM(++this.keys, bb, wb, this.host);
-        return this.live.add(Mb), Mb
+      add(tt, jt) {
+        const bt = new qb(++this.keys, tt, jt, this.host);
+        return this.live.add(bt), bt
       }
       disposeAll() {
-        for (const bb of [...this.live]) bb.dispose()
+        for (const tt of [...this.live]) tt.dispose()
       }
       flush() {
         if (0 === this.owing.size) return;
-        const bb = this.host.cmd();
-        for (const wb of this.owing)
-          if (!wb.sync(bb)) return
+        const tt = this.host.cmd();
+        for (const jt of this.owing)
+          if (!jt.sync(tt)) return
       }
     }
-    class HM {
-      constructor(bb, wb, Mb, eb) {
-        this.key = bb, this.source = wb, this.scale = Mb, this.host = eb, this.feet = [0, 0, 0], this.yaw = 0, this.visible = !1, this.clip = null, this.clipBytes = wM, this.perch = null, this.owed = 1, this.BC = !1, this.sync()
+    class qb {
+      constructor(tt, jt, bt, dt) {
+        this.key = tt, this.source = jt, this.scale = bt, this.host = dt, this.feet = [0, 0, 0], this.yaw = 0, this.visible = !1, this.clip = null, this.clipBytes = jb, this.perch = null, this.owed = 1, this.iI = !1, this.sync()
       }
-      setPose(bb, wb) {
-        this.BC || (this.feet[0] = bb[0], this.feet[1] = bb[1], this.feet[2] = bb[2], this.yaw = wb, this.owed |= 2, this.sync())
+      setPose(tt, jt) {
+        this.iI || (this.feet[0] = tt[0], this.feet[1] = tt[1], this.feet[2] = tt[2], this.yaw = jt, this.owed |= 2, this.sync())
       }
-      setVisible(bb) {
-        this.BC || bb === this.visible || (this.visible = bb, this.owed |= 4, this.sync())
+      setVisible(tt) {
+        this.iI || tt === this.visible || (this.visible = tt, this.owed |= 4, this.sync())
       }
-      setClip(bb) {
-        this.BC || bb === this.clip || (this.clip = bb, this.clipBytes = null === bb ? wM : bM.encode(bb), this.owed |= 16, this.sync())
+      setClip(tt) {
+        this.iI || tt === this.clip || (this.clip = tt, this.clipBytes = null === tt ? jb : tb.encode(tt), this.owed |= 16, this.sync())
       }
-      setPerch(bb) {
-        this.BC || (this.perch = bb, this.owed |= 32, this.sync())
+      setPerch(tt) {
+        this.iI || (this.perch = tt, this.owed |= 32, this.sync())
       }
       dispose() {
-        this.BC || (this.BC = !0, this.owed = 1 & this.owed ? 0 : 8, this.sync())
+        this.iI || (this.iI = !0, this.owed = 1 & this.owed ? 0 : 8, this.sync())
       }
       sync() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.host.cmd();
-        return this.write(bb) ? (this.host.settled(this, this.BC), !0) : (this.host.owes(this), !1)
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.host.cmd();
+        return this.write(tt) ? (this.host.settled(this, this.iI), !0) : (this.host.owes(this), !1)
       }
-      write(bb) {
-        if (!bb) return this.owed = 0, !0;
+      write(tt) {
+        if (!tt) return this.owed = 0, !0;
         if (1 & this.owed) {
-          if (!("lifeform" in this.source ? (0, Cb.Ve)(bb, 0, this.key, this.source.lifeform, this.scale) : (0, Cb.pe)(bb, 0, this.key, this.source.attachment, this.scale))) return !1;
+          if (!("lifeform" in this.source ? (0, Tt._e)(tt, 0, this.key, this.source.lifeform, this.scale) : (0, Tt.we)(tt, 0, this.key, this.source.attachment, this.scale))) return !1;
           this.owed &= -2
         }
         const {
-          owed: wb,
-          perch: Mb
-        } = this, eb = (2 & wb ? Cb.Mc.Pose : 0) | (4 & wb ? Cb.Mc.Visible : 0) | (16 & wb ? Cb.Mc.Clip : 0) | (32 & wb ? Cb.Mc.Perch : 0);
-        if (0 !== eb) {
-          var Hb, pb;
-          if (!(0, Cb.Te)(bb, 0, this.key, eb, this.visible ? 1 : 0, Mb ? 1 : 0, this.feet, this.yaw, Mb ? this.host.serverId(Mb.IM) : 0, null !== (Hb = null === Mb || void 0 === Mb ? void 0 : Mb.offset) && void 0 !== Hb ? Hb : MM, null !== (pb = null === Mb || void 0 === Mb ? void 0 : Mb.yaw) && void 0 !== pb ? pb : 0, 16 & wb ? this.clipBytes : wM)) return !1;
+          owed: jt,
+          perch: bt
+        } = this, dt = (2 & jt ? Tt.$c.Pose : 0) | (4 & jt ? Tt.$c.Visible : 0) | (16 & jt ? Tt.$c.Clip : 0) | (32 & jt ? Tt.$c.Perch : 0);
+        if (0 !== dt) {
+          var qt, Kt;
+          if (!(0, Tt.Ye)(tt, 0, this.key, dt, this.visible ? 1 : 0, bt ? 1 : 0, this.feet, this.yaw, bt ? this.host.serverId(bt.pb) : 0, null !== (qt = null === bt || void 0 === bt ? void 0 : bt.offset) && void 0 !== qt ? qt : bb, null !== (Kt = null === bt || void 0 === bt ? void 0 : bt.yaw) && void 0 !== Kt ? Kt : 0, 16 & jt ? this.clipBytes : jb)) return !1;
           this.owed &= -55
         }
         if (8 & this.owed) {
-          if (!(0, Cb.Qe)(bb, 0, this.key)) return !1;
+          if (!(0, Tt.We)(tt, 0, this.key)) return !1;
           this.owed = 0
         }
         return !0
       }
     }
-    var pM = Mb(42673);
+    var Kb = bt(42828);
 
-    function VM(bb, wb, Mb, eb) {
-      return (0, pM.d)(), (0, Cb.zf)(bb, wb, Mb, eb)
+    function Wb(tt, jt, bt, dt) {
+      return (0, Kb.e)(), (0, Tt.If)(tt, jt, bt, dt)
     }
-    var gM = Mb(40473),
-      lM = Mb(42266),
-      LM = Mb(42685);
-    const IM = [0, 0, 0],
-      OM = [0, 0, 0],
-      UM = [0, 0, 0],
-      tM = [0, 0, 0],
-      CM = {
+    var Db = bt(40620),
+      ab = bt(42442),
+      Qb = bt(42839);
+    const Cb = [0, 0, 0],
+      Jb = [0, 0, 0],
+      Vb = [0, 0, 0],
+      pb = [0, 0, 0],
+      Ib = {
         origin: [0, 0, 0],
         direction: [0, 0, 1]
       },
-      EM = [0, 0, 0],
-      FM = [0, 0],
-      BM = [1, 1, 1],
-      sM = 1 / 3;
-    const mM = Uw.h;
+      Tb = [0, 0, 0],
+      nb = [0, 0],
+      ob = [1, 1, 1],
+      rb = 1 / 3;
+    const ib = pj.g;
 
-    function hM(bb) {
-      const wb = Uw.d[bb],
-        Mb = wb && Uw.h[wb.mainMultiblock];
-      return Mb && {
-        main: Mb,
-        x: wb.compX,
-        y: wb.compY,
-        z: wb.compZ
+    function Rb(tt) {
+      const jt = pj.c[tt],
+        bt = jt && pj.g[jt.mainMultiblock];
+      return bt && {
+        main: bt,
+        x: jt.compX,
+        y: jt.compY,
+        z: jt.compZ
       }
     }
 
-    function zM(bb) {
-      if (null === bb || void 0 === bb) return Cb.Sc;
-      const wb = +bb;
-      return Number.isInteger(wb) && wb >= -2147483648 && wb <= 2147483647 && String(wb) === String(bb) ? wb : Cb.Sc
+    function zb(tt) {
+      if (null === tt || void 0 === tt) return Tt.jd;
+      const jt = +tt;
+      return Number.isInteger(jt) && jt >= -2147483648 && jt <= 2147483647 && String(jt) === String(tt) ? jt : Tt.jd
     }
 
-    function XM(bb, wb, Mb) {
-      return (0, Cb.Lf)(bb, 0, wb, null !== Mb && void 0 !== Mb ? Mb : Number.NaN)
+    function lb(tt, jt, bt) {
+      return (0, Tt.Of)(tt, 0, jt, null !== bt && void 0 !== bt ? bt : Number.NaN)
     }
-    class xM {
-      constructor(bb) {
-        this.deps = bb, this.api = void 0, this.live = void 0, this.chunks = void 0, this.items = void 0, this.tables = void 0, this.meshKeys = 0, this.liveMeshes = new Set, this.poolKeys = 0, this.livePools = new Set, this.cameraTurn = new gM.d((() => this.tables.getClientOption("forcedCameraDirectionTransitionMs")), (bb => {
-          var wb, Mb;
-          null === (wb = (Mb = this.deps).setLocalOptions) || void 0 === wb || wb.call(Mb, bb)
-        })), this.mobModels = new eM((() => this.deps.cmd()), zM), this.owedFrees = [], this.pendingStyle = void 0, this.pendingFar = void 0, this.farSet = !1, this.routeMesh = 0, this.routeOffset = 0, this.routeLook = "", this.routeSlide = {
+    class Bb {
+      constructor(tt) {
+        this.deps = tt, this.api = void 0, this.live = void 0, this.chunks = void 0, this.items = void 0, this.tables = void 0, this.meshKeys = 0, this.liveMeshes = new Set, this.poolKeys = 0, this.livePools = new Set, this.cameraTurn = new Db.d((() => this.tables.getClientOption("forcedCameraDirectionTransitionMs")), (tt => {
+          var jt, bt;
+          null === (jt = (bt = this.deps).setLocalOptions) || void 0 === jt || jt.call(bt, tt)
+        })), this.mobModels = new db((() => this.deps.cmd()), zb), this.owedFrees = [], this.pendingStyle = void 0, this.pendingFar = void 0, this.farSet = !1, this.routeMesh = 0, this.routeOffset = 0, this.routeLook = "", this.routeSlide = {
           uvOffset: [0, 0]
         }, this.poolHost = {
           cmd: () => this.deps.cmd(),
-          BC: (bb, wb) => {
-            this.livePools.delete(bb), null !== wb && (this.owedFrees.push(wb), this.flushOwed())
+          iI: (tt, jt) => {
+            this.livePools.delete(tt), null !== jt && (this.owedFrees.push(jt), this.flushOwed())
           }
-        }, this.api = bb.api, this.live = bb.live, this.chunks = bb.chunks, this.items = bb.items, this.tables = bb.tables
+        }, this.api = tt.api, this.live = tt.live, this.chunks = tt.chunks, this.items = tt.items, this.tables = tt.tables
       }
-      isLocal(bb) {
-        return null !== bb && void 0 !== bb && +bb === this.api.localId
+      isLocal(tt) {
+        return null !== tt && void 0 !== tt && +tt === this.api.localId
       }
-      assertLocal(bb, wb) {
-        if (!this.isLocal(bb)) throw new Error(`Attempted to ${wb} for a player that is not the local player`)
+      assertLocal(tt, jt) {
+        if (!this.isLocal(tt)) throw new Error(`Attempted to ${jt} for a player that is not the local player`)
       }
-      Qm(bb) {
-        const wb = this.api.Qm(bb);
-        if (!wb) throw new Error(`Entity ${bb} has no replicated position`);
-        return wb
+      zB(tt) {
+        const jt = this.api.zB(tt);
+        if (!jt) throw new Error(`Entity ${tt} has no replicated position`);
+        return jt
       }
-      checkValid(bb) {
-        return !!this.deps.isSessionLive() && (null === bb || void 0 === bb || this.api.checkValid(bb))
+      checkValid(tt) {
+        return !!this.deps.isSessionLive() && (null === tt || void 0 === tt || this.api.checkValid(tt))
       }
-      isAlive(bb) {
-        return !1 !== this.api.isAlive(bb)
+      isAlive(tt) {
+        return !1 !== this.api.isAlive(tt)
       }
-      getItemStat(bb, wb, Mb) {
-        return this.isLocal(bb) || null !== bb && "Player" === this.api.getEntityType(bb) ? this.tables.getItemStat(wb, Mb) : this.tables.getDefaultItemStat(wb, Mb)
+      getItemStat(tt, jt, bt) {
+        return this.isLocal(tt) || null !== tt && "Player" === this.api.getEntityType(tt) ? this.tables.getItemStat(jt, bt) : this.tables.getDefaultItemStat(jt, bt)
       }
-      getClientOption(bb, wb) {
-        return this.assertLocal(bb, "get a client option"), this.tables.getClientOption(wb)
+      getClientOption(tt, jt) {
+        return this.assertLocal(tt, "get a client option"), this.tables.getClientOption(jt)
       }
-      openShop(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Mb = arguments.length > 2 ? arguments[2] : void 0;
-        this.assertLocal(bb, "open shop"), Vb.k.iI("showShopFromServer", {
-          toggle: wb,
-          Zw: Mb
+      openShop(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bt = arguments.length > 2 ? arguments[2] : void 0;
+        this.assertLocal(tt, "open shop"), Wt.k.kC("showShopFromServer", {
+          toggle: jt,
+          ej: bt
         }, !0)
       }
-      sendMessage(bb, wb, Mb) {
-        this.assertLocal(bb, "send a message");
-        const eb = "string" === typeof wb ? [{
-          str: wb,
-          style: Mb
-        }] : wb;
-        Vb.k.iI("chat", {
-          content: eb
+      sendMessage(tt, jt, bt) {
+        this.assertLocal(tt, "send a message");
+        const dt = "string" === typeof jt ? [{
+          str: jt,
+          style: bt
+        }] : jt;
+        Wt.k.kC("chat", {
+          content: dt
         }, !0)
       }
-      getEntityType(bb) {
-        return this.api.getEntityType(bb)
+      getEntityType(tt) {
+        return this.api.getEntityType(tt)
       }
-      getEntityName(bb) {
-        const wb = zM(bb);
-        return wb === Cb.Sc ? void 0 : (0, nw.l)(this.api, wb)
+      getEntityName(tt) {
+        const jt = zb(tt);
+        return jt === Tt.jd ? void 0 : (0, Lj.h)(this.api, jt)
       }
-      hasEffect(bb, wb) {
-        const Mb = zM(bb);
-        return Mb !== Cb.Sc && (0, nw.h)(this.api, Mb, wb)
+      hasEffect(tt, jt) {
+        const bt = zb(tt);
+        return bt !== Tt.jd && (0, Lj.g)(this.api, bt, jt)
       }
-      getMetaInfo(bb) {
-        return this.tables.getMetaInfo(bb)
+      getMetaInfo(tt) {
+        return this.tables.getMetaInfo(tt)
       }
-      getPlayerDbId(bb) {
-        return this.assertLocal(bb, "get a DB ID"), this.deps.playerDbId()
+      getPlayerDbId(tt) {
+        return this.assertLocal(tt, "get a DB ID"), this.deps.playerDbId()
       }
-      getBlockData(bb, wb, Mb) {
-        if (!this.chunks.dataCleared(bb, wb, Mb)) return (0, nw.e)(this.api, bb, wb, Mb)
+      getBlockData(tt, jt, bt) {
+        if (!this.chunks.dataCleared(tt, jt, bt)) return (0, Lj.e)(this.api, tt, jt, bt)
       }
-      jW(bb, wb, Mb, eb) {
-        this.setBlockId(bb, wb, Mb, this.tables.getItemId(eb))
+      WG(tt, jt, bt, dt) {
+        this.setBlockId(tt, jt, bt, this.tables.getItemId(dt))
       }
-      setOtherEntitySetting(bb, wb, Mb, eb) {
-        if (!this.isLocal(bb)) throw new Error("Attempted to set an other-entity setting for a player that is not the local player");
-        if (!Object.hasOwn(Cb.dd, Mb)) throw new Error(`Unknown other-entity setting ${Mb}`);
-        const Hb = Cb.dd[Mb],
-          pb = zM(wb);
-        if (pb === Cb.Sc || !this.deps.beforeWrite()) return;
-        const Vb = (0, vb.h)(eb);
-        if (Vb.length > 16384) throw new Error(`The other-entity setting ${Mb}'s value is over 16384 bytes`);
-        const gb = this.api.memoryView(Uint8Array, this.api.scratch(), Vb.length, "set_other_entity_setting's value");
-        gb && (gb.set(Vb), this.api.queries.setOtherEntitySetting(pb, Hb, Vb.length))
+      setOtherEntitySetting(tt, jt, bt, dt) {
+        if (!this.isLocal(tt)) throw new Error("Attempted to set an other-entity setting for a player that is not the local player");
+        if (!Object.hasOwn(Tt.ud, bt)) throw new Error(`Unknown other-entity setting ${bt}`);
+        const qt = Tt.ud[bt],
+          Kt = zb(jt);
+        if (Kt === Tt.jd || !this.deps.beforeWrite()) return;
+        const Wt = (0, Zt.f)(dt);
+        if (Wt.length > 16384) throw new Error(`The other-entity setting ${bt}'s value is over 16384 bytes`);
+        const Dt = this.api.memoryView(Uint8Array, this.api.scratch(), Wt.length, "set_other_entity_setting's value");
+        Dt && (Dt.set(Wt), this.api.queries.setOtherEntitySetting(Kt, qt, Wt.length))
       }
-      getPositionView(bb) {
-        return this.live.position(+bb)
+      getPositionView(tt) {
+        return this.live.position(+tt)
       }
-      readDrawnPosition(bb, wb) {
-        return this.api.readDrawnPosition(zM(bb), wb)
+      readDrawnPosition(tt, jt) {
+        return this.api.readDrawnPosition(zb(tt), jt)
       }
-      getDrawnHeading(bb) {
-        const wb = this.drawnEntity(bb);
-        if (!wb) return null;
-        if (1 === Cb.kb.headingIsDrawn(wb, 0)) return Cb.kb.heading(wb, 0);
-        const Mb = this.api.apiView;
-        return this.isLocal(bb) && 0 === (Cb.q.playerFlags(Mb, 0) & Cb.Ad.FreeCam) ? Cb.q.heading(Mb, 0) : null
+      getDrawnHeading(tt) {
+        const jt = this.drawnEntity(tt);
+        if (!jt) return null;
+        if (1 === Tt.zb.headingIsDrawn(jt, 0)) return Tt.zb.heading(jt, 0);
+        const bt = this.api.apiView;
+        return this.isLocal(tt) && 0 === (Tt.u.playerFlags(bt, 0) & Tt.Nd.FreeCam) ? Tt.u.heading(bt, 0) : null
       }
-      getDrawnEyeHeight(bb) {
-        const wb = this.drawnEntity(bb),
-          Mb = wb ? Cb.kb.eyeHeight(wb, 0) : 0;
-        return Mb > 0 ? Mb : null
+      getDrawnEyeHeight(tt) {
+        const jt = this.drawnEntity(tt),
+          bt = jt ? Tt.zb.eyeHeight(jt, 0) : 0;
+        return bt > 0 ? bt : null
       }
-      drawnEntity(bb) {
-        const wb = zM(bb);
-        return wb === Cb.Sc || this.api.queries.directorEntity(wb) < Cb.kb.BYTES ? null : this.api.scratchData(Cb.kb.BYTES, "the drawn DirectorEntity")
+      drawnEntity(tt) {
+        const jt = zb(tt);
+        return jt === Tt.jd || this.api.queries.directorEntity(jt) < Tt.zb.BYTES ? null : this.api.scratchData(Tt.zb.BYTES, "the drawn DirectorEntity")
       }
-      isEntityDrawn(bb) {
-        const wb = zM(bb);
-        return wb !== Cb.Sc && 1 === this.api.queries.entityDrawn(wb)
+      isEntityDrawn(tt) {
+        const jt = zb(tt);
+        return jt !== Tt.jd && 1 === this.api.queries.entityDrawn(jt)
       }
       getPlayerIds() {
-        return LM.f.ids()
+        return Qb.d.ids()
       }
-      getPlayerCosmetics(bb) {
-        var wb;
-        return null !== (wb = (0, LM.h)(bb)) && void 0 !== wb ? wb : null
+      getPlayerCosmetics(tt) {
+        var jt;
+        return null !== (jt = (0, Qb.g)(tt)) && void 0 !== jt ? jt : null
       }
       getLocalPlayerMovement() {
-        const bb = Cb.q.playerFlags(this.api.apiView, 0);
-        return 0 === (bb & Cb.Ad.Replay) && this.api.readDrawnPosition(this.api.localId, UM) ? {
-          onGround: 0 !== (bb & Cb.Ad.OnGround),
-          jumpHeld: 0 !== (bb & Cb.Ad.JumpHeld)
+        const tt = Tt.u.playerFlags(this.api.apiView, 0);
+        return 0 === (tt & Tt.Nd.Replay) && this.api.readDrawnPosition(this.api.localId, Vb) ? {
+          onGround: 0 !== (tt & Tt.Nd.OnGround),
+          jumpHeld: 0 !== (tt & Tt.Nd.JumpHeld)
         } : null
       }
       isLocalPlayerInVehicle() {
-        return (0, tw.v)(this.deps.localPhysicsType())
+        return (0, Ij.y)(this.deps.localPhysicsType())
       }
-      Leb(bb) {
-        return this.isLocal(bb) ? this.items.dg() : null
+      Ndt(tt) {
+        return this.isLocal(tt) ? this.items.ED() : null
       }
       getInventoryItems() {
         return this.items.playerItems()
       }
       getHeldGunInaccuracy() {
-        var bb, wb;
-        return "Gun" === (null === (bb = this.aliveHeld()) || void 0 === bb || null === (wb = bb.typeObj) || void 0 === wb ? void 0 : wb.type) ? this.items.inaccuracy : null
+        var tt, jt;
+        return "Gun" === (null === (tt = this.aliveHeld()) || void 0 === tt || null === (jt = tt.typeObj) || void 0 === jt ? void 0 : jt.type) ? this.items.inaccuracy : null
       }
       aliveHeld() {
-        return !1 === this.api.isAlive(this.api.localId) ? null : this.items.dg()
+        return !1 === this.api.isAlive(this.api.localId) ? null : this.items.ED()
       }
       isCrosshairShown() {
-        var bb, wb;
-        const Mb = (0, Ew.b)(eb.c.get("crosshairGameView"), eb.c.get("crosshairShownOverride"));
-        if (null !== Mb) return Mb;
-        const Hb = null === (bb = this.aliveHeld()) || void 0 === bb ? void 0 : bb.typeObj,
-          pb = "Gun" === (null === Hb || void 0 === Hb ? void 0 : Hb.type),
-          Vb = pb || !0 === (null === Hb || void 0 === Hb ? void 0 : Hb.showsAimingUi),
-          gb = 0 === (Cb.q.playerFlags(this.api.apiView, 0) & Cb.Ad.ZoomFirstPerson),
-          lb = null !== (wb = this.tables.getClientOption("gunshotOrigin")) && void 0 !== wb ? wb : null;
-        return (0, Ew.i)({
-          gun: pb,
-          aimable: Vb
-        }, gb, (0, Fw.e)(), lb)
+        var tt, jt;
+        const bt = (0, nj.b)(dt.e.get("crosshairGameView"), dt.e.get("crosshairShownOverride"));
+        if (null !== bt) return bt;
+        const qt = null === (tt = this.aliveHeld()) || void 0 === tt ? void 0 : tt.typeObj,
+          Kt = "Gun" === (null === qt || void 0 === qt ? void 0 : qt.type),
+          Wt = Kt || !0 === (null === qt || void 0 === qt ? void 0 : qt.showsAimingUi),
+          Dt = 0 === (Tt.u.playerFlags(this.api.apiView, 0) & Tt.Nd.ZoomFirstPerson),
+          Qt = null !== (jt = this.tables.getClientOption("gunshotOrigin")) && void 0 !== jt ? jt : null;
+        return (0, nj.e)({
+          gun: Kt,
+          aimable: Wt
+        }, Dt, (0, oj.c)(), Qt)
       }
-      setCrosshairShown(bb) {
-        eb.c.set({
-          crosshairShownOverride: bb
+      setCrosshairShown(tt) {
+        dt.e.set({
+          crosshairShownOverride: tt
         })
       }
-      getInventoryFreeSlotCount(bb) {
-        return this.isLocal(bb) ? this.items.freeSlots() : null
+      getInventoryFreeSlotCount(tt) {
+        return this.isLocal(tt) ? this.items.freeSlots() : null
       }
-      getSelectedInventorySlotI(bb) {
-        return this.isLocal(bb) ? this.items.selectedSlot : null
+      getSelectedInventorySlotI(tt) {
+        return this.isLocal(tt) ? this.items.selectedSlot : null
       }
-      getItemSlot(bb, wb) {
-        return this.isLocal(bb) ? this.items.slot(wb) : null
+      getItemSlot(tt, jt) {
+        return this.isLocal(tt) ? this.items.slot(jt) : null
       }
-      swapInventorySlots(bb, wb) {
-        return this.items.swap(bb, wb)
+      swapInventorySlots(tt, jt) {
+        return this.items.swap(tt, jt)
       }
-      isPlayerCrouching(bb) {
-        if (this.isLocal(bb)) return 0 !== (Cb.q.playerFlags(this.api.apiView, 0) & Cb.Ad.Crouching);
-        const wb = zM(bb);
-        return wb !== Cb.Sc && 1 === this.api.queries.entityCrouching(wb)
+      isPlayerCrouching(tt) {
+        if (this.isLocal(tt)) return 0 !== (Tt.u.playerFlags(this.api.apiView, 0) & Tt.Nd.Crouching);
+        const jt = zb(tt);
+        return jt !== Tt.jd && 1 === this.api.queries.entityCrouching(jt)
       }
       getMiningBlock() {
         return this.live.breakingPosition()
       }
       isMining() {
-        return 0 !== (Cb.q.playerFlags(this.api.apiView, 0) & Cb.Ad.AttemptingBreak)
+        return 0 !== (Tt.u.playerFlags(this.api.apiView, 0) & Tt.Nd.AttemptingBreak)
       }
       getTargetedBlock() {
-        return this.live.awb()
+        return this.live.Ajt()
       }
       getActionRay() {
-        const bb = this.api.apiView;
-        for (let wb = 0; wb < 3; wb++) CM.origin[wb] = Cb.q.pMb(bb, 0, wb), CM.direction[wb] = Cb.q.actionDir(bb, 0, wb);
-        return CM
+        const tt = this.api.apiView;
+        for (let jt = 0; jt < 3; jt++) Ib.origin[jt] = Tt.u.Ibt(tt, 0, jt), Ib.direction[jt] = Tt.u.actionDir(tt, 0, jt);
+        return Ib
       }
-      canModifyBlockAt(bb, wb, Mb) {
-        return 1 === this.api.queries.canModify(bb, wb, Mb)
+      canModifyBlockAt(tt, jt, bt) {
+        return 1 === this.api.queries.canModify(tt, jt, bt)
       }
-      isSolidToPlayerBlockId(bb) {
-        return this.tables.isSolidBlockId(bb) && !this.chunks.isWalkThrough(bb)
+      isSolidToPlayerBlockId(tt) {
+        return this.tables.isSolidBlockId(tt) && !this.chunks.isWalkThrough(tt)
       }
-      blockNameToBlockId(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.tables.blockNameToBlockId(bb, wb)
+      blockNameToBlockId(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.tables.blockNameToBlockId(tt, jt)
       }
-      blockIdToBlockName(bb) {
-        return this.tables.nameOfId(bb)
+      blockIdToBlockName(tt) {
+        return this.tables.nameOfId(tt)
       }
-      DMb(bb, wb, Mb, eb, Hb) {
-        return 1 === this.api.queries.terrainBlocked(eb, bb, wb, Mb, zM(null !== Hb && void 0 !== Hb ? Hb : null))
+      Xbt(tt, jt, bt, dt, qt) {
+        return 1 === this.api.queries.terrainBlocked(dt, tt, jt, bt, zb(null !== qt && void 0 !== qt ? qt : null))
       }
-      getChunkVersion(bb, wb, Mb) {
-        return this.chunks.version(bb, wb, Mb)
+      getChunkVersion(tt, jt, bt) {
+        return this.chunks.version(tt, jt, bt)
       }
-      scanBlocks(bb, wb, Mb, eb, Hb, pb, Vb, gb) {
-        return this.chunks.scan(bb, wb, Mb, eb, Hb, pb, Vb, gb)
+      scanBlocks(tt, jt, bt, dt, qt, Kt, Wt, Dt) {
+        return this.chunks.scan(tt, jt, bt, dt, qt, Kt, Wt, Dt)
       }
-      readColumnTops(bb, wb, Mb, eb, Hb, pb, Vb, gb, lb) {
-        this.chunks.columnTops(bb, wb, Mb, eb, Hb, pb, Vb, gb, lb)
+      readColumnTops(tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt) {
+        this.chunks.columnTops(tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt)
       }
-      isBlockInLoadedChunk(bb, wb, Mb) {
-        return this.chunks.isLoaded(bb, wb, Mb)
+      isBlockInLoadedChunk(tt, jt, bt) {
+        return this.chunks.isLoaded(tt, jt, bt)
       }
-      getBlockId(bb, wb, Mb) {
-        return this.chunks.Lg(bb, wb, Mb)
+      getBlockId(tt, jt, bt) {
+        return this.chunks.WD(tt, jt, bt)
       }
-      playSound(bb, wb, Mb, eb, Hb) {
-        let pb = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        if (!this.isLocal(bb)) return null;
-        const Vb = this.playSoundFrom(wb, Mb, Hb, pb);
-        return 1 === eb ? Vb : Vb.rate(eb)
+      playSound(tt, jt, bt, dt, qt) {
+        let Kt = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        if (!this.isLocal(tt)) return null;
+        const Wt = this.playSoundFrom(jt, bt, qt, Kt);
+        return 1 === dt ? Wt : Wt.rate(dt)
       }
-      preloadSounds(bb) {
-        var wb, Mb;
-        null === (wb = (Mb = this.deps).preloadSounds) || void 0 === wb || wb.call(Mb, bb)
+      preloadSounds(tt) {
+        var jt, bt;
+        null === (jt = (bt = this.deps).preloadSounds) || void 0 === jt || jt.call(bt, tt)
       }
-      playSoundFrom(bb, wb, Mb, eb) {
-        var Hb, pb;
-        const Vb = this.deps.playSound;
-        if (!Vb) return Aw.d;
-        const gb = null === Mb || void 0 === Mb ? void 0 : Mb.yM,
-          lb = null !== (Hb = null === Mb || void 0 === Mb ? void 0 : Mb.maxHearDist) && void 0 !== Hb ? Hb : Cw.f,
-          Lb = null !== (pb = null === Mb || void 0 === Mb ? void 0 : Mb.refDistance) && void 0 !== pb ? pb : Cw.j;
-        let Ib = null;
-        if (Array.isArray(gb)) IM[0] = gb[0], IM[1] = gb[1], IM[2] = gb[2], Ib = IM;
-        else if (void 0 !== gb && null !== gb) {
-          const bb = zM(gb);
-          if (!this.api.isLocal(bb)) {
-            if (!this.api.readPosition(bb, IM)) return Aw.d;
-            Ib = IM
+      playSoundFrom(tt, jt, bt, dt) {
+        var qt, Kt;
+        const Wt = this.deps.playSound;
+        if (!Wt) return mj.d;
+        const Dt = null === bt || void 0 === bt ? void 0 : bt.jd,
+          Qt = null !== (qt = null === bt || void 0 === bt ? void 0 : bt.maxHearDist) && void 0 !== qt ? qt : Tj.i,
+          Ct = null !== (Kt = null === bt || void 0 === bt ? void 0 : bt.refDistance) && void 0 !== Kt ? Kt : Tj.k;
+        let Jt = null;
+        if (Array.isArray(Dt)) Cb[0] = Dt[0], Cb[1] = Dt[1], Cb[2] = Dt[2], Jt = Cb;
+        else if (void 0 !== Dt && null !== Dt) {
+          const tt = zb(Dt);
+          if (!this.api.isLocal(tt)) {
+            if (!this.api.readPosition(tt, Cb)) return mj.d;
+            Jt = Cb
           }
         }
-        return Vb(bb, wb, Ib, Ib && this.ear(), lb, Lb, eb)
+        return Wt(tt, jt, Jt, Jt && this.ear(), Qt, Ct, dt)
       }
       ear() {
-        if (this.api.readPosition(this.api.localId, OM)) OM[1] += Qw;
+        if (this.api.readPosition(this.api.localId, Jb)) Jb[1] += Zj;
         else {
-          const bb = this.api.apiView;
-          if (0 === Cb.q.viewProj(bb, 0, 3) && 0 === Cb.q.viewProj(bb, 0, 7) && 0 === Cb.q.viewProj(bb, 0, 11)) return null;
-          for (let wb = 0; wb < 3; wb++) OM[wb] = Cb.q.eye(bb, 0, wb)
+          const tt = this.api.apiView;
+          if (0 === Tt.u.viewProj(tt, 0, 3) && 0 === Tt.u.viewProj(tt, 0, 7) && 0 === Tt.u.viewProj(tt, 0, 11)) return null;
+          for (let jt = 0; jt < 3; jt++) Jb[jt] = Tt.u.eye(tt, 0, jt)
         }
-        return Number.isFinite(OM[0] + OM[1] + OM[2]) ? OM : null
+        return Number.isFinite(Jb[0] + Jb[1] + Jb[2]) ? Jb : null
       }
-      setBlockId(bb, wb, Mb, eb) {
-        if (!Number.isInteger(eb) || eb < 0 || eb > 65535) throw new Error(`Invalid block id ${eb}`);
-        if (!this.deps.beforeWrite() || !this.chunks.isLoaded(bb, wb, Mb)) return;
-        const Hb = Math.floor(bb),
-          pb = Math.floor(wb),
-          Vb = Math.floor(Mb),
-          gb = this.predictedCells(Hb, pb, Vb, eb);
-        if (1 === this.api.queries.jW(Hb, pb, Vb, eb)) {
-          for (let bb = 0; bb < gb.length; bb += 5) this.chunks.setOverlay(gb[bb], gb[bb + 1], gb[bb + 2], gb[bb + 3], 1 === gb[bb + 4]);
+      setBlockId(tt, jt, bt, dt) {
+        if (!Number.isInteger(dt) || dt < 0 || dt > 65535) throw new Error(`Invalid block id ${dt}`);
+        if (!this.deps.beforeWrite() || !this.chunks.isLoaded(tt, jt, bt)) return;
+        const qt = Math.floor(tt),
+          Kt = Math.floor(jt),
+          Wt = Math.floor(bt),
+          Dt = this.predictedCells(qt, Kt, Wt, dt);
+        if (1 === this.api.queries.WG(qt, Kt, Wt, dt)) {
+          for (let tt = 0; tt < Dt.length; tt += 5) this.chunks.setOverlay(Dt[tt], Dt[tt + 1], Dt[tt + 2], Dt[tt + 3], 1 === Dt[tt + 4]);
           this.live.refreshTarget()
         }
       }
       particlesEnabled() {
         return this.deps.particles.enabled()
       }
-      createParticles(bb, wb) {
-        return this.deps.particles.create(bb, wb)
+      createParticles(tt, jt) {
+        return this.deps.particles.create(tt, jt)
       }
-      playParticleEffect(bb) {
-        this.deps.particles.playEffect(bb)
+      playParticleEffect(tt) {
+        this.deps.particles.playEffect(tt)
       }
-      burstParticlePreset(bb, wb, Mb) {
-        this.deps.particles.burstPreset(bb, wb, Mb)
+      burstParticlePreset(tt, jt, bt) {
+        this.deps.particles.burstPreset(tt, jt, bt)
       }
-      createGameMesh(bb, wb, Mb) {
-        const eb = ++this.meshKeys,
-          Hb = this.deps.cmd();
-        if (!Hb) return eb;
+      createGameMesh(tt, jt, bt) {
+        const dt = ++this.meshKeys,
+          qt = this.deps.cmd();
+        if (!qt) return dt;
         const {
-          look: pb,
-          colour: Vb
-        } = function(bb) {
-          switch (bb.kind) {
+          look: Kt,
+          colour: Wt
+        } = function(tt) {
+          switch (tt.kind) {
             case void 0:
             case "flatEmissive":
-              return bb.onTop ? {
-                look: Cb.Ub.FlatOnTop,
-                colour: [...bb.rgb, bb.alpha]
-              } : bb.opaque ? {
-                look: Cb.Ub.FlatOpaque,
-                colour: [...bb.rgb, 1]
+              return tt.onTop ? {
+                look: Tt.fc.FlatOnTop,
+                colour: [...tt.rgb, tt.alpha]
+              } : tt.opaque ? {
+                look: Tt.fc.FlatOpaque,
+                colour: [...tt.rgb, 1]
               } : {
-                look: Cb.Ub.Flat,
-                colour: [...bb.rgb, bb.alpha]
+                look: Tt.fc.Flat,
+                colour: [...tt.rgb, tt.alpha]
               };
             case "chevronPath":
               return {
-                look: Cb.Ub.Chevrons, colour: [...(0, Bw.e)(bb.colour), bb.alpha]
+                look: Tt.fc.Chevrons, colour: [...(0, rj.e)(tt.colour), tt.alpha]
               };
             case "furnaceFire":
               return {
-                look: Cb.Ub.FurnaceFire, colour: [1, 1, 1, 1]
+                look: Tt.fc.FurnaceFire, colour: [1, 1, 1, 1]
               }
           }
-        }(wb), gb = Math.floor(bb.positions.length / 3), lb = function(bb, wb) {
-          const Mb = Math.floor(bb.positions.length / 3),
-            eb = bb.indices.length,
-            Hb = Mb * (wb ? 5 : 3),
-            pb = new Uint8Array(4 * (Hb + eb)),
-            Vb = new DataView(pb.buffer);
-          for (let Lb = 0; Lb < 3 * Mb; Lb++) Vb.setFloat32(4 * Lb, bb.positions[Lb], !0);
-          if (wb) {
-            var gb;
-            const wb = null !== (gb = bb.uvs) && void 0 !== gb ? gb : [];
-            for (let bb = 0; bb < 2 * Mb; bb++) {
-              var lb;
-              Vb.setFloat32(4 * (3 * Mb + bb), null !== (lb = wb[bb]) && void 0 !== lb ? lb : 0, !0)
+        }(jt), Dt = Math.floor(tt.positions.length / 3), Qt = function(tt, jt) {
+          const bt = Math.floor(tt.positions.length / 3),
+            dt = tt.indices.length,
+            qt = bt * (jt ? 5 : 3),
+            Kt = new Uint8Array(4 * (qt + dt)),
+            Wt = new DataView(Kt.buffer);
+          for (let Ct = 0; Ct < 3 * bt; Ct++) Wt.setFloat32(4 * Ct, tt.positions[Ct], !0);
+          if (jt) {
+            var Dt;
+            const jt = null !== (Dt = tt.uvs) && void 0 !== Dt ? Dt : [];
+            for (let tt = 0; tt < 2 * bt; tt++) {
+              var Qt;
+              Wt.setFloat32(4 * (3 * bt + tt), null !== (Qt = jt[tt]) && void 0 !== Qt ? Qt : 0, !0)
             }
           }
-          for (let Lb = 0; Lb < eb; Lb++) Vb.setUint32(4 * (Hb + Lb), bb.indices[Lb], !0);
-          return pb
-        }(bb, (0, Ow.i)(wb));
-        return (0, Cb.ze)(Hb, 0, eb, pb, Vb, Mb, gb, bb.indices.length, lb) && this.liveMeshes.add(eb), eb
+          for (let Ct = 0; Ct < dt; Ct++) Wt.setUint32(4 * (qt + Ct), tt.indices[Ct], !0);
+          return Kt
+        }(tt, (0, Vj.e)(jt));
+        return (0, Tt.Ie)(qt, 0, dt, Kt, Wt, bt, Dt, tt.indices.length, Qt) && this.liveMeshes.add(dt), dt
       }
-      setGameMesh(bb, wb) {
-        var Mb;
-        const eb = this.deps.cmd();
-        if (!eb) return;
-        let Hb = 0;
-        wb.anchor && (Hb |= Cb.Vb.Anchor, EM[0] = wb.anchor[0], EM[1] = wb.anchor[1], EM[2] = wb.anchor[2]), void 0 !== wb.visible && (Hb |= Cb.Vb.Visible), wb.uvOffset && (Hb |= Cb.Vb.UvOffset, FM[0] = wb.uvOffset[0], FM[1] = wb.uvOffset[1]);
-        const pb = null !== (Mb = wb.visibility) && void 0 !== Mb ? Mb : 1;
-        void 0 !== wb.visibility && (Hb |= Cb.Vb.Visibility), wb.scale && (Hb |= Cb.Vb.Scale, BM[0] = wb.scale[0], BM[1] = wb.scale[1], BM[2] = wb.scale[2]), 0 !== Hb && (0, Cb.De)(eb, 0, bb, Hb, wb.visible ? 1 : 0, EM, FM, pb, BM)
+      setGameMesh(tt, jt) {
+        var bt;
+        const dt = this.deps.cmd();
+        if (!dt) return;
+        let qt = 0;
+        jt.anchor && (qt |= Tt.jc.Anchor, Tb[0] = jt.anchor[0], Tb[1] = jt.anchor[1], Tb[2] = jt.anchor[2]), void 0 !== jt.visible && (qt |= Tt.jc.Visible), jt.uvOffset && (qt |= Tt.jc.UvOffset, nb[0] = jt.uvOffset[0], nb[1] = jt.uvOffset[1]);
+        const Kt = null !== (bt = jt.visibility) && void 0 !== bt ? bt : 1;
+        void 0 !== jt.visibility && (qt |= Tt.jc.Visibility), jt.scale && (qt |= Tt.jc.Scale, ob[0] = jt.scale[0], ob[1] = jt.scale[1], ob[2] = jt.scale[2]), 0 !== qt && (0, Tt.Le)(dt, 0, tt, qt, jt.visible ? 1 : 0, Tb, nb, Kt, ob)
       }
-      disposeGameMesh(bb) {
-        const wb = this.deps.cmd();
-        wb && !(0, Cb.Ce)(wb, 0, bb) || this.liveMeshes.delete(bb)
+      disposeGameMesh(tt) {
+        const jt = this.deps.cmd();
+        jt && !(0, Tt.Je)(jt, 0, tt) || this.liveMeshes.delete(tt)
       }
-      hasPackModel(bb) {
-        var wb, Mb, eb;
-        return null !== (wb = null === (Mb = (eb = this.deps).hasPackModel) || void 0 === Mb ? void 0 : Mb.call(eb, bb)) && void 0 !== wb && wb
+      hasPackModel(tt) {
+        var jt, bt, dt;
+        return null !== (jt = null === (bt = (dt = this.deps).hasPackModel) || void 0 === bt ? void 0 : bt.call(dt, tt)) && void 0 !== jt && jt
       }
       disposeGameOutput() {
-        const bb = bb => {
+        const tt = tt => {
           try {
-            bb()
-          } catch (wb) {
-            console.error("Error freeing client game output", wb)
+            tt()
+          } catch (jt) {
+            console.error("Error freeing client game output", jt)
           }
         };
-        for (const wb of [...this.liveMeshes]) bb((() => {
-          this.disposeGameMesh(wb)
+        for (const jt of [...this.liveMeshes]) tt((() => {
+          this.disposeGameMesh(jt)
         }));
-        for (const wb of [...this.livePools]) bb((() => {
-          wb.dispose()
+        for (const jt of [...this.livePools]) tt((() => {
+          jt.dispose()
         }));
-        bb((() => {
+        tt((() => {
           this.mobModels.disposeAll()
-        })), bb((() => {
+        })), tt((() => {
           this.setGroundArrowStyle(null)
-        })), bb((() => {
+        })), tt((() => {
           this.setRouteChevrons(null), this.routeOffset = 0, this.routeLook = ""
-        })), bb((() => {
+        })), tt((() => {
           this.setCrosshairShown(null)
-        })), bb((() => {
+        })), tt((() => {
           this.cameraTurn.dispose()
-        })), bb((() => {
+        })), tt((() => {
           this.farSet && (this.farSet = !1, this.setCameraFar(null))
         }))
       }
-      createInstancePool(bb, wb) {
-        const Mb = this.tables.idOf(bb.item);
-        if (void 0 === Mb) return null;
-        const eb = new ow(++this.poolKeys, {
-          item: Mb,
-          scale: bb.scale,
-          yaw: bb.yaw
-        }, wb, this.poolHost);
-        return this.livePools.add(eb), eb
+      createInstancePool(tt, jt) {
+        const bt = this.tables.idOf(tt.item);
+        if (void 0 === bt) return null;
+        const dt = new fj(++this.poolKeys, {
+          item: bt,
+          scale: tt.scale,
+          yaw: tt.yaw
+        }, jt, this.poolHost);
+        return this.livePools.add(dt), dt
       }
-      createMobModel(bb, wb) {
-        return this.mobModels.create(bb, wb)
+      createMobModel(tt, jt) {
+        return this.mobModels.create(tt, jt)
       }
-      createCosmeticModel(bb, wb) {
-        return this.mobModels.createCosmetic(bb, wb)
+      createCosmeticModel(tt, jt) {
+        return this.mobModels.createCosmetic(tt, jt)
       }
-      setRouteChevrons(bb) {
-        if (0 !== this.routeMesh && (this.disposeGameMesh(this.routeMesh), this.routeMesh = 0), !bb || 0 === bb.cells.length) return;
-        const wb = `${bb.colour} ${bb.alpha}`;
-        wb !== this.routeLook && (this.routeLook = wb, this.routeOffset = 0), this.routeMesh = this.createGameMesh(function(bb) {
-          const [wb, Mb, eb] = bb[0].pos, Hb = [], pb = [], Vb = [];
-          return bb.forEach(((bb, gb) => {
+      setRouteChevrons(tt) {
+        if (0 !== this.routeMesh && (this.disposeGameMesh(this.routeMesh), this.routeMesh = 0), !tt || 0 === tt.cells.length) return;
+        const jt = `${tt.colour} ${tt.alpha}`;
+        jt !== this.routeLook && (this.routeLook = jt, this.routeOffset = 0), this.routeMesh = this.createGameMesh(function(tt) {
+          const [jt, bt, dt] = tt[0].pos, qt = [], Kt = [], Wt = [];
+          return tt.forEach(((tt, Dt) => {
             let {
-              pos: lb,
-              way: [Lb, Ib]
-            } = bb;
-            const Ob = lb[0] - wb + .5,
-              Ub = lb[1] - Mb + .04,
-              tb = lb[2] - eb + .5,
-              [Cb, Eb] = [.35 * -Ib, .35 * Lb],
-              [Fb, Bb] = [gb * sM, (gb + 1) * sM],
-              sb = Hb.length / 3;
-            Hb.push(Ob - .5 * Lb + Cb, Ub, tb - .5 * Ib + Eb), Hb.push(Ob - .5 * Lb - Cb, Ub, tb - .5 * Ib - Eb), Hb.push(Ob + .5 * Lb + Cb, Ub, tb + .5 * Ib + Eb), Hb.push(Ob + .5 * Lb - Cb, Ub, tb + .5 * Ib - Eb), pb.push(0, Fb, 1, Fb, 0, Bb, 1, Bb), Vb.push(sb, sb + 1, sb + 2, sb + 1, sb + 3, sb + 2)
+              pos: Qt,
+              way: [Ct, Jt]
+            } = tt;
+            const Vt = Qt[0] - jt + .5,
+              pt = Qt[1] - bt + .04,
+              It = Qt[2] - dt + .5,
+              [Tt, nt] = [.35 * -Jt, .35 * Ct],
+              [ot, rt] = [Dt * rb, (Dt + 1) * rb],
+              it = qt.length / 3;
+            qt.push(Vt - .5 * Ct + Tt, pt, It - .5 * Jt + nt), qt.push(Vt - .5 * Ct - Tt, pt, It - .5 * Jt - nt), qt.push(Vt + .5 * Ct + Tt, pt, It + .5 * Jt + nt), qt.push(Vt + .5 * Ct - Tt, pt, It + .5 * Jt - nt), Kt.push(0, ot, 1, ot, 0, rt, 1, rt), Wt.push(it, it + 1, it + 2, it + 1, it + 3, it + 2)
           })), {
-            positions: Hb,
-            uvs: pb,
-            indices: Vb
+            positions: qt,
+            uvs: Kt,
+            indices: Wt
           }
-        }(bb.cells), {
+        }(tt.cells), {
           kind: "chevronPath",
-          colour: bb.colour,
-          alpha: bb.alpha
-        }, bb.cells[0].pos), this.setRouteSlide()
+          colour: tt.colour,
+          alpha: tt.alpha
+        }, tt.cells[0].pos), this.setRouteSlide()
       }
-      slideRoute(bb) {
-        0 !== this.routeMesh && (this.routeOffset = (this.routeOffset + Math.min(bb, 250) / 1e3 * 1.2 * sM) % 1, this.setRouteSlide())
+      slideRoute(tt) {
+        0 !== this.routeMesh && (this.routeOffset = (this.routeOffset + Math.min(tt, 250) / 1e3 * 1.2 * rb) % 1, this.setRouteSlide())
       }
       setRouteSlide() {
         this.routeSlide.uvOffset[1] = -this.routeOffset, this.setGameMesh(this.routeMesh, this.routeSlide)
       }
-      setGroundArrowStyle(bb) {
-        this.pendingStyle = bb, this.flushOwed()
+      setGroundArrowStyle(tt) {
+        this.pendingStyle = tt, this.flushOwed()
       }
       flushOwed() {
         this.mobModels.flush();
-        const bb = this.owedFrees;
-        if (0 === bb.length && void 0 === this.pendingStyle && void 0 === this.pendingFar) return;
-        const wb = this.deps.cmd();
-        if (!wb) return bb.length = 0, void(this.pendingFar = void 0);
-        let Mb = 0;
-        for (; Mb < bb.length && (0, Cb.Me)(wb, 0, bb[Mb]);) Mb++;
-        bb.splice(0, Mb);
-        const eb = this.pendingStyle;
-        if (void 0 !== eb) {
-          (eb ? (0, Cb.Pf)(wb, 0, eb.width, eb.alpha, 1, eb.endAtSolidFace ? 1 : 0) : (0, Cb.Pf)(wb, 0, 0, 0, 0, 0)) && (this.pendingStyle = void 0)
+        const tt = this.owedFrees;
+        if (0 === tt.length && void 0 === this.pendingStyle && void 0 === this.pendingFar) return;
+        const jt = this.deps.cmd();
+        if (!jt) return tt.length = 0, void(this.pendingFar = void 0);
+        let bt = 0;
+        for (; bt < tt.length && (0, Tt.Ue)(jt, 0, tt[bt]);) bt++;
+        tt.splice(0, bt);
+        const dt = this.pendingStyle;
+        if (void 0 !== dt) {
+          (dt ? (0, Tt.Pf)(jt, 0, dt.width, dt.alpha, 1, dt.endAtSolidFace ? 1 : 0) : (0, Tt.Pf)(jt, 0, 0, 0, 0, 0)) && (this.pendingStyle = void 0)
         }
-        const Hb = this.pendingFar;
-        void 0 !== Hb && (0, Cb.Hf)(wb, 0, null !== Hb && void 0 !== Hb ? Hb : 0, null === Hb ? 1 : 0) && (this.pendingFar = void 0)
+        const qt = this.pendingFar;
+        void 0 !== qt && (0, Tt.Mf)(jt, 0, null !== qt && void 0 !== qt ? qt : 0, null === qt ? 1 : 0) && (this.pendingFar = void 0)
       }
-      setNametagOffset(bb, wb) {
-        const Mb = this.deps.cmd(),
-          eb = zM(bb);
-        Mb && eb !== Cb.Sc && (0, Cb.Yf)(Mb, 0, eb, wb)
+      setNametagOffset(tt, jt) {
+        const bt = this.deps.cmd(),
+          dt = zb(tt);
+        bt && dt !== Tt.jd && (0, Tt.Zf)(bt, 0, dt, jt)
       }
-      setFacingTolerance(bb, wb) {
-        const Mb = this.deps.cmd(),
-          eb = zM(bb);
-        Mb && eb !== Cb.Sc && XM(Mb, eb, wb)
+      setFacingTolerance(tt, jt) {
+        const bt = this.deps.cmd(),
+          dt = zb(tt);
+        bt && dt !== Tt.jd && lb(bt, dt, jt)
       }
-      forEachEntity(bb) {
+      forEachEntity(tt) {
         const {
-          api: wb
+          api: jt
         } = this;
-        for (let Mb = 0; Mb < wb.idStr.length; Mb++) {
-          const eb = wb.idStr[Mb];
-          null === eb || zb(wb.kinds[Mb]) || bb(eb)
+        for (let bt = 0; bt < jt.idStr.length; bt++) {
+          const dt = jt.idStr[bt];
+          null === dt || lt(jt.kinds[bt]) || tt(dt)
         }
       }
-      getEntityInfo(bb) {
-        return this.deps.entityInfo.get(bb)
+      getEntityInfo(tt) {
+        return this.deps.entityInfo.get(tt)
       }
-      isEntityInteractable(bb) {
-        const wb = zM(bb);
-        return wb !== Cb.Sc && 1 === this.api.queries.entityInteractable(wb)
+      isEntityInteractable(tt) {
+        const jt = zb(tt);
+        return jt !== Tt.jd && 1 === this.api.queries.entityInteractable(jt)
       }
-      isLocalPlayer(bb) {
-        return this.isLocal(bb)
+      isLocalPlayer(tt) {
+        return this.isLocal(tt)
       }
-      getLineOwner(bb) {
-        var wb;
-        const Mb = null === (wb = this.deps.entityInfo.get(bb)) || void 0 === wb ? void 0 : wb.meshOpts;
-        if (!Mb) return null;
+      getLineOwner(tt) {
+        var jt;
+        const bt = null === (jt = this.deps.entityInfo.get(tt)) || void 0 === jt ? void 0 : jt.meshOpts;
+        if (!bt) return null;
         try {
           const {
-            lineToEId: bb
-          } = JSON.parse(Mb);
-          return null !== bb && void 0 !== bb ? bb : null
+            lineToEId: tt
+          } = JSON.parse(bt);
+          return null !== tt && void 0 !== tt ? tt : null
         } catch {
           return null
         }
       }
       getCameraPosition() {
-        const bb = this.api.apiView;
-        return tM[0] = Cb.q.eye(bb, 0, 0), tM[1] = Cb.q.eye(bb, 0, 1), tM[2] = Cb.q.eye(bb, 0, 2), tM
+        const tt = this.api.apiView;
+        return pb[0] = Tt.u.eye(tt, 0, 0), pb[1] = Tt.u.eye(tt, 0, 1), pb[2] = Tt.u.eye(tt, 0, 2), pb
       }
       getCameraFar() {
-        return Cb.q.cameraFar(this.api.apiView, 0)
+        return Tt.u.cameraFar(this.api.apiView, 0)
       }
-      setCameraFar(bb) {
-        null !== bb && (this.farSet = !0), this.pendingFar = bb, this.flushOwed()
+      setCameraFar(tt) {
+        null !== tt && (this.farSet = !0), this.pendingFar = tt, this.flushOwed()
       }
-      turnCamera(bb, wb) {
-        this.cameraTurn.turn(bb, wb)
+      turnCamera(tt, jt) {
+        this.cameraTurn.turn(tt, jt)
       }
-      clearPickupDelay(bb) {
-        const wb = this.deps.cmd(),
-          Mb = zM(bb);
-        wb && Mb !== Cb.Sc && (0, Cb.je)(wb, 0, Mb)
+      clearPickupDelay(tt) {
+        const jt = this.deps.cmd(),
+          bt = zb(tt);
+        jt && bt !== Tt.jd && (0, Tt.re)(jt, 0, bt)
       }
-      sendChat(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const Mb = this.deps.sendCmd();
-        return null !== Mb && VM(Mb, 0, lM.c.Chat, (0, vb.h)((0, lM.i)({
-          tV: bb,
-          CV: wb
+      sendChat(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const bt = this.deps.sendCmd();
+        return null !== bt && Wb(bt, 0, ab.c.Chat, (0, Zt.f)((0, ab.k)({
+          VW: tt,
+          pW: jt
         })))
       }
-      sendCommand(bb) {
-        bb.length <= 119 && this.sendChat(`/${bb}`)
+      sendCommand(tt) {
+        tt.length <= 119 && this.sendChat(`/${tt}`)
       }
-      predictedCells(bb, wb, Mb, eb) {
-        const Hb = this.chunks,
-          pb = [],
-          Vb = (bb, wb, Mb, eb, Hb) => {
-            pb.push(bb, wb, Mb, eb, this.tables.blockRootId(Hb) === this.tables.blockRootId(eb) ? 0 : 1)
+      predictedCells(tt, jt, bt, dt) {
+        const qt = this.chunks,
+          Kt = [],
+          Wt = (tt, jt, bt, dt, qt) => {
+            Kt.push(tt, jt, bt, dt, this.tables.blockRootId(qt) === this.tables.blockRootId(dt) ? 0 : 1)
           },
-          gb = Hb.Lg(bb, wb, Mb),
-          lb = hM(gb);
-        if (lb) {
-          const [eb, pb, Lb] = [bb - lb.x, wb - lb.y, Mb - lb.z], Ib = mM[Hb.Lg(eb, pb, Lb)], Ob = null === Ib || void 0 === Ib ? void 0 : Ib.positions.some((bb => bb.id === gb && bb.x === lb.x && bb.y === lb.y && bb.z === lb.z));
-          for (const bb of (Ob && Ib ? Ib : lb.main).positions) Hb.Lg(eb + bb.x, pb + bb.y, Lb + bb.z) === bb.id && Vb(eb + bb.x, pb + bb.y, Lb + bb.z, 0, bb.id)
+          Dt = qt.WD(tt, jt, bt),
+          Qt = Rb(Dt);
+        if (Qt) {
+          const [dt, Kt, Ct] = [tt - Qt.x, jt - Qt.y, bt - Qt.z], Jt = ib[qt.WD(dt, Kt, Ct)], Vt = null === Jt || void 0 === Jt ? void 0 : Jt.positions.some((tt => tt.id === Dt && tt.x === Qt.x && tt.y === Qt.y && tt.z === Qt.z));
+          for (const tt of (Vt && Jt ? Jt : Qt.main).positions) qt.WD(dt + tt.x, Kt + tt.y, Ct + tt.z) === tt.id && Wt(dt + tt.x, Kt + tt.y, Ct + tt.z, 0, tt.id)
         }
-        const Lb = hM(eb);
-        if (Lb)
-          for (const Ob of Lb.main.positions) {
-            const [eb, pb, gb] = [bb + Ob.x - Lb.x, wb + Ob.y - Lb.y, Mb + Ob.z - Lb.z];
-            Vb(eb, pb, gb, Ob.id, Hb.Lg(eb, pb, gb))
-          } else Vb(bb, wb, Mb, eb, gb);
-        const Ib = this.tables;
-        if ((0 !== Ib.attachedTopOf(gb) || 0 !== Ib.attachedTopOf(eb)) && Hb.isLoaded(bb, wb + 1, Mb)) {
-          let lb = Hb.Lg(bb, wb + 1, Mb);
-          for (let eb = 0; eb < pb.length; eb += 5) pb[eb] === bb && pb[eb + 1] === wb + 1 && pb[eb + 2] === Mb && (lb = pb[eb + 3]);
-          const Lb = this.attachedTopWrite(gb, eb, lb);
-          void 0 !== Lb && Vb(bb, wb + 1, Mb, Lb, lb)
+        const Ct = Rb(dt);
+        if (Ct)
+          for (const Vt of Ct.main.positions) {
+            const [dt, Kt, Dt] = [tt + Vt.x - Ct.x, jt + Vt.y - Ct.y, bt + Vt.z - Ct.z];
+            Wt(dt, Kt, Dt, Vt.id, qt.WD(dt, Kt, Dt))
+          } else Wt(tt, jt, bt, dt, Dt);
+        const Jt = this.tables;
+        if ((0 !== Jt.attachedTopOf(Dt) || 0 !== Jt.attachedTopOf(dt)) && qt.isLoaded(tt, jt + 1, bt)) {
+          let Qt = qt.WD(tt, jt + 1, bt);
+          for (let dt = 0; dt < Kt.length; dt += 5) Kt[dt] === tt && Kt[dt + 1] === jt + 1 && Kt[dt + 2] === bt && (Qt = Kt[dt + 3]);
+          const Ct = this.attachedTopWrite(Dt, dt, Qt);
+          void 0 !== Ct && Wt(tt, jt + 1, bt, Ct, Qt)
         }
-        return pb
+        return Kt
       }
-      attachedTopWrite(bb, wb, Mb) {
-        const eb = this.tables,
-          Hb = eb.attachedTopOf(bb),
-          pb = eb.attachedTopOf(wb),
-          Vb = 0 !== Hb && 0 !== Mb && eb.blockRootId(Mb) === eb.blockRootId(Hb);
-        return 0 !== Hb && 0 !== pb && eb.blockRootId(bb) === eb.blockRootId(wb) ? Vb && Mb !== pb ? pb : void 0 : 0 === pb || !Vb && 0 !== Mb ? Vb ? 0 : void 0 : pb
+      attachedTopWrite(tt, jt, bt) {
+        const dt = this.tables,
+          qt = dt.attachedTopOf(tt),
+          Kt = dt.attachedTopOf(jt),
+          Wt = 0 !== qt && 0 !== bt && dt.blockRootId(bt) === dt.blockRootId(qt);
+        return 0 !== qt && 0 !== Kt && dt.blockRootId(tt) === dt.blockRootId(jt) ? Wt && bt !== Kt ? Kt : void 0 : 0 === Kt || !Wt && 0 !== bt ? Wt ? 0 : void 0 : Kt
       }
     }
-    const jM = Cb.hc + Cb.ic * Cb.pc.BYTES,
-      KM = 2147483647,
-      rM = new TextDecoder,
-      RM = new TextEncoder,
-      DM = Object.freeze({
-        Bg: 0,
-        aI: null,
+    const Yb = Tt.wc + Tt.Ac * Tt.Gc.BYTES,
+      Nb = 2147483647,
+      vb = new TextDecoder,
+      Ob = new TextEncoder,
+      Sb = Object.freeze({
+        TD: 0,
+        yC: null,
         amountAddedToSlot: 0
       }),
-      cM = new Proxy({}, {
-        get: () => () => Cb.ad
+      Mb = new Proxy({}, {
+        get: () => () => Tt.rd
       });
 
-    function YM(bb) {
-      return Number.isInteger(bb) && bb >= 0 && bb <= 65535
+    function Hb(tt) {
+      return Number.isInteger(tt) && tt >= 0 && tt <= 65535
     }
 
-    function ZM(bb) {
-      return Number.isInteger(bb) && bb >= 0 && bb <= 4294967295
+    function cb(tt) {
+      return Number.isInteger(tt) && tt >= 0 && tt <= 4294967295
     }
-    class fM {
-      constructor(bb) {
-        this.deps = bb, this.aH = [0, 0, 0], this.inaccuracy = 0, this.version = 0, this.notified = 0, this.iconChanged = !1, this.facades = new Array(Cb.ic), this.ids = new Uint16Array(Cb.ic), this.amounts = new Uint16Array(Cb.ic), this.attrRead = new Float64Array(Cb.ic).fill(-1), this.stale = new Uint16Array(Cb.ic), this.staleVersion = new Uint32Array(Cb.ic), this.instances = new Uint32Array(Cb.ic), this.viewPtr = 0, this.viewVersion = -1, this.len = 0, this.selected = 0, this.slotIconId = 0, this.stopped = !1, this.listeners = new Set
+    class sb {
+      constructor(tt) {
+        this.deps = tt, this.Xq = [0, 0, 0], this.inaccuracy = 0, this.version = 0, this.notified = 0, this.iconChanged = !1, this.facades = new Array(Tt.Ac), this.ids = new Uint16Array(Tt.Ac), this.amounts = new Uint16Array(Tt.Ac), this.attrRead = new Float64Array(Tt.Ac).fill(-1), this.stale = new Uint16Array(Tt.Ac), this.staleVersion = new Uint32Array(Tt.Ac), this.instances = new Uint32Array(Tt.Ac), this.viewPtr = 0, this.viewVersion = -1, this.len = 0, this.selected = 0, this.slotIconId = 0, this.stopped = !1, this.listeners = new Set
       }
       get length() {
         return this.len
@@ -2662,261 +2662,261 @@ export const modules = {
       get changes() {
         return this.version
       }
-      slot(bb) {
-        var wb;
-        return Number.isInteger(bb) && bb >= 0 && bb < this.len && 0 !== this.ids[bb] && null !== (wb = this.facades[bb]) && void 0 !== wb ? wb : null
+      slot(tt) {
+        var jt;
+        return Number.isInteger(tt) && tt >= 0 && tt < this.len && 0 !== this.ids[tt] && null !== (jt = this.facades[tt]) && void 0 !== jt ? jt : null
       }
-      dg() {
+      ED() {
         return this.slot(this.selected)
       }
       playerItems() {
-        const bb = [];
-        for (let wb = 0; wb < Math.min(Cb.nd, this.len); wb++) bb.push(this.slot(wb));
-        return bb
+        const tt = [];
+        for (let jt = 0; jt < Math.min(Tt.yd, this.len); jt++) tt.push(this.slot(jt));
+        return tt
       }
       freeSlots() {
-        let bb = 0;
-        for (let wb = 0; wb < Math.min(Cb.nd - Cb.e, this.len); wb++) 0 === this.ids[wb] && bb++;
-        return bb
+        let tt = 0;
+        for (let jt = 0; jt < Math.min(Tt.yd - Tt.h, this.len); jt++) 0 === this.ids[jt] && tt++;
+        return tt
       }
-      amountOf(bb) {
-        let wb = 0;
-        for (let eb = 0; eb < Math.min(Cb.nd, this.len); eb++) {
-          const Hb = this.slot(eb);
-          var Mb;
-          if ((null === Hb || void 0 === Hb ? void 0 : Hb.name) === bb) wb += null !== (Mb = Hb.amount) && void 0 !== Mb ? Mb : 1
+      amountOf(tt) {
+        let jt = 0;
+        for (let dt = 0; dt < Math.min(Tt.yd, this.len); dt++) {
+          const qt = this.slot(dt);
+          var bt;
+          if ((null === qt || void 0 === qt ? void 0 : qt.name) === tt) jt += null !== (bt = qt.amount) && void 0 !== bt ? bt : 1
         }
-        return wb
+        return jt
       }
-      instance(bb) {
-        var wb;
-        return null !== (wb = this.instances[bb]) && void 0 !== wb ? wb : 0
+      instance(tt) {
+        var jt;
+        return null !== (jt = this.instances[tt]) && void 0 !== jt ? jt : 0
       }
-      watch(bb) {
-        return this.listeners.add(bb), () => {
-          this.listeners.delete(bb)
+      watch(tt) {
+        return this.listeners.add(tt), () => {
+          this.listeners.delete(tt)
         }
       }
       touch() {
         this.version++
       }
-      flush(bb) {
+      flush(tt) {
         if (this.version !== this.notified || this.iconChanged) {
           this.notified = this.version, this.iconChanged = !1;
-          for (const Mb of [...this.listeners]) try {
-            Mb()
-          } catch (wb) {
-            bb(wb)
+          for (const bt of [...this.listeners]) try {
+            bt()
+          } catch (jt) {
+            tt(jt)
           }
         }
       }
-      chestOpened(bb, wb, Mb) {
-        this.aH[0] = bb, this.aH[1] = wb, this.aH[2] = Mb, this.version++
+      chestOpened(tt, jt, bt) {
+        this.Xq[0] = tt, this.Xq[1] = jt, this.Xq[2] = bt, this.version++
       }
       refresh() {
-        const bb = this.deps.api.apiView,
-          wb = Cb.q.inventoryViewPtr(bb, 0),
-          Mb = Cb.q.inventoryVersion(bb, 0),
-          eb = Cb.q.selectedSlot(bb, 0);
-        eb !== this.selected && (this.selected = eb, this.version++);
-        const Hb = Cb.q.slotIcon(bb, 0);
-        if (Hb !== this.slotIconId && (this.slotIconId = Hb, this.iconChanged = !0), wb === this.viewPtr && Mb === this.viewVersion) return;
-        this.viewPtr = wb, this.viewVersion = Mb;
-        const pb = this.deps.api.memoryData(wb, jM, 4, "the inventory view"),
-          Vb = pb ? Math.min(pb.getUint32(0, !0), Cb.ic) : 0;
-        Vb !== this.len && (this.len = Vb, this.version++);
-        let gb = 0;
-        for (let lb = 0; lb < Cb.ic; lb++) {
-          const bb = Cb.hc + lb * Cb.pc.BYTES,
-            wb = null !== pb && lb < Vb ? Cb.pc.item(pb, bb) : 0;
-          if (0 === wb || null === pb) {
-            0 !== this.ids[lb] && (this.ids[lb] = 0, this.attrRead[lb] = -1, this.instances[lb]++, this.version++);
+        const tt = this.deps.api.apiView,
+          jt = Tt.u.inventoryViewPtr(tt, 0),
+          bt = Tt.u.inventoryVersion(tt, 0),
+          dt = Tt.u.selectedSlot(tt, 0);
+        dt !== this.selected && (this.selected = dt, this.version++);
+        const qt = Tt.u.slotIcon(tt, 0);
+        if (qt !== this.slotIconId && (this.slotIconId = qt, this.iconChanged = !0), jt === this.viewPtr && bt === this.viewVersion) return;
+        this.viewPtr = jt, this.viewVersion = bt;
+        const Kt = this.deps.api.memoryData(jt, Yb, 4, "the inventory view"),
+          Wt = Kt ? Math.min(Kt.getUint32(0, !0), Tt.Ac) : 0;
+        Wt !== this.len && (this.len = Wt, this.version++);
+        let Dt = 0;
+        for (let Qt = 0; Qt < Tt.Ac; Qt++) {
+          const tt = Tt.wc + Qt * Tt.Gc.BYTES,
+            jt = null !== Kt && Qt < Wt ? Tt.Gc.item(Kt, tt) : 0;
+          if (0 === jt || null === Kt) {
+            0 !== this.ids[Qt] && (this.ids[Qt] = 0, this.attrRead[Qt] = -1, this.instances[Qt]++, this.version++);
             continue
           }
-          const Mb = Cb.pc.amount(pb, bb),
-            eb = Cb.pc.attrVersion(pb, bb);
-          wb === this.ids[lb] && Mb === this.amounts[lb] || this.fill(lb, wb, Mb), eb !== this.attrRead[lb] && (this.stale[gb] = lb, this.staleVersion[gb] = eb, gb++)
+          const bt = Tt.Gc.amount(Kt, tt),
+            dt = Tt.Gc.attrVersion(Kt, tt);
+          jt === this.ids[Qt] && bt === this.amounts[Qt] || this.fill(Qt, jt, bt), dt !== this.attrRead[Qt] && (this.stale[Dt] = Qt, this.staleVersion[Dt] = dt, Dt++)
         }
-        gb > 0 && this.fetchAttributes(gb)
+        Dt > 0 && this.fetchAttributes(Dt)
       }
-      fill(bb, wb, Mb) {
+      fill(tt, jt, bt) {
         const {
-          tables: eb
-        } = this.deps, Hb = wb !== this.ids[bb];
-        let pb = this.facades[bb];
-        pb || (pb = {
+          tables: dt
+        } = this.deps, qt = jt !== this.ids[tt];
+        let Kt = this.facades[tt];
+        Kt || (Kt = {
           name: "",
           amount: null,
           attributes: {
             customAttributes: {}
           },
           typeObj: null
-        }, this.facades[bb] = pb), Hb && (pb.name = eb.nameOfId(wb), pb.typeObj = eb.itemType(wb), pb.attributes = {
+        }, this.facades[tt] = Kt), qt && (Kt.name = dt.nameOfId(jt), Kt.typeObj = dt.itemType(jt), Kt.attributes = {
           customAttributes: {}
-        }, this.attrRead[bb] = -1, this.instances[bb]++), pb.amount = 0 === Mb ? null : Mb, this.ids[bb] = wb, this.amounts[bb] = Mb, this.version++
+        }, this.attrRead[tt] = -1, this.instances[tt]++), Kt.amount = 0 === bt ? null : bt, this.ids[tt] = jt, this.amounts[tt] = bt, this.version++
       }
-      fetchAttributes(bb) {
+      fetchAttributes(tt) {
         const {
-          api: wb,
-          onError: Mb
-        } = this.deps, eb = wb.memoryView(Uint16Array, wb.scratch(), bb, "item_attributes_batch's slots");
-        if (!eb) return void this.markRead(bb);
-        eb.set(this.stale.subarray(0, bb));
-        const Hb = wb.queries.itemAttributesBatch(bb),
-          pb = 4294967295 === Hb ? null : wb.memoryData(wb.scratch(), Hb, 4, "item_attributes_batch's answer");
-        if (!pb) return void this.markRead(bb);
-        const Vb = new Uint8Array(pb.buffer, pb.byteOffset, Hb);
-        for (let lb = 0; lb + 8 <= Hb;) {
-          const bb = pb.getUint16(lb, !0),
-            wb = pb.getUint32(lb + 4, !0),
-            eb = Vb.subarray(lb + 8, lb + 8 + wb);
-          lb += 8 + (0, Ub.Be)(wb);
-          const Hb = this.facades[bb];
-          if (Hb && 0 !== this.ids[bb] && 0 !== wb) {
+          api: jt,
+          onError: bt
+        } = this.deps, dt = jt.memoryView(Uint16Array, jt.scratch(), tt, "item_attributes_batch's slots");
+        if (!dt) return void this.markRead(tt);
+        dt.set(this.stale.subarray(0, tt));
+        const qt = jt.queries.itemAttributesBatch(tt),
+          Kt = 4294967295 === qt ? null : jt.memoryData(jt.scratch(), qt, 4, "item_attributes_batch's answer");
+        if (!Kt) return void this.markRead(tt);
+        const Wt = new Uint8Array(Kt.buffer, Kt.byteOffset, qt);
+        for (let Qt = 0; Qt + 8 <= qt;) {
+          const tt = Kt.getUint16(Qt, !0),
+            jt = Kt.getUint32(Qt + 4, !0),
+            dt = Wt.subarray(Qt + 8, Qt + 8 + jt);
+          Qt += 8 + (0, pt.Ce)(jt);
+          const qt = this.facades[tt];
+          if (qt && 0 !== this.ids[tt] && 0 !== jt) {
             try {
-              Hb.attributes = JSON.parse(rM.decode(eb))
-            } catch (gb) {
-              Mb(gb)
+              qt.attributes = JSON.parse(vb.decode(dt))
+            } catch (Dt) {
+              bt(Dt)
             }
             this.version++
           }
         }
-        this.markRead(bb)
+        this.markRead(tt)
       }
-      markRead(bb) {
-        for (let wb = 0; wb < bb; wb++) this.attrRead[this.stale[wb]] = this.staleVersion[wb]
+      markRead(tt) {
+        for (let jt = 0; jt < tt; jt++) this.attrRead[this.stale[jt]] = this.staleVersion[jt]
       }
-      swap(bb, wb) {
-        return YM(bb) && YM(wb) && this.settle(this.queries().invSwap(bb, wb))
+      swap(tt, jt) {
+        return Hb(tt) && Hb(jt) && this.settle(this.queries().invSwap(tt, jt))
       }
-      move(bb, wb, Mb) {
-        return YM(bb) && YM(wb) && ZM(Mb) && this.settle(this.queries().invMove(bb, wb, Mb))
+      move(tt, jt, bt) {
+        return Hb(tt) && Hb(jt) && cb(bt) && this.settle(this.queries().invMove(tt, jt, bt))
       }
-      quickMove(bb, wb, Mb, eb) {
-        var Hb, pb;
-        if (!YM(bb) || !YM(wb) || !YM(Mb) || null !== eb && !ZM(eb)) return null;
-        const Vb = this.queries().invQuickMove(bb, wb, Mb, null === eb ? -1 : Math.min(eb, KM)),
-          gb = Vb === Cb.ad ? Cb.Db : null !== (Hb = null === (pb = this.extras()) || void 0 === pb ? void 0 : pb[1]) && void 0 !== Hb ? Hb : Cb.Db;
-        return this.settle(Vb), gb === Cb.Db ? null : gb
+      quickMove(tt, jt, bt, dt) {
+        var qt, Kt;
+        if (!Hb(tt) || !Hb(jt) || !Hb(bt) || null !== dt && !cb(dt)) return null;
+        const Wt = this.queries().invQuickMove(tt, jt, bt, null === dt ? -1 : Math.min(dt, Nb)),
+          Dt = Wt === Tt.rd ? Tt.Ub : null !== (qt = null === (Kt = this.extras()) || void 0 === Kt ? void 0 : Kt[1]) && void 0 !== qt ? qt : Tt.Ub;
+        return this.settle(Wt), Dt === Tt.Ub ? null : Dt
       }
-      remove(bb, wb, Mb) {
-        return YM(bb) && ZM(wb) && this.settle(this.queries().invRemove(bb, wb, Mb ? 1 : 0))
+      remove(tt, jt, bt) {
+        return Hb(tt) && cb(jt) && this.settle(this.queries().invRemove(tt, jt, bt ? 1 : 0))
       }
-      selectSlot(bb) {
-        return YM(bb) && this.settle(this.queries().selectSlot(bb))
+      selectSlot(tt) {
+        return Hb(tt) && this.settle(this.queries().selectSlot(tt))
       }
       closeChest() {
         return this.settle(this.queries().closeChest())
       }
-      enchant(bb, wb, Mb) {
-        if (!YM(bb) || !Number.isInteger(wb)) return !1;
-        const [eb, Hb, pb] = Mb;
-        return this.settle(this.queries().invEnchant(bb, wb, Math.floor(eb), Math.floor(Hb), Math.floor(pb)))
+      enchant(tt, jt, bt) {
+        if (!Hb(tt) || !Number.isInteger(jt)) return !1;
+        const [dt, qt, Kt] = bt;
+        return this.settle(this.queries().invEnchant(tt, jt, Math.floor(dt), Math.floor(qt), Math.floor(Kt)))
       }
-      craft(bb, wb, Mb) {
-        let eb;
+      craft(tt, jt, bt) {
+        let dt;
         try {
-          eb = this.deps.tables.getItemId(bb)
+          dt = this.deps.tables.getItemId(tt)
         } catch {
-          return DM
+          return Sb
         }
-        if (!YM(wb) || null !== Mb && (Number.isNaN(Mb) || Mb < 0)) return DM;
-        const Hb = null === Mb || Mb > KM ? -1 : Math.floor(Mb),
-          pb = this.queries().craft(eb, wb, Hb);
-        let Vb = DM;
-        const gb = pb === Cb.ad ? null : this.extras();
-        if (gb) {
-          const [bb, wb, Mb] = gb;
-          Vb = {
-            Bg: bb,
-            aI: wb === Cb.Db ? null : wb,
-            amountAddedToSlot: Mb
+        if (!Hb(jt) || null !== bt && (Number.isNaN(bt) || bt < 0)) return Sb;
+        const qt = null === bt || bt > Nb ? -1 : Math.floor(bt),
+          Kt = this.queries().craft(dt, jt, qt);
+        let Wt = Sb;
+        const Dt = Kt === Tt.rd ? null : this.extras();
+        if (Dt) {
+          const [tt, jt, bt] = Dt;
+          Wt = {
+            TD: tt,
+            yC: jt === Tt.Ub ? null : jt,
+            amountAddedToSlot: bt
           }
         }
-        return this.settle(pb), Vb
+        return this.settle(Kt), Wt
       }
-      salvage(bb, wb, Mb) {
-        let eb;
+      salvage(tt, jt, bt) {
+        let dt;
         try {
-          eb = this.deps.tables.getItemId(wb)
+          dt = this.deps.tables.getItemId(jt)
         } catch {
           return !1
         }
-        return YM(bb) && Number.isInteger(Mb) && this.settle(this.queries().salvage(bb, eb, Math.max(Math.min(Mb, KM), -KM)))
+        return Hb(tt) && Number.isInteger(bt) && this.settle(this.queries().salvage(tt, dt, Math.max(Math.min(bt, Nb), -Nb)))
       }
-      craftingView(bb, wb, Mb) {
-        var eb;
+      craftingView(tt, jt, bt) {
+        var dt;
         if (this.stopped) return null;
         const {
-          api: Hb,
-          onError: pb
-        } = this.deps, Vb = bb ? RM.encode(bb) : null;
-        if (null !== Vb) {
-          if (Vb.length > 1024) return pb(new Error(`The crafting station ${bb}'s name is over 1024 bytes`)), null;
-          const wb = Hb.memoryView(Uint8Array, Hb.scratch(), Vb.length, "crafting_view's station");
-          if (!wb) return null;
-          wb.set(Vb)
+          api: qt,
+          onError: Kt
+        } = this.deps, Wt = tt ? Ob.encode(tt) : null;
+        if (null !== Wt) {
+          if (Wt.length > 1024) return Kt(new Error(`The crafting station ${tt}'s name is over 1024 bytes`)), null;
+          const jt = qt.memoryView(Uint8Array, qt.scratch(), Wt.length, "crafting_view's station");
+          if (!jt) return null;
+          jt.set(Wt)
         }
-        const gb = YM(wb) && YM(Mb),
-          lb = Hb.queries.craftingView(null !== (eb = null === Vb || void 0 === Vb ? void 0 : Vb.length) && void 0 !== eb ? eb : 0, gb ? wb : 0, gb ? Mb : 0);
-        return lb < Cb.fb.BYTES ? (Hb.reportCorruption(`crafting_view's answer of ${lb} bytes`), null) : Hb.memoryData(Hb.scratch(), lb, 1, "crafting_view's answer")
+        const Dt = Hb(jt) && Hb(bt),
+          Qt = qt.queries.craftingView(null !== (dt = null === Wt || void 0 === Wt ? void 0 : Wt.length) && void 0 !== dt ? dt : 0, Dt ? jt : 0, Dt ? bt : 0);
+        return Qt < Tt.rb.BYTES ? (qt.reportCorruption(`crafting_view's answer of ${Qt} bytes`), null) : qt.memoryData(qt.scratch(), Qt, 1, "crafting_view's answer")
       }
       queries() {
-        var bb, wb;
-        return !1 === (null === (bb = (wb = this.deps).beforeOp) || void 0 === bb ? void 0 : bb.call(wb)) ? (this.stopped = !0, cM) : this.deps.api.queries
+        var tt, jt;
+        return !1 === (null === (tt = (jt = this.deps).beforeOp) || void 0 === tt ? void 0 : tt.call(jt)) ? (this.stopped = !0, Mb) : this.deps.api.queries
       }
       extras() {
         const {
-          api: bb
+          api: tt
         } = this.deps;
-        return bb.memoryView(Uint32Array, bb.scratch(), 3, "a sync query's extra words")
+        return tt.memoryView(Uint32Array, tt.scratch(), 3, "a sync query's extra words")
       }
-      settle(bb) {
-        if (bb === Cb.Yc)(0, pM.d)();
-        else if (bb !== Cb.ad) {
-          const wb = this.deps.cmd();
-          wb && function(bb, wb, Mb) {
-            return (0, pM.d)(), (0, Cb.hg)(bb, wb, Mb)
-          }(wb, 0, bb) || this.deps.onError(new Error(`Sync op ${bb}'s marker didn't fit the command ring: its send goes after the next frame's commands`))
+      settle(tt) {
+        if (tt === Tt.qd)(0, Kb.e)();
+        else if (tt !== Tt.rd) {
+          const jt = this.deps.cmd();
+          jt && function(tt, jt, bt) {
+            return (0, Kb.e)(), (0, Tt.ig)(tt, jt, bt)
+          }(jt, 0, tt) || this.deps.onError(new Error(`Sync op ${tt}'s marker didn't fit the command ring: its send goes after the next frame's commands`))
         }
-        return this.stopped || this.refresh(), bb !== Cb.ad
+        return this.stopped || this.refresh(), tt !== Tt.rd
       }
     }
-    const AM = 1 / .6,
-      WM = [0, 1, 0],
-      JM = [0, 0, 0],
-      SM = new Uint8Array(0),
-      NM = 1.2 * sw.e.yF,
-      vM = new TextEncoder,
-      QM = [0, 0, 0],
-      GM = [0, 0, 0],
-      qM = new Map;
+    const mb = 1 / .6,
+      eb = [0, 1, 0],
+      Ub = [0, 0, 0],
+      Gb = new Uint8Array(0),
+      xb = 1.2 * ij.e.Do,
+      hb = new TextEncoder,
+      Zb = [0, 0, 0],
+      Pb = [0, 0, 0],
+      ub = new Map;
 
-    function aM(bb) {
-      let wb = qM.get(bb);
-      return wb || (qM.size >= 64 && qM.clear(), wb = vM.encode(`{"emitRate":${bb}}`), qM.set(bb, wb)), wb
+    function gb(tt) {
+      let jt = ub.get(tt);
+      return jt || (ub.size >= 64 && ub.clear(), jt = hb.encode(`{"emitRate":${tt}}`), ub.set(tt, jt)), jt
     }
 
-    function iM(bb) {
-      return Number.isFinite(bb) && bb > 0 ? bb : 0
+    function Xb(tt) {
+      return Number.isFinite(tt) && tt > 0 ? tt : 0
     }
 
-    function uM(bb, wb) {
-      for (let Mb = 0; Mb < 3; Mb++) {
-        const eb = Math.abs(wb[Mb]);
-        QM[Mb] = bb[Mb] - eb, GM[Mb] = 2 * eb
+    function Eb(tt, jt) {
+      for (let bt = 0; bt < 3; bt++) {
+        const dt = Math.abs(jt[bt]);
+        Zb[bt] = tt[bt] - dt, Pb[bt] = 2 * dt
       }
-      return Number.isFinite(QM[0] + QM[1] + QM[2] + GM[0] + GM[1] + GM[2])
+      return Number.isFinite(Zb[0] + Zb[1] + Zb[2] + Pb[0] + Pb[1] + Pb[2])
     }
 
-    function dM(bb, wb) {
-      return "pos1" === bb || "pos2" === bb ? void 0 : wb
+    function Fb(tt, jt) {
+      return "pos1" === tt || "pos2" === tt ? void 0 : jt
     }
 
-    function PM(bb, wb, Mb) {
-      return bb.length > Cb.yd.MaxOpts ? (Mb(new Error(`${wb}'s particle opts are over ${Cb.yd.MaxOpts} bytes of JSON`)), null) : bb
+    function yb(tt, jt, bt) {
+      return tt.length > Tt.Jd.MaxOpts ? (bt(new Error(`${jt}'s particle opts are over ${Tt.Jd.MaxOpts} bytes of JSON`)), null) : tt
     }
-    const nM = {
+    const Lb = {
       moveTo() {},
       setEmitRate() {},
       emit() {},
@@ -2925,9 +2925,9 @@ export const modules = {
       stop() {},
       dispose() {}
     };
-    class yM {
-      constructor(bb) {
-        this.deps = bb, this.session = 0, this.nextKey = 1, this.live = 0, this.started = !1
+    class kb {
+      constructor(tt) {
+        this.deps = tt, this.session = 0, this.nextKey = 1, this.live = 0, this.started = !1
       }
       enabled() {
         return null !== this.sink()
@@ -2935,113 +2935,113 @@ export const modules = {
       sink() {
         return this.deps.isSessionLive() ? this.deps.cmd() : null
       }
-      create(bb, wb) {
-        var Mb;
-        const eb = this.sink(),
-          Hb = null !== (Mb = wb.half) && void 0 !== Mb ? Mb : JM;
-        if (!eb || this.live >= Cb.yd.MaxLiveKeys || this.nextKey > Cb.yd.MaxKey || !uM(wb.pos, Hb)) return nM;
-        const pb = this.nextKey,
-          Vb = PM(function(bb) {
-            var wb, Mb, eb;
-            const Hb = JSON.stringify({
-              texture: "string" === typeof bb.texture ? bb.texture : "smokePuff",
-              qO: bb.qO,
-              minLifeTime: bb.minLifeTime,
-              maxLifeTime: bb.maxLifeTime,
-              minSize: bb.minSize,
-              maxSize: bb.maxSize,
-              minEmitPower: bb.minEmitPower,
-              maxEmitPower: bb.maxEmitPower,
-              emitRate: iM(bb.emitRate),
-              gravity: null !== (wb = bb.gravity) && void 0 !== wb ? wb : JM,
-              dir1: null !== (Mb = bb.dir1) && void 0 !== Mb ? Mb : WM,
-              dir2: null !== (eb = bb.dir2) && void 0 !== eb ? eb : WM,
-              colorGradients: bb.colorGradients,
-              blendMode: bb.blendMode
+      create(tt, jt) {
+        var bt;
+        const dt = this.sink(),
+          qt = null !== (bt = jt.half) && void 0 !== bt ? bt : Ub;
+        if (!dt || this.live >= Tt.Jd.MaxLiveKeys || this.nextKey > Tt.Jd.MaxKey || !Eb(jt.pos, qt)) return Lb;
+        const Kt = this.nextKey,
+          Wt = yb(function(tt) {
+            var jt, bt, dt;
+            const qt = JSON.stringify({
+              texture: "string" === typeof tt.texture ? tt.texture : "smokePuff",
+              EJ: tt.EJ,
+              minLifeTime: tt.minLifeTime,
+              maxLifeTime: tt.maxLifeTime,
+              minSize: tt.minSize,
+              maxSize: tt.maxSize,
+              minEmitPower: tt.minEmitPower,
+              maxEmitPower: tt.maxEmitPower,
+              emitRate: Xb(tt.emitRate),
+              gravity: null !== (jt = tt.gravity) && void 0 !== jt ? jt : Ub,
+              dir1: null !== (bt = tt.dir1) && void 0 !== bt ? bt : eb,
+              dir2: null !== (dt = tt.dir2) && void 0 !== dt ? dt : eb,
+              colorGradients: tt.colorGradients,
+              blendMode: tt.blendMode
             });
-            return vM.encode(Hb)
-          }(bb), "createParticles", this.deps.onError);
-        return Vb && (0, Cb.bf)(eb, 0, pb, 0, Cb.yd.PresetNone, 0, QM, GM, Vb) ? (this.nextKey++, this.live++, this.started = !0, new oM(this, this.session, pb, bb, Hb)) : nM
+            return hb.encode(qt)
+          }(tt), "createParticles", this.deps.onError);
+        return Wt && (0, Tt.ff)(dt, 0, Kt, 0, Tt.Jd.PresetNone, 0, Zb, Pb, Wt) ? (this.nextKey++, this.live++, this.started = !0, new fb(this, this.session, Kt, tt, qt)) : Lb
       }
-      playEffect(bb) {
-        const wb = this.sink(),
+      playEffect(tt) {
+        const jt = this.sink(),
           {
-            pos1: Mb,
-            pos2: eb
-          } = bb;
-        if (!wb || !Mb || !eb) return;
-        for (let pb = 0; pb < 3; pb++) QM[pb] = Math.min(Mb[pb], eb[pb]), GM[pb] = Math.abs(eb[pb] - Mb[pb]);
-        if (!Number.isFinite(QM[0] + QM[1] + QM[2] + GM[0] + GM[1] + GM[2])) return;
-        const Hb = PM(vM.encode(JSON.stringify(bb, dM)), "playParticleEffect", this.deps.onError);
-        Hb && (0, Cb.Ye)(wb, 0, 0, Cb.yd.PresetNone, Cb.yd.HasBox, 0, QM, GM, Hb)
+            pos1: bt,
+            pos2: dt
+          } = tt;
+        if (!jt || !bt || !dt) return;
+        for (let Kt = 0; Kt < 3; Kt++) Zb[Kt] = Math.min(bt[Kt], dt[Kt]), Pb[Kt] = Math.abs(dt[Kt] - bt[Kt]);
+        if (!Number.isFinite(Zb[0] + Zb[1] + Zb[2] + Pb[0] + Pb[1] + Pb[2])) return;
+        const qt = yb(hb.encode(JSON.stringify(tt, Fb)), "playParticleEffect", this.deps.onError);
+        qt && (0, Tt.df)(jt, 0, 0, Tt.Jd.PresetNone, Tt.Jd.HasBox, 0, Zb, Pb, qt)
       }
-      burstPreset(bb, wb, Mb) {
-        const eb = this.sink(),
-          Hb = Math.min(Math.floor(Mb), Cb.yd.MaxBurst);
-        if (!eb || !Object.hasOwn(Cb.Zb, bb) || !(Hb > 0)) return;
-        const pb = NM;
-        for (let Vb = 0; Vb < 3; Vb++) QM[Vb] = wb[Vb] - pb / 2, GM[Vb] = pb;
-        Number.isFinite(QM[0] + QM[1] + QM[2]) && (0, Cb.Ye)(eb, 0, 0, Cb.Zb[bb], Cb.yd.HasBox, Hb, QM, GM, SM)
+      burstPreset(tt, jt, bt) {
+        const dt = this.sink(),
+          qt = Math.min(Math.floor(bt), Tt.Jd.MaxBurst);
+        if (!dt || !Object.hasOwn(Tt.kc, tt) || !(qt > 0)) return;
+        const Kt = xb;
+        for (let Wt = 0; Wt < 3; Wt++) Zb[Wt] = jt[Wt] - Kt / 2, Pb[Wt] = Kt;
+        Number.isFinite(Zb[0] + Zb[1] + Zb[2]) && (0, Tt.df)(dt, 0, 0, Tt.kc[tt], Tt.Jd.HasBox, qt, Zb, Pb, Gb)
       }
       sessionEnded() {
         this.session++;
-        const bb = this.started ? this.deps.cmd() : null;
-        return this.started = !1, this.nextKey = 1, this.live = 0, !bb || (0, Cb.df)(bb, 0)
+        const tt = this.started ? this.deps.cmd() : null;
+        return this.started = !1, this.nextKey = 1, this.live = 0, !tt || (0, Tt.jf)(tt, 0)
       }
-      sinkFor(bb) {
-        return bb === this.session ? this.deps.cmd() : null
+      sinkFor(tt) {
+        return tt === this.session ? this.deps.cmd() : null
       }
-      stop(bb, wb) {
-        const Mb = this.sinkFor(bb);
-        Mb && (0, Cb.gf)(Mb, 0, wb) && this.live--
+      stop(tt, jt) {
+        const bt = this.sinkFor(tt);
+        bt && (0, Tt.lf)(bt, 0, jt) && this.live--
       }
     }
-    class oM {
-      constructor(bb, wb, Mb, eb, Hb) {
-        this.owner = bb, this.session = wb, this.key = Mb, this.half = void 0, this.rate = void 0, this.stopDelayMs = void 0, this.emitted = void 0, this.stopped = !1, this.freed = !1, this.half = [Math.abs(Hb[0]), Math.abs(Hb[1]), Math.abs(Hb[2])], this.rate = iM(eb.emitRate), this.emitted = this.rate > 0;
-        const pb = eb.maxLifeTime * AM * 1e3 + 250;
-        this.stopDelayMs = pb >= 0 ? Math.min(pb, 2147483647) : 250
+    class fb {
+      constructor(tt, jt, bt, dt, qt) {
+        this.owner = tt, this.session = jt, this.key = bt, this.half = void 0, this.rate = void 0, this.stopDelayMs = void 0, this.emitted = void 0, this.stopped = !1, this.freed = !1, this.half = [Math.abs(qt[0]), Math.abs(qt[1]), Math.abs(qt[2])], this.rate = Xb(dt.emitRate), this.emitted = this.rate > 0;
+        const Kt = dt.maxLifeTime * mb * 1e3 + 250;
+        this.stopDelayMs = Kt >= 0 ? Math.min(Kt, 2147483647) : 250
       }
       sink() {
         return this.stopped ? null : this.owner.sinkFor(this.session)
       }
-      moveTo(bb, wb) {
-        const Mb = this.sink();
-        if (Mb) {
-          if (wb)
-            for (let bb = 0; bb < 3; bb++) this.half[bb] = Math.abs(wb[bb]);
-          uM(bb, this.half) && (0, Cb.if)(Mb, 0, this.key, Cb.yd.HasBox, QM, GM, SM)
+      moveTo(tt, jt) {
+        const bt = this.sink();
+        if (bt) {
+          if (jt)
+            for (let tt = 0; tt < 3; tt++) this.half[tt] = Math.abs(jt[tt]);
+          Eb(tt, this.half) && (0, Tt.pf)(bt, 0, this.key, Tt.Jd.HasBox, Zb, Pb, Gb)
         }
       }
-      setEmitRate(bb) {
-        const wb = this.sink(),
-          Mb = iM(bb);
-        wb && Mb !== this.rate && (0, Cb.if)(wb, 0, this.key, 0, JM, JM, aM(Mb)) && (this.rate = Mb, this.emitted ||= Mb > 0)
+      setEmitRate(tt) {
+        const jt = this.sink(),
+          bt = Xb(tt);
+        jt && bt !== this.rate && (0, Tt.pf)(jt, 0, this.key, 0, Ub, Ub, gb(bt)) && (this.rate = bt, this.emitted ||= bt > 0)
       }
-      emit(bb) {
-        const wb = this.sink(),
-          Mb = Math.min(Math.floor(bb), Cb.yd.MaxBurst);
-        wb && Mb > 0 && (0, Cb.Ye)(wb, 0, this.key, Cb.yd.PresetNone, 0, Mb, JM, JM, SM) && (this.emitted = !0)
+      emit(tt) {
+        const jt = this.sink(),
+          bt = Math.min(Math.floor(tt), Tt.Jd.MaxBurst);
+        jt && bt > 0 && (0, Tt.df)(jt, 0, this.key, Tt.Jd.PresetNone, 0, bt, Ub, Ub, Gb) && (this.emitted = !0)
       }
-      emitPoints(bb, wb, Mb) {
-        const eb = this.sink(),
-          Hb = Math.min(Math.floor(Mb), Cb.yd.MaxPoints, Math.floor(wb.length / 4));
-        if (!eb || !(Hb > 0) || !Number.isFinite(bb[0] + bb[1] + bb[2])) return;
-        const pb = new Uint8Array(wb.buffer, wb.byteOffset, Hb * Cb.yd.PointBytes);
-        (0, Cb.$e)(eb, 0, this.key, Hb, bb, pb) && (this.emitted = !0)
+      emitPoints(tt, jt, bt) {
+        const dt = this.sink(),
+          qt = Math.min(Math.floor(bt), Tt.Jd.MaxPoints, Math.floor(jt.length / 4));
+        if (!dt || !(qt > 0) || !Number.isFinite(tt[0] + tt[1] + tt[2])) return;
+        const Kt = new Uint8Array(jt.buffer, jt.byteOffset, qt * Tt.Jd.PointBytes);
+        (0, Tt.ef)(dt, 0, this.key, qt, tt, Kt) && (this.emitted = !0)
       }
-      setDirections(bb, wb) {
-        const Mb = this.sink();
-        if (!Mb || !Number.isFinite(bb[0] + bb[1] + bb[2] + wb[0] + wb[1] + wb[2])) return;
-        const eb = vM.encode(JSON.stringify({
-          dir1: [bb[0], bb[1], bb[2]],
-          dir2: [wb[0], wb[1], wb[2]]
+      setDirections(tt, jt) {
+        const bt = this.sink();
+        if (!bt || !Number.isFinite(tt[0] + tt[1] + tt[2] + jt[0] + jt[1] + jt[2])) return;
+        const dt = hb.encode(JSON.stringify({
+          dir1: [tt[0], tt[1], tt[2]],
+          dir2: [jt[0], jt[1], jt[2]]
         }));
-        (0, Cb.if)(Mb, 0, this.key, 0, JM, JM, eb)
+        (0, Tt.pf)(bt, 0, this.key, 0, Ub, Ub, dt)
       }
       stop() {
-        const bb = this.sink();
-        this.stopped = !0, bb && (this.emitted ? (this.rate > 0 && (0, Cb.if)(bb, 0, this.key, 0, JM, JM, aM(0)), setTimeout((() => {
+        const tt = this.sink();
+        this.stopped = !0, tt && (this.emitted ? (this.rate > 0 && (0, Tt.pf)(tt, 0, this.key, 0, Ub, Ub, gb(0)), setTimeout((() => {
           this.free()
         }), this.stopDelayMs)) : this.free())
       }
@@ -3052,266 +3052,266 @@ export const modules = {
         this.freed || (this.freed = !0, this.owner.stop(this.session, this.key))
       }
     }
-    const TM = Tw.o,
-      kM = new TextDecoder;
+    const wb = wj.r,
+      Ab = new TextDecoder;
 
-    function be(bb, wb) {
+    function td(tt, jt) {
       const {
-        serverIds: Mb,
-        kinds: eb
-      } = bb;
-      let Hb = 0;
-      for (let pb = 0; pb < Mb.length; pb++) {
-        const bb = Mb[pb];
-        if (bb !== Cb.Sc && !zb(eb[pb])) {
-          if (Hb === wb.length) {
-            const bb = new Int32Array(Math.max(64, 2 * Hb));
-            bb.set(wb), wb = bb
+        serverIds: bt,
+        kinds: dt
+      } = tt;
+      let qt = 0;
+      for (let Kt = 0; Kt < bt.length; Kt++) {
+        const tt = bt[Kt];
+        if (tt !== Tt.jd && !lt(dt[Kt])) {
+          if (qt === jt.length) {
+            const tt = new Int32Array(Math.max(64, 2 * qt));
+            tt.set(jt), jt = tt
           }
-          wb[Hb++] = bb
+          jt[qt++] = tt
         }
       }
       return {
-        ids: wb,
-        count: Hb
+        ids: jt,
+        count: qt
       }
     }
 
-    function we(bb, wb) {
-      return bb.length >= wb ? bb : new Int32Array(Math.max(wb, 2 * bb.length))
+    function jd(tt, jt) {
+      return tt.length >= jt ? tt : new Int32Array(Math.max(jt, 2 * tt.length))
     }
 
-    function Me(bb, wb, Mb, eb) {
-      for (let Hb = 0; Hb < Mb; Hb += 4096) {
-        const pb = Math.min(4096, Mb - Hb),
-          Vb = bb.memoryView(Int32Array, bb.scratch(), pb, "entity_info_batch's ids");
-        if (!Vb) return !1;
-        Vb.set(wb.subarray(Hb, Hb + pb));
-        const gb = bb.queries.entityInfoBatch(pb),
-          lb = 4294967295 === gb ? null : bb.memoryData(bb.scratch(), gb, 4, "entity_info_batch's records");
-        if (!lb) return !1;
-        for (let bb = 0; bb + Cb.Mb.BYTES <= gb;) {
-          const wb = Cb.Mb.len(lb, bb);
-          eb(Cb.Mb.serverId(lb, bb), ee(lb, bb, wb)), bb += Cb.Mb.BYTES + (0, Ub.Be)(wb)
+    function bd(tt, jt, bt, dt) {
+      for (let qt = 0; qt < bt; qt += 4096) {
+        const Kt = Math.min(4096, bt - qt),
+          Wt = tt.memoryView(Int32Array, tt.scratch(), Kt, "entity_info_batch's ids");
+        if (!Wt) return !1;
+        Wt.set(jt.subarray(qt, qt + Kt));
+        const Dt = tt.queries.entityInfoBatch(Kt),
+          Qt = 4294967295 === Dt ? null : tt.memoryData(tt.scratch(), Dt, 4, "entity_info_batch's records");
+        if (!Qt) return !1;
+        for (let tt = 0; tt + Tt._b.BYTES <= Dt;) {
+          const jt = Tt._b.len(Qt, tt);
+          dt(Tt._b.serverId(Qt, tt), dd(Qt, tt, jt)), tt += Tt._b.BYTES + (0, pt.Ce)(jt)
         }
       }
       return !0
     }
 
-    function ee(bb, wb, Mb) {
-      var eb, Hb, pb;
-      const Vb = Cb.Mb.kind(bb, wb),
-        gb = 0 === Vb ? null : Xb(Vb);
-      if (null === gb) return null;
-      const lb = Cb.Mb.variation(bb, wb),
-        Lb = Cb.Mb.pose(bb, wb),
-        Ib = Cb.Mb.meta(bb, wb),
-        Ob = Cb.Mb.mesh(bb, wb),
-        Ub = 0 !== (Cb.Mb.flags(bb, wb) & Cb.Kb.HasOpts),
-        tb = TM[gb];
+    function dd(tt, jt, bt) {
+      var dt, qt, Kt;
+      const Wt = Tt._b.kind(tt, jt),
+        Dt = 0 === Wt ? null : Bt(Wt);
+      if (null === Dt) return null;
+      const Qt = Tt._b.variation(tt, jt),
+        Ct = Tt._b.pose(tt, jt),
+        Jt = Tt._b.meta(tt, jt),
+        Vt = Tt._b.mesh(tt, jt),
+        pt = 0 !== (Tt._b.flags(tt, jt) & Tt.Wb.HasOpts),
+        It = wb[Dt];
       return Object.freeze({
-        type: gb,
-        variation: lb === Cb.Wc ? void 0 : null !== (eb = null !== (Hb = null === tb || void 0 === tb ? void 0 : tb[lb]) && void 0 !== Hb ? Hb : null === tb || void 0 === tb ? void 0 : tb[0]) && void 0 !== eb ? eb : "default",
-        pose: Lb === Cb.fc ? void 0 : null !== (pb = Cb.yb[Lb]) && void 0 !== pb ? pb : Cb.yb[0],
-        metaInfo: Ib === Cb.fc ? void 0 : Cb.Ic[Ib],
-        meshKind: Ob === Cb.fc ? void 0 : Cb.Gc[Ob],
-        meshOpts: Ub ? kM.decode(new Uint8Array(bb.buffer, bb.byteOffset + wb + Cb.Mb.BYTES, Mb)) : void 0
+        type: Dt,
+        variation: Qt === Tt.nd ? void 0 : null !== (dt = null !== (qt = null === It || void 0 === It ? void 0 : It[Qt]) && void 0 !== qt ? qt : null === It || void 0 === It ? void 0 : It[0]) && void 0 !== dt ? dt : "default",
+        pose: Ct === Tt.tc ? void 0 : null !== (Kt = Tt.Nb[Ct]) && void 0 !== Kt ? Kt : Tt.Nb[0],
+        metaInfo: Jt === Tt.tc ? void 0 : Tt.Yc[Jt],
+        meshKind: Vt === Tt.tc ? void 0 : Tt.Vc[Vt],
+        meshOpts: pt ? Ab.decode(new Uint8Array(tt.buffer, tt.byteOffset + jt + Tt._b.BYTES, bt)) : void 0
       })
     }
-    const He = 1,
-      pe = 2;
-    class Ve {
-      constructor(bb) {
-        this.deps = bb, this.wanted = 0, this.dg = !1, this.refused = !1
+    const qd = 1,
+      Kd = 2;
+    class Wd {
+      constructor(tt) {
+        this.deps = tt, this.wanted = 0, this.ED = !1, this.refused = !1
       }
       get on() {
-        return this.dg
+        return this.ED
       }
-      want(bb, wb) {
-        this.wanted = wb ? this.wanted | bb : this.wanted & ~bb;
-        const Mb = 0 !== this.wanted;
-        if (Mb === this.dg) return;
-        const eb = this.deps.cmd();
-        null !== eb ? (0, Cb.mg)(eb, 0, Mb ? 1 : 0) ? (this.dg = Mb, this.refused = !1) : this.refused || (this.refused = !0, this.deps.onError(new Error("WatchEntityInfo didn't fit the command ring"))) : this.dg = !1
+      want(tt, jt) {
+        this.wanted = jt ? this.wanted | tt : this.wanted & ~tt;
+        const bt = 0 !== this.wanted;
+        if (bt === this.ED) return;
+        const dt = this.deps.cmd();
+        null !== dt ? (0, Tt.kg)(dt, 0, bt ? 1 : 0) ? (this.ED = bt, this.refused = !1) : this.refused || (this.refused = !0, this.deps.onError(new Error("WatchEntityInfo didn't fit the command ring"))) : this.ED = !1
       }
     }
-    class ge {
-      constructor(bb) {
-        this.deps = bb, this.entries = new Map, this.complete = !1, this.refill = !1, this.midFrame = !1, this.pending = new Int32Array(64), this.pendingCount = 0, this.ids = new Int32Array(64)
+    class Dd {
+      constructor(tt) {
+        this.deps = tt, this.entries = new Map, this.complete = !1, this.refill = !1, this.midFrame = !1, this.pending = new Int32Array(64), this.pendingCount = 0, this.ids = new Int32Array(64)
       }
-      get(bb) {
-        var wb;
-        return this.complete || this.fill(), null !== (wb = this.entries.get("string" === typeof bb ? bb : String(bb))) && void 0 !== wb ? wb : null
+      get(tt) {
+        var jt;
+        return this.complete || this.fill(), null !== (jt = this.entries.get("string" === typeof tt ? tt : String(tt))) && void 0 !== jt ? jt : null
       }
       inCoreCall() {
         this.midFrame = !0
       }
-      stale(bb) {
+      stale(tt) {
         if (this.complete) {
           if (this.pendingCount === this.pending.length) {
-            const bb = new Int32Array(2 * this.pending.length);
-            bb.set(this.pending), this.pending = bb
+            const tt = new Int32Array(2 * this.pending.length);
+            tt.set(this.pending), this.pending = tt
           }
-          this.pending[this.pendingCount++] = bb
+          this.pending[this.pendingCount++] = tt
         }
       }
-      removed(bb) {
-        this.entries.size > 0 && this.entries.delete(String(bb))
+      removed(tt) {
+        this.entries.size > 0 && this.entries.delete(String(tt))
       }
       refresh() {
-        const bb = this.pendingCount;
+        const tt = this.pendingCount;
         if (this.pendingCount = 0, this.midFrame = !1, !this.deps.watch.on || this.refill) return this.complete = !1, void(this.refill = !1);
-        if (bb > 0 && this.complete) {
+        if (tt > 0 && this.complete) {
           const {
-            api: wb
+            api: jt
           } = this.deps;
-          let Mb = 0;
-          const eb = this.ids = we(this.ids, bb);
-          for (let Hb = 0; Hb < bb; Hb++) {
-            const bb = this.pending[Hb],
-              pb = wb.indexById.get(bb);
-            void 0 === pb || zb(wb.kinds[pb]) ? this.entries.delete(String(bb)) : eb[Mb++] = bb
+          let bt = 0;
+          const dt = this.ids = jd(this.ids, tt);
+          for (let qt = 0; qt < tt; qt++) {
+            const tt = this.pending[qt],
+              Kt = jt.indexById.get(tt);
+            void 0 === Kt || lt(jt.kinds[Kt]) ? this.entries.delete(String(tt)) : dt[bt++] = tt
           }
-          Mb > 0 && !this.batch(eb, Mb) && (this.complete = !1)
+          bt > 0 && !this.batch(dt, bt) && (this.complete = !1)
         }
       }
       sessionEnded() {
-        this.entries.clear(), this.complete = !1, this.refill = !1, this.midFrame = !1, this.pendingCount = 0, this.deps.watch.want(He, !1)
+        this.entries.clear(), this.complete = !1, this.refill = !1, this.midFrame = !1, this.pendingCount = 0, this.deps.watch.want(qd, !1)
       }
       fill() {
         const {
-          api: bb
+          api: tt
         } = this.deps;
         if (this.complete = !0, this.pendingCount = 0, this.entries.clear(), this.deps.isSessionLive()) {
           const {
-            watch: bb
-          } = this.deps, wb = bb.on;
-          bb.want(He, !0), !wb && bb.on && (this.refill = this.midFrame)
+            watch: tt
+          } = this.deps, jt = tt.on;
+          tt.want(qd, !0), !jt && tt.on && (this.refill = this.midFrame)
         }
         const {
-          ids: wb,
-          count: Mb
-        } = be(bb, this.ids);
-        this.ids = wb, Mb > 0 && !this.batch(wb, Mb) && (this.refill = !0)
+          ids: jt,
+          count: bt
+        } = td(tt, this.ids);
+        this.ids = jt, bt > 0 && !this.batch(jt, bt) && (this.refill = !0)
       }
-      batch(bb, wb) {
-        return Me(this.deps.api, bb, wb, ((bb, wb) => {
-          null === wb ? this.entries.delete(String(bb)) : this.entries.set(String(bb), wb)
+      batch(tt, jt) {
+        return bd(this.deps.api, tt, jt, ((tt, jt) => {
+          null === jt ? this.entries.delete(String(tt)) : this.entries.set(String(tt), jt)
         }))
       }
     }
-    var le = Mb(5685);
+    var Qd = bt(5593);
 
-    function Le(bb) {
-      if ("message" !== bb.type || bb.tV !== le.nc.NewClientOptions || bb.payloadKind !== Ub.hc.Msgpack) return null;
-      const wb = (0, vb.d)(bb.payload);
-      if (null === wb || "object" !== typeof wb || Array.isArray(wb)) throw new Error("NewClientOptions whose body isn't an object of options");
-      return wb
+    function Cd(tt) {
+      if ("message" !== tt.type || tt.VW !== Qd.kc.NewClientOptions || tt.payloadKind !== pt.xc.Msgpack) return null;
+      const jt = (0, Zt.b)(tt.payload);
+      if (null === jt || "object" !== typeof jt || Array.isArray(jt)) throw new Error("NewClientOptions whose body isn't an object of options");
+      return jt
     }
-    var Ie = Mb(1313),
-      Oe = Mb(37936);
+    var Jd = bt(1261),
+      Vd = bt(38159);
 
-    function Ue(bb, wb, Mb, eb, Hb, pb, gb) {
-      var lb, Lb, Ib;
-      switch (bb) {
-        case Cb.Yd.ToggleMenu: {
-          const bb = Cb.E[wb];
-          Vb.k.iI("toggleMenu", void 0 === bb ? "inventory" : `inventory|${bb}`);
+    function pd(tt, jt, bt, dt, qt, Kt, Dt) {
+      var Qt, Ct, Jt;
+      switch (tt) {
+        case Tt.ge.ToggleMenu: {
+          const tt = Tt.J[jt];
+          Wt.k.kC("toggleMenu", void 0 === tt ? "inventory" : `inventory|${tt}`);
           break
         }
-        case Cb.Yd.EditBoard:
-          Vb.k.iI("EditBoard", {
-            pos: 0 === wb ? null : Mb
+        case Tt.ge.EditBoard:
+          Wt.k.kC("EditBoard", {
+            pos: 0 === jt ? null : bt
           });
           break;
-        case Cb.Yd.EditCodeBlock:
-        case Cb.Yd.ViewCodeBlock:
-          Vb.k.iI("EditCodeBlock", {
-            pos: Mb,
-            canChangePos: bb === Cb.Yd.EditCodeBlock
+        case Tt.ge.EditCodeBlock:
+        case Tt.ge.ViewCodeBlock:
+          Wt.k.kC("EditCodeBlock", {
+            pos: bt,
+            canChangePos: tt === Tt.ge.EditCodeBlock
           });
           break;
-        case Cb.Yd.EditCustomLobbyBlock:
-          Vb.k.iI("EditCustomLobbyBlock", {
-            pos: Mb
+        case Tt.ge.EditCustomLobbyBlock:
+          Wt.k.kC("EditCustomLobbyBlock", {
+            pos: bt
           });
           break;
-        case Cb.Yd.OpenIronChest:
-          Vb.k.iI("OpenIronChest", {
-            pos: Mb
+        case Tt.ge.OpenIronChest:
+          Wt.k.kC("OpenIronChest", {
+            pos: bt
           });
           break;
-        case Cb.Yd.EditNameTag:
-          Vb.k.iI("EditNameTag", null !== (lb = null === (Lb = Hb.dg()) || void 0 === Lb || null === (Ib = Lb.attributes.customAttributes) || void 0 === Ib ? void 0 : Ib.text) && void 0 !== lb ? lb : "");
+        case Tt.ge.EditNameTag:
+          Wt.k.kC("EditNameTag", null !== (Qt = null === (Ct = qt.ED()) || void 0 === Ct || null === (Jt = Ct.attributes.customAttributes) || void 0 === Jt ? void 0 : Jt.text) && void 0 !== Qt ? Qt : "");
           break;
-        case Cb.Yd.EditBook: {
-          var Ob, Ub, Eb;
-          const bb = null === (Ob = Hb.dg()) || void 0 === Ob ? void 0 : Ob.attributes;
-          Vb.k.iI("EditBook", {
-            pages: (0, Ie.Q)(null === bb || void 0 === bb || null === (Ub = bb.customAttributes) || void 0 === Ub ? void 0 : Ub.pages),
-            title: null !== (Eb = null === bb || void 0 === bb ? void 0 : bb.customDisplayName) && void 0 !== Eb ? Eb : "Title",
-            isPublished: !(null === bb || void 0 === bb || !bb.customDescription)
+        case Tt.ge.EditBook: {
+          var Vt, pt, nt;
+          const tt = null === (Vt = qt.ED()) || void 0 === Vt ? void 0 : Vt.attributes;
+          Wt.k.kC("EditBook", {
+            pages: (0, Jd.N)(null === tt || void 0 === tt || null === (pt = tt.customAttributes) || void 0 === pt ? void 0 : pt.pages),
+            title: null !== (nt = null === tt || void 0 === tt ? void 0 : tt.customDisplayName) && void 0 !== nt ? nt : "Title",
+            isPublished: !(null === tt || void 0 === tt || !tt.customDescription)
           });
           break
         }
-        case Cb.Yd.CantChangeBlock:
-          ! function(bb, wb) {
-            const Mb = wb.getClientOption("cantChangeError"),
-              eb = wb.getClientOption(bb ? "cantBuildError" : "cantBreakError"),
-              Hb = bb ? Mb : eb;
-            (wb.getClientOption("canChange") || Hb || "You cannot modify this block" !== Mb) && Vb.k.iI("showBottomMessage", {
-              message: eb || Mb,
+        case Tt.ge.CantChangeBlock:
+          ! function(tt, jt) {
+            const bt = jt.getClientOption("cantChangeError"),
+              dt = jt.getClientOption(tt ? "cantBuildError" : "cantBreakError"),
+              qt = tt ? bt : dt;
+            (jt.getClientOption("canChange") || qt || "You cannot modify this block" !== bt) && Wt.k.kC("showBottomMessage", {
+              message: dt || bt,
               type: "Error"
             })
-          }(1 === wb, pb);
+          }(1 === jt, Kt);
           break;
-        case Cb.Yd.MiddleBarStart:
-          Vb.k.iI("middleScreenBarInitiate", {
-            duration: eb,
-            Cp: 1 === Mb[0],
-            horizBarRemOffset: wb
+        case Tt.ge.MiddleBarStart:
+          Wt.k.kC("middleScreenBarInitiate", {
+            duration: dt,
+            TK: 1 === bt[0],
+            horizBarRemOffset: jt
           });
           break;
-        case Cb.Yd.MiddleBarStop:
-          Vb.k.iI("middleScreenBarRemove");
+        case Tt.ge.MiddleBarStop:
+          Wt.k.kC("middleScreenBarRemove");
           break;
-        case Cb.Yd.Hitmarker:
-          Vb.k.iI("localGunHitmarker", {
-            fw: 1 === wb
+        case Tt.ge.Hitmarker:
+          Wt.k.kC("localGunHitmarker", {
+            Uj: 1 === jt
           });
           break;
-        case Cb.Yd.ShotsLeft:
-          Vb.k.iI("localPlayerNewShotsLeft", eb);
+        case Tt.ge.ShotsLeft:
+          Wt.k.kC("localPlayerNewShotsLeft", dt);
           break;
-        case Cb.Yd.AimingOverlay:
-          Vb.k.iI("aimingOverlay", 3 === (3 & wb) ? "sniper" : "none");
+        case Tt.ge.AimingOverlay:
+          Wt.k.kC("aimingOverlay", 3 === (3 & jt) ? "sniper" : "none");
           break;
-        case Cb.Yd.BottomMessage:
-          Vb.k.iI("showBottomMessage", JSON.parse(gb()));
+        case Tt.ge.BottomMessage:
+          Wt.k.kC("showBottomMessage", JSON.parse(Dt()));
           break;
-        case Cb.Yd.Crosshair:
-          Hb.inaccuracy = (0, Qb.e)(eb), (0, Oe.b)().crosshairAccuracy(Hb.inaccuracy);
+        case Tt.ge.Crosshair:
+          qt.inaccuracy = (0, Pt.d)(dt), (0, Vd.b)().crosshairAccuracy(qt.inaccuracy);
           break;
-        case Cb.Yd.ChargeStage:
+        case Tt.ge.ChargeStage:
           break;
-        case Cb.Yd.EmoteWheelClose:
-          Vb.k.iI("requestEmoteWheelClose");
+        case Tt.ge.EmoteWheelClose:
+          Wt.k.kC("requestEmoteWheelClose");
           break;
-        case Cb.Yd.BlockMined:
-          Vb.k.iI("localBlockMined");
+        case Tt.ge.BlockMined:
+          Wt.k.kC("localBlockMined");
           break;
         default:
-          throw new tb.d(`UiEvent of no kind: what ${bb}`)
+          throw new It.b(`UiEvent of no kind: what ${tt}`)
       }
     }
-    var te = Mb(39239),
-      Ce = Mb(35329),
-      Ee = Mb(2175),
-      Fe = Mb(38019),
-      Be = Mb(35334),
-      se = Mb(5672);
-    const me = 10,
-      he = {
+    var Id = bt(39514),
+      Td = bt(35462),
+      nd = bt(2089),
+      od = bt(38250),
+      rd = bt(35472),
+      Rd = bt(5581);
+    const zd = 10,
+      ld = {
         player: [],
         chestOrCreative: [],
         chest: null,
@@ -3319,684 +3319,684 @@ export const modules = {
         selectedSlot: 0,
         freeSlots: 0
       },
-      ze = {
+      Bd = {
         items: [],
         ammo: 0,
         selectedSlot: 0
       },
-      Xe = {
+      Yd = {
         gun: !1,
         aimable: !1,
         chargeName: null
       };
 
-    function xe(bb, wb) {
-      let Mb, eb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-        Hb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      const pb = () => (Mb = (0, Ee.m)(Mb, wb()), Mb);
+    function Nd(tt, jt) {
+      let bt, dt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+        qt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      const Kt = () => (bt = (0, nd.n)(bt, jt()), bt);
       return {
-        current: pb,
-        watch(wb) {
-          const Mb = () => {
-              wb(pb())
+        current: Kt,
+        watch(jt) {
+          const bt = () => {
+              jt(Kt())
             },
-            Vb = [bb.watch(Mb)];
-          return null !== eb && Vb.push((0, Ee.o)((bb => {
-            bb.some(eb) && Mb()
-          }))), null !== Hb && Vb.push(Hb(Mb)), () => {
-            for (const bb of Vb) bb()
+            Wt = [tt.watch(bt)];
+          return null !== dt && Wt.push((0, nd.o)((tt => {
+            tt.some(dt) && bt()
+          }))), null !== qt && Wt.push(qt(bt)), () => {
+            for (const tt of Wt) tt()
           }
         }
       }
     }
 
-    function je(bb) {
-      return bb && {
-        name: bb.name,
-        amount: bb.amount,
-        attributes: bb.attributes
+    function vd(tt) {
+      return tt && {
+        name: tt.name,
+        amount: tt.amount,
+        attributes: tt.attributes
       }
     }
-    const Ke = new WeakMap;
+    const Od = new WeakMap;
 
-    function re(bb) {
-      let wb = Ke.get(bb);
-      return void 0 === wb && (wb = (0, Be.creativeItemIds)().map((wb => ({
-        name: bb.nameOfId(wb),
-        amount: bb.isStackableId(wb) ? 1 : null,
-        attributes: (0, te.c)("Gun" === (0, Be.itemTypeOf)(wb) ? {
+    function Sd(tt) {
+      let jt = Od.get(tt);
+      return void 0 === jt && (jt = (0, rd.creativeItemIds)().map((jt => ({
+        name: tt.nameOfId(jt),
+        amount: tt.isStackableId(jt) ? 1 : null,
+        attributes: (0, Id.c)("Gun" === (0, rd.itemTypeOf)(jt) ? {
           type: "Gun",
-          clipSize: (0, Be.clipSizeOf)(wb)
+          clipSize: (0, rd.clipSizeOf)(jt)
         } : void 0)
-      }))), Ke.set(bb, wb)), wb
+      }))), Od.set(tt, jt)), jt
     }
 
-    function Re(bb, wb, Mb, eb) {
-      const Hb = wb => (bb.flush(eb), wb),
-        pb = Mb => {
-          var eb, Hb, pb, Vb, gb, lb, Lb;
-          const Ib = bb.slot(Mb);
-          if (!Ib) return null;
+    function Md(tt, jt, bt, dt) {
+      const qt = jt => (tt.flush(dt), jt),
+        Kt = bt => {
+          var dt, qt, Kt, Wt, Dt, Qt, Ct;
+          const Jt = tt.slot(bt);
+          if (!Jt) return null;
           const {
-            rootName: Ob,
-            metaStr: Ub
-          } = wb.getMetaInfo(Ib.name);
+            rootName: Vt,
+            metaStr: pt
+          } = jt.getMetaInfo(Jt.name);
           return {
-            name: Ib.name,
-            amount: Ib.amount,
-            attributes: Ib.attributes,
-            instance: bb.instance(Mb),
-            displayName: null !== (eb = Ib.attributes.customDisplayName) && void 0 !== eb ? eb : wb.getDisplayName(Ob),
-            requiresAmmo: "RequiresAmmo" === Ub,
-            clipSize: null !== (Hb = null !== (pb = null === (Vb = Ib.attributes.customAttributes) || void 0 === Vb || null === (gb = Vb.gunStats) || void 0 === gb ? void 0 : gb.clipSize) && void 0 !== pb ? pb : null === (lb = wb.getGunStats(Ob)) || void 0 === lb ? void 0 : lb.clipSize) && void 0 !== Hb ? Hb : null === (Lb = Ib.typeObj) || void 0 === Lb ? void 0 : Lb.clipSize
+            name: Jt.name,
+            amount: Jt.amount,
+            attributes: Jt.attributes,
+            instance: tt.instance(bt),
+            displayName: null !== (dt = Jt.attributes.customDisplayName) && void 0 !== dt ? dt : jt.getDisplayName(Vt),
+            requiresAmmo: "RequiresAmmo" === pt,
+            clipSize: null !== (qt = null !== (Kt = null === (Wt = Jt.attributes.customAttributes) || void 0 === Wt || null === (Dt = Wt.gunStats) || void 0 === Dt ? void 0 : Dt.clipSize) && void 0 !== Kt ? Kt : null === (Qt = jt.getGunStats(Vt)) || void 0 === Qt ? void 0 : Qt.clipSize) && void 0 !== qt ? qt : null === (Ct = Jt.typeObj) || void 0 === Ct ? void 0 : Ct.clipSize
           }
         },
-        gb = function(bb, wb) {
-          let Mb = null,
-            eb = {
+        Dt = function(tt, jt) {
+          let bt = null,
+            dt = {
               focus: null,
               recipes: [],
               detail: null
             },
-            Hb = -1;
-          const pb = new Set;
+            qt = -1;
+          const Kt = new Set;
           return {
             read() {
-              var pb, Vb;
-              if (null === Mb) return null !== eb.focus && (eb = {
-                ...eb,
+              var Kt, Wt;
+              if (null === bt) return null !== dt.focus && (dt = {
+                ...dt,
                 focus: null
-              }), eb;
-              if (eb.focus === Mb && Hb === bb.changes) return eb;
-              if (Hb = bb.changes, 0 === bb.length) return eb = {
-                focus: Mb,
+              }), dt;
+              if (dt.focus === bt && qt === tt.changes) return dt;
+              if (qt = tt.changes, 0 === tt.length) return dt = {
+                focus: bt,
                 recipes: [],
                 detail: null
-              }, eb;
-              let gb = 0;
-              if (null !== Mb.recipe) try {
-                gb = wb.getItemId(Mb.recipe.name)
+              }, dt;
+              let Dt = 0;
+              if (null !== bt.recipe) try {
+                Dt = jt.getItemId(bt.recipe.name)
               } catch {}
-              const lb = bb.craftingView(Mb.station, gb, null !== (pb = null === (Vb = Mb.recipe) || void 0 === Vb ? void 0 : Vb.Fg) && void 0 !== pb ? pb : 0);
-              return eb = null === lb ? {
-                focus: Mb,
+              const Qt = tt.craftingView(bt.station, Dt, null !== (Kt = null === (Wt = bt.recipe) || void 0 === Wt ? void 0 : Wt.pD) && void 0 !== Kt ? Kt : 0);
+              return dt = null === Qt ? {
+                focus: bt,
                 recipes: [],
                 detail: null
-              } : function(bb, wb, Mb) {
-                let eb = Cb.fb.BYTES;
-                const Hb = [];
-                for (let Ib = Cb.fb.recipes(bb, 0); Ib > 0; Ib--) {
-                  const Mb = Cb._.flags(bb, eb),
-                    pb = {
-                      name: wb.nameOfId(Cb._.item(bb, eb)),
-                      Fg: Cb._.recipe(bb, eb),
+              } : function(tt, jt, bt) {
+                let dt = Tt.rb.BYTES;
+                const qt = [];
+                for (let Jt = Tt.rb.recipes(tt, 0); Jt > 0; Jt--) {
+                  const bt = Tt.lb.flags(tt, dt),
+                    Kt = {
+                      name: jt.nameOfId(Tt.lb.item(tt, dt)),
+                      pD: Tt.lb.recipe(tt, dt),
                       requires: [],
-                      produces: Cb._.produces(bb, eb),
-                      haveIngredients: 0 !== (Mb & Cb.W.HaveIngredients),
-                      listed: 0 !== (Mb & Cb.W.Listed)
+                      produces: Tt.lb.produces(tt, dt),
+                      haveIngredients: 0 !== (bt & Tt.kb.HaveIngredients),
+                      listed: 0 !== (bt & Tt.kb.Listed)
                     };
-                  let Vb = Cb._.requires(bb, eb);
-                  for (eb += Cb._.BYTES; Vb > 0; Vb--) {
-                    const Mb = Cb.ab.items(bb, eb);
-                    pb.requires.push({
-                      items: Ye(bb, eb + Cb.ab.BYTES, Mb, wb),
-                      amt: Cb.ab.amount(bb, eb)
-                    }), eb += Cb.ab.BYTES + 2 * Mb
+                  let Wt = Tt.lb.requires(tt, dt);
+                  for (dt += Tt.lb.BYTES; Wt > 0; Wt--) {
+                    const bt = Tt.mb.items(tt, dt);
+                    Kt.requires.push({
+                      items: sd(tt, dt + Tt.mb.BYTES, bt, jt),
+                      amt: Tt.mb.amount(tt, dt)
+                    }), dt += Tt.mb.BYTES + 2 * bt
                   }
-                  Hb.push(pb)
+                  qt.push(Kt)
                 }
-                const pb = Cb.fb.flags(bb, 0);
-                if (null === Mb.recipe || 0 === (pb & Cb.db.Detail)) return {
-                  focus: Mb,
-                  recipes: Hb,
+                const Kt = Tt.rb.flags(tt, 0);
+                if (null === bt.recipe || 0 === (Kt & Tt.pb.Detail)) return {
+                  focus: bt,
+                  recipes: qt,
                   detail: null
                 };
-                const Vb = {},
-                  gb = {};
-                for (let Ib = Cb.fb.ingredients(bb, 0); Ib > 0; Ib--) {
-                  const Mb = Cb.U.item(bb, eb),
-                    Hb = Cb.U.from(bb, eb),
-                    pb = Cb.U.amount(bb, eb);
-                  eb += Cb.U.BYTES;
-                  const lb = Hb === Cb.B ? null : Ye(bb, eb, Hb, wb);
-                  if (null !== lb && (eb += 2 * Hb), 0 === Mb) continue;
-                  const Lb = wb.nameOfId(Mb);
-                  Vb[Lb] = pb, null !== lb && (gb[Lb] = lb)
+                const Wt = {},
+                  Dt = {};
+                for (let Jt = Tt.rb.ingredients(tt, 0); Jt > 0; Jt--) {
+                  const bt = Tt.ib.item(tt, dt),
+                    qt = Tt.ib.from(tt, dt),
+                    Kt = Tt.ib.amount(tt, dt);
+                  dt += Tt.ib.BYTES;
+                  const Qt = qt === Tt.F ? null : sd(tt, dt, qt, jt);
+                  if (null !== Qt && (dt += 2 * qt), 0 === bt) continue;
+                  const Ct = jt.nameOfId(bt);
+                  Wt[Ct] = Kt, null !== Qt && (Dt[Ct] = Qt)
                 }
                 const {
-                  name: lb,
-                  Fg: Lb
-                } = Mb.recipe;
+                  name: Qt,
+                  pD: Ct
+                } = bt.recipe;
                 return {
-                  focus: Mb,
-                  recipes: Hb,
+                  focus: bt,
+                  recipes: qt,
                   detail: {
-                    name: lb,
-                    Fg: Lb,
-                    craftAllTimes: Cb.fb.craftAllTimes(bb, 0),
-                    roomForOne: 0 !== (pb & Cb.db.RoomForOne),
-                    resultStackable: Boolean(wb.getItemStat(lb, "stackable")),
-                    amounts: Vb,
-                    ingredientsCraftedFrom: gb
+                    name: Qt,
+                    pD: Ct,
+                    craftAllTimes: Tt.rb.craftAllTimes(tt, 0),
+                    roomForOne: 0 !== (Kt & Tt.pb.RoomForOne),
+                    resultStackable: Boolean(jt.getItemStat(Qt, "stackable")),
+                    amounts: Wt,
+                    ingredientsCraftedFrom: Dt
                   }
                 }
-              }(lb, wb, Mb), eb
+              }(Qt, jt, bt), dt
             },
-            setFocus(bb) {
-              Mb = bb;
-              for (const wb of [...pb]) wb()
+            setFocus(tt) {
+              bt = tt;
+              for (const jt of [...Kt]) jt()
             },
-            watchFocus: bb => (pb.add(bb), () => {
-              pb.delete(bb)
+            watchFocus: tt => (Kt.add(tt), () => {
+              Kt.delete(tt)
             })
           }
-        }(bb, wb);
+        }(tt, jt);
       return {
         states: {
-          inventory: xe(bb, (() => {
-            const Mb = bb.length;
-            if (0 === Mb) return he;
-            const eb = [];
-            for (let wb = 0; wb < Cb.nd; wb++) eb.push(je(bb.slot(wb)));
-            const Hb = bb.slotIcon,
-              pb = eb[bb.selectedSlot];
-            0 !== Hb && pb && (eb[bb.selectedSlot] = {
-              ...pb,
-              icon: wb.nameOfId(Hb)
+          inventory: Nd(tt, (() => {
+            const bt = tt.length;
+            if (0 === bt) return ld;
+            const dt = [];
+            for (let jt = 0; jt < Tt.yd; jt++) dt.push(vd(tt.slot(jt)));
+            const qt = tt.slotIcon,
+              Kt = dt[tt.selectedSlot];
+            0 !== qt && Kt && (dt[tt.selectedSlot] = {
+              ...Kt,
+              icon: jt.nameOfId(qt)
             });
-            const Vb = !0 === wb.getClientOption("creative");
-            let gb = [],
-              lb = null;
-            if (Mb > Cb.nd) {
-              for (let wb = Cb.nd; wb < Mb; wb++) gb.push(je(bb.slot(wb)));
-              lb = {
+            const Wt = !0 === jt.getClientOption("creative");
+            let Dt = [],
+              Qt = null;
+            if (bt > Tt.yd) {
+              for (let jt = Tt.yd; jt < bt; jt++) Dt.push(vd(tt.slot(jt)));
+              Qt = {
                 type: null,
-                pos: [...bb.aH],
-                numSlots: Mb - Cb.nd,
+                pos: [...tt.Xq],
+                numSlots: bt - Tt.yd,
                 ironChest: null
               }
-            } else Vb && (gb = re(wb));
+            } else Wt && (Dt = Sd(jt));
             return {
-              player: eb,
-              chestOrCreative: gb,
-              chest: lb,
-              creative: Vb,
-              selectedSlot: bb.selectedSlot,
-              freeSlots: bb.freeSlots()
+              player: dt,
+              chestOrCreative: Dt,
+              chest: Qt,
+              creative: Wt,
+              selectedSlot: tt.selectedSlot,
+              freeSlots: tt.freeSlots()
             }
-          }), (0, Ee.i)("creative")),
-          hotbar: xe(bb, (() => {
-            if (0 === bb.length) return ze;
-            const wb = [];
-            for (let bb = 0; bb < me; bb++) wb.push(pb(bb));
+          }), (0, nd.l)("creative")),
+          hotbar: Nd(tt, (() => {
+            if (0 === tt.length) return Bd;
+            const jt = [];
+            for (let tt = 0; tt < zd; tt++) jt.push(Kt(tt));
             return {
-              items: wb,
-              ammo: bb.amountOf("Ammo"),
-              selectedSlot: bb.selectedSlot
+              items: jt,
+              ammo: tt.amountOf("Ammo"),
+              selectedSlot: tt.selectedSlot
             }
-          }), (0, Ee.e)("DisplayName", "GunStats")),
-          crafting: xe(bb, gb.read, null, gb.watchFocus),
-          heldItemAim: xe(bb, (() => {
-            var wb;
-            if (!Mb()) return Xe;
-            const eb = null === (wb = bb.dg()) || void 0 === wb ? void 0 : wb.typeObj,
-              Hb = "Gun" === (null === eb || void 0 === eb ? void 0 : eb.type);
+          }), (0, nd.h)("DisplayName", "GunStats")),
+          crafting: Nd(tt, Dt.read, null, Dt.watchFocus),
+          heldItemAim: Nd(tt, (() => {
+            var jt;
+            if (!bt()) return Yd;
+            const dt = null === (jt = tt.ED()) || void 0 === jt ? void 0 : jt.typeObj,
+              qt = "Gun" === (null === dt || void 0 === dt ? void 0 : dt.type);
             return {
-              gun: Hb,
-              aimable: Hb || !0 === (null === eb || void 0 === eb ? void 0 : eb.showsAimingUi),
-              chargeName: "Chargeable" === (null === eb || void 0 === eb ? void 0 : eb.type) ? eb.name : null
+              gun: qt,
+              aimable: qt || !0 === (null === dt || void 0 === dt ? void 0 : dt.showsAimingUi),
+              chargeName: "Chargeable" === (null === dt || void 0 === dt ? void 0 : dt.type) ? dt.name : null
             }
-          }), null, (bb => function(bb, wb) {
-            let Mb = bb();
-            return (0, se.x)((() => {
-              const eb = bb();
-              eb !== Mb && (Mb = eb, wb(eb))
+          }), null, (tt => function(tt, jt) {
+            let bt = tt();
+            return (0, Rd.s)((() => {
+              const dt = tt();
+              dt !== bt && (bt = dt, jt(dt))
             }))
-          }(Mb, bb)))
+          }(bt, tt)))
         },
         events: {
-          hotbarSlotRequested: (0, Ee.c)("setSelectedInventorySlotI"),
-          hotbarScrolled: (0, Ee.c)("ScrollInventorySlot"),
-          numberKeyPressed: (0, Ee.c)("numkeyPressed"),
-          inventoryDropRequested: (0, Ee.c)("DropInvenItem"),
-          chestToggled: (0, Ee.c)("chestToggleFromServer"),
-          chestRefreshed: (0, Ee.c)("chestRefreshedFromServer", ce),
-          inventorySynced: (0, Ee.c)("syncedInvenFromServer", ce),
-          enchantingTableOpened: (0, Ee.c)("enchantingTable", (bb => {
+          hotbarSlotRequested: (0, nd.c)("setSelectedInventorySlotI"),
+          hotbarScrolled: (0, nd.c)("ScrollInventorySlot"),
+          numberKeyPressed: (0, nd.c)("numkeyPressed"),
+          inventoryDropRequested: (0, nd.c)("DropInvenItem"),
+          chestToggled: (0, nd.c)("chestToggleFromServer"),
+          chestRefreshed: (0, nd.c)("chestRefreshedFromServer", cd),
+          inventorySynced: (0, nd.c)("syncedInvenFromServer", cd),
+          enchantingTableOpened: (0, nd.c)("enchantingTable", (tt => {
             let {
-              position: Mb,
-              Lg: eb
-            } = bb;
+              position: bt,
+              WD: dt
+            } = tt;
             return {
-              position: [...Mb],
-              blockName: wb.getMetaInfo(eb).rootName
+              position: [...bt],
+              blockName: jt.getMetaInfo(dt).rootName
             }
           }))
         },
         commands: {
-          selectHotbarSlot(wb) {
-            bb.selectSlot(wb), bb.flush(eb)
+          selectHotbarSlot(jt) {
+            tt.selectSlot(jt), tt.flush(dt)
           },
-          removeInventoryItem(wb) {
+          removeInventoryItem(jt) {
             let {
-              slot: Mb,
-              amount: eb,
-              drop: pb
-            } = wb;
-            return Hb(bb.remove(Mb, eb, pb))
+              slot: bt,
+              amount: dt,
+              drop: Kt
+            } = jt;
+            return qt(tt.remove(bt, dt, Kt))
           },
-          swapInventorySlots(wb) {
+          swapInventorySlots(jt) {
             let {
-              a: Mb,
-              b: eb
-            } = wb;
-            return Hb(bb.swap(Mb, eb))
+              a: bt,
+              b: dt
+            } = jt;
+            return qt(tt.swap(bt, dt))
           },
-          moveInventoryItem(wb) {
+          moveInventoryItem(jt) {
             let {
-              from: Mb,
-              to: eb,
-              amount: pb
-            } = wb;
-            return Hb(bb.move(Mb, eb, pb))
+              from: bt,
+              to: dt,
+              amount: Kt
+            } = jt;
+            return qt(tt.move(bt, dt, Kt))
           },
-          quickMoveInventoryItem(wb) {
+          quickMoveInventoryItem(jt) {
             let {
-              slot: Mb,
-              start: eb,
-              end: pb,
-              amount: Vb
-            } = wb;
-            return Hb(bb.quickMove(Mb, eb, pb, Vb))
+              slot: bt,
+              start: dt,
+              end: Kt,
+              amount: Wt
+            } = jt;
+            return qt(tt.quickMove(bt, dt, Kt, Wt))
           },
           closeChest() {
-            bb.closeChest(), bb.flush(eb), Vb.k.iI("chestClosedByPlayer")
+            tt.closeChest(), tt.flush(dt), Wt.k.kC("chestClosedByPlayer")
           },
-          focusCrafting(bb) {
-            gb.setFocus(bb)
+          focusCrafting(tt) {
+            Dt.setFocus(tt)
           },
-          craftRecipe(wb) {
+          craftRecipe(jt) {
             let {
-              name: Mb,
-              Fg: eb,
-              times: pb
-            } = wb;
-            return Hb(bb.craft(Mb, eb, pb))
+              name: bt,
+              pD: dt,
+              times: Kt
+            } = jt;
+            return qt(tt.craft(bt, dt, Kt))
           },
-          salvageItem(wb) {
+          salvageItem(jt) {
             let {
-              slot: Mb,
-              name: eb,
-              amount: pb
-            } = wb;
-            return Hb(bb.salvage(Mb, eb, pb))
+              slot: bt,
+              name: dt,
+              amount: Kt
+            } = jt;
+            return qt(tt.salvage(bt, dt, Kt))
           },
-          enchantItem(wb) {
+          enchantItem(jt) {
             let {
-              slot: Mb,
-              level: eb,
-              tablePos: Hb
-            } = wb;
-            bb.enchant(Mb, eb, Hb)
+              slot: bt,
+              level: dt,
+              tablePos: qt
+            } = jt;
+            tt.enchant(bt, dt, qt)
           }
         },
         queries: {
-          enchantingOffer(Mb) {
+          enchantingOffer(bt) {
             let {
-              slot: eb,
-              blockName: Hb
-            } = Mb;
-            return function(bb, wb, Mb, eb) {
-              const Hb = bb.slot(Mb);
-              if (!Hb || !wb.getClientOption("canCraft") || !(0, Ce.s)(eb) || (0, Ce.p)(Hb.attributes)) return De;
-              const pb = (0, Be.enchantmentPerksOf)(wb.getItemId(Hb.name));
-              if (0 === pb.length) return De;
-              const Vb = [];
-              for (let gb = 0; gb < Fe.d; gb++) {
+              slot: dt,
+              blockName: qt
+            } = bt;
+            return function(tt, jt, bt, dt) {
+              const qt = tt.slot(bt);
+              if (!qt || !jt.getClientOption("canCraft") || !(0, Td.l)(dt) || (0, Td.i)(qt.attributes)) return Hd;
+              const Kt = (0, rd.enchantmentPerksOf)(jt.getItemId(qt.name));
+              if (0 === Kt.length) return Hd;
+              const Wt = [];
+              for (let Dt = 0; Dt < od.g; Dt++) {
                 const {
-                  commonProb: bb,
-                  uncommonProb: wb,
-                  rareProb: Mb,
-                  epicProb: Hb,
-                  legendaryProb: pb,
-                  level: lb
-                } = (0, Ce.g)(eb, gb);
-                Vb.push({
-                  level: lb,
-                  odds: [bb, wb, Mb, Hb, pb].map((bb => 100 * bb))
+                  commonProb: tt,
+                  uncommonProb: jt,
+                  rareProb: bt,
+                  epicProb: qt,
+                  legendaryProb: Kt,
+                  level: Qt
+                } = (0, Td.e)(dt, Dt);
+                Wt.push({
+                  level: Qt,
+                  odds: [tt, jt, bt, qt, Kt].map((tt => 100 * tt))
                 })
               }
               return {
-                perks: [...pb],
-                options: Vb
+                perks: [...Kt],
+                options: Wt
               }
-            }(bb, wb, eb, Hb)
+            }(tt, jt, dt, qt)
           }
         }
       }
     }
-    const De = Object.freeze({
+    const Hd = Object.freeze({
       perks: [],
       options: []
     });
 
-    function ce() {
+    function cd() {
       return null
     }
 
-    function Ye(bb, wb, Mb, eb) {
-      const Hb = [];
-      for (let pb = 0; pb < Mb; pb++) {
-        const Mb = bb.getUint16(wb + 2 * pb, !0);
-        0 !== Mb && Hb.push(eb.nameOfId(Mb))
+    function sd(tt, jt, bt, dt) {
+      const qt = [];
+      for (let Kt = 0; Kt < bt; Kt++) {
+        const bt = tt.getUint16(jt + 2 * Kt, !0);
+        0 !== bt && qt.push(dt.nameOfId(bt))
       }
-      return Hb
+      return qt
     }
-    class Ze {
-      constructor(bb) {
-        this.api = bb, this.positions = new Map, this.targeted = {
-          X3: 0,
+    class md {
+      constructor(tt) {
+        this.api = tt, this.positions = new Map, this.targeted = {
+          Z6: 0,
           position: [0, 0, 0],
           normal: [0, 0, 0],
-          VF: [0, 0, 0]
+          Wn: [0, 0, 0]
         }, this.hasTarget = !1, this.breaking = [0, 0, 0], this.isBreaking = !1
       }
-      position(bb) {
-        let wb = this.positions.get(bb);
-        return wb || (this.api.checkValid(bb) || this.api.isLocal(bb) ? (wb = [NaN, NaN, NaN], this.api.readPosition(bb, wb), this.positions.set(bb, wb), wb) : null)
+      position(tt) {
+        let jt = this.positions.get(tt);
+        return jt || (this.api.checkValid(tt) || this.api.isLocal(tt) ? (jt = [NaN, NaN, NaN], this.api.readPosition(tt, jt), this.positions.set(tt, jt), jt) : null)
       }
-      awb() {
+      Ajt() {
         return this.hasTarget ? this.targeted : null
       }
       breakingPosition() {
         return this.isBreaking ? this.breaking : null
       }
       refresh() {
-        for (const [wb, Mb] of this.positions) this.api.readPosition(wb, Mb) || this.api.checkValid(wb) || this.api.isLocal(wb) || this.positions.delete(wb);
-        const bb = this.api.apiView;
-        if (this.refreshTarget(), this.isBreaking = 0 !== (Cb.q.playerFlags(bb, 0) & Cb.Ad.Breaking) && Cb.q.breakingProgress(bb, 0) >= 0, this.isBreaking)
-          for (let wb = 0; wb < 3; wb++) this.breaking[wb] = Cb.q.breakingPos(bb, 0, wb)
+        for (const [jt, bt] of this.positions) this.api.readPosition(jt, bt) || this.api.checkValid(jt) || this.api.isLocal(jt) || this.positions.delete(jt);
+        const tt = this.api.apiView;
+        if (this.refreshTarget(), this.isBreaking = 0 !== (Tt.u.playerFlags(tt, 0) & Tt.Nd.Breaking) && Tt.u.breakingProgress(tt, 0) >= 0, this.isBreaking)
+          for (let jt = 0; jt < 3; jt++) this.breaking[jt] = Tt.u.breakingPos(tt, 0, jt)
       }
       refreshTarget() {
-        const bb = this.api.apiView,
-          wb = Cb.q.targetBlockId(bb, 0);
-        if (this.hasTarget = wb !== Cb.Tc, this.hasTarget) {
-          const Mb = this.targeted;
-          Mb.X3 = wb;
-          for (let wb = 0; wb < 3; wb++) Mb.position[wb] = Cb.q.targetBlock(bb, 0, wb), Mb.normal[wb] = Cb.q.targetNormal(bb, 0, wb), Mb.VF[wb] = Cb.q.targetAdjacent(bb, 0, wb)
+        const tt = this.api.apiView,
+          jt = Tt.u.targetBlockId(tt, 0);
+        if (this.hasTarget = jt !== Tt.kd, this.hasTarget) {
+          const bt = this.targeted;
+          bt.Z6 = jt;
+          for (let jt = 0; jt < 3; jt++) bt.position[jt] = Tt.u.targetBlock(tt, 0, jt), bt.normal[jt] = Tt.u.targetNormal(tt, 0, jt), bt.Wn[jt] = Tt.u.targetAdjacent(tt, 0, jt)
         }
       }
-      despawned(bb) {
-        const wb = this.positions.get(bb);
-        wb && !this.api.isLocal(bb) && (wb.fill(NaN), this.positions.delete(bb))
+      despawned(tt) {
+        const jt = this.positions.get(tt);
+        jt && !this.api.isLocal(tt) && (jt.fill(NaN), this.positions.delete(tt))
       }
     }
-    var fe = Mb(42293),
-      Ae = Mb(42274),
-      We = Mb(37602),
-      Je = Mb(37695);
-    const Se = 1,
-      Ne = 2;
-    class ve {
+    var ed = bt(42481),
+      Ud = bt(42456),
+      Gd = bt(37782),
+      xd = bt(37872);
+    const hd = 1,
+      Zd = 2;
+    class Pd {
       constructor() {
-        this.game = new Je.d, this.client = new Je.d, this.dg = 0, this.movesFly = null
+        this.game = new xd.f, this.client = new xd.f, this.ED = 0, this.movesFly = null
       }
-      setGame(bb) {
-        if (null === bb || "object" !== typeof bb) return !1;
+      setGame(tt) {
+        if (null === tt || "object" !== typeof tt) return !1;
         const {
-          key: wb,
-          value: Mb
-        } = bb;
-        return "string" === typeof wb && (this.game.setBooleanType(wb, Boolean(Mb)), !0)
+          key: jt,
+          value: bt
+        } = tt;
+        return "string" === typeof jt && (this.game.setBooleanType(jt, Boolean(bt)), !0)
       }
-      setClient(bb, wb) {
-        this.client.setBooleanType(bb, wb)
+      setClient(tt, jt) {
+        this.client.setBooleanType(tt, jt)
       }
       clearGame() {
-        this.game = new Je.d, this.movesFly = null
+        this.game = new xd.f, this.movesFly = null
       }
-      setMovesFly(bb) {
-        this.movesFly = bb
+      setMovesFly(tt) {
+        this.movesFly = tt
       }
       perms() {
-        return (this.game._getTotalBooleanVal() ? Se : 0) | (this.client._getTotalBooleanVal() ? Ne : 0)
+        return (this.game._getTotalBooleanVal() ? hd : 0) | (this.client._getTotalBooleanVal() ? Zd : 0)
       }
-      write(bb) {
-        const wb = this.perms(),
+      write(tt) {
+        const jt = this.perms(),
           {
-            movesFly: Mb
+            movesFly: bt
           } = this;
-        if (wb === this.dg && null === Mb) return !0;
-        let eb = Cb.Nb.Keep;
-        return null !== Mb && (eb = Mb ? Cb.Nb.On : Cb.Nb.Off), !(!bb || !(0, Cb.te)(bb, 0, eb, wb, Mb ? 1 : 0)) && (this.dg = wb, this.movesFly = null, !0)
+        if (jt === this.ED && null === bt) return !0;
+        let dt = Tt.ac.Keep;
+        return null !== bt && (dt = bt ? Tt.ac.On : Tt.ac.Off), !(!tt || !(0, Tt.Ee)(tt, 0, dt, jt, bt ? 1 : 0)) && (this.ED = jt, this.movesFly = null, !0)
       }
     }
-    class Qe {
-      constructor(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => 35;
-        this.api = bb, this.screenBandPct = void 0, this.clipX = 0, this.clipY = 0, this.clipW = 0, this.eye = [0, 0, 0], this.forward = [0, 0, 1], this.along = [0, 0, 0], this.screenBandPct = {
-          x: gb.c,
+    class ud {
+      constructor(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => 35;
+        this.api = tt, this.screenBandPct = void 0, this.clipX = 0, this.clipY = 0, this.clipW = 0, this.eye = [0, 0, 0], this.forward = [0, 0, 1], this.along = [0, 0, 0], this.screenBandPct = {
+          x: Dt.e,
           get y() {
-            return wb()
+            return jt()
           }
         }
       }
       get hasView() {
-        const bb = this.api.apiView,
-          wb = Cb.q.viewProj;
-        return 0 !== wb(bb, 0, 3) || 0 !== wb(bb, 0, 7) || 0 !== wb(bb, 0, 11) || 0 !== wb(bb, 0, 15)
+        const tt = this.api.apiView,
+          jt = Tt.u.viewProj;
+        return 0 !== jt(tt, 0, 3) || 0 !== jt(tt, 0, 7) || 0 !== jt(tt, 0, 11) || 0 !== jt(tt, 0, 15)
       }
       get cameraPosition() {
-        const bb = this.api.apiView,
+        const tt = this.api.apiView,
           {
-            eye: wb
+            eye: jt
           } = this;
-        for (let Mb = 0; Mb < 3; Mb++) wb[Mb] = Cb.q.eye(bb, 0, Mb);
-        return wb
+        for (let bt = 0; bt < 3; bt++) jt[bt] = Tt.u.eye(tt, 0, bt);
+        return jt
       }
       get cameraDirection() {
-        const bb = this.api.apiView,
-          wb = Cb.q.viewProj,
-          Mb = wb(bb, 0, 3),
-          eb = wb(bb, 0, 7),
-          Hb = wb(bb, 0, 11),
-          pb = Math.hypot(Mb, eb, Hb),
+        const tt = this.api.apiView,
+          jt = Tt.u.viewProj,
+          bt = jt(tt, 0, 3),
+          dt = jt(tt, 0, 7),
+          qt = jt(tt, 0, 11),
+          Kt = Math.hypot(bt, dt, qt),
           {
-            forward: Vb
+            forward: Wt
           } = this;
-        return pb > 0 && (Vb[0] = Mb / pb, Vb[1] = eb / pb, Vb[2] = Hb / pb), Vb
+        return Kt > 0 && (Wt[0] = bt / Kt, Wt[1] = dt / Kt, Wt[2] = qt / Kt), Wt
       }
       get cameraHeading() {
-        return Cb.q.heading(this.api.apiView, 0)
+        return Tt.u.heading(this.api.apiView, 0)
       }
       get cameraPitch() {
-        return Cb.q.pitch(this.api.apiView, 0)
+        return Tt.u.pitch(this.api.apiView, 0)
       }
       get tanHalfFovX() {
-        return Cb.q.tanHalfFovX(this.api.apiView, 0)
+        return Tt.u.tanHalfFovX(this.api.apiView, 0)
       }
       get tanHalfFovY() {
-        return Cb.q.tanHalfFovY(this.api.apiView, 0)
+        return Tt.u.tanHalfFovY(this.api.apiView, 0)
       }
-      projectWorldPosToScreenPos(bb) {
-        this.clip(bb);
+      projectWorldPosToScreenPos(tt) {
+        this.clip(tt);
         const {
-          clipX: wb,
-          clipY: Mb,
-          clipW: eb
+          clipX: jt,
+          clipY: bt,
+          clipW: dt
         } = this;
-        if (eb > 0) {
-          const bb = wb / eb * 50,
-            Hb = -Mb / eb * 50;
-          return Math.abs(bb) <= this.screenBandPct.x && Math.abs(Hb) <= this.screenBandPct.y ? {
-            x: 50 + bb,
-            y: 50 + Hb
-          } : this.clampToBand(bb, Hb)
+        if (dt > 0) {
+          const tt = jt / dt * 50,
+            qt = -bt / dt * 50;
+          return Math.abs(tt) <= this.screenBandPct.x && Math.abs(qt) <= this.screenBandPct.y ? {
+            x: 50 + tt,
+            y: 50 + qt
+          } : this.clampToBand(tt, qt)
         }
-        const Hb = this.cameraPosition,
-          pb = Math.hypot(bb[0] - Hb[0], bb[1] - Hb[1], bb[2] - Hb[2]),
-          Vb = this.api.apiView,
-          gb = Cb.q.viewProj,
-          lb = pb > 0 ? wb / pb : 0,
-          Lb = pb > 0 ? -Mb / pb : 0,
-          Ib = Math.hypot(gb(Vb, 0, 1), gb(Vb, 0, 5), gb(Vb, 0, 9)),
-          Ob = lb / Math.hypot(gb(Vb, 0, 0), gb(Vb, 0, 4), gb(Vb, 0, 8)),
-          Ub = Lb / Ib,
-          tb = !(Math.abs(Ob) >= .001 || Math.abs(Ub) >= .001);
-        return this.clampToBand(lb, tb ? -(Ib || 1) : Lb)
+        const qt = this.cameraPosition,
+          Kt = Math.hypot(tt[0] - qt[0], tt[1] - qt[1], tt[2] - qt[2]),
+          Wt = this.api.apiView,
+          Dt = Tt.u.viewProj,
+          Qt = Kt > 0 ? jt / Kt : 0,
+          Ct = Kt > 0 ? -bt / Kt : 0,
+          Jt = Math.hypot(Dt(Wt, 0, 1), Dt(Wt, 0, 5), Dt(Wt, 0, 9)),
+          Vt = Qt / Math.hypot(Dt(Wt, 0, 0), Dt(Wt, 0, 4), Dt(Wt, 0, 8)),
+          pt = Ct / Jt,
+          It = !(Math.abs(Vt) >= .001 || Math.abs(pt) >= .001);
+        return this.clampToBand(Qt, It ? -(Jt || 1) : Ct)
       }
-      projectDirectionToScreenPos(bb) {
+      projectDirectionToScreenPos(tt) {
         if (!this.hasView) return;
-        const wb = this.cameraPosition,
-          Mb = this.along;
-        for (let eb = 0; eb < 3; eb++) Mb[eb] = wb[eb] + 10 * bb[eb];
-        return this.projectWorldPosToScreenPos(Mb)
+        const jt = this.cameraPosition,
+          bt = this.along;
+        for (let dt = 0; dt < 3; dt++) bt[dt] = jt[dt] + 10 * tt[dt];
+        return this.projectWorldPosToScreenPos(bt)
       }
-      projectWorldPosToViewport(bb) {
-        this.clip(bb);
+      projectWorldPosToViewport(tt) {
+        this.clip(tt);
         const {
-          clipX: wb,
-          clipY: Mb,
-          clipW: eb
+          clipX: jt,
+          clipY: bt,
+          clipW: dt
         } = this;
-        return eb > 0 ? {
-          x: 50 + wb / eb * 50,
-          y: 50 - Mb / eb * 50
+        return dt > 0 ? {
+          x: 50 + jt / dt * 50,
+          y: 50 - bt / dt * 50
         } : null
       }
-      clip(bb) {
-        const wb = this.api.apiView,
-          Mb = bb[0] - Cb.q.origin(wb, 0, 0),
-          eb = bb[1] - Cb.q.origin(wb, 0, 1),
-          Hb = bb[2] - Cb.q.origin(wb, 0, 2),
-          pb = Cb.q.viewProj;
-        this.clipX = pb(wb, 0, 0) * Mb + pb(wb, 0, 4) * eb + pb(wb, 0, 8) * Hb + pb(wb, 0, 12), this.clipY = pb(wb, 0, 1) * Mb + pb(wb, 0, 5) * eb + pb(wb, 0, 9) * Hb + pb(wb, 0, 13), this.clipW = pb(wb, 0, 3) * Mb + pb(wb, 0, 7) * eb + pb(wb, 0, 11) * Hb + pb(wb, 0, 15)
+      clip(tt) {
+        const jt = this.api.apiView,
+          bt = tt[0] - Tt.u.origin(jt, 0, 0),
+          dt = tt[1] - Tt.u.origin(jt, 0, 1),
+          qt = tt[2] - Tt.u.origin(jt, 0, 2),
+          Kt = Tt.u.viewProj;
+        this.clipX = Kt(jt, 0, 0) * bt + Kt(jt, 0, 4) * dt + Kt(jt, 0, 8) * qt + Kt(jt, 0, 12), this.clipY = Kt(jt, 0, 1) * bt + Kt(jt, 0, 5) * dt + Kt(jt, 0, 9) * qt + Kt(jt, 0, 13), this.clipW = Kt(jt, 0, 3) * bt + Kt(jt, 0, 7) * dt + Kt(jt, 0, 11) * qt + Kt(jt, 0, 15)
       }
-      clampToBand(bb, wb) {
-        return (0, gb.f)(bb, wb, this.screenBandPct.x, this.screenBandPct.y)
+      clampToBand(tt, jt) {
+        return (0, Dt.h)(tt, jt, this.screenBandPct.x, this.screenBandPct.y)
       }
     }
-    var Ge = Mb(5701);
-    const qe = new TextEncoder,
-      ae = new Uint8Array(Cb.J * Cb.H);
-    class ie {
+    var gd = bt(5600);
+    const Xd = new TextEncoder,
+      Ed = new Uint8Array(Tt.R * Tt.N);
+    class Fd {
       constructor() {
-        this.buttons = [], this.dg = !0
+        this.buttons = [], this.ED = !0
       }
-      set(bb) {
-        this.buttons = bb, this.dg = !1
+      set(tt) {
+        this.buttons = tt, this.ED = !1
       }
       attached() {
-        this.dg = 0 === this.buttons.length
+        this.ED = 0 === this.buttons.length
       }
-      write(bb) {
-        if (this.dg) return;
-        const wb = new Uint8Array(Cb.J),
-          Mb = new Uint8Array(Cb.J);
-        let eb = 0,
-          Hb = 0;
+      write(tt) {
+        if (this.ED) return;
+        const jt = new Uint8Array(Tt.R),
+          bt = new Uint8Array(Tt.R);
+        let dt = 0,
+          qt = 0;
         for (const {
-            id: pb,
-            keycode: Vb
+            id: Kt,
+            keycode: Wt
           }
           of this.buttons) {
-          if (eb === Cb.J) break;
+          if (dt === Tt.R) break;
           const {
-            read: bb,
-            written: gb
-          } = qe.encodeInto(pb, ae.subarray(Hb, Hb + Cb.H));
-          if (bb < pb.length) continue;
-          const lb = Ge.k[Vb];
-          wb[eb] = "number" === typeof lb ? lb : 0, Mb[eb] = gb, eb++, Hb += gb
+            read: tt,
+            written: Dt
+          } = Xd.encodeInto(Kt, Ed.subarray(qt, qt + Tt.N));
+          if (tt < Kt.length) continue;
+          const Qt = gd.g[Wt];
+          jt[dt] = "number" === typeof Qt ? Qt : 0, bt[dt] = Dt, dt++, qt += Dt
         }
-        this.dg = (0, Cb.ge)(bb, 0, eb, wb, Mb, ae.subarray(0, Hb))
+        this.ED = (0, Tt.oe)(tt, 0, dt, jt, bt, Ed.subarray(0, qt))
       }
     }
 
-    function ue(bb, wb, Mb) {
-      const eb = qe.encode(wb);
-      return eb.length <= Cb.H && function(bb, wb, Mb, eb) {
-        return (0, pM.d)(), (0, Cb.mf)(bb, wb, Mb, eb)
-      }(bb, 0, Mb ? 1 : 0, eb)
+    function yd(tt, jt, bt) {
+      const dt = Xd.encode(jt);
+      return dt.length <= Tt.N && function(tt, jt, bt, dt) {
+        return (0, Kb.e)(), (0, Tt.qf)(tt, jt, bt, dt)
+      }(tt, 0, bt ? 1 : 0, dt)
     }
-    var de = Mb(40586);
-    const Pe = new TextDecoder,
-      ne = new TextEncoder,
-      ye = new Uint8Array(0),
-      oe = [0, 0, 0],
-      Te = {
-        off: Cb.Ed.Off,
-        key: Cb.Ed.Key,
-        touch: Cb.Ed.Touch
+    var Ld = bt(40720);
+    const kd = new TextDecoder,
+      fd = new TextEncoder,
+      wd = new Uint8Array(0),
+      Ad = [0, 0, 0],
+      tq = {
+        off: Tt.Qd.Off,
+        key: Tt.Qd.Key,
+        touch: Tt.Qd.Touch
       };
-    class ke {
-      constructor(bb) {
-        var wb;
-        this.options = bb, this.renderFrame = void 0, this.live = void 0, this.chunks = void 0, this.items = void 0, this.entityInfo = void 0, this.entityInfoWatch = void 0, this.particles = void 0, this.clientApi = void 0, this.scriptedCamera = void 0, this.owners = [], this.tickers = [], this.renderers = [], this.receivers = [], this.failures = [], this.vetoSet = !1, this.hooksSet = !1, this.writtenPublicLobby = !1, this.promptWatch = "off", this.promptWatchSent = "off", this.customButtons = new ie, this.generation = 0, this.sessionLive = !1, this.boundId = 0, this.session = null, this.activeConn = 0, this.closedThrough = 0, this.openSocket = 0, this.socketLeftSinceAttach = !1, this.ticks = 0, this.zoomUnshown = !1, this.zoomHeld = !1, this.overflowGen = 0, this.resyncOwed = !1, this.zoom = 0, this.localPhysicsType = rb.r.DEFAULT, this.pendingZoom = null, this.thirdPersonWanted = !1, this.thirdPersonHeld = !1, this.highlight = null, this.highlightOwed = !1, this.cmd = null, this.freeCam = new ve, this.stopped = () => !1, this.onError = void 0, this.api = void 0, this.tables = void 0, this.itemSources = null, this.fault = void 0, this.bO = bb => {
-          if ((0, tb.i)(bb)) throw bb;
-          this.onError(bb)
-        }, this.api = bb.api, this.tables = bb.tables, this.onError = null !== (wb = bb.onError) && void 0 !== wb ? wb : bb => {
-          console.error("Error in client game callback", bb)
-        }, this.renderFrame = new Qe(this.api, bb.screenBandY), this.live = new Ze(this.api), this.chunks = new Iw(this.api.memory, (() => this.api.apiView)), this.items = new fM({
+    class jq {
+      constructor(tt) {
+        var jt;
+        this.options = tt, this.renderFrame = void 0, this.live = void 0, this.chunks = void 0, this.items = void 0, this.entityInfo = void 0, this.entityInfoWatch = void 0, this.particles = void 0, this.clientApi = void 0, this.scriptedCamera = void 0, this.owners = [], this.tickers = [], this.renderers = [], this.receivers = [], this.failures = [], this.vetoSet = !1, this.hooksSet = !1, this.writtenPublicLobby = !1, this.promptWatch = "off", this.promptWatchSent = "off", this.customButtons = new Fd, this.generation = 0, this.sessionLive = !1, this.boundId = 0, this.session = null, this.activeConn = 0, this.closedThrough = 0, this.openSocket = 0, this.socketLeftSinceAttach = !1, this.ticks = 0, this.zoomUnshown = !1, this.zoomHeld = !1, this.overflowGen = 0, this.resyncOwed = !1, this.zoom = 0, this.localPhysicsType = Ot.t.DEFAULT, this.pendingZoom = null, this.thirdPersonWanted = !1, this.thirdPersonHeld = !1, this.highlight = null, this.highlightOwed = !1, this.cmd = null, this.freeCam = new Pd, this.stopped = () => !1, this.onError = void 0, this.api = void 0, this.tables = void 0, this.itemSources = null, this.fault = void 0, this.KJ = tt => {
+          if ((0, It.f)(tt)) throw tt;
+          this.onError(tt)
+        }, this.api = tt.api, this.tables = tt.tables, this.onError = null !== (jt = tt.onError) && void 0 !== jt ? jt : tt => {
+          console.error("Error in client game callback", tt)
+        }, this.renderFrame = new ud(this.api, tt.screenBandY), this.live = new md(this.api), this.chunks = new Jj(this.api.memory, (() => this.api.apiView)), this.items = new sb({
           api: this.api,
-          tables: bb.tables,
+          tables: tt.tables,
           cmd: () => this.cmd,
           onError: this.onError,
-          beforeOp: bb.beforeOp
+          beforeOp: tt.beforeOp
         });
-        const Mb = () => this.stopped() ? null : this.cmd,
-          eb = () => this.sessionLive;
-        this.entityInfoWatch = new Ve({
-          cmd: Mb,
+        const bt = () => this.stopped() ? null : this.cmd,
+          dt = () => this.sessionLive;
+        this.entityInfoWatch = new Wd({
+          cmd: bt,
           onError: this.onError
-        }), this.entityInfo = new ge({
+        }), this.entityInfo = new Dd({
           api: this.api,
           watch: this.entityInfoWatch,
-          isSessionLive: eb
-        }), this.particles = new yM({
-          cmd: Mb,
-          isSessionLive: eb,
+          isSessionLive: dt
+        }), this.particles = new kb({
+          cmd: bt,
+          isSessionLive: dt,
           onError: this.onError
-        }), this.clientApi = new xM({
+        }), this.clientApi = new Bb({
           api: this.api,
           live: this.live,
           chunks: this.chunks,
           items: this.items,
           entityInfo: this.entityInfo,
           particles: this.particles,
-          tables: bb.tables,
-          cmd: Mb,
+          tables: tt.tables,
+          cmd: bt,
           sendCmd: () => this.sendCmd(),
-          isSessionLive: eb,
+          isSessionLive: dt,
           beforeWrite: () => {
-            var wb;
+            var jt;
             if (this.stopped()) return !1;
-            const Mb = this.generation;
-            return !1 !== (null === (wb = bb.beforeWrite) || void 0 === wb ? void 0 : wb.call(bb)) && Mb === this.generation
+            const bt = this.generation;
+            return !1 !== (null === (jt = tt.beforeWrite) || void 0 === jt ? void 0 : jt.call(tt)) && bt === this.generation
           },
           playerDbId: () => {
-            const bb = this.session;
-            if (null === bb) throw new Error("No game session has started, so the local player has no DB id");
-            return bb.playerDbId
+            const tt = this.session;
+            if (null === tt) throw new Error("No game session has started, so the local player has no DB id");
+            return tt.playerDbId
           },
-          playSound: bb.playSound,
-          preloadSounds: bb.preloadSounds,
-          setLocalOptions: bb.setLocalOptions,
-          hasPackModel: bb.hasPackModel,
+          playSound: tt.playSound,
+          preloadSounds: tt.preloadSounds,
+          setLocalOptions: tt.setLocalOptions,
+          hasPackModel: tt.hasPackModel,
           localPhysicsType: () => this.localPhysicsType
-        }), this.scriptedCamera = new Pb({
+        }), this.scriptedCamera = new Lt({
           api: this.api,
-          reportError: wb => {
-            var Mb;
-            this.bO(wb), null === (Mb = bb.reportCameraFault) || void 0 === Mb || Mb.call(bb, wb)
+          reportError: jt => {
+            var bt;
+            this.KJ(jt), null === (bt = tt.reportCameraFault) || void 0 === bt || bt.call(tt, jt)
           },
           cmd: () => this.stopped() ? null : this.cmd,
-          screen: bb.cameraScreen,
-          showFacing: bb.showCameraFacing
+          screen: tt.cameraScreen,
+          showFacing: tt.showCameraFacing
         })
       }
       get itemBridgeSources() {
-        return this.itemSources ??= Re(this.items, this.tables, (() => this.localPlayerAlive()), this.bO), this.itemSources
+        return this.itemSources ??= Md(this.items, this.tables, (() => this.localPlayerAlive()), this.KJ), this.itemSources
       }
       get isSessionLive() {
         return this.sessionLive
@@ -4010,52 +4010,52 @@ export const modules = {
       localDeaths() {
         return this.isCoreRunning ? this.api.localDeaths() : null
       }
-      clickCodeBlock(bb) {
-        const wb = this.sessionLive ? this.sendCmd() : null;
-        return null !== wb && (Mb = wb, eb = 0, Hb = bb[0], pb = bb[1], Vb = bb[2], (0, pM.d)(), (0, Cb.me)(Mb, eb, Hb, pb, Vb));
-        var Mb, eb, Hb, pb, Vb
+      clickCodeBlock(tt) {
+        const jt = this.sessionLive ? this.sendCmd() : null;
+        return null !== jt && (bt = jt, dt = 0, qt = tt[0], Kt = tt[1], Wt = tt[2], (0, Kb.e)(), (0, Tt.se)(bt, dt, qt, Kt, Wt));
+        var bt, dt, qt, Kt, Wt
       }
       cameraZoom() {
         return this.zoom
       }
-      setCameraZoom(bb) {
-        const wb = this.liveCmd();
-        return null === wb ? (this.pendingZoom = bb, !1) : (this.pendingZoom = null, (0, Cb.eg)(wb, 0, bb, 1))
+      setCameraZoom(tt) {
+        const jt = this.liveCmd();
+        return null === jt ? (this.pendingZoom = tt, !1) : (this.pendingZoom = null, (0, Tt.eg)(jt, 0, tt, 1))
       }
-      RZ(bb) {
-        const wb = this.stopped() ? null : this.cmd;
-        return null !== wb && (0, Cb.Zf)(wb, 0, bb ? 1 : 0)
+      jU(tt) {
+        const jt = this.stopped() ? null : this.cmd;
+        return null !== jt && (0, Tt.ag)(jt, 0, tt ? 1 : 0)
       }
       respawn() {
-        const bb = this.sessionLive ? this.sendCmd() : null;
-        return null !== bb && (wb = bb, Mb = 0, (0, pM.d)(), (0, Cb.uf)(wb, Mb));
-        var wb, Mb
+        const tt = this.sessionLive ? this.sendCmd() : null;
+        return null !== tt && (jt = tt, bt = 0, (0, Kb.e)(), (0, Tt.Bf)(jt, bt));
+        var jt, bt
       }
-      bindCustomButtonKeys(bb) {
-        this.customButtons.set(bb)
+      bindCustomButtonKeys(tt) {
+        this.customButtons.set(tt)
       }
-      pressCustomButton(bb, wb) {
-        const Mb = this.sessionLive ? this.sendCmd() : null;
-        return null !== Mb && ue(Mb, bb, wb)
+      pressCustomButton(tt, jt) {
+        const bt = this.sessionLive ? this.sendCmd() : null;
+        return null !== bt && yd(bt, tt, jt)
       }
-      padMove(bb, wb, Mb, eb, Hb, pb) {
-        const Vb = this.liveCmd();
-        return null !== Vb && (0, Cb.Xe)(Vb, 0, bb, wb, Mb, eb, Hb, pb)
+      padMove(tt, jt, bt, dt, qt, Kt) {
+        const Wt = this.liveCmd();
+        return null !== Wt && (0, Tt.cf)(Wt, 0, tt, jt, bt, dt, qt, Kt)
       }
-      thirdPersonFor(bb) {
-        const wb = this.liveCmd();
-        return null !== wb && (0, Cb.jg)(wb, 0, null !== bb && void 0 !== bb ? bb : 1 / 0)
+      thirdPersonFor(tt) {
+        const jt = this.liveCmd();
+        return null !== jt && (0, Tt.jg)(jt, 0, null !== tt && void 0 !== tt ? tt : 1 / 0)
       }
-      send(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const eb = 0 !== this.openSocket || this.sessionLive ? this.sendCmd() : null;
-        return null !== eb && VM(eb, Mb ? Ub.od : 0, bb, (0, vb.h)(wb))
+      send(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const dt = 0 !== this.openSocket || this.sessionLive ? this.sendCmd() : null;
+        return null !== dt && Wb(dt, bt ? pt.Ad : 0, tt, (0, Zt.f)(jt))
       }
-      socketAttached(bb) {
-        this.openSocket = bb, this.socketLeftSinceAttach = !1
+      socketAttached(tt) {
+        this.openSocket = tt, this.socketLeftSinceAttach = !1
       }
-      socketDetached(bb) {
-        this.openSocket === bb && (this.openSocket = 0)
+      socketDetached(tt) {
+        this.openSocket === tt && (this.openSocket = 0)
       }
       socketLeft() {
         this.openSocket = 0, this.socketLeftSinceAttach = !0
@@ -4066,463 +4066,463 @@ export const modules = {
       liveCmd() {
         return this.isCoreRunning ? this.cmd : null
       }
-      attach(bb) {
-        const wb = () => bb.isStopped;
-        this.stopped = wb, this.cmd = bb.rings.cmd, this.promptWatchSent = "off", this.writePromptWatch(), this.customButtons.attached(), this.writeCustomButtons();
-        const Mb = this.api.apiView;
-        this.overflowGen = Cb.q.eventOverflowGen(Mb, 0), this.resyncOwed = 0 !== Cb.q.eventOverflowMask(Mb, 0), bb.setGameHost(this), bb.setEventWalker((bb => {
-          this.api.walk(bb, this, wb)
+      attach(tt) {
+        const jt = () => tt.isStopped;
+        this.stopped = jt, this.cmd = tt.rings.cmd, this.promptWatchSent = "off", this.writePromptWatch(), this.customButtons.attached(), this.writeCustomButtons();
+        const bt = this.api.apiView;
+        this.overflowGen = Tt.u.eventOverflowGen(bt, 0), this.resyncOwed = 0 !== Tt.u.eventOverflowMask(bt, 0), tt.setGameHost(this), tt.setEventWalker((tt => {
+          this.api.walk(tt, this, jt)
         }))
       }
-      watchPromptPick(bb) {
-        this.promptWatch = bb, this.writePromptWatch()
+      watchPromptPick(tt) {
+        this.promptWatch = tt, this.writePromptWatch()
       }
       get promptEntity() {
-        return "off" === this.promptWatch || this.stopped() ? null : bH(Cb.q.promptEntity(this.api.apiView, 0))
+        return "off" === this.promptWatch || this.stopped() ? null : bq(Tt.u.promptEntity(this.api.apiView, 0))
       }
       get interactLabel() {
-        return "touch" !== this.promptWatch || this.stopped() ? Cb.mc.None : Cb.q.interactLabel(this.api.apiView, 0)
+        return "touch" !== this.promptWatch || this.stopped() ? Tt.Dc.None : Tt.u.interactLabel(this.api.apiView, 0)
       }
       get interactIcon() {
-        return "touch" !== this.promptWatch || this.stopped() ? 0 : Cb.q.interactIcon(this.api.apiView, 0)
+        return "touch" !== this.promptWatch || this.stopped() ? 0 : Tt.u.interactIcon(this.api.apiView, 0)
       }
       closeGame() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        (0 === bb || bb >= this.openSocket) && (this.openSocket = 0), this.closedThrough = Math.max(this.closedThrough, bb, this.activeConn), this.activeConn = 0, this.endSession(), this.endGameGrants(), this.dropGameCamera()
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        (0 === tt || tt >= this.openSocket) && (this.openSocket = 0), this.closedThrough = Math.max(this.closedThrough, tt, this.activeConn), this.activeConn = 0, this.endSession(), this.endGameGrants(), this.dropGameCamera()
       }
-      gameCamera(bb) {
-        0 !== this.activeConn && this.scriptedCamera.settingsChanged(bb)
+      gameCamera(tt) {
+        0 !== this.activeConn && this.scriptedCamera.settingsChanged(tt)
       }
-      netEvent(bb) {
-        "connection" === bb.type ? bb.phase === Ub.B.Activated && bb.conn !== this.activeConn && bb.conn > this.closedThrough ? (this.endSession(), this.activeConn = bb.conn, this.endGameGrants(), this.dropGameCamera()) : bb.phase !== Ub.B.Left && bb.phase !== Ub.B.Closed || bb.conn !== this.activeConn ? bb.phase === Ub.B.Resumed && 0 !== this.activeConn && bb.conn > this.closedThrough && (this.activeConn = bb.conn) : this.closeGame() : bb.conn === this.activeConn && 0 !== bb.conn && (bb.tV === Ae.t ? this.gunHit(bb.payload) : bb.tV === le.nc.EditItemCraftingRecipes || bb.tV === Ae.Q ? this.items.touch() : (this.serverOptions(bb), this.gameMessage(bb)));
-        const wb = this.options.onNetEvent;
-        wb && this.guard((() => {
-          wb(bb)
+      netEvent(tt) {
+        "connection" === tt.type ? tt.phase === pt.M.Activated && tt.conn !== this.activeConn && tt.conn > this.closedThrough ? (this.endSession(), this.activeConn = tt.conn, this.endGameGrants(), this.dropGameCamera()) : tt.phase !== pt.M.Left && tt.phase !== pt.M.Closed || tt.conn !== this.activeConn ? tt.phase === pt.M.Resumed && 0 !== this.activeConn && tt.conn > this.closedThrough && (this.activeConn = tt.conn) : this.closeGame() : tt.conn === this.activeConn && 0 !== tt.conn && (tt.VW === Ud.y ? this.gunHit(tt.payload) : tt.VW === Qd.kc.EditItemCraftingRecipes || tt.VW === Ud.U ? this.items.touch() : (this.serverOptions(tt), this.gameMessage(tt)));
+        const jt = this.options.onNetEvent;
+        jt && this.guard((() => {
+          jt(tt)
         }))
       }
-      serverOptions(bb) {
-        const wb = this.options.serverOptions,
-          Mb = wb ? this.decoded(Le, bb) : null;
-        if (wb && Mb) {
+      serverOptions(tt) {
+        const jt = this.options.serverOptions,
+          bt = jt ? this.decoded(Cd, tt) : null;
+        if (jt && bt) {
           this.guard((() => {
-            wb.applyNewClientOptions(Mb)
+            jt.applyNewClientOptions(bt)
           }));
-          const bb = Mb.holdThirdPerson;
-          void 0 !== bb && (this.thirdPersonWanted = bb, this.writeOwedThirdPerson())
+          const tt = bt.holdThirdPerson;
+          void 0 !== tt && (this.thirdPersonWanted = tt, this.writeOwedThirdPerson())
         }
       }
-      gameMessage(bb) {
-        let wb = null;
+      gameMessage(tt) {
+        let jt = null;
         try {
-          wb = function(bb) {
-            if ("message" !== bb.type || bb.tV !== le.nc.GameCodeMessage || bb.payloadKind !== Ub.hc.Msgpack) return null;
-            const wb = (0, vb.d)(bb.payload);
-            if (null === wb || "object" !== typeof wb || "string" !== typeof wb.messageType) throw new Error("GameCodeMessage without a messageType");
-            return wb
-          }(bb)
-        } catch (Mb) {
-          this.sessionLive && this.onError(Mb)
+          jt = function(tt) {
+            if ("message" !== tt.type || tt.VW !== Qd.kc.GameCodeMessage || tt.payloadKind !== pt.xc.Msgpack) return null;
+            const jt = (0, Zt.b)(tt.payload);
+            if (null === jt || "object" !== typeof jt || "string" !== typeof jt.messageType) throw new Error("GameCodeMessage without a messageType");
+            return jt
+          }(tt)
+        } catch (bt) {
+          this.sessionLive && this.onError(bt)
         }
-        if (wb) {
+        if (jt) {
           const {
-            messageType: bb,
-            data: Mb
-          } = wb;
-          if ((0, Yb.e)(bb)) return void this.guard((() => {
-            (0, Yb.c)(bb, Mb)
+            messageType: tt,
+            data: bt
+          } = jt;
+          if ((0, ct.e)(tt)) return void this.guard((() => {
+            (0, ct.d)(tt, bt)
           }));
-          "freeCamPerms" === bb && this.freeCam.setGame(Mb) && this.writeFreeCam(), this.sessionLive && this.round(this.receivers, (wb => {
-            wb.onReceivedMessageFromServer(bb, Mb)
+          "freeCamPerms" === tt && this.freeCam.setGame(bt) && this.writeFreeCam(), this.sessionLive && this.round(this.receivers, (jt => {
+            jt.onReceivedMessageFromServer(tt, bt)
           }))
         }
       }
-      decoded(bb, wb) {
+      decoded(tt, jt) {
         try {
-          return bb(wb)
-        } catch (Mb) {
-          return this.onError(Mb), null
+          return tt(jt)
+        } catch (bt) {
+          return this.onError(bt), null
         }
       }
-      setClientFreeCameraGrant(bb, wb) {
-        this.freeCam.setClient(bb, wb), this.writeFreeCam()
+      setClientFreeCameraGrant(tt, jt) {
+        this.freeCam.setClient(tt, jt), this.writeFreeCam()
       }
       freeCameraAllowed() {
         return 0 !== this.freeCam.perms()
       }
-      setFreeCameraMovesFly(bb) {
-        this.freeCam.setMovesFly(bb), this.writeFreeCam()
+      setFreeCameraMovesFly(tt) {
+        this.freeCam.setMovesFly(tt), this.writeFreeCam()
       }
-      setBlockHighlight(bb) {
-        this.highlight = bb, this.highlightOwed = !0, this.writeOwedHighlight()
+      setBlockHighlight(tt) {
+        this.highlight = tt, this.highlightOwed = !0, this.writeOwedHighlight()
       }
       writeOwedThirdPerson() {
-        const bb = this.thirdPersonWanted;
-        bb !== this.thirdPersonHeld && this.thirdPersonFor(bb ? void 0 : 0) && (this.thirdPersonHeld = bb)
+        const tt = this.thirdPersonWanted;
+        tt !== this.thirdPersonHeld && this.thirdPersonFor(tt ? void 0 : 0) && (this.thirdPersonHeld = tt)
       }
       writeOwedHighlight() {
-        const bb = this.liveCmd();
-        if (null === bb || !this.highlightOwed) return;
-        const wb = this.highlight;
-        this.highlightOwed = null === wb ? !(0, Cb.He)(bb, 0, oe, oe, 0) : !(0, Cb.He)(bb, 0, wb.pos, wb.normal, 1)
+        const tt = this.liveCmd();
+        if (null === tt || !this.highlightOwed) return;
+        const jt = this.highlight;
+        this.highlightOwed = null === jt ? !(0, Tt.Oe)(tt, 0, Ad, Ad, 0) : !(0, Tt.Oe)(tt, 0, jt.pos, jt.normal, 1)
       }
-      localPlayerBound(bb) {
-        var wb, Mb;
-        if (0 === this.activeConn || this.sessionLive && bb === this.boundId) return;
-        const eb = this.sessionLive;
-        let Hb, pb, Vb, gb;
-        this.endSession(), eb && this.restartGameCamera();
+      localPlayerBound(tt) {
+        var jt, bt;
+        if (0 === this.activeConn || this.sessionLive && tt === this.boundId) return;
+        const dt = this.sessionLive;
+        let qt, Kt, Wt, Dt;
+        this.endSession(), dt && this.restartGameCamera();
         try {
-          var lb;
+          var Qt;
           this.session = null;
-          const bb = this.options.sessionInfo(this.activeConn);
-          if (this.session = bb, !bb) return;
-          Hb = bb.gameNameWithVariation, pb = null !== (lb = (0, Rb.Sb)(Hb)) && void 0 !== lb ? lb : void 0, Vb = (0, Db.o)(bb.lobbyName), gb = (0, Db.E)(bb.lobbyName)
-        } catch (sb) {
-          return void this.onError(sb)
+          const tt = this.options.sessionInfo(this.activeConn);
+          if (this.session = tt, !tt) return;
+          qt = tt.gameNameWithVariation, Kt = null !== (Qt = (0, St.Tb)(qt)) && void 0 !== Qt ? Qt : void 0, Wt = (0, Mt.r)(tt.lobbyName), Dt = (0, Mt.F)(tt.lobbyName)
+        } catch (it) {
+          return void this.onError(it)
         }
-        const Lb = {
-          localPlayerId: String(bb)
+        const Ct = {
+          localPlayerId: String(tt)
         };
-        let Ib = {},
-          Ob = [];
+        let Jt = {},
+          Vt = [];
         try {
-          var Ub, tb;
-          Ib = null !== (Ub = null === (tb = this.options.gameFactory((0, Rb.Zb)(Hb))) || void 0 === tb ? void 0 : tb(gb, Vb, pb, Lb)) && void 0 !== Ub ? Ub : {}
-        } catch (sb) {
-          this.bO(sb)
+          var pt, It;
+          Jt = null !== (pt = null === (It = this.options.gameFactory((0, St._b)(qt))) || void 0 === It ? void 0 : It(Dt, Wt, Kt, Ct)) && void 0 !== pt ? pt : {}
+        } catch (it) {
+          this.KJ(it)
         }
         try {
-          var Cb, Eb;
-          Ob = (0, cb.d)(null === (Cb = (Eb = this.options).defaultPlugins) || void 0 === Cb ? void 0 : Cb.call(Eb, gb, Vb, pb, Lb), Ib.plugins)
-        } catch (sb) {
-          this.bO(sb)
+          var Tt, nt;
+          Vt = (0, Ht.b)(null === (Tt = (nt = this.options).defaultPlugins) || void 0 === Tt ? void 0 : Tt.call(nt, Dt, Wt, Kt, Ct), Jt.plugins)
+        } catch (it) {
+          this.KJ(it)
         }
-        const Fb = [Ib, ...Ob];
-        this.owners = Fb, this.tickers = Fb.filter((bb => void 0 !== bb.sO)), this.renderers = Fb.filter((bb => void 0 !== bb.onAfterRender)), this.receivers = Fb.filter((bb => void 0 !== bb.onReceivedMessageFromServer)), this.writeAltVeto(Fb), this.writeHooks(Fb), this.writePublicLobby(gb), this.writeLocalDbId(null !== (wb = null === (Mb = this.session) || void 0 === Mb ? void 0 : Mb.playerDbId) && void 0 !== wb ? wb : null), this.boundId = bb, this.sessionLive = !0, this.generation++, null !== this.pendingZoom && this.setCameraZoom(this.pendingZoom), this.highlightOwed ||= null !== this.highlight, this.writeOwedHighlight(), this.round(Fb, (bb => {
-          var wb;
-          null === (wb = bb.onCreate) || void 0 === wb || wb.call(bb, this.clientApi)
+        const ot = [Jt, ...Vt];
+        this.owners = ot, this.tickers = ot.filter((tt => void 0 !== tt.BJ)), this.renderers = ot.filter((tt => void 0 !== tt.onAfterRender)), this.receivers = ot.filter((tt => void 0 !== tt.onReceivedMessageFromServer)), this.writeAltVeto(ot), this.writeHooks(ot), this.writePublicLobby(Dt), this.writeLocalDbId(null !== (jt = null === (bt = this.session) || void 0 === bt ? void 0 : bt.playerDbId) && void 0 !== jt ? jt : null), this.boundId = tt, this.sessionLive = !0, this.generation++, null !== this.pendingZoom && this.setCameraZoom(this.pendingZoom), this.highlightOwed ||= null !== this.highlight, this.writeOwedHighlight(), this.round(ot, (tt => {
+          var jt;
+          null === (jt = tt.onCreate) || void 0 === jt || jt.call(tt, this.clientApi)
         }));
-        const Bb = this.generation;
+        const rt = this.generation;
         setTimeout((() => {
-          Bb === this.generation && !0 === this.tables.getClientOption("creative") && re(this.tables)
+          rt === this.generation && !0 === this.tables.getClientOption("creative") && Sd(this.tables)
         }), 0)
       }
-      chunkSlot(bb, wb, Mb, eb, Hb, pb) {
-        this.chunks.apply(bb, wb, Mb, eb, Hb, pb)
+      chunkSlot(tt, jt, bt, dt, qt, Kt) {
+        this.chunks.apply(tt, jt, bt, dt, qt, Kt)
       }
-      entityAdded(bb) {
-        var wb;
-        this.entityInfo.stale(bb), null === (wb = this.options.replayEntities) || void 0 === wb || wb.entityAdded(bb)
+      entityAdded(tt) {
+        var jt;
+        this.entityInfo.stale(tt), null === (jt = this.options.replayEntities) || void 0 === jt || jt.entityAdded(tt)
       }
-      entityInfoChanged(bb) {
-        var wb;
-        this.entityInfo.stale(bb), null === (wb = this.options.replayEntities) || void 0 === wb || wb.entityInfoChanged(bb)
+      entityInfoChanged(tt) {
+        var jt;
+        this.entityInfo.stale(tt), null === (jt = this.options.replayEntities) || void 0 === jt || jt.entityInfoChanged(tt)
       }
       afterPrescan() {
         this.items.refresh(), this.entityInfo.refresh(), this.api.rereadDirectory(), this.chunks.refresh(), this.live.refresh()
       }
       tickEnd() {
         if (this.ticks++, this.tickers.length > 0) {
-          const bb = performance.now();
-          this.round(this.tickers, wH), (0, se.b)(performance.now() - bb)
+          const tt = performance.now();
+          this.round(this.tickers, dq), (0, Rd.d)(performance.now() - tt)
         }
       }
-      afterWalk(bb) {
+      afterWalk(tt) {
         this.ackEventOverflow(), this.clientApi.flushOwed(), this.writeOwedHighlight(), this.writeOwedThirdPerson();
-        const wb = this.options.replayEntities;
-        wb && this.guard((() => {
-          this.entityInfoWatch.want(pe, wb.wantsWatch), wb.flush(this.entityInfoWatch.on)
+        const jt = this.options.replayEntities;
+        jt && this.guard((() => {
+          this.entityInfoWatch.want(Kd, jt.wantsWatch), jt.flush(this.entityInfoWatch.on)
         }));
-        const Mb = this.api.apiView,
-          eb = Cb.q.frameMs(Mb, 0);
-        We.l.frame(eb, Cb.q.heading(Mb, 0), Cb.q.pitch(Mb, 0), We.g[bb]);
-        const Hb = (0, se.l)(bb, eb);
-        if (null !== Hb) {
-          const bb = this.renderFrame;
+        const bt = this.api.apiView,
+          dt = Tt.u.frameMs(bt, 0);
+        Gd.r.frame(dt, Tt.u.heading(bt, 0), Tt.u.pitch(bt, 0), Gd.l[tt]);
+        const qt = (0, Rd.i)(tt, dt);
+        if (null !== qt) {
+          const tt = this.renderFrame;
           this.guard((() => {
-            (0, Oe.b)().turnDamageIndicators(bb.cameraHeading), (0, Oe.b)().turnSoundCues(bb.cameraHeading)
+            (0, Vd.b)().turnDamageIndicators(tt.cameraHeading), (0, Vd.b)().turnSoundCues(tt.cameraHeading)
           })), this.guard((() => {
-            this.clientApi.slideRoute(Hb)
-          })), this.round(this.renderers, (wb => {
-            wb.onAfterRender(Hb, bb)
+            this.clientApi.slideRoute(qt)
+          })), this.round(this.renderers, (jt => {
+            jt.onAfterRender(qt, tt)
           }))
         }
         this.writeFreeCam();
         try {
-          this.scriptedCamera.afterFrame(null !== Hb)
-        } catch (Vb) {
-          this.bO(Vb)
+          this.scriptedCamera.afterFrame(null !== qt)
+        } catch (Wt) {
+          this.KJ(Wt)
         }
-        this.showZoom(), this.items.flush(this.bO), this.writePromptWatch(), this.writeCustomButtons();
-        const pb = this.ticks;
-        this.ticks = 0, (0, se.i)(pb, bb, Hb, this.bO)
+        this.showZoom(), this.items.flush(this.KJ), this.writePromptWatch(), this.writeCustomButtons();
+        const Kt = this.ticks;
+        this.ticks = 0, (0, Rd.h)(Kt, tt, qt, this.KJ)
       }
-      entityRemoved(bb) {
-        this.live.despawned(bb), this.entityInfo.removed(bb)
+      entityRemoved(tt) {
+        this.live.despawned(tt), this.entityInfo.removed(tt)
       }
       ackEventOverflow() {
-        const bb = this.api.apiView,
-          wb = Cb.q.eventOverflowGen(bb, 0),
-          Mb = wb - this.overflowGen >>> 0;
-        if (0 === Mb && !this.resyncOwed) return;
-        this.overflowGen = wb;
-        const eb = Cb.q.eventOverflowMask(bb, 0),
-          Hb = this.cmd;
-        0 === eb || null === Hb || this.stopped() ? this.resyncOwed = !1 : this.resyncOwed = !(0, Cb.se)(Hb, 0, eb);
-        const pb = this.options.onEventOverflow;
-        0 !== Mb && pb && this.guard((() => {
-          pb(eb, Mb)
+        const tt = this.api.apiView,
+          jt = Tt.u.eventOverflowGen(tt, 0),
+          bt = jt - this.overflowGen >>> 0;
+        if (0 === bt && !this.resyncOwed) return;
+        this.overflowGen = jt;
+        const dt = Tt.u.eventOverflowMask(tt, 0),
+          qt = this.cmd;
+        0 === dt || null === qt || this.stopped() ? this.resyncOwed = !1 : this.resyncOwed = !(0, Tt.Ae)(qt, 0, dt);
+        const Kt = this.options.onEventOverflow;
+        0 !== bt && Kt && this.guard((() => {
+          Kt(dt, bt)
         }))
       }
-      gameCall(bb, wb, Mb, eb, Hb, pb, Vb, gb, lb) {
-        if (bb === Cb.dc.Director) try {
-          return this.scriptedCamera.call(wb, Mb, eb, Hb, pb, Vb)
-        } catch (Lb) {
-          return this.bO(Lb), Cb.ib.None
+      gameCall(tt, jt, bt, dt, qt, Kt, Wt, Dt, Qt) {
+        if (tt === Tt.qc.Director) try {
+          return this.scriptedCamera.call(jt, bt, dt, qt, Kt, Wt)
+        } catch (Ct) {
+          return this.KJ(Ct), Tt.sb.None
         }
-        if (!this.sessionLive || void 0 !== this.fault) return bb === Cb.dc.AltVeto ? Cb.g.Allow : 0;
+        if (!this.sessionLive || void 0 !== this.fault) return tt === Tt.qc.AltVeto ? Tt.k.Allow : 0;
         try {
-          return this.callGames(bb, wb, Mb, eb, Hb, pb, Vb, gb)
-        } catch (Lb) {
-          throw (0, tb.i)(Lb) && (this.fault = Lb), Lb
+          return this.callGames(tt, jt, bt, dt, qt, Kt, Wt, Dt)
+        } catch (Ct) {
+          throw (0, It.f)(Ct) && (this.fault = Ct), Ct
         }
       }
       takeFault() {
-        const bb = this.fault;
-        return this.fault = void 0, bb
+        const tt = this.fault;
+        return this.fault = void 0, tt
       }
-      callGames(bb, wb, Mb, eb, Hb, pb, Vb, gb) {
+      callGames(tt, jt, bt, dt, qt, Kt, Wt, Dt) {
         this.api.rereadDirectory(), this.chunks.touch(), this.items.refresh(), this.live.refresh(), this.entityInfo.inCoreCall();
         const {
-          tables: lb
-        } = this.options, Lb = String(this.boundId);
-        switch (bb) {
-          case Cb.dc.AltVeto:
-          case Cb.dc.AltAction: {
-            const gb = 0 !== Vb,
-              [Ib, Ob, Ub] = gb ? [wb, Mb, eb] : [void 0, void 0, void 0],
-              tb = gb ? lb.nameOfId(Hb) : "Air",
-              Eb = bH(pb);
-            if (bb === Cb.dc.AltAction) return this.first((bb => {
-              var wb;
-              return null === (wb = bb.onPlayerAltAction) || void 0 === wb ? void 0 : wb.call(bb, Lb, Ib, Ob, Ub, tb, Eb)
+          tables: Qt
+        } = this.options, Ct = String(this.boundId);
+        switch (tt) {
+          case Tt.qc.AltVeto:
+          case Tt.qc.AltAction: {
+            const Dt = 0 !== Wt,
+              [Jt, Vt, pt] = Dt ? [jt, bt, dt] : [void 0, void 0, void 0],
+              It = Dt ? Qt.nameOfId(qt) : "Air",
+              nt = bq(Kt);
+            if (tt === Tt.qc.AltAction) return this.first((tt => {
+              var jt;
+              return null === (jt = tt.onPlayerAltAction) || void 0 === jt ? void 0 : jt.call(tt, Ct, Jt, Vt, pt, It, nt)
             })), 0;
-            const Fb = this.first((bb => {
-              var wb;
-              return null === (wb = bb.onPlayerAttemptAltAction) || void 0 === wb ? void 0 : wb.call(bb, Lb, Ib, Ob, Ub, tb, Eb)
+            const ot = this.first((tt => {
+              var jt;
+              return null === (jt = tt.onPlayerAttemptAltAction) || void 0 === jt ? void 0 : jt.call(tt, Ct, Jt, Vt, pt, It, nt)
             }));
-            return "preventAction" === Fb ? Cb.g.Prevent : "preventPlacement" === Fb ? Cb.g.PreventPlacement : Cb.g.Allow
+            return "preventAction" === ot ? Tt.k.Prevent : "preventPlacement" === ot ? Tt.k.PreventPlacement : Tt.k.Allow
           }
-          case Cb.dc.Click: {
-            const bb = gb,
-              Ib = 0 !== (bb & Cb.P.Alt),
-              Ob = 0 !== (bb & Cb.P.HasPos),
-              Ub = Ob ? lb.nameOfId(Hb) : "Air",
-              [tb, Eb, Fb] = Ob ? [wb, Mb, eb] : [null, null, null],
-              Bb = bH(pb),
-              sb = 0 !== (bb & Cb.P.Up),
-              mb = bH(Vb);
-            if (0 === (bb & Cb.P.AttackOnly) && this.first((bb => {
-                var wb, Mb;
-                return sb ? null === (wb = bb.onPlayerClickUp) || void 0 === wb ? void 0 : wb.call(bb, Lb, Ib, tb, Eb, Fb, Ub, Bb) : null === (Mb = bb.onPlayerClick) || void 0 === Mb ? void 0 : Mb.call(bb, Lb, Ib, tb, Eb, Fb, Ub, Bb)
-              })), !sb && !Ib && null !== mb) {
-              const bb = this.clientApi.getPositionView(mb),
-                wb = bb ? [bb[0], bb[1], bb[2]] : [0, 0, 0];
-              this.first((bb => {
-                var Mb;
-                return null === (Mb = bb.onPlayerAttackEntity) || void 0 === Mb ? void 0 : Mb.call(bb, Lb, mb, wb)
+          case Tt.qc.Click: {
+            const tt = Dt,
+              Jt = 0 !== (tt & Tt.ab.Alt),
+              Vt = 0 !== (tt & Tt.ab.HasPos),
+              pt = Vt ? Qt.nameOfId(qt) : "Air",
+              [It, nt, ot] = Vt ? [jt, bt, dt] : [null, null, null],
+              rt = bq(Kt),
+              it = 0 !== (tt & Tt.ab.Up),
+              Rt = bq(Wt);
+            if (0 === (tt & Tt.ab.AttackOnly) && this.first((tt => {
+                var jt, bt;
+                return it ? null === (jt = tt.onPlayerClickUp) || void 0 === jt ? void 0 : jt.call(tt, Ct, Jt, It, nt, ot, pt, rt) : null === (bt = tt.onPlayerClick) || void 0 === bt ? void 0 : bt.call(tt, Ct, Jt, It, nt, ot, pt, rt)
+              })), !it && !Jt && null !== Rt) {
+              const tt = this.clientApi.getPositionView(Rt),
+                jt = tt ? [tt[0], tt[1], tt[2]] : [0, 0, 0];
+              this.first((tt => {
+                var bt;
+                return null === (bt = tt.onPlayerAttackEntity) || void 0 === bt ? void 0 : bt.call(tt, Ct, Rt, jt)
               }))
             }
             return 0
           }
-          case Cb.dc.ChangeBlock: {
-            const bb = lb.nameOfId(Hb),
-              Vb = lb.nameOfId(pb);
-            return this.first((Hb => {
-              var pb;
-              return null === (pb = Hb.onPlayerChangeBlock) || void 0 === pb ? void 0 : pb.call(Hb, Lb, wb, Mb, eb, bb, Vb)
+          case Tt.qc.ChangeBlock: {
+            const tt = Qt.nameOfId(qt),
+              Wt = Qt.nameOfId(Kt);
+            return this.first((qt => {
+              var Kt;
+              return null === (Kt = qt.onPlayerChangeBlock) || void 0 === Kt ? void 0 : Kt.call(qt, Ct, jt, bt, dt, tt, Wt)
             })), 0
           }
-          case Cb.dc.DropItem: {
-            const bb = lb.nameOfId(wb);
-            return this.first((wb => {
-              var Hb;
-              return null === (Hb = wb.onPlayerDropItem) || void 0 === Hb ? void 0 : Hb.call(wb, Lb, bb, Mb, eb)
+          case Tt.qc.DropItem: {
+            const tt = Qt.nameOfId(jt);
+            return this.first((jt => {
+              var qt;
+              return null === (qt = jt.onPlayerDropItem) || void 0 === qt ? void 0 : qt.call(jt, Ct, tt, bt, dt)
             })), 0
           }
           default:
-            return this.onError(new Error(`Unknown game call kind ${bb}`)), 0
+            return this.onError(new Error(`Unknown game call kind ${tt}`)), 0
         }
       }
-      changeBlockFail(bb, wb, Mb, eb, Hb, pb, Vb) {
-        const gb = Hb === Cb.Oc ? null : Pe.decode(this.api.eventBytes(pb, Math.min(Hb, Vb)));
+      changeBlockFail(tt, jt, bt, dt, qt, Kt, Wt) {
+        const Dt = qt === Tt.cd ? null : kd.decode(this.api.eventBytes(Kt, Math.min(qt, Wt)));
         this.failures.push({
-          Uw: [bb, wb, Mb],
-          tw: eb,
-          Cw: gb
+          oj: [tt, jt, bt],
+          rj: dt,
+          ij: Dt
         })
       }
       changeBlockFailEnd() {
-        const bb = this.failures;
-        this.failures = [], this.sessionLive && this.round(this.owners, (wb => {
-          var Mb;
-          null === (Mb = wb.onChangeBlockFail) || void 0 === Mb || Mb.call(wb, bb)
-        })), this.iI("blockChangeRefused", null), this.iI("EditBoard", {
+        const tt = this.failures;
+        this.failures = [], this.sessionLive && this.round(this.owners, (jt => {
+          var bt;
+          null === (bt = jt.onChangeBlockFail) || void 0 === bt || bt.call(jt, tt)
+        })), this.kC("blockChangeRefused", null), this.kC("EditBoard", {
           pos: null
-        }), this.iI("EditCodeBlock", {
+        }), this.kC("EditCodeBlock", {
           pos: null,
           canChangePos: null
         })
       }
-      inventoryEvent(bb, wb, Mb, eb, Hb, pb) {
-        bb === Cb.qc.ChestOpened ? this.items.chestOpened(Mb, eb, Hb) : bb !== Cb.qc.Synced && bb !== Cb.qc.ChestClosed && bb !== Cb.qc.ChestRefreshed || this.items.touch(), this.guard((() => {
-          ! function(bb, wb, Mb, eb) {
-            switch (bb) {
-              case Cb.qc.Synced:
-                Vb.k.iI("syncedInvenFromServer");
+      inventoryEvent(tt, jt, bt, dt, qt, Kt) {
+        tt === Tt.Hc.ChestOpened ? this.items.chestOpened(bt, dt, qt) : tt !== Tt.Hc.Synced && tt !== Tt.Hc.ChestClosed && tt !== Tt.Hc.ChestRefreshed || this.items.touch(), this.guard((() => {
+          ! function(tt, jt, bt, dt) {
+            switch (tt) {
+              case Tt.Hc.Synced:
+                Wt.k.kC("syncedInvenFromServer");
                 break;
-              case Cb.qc.ChestOpened:
-              case Cb.qc.ChestClosed:
-                Vb.k.iI("chestToggleFromServer", bb === Cb.qc.ChestOpened, !0);
+              case Tt.Hc.ChestOpened:
+              case Tt.Hc.ChestClosed:
+                Wt.k.kC("chestToggleFromServer", tt === Tt.Hc.ChestOpened, !0);
                 break;
-              case Cb.qc.ChestRefreshed:
-                Vb.k.iI("chestRefreshedFromServer");
+              case Tt.Hc.ChestRefreshed:
+                Wt.k.kC("chestRefreshedFromServer");
                 break;
-              case Cb.qc.EnchantingTable:
-                Vb.k.iI("enchantingTable", {
-                  Lg: eb,
-                  position: Mb
+              case Tt.Hc.EnchantingTable:
+                Wt.k.kC("enchantingTable", {
+                  WD: dt,
+                  position: bt
                 });
                 break;
-              case Cb.qc.HotbarRequest:
-                Vb.k.iI("setSelectedInventorySlotI", wb, !0);
+              case Tt.Hc.HotbarRequest:
+                Wt.k.kC("setSelectedInventorySlotI", jt, !0);
                 break;
-              case Cb.qc.Scrolled:
-                Vb.k.iI("ScrollInventorySlot", wb);
+              case Tt.Hc.Scrolled:
+                Wt.k.kC("ScrollInventorySlot", jt);
                 break;
-              case Cb.qc.NumberKey:
-                Vb.k.iI("numkeyPressed", wb + 1);
+              case Tt.Hc.NumberKey:
+                Wt.k.kC("numkeyPressed", jt + 1);
                 break;
-              case Cb.qc.DropRequested:
-                Vb.k.iI("DropInvenItem", 0 !== wb);
+              case Tt.Hc.DropRequested:
+                Wt.k.kC("DropInvenItem", 0 !== jt);
                 break;
               default:
-                throw new tb.d(`InventoryEvent of no kind: what ${bb}`)
+                throw new It.b(`InventoryEvent of no kind: what ${tt}`)
             }
-          }(bb, wb, [Mb, eb, Hb], pb)
+          }(tt, jt, [bt, dt, qt], Kt)
         }))
       }
       heldItemChanged() {
         this.items.touch()
       }
-      shotDamage(bb, wb, Mb, eb) {
-        this.iI("shotPlayer", {
-          playerId: String(bb),
-          damage: wb,
-          wasCrit: 0 !== eb,
-          distance: Mb
+      shotDamage(tt, jt, bt, dt) {
+        this.kC("shotPlayer", {
+          playerId: String(tt),
+          damage: jt,
+          wasCrit: 0 !== dt,
+          distance: bt
         })
       }
-      localHurt(bb, wb) {
-        this.iI("closeShopOnDamaged", null), this.guard((() => {
-          Vb.k.iI("damagedByOtherPlayer", {
-            xH: null,
-            direction: Number.isNaN(wb) ? null : wb,
-            SH: bb
+      localHurt(tt, jt) {
+        this.kC("closeShopOnDamaged", null), this.guard((() => {
+          Wt.k.kC("damagedByOtherPlayer", {
+            Yq: null,
+            direction: Number.isNaN(jt) ? null : jt,
+            xq: tt
           })
         }))
       }
-      attackHit(bb, wb, Mb, eb, Hb) {
+      attackHit(tt, jt, bt, dt, qt) {
         this.guard((() => {
-          Vb.k.iI("yourAttackHit", {
-            fw: eb,
-            screenPos: this.renderFrame.projectDirectionToScreenPos([bb, wb, Mb]),
-            hitSelf: Hb
+          Wt.k.kC("yourAttackHit", {
+            Uj: dt,
+            screenPos: this.renderFrame.projectDirectionToScreenPos([tt, jt, bt]),
+            hitSelf: qt
           })
         }))
       }
-      physicsType(bb) {
-        this.localPhysicsType = bb, this.iI("PlayerPhysicsTypeUpdate", bb)
+      physicsType(tt) {
+        this.localPhysicsType = tt, this.kC("PlayerPhysicsTypeUpdate", tt)
       }
-      vehicleEffect(bb, wb, Mb, eb, Hb) {
+      vehicleEffect(tt, jt, bt, dt, qt) {
         this.guard((() => {
-          bb === Ub.Fd.UPDATE ? (0, fb.j)(wb, {
-            icon: Mb,
-            level: eb,
+          tt === pt.Pd.UPDATE ? (0, mt.k)(jt, {
+            icon: bt,
+            level: dt,
             displayName: null,
-            durationMs: Hb
-          }) : Zb.d.remove(wb)
+            durationMs: qt
+          }) : st.e.remove(jt)
         }))
       }
-      zoomChanged(bb) {
-        this.zoom = bb, this.zoomUnshown = !0
+      zoomChanged(tt) {
+        this.zoom = tt, this.zoomUnshown = !0
       }
       zoomDisabled() {
-        this.iI("showBottomMessage", {
+        this.kC("showBottomMessage", {
           message: "Zoom is disabled",
           timeoutLength: 2e3,
           type: "Error"
         })
       }
       bhopDisabled() {
-        this.iI("showBottomMessage", de.e)
+        this.kC("showBottomMessage", Ld.c)
       }
       showZoom() {
-        const bb = this.scriptedCamera.holdsView();
-        !this.zoomUnshown || bb && this.zoomHeld || (this.zoomUnshown = !1, this.iI("cameraZoomSet", this.zoom)), this.zoomHeld = bb
+        const tt = this.scriptedCamera.holdsView();
+        !this.zoomUnshown || tt && this.zoomHeld || (this.zoomUnshown = !1, this.kC("cameraZoomSet", this.zoom)), this.zoomHeld = tt
       }
-      gunHit(bb) {
+      gunHit(tt) {
         this.guard((() => {
           const {
-            xH: wb,
-            jH: Mb
-          } = (0, fe.c)(Ae.t, bb);
-          Vb.k.iI("damagedByOtherPlayer", {
-            xH: wb,
-            direction: Mb
+            Yq: jt,
+            Nq: bt
+          } = (0, ed.c)(Ud.y, tt);
+          Wt.k.kC("damagedByOtherPlayer", {
+            Yq: jt,
+            direction: bt
           })
         }))
       }
-      uiEvent(bb, wb, Mb, eb, Hb, pb, Vb, gb) {
+      uiEvent(tt, jt, bt, dt, qt, Kt, Wt, Dt) {
         this.guard((() => {
-          Ue(bb, wb, [Mb, eb, Hb], pb, this.items, this.options.tables, (() => Pe.decode(this.api.eventBytes(Vb, gb))))
+          pd(tt, jt, [bt, dt, qt], Kt, this.items, this.options.tables, (() => kd.decode(this.api.eventBytes(Wt, Dt))))
         }))
       }
-      writeAltVeto(bb) {
-        const wb = this.cmd;
-        if (!wb) return;
-        let Mb;
+      writeAltVeto(tt) {
+        const jt = this.cmd;
+        if (!jt) return;
+        let bt;
         try {
-          Mb = function(bb, wb) {
-            const Mb = new Set;
-            let eb = !1;
-            for (const Hb of bb)
-              if (Hb.onPlayerAttemptAltAction) {
-                if (eb = !0, !Hb.altVetoBlocks) return {
-                  mode: Cb.ae.All,
+          bt = function(tt, jt) {
+            const bt = new Set;
+            let dt = !1;
+            for (const qt of tt)
+              if (qt.onPlayerAttemptAltAction) {
+                if (dt = !0, !qt.altVetoBlocks) return {
+                  mode: Tt.he.All,
                   roots: []
                 };
-                for (const bb of Hb.altVetoBlocks) Mb.add(wb.getMetaInfo(bb).rootId)
-              } return eb ? Mb.size > Cb.Dc ? {
-              mode: Cb.ae.All,
+                for (const tt of qt.altVetoBlocks) bt.add(jt.getMetaInfo(tt).rootId)
+              } return dt ? bt.size > Tt.Uc ? {
+              mode: Tt.he.All,
               roots: []
             } : {
-              mode: Cb.ae.Filter,
-              roots: [...Mb]
+              mode: Tt.he.Filter,
+              roots: [...bt]
             } : {
-              mode: Cb.ae.Off,
+              mode: Tt.he.Off,
               roots: []
             }
-          }(bb, this.options.tables)
-        } catch (Hb) {
-          this.onError(Hb), Mb = {
-            mode: Cb.ae.All,
+          }(tt, this.options.tables)
+        } catch (qt) {
+          this.onError(qt), bt = {
+            mode: Tt.he.All,
             roots: []
           }
         }
-        if (Mb.mode === Cb.ae.Off && !this.vetoSet) return;
-        const eb = new Uint8Array(new Uint32Array(Mb.roots).buffer);
-        (0, Cb.Df)(wb, 0, Mb.mode, Mb.roots.length, eb) ? this.vetoSet = Mb.mode !== Cb.ae.Off: this.onError(new Error("SetAltVeto didn't fit the command ring"))
+        if (bt.mode === Tt.he.Off && !this.vetoSet) return;
+        const dt = new Uint8Array(new Uint32Array(bt.roots).buffer);
+        (0, Tt.Lf)(jt, 0, bt.mode, bt.roots.length, dt) ? this.vetoSet = bt.mode !== Tt.he.Off: this.onError(new Error("SetAltVeto didn't fit the command ring"))
       }
       endGameGrants() {
         this.freeCam.clearGame(), this.writeFreeCam()
@@ -4530,472 +4530,472 @@ export const modules = {
       writeFreeCam() {
         this.stopped() || this.freeCam.write(this.cmd)
       }
-      writeHooks(bb) {
-        const wb = this.cmd;
-        if (!wb) return;
-        const Mb = function(bb) {
-          let wb = 0;
-          for (const Mb of bb) Mb.onPlayerAltAction && (wb |= 1 << Cb.dc.AltAction), (Mb.onPlayerClick || Mb.onPlayerClickUp || Mb.onPlayerAttackEntity) && (wb |= 1 << Cb.dc.Click), Mb.onPlayerChangeBlock && (wb |= 1 << Cb.dc.ChangeBlock), Mb.onPlayerDropItem && (wb |= 1 << Cb.dc.DropItem);
-          return wb
-        }(bb);
-        (0 !== Mb || this.hooksSet) && ((0, Cb.Qf)(wb, 0, Mb) ? this.hooksSet = 0 !== Mb : this.onError(new Error("SetHooks didn't fit the command ring")))
+      writeHooks(tt) {
+        const jt = this.cmd;
+        if (!jt) return;
+        const bt = function(tt) {
+          let jt = 0;
+          for (const bt of tt) bt.onPlayerAltAction && (jt |= 1 << Tt.qc.AltAction), (bt.onPlayerClick || bt.onPlayerClickUp || bt.onPlayerAttackEntity) && (jt |= 1 << Tt.qc.Click), bt.onPlayerChangeBlock && (jt |= 1 << Tt.qc.ChangeBlock), bt.onPlayerDropItem && (jt |= 1 << Tt.qc.DropItem);
+          return jt
+        }(tt);
+        (0 !== bt || this.hooksSet) && ((0, Tt.Tf)(jt, 0, bt) ? this.hooksSet = 0 !== bt : this.onError(new Error("SetHooks didn't fit the command ring")))
       }
       writeCustomButtons() {
-        const bb = this.cmd;
-        bb && !this.stopped() && this.customButtons.write(bb)
+        const tt = this.cmd;
+        tt && !this.stopped() && this.customButtons.write(tt)
       }
       writePromptWatch() {
-        const bb = this.cmd,
-          wb = this.promptWatch;
-        wb !== this.promptWatchSent && bb && !this.stopped() && (0, Cb.ng)(bb, 0, Te[wb]) && (this.promptWatchSent = wb)
+        const tt = this.cmd,
+          jt = this.promptWatch;
+        jt !== this.promptWatchSent && tt && !this.stopped() && (0, Tt.ng)(tt, 0, tq[jt]) && (this.promptWatchSent = jt)
       }
-      writePublicLobby(bb) {
-        const wb = this.cmd;
-        wb && bb !== this.writtenPublicLobby && ((0, Cb.bg)(wb, 0, bb ? 1 : 0) ? this.writtenPublicLobby = bb : this.onError(new Error("SetPublicLobby didn't fit the command ring")))
+      writePublicLobby(tt) {
+        const jt = this.cmd;
+        jt && tt !== this.writtenPublicLobby && ((0, Tt.dg)(jt, 0, tt ? 1 : 0) ? this.writtenPublicLobby = tt : this.onError(new Error("SetPublicLobby didn't fit the command ring")))
       }
-      writeLocalDbId(bb) {
-        const wb = this.cmd;
-        wb && ((0, Cb.Uf)(wb, 0, null === bb ? 0 : 1, null === bb ? ye : ne.encode(bb)) || this.onError(new Error("SetLocalDbId didn't fit the command ring")))
+      writeLocalDbId(tt) {
+        const jt = this.cmd;
+        jt && ((0, Tt.Wf)(jt, 0, null === tt ? 0 : 1, null === tt ? wd : fd.encode(tt)) || this.onError(new Error("SetLocalDbId didn't fit the command ring")))
       }
-      first(bb) {
-        const wb = this.generation;
-        for (const eb of this.owners) {
-          if (wb !== this.generation) break;
+      first(tt) {
+        const jt = this.generation;
+        for (const dt of this.owners) {
+          if (jt !== this.generation) break;
           try {
-            const wb = bb(eb);
-            if (void 0 !== wb) return wb
-          } catch (Mb) {
-            this.bO(Mb)
+            const jt = tt(dt);
+            if (void 0 !== jt) return jt
+          } catch (bt) {
+            this.KJ(bt)
           }
         }
       }
-      iI(bb, wb) {
+      kC(tt, jt) {
         this.guard((() => {
-          Vb.k.iI(bb, wb)
+          Wt.k.kC(tt, jt)
         }))
       }
       dropGameCamera() {
         try {
           this.scriptedCamera.reset()
-        } catch (bb) {
-          this.bO(bb)
+        } catch (tt) {
+          this.KJ(tt)
         }
       }
       restartGameCamera() {
         try {
           this.scriptedCamera.restart()
-        } catch (bb) {
-          this.bO(bb)
+        } catch (tt) {
+          this.KJ(tt)
         }
       }
       endSession() {
         if (!this.sessionLive) return;
-        this.sessionLive = !1, this.localPhysicsType = rb.r.DEFAULT, this.thirdPersonWanted = !1, this.thirdPersonHeld = !1;
-        const bb = this.owners;
-        let wb;
+        this.sessionLive = !1, this.localPhysicsType = Ot.t.DEFAULT, this.thirdPersonWanted = !1, this.thirdPersonHeld = !1;
+        const tt = this.owners;
+        let jt;
         if (this.owners = this.tickers = this.renderers = this.receivers = [], this.generation++, !this.stopped()) try {
           this.writeAltVeto([]), this.writeHooks([]), this.writePublicLobby(!1), this.writeLocalDbId(null)
-        } catch (eb) {
-          wb = eb
+        } catch (dt) {
+          jt = dt
         }
         try {
           this.entityInfo.sessionEnded()
-        } catch (eb) {
-          wb ??= eb
+        } catch (dt) {
+          jt ??= dt
         }
-        this.round(bb, MH, !0);
+        this.round(tt, qq, !0);
         try {
           this.particles.sessionEnded() || this.onError(new Error("ParticleStopAll didn't fit the command ring"))
-        } catch (eb) {
-          wb ??= eb
+        } catch (dt) {
+          jt ??= dt
         }
         try {
           this.clientApi.disposeGameOutput()
-        } catch (eb) {
-          wb ??= eb
+        } catch (dt) {
+          jt ??= dt
         }
-        const Mb = this.options.onSessionEnd;
-        if (Mb) try {
-          Mb()
-        } catch (eb) {
-          this.onError(eb)
+        const bt = this.options.onSessionEnd;
+        if (bt) try {
+          bt()
+        } catch (dt) {
+          this.onError(dt)
         }
-        void 0 !== wb && this.bO(wb)
+        void 0 !== jt && this.KJ(jt)
       }
-      round(bb, wb) {
-        let Mb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const eb = this.generation;
-        for (const pb of bb) {
-          if (eb !== this.generation) break;
+      round(tt, jt) {
+        let bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const dt = this.generation;
+        for (const Kt of tt) {
+          if (dt !== this.generation) break;
           try {
-            wb(pb)
-          } catch (Hb) {
-            Mb ? this.onError(Hb) : this.bO(Hb)
+            jt(Kt)
+          } catch (qt) {
+            bt ? this.onError(qt) : this.KJ(qt)
           }
         }
       }
-      guard(bb) {
+      guard(tt) {
         try {
-          bb()
-        } catch (wb) {
-          this.bO(wb)
+          tt()
+        } catch (jt) {
+          this.KJ(jt)
         }
       }
     }
 
-    function bH(bb) {
-      return bb === Cb.Pc ? null : String(bb)
+    function bq(tt) {
+      return tt === Tt.gd ? null : String(tt)
     }
 
-    function wH(bb) {
-      bb.sO(Ub.xd)
+    function dq(tt) {
+      tt.BJ(pt.Jd)
     }
 
-    function MH(bb) {
-      var wb;
-      null === (wb = bb.onClose) || void 0 === wb || wb.call(bb)
+    function qq(tt) {
+      var jt;
+      null === (jt = tt.onClose) || void 0 === jt || jt.call(tt)
     }
 
-    function eH(bb, wb) {
-      bb.watch((() => {
-        const Mb = function(bb) {
-          const wb = [],
-            Mb = Math.min(me, bb.length);
-          for (let Hb = 0; Hb < Mb; Hb++) {
-            var eb;
-            const Mb = null === (eb = bb.slot(Hb)) || void 0 === eb ? void 0 : eb.typeObj,
-              pb = Mb ? (0, Be.gunTypeOf)(Mb.id) : void 0;
-            void 0 !== pb && wb.push(xw[pb])
+    function Kq(tt, jt) {
+      tt.watch((() => {
+        const bt = function(tt) {
+          const jt = [],
+            bt = Math.min(zd, tt.length);
+          for (let qt = 0; qt < bt; qt++) {
+            var dt;
+            const bt = null === (dt = tt.slot(qt)) || void 0 === dt ? void 0 : dt.typeObj,
+              Kt = bt ? (0, rd.gunTypeOf)(bt.id) : void 0;
+            void 0 !== Kt && jt.push(Yj[Kt])
           }
-          return wb
-        }(bb);
-        Mb.length > 0 && (wb.preload(Mb.flatMap((bb => Nw(bb)))), wb.preload(Nw(jw)))
+          return jt
+        }(tt);
+        bt.length > 0 && (jt.preload(bt.flatMap((tt => xj(tt)))), jt.preload(xj(Nj)))
       }))
     }
-    var HH = Mb(37641),
-      pH = Mb(5766),
-      VH = Mb(37630),
-      gH = Mb(37677);
+    var Wq = bt(37829),
+      Dq = bt(5645),
+      aq = bt(37816),
+      Qq = bt(37851);
 
-    function lH(bb) {
-      const wb = (0, HH.countDecodesAs)(new pH.Howl({
-          src: [...(0, VH.v)(bb).src],
+    function Cq(tt) {
+      const jt = (0, Wq.countDecodesAs)(new Dq.Howl({
+          src: [...(0, aq.p)(tt).src],
           pool: 15,
           preload: !1
         }), "sound"),
-        Mb = wb.load.bind(wb);
-      return wb.load = () => (wb._preload = !0, (0, gH.f)(bb), Mb()), wb
+        bt = jt.load.bind(jt);
+      return jt.load = () => (jt._preload = !0, (0, Qq.f)(tt), bt()), jt
     }
 
-    function LH(bb, wb, Mb) {
-      const eb = bb.listener;
-      if (eb.positionX) IH(eb.positionX, wb, Mb, 0), IH(eb.positionY, wb, Mb, 1), IH(eb.positionZ, wb, Mb, 2), IH(eb.forwardX, wb, Mb, 3), IH(eb.forwardY, wb, Mb, 4), IH(eb.forwardZ, wb, Mb, 5), IH(eb.upX, wb, Mb, 6), IH(eb.upY, wb, Mb, 7), IH(eb.upZ, wb, Mb, 8);
+    function Jq(tt, jt, bt) {
+      const dt = tt.listener;
+      if (dt.positionX) Vq(dt.positionX, jt, bt, 0), Vq(dt.positionY, jt, bt, 1), Vq(dt.positionZ, jt, bt, 2), Vq(dt.forwardX, jt, bt, 3), Vq(dt.forwardY, jt, bt, 4), Vq(dt.forwardZ, jt, bt, 5), Vq(dt.upX, jt, bt, 6), Vq(dt.upY, jt, bt, 7), Vq(dt.upZ, jt, bt, 8);
       else {
-        let bb = !1;
-        for (let eb = 0; eb < 9; eb++) bb ||= wb[eb] !== Mb[eb];
-        bb && (eb.setPosition(wb[0], wb[1], wb[2]), eb.setOrientation(wb[3], wb[4], wb[5], wb[6], wb[7], wb[8]), Mb.set(wb))
+        let tt = !1;
+        for (let dt = 0; dt < 9; dt++) tt ||= jt[dt] !== bt[dt];
+        tt && (dt.setPosition(jt[0], jt[1], jt[2]), dt.setOrientation(jt[3], jt[4], jt[5], jt[6], jt[7], jt[8]), bt.set(jt))
       }
     }
 
-    function IH(bb, wb, Mb, eb) {
-      wb[eb] !== Mb[eb] && (bb.value = wb[eb], Mb[eb] = wb[eb])
+    function Vq(tt, jt, bt, dt) {
+      jt[dt] !== bt[dt] && (tt.value = jt[dt], bt[dt] = jt[dt])
     }
-    class OH {
+    class pq {
       constructor() {
         this.pose = new Float64Array(9), this.written = new Float64Array(9).fill(Number.NaN), this.watchedCtx = void 0
       }
-      apply(bb) {
-        this.pose.set(bb);
-        const wb = pH.Howler.ctx;
-        return !!wb && (wb !== this.watchedCtx && (this.watchedCtx = wb, this.written.fill(Number.NaN), wb.addEventListener("statechange", (() => {
-          "running" === wb.state && LH(wb, this.pose, this.written)
-        }))), "running" === wb.state && LH(wb, bb, this.written), !0)
+      apply(tt) {
+        this.pose.set(tt);
+        const jt = Dq.Howler.ctx;
+        return !!jt && (jt !== this.watchedCtx && (this.watchedCtx = jt, this.written.fill(Number.NaN), jt.addEventListener("statechange", (() => {
+          "running" === jt.state && Jq(jt, this.pose, this.written)
+        }))), "running" === jt.state && Jq(jt, tt, this.written), !0)
       }
     }
-    var UH = Mb(37865),
-      tH = Mb(40564);
-    let CH = null,
-      EH = null;
+    var Iq = bt(38111),
+      Tq = bt(40703);
+    let nq = null,
+      oq = null;
 
-    function FH() {
-      return null === CH && (CH = document.createElement("div"), CH.className = "WasmCameraLayer", CH.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;pointer-events:none", document.body.append(CH)), CH
+    function rq() {
+      return null === nq && (nq = document.createElement("div"), nq.className = "WasmCameraLayer", nq.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;pointer-events:none", document.body.append(nq)), nq
     }
 
-    function BH() {
-      return EH ??= new tH.d(new UH.f(FH)), EH
+    function iq() {
+      return oq ??= new Tq.d(new Iq.i(rq)), oq
     }
 
-    function sH() {
-      var bb;
-      null === (bb = EH) || void 0 === bb || bb.clear(), mH(null)
+    function Rq() {
+      var tt;
+      null === (tt = oq) || void 0 === tt || tt.clear(), zq(null)
     }
 
-    function mH(bb) {
-      eb.c.get("scriptedCameraFacing") !== bb && eb.c.set({
-        scriptedCameraFacing: bb
+    function zq(tt) {
+      dt.e.get("scriptedCameraFacing") !== tt && dt.e.set({
+        scriptedCameraFacing: tt
       })
     }
-    var hH = Mb(5967),
-      zH = Mb(5914),
-      XH = Mb(40602),
-      xH = Mb(42714),
-      jH = Mb(4659);
-    const KH = Object.entries(Cb.$b).reduce(((bb, wb) => {
-      let [Mb, eb] = wb;
-      return bb[eb] = Mb, bb
+    var lq = bt(5847),
+      Bq = bt(5798),
+      Yq = bt(40732),
+      Nq = bt(42869),
+      vq = bt(4507);
+    const Oq = Object.entries(Tt.mc).reduce(((tt, jt) => {
+      let [bt, dt] = jt;
+      return tt[dt] = bt, tt
     }), []);
 
-    function rH(bb, wb) {
-      var Mb;
-      return 0 !== ((null !== (Mb = bb.itemFlags[wb]) && void 0 !== Mb ? Mb : 0) & Cb.tc.Stackable)
+    function Sq(tt, jt) {
+      var bt;
+      return 0 !== ((null !== (bt = tt.itemFlags[jt]) && void 0 !== bt ? bt : 0) & Tt.Lc.Stackable)
     }
-    const RH = /^(0|[1-9][0-9]*)$/,
-      DH = {
-        displayName: (bb, wb) => (0, Be.displayNameOf)(wb),
-        description: (bb, wb) => (0, Be.descriptionOf)(wb),
-        type: (bb, wb) => (0, Be.itemTypeOf)(wb),
-        clipSize: (bb, wb) => (0, Be.clipSizeOf)(wb),
-        armourReduction: (bb, wb) => (0, Be.armourReductionOf)(wb),
-        scopeType: (bb, wb) => (0, Be.scopeTypeOf)(wb),
-        stackable: rH,
-        harvestType: (bb, wb) => KH[bb.blockHarvestTypes[wb]],
-        harvestLevel: (bb, wb) => {
-          const Mb = bb.blockHarvestLevels[wb];
-          return Mb === Cb.xc ? void 0 : Mb
+    const Mq = /^(0|[1-9][0-9]*)$/,
+      Hq = {
+        displayName: (tt, jt) => (0, rd.displayNameOf)(jt),
+        description: (tt, jt) => (0, rd.descriptionOf)(jt),
+        type: (tt, jt) => (0, rd.itemTypeOf)(jt),
+        clipSize: (tt, jt) => (0, rd.clipSizeOf)(jt),
+        armourReduction: (tt, jt) => (0, rd.armourReductionOf)(jt),
+        scopeType: (tt, jt) => (0, rd.scopeTypeOf)(jt),
+        stackable: Sq,
+        harvestType: (tt, jt) => Oq[tt.blockHarvestTypes[jt]],
+        harvestLevel: (tt, jt) => {
+          const bt = tt.blockHarvestLevels[jt];
+          return bt === Tt.Pc ? void 0 : bt
         },
-        harvests: (bb, wb) => {
-          var Mb;
-          const eb = null !== (Mb = bb.itemHarvests[wb]) && void 0 !== Mb ? Mb : 0;
-          return 0 !== eb ? KH[eb] : void 0 === (0, Be.harvestsNullLevelOf)(wb) ? void 0 : null
+        harvests: (tt, jt) => {
+          var bt;
+          const dt = null !== (bt = tt.itemHarvests[jt]) && void 0 !== bt ? bt : 0;
+          return 0 !== dt ? Oq[dt] : void 0 === (0, rd.harvestsNullLevelOf)(jt) ? void 0 : null
         },
-        level: (bb, wb) => {
-          var Mb, eb;
-          const Hb = null !== (Mb = bb.itemLevels[wb]) && void 0 !== Mb ? Mb : Cb.xc;
-          return Hb !== Cb.xc ? Hb : null !== (eb = (0, Be.harvestsNullLevelOf)(wb)) && void 0 !== eb ? eb : void 0
+        level: (tt, jt) => {
+          var bt, dt;
+          const qt = null !== (bt = tt.itemLevels[jt]) && void 0 !== bt ? bt : Tt.Pc;
+          return qt !== Tt.Pc ? qt : null !== (dt = (0, rd.harvestsNullLevelOf)(jt)) && void 0 !== dt ? dt : void 0
         }
       };
 
-    function cH(bb, wb, Mb) {
-      return ZH(new Uint8Array(Math.floor(bb.length / wb)), bb, wb, Mb)
+    function cq(tt, jt, bt) {
+      return mq(new Uint8Array(Math.floor(tt.length / jt)), tt, jt, bt)
     }
 
-    function YH(bb, wb, Mb) {
-      return ZH(new Uint16Array(Math.floor(bb.length / wb)), bb, wb, Mb)
+    function sq(tt, jt, bt) {
+      return mq(new Uint16Array(Math.floor(tt.length / jt)), tt, jt, bt)
     }
 
-    function ZH(bb, wb, Mb, eb) {
-      const Hb = new DataView(wb.buffer, wb.byteOffset, wb.byteLength);
-      for (let pb = 0; pb < bb.length; pb++) bb[pb] = eb(Hb, pb * Mb);
-      return bb
+    function mq(tt, jt, bt, dt) {
+      const qt = new DataView(jt.buffer, jt.byteOffset, jt.byteLength);
+      for (let Kt = 0; Kt < tt.length; Kt++) tt[Kt] = dt(qt, Kt * bt);
+      return tt
     }
-    class fH {
-      constructor(bb, wb) {
-        this.options = wb, this.metas = [], this.types = new Map, this.props = void 0, this.rootIdOf = bb => {
-          const wb = this.idOf(bb);
-          if (void 0 === wb) throw new Error(`No item is named ${bb}, an item's root`);
-          return wb
+    class eq {
+      constructor(tt, jt) {
+        this.options = jt, this.metas = [], this.types = new Map, this.props = void 0, this.rootIdOf = tt => {
+          const jt = this.idOf(tt);
+          if (void 0 === jt) throw new Error(`No item is named ${tt}, an item's root`);
+          return jt
         };
-        const Mb = wb => {
-            const Mb = wb();
-            return new Uint8Array(bb.memory().buffer, bb.scratch(), Mb).slice()
+        const bt = jt => {
+            const bt = jt();
+            return new Uint8Array(tt.memory().buffer, tt.scratch(), bt).slice()
           },
-          eb = (new TextDecoder).decode(Mb((() => bb.queries.itemNames()))).split("\n"),
-          Hb = Mb((() => bb.queries.blockProps())),
-          pb = Mb((() => bb.queries.itemProps()));
+          dt = (new TextDecoder).decode(bt((() => tt.queries.itemNames()))).split("\n"),
+          qt = bt((() => tt.queries.blockProps())),
+          Kt = bt((() => tt.queries.itemProps()));
         this.props = {
-          blockFlags: cH(Hb, Cb.v.BYTES, Cb.v.flags),
-          blockHarvestTypes: cH(Hb, Cb.v.BYTES, Cb.v.harvestType),
-          blockHarvestLevels: cH(Hb, Cb.v.BYTES, Cb.v.harvestLevel),
-          blockAttachedTops: YH(Hb, Cb.v.BYTES, Cb.v.attachedTop),
-          itemFlags: cH(pb, Cb.vc.BYTES, Cb.vc.flags),
-          itemHarvests: cH(pb, Cb.vc.BYTES, Cb.vc.harvests),
-          itemLevels: cH(pb, Cb.vc.BYTES, Cb.vc.level)
-        }, (0, jH.l)(Object.freeze(eb)), (0, xH.g)()
+          blockFlags: cq(qt, Tt.A.BYTES, Tt.A.flags),
+          blockHarvestTypes: cq(qt, Tt.A.BYTES, Tt.A.harvestType),
+          blockHarvestLevels: cq(qt, Tt.A.BYTES, Tt.A.harvestLevel),
+          blockAttachedTops: sq(qt, Tt.A.BYTES, Tt.A.attachedTop),
+          itemFlags: cq(Kt, Tt.Mc.BYTES, Tt.Mc.flags),
+          itemHarvests: cq(Kt, Tt.Mc.BYTES, Tt.Mc.harvests),
+          itemLevels: cq(Kt, Tt.Mc.BYTES, Tt.Mc.level)
+        }, (0, vq.h)(Object.freeze(dt)), (0, Nq.e)()
       }
-      idOf(bb) {
-        if ("number" === typeof bb) return void 0 === (0, jH.g)(bb) ? void 0 : bb;
-        const wb = (0, jH.c)(bb);
-        return void 0 === wb && RH.test(bb) ? void 0 === (0, jH.g)(+bb) ? void 0 : +bb : wb
+      idOf(tt) {
+        if ("number" === typeof tt) return void 0 === (0, vq.c)(tt) ? void 0 : tt;
+        const jt = (0, vq.b)(tt);
+        return void 0 === jt && Mq.test(tt) ? void 0 === (0, vq.c)(+tt) ? void 0 : +tt : jt
       }
-      getMetaInfo(bb) {
-        if (!bb || bb === hH.d) return hH.g;
-        const wb = this.idOf(bb);
-        if (void 0 === wb) throw new Error(`Item ${bb} not found in registry`);
-        return this.metaOf(wb)
+      getMetaInfo(tt) {
+        if (!tt || tt === lq.e) return lq.g;
+        const jt = this.idOf(tt);
+        if (void 0 === jt) throw new Error(`Item ${tt} not found in registry`);
+        return this.metaOf(jt)
       }
-      blockRootId(bb) {
-        return 0 !== bb && void 0 !== (0, jH.g)(bb) ? this.metaOf(bb).rootId : bb
+      blockRootId(tt) {
+        return 0 !== tt && void 0 !== (0, vq.c)(tt) ? this.metaOf(tt).rootId : tt
       }
-      metaOf(bb) {
-        return this.metas[bb] ??= (0, zH.k)((0, jH.g)(bb), bb, this.rootIdOf, (0, Be.rootMetaDescOf)(bb))
+      metaOf(tt) {
+        return this.metas[tt] ??= (0, Bq.m)((0, vq.c)(tt), tt, this.rootIdOf, (0, rd.rootMetaDescOf)(tt))
       }
-      getItemId(bb) {
-        if (!bb || bb === hH.d) return 0;
-        const wb = this.idOf(bb);
-        if (void 0 === wb) throw new Error(`Invalid block name. You sent ${bb}. The only valid item names are 'Air' and those contained within the blockMetadata/itemMetadata files`);
-        return wb
+      getItemId(tt) {
+        if (!tt || tt === lq.e) return 0;
+        const jt = this.idOf(tt);
+        if (void 0 === jt) throw new Error(`Invalid block name. You sent ${tt}. The only valid item names are 'Air' and those contained within the blockMetadata/itemMetadata files`);
+        return jt
       }
-      getItemName(bb) {
-        if (!bb || bb === hH.d) return hH.d;
-        const wb = this.idOf(bb);
-        if (void 0 === wb) throw new Error(`Item ${bb} not found in registry`);
-        return (0, jH.g)(wb)
+      getItemName(tt) {
+        if (!tt || tt === lq.e) return lq.e;
+        const jt = this.idOf(tt);
+        if (void 0 === jt) throw new Error(`Item ${tt} not found in registry`);
+        return (0, vq.c)(jt)
       }
-      blockNameToBlockId(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (bb === hH.d) return 0;
-        let Mb = this.idOf(bb);
-        if (void 0 === Mb || !this.isBlockId(Mb)) {
-          const wb = bb.indexOf("|"),
-            eb = wb > 0 ? (0, jH.c)(bb.slice(0, wb)) : void 0;
-          Mb = void 0 !== eb && this.isBlockId(eb) && (0, Be.rootMetaDescOf)(eb) === bb ? eb : void 0
+      blockNameToBlockId(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (tt === lq.e) return 0;
+        let bt = this.idOf(tt);
+        if (void 0 === bt || !this.isBlockId(bt)) {
+          const jt = tt.indexOf("|"),
+            dt = jt > 0 ? (0, vq.b)(tt.slice(0, jt)) : void 0;
+          bt = void 0 !== dt && this.isBlockId(dt) && (0, rd.rootMetaDescOf)(dt) === tt ? dt : void 0
         }
-        if (void 0 !== Mb) return Mb;
-        if (!wb) throw new Error(`Invalid block name. You sent ${bb}. The only valid block names are 'Air' and those contained within the blockMetadata.ts file`);
+        if (void 0 !== bt) return bt;
+        if (!jt) throw new Error(`Invalid block name. You sent ${tt}. The only valid block names are 'Air' and those contained within the blockMetadata.ts file`);
         return null
       }
-      isBlockId(bb) {
-        return bb > 0 && bb < this.props.blockFlags.length
+      isBlockId(tt) {
+        return tt > 0 && tt < this.props.blockFlags.length
       }
-      nameOfId(bb) {
-        return 0 !== bb && (0, jH.g)(bb) || hH.d
+      nameOfId(tt) {
+        return 0 !== tt && (0, vq.c)(tt) || lq.e
       }
-      itemType(bb) {
-        const wb = bb ? this.idOf(bb) : void 0;
-        if (!wb) return null;
-        let Mb = this.types.get(wb);
-        return void 0 === Mb && (Mb = Object.freeze({
-          id: wb,
-          name: (0, jH.g)(wb),
-          meta: this.getMetaInfo(wb),
-          stackable: rH(this.props, wb),
-          type: (0, Be.itemTypeNameOf)(wb),
-          clipSize: (0, Be.clipSizeOf)(wb),
-          scopeType: (0, Be.scopeTypeOf)(wb),
-          showsAimingUi: (0, Be.showsAimingUi)(wb)
-        }), this.types.set(wb, Mb)), Mb
+      itemType(tt) {
+        const jt = tt ? this.idOf(tt) : void 0;
+        if (!jt) return null;
+        let bt = this.types.get(jt);
+        return void 0 === bt && (bt = Object.freeze({
+          id: jt,
+          name: (0, vq.c)(jt),
+          meta: this.getMetaInfo(jt),
+          stackable: Sq(this.props, jt),
+          type: (0, rd.itemTypeNameOf)(jt),
+          clipSize: (0, rd.clipSizeOf)(jt),
+          scopeType: (0, rd.scopeTypeOf)(jt),
+          showsAimingUi: (0, rd.showsAimingUi)(jt)
+        }), this.types.set(jt, bt)), bt
       }
-      getItemStat(bb, wb) {
-        if (XH.c.has(wb)) {
-          const Mb = "minChargeStateToUse" === wb ? this.getMetaInfo(bb).rootName : this.getItemName(bb),
-            eb = this.options.get((0, XH.f)(Mb, wb));
-          if (null !== eb && void 0 !== eb) return eb
+      getItemStat(tt, jt) {
+        if (Yq.c.has(jt)) {
+          const bt = "minChargeStateToUse" === jt ? this.getMetaInfo(tt).rootName : this.getItemName(tt),
+            dt = this.options.get((0, Yq.d)(bt, jt));
+          if (null !== dt && void 0 !== dt) return dt
         }
-        return this.defaultStat(bb, wb, this.statOf(wb))
+        return this.defaultStat(tt, jt, this.statOf(jt))
       }
-      getDisplayName(bb) {
-        return this.getItemStat(bb, "displayName")
+      getDisplayName(tt) {
+        return this.getItemStat(tt, "displayName")
       }
-      getDefaultItemStat(bb, wb) {
-        return this.defaultStat(bb, wb, this.statOf(wb))
+      getDefaultItemStat(tt, jt) {
+        return this.defaultStat(tt, jt, this.statOf(jt))
       }
-      statOf(bb) {
-        const wb = DH[bb];
-        return void 0 === wb && function(bb, wb) {
-          throw new Error(`ClientApi.${bb} is not available yet in the wasm client (${wb})`)
-        }(`getItemStat("${bb}")`, `a table of the stat: the wasm client answers ${Object.keys(DH).join(", ")}`), wb
+      statOf(tt) {
+        const jt = Hq[tt];
+        return void 0 === jt && function(tt, jt) {
+          throw new Error(`ClientApi.${tt} is not available yet in the wasm client (${jt})`)
+        }(`getItemStat("${tt}")`, `a table of the stat: the wasm client answers ${Object.keys(Hq).join(", ")}`), jt
       }
-      defaultStat(bb, wb, Mb) {
-        const eb = this.idOf(bb),
-          Hb = void 0 === eb ? void 0 : Mb(this.props, eb);
-        return null !== Hb && void 0 !== Hb || "displayName" !== wb ? Hb : this.getItemName(bb)
+      defaultStat(tt, jt, bt) {
+        const dt = this.idOf(tt),
+          qt = void 0 === dt ? void 0 : bt(this.props, dt);
+        return null !== qt && void 0 !== qt || "displayName" !== jt ? qt : this.getItemName(tt)
       }
-      getClientOption(bb) {
-        return this.options.get(bb)
+      getClientOption(tt) {
+        return this.options.get(tt)
       }
-      getGunStats(bb) {
-        return this.getClientOption(`${bb}GunStats`)
+      getGunStats(tt) {
+        return this.getClientOption(`${tt}GunStats`)
       }
-      watchClientOption(bb, wb) {
-        return this.options.subscribe(bb, wb)
+      watchClientOption(tt, jt) {
+        return this.options.subscribe(tt, jt)
       }
-      isSolidBlockId(bb) {
-        var wb;
-        return 0 !== ((null !== (wb = this.props.blockFlags[bb]) && void 0 !== wb ? wb : 0) & Cb.u.Solid)
+      isSolidBlockId(tt) {
+        var jt;
+        return 0 !== ((null !== (jt = this.props.blockFlags[tt]) && void 0 !== jt ? jt : 0) & Tt.x.Solid)
       }
-      isStackableId(bb) {
-        return rH(this.props, bb)
+      isStackableId(tt) {
+        return Sq(this.props, tt)
       }
-      isFluidBlockId(bb) {
-        var wb;
-        return 0 !== ((null !== (wb = this.props.blockFlags[bb]) && void 0 !== wb ? wb : 0) & Cb.u.Fluid)
+      isFluidBlockId(tt) {
+        var jt;
+        return 0 !== ((null !== (jt = this.props.blockFlags[tt]) && void 0 !== jt ? jt : 0) & Tt.x.Fluid)
       }
-      canPlaceOverBlockId(bb) {
-        var wb;
-        return 0 !== ((null !== (wb = this.props.blockFlags[bb]) && void 0 !== wb ? wb : 0) & Cb.u.PlaceOver)
+      canPlaceOverBlockId(tt) {
+        var jt;
+        return 0 !== ((null !== (jt = this.props.blockFlags[tt]) && void 0 !== jt ? jt : 0) & Tt.x.PlaceOver)
       }
-      attachedTopOf(bb) {
-        var wb;
-        return null !== (wb = this.props.blockAttachedTops[bb]) && void 0 !== wb ? wb : 0
+      attachedTopOf(tt) {
+        var jt;
+        return null !== (jt = this.props.blockAttachedTops[tt]) && void 0 !== jt ? jt : 0
       }
-      isDroplessBlockId(bb) {
-        return (0, Be.dropsNothing)(bb)
+      isDroplessBlockId(tt) {
+        return (0, rd.dropsNothing)(tt)
       }
     }
 
-    function AH(bb, wb) {
-      const Mb = new Map;
-      return (eb, Hb) => {
-        const pb = wb.idOf(eb),
-          Vb = void 0 === pb ? null : (eb => {
-            let Hb = Mb.get(eb);
-            if (void 0 === Hb) {
-              const pb = bb.queries.salvageRecipe(eb),
-                Vb = new DataView(bb.memory().buffer, bb.scratch(), pb),
-                gb = [];
-              for (let bb = 0; bb + Cb.Pd.BYTES <= pb; bb += Cb.Pd.BYTES) gb.push(Object.freeze({
-                item: wb.nameOfId(Cb.Pd.item(Vb, bb)),
-                amt: Cb.Pd.amount(Vb, bb)
+    function Uq(tt, jt) {
+      const bt = new Map;
+      return (dt, qt) => {
+        const Kt = jt.idOf(dt),
+          Wt = void 0 === Kt ? null : (dt => {
+            let qt = bt.get(dt);
+            if (void 0 === qt) {
+              const Kt = tt.queries.salvageRecipe(dt),
+                Wt = new DataView(tt.memory().buffer, tt.scratch(), Kt),
+                Dt = [];
+              for (let tt = 0; tt + Tt.Wd.BYTES <= Kt; tt += Tt.Wd.BYTES) Dt.push(Object.freeze({
+                item: jt.nameOfId(Tt.Wd.item(Wt, tt)),
+                amt: Tt.Wd.amount(Wt, tt)
               }));
-              Hb = 0 === gb.length ? null : Object.freeze(gb), Mb.set(eb, Hb)
+              qt = 0 === Dt.length ? null : Object.freeze(Dt), bt.set(dt, qt)
             }
-            return Hb
-          })(pb);
-        if (null === Vb || void 0 === Hb) return Vb;
-        const gb = Hb <= 0 ? 1 : Hb;
-        return Vb.map((bb => {
+            return qt
+          })(Kt);
+        if (null === Wt || void 0 === qt) return Wt;
+        const Dt = qt <= 0 ? 1 : qt;
+        return Wt.map((tt => {
           let {
-            item: wb,
-            amt: Mb
-          } = bb;
+            item: jt,
+            amt: bt
+          } = tt;
           return {
-            item: wb,
-            amt: Mb * gb
+            item: jt,
+            amt: bt * Dt
           }
         }))
       }
     }
-    var WH = Mb(42454),
-      JH = Mb(38167),
-      SH = Mb(38147),
-      NH = Mb(38155),
-      vH = Mb(37781),
-      QH = Mb(42535),
-      GH = Mb(54816);
-    const qH = -1,
-      aH = new Uint8Array(0),
-      iH = new TextEncoder;
+    var Gq = bt(42621),
+      xq = bt(38415),
+      hq = bt(38402),
+      Zq = bt(38408),
+      Pq = bt(38003),
+      uq = bt(42702),
+      gq = bt(54962);
+    const Xq = -1,
+      Eq = new Uint8Array(0),
+      Fq = new TextEncoder;
 
-    function uH(bb) {
-      if (null === bb) return null;
-      const wb = iH.encode(bb);
-      return wb.byteLength < Ub.Cc ? wb : wb.subarray(0, Ub.Cc - 1)
+    function yq(tt) {
+      if (null === tt) return null;
+      const jt = Fq.encode(tt);
+      return jt.byteLength < pt.Rc ? jt : jt.subarray(0, pt.Rc - 1)
     }
-    class dH {
-      constructor(bb) {
-        this.deps = bb, this.lastView = null, this.lastKeyframes = [], this.keyframesVersion = qH, this.keyframesSettled = !1, this.reloadFrom = qH
+    class Lq {
+      constructor(tt) {
+        this.deps = tt, this.lastView = null, this.lastKeyframes = [], this.keyframesVersion = Xq, this.keyframesSettled = !1, this.reloadFrom = Xq
       }
       reloadKeyframes() {
-        var bb, wb;
-        this.keyframesVersion = qH, this.reloadFrom = null !== (bb = null === (wb = this.view()) || void 0 === wb ? void 0 : wb.version) && void 0 !== bb ? bb : qH
+        var tt, jt;
+        this.keyframesVersion = Xq, this.reloadFrom = null !== (tt = null === (jt = this.view()) || void 0 === jt ? void 0 : jt.version) && void 0 !== tt ? tt : Xq
       }
-      setPlayback(bb) {
-        const wb = 1 === this.deps.core.KVb(bb);
-        return wb && (this.lastView = null, this.lastKeyframes = [], this.keyframesVersion = qH, this.reloadFrom = qH), wb
+      setPlayback(tt) {
+        const jt = 1 === this.deps.core.PWt(tt);
+        return jt && (this.lastView = null, this.lastKeyframes = [], this.keyframesVersion = Xq, this.reloadFrom = Xq), jt
       }
-      async open(bb, wb) {
-        const Mb = await this.deps.replay.open(bb, wb);
-        return "opening" === Mb && (this.reloadKeyframes(), this.deps.recorder.prefetch()), Mb
+      async open(tt, jt) {
+        const bt = await this.deps.replay.open(tt, jt);
+        return "opening" === bt && (this.reloadKeyframes(), this.deps.recorder.prefetch()), bt
       }
       play() {
         this.deps.replay.play()
@@ -5003,297 +5003,297 @@ export const modules = {
       pause() {
         this.deps.replay.pause()
       }
-      seek(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.deps.replay.seek(Math.max(0, Math.floor(bb)), wb)
+      seek(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.deps.replay.seek(Math.max(0, Math.floor(tt)), jt)
       }
-      setSpeed(bb) {
-        this.deps.replay.setSpeed(bb)
+      setSpeed(tt) {
+        this.deps.replay.setSpeed(tt)
       }
-      setCameraMode(bb) {
-        this.deps.replay.setCameraMode(GH.c.indexOf(bb))
+      setCameraMode(tt) {
+        this.deps.replay.setCameraMode(gq.c.indexOf(tt))
       }
       view() {
-        var bb;
-        const wb = Cb.q.replayViewPtr(this.deps.apiView(), 0);
-        if (0 === wb) return this.lastView = null, null;
-        const Mb = new DataView(this.deps.buffer(), wb, Cb.Id.BYTES),
-          eb = Cb.Id.version(Mb, 0),
-          Hb = this.lastView;
-        if (null !== Hb && Hb.version === eb) return Hb;
-        const pb = Cb.Id.markIn(Mb, 0),
-          Vb = {
-            version: eb,
-            state: Cb.Id.state(Mb, 0),
-            cameraMode: null !== (bb = GH.c[Cb.Id.cameraMode(Mb, 0)]) && void 0 !== bb ? bb : "recording",
-            sO: Cb.Id.sO(Mb, 0),
-            totalTicks: Cb.Id.totalTicks(Mb, 0),
-            speed: Cb.Id.speed(Mb, 0),
-            mark: pb === Cb.Gd ? null : {
-              inTick: pb,
-              outTick: Cb.Id.markOut(Mb, 0)
+        var tt;
+        const jt = Tt.u.replayViewPtr(this.deps.apiView(), 0);
+        if (0 === jt) return this.lastView = null, null;
+        const bt = new DataView(this.deps.buffer(), jt, Tt.Td.BYTES),
+          dt = Tt.Td.version(bt, 0),
+          qt = this.lastView;
+        if (null !== qt && qt.version === dt) return qt;
+        const Kt = Tt.Td.markIn(bt, 0),
+          Wt = {
+            version: dt,
+            state: Tt.Td.state(bt, 0),
+            cameraMode: null !== (tt = gq.c[Tt.Td.cameraMode(bt, 0)]) && void 0 !== tt ? tt : "recording",
+            BJ: Tt.Td.BJ(bt, 0),
+            totalTicks: Tt.Td.totalTicks(bt, 0),
+            speed: Tt.Td.speed(bt, 0),
+            mark: Kt === Tt.Sd ? null : {
+              inTick: Kt,
+              outTick: Tt.Td.markOut(bt, 0)
             },
-            editVersion: Cb.Id.editVersion(Mb, 0)
+            editVersion: Tt.Td.editVersion(bt, 0)
           };
-        return this.lastView = Vb, Vb
+        return this.lastView = Wt, Wt
       }
       keyframes() {
-        const bb = this.view();
-        if (null === bb) return [];
-        bb.version !== this.reloadFrom && (this.reloadFrom = qH);
-        const wb = this.reloadFrom === qH && bb.state !== Ub.md.Cropping && bb.state !== Ub.md.None,
-          Mb = wb ? bb.editVersion : bb.version;
-        if (Mb === this.keyframesVersion && wb === this.keyframesSettled) return this.lastKeyframes;
+        const tt = this.view();
+        if (null === tt) return [];
+        tt.version !== this.reloadFrom && (this.reloadFrom = Xq);
+        const jt = this.reloadFrom === Xq && tt.state !== pt.ud.Cropping && tt.state !== pt.ud.None,
+          bt = jt ? tt.editVersion : tt.version;
+        if (bt === this.keyframesVersion && jt === this.keyframesSettled) return this.lastKeyframes;
         const {
-          core: eb
-        } = this.deps, Hb = eb.rVb(), pb = eb.aF(), Vb = [];
-        if (0 !== pb && Hb > 0) {
-          const bb = new DataView(this.deps.buffer(), pb, Hb * Ub.oc);
-          for (let wb = 0; wb < Hb; wb++) {
-            const Mb = wb * Ub.oc,
-              eb = wb => bb.getFloat64(Mb + wb, !0);
-            Vb.push({
-              sO: bb.getUint32(Mb + Ub.Ac, !0),
-              position: [eb(Ub.wc), eb(Ub.wc + 8), eb(Ub.wc + 16)],
-              direction: [eb(Ub.rc), eb(Ub.rc + 8), eb(Ub.rc + 16)],
-              easing: [eb(Ub.tc), eb(Ub.tc + 8), eb(Ub.tc + 16), eb(Ub.tc + 24)]
+          core: dt
+        } = this.deps, qt = dt.uWt(), Kt = dt.fn(), Wt = [];
+        if (0 !== Kt && qt > 0) {
+          const tt = new DataView(this.deps.buffer(), Kt, qt * pt.Gc);
+          for (let jt = 0; jt < qt; jt++) {
+            const bt = jt * pt.Gc,
+              dt = jt => tt.getFloat64(bt + jt, !0);
+            Wt.push({
+              BJ: tt.getUint32(bt + pt.Pc, !0),
+              position: [dt(pt.Nc), dt(pt.Nc + 8), dt(pt.Nc + 16)],
+              direction: [dt(pt.Hc), dt(pt.Hc + 8), dt(pt.Hc + 16)],
+              easing: [dt(pt.Kc), dt(pt.Kc + 8), dt(pt.Kc + 16), dt(pt.Kc + 24)]
             })
           }
         }
-        return this.keyframesVersion = Mb, this.keyframesSettled = wb, this.lastKeyframes = Vb, Vb
+        return this.keyframesVersion = bt, this.keyframesSettled = jt, this.lastKeyframes = Wt, Wt
       }
       addKeyframe() {
-        const bb = this.deps.apiView(),
-          wb = [Cb.q.eye(bb, 0, 0), Cb.q.eye(bb, 0, 1), Cb.q.eye(bb, 0, 2)];
-        return this.deps.replay.addKeyframe(wb, function(bb, wb) {
-          const Mb = Math.cos(wb);
-          return [Mb * Math.sin(bb), -Math.sin(wb), Mb * Math.cos(bb)]
-        }(Cb.q.heading(bb, 0), Cb.q.pitch(bb, 0)))
+        const tt = this.deps.apiView(),
+          jt = [Tt.u.eye(tt, 0, 0), Tt.u.eye(tt, 0, 1), Tt.u.eye(tt, 0, 2)];
+        return this.deps.replay.addKeyframe(jt, function(tt, jt) {
+          const bt = Math.cos(jt);
+          return [bt * Math.sin(tt), -Math.sin(jt), bt * Math.cos(tt)]
+        }(Tt.u.heading(tt, 0), Tt.u.pitch(tt, 0)))
       }
-      setKeyframe(bb) {
-        return this.deps.replay.setKeyframe(bb.sO, Float64Array.from([...bb.position, ...bb.direction, ...bb.easing]))
+      setKeyframe(tt) {
+        return this.deps.replay.setKeyframe(tt.BJ, Float64Array.from([...tt.position, ...tt.direction, ...tt.easing]))
       }
-      moveKeyframe(bb, wb) {
-        return this.deps.replay.moveKeyframe(bb, wb)
+      moveKeyframe(tt, jt) {
+        return this.deps.replay.moveKeyframe(tt, jt)
       }
-      deleteKeyframes(bb, wb) {
-        return this.deps.replay.deleteKeyframes(bb, wb)
+      deleteKeyframes(tt, jt) {
+        return this.deps.replay.deleteKeyframes(tt, jt)
       }
-      setMark(bb) {
-        var wb, Mb;
-        return this.deps.replay.setMark(null !== (wb = null === bb || void 0 === bb ? void 0 : bb.inTick) && void 0 !== wb ? wb : -1, null !== (Mb = null === bb || void 0 === bb ? void 0 : bb.outTick) && void 0 !== Mb ? Mb : -1)
+      setMark(tt) {
+        var jt, bt;
+        return this.deps.replay.setMark(null !== (jt = null === tt || void 0 === tt ? void 0 : tt.inTick) && void 0 !== jt ? jt : -1, null !== (bt = null === tt || void 0 === tt ? void 0 : tt.outTick) && void 0 !== bt ? bt : -1)
       }
-      crop(bb, wb) {
-        const Mb = this.deps.replay.crop(bb, wb);
-        return Mb && this.reloadKeyframes(), Mb
+      crop(tt, jt) {
+        const bt = this.deps.replay.crop(tt, jt);
+        return bt && this.reloadKeyframes(), bt
       }
-      save(bb) {
-        return this.deps.replay.askSave(), this.deps.recorder.saveEdited(bb)
+      save(tt) {
+        return this.deps.replay.askSave(), this.deps.recorder.saveEdited(tt)
       }
-      recorderControl(bb) {
-        this.deps.recorder.control(bb)
+      recorderControl(tt) {
+        this.deps.recorder.control(tt)
       }
-      recorderPrefs(bb, wb) {
-        this.deps.recorder.prefs(bb, wb)
+      recorderPrefs(tt, jt) {
+        this.deps.recorder.prefs(tt, jt)
       }
-      recorderOption(bb, wb) {
-        const Mb = this.deps.cmd();
-        return null !== Mb && (0, Cb.rf)(Mb, 0, bb, null === wb ? aH : iH.encode(wb))
+      recorderOption(tt, jt) {
+        const bt = this.deps.cmd();
+        return null !== bt && (0, Tt.wf)(bt, 0, tt, null === jt ? Eq : Fq.encode(jt))
       }
-      recordFlyingText(bb, wb, Mb, eb) {
-        const Hb = this.deps.cmd(),
-          pb = Math.max(0, Math.min(4294967295, Math.round(eb)));
-        return null !== Hb && (0, Cb.nf)(Hb, 0, wb, Mb, pb, iH.encode(bb))
+      recordFlyingText(tt, jt, bt, dt) {
+        const qt = this.deps.cmd(),
+          Kt = Math.max(0, Math.min(4294967295, Math.round(dt)));
+        return null !== qt && (0, Tt.uf)(qt, 0, jt, bt, Kt, Fq.encode(tt))
       }
-      recordPlayerKilled(bb, wb, Mb, eb) {
-        const Hb = this.deps.cmd();
-        return null !== Hb && (0, Cb.sf)(Hb, 0, bb, wb, Math.max(0, Mb), iH.encode(eb))
+      recordPlayerKilled(tt, jt, bt, dt) {
+        const qt = this.deps.cmd();
+        return null !== qt && (0, Tt.zf)(qt, 0, tt, jt, Math.max(0, bt), Fq.encode(dt))
       }
-      recordKillfeed(bb, wb, Mb) {
-        var eb, Hb;
-        const pb = this.deps.cmd(),
-          Vb = function(bb) {
-            const wb = bb.reduce(((bb, wb) => {
-                var Mb;
-                return bb + le.yb + (null !== (Mb = null === wb || void 0 === wb ? void 0 : wb.byteLength) && void 0 !== Mb ? Mb : 0)
+      recordKillfeed(tt, jt, bt) {
+        var dt, qt;
+        const Kt = this.deps.cmd(),
+          Wt = function(tt) {
+            const jt = tt.reduce(((tt, jt) => {
+                var bt;
+                return tt + Qd.qb + (null !== (bt = null === jt || void 0 === jt ? void 0 : jt.byteLength) && void 0 !== bt ? bt : 0)
               }), 0),
-              Mb = new Uint8Array(wb),
-              eb = new DataView(Mb.buffer);
-            let Hb = 0;
-            for (const Vb of bb) {
-              var pb;
-              eb.setUint16(Hb, null !== (pb = null === Vb || void 0 === Vb ? void 0 : Vb.byteLength) && void 0 !== pb ? pb : Ub.Cc, !0), Hb += le.yb, null !== Vb && (Mb.set(Vb, Hb), Hb += Vb.byteLength)
+              bt = new Uint8Array(jt),
+              dt = new DataView(bt.buffer);
+            let qt = 0;
+            for (const Wt of tt) {
+              var Kt;
+              dt.setUint16(qt, null !== (Kt = null === Wt || void 0 === Wt ? void 0 : Wt.byteLength) && void 0 !== Kt ? Kt : pt.Rc, !0), qt += Qd.qb, null !== Wt && (bt.set(Wt, qt), qt += Wt.byteLength)
             }
-            return Mb
-          }([uH(bb.name), uH(bb.colour), uH(wb.name), uH(wb.colour), uH(Mb)]);
-        return null !== pb && (0, Cb.qf)(pb, 0, null !== (eb = bb.id) && void 0 !== eb ? eb : Cb.Sc, null !== (Hb = wb.id) && void 0 !== Hb ? Hb : Cb.Sc, Vb)
+            return bt
+          }([yq(tt.name), yq(tt.colour), yq(jt.name), yq(jt.colour), yq(bt)]);
+        return null !== Kt && (0, Tt.vf)(Kt, 0, null !== (dt = tt.id) && void 0 !== dt ? dt : Tt.jd, null !== (qt = jt.id) && void 0 !== qt ? qt : Tt.jd, Wt)
       }
-      recorderSession(bb, wb) {
+      recorderSession(tt, jt) {
         this.deps.recorder.session({
-          session: wb,
-          lobbyType: bb.lobbyType,
-          game: bb.gameNameWithVariation,
-          lobby: bb.lobbyName
+          session: jt,
+          lobbyType: tt.lobbyType,
+          game: tt.gameNameWithVariation,
+          lobby: tt.lobbyName
         })
       }
       recorderClose() {
-        this.deps.core.RVb()
+        this.deps.core.gWt()
       }
-      filePartDone(bb, wb) {
-        this.deps.recorder.filePartDone(bb, wb)
+      filePartDone(tt, jt) {
+        this.deps.recorder.filePartDone(tt, jt)
       }
-      fileDone(bb) {
-        this.deps.recorder.fileDone(bb)
+      fileDone(tt) {
+        this.deps.recorder.fileDone(tt)
       }
     }
-    const PH = -2147483648;
-    class nH {
-      constructor(bb) {
-        var wb;
-        this.deps = bb, this.state = Fe.c, this.recordingSince = null, this.clipTickPending = !1, this.now = void 0, this.heldOptions = new Map, this.now = null !== (wb = bb.now) && void 0 !== wb ? wb : () => performance.now()
+    const kq = -2147483648;
+    class fq {
+      constructor(tt) {
+        var jt;
+        this.deps = tt, this.state = od.d, this.recordingSince = null, this.clipTickPending = !1, this.now = void 0, this.heldOptions = new Map, this.now = null !== (jt = tt.now) && void 0 !== jt ? jt : () => performance.now()
       }
       get current() {
         return this.state
       }
       get live() {
-        var bb, wb, Mb;
-        return null === (bb = null === (wb = (Mb = this.deps).live) || void 0 === wb ? void 0 : wb.call(Mb)) || void 0 === bb || bb
+        var tt, jt, bt;
+        return null === (tt = null === (jt = (bt = this.deps).live) || void 0 === jt ? void 0 : jt.call(bt)) || void 0 === tt || tt
       }
-      activated(bb) {
-        var wb, Mb;
-        this.live && (this.viewerShown(!0 === (null === (wb = (Mb = this.deps).viewerOpen) || void 0 === wb ? void 0 : wb.call(Mb))), this.deps.client.recorderSession(bb, (0, GH.f)()))
+      activated(tt) {
+        var jt, bt;
+        this.live && (this.viewerShown(!0 === (null === (jt = (bt = this.deps).viewerOpen) || void 0 === jt ? void 0 : jt.call(bt))), this.deps.client.recorderSession(tt, (0, gq.e)()))
       }
       closed() {
         this.deps.client.recorderClose()
       }
       toggleRecording() {
-        var bb, wb;
-        this.live && (this.state.recording || !0 !== (null === (bb = (wb = this.deps).viewerOpen) || void 0 === bb ? void 0 : bb.call(wb))) ? (this.releaseOptions(), this.deps.client.recorderControl(Ub.Tc.ToggleRecording)) : this.deps.notify(NH.b.closeViewerFirst)
+        var tt, jt;
+        this.live && (this.state.recording || !0 !== (null === (tt = (jt = this.deps).viewerOpen) || void 0 === tt ? void 0 : tt.call(jt))) ? (this.releaseOptions(), this.deps.client.recorderControl(pt.ed.ToggleRecording)) : this.deps.notify(Zq.e.closeViewerFirst)
       }
       saveClip() {
-        this.live ? this.deps.client.recorderControl(Ub.Tc.SaveClip) : this.deps.notify(NH.b.clippingNotOn)
+        this.live ? this.deps.client.recorderControl(pt.ed.SaveClip) : this.deps.notify(Zq.e.clippingNotOn)
       }
-      viewerShown(bb) {
-        this.live && this.deps.client.recorderControl(bb ? Ub.Tc.ViewerOpened : Ub.Tc.ViewerClosed)
+      viewerShown(tt) {
+        this.live && this.deps.client.recorderControl(tt ? pt.ed.ViewerOpened : pt.ed.ViewerClosed)
       }
-      setPrefs(bb, wb) {
-        this.live && (bb && this.releaseOptions(), this.deps.client.recorderPrefs(bb, wb))
+      setPrefs(tt, jt) {
+        this.live && (tt && this.releaseOptions(), this.deps.client.recorderPrefs(tt, jt))
       }
-      setAllOptions(bb) {
-        var wb;
-        this.live && (null === (wb = this.heldOptions) || void 0 === wb || wb.clear(), bb.forEach(((bb, wb) => {
-          this.sendOption(wb, bb)
+      setAllOptions(tt) {
+        var jt;
+        this.live && (null === (jt = this.heldOptions) || void 0 === jt || jt.clear(), tt.forEach(((tt, jt) => {
+          this.sendOption(jt, tt)
         })))
       }
-      setOption(bb, wb) {
-        this.live && (this.heldOptions ? this.heldOptions.set(bb, wb) : this.sendOption(bb, wb))
+      setOption(tt, jt) {
+        this.live && (this.heldOptions ? this.heldOptions.set(tt, jt) : this.sendOption(tt, jt))
       }
       releaseOptions() {
-        const bb = this.heldOptions;
-        if (bb) {
+        const tt = this.heldOptions;
+        if (tt) {
           this.heldOptions = null;
-          for (const [wb, Mb] of bb) this.sendOption(wb, Mb)
+          for (const [jt, bt] of tt) this.sendOption(jt, bt)
         }
       }
-      sendOption(bb, wb) {
-        var Mb;
-        this.deps.client.recorderOption(bb, void 0 === wb || null === wb ? null : null !== (Mb = JSON.stringify(wb)) && void 0 !== Mb ? Mb : null)
+      sendOption(tt, jt) {
+        var bt;
+        this.deps.client.recorderOption(tt, void 0 === jt || null === jt ? null : null !== (bt = JSON.stringify(jt)) && void 0 !== bt ? bt : null)
       }
-      recordFlyingText(bb, wb, Mb, eb) {
-        this.live && this.deps.client.recordFlyingText(bb, wb, Mb, eb)
+      recordFlyingText(tt, jt, bt, dt) {
+        this.live && this.deps.client.recordFlyingText(tt, jt, bt, dt)
       }
-      recordPlayerKilled(bb, wb, Mb, eb) {
-        this.live && this.deps.client.recordPlayerKilled(bb, wb, Mb, eb)
+      recordPlayerKilled(tt, jt, bt, dt) {
+        this.live && this.deps.client.recordPlayerKilled(tt, jt, bt, dt)
       }
-      recordKillfeed(bb, wb, Mb) {
-        this.live && this.deps.client.recordKillfeed(bb, wb, Mb)
+      recordKillfeed(tt, jt, bt) {
+        this.live && this.deps.client.recordKillfeed(tt, jt, bt)
       }
-      sO() {
-        let bb = this.state;
-        if (this.clipTickPending && (this.clipTickPending = !1, bb = {
-            ...bb,
+      BJ() {
+        let tt = this.state;
+        if (this.clipTickPending && (this.clipTickPending = !1, tt = {
+            ...tt,
             hasClipBuffer: !0
           }), null !== this.recordingSince) {
-          const wb = Math.floor((this.now() - this.recordingSince) / 1e3);
-          wb !== bb.seconds && (bb = {
-            ...bb,
-            seconds: wb
+          const jt = Math.floor((this.now() - this.recordingSince) / 1e3);
+          jt !== tt.seconds && (tt = {
+            ...tt,
+            seconds: jt
           })
         }
-        this.set(bb)
+        this.set(tt)
       }
-      onEvent(bb) {
-        var wb, Mb;
+      onEvent(tt) {
+        var jt, bt;
         const {
-          notify: eb
-        } = this.deps, Hb = NH.b;
-        switch (bb.what) {
-          case Ub.Rc.RecordingStarted:
+          notify: dt
+        } = this.deps, qt = Zq.e;
+        switch (tt.what) {
+          case pt.ad.RecordingStarted:
             this.recordingSince = this.now(), this.set({
               ...this.state,
               recording: !0,
               seconds: 0
-            }), eb(Hb.recordingStarted);
+            }), dt(qt.recordingStarted);
             break;
-          case Ub.Rc.RecordingStopped:
-            this.stopRecording(), eb(Hb.recordingStopped), this.saveState(Ub.cd.Recording, "saving");
+          case pt.ad.RecordingStopped:
+            this.stopRecording(), dt(qt.recordingStopped), this.saveState(pt.nd.Recording, "saving");
             break;
-          case Ub.Rc.RecordingDiscarded:
-            this.stopRecording(), eb(Hb.recordingDiscarded);
+          case pt.ad.RecordingDiscarded:
+            this.stopRecording(), dt(qt.recordingDiscarded);
             break;
-          case Ub.Rc.RecordingTurnedOff:
-            this.stopRecording(), eb(Hb.recordingTurnedOff);
+          case pt.ad.RecordingTurnedOff:
+            this.stopRecording(), dt(qt.recordingTurnedOff);
             break;
-          case Ub.Rc.LimitReached:
-            eb(Hb.limitReached);
+          case pt.ad.LimitReached:
+            dt(qt.limitReached);
             break;
-          case Ub.Rc.ClipSaved:
-            this.saveState(Ub.cd.Clip, "saving");
+          case pt.ad.ClipSaved:
+            this.saveState(pt.nd.Clip, "saving");
             break;
-          case Ub.Rc.ClipEmpty:
-            eb(Hb.clipEmpty);
+          case pt.ad.ClipEmpty:
+            dt(qt.clipEmpty);
             break;
-          case Ub.Rc.ClippingNotOn:
-            eb(Hb.clippingNotOn);
+          case pt.ad.ClippingNotOn:
+            dt(qt.clippingNotOn);
             break;
-          case Ub.Rc.Disallowed:
-            eb(Hb.disallowed);
+          case pt.ad.Disallowed:
+            dt(qt.disallowed);
             break;
-          case Ub.Rc.ClippingOn:
+          case pt.ad.ClippingOn:
             this.clipTickPending = !0, this.set({
               ...this.state,
               clipping: !0,
               hasClipBuffer: !1
             });
             break;
-          case Ub.Rc.ClippingOff:
+          case pt.ad.ClippingOff:
             this.clipTickPending = !1, this.set({
               ...this.state,
               clipping: !1,
               hasClipBuffer: !1
             });
             break;
-          case Ub.Rc.ClipSettingsChanged:
+          case pt.ad.ClipSettingsChanged:
             this.clipTickPending = this.state.clipping, this.set({
               ...this.state,
               hasClipBuffer: !1
             });
             break;
-          case Ub.Rc.SaveBusy:
-            null === (wb = (Mb = this.deps).onSaveState) || void 0 === wb || wb.call(Mb, bb.kind, "busy"), eb(Hb.saveBusy);
+          case pt.ad.SaveBusy:
+            null === (jt = (bt = this.deps).onSaveState) || void 0 === jt || jt.call(bt, tt.kind, "busy"), dt(qt.saveBusy);
             break;
-          case Ub.Rc.CloseViewerFirst:
-            eb(Hb.closeViewerFirst)
+          case pt.ad.CloseViewerFirst:
+            dt(qt.closeViewerFirst)
         }
       }
-      fileReady(bb, wb) {
-        this.deps.download(wb), this.saveState(bb, "done"), this.deps.notify(bb === Ub.cd.Clip ? NH.b.clipSaved : NH.b.recordingSaved)
+      fileReady(tt, jt) {
+        this.deps.download(jt), this.saveState(tt, "done"), this.deps.notify(tt === pt.nd.Clip ? Zq.e.clipSaved : Zq.e.recordingSaved)
       }
-      failed(bb) {
-        this.saveState(bb, "failed"), this.deps.notify(bb === Ub.cd.Clip ? NH.b.clipFailed : NH.b.recordingFailed)
+      failed(tt) {
+        this.saveState(tt, "failed"), this.deps.notify(tt === pt.nd.Clip ? Zq.e.clipFailed : Zq.e.recordingFailed)
       }
       stopped() {
-        this.recordingSince = null, this.clipTickPending = !1, this.set(Fe.c)
+        this.recordingSince = null, this.clipTickPending = !1, this.set(od.d)
       }
       stopRecording() {
         this.recordingSince = null, this.set({
@@ -5302,2328 +5302,2328 @@ export const modules = {
           seconds: 0
         })
       }
-      saveState(bb, wb) {
-        var Mb, eb;
-        null === (Mb = (eb = this.deps).onSaveState) || void 0 === Mb || Mb.call(eb, bb, wb)
+      saveState(tt, jt) {
+        var bt, dt;
+        null === (bt = (dt = this.deps).onSaveState) || void 0 === bt || bt.call(dt, tt, jt)
       }
-      set(bb) {
-        bb !== this.state && (this.state = bb, this.deps.onState(bb))
+      set(tt) {
+        tt !== this.state && (this.state = tt, this.deps.onState(tt))
       }
     }
-    const yH = new TextDecoder;
+    const wq = new TextDecoder;
 
-    function oH(bb, wb, Mb, eb) {
-      const Hb = [];
-      for (let pb = 0; pb < eb; pb++) {
-        if (wb + le.yb > Mb) return null;
-        const eb = bb.getUint16(wb, !0);
-        if (wb += le.yb, eb !== Ub.Cc) {
-          if (wb + eb > Mb) return null;
-          Hb.push(yH.decode(new Uint8Array(bb.buffer, bb.byteOffset + wb, eb))), wb += eb
-        } else Hb.push(null)
+    function Aq(tt, jt, bt, dt) {
+      const qt = [];
+      for (let Kt = 0; Kt < dt; Kt++) {
+        if (jt + Qd.qb > bt) return null;
+        const dt = tt.getUint16(jt, !0);
+        if (jt += Qd.qb, dt !== pt.Rc) {
+          if (jt + dt > bt) return null;
+          qt.push(wq.decode(new Uint8Array(tt.buffer, tt.byteOffset + jt, dt))), jt += dt
+        } else qt.push(null)
       }
-      return wb === Mb ? Hb : null
+      return jt === bt ? qt : null
     }
 
-    function TH(bb, wb) {
-      let Mb = new DataView(new ArrayBuffer(0)),
-        eb = !0;
-      const Hb = {
-        replayFailed: (wb, Mb, eb) => {
-          bb.replayFailed({
-            reason: wb,
-            code: Mb,
-            version: eb
+    function tK(tt, jt) {
+      let bt = new DataView(new ArrayBuffer(0)),
+        dt = !0;
+      const qt = {
+        replayFailed: (jt, bt, dt) => {
+          tt.replayFailed({
+            reason: jt,
+            code: bt,
+            version: dt
           })
         },
-        replayOption: (wb, Hb, pb, Vb) => {
-          const gb = function(bb, wb, Mb, eb) {
-            switch (wb) {
-              case Ub.gd.Cleared:
-                return 0 === eb ? null : void 0;
-              case Ub.gd.Text:
-                return yH.decode(new Uint8Array(bb.buffer, bb.byteOffset + Mb, eb));
-              case Ub.gd.Int:
-                return eb === Int32Array.BYTES_PER_ELEMENT ? bb.getInt32(Mb, !0) : void 0;
-              case Ub.gd.Double:
-                return eb === Float64Array.BYTES_PER_ELEMENT ? bb.getFloat64(Mb, !0) : void 0;
+        replayOption: (jt, qt, Kt, Wt) => {
+          const Dt = function(tt, jt, bt, dt) {
+            switch (jt) {
+              case pt.rd.Cleared:
+                return 0 === dt ? null : void 0;
+              case pt.rd.Text:
+                return wq.decode(new Uint8Array(tt.buffer, tt.byteOffset + bt, dt));
+              case pt.rd.Int:
+                return dt === Int32Array.BYTES_PER_ELEMENT ? tt.getInt32(bt, !0) : void 0;
+              case pt.rd.Double:
+                return dt === Float64Array.BYTES_PER_ELEMENT ? tt.getFloat64(bt, !0) : void 0;
               default:
                 return
             }
-          }(Mb, Hb, pb, Vb);
-          void 0 !== gb ? bb.replayOption({
-            key: wb,
-            value: gb
-          }) : eb = !1
+          }(bt, qt, Kt, Wt);
+          void 0 !== Dt ? tt.replayOption({
+            key: jt,
+            value: Dt
+          }) : dt = !1
         },
-        replayUiEvent: (wb, Hb, pb, Vb, gb, lb) => {
-          const Lb = function(bb, wb, Mb, eb, Hb, pb, Vb) {
-            const gb = pb + Vb;
-            switch (wb) {
-              case Ub.jd.FlyingText: {
-                const Vb = oH(bb, pb, gb, 1);
-                return null !== Vb && null !== Vb[0] ? {
-                  what: wb,
-                  np: Mb,
-                  Pp: eb,
-                  angle: Hb,
-                  contentJson: Vb[0]
+        replayUiEvent: (jt, qt, Kt, Wt, Dt, Qt) => {
+          const Ct = function(tt, jt, bt, dt, qt, Kt, Wt) {
+            const Dt = Kt + Wt;
+            switch (jt) {
+              case pt.sd.FlyingText: {
+                const Wt = Aq(tt, Kt, Dt, 1);
+                return null !== Wt && null !== Wt[0] ? {
+                  what: jt,
+                  LK: bt,
+                  yK: dt,
+                  angle: qt,
+                  contentJson: Wt[0]
                 } : null
               }
-              case Ub.jd.PlayerKilled: {
-                const eb = oH(bb, pb, gb, 3);
-                return eb ? {
-                  what: wb,
-                  killstreak: Mb,
-                  dead: eb[0],
-                  killer: eb[1],
-                  withItem: eb[2]
+              case pt.sd.PlayerKilled: {
+                const dt = Aq(tt, Kt, Dt, 3);
+                return dt ? {
+                  what: jt,
+                  killstreak: bt,
+                  dead: dt[0],
+                  killer: dt[1],
+                  withItem: dt[2]
                 } : null
               }
-              case Ub.jd.Killfeed: {
-                const Mb = oH(bb, pb, gb, 7);
-                return Mb ? {
-                  what: wb,
-                  killerId: Mb[0],
-                  killerName: Mb[1],
-                  killerColour: Mb[2],
-                  victimId: Mb[3],
-                  victimName: Mb[4],
-                  victimColour: Mb[5],
-                  withItem: Mb[6]
+              case pt.sd.Killfeed: {
+                const bt = Aq(tt, Kt, Dt, 7);
+                return bt ? {
+                  what: jt,
+                  killerId: bt[0],
+                  killerName: bt[1],
+                  killerColour: bt[2],
+                  victimId: bt[3],
+                  victimName: bt[4],
+                  victimColour: bt[5],
+                  withItem: bt[6]
                 } : null
               }
               default:
                 return null
             }
-          }(Mb, wb, Hb, pb, Vb, gb, lb);
-          null !== Lb ? bb.replayUiEvent(Lb) : eb = !1
+          }(bt, jt, qt, Kt, Wt, Dt, Qt);
+          null !== Ct ? tt.replayUiEvent(Ct) : dt = !1
         },
-        replayFilePart: (Mb, Hb, pb, Vb) => {
-          const gb = wb();
-          pb + Vb > gb.byteLength ? eb = !1 : bb.filePart(Mb, Hb, new Uint8Array(gb, pb, Vb).slice())
+        replayFilePart: (bt, qt, Kt, Wt) => {
+          const Dt = jt();
+          Kt + Wt > Dt.byteLength ? dt = !1 : tt.filePart(bt, qt, new Uint8Array(Dt, Kt, Wt).slice())
         },
-        replayFileReady: (wb, Mb, eb, Hb) => {
-          bb.fileReady({
-            save: wb,
-            kind: Mb,
-            parts: eb,
-            bytes: Hb
+        replayFileReady: (jt, bt, dt, qt) => {
+          tt.fileReady({
+            save: jt,
+            kind: bt,
+            parts: dt,
+            bytes: qt
           })
         },
-        recorderEvent: (wb, Mb, eb) => {
-          bb.recorderEvent({
-            what: wb,
-            kind: Mb,
-            save: eb
+        recorderEvent: (jt, bt, dt) => {
+          tt.recorderEvent({
+            what: jt,
+            kind: bt,
+            save: dt
           })
         },
-        replayOpened: (wb, eb, Hb) => {
-          bb.replayOpened(yH.decode(new Uint8Array(Mb.buffer, Mb.byteOffset + eb, Hb)))
+        replayOpened: (jt, dt, qt) => {
+          tt.replayOpened(wq.decode(new Uint8Array(bt.buffer, bt.byteOffset + dt, qt)))
         }
       };
-      return (bb, wb, pb, Vb) => !(bb < Ub.W.ReplayFailed || bb > Ub.W.RecorderEvent) && (Mb = wb, eb = !0, (0, Cb.de)(bb, wb, pb, Vb, Hb) && eb)
+      return (tt, jt, Kt, Wt) => !(tt < pt.cb.ReplayFailed || tt > pt.cb.RecorderEvent) && (bt = jt, dt = !0, (0, Tt.me)(tt, jt, Kt, Wt, qt) && dt)
     }
 
-    function kH(bb) {
-      let wb = null;
-      const Mb = TH(bb, (() => {
-        if (null === wb) throw new Error("a recorder event read outside recorderEventReader's call");
-        return wb.buffer
+    function jK(tt) {
+      let jt = null;
+      const bt = tK(tt, (() => {
+        if (null === jt) throw new Error("a recorder event read outside recorderEventReader's call");
+        return jt.buffer
       }));
-      return (bb, eb) => {
-        wb = eb;
+      return (tt, dt) => {
+        jt = dt;
         try {
-          ! function(bb, wb) {
-            const Mb = bb.slice(),
-              eb = new DataView(Mb.buffer);
-            for (let Hb = 0; Hb < Mb.byteLength;) {
-              if (Hb + Ub.V > Mb.byteLength) throw new Error(`the recorder module's events end mid-head at ${Hb}`);
-              const bb = eb.getUint32(Hb, !0),
-                pb = 65535 & bb,
-                Vb = bb >>> 16,
-                gb = Hb + Ub.V;
-              if (gb + Vb > Mb.byteLength || !wb(pb, eb, gb, Vb)) throw new Error(`the recorder module wrote a malformed event ${pb} (${Vb} bytes) at ${Hb}`);
-              Hb = gb + (0, Ub.Be)(Vb)
+          ! function(tt, jt) {
+            const bt = tt.slice(),
+              dt = new DataView(bt.buffer);
+            for (let qt = 0; qt < bt.byteLength;) {
+              if (qt + pt.bb > bt.byteLength) throw new Error(`the recorder module's events end mid-head at ${qt}`);
+              const tt = dt.getUint32(qt, !0),
+                Kt = 65535 & tt,
+                Wt = tt >>> 16,
+                Dt = qt + pt.bb;
+              if (Dt + Wt > bt.byteLength || !jt(Kt, dt, Dt, Wt)) throw new Error(`the recorder module wrote a malformed event ${Kt} (${Wt} bytes) at ${qt}`);
+              qt = Dt + (0, pt.Ce)(Wt)
             }
-          }(bb, Mb)
+          }(tt, bt)
         } finally {
-          wb = null
+          jt = null
         }
       }
     }
-    class bp {
-      constructor(bb, wb) {
-        this.acks = bb, this.handlers = wb, this.parts = new Map
+    class bK {
+      constructor(tt, jt) {
+        this.acks = tt, this.handlers = jt, this.parts = new Map
       }
-      onPart(bb, wb, Mb) {
-        let eb = this.parts.get(bb);
-        eb || (eb = [], this.parts.set(bb, eb)), eb[wb] = Mb, this.acks.filePartDone(bb, wb)
+      onPart(tt, jt, bt) {
+        let dt = this.parts.get(tt);
+        dt || (dt = [], this.parts.set(tt, dt)), dt[jt] = bt, this.acks.filePartDone(tt, jt)
       }
-      onReady(bb) {
-        var wb;
-        const Mb = null !== (wb = this.parts.get(bb.save)) && void 0 !== wb ? wb : [];
-        this.parts.delete(bb.save);
-        const eb = function(bb, wb, Mb) {
-          if (bb.length !== wb) return null;
-          let eb = 0;
-          for (let Vb = 0; Vb < wb; Vb++) {
-            if (void 0 === bb[Vb]) return null;
-            eb += bb[Vb].byteLength
+      onReady(tt) {
+        var jt;
+        const bt = null !== (jt = this.parts.get(tt.save)) && void 0 !== jt ? jt : [];
+        this.parts.delete(tt.save);
+        const dt = function(tt, jt, bt) {
+          if (tt.length !== jt) return null;
+          let dt = 0;
+          for (let Wt = 0; Wt < jt; Wt++) {
+            if (void 0 === tt[Wt]) return null;
+            dt += tt[Wt].byteLength
           }
-          if (eb !== Mb) return null;
-          if (1 === wb) return bb[0];
-          const Hb = new Uint8Array(Mb);
-          let pb = 0;
-          for (const Vb of bb) Hb.set(Vb, pb), pb += Vb.byteLength;
-          return Hb
-        }(Mb, bb.parts, bb.bytes);
-        this.acks.fileDone(bb.save), null === eb ? this.handlers.fileIncomplete(bb.save, bb.kind) : this.handlers.fileReady(bb.save, bb.kind, eb)
+          if (dt !== bt) return null;
+          if (1 === jt) return tt[0];
+          const qt = new Uint8Array(bt);
+          let Kt = 0;
+          for (const Wt of tt) qt.set(Wt, Kt), Kt += Wt.byteLength;
+          return qt
+        }(bt, tt.parts, tt.bytes);
+        this.acks.fileDone(tt.save), null === dt ? this.handlers.fileIncomplete(tt.save, tt.kind) : this.handlers.fileReady(tt.save, tt.kind, dt)
       }
-      onDiscarded(bb) {
-        this.parts.delete(bb)
+      onDiscarded(tt) {
+        this.parts.delete(tt)
       }
     }
 
-    function wp() {
-      return Mb.e(73).then((() => Mb(64396)))
+    function dK() {
+      return bt.e(73).then((() => bt(64635)))
     }
-    class Mp {
-      constructor(bb) {
-        this.deps = bb, this.sink = void 0, this.recorder = void 0, this.recorderEvents = void 0, this.parts = void 0, this.viewerChunk = null, this.viewer = null;
+    class qK {
+      constructor(tt) {
+        this.deps = tt, this.sink = void 0, this.recorder = void 0, this.recorderEvents = void 0, this.parts = void 0, this.viewerChunk = null, this.viewer = null;
         const {
-          client: wb
-        } = bb;
-        this.recorder = new nH({
-          client: wb,
+          client: jt
+        } = tt;
+        this.recorder = new fq({
+          client: jt,
           live: () => {
-            var bb;
-            return !0 !== (null === (bb = this.viewer) || void 0 === bb ? void 0 : bb.inPlayback)
+            var tt;
+            return !0 !== (null === (tt = this.viewer) || void 0 === tt ? void 0 : tt.inPlayback)
           },
-          viewerOpen: bb.viewerOpen,
-          notify: bb.notify,
-          download: wb => {
-            var Mb;
-            null === (Mb = bb.download) || void 0 === Mb || Mb.call(bb, wb)
+          viewerOpen: tt.viewerOpen,
+          notify: tt.notify,
+          download: jt => {
+            var bt;
+            null === (bt = tt.download) || void 0 === bt || bt.call(tt, jt)
           },
-          onState: bb.onRecorderState,
-          onSaveState: bb.onSaveState
-        }), this.parts = new bp(wb, {
-          fileReady: (bb, wb, Mb) => {
-            var eb;
-            wb === Ub.cd.Edited ? null === (eb = this.viewer) || void 0 === eb || eb.saveDone(Mb) : this.recorder.fileReady(wb, Mb)
+          onState: tt.onRecorderState,
+          onSaveState: tt.onSaveState
+        }), this.parts = new bK(jt, {
+          fileReady: (tt, jt, bt) => {
+            var dt;
+            jt === pt.nd.Edited ? null === (dt = this.viewer) || void 0 === dt || dt.saveDone(bt) : this.recorder.fileReady(jt, bt)
           },
-          fileIncomplete: (bb, wb) => {
-            this.saveFailed(wb)
+          fileIncomplete: (tt, jt) => {
+            this.saveFailed(jt)
           }
         });
-        const Mb = {
-          replayFailed: bb => {
-            var wb;
-            null === (wb = this.viewer) || void 0 === wb || wb.onFailed(bb)
+        const bt = {
+          replayFailed: tt => {
+            var jt;
+            null === (jt = this.viewer) || void 0 === jt || jt.onFailed(tt)
           },
-          replayOption: wb => {
-            var Mb;
-            null === (Mb = bb.onReplayOption) || void 0 === Mb || Mb.call(bb, wb)
+          replayOption: jt => {
+            var bt;
+            null === (bt = tt.onReplayOption) || void 0 === bt || bt.call(tt, jt)
           },
-          replayUiEvent: wb => {
-            var Mb;
-            null === (Mb = bb.onReplayUiEvent) || void 0 === Mb || Mb.call(bb, wb)
+          replayUiEvent: jt => {
+            var bt;
+            null === (bt = tt.onReplayUiEvent) || void 0 === bt || bt.call(tt, jt)
           },
-          filePart: (bb, wb, Mb) => {
-            this.parts.onPart(bb, wb, Mb)
+          filePart: (tt, jt, bt) => {
+            this.parts.onPart(tt, jt, bt)
           },
-          fileReady: bb => {
-            this.parts.onReady(bb)
+          fileReady: tt => {
+            this.parts.onReady(tt)
           },
-          replayOpened: wb => {
-            var Mb;
-            null === (Mb = bb.onReplayOpened) || void 0 === Mb || Mb.call(bb, wb)
+          replayOpened: jt => {
+            var bt;
+            null === (bt = tt.onReplayOpened) || void 0 === bt || bt.call(tt, jt)
           },
-          recorderEvent: bb => {
-            var wb;
-            switch (bb.what) {
-              case Ub.Rc.FileDiscarded:
-                this.parts.onDiscarded(bb.save);
+          recorderEvent: tt => {
+            var jt;
+            switch (tt.what) {
+              case pt.ad.FileDiscarded:
+                this.parts.onDiscarded(tt.save);
                 break;
-              case Ub.Rc.SaveFailed:
-                this.saveFailed(bb.kind);
+              case pt.ad.SaveFailed:
+                this.saveFailed(tt.kind);
                 break;
-              case Ub.Rc.SaveBusy:
-                if (null !== (wb = this.viewer) && void 0 !== wb && wb.savePending) {
+              case pt.ad.SaveBusy:
+                if (null !== (jt = this.viewer) && void 0 !== jt && jt.savePending) {
                   this.viewer.saveFailed(!0);
                   break
                 }
-                this.recorder.onEvent(bb);
+                this.recorder.onEvent(tt);
                 break;
               default:
-                this.recorder.onEvent(bb)
+                this.recorder.onEvent(tt)
             }
           }
         };
-        this.sink = function(bb, wb) {
+        this.sink = function(tt, jt) {
           return {
-            onReplayEvent: TH(bb, wb)
+            onReplayEvent: tK(tt, jt)
           }
-        }(Mb, bb.buffer), this.recorderEvents = kH(Mb)
+        }(bt, tt.buffer), this.recorderEvents = jK(bt)
       }
       get currentViewer() {
         return this.viewer
       }
       loadViewer() {
-        var bb;
-        return this.viewer ? Promise.resolve(this.viewer) : (this.viewerChunk ??= (null !== (bb = this.deps.loadViewer) && void 0 !== bb ? bb : wp)().catch((bb => {
-          throw this.viewerChunk = null, bb
-        })), this.viewerChunk.then((bb => (this.viewer ??= new bb.ReplayViewer({
+        var tt;
+        return this.viewer ? Promise.resolve(this.viewer) : (this.viewerChunk ??= (null !== (tt = this.deps.loadViewer) && void 0 !== tt ? tt : dK)().catch((tt => {
+          throw this.viewerChunk = null, tt
+        })), this.viewerChunk.then((tt => (this.viewer ??= new tt.ReplayViewer({
           client: this.deps.client,
           setHoldDraws: this.deps.setHoldDraws,
           meshPending: this.deps.meshPending,
           notify: this.deps.notify,
           onChange: () => {
-            var bb, wb;
-            null === (bb = (wb = this.deps).onViewerChange) || void 0 === bb || bb.call(wb)
+            var tt, jt;
+            null === (tt = (jt = this.deps).onViewerChange) || void 0 === tt || tt.call(jt)
           }
         }), this.viewer))))
       }
-      activated(bb) {
-        this.recorder.activated(bb)
+      activated(tt) {
+        this.recorder.activated(tt)
       }
-      afterFrame(bb) {
+      afterFrame(tt) {
         try {
-          bb > 0 && this.recorder.sO()
+          tt > 0 && this.recorder.BJ()
         } finally {
-          var wb;
-          null === (wb = this.viewer) || void 0 === wb || wb.afterFrame()
+          var jt;
+          null === (jt = this.viewer) || void 0 === jt || jt.afterFrame()
         }
       }
       end() {
-        var bb;
-        null === (bb = this.viewer) || void 0 === bb || bb.end()
+        var tt;
+        null === (tt = this.viewer) || void 0 === tt || tt.end()
       }
-      saveFailed(bb) {
-        var wb;
-        bb === Ub.cd.Edited ? null === (wb = this.viewer) || void 0 === wb || wb.saveFailed(!1) : this.recorder.failed(bb)
+      saveFailed(tt) {
+        var jt;
+        tt === pt.nd.Edited ? null === (jt = this.viewer) || void 0 === jt || jt.saveFailed(!1) : this.recorder.failed(tt)
       }
     }
-    var ep = Mb(42277),
-      Hp = Mb(42295),
-      pp = Mb(5693),
-      Vp = Mb(42611);
-    class gp {
-      constructor(bb) {
-        this.deps = bb, this.analogue = [0, 0], this.keys = 0, this.unsent = !1
+    var KK = bt(42463),
+      WK = bt(42483),
+      DK = bt(5596),
+      aK = bt(42768);
+    class QK {
+      constructor(tt) {
+        this.deps = tt, this.analogue = [0, 0], this.keys = 0, this.unsent = !1
       }
-      drag(bb, wb) {
-        if (!this.deps.live() || 0 === bb && 0 === wb) return;
-        const Mb = (0, Qb.o)(0, performance.now()),
-          eb = this.deps.dragScale();
-        (0, Vp.i)((() => {
-          (0, Qb.q)(Ub.qb.MouseDown, 0, 0, 0, Mb), (0, Qb.q)(Ub.qb.MouseMove, 0, bb * eb, wb * eb, 0), (0, Qb.q)(Ub.qb.MouseUp, 0, 0, 0, Mb)
+      drag(tt, jt) {
+        if (!this.deps.live() || 0 === tt && 0 === jt) return;
+        const bt = (0, Pt.p)(0, performance.now()),
+          dt = this.deps.dragScale();
+        (0, aK.f)((() => {
+          (0, Pt.x)(pt.Db.MouseDown, 0, 0, 0, bt), (0, Pt.x)(pt.Db.MouseMove, 0, tt * dt, jt * dt, 0), (0, Pt.x)(pt.Db.MouseUp, 0, 0, 0, bt)
         }))
       }
-      move(bb) {
-        var wb, Mb;
-        this.analogue[0] = null !== (wb = null === bb || void 0 === bb ? void 0 : bb.x) && void 0 !== wb ? wb : 0, this.analogue[1] = null !== (Mb = null === bb || void 0 === bb ? void 0 : bb.y) && void 0 !== Mb ? Mb : 0, this.send()
+      move(tt) {
+        var jt, bt;
+        this.analogue[0] = null !== (jt = null === tt || void 0 === tt ? void 0 : tt.x) && void 0 !== jt ? jt : 0, this.analogue[1] = null !== (bt = null === tt || void 0 === tt ? void 0 : tt.y) && void 0 !== bt ? bt : 0, this.send()
       }
-      holdVertical(bb, wb) {
-        const Mb = "freeCamUp" === bb ? Cb.Qb.Up : Cb.Qb.Down;
-        this.keys = wb ? this.keys | Mb : this.keys & ~Mb, this.send()
+      holdVertical(tt, jt) {
+        const bt = "freeCamUp" === tt ? Tt.bc.Up : Tt.bc.Down;
+        this.keys = jt ? this.keys | bt : this.keys & ~bt, this.send()
       }
       flush() {
         this.unsent && this.send()
       }
       send() {
-        const bb = this.deps.live() ? this.deps.cmd() : null;
-        this.unsent = null !== bb && !(0, Cb.xe)(bb, 0, this.analogue, this.keys)
+        const tt = this.deps.live() ? this.deps.cmd() : null;
+        this.unsent = null !== tt && !(0, Tt.Ge)(tt, 0, this.analogue, this.keys)
       }
     }
-    var lp = Mb(4950),
-      Lp = Mb(803),
-      Ip = Mb(318),
-      Op = Mb(110),
-      Up = Mb(35266),
-      tp = Mb(782),
-      Cp = Mb(10207);
+    var CK = bt(4829),
+      JK = bt(772),
+      VK = bt(269),
+      pK = bt(75),
+      IK = bt(35377),
+      TK = bt(747),
+      nK = bt(10040);
 
-    function Ep() {
-      const bb = eb.c.get("clientEscMenuOptions"),
-        wb = (0, Lp.w)(bb);
+    function oK() {
+      const tt = dt.e.get("clientEscMenuOptions"),
+        jt = (0, JK.p)(tt);
       return {
-        mouse: (0, Op.isMobile)() ? wb : bb.mouseSensitivity,
-        touch: wb,
-        fovPercent: bb.cameraFOV
+        mouse: (0, pK.isMobile)() ? jt : tt.mouseSensitivity,
+        touch: jt,
+        fovPercent: tt.cameraFOV
       }
     }
 
-    function Fp() {
-      const bb = eb.c.get("clientEscMenuOptions"),
-        wb = eb.c.get("isTouchScreen") ? (0, Lp.w)(bb) : bb.mouseSensitivity,
-        Mb = Ep().mouse;
-      return Mb > 0 ? wb / Mb : 1
+    function rK() {
+      const tt = dt.e.get("clientEscMenuOptions"),
+        jt = dt.e.get("isTouchScreen") ? (0, JK.p)(tt) : tt.mouseSensitivity,
+        bt = oK().mouse;
+      return bt > 0 ? jt / bt : 1
     }
 
-    function Bp(bb) {
-      const wb = () => {
-        bb.setSoundPrefs(eb.c.get("soundVolume"), eb.c.get("soundOnFromAd"))
+    function iK(tt) {
+      const jt = () => {
+        tt.setSoundPrefs(dt.e.get("soundVolume"), dt.e.get("soundOnFromAd"))
       };
-      let Mb = null;
-      const Hb = () => {
+      let bt = null;
+      const qt = () => {
         const {
-          showFog: wb,
-          enableLighting: Hb,
-          fogChunkDistance: pb,
-          chunkFadeIn: Vb
-        } = eb.c.get("clientEscMenuOptions"), gb = {
-          showFog: wb,
-          lighting: Hb,
-          fogChunks: pb,
-          chunkFade: Vb,
-          cellLight: (0, lp.i)("cellLight") ? (0, lp.i)("cellLightUnlit") ? "all" : "lit" : "off"
+          showFog: jt,
+          enableLighting: qt,
+          fogChunkDistance: Kt,
+          chunkFadeIn: Wt
+        } = dt.e.get("clientEscMenuOptions"), Dt = {
+          showFog: jt,
+          lighting: qt,
+          fogChunks: Kt,
+          chunkFade: Wt,
+          cellLight: (0, CK.o)("cellLight") ? (0, CK.o)("cellLightUnlit") ? "all" : "lit" : "off"
         };
-        Mb && (0, Ub.ie)(Mb) === (0, Ub.ie)(gb) && Mb.fogChunks === pb || (Mb = gb, bb.setEnvPrefs(Mb))
+        bt && (0, pt.ne)(bt) === (0, pt.ne)(Dt) && bt.fogChunks === Kt || (bt = Dt, tt.setEnvPrefs(bt))
       };
-      let pb = null;
-      const gb = () => {
-        const wb = function() {
-          const bb = eb.c.get("clientEscMenuOptions");
+      let Kt = null;
+      const Dt = () => {
+        const jt = function() {
+          const tt = dt.e.get("clientEscMenuOptions");
           return {
-            nametagsHidden: eb.c.get("areNametagsHidden"),
-            crouchToggle: bb.crouchIsToggle,
-            bhopDisabled: bb.disableBunnyHopping,
-            disableBobbing: bb.disableBobbing,
-            ezTowering: bb.ezTowering ? (0, Ip.f)() : null,
-            ezBridging: bb.ezBridging,
-            showChunkBorders: bb.showChunkBorders,
-            touchWalk: !(0, Cp.g)(),
-            edgeGuard: bb.touchEdgeGuard,
-            edgeGuardLong: (0, tp.e)(),
-            nametagCutDistance: (0, Up.d)()
+            nametagsHidden: dt.e.get("areNametagsHidden"),
+            crouchToggle: tt.crouchIsToggle,
+            bhopDisabled: tt.disableBunnyHopping,
+            disableBobbing: tt.disableBobbing,
+            ezTowering: tt.ezTowering ? (0, VK.g)() : null,
+            ezBridging: tt.ezBridging,
+            showChunkBorders: tt.showChunkBorders,
+            touchWalk: !(0, nK.h)(),
+            edgeGuard: tt.touchEdgeGuard,
+            edgeGuardLong: (0, TK.b)(),
+            nametagCutDistance: (0, IK.e)()
           }
         }();
-        (0, Rb.ie)(pb, wb) || (pb = wb, bb.setUiPrefs(wb))
+        (0, St.he)(Kt, jt) || (Kt = jt, tt.setUiPrefs(jt))
       };
-      let lb = null;
-      const Lb = () => {
-        const wb = Ep();
-        (0, Rb.ie)(lb, wb) || (lb = wb, bb.setLookPrefs(wb))
+      let Qt = null;
+      const Ct = () => {
+        const jt = oK();
+        (0, St.he)(Qt, jt) || (Qt = jt, tt.setLookPrefs(jt))
       };
-      wb(), Hb(), gb(), Lb();
-      const Ib = [(0, Vb.o)("appManagerUpdated|soundVolume", wb), (0, Vb.o)("appManagerUpdated|soundOnFromAd", wb), (0, Vb.o)("appManagerUpdated|clientEscMenuOptions", (() => {
-        Hb(), gb(), Lb()
-      })), (0, Vb.o)(Cp.d, gb), (0, Vb.o)("appManagerUpdated|enabledDebugFeatures", Hb), (0, Vb.o)("appManagerUpdated|areNametagsHidden", gb), (0, Vb.o)("appManagerUpdated|showDistantNametags", gb)];
+      jt(), qt(), Dt(), Ct();
+      const Jt = [(0, Wt.o)("appManagerUpdated|soundVolume", jt), (0, Wt.o)("appManagerUpdated|soundOnFromAd", jt), (0, Wt.o)("appManagerUpdated|clientEscMenuOptions", (() => {
+        qt(), Dt(), Ct()
+      })), (0, Wt.o)(nK.d, Dt), (0, Wt.o)("appManagerUpdated|enabledDebugFeatures", qt), (0, Wt.o)("appManagerUpdated|areNametagsHidden", Dt), (0, Wt.o)("appManagerUpdated|showDistantNametags", Dt)];
       return () => {
-        for (const bb of Ib) bb()
+        for (const tt of Jt) tt()
       }
     }
-    var sp = Mb(42583),
-      mp = Mb(42592);
-    var hp = (0, mp.c)("lend"),
-      zp = (0, mp.c)("starting"),
-      Xp = (0, mp.c)("generation"),
-      xp = (0, mp.c)("end");
-    class jp {
-      constructor(bb) {
-        this.deps = bb, Object.defineProperty(this, xp, {
-          value: Kp
-        }), Object.defineProperty(this, hp, {
+    var RK = bt(42740),
+      zK = bt(42748);
+    var lK = (0, zK.c)("lend"),
+      BK = (0, zK.c)("starting"),
+      YK = (0, zK.c)("generation"),
+      NK = (0, zK.c)("end");
+    class vK {
+      constructor(tt) {
+        this.deps = tt, Object.defineProperty(this, NK, {
+          value: OK
+        }), Object.defineProperty(this, lK, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, zp, {
+        }), Object.defineProperty(this, BK, {
           writable: !0,
           value: !1
-        }), Object.defineProperty(this, Xp, {
+        }), Object.defineProperty(this, YK, {
           writable: !0,
           value: 0
         })
       }
       get active() {
-        return null !== (0, sp.d)(this, hp)[hp] || (0, sp.d)(this, zp)[zp]
+        return null !== (0, RK.d)(this, lK)[lK] || (0, RK.d)(this, BK)[BK]
       }
-      async start(bb) {
+      async start(tt) {
         if (this.active) return "busy";
-        const wb = (0, sp.d)(this, Xp)[Xp];
-        (0, sp.d)(this, zp)[zp] = !0;
+        const jt = (0, RK.d)(this, YK)[YK];
+        (0, RK.d)(this, BK)[BK] = !0;
         try {
           if (!await this.deps.ensureLoaded()) return "refused"
         } finally {
-          (0, sp.d)(this, zp)[zp] = !1
+          (0, RK.d)(this, BK)[BK] = !1
         }
-        if (wb !== (0, sp.d)(this, Xp)[Xp]) return "refused";
-        const Mb = this.deps.beginSave();
-        if (!Mb) return "refused";
-        const eb = Number(BigInt.asUintN(32, bb)),
-          Hb = Number(BigInt.asUintN(32, bb >> 32n));
-        let pb = "refused";
-        return this.deps.recorderCall(((bb, wb) => {
-          const Vb = Mb.editState,
-            gb = bb.stage(Vb.length);
-          0 !== gb ? (new Uint8Array(wb.buffer, gb, Vb.length).set(Vb), bb.DVb(Mb.headLen, eb, Hb) && (pb = "sealing")) : pb = "tooLarge"
-        }), !0), "sealing" !== pb ? (Mb.end(), pb) : ((0, sp.d)(this, hp)[hp] = Mb, "sealing")
+        if (jt !== (0, RK.d)(this, YK)[YK]) return "refused";
+        const bt = this.deps.beginSave();
+        if (!bt) return "refused";
+        const dt = Number(BigInt.asUintN(32, tt)),
+          qt = Number(BigInt.asUintN(32, tt >> 32n));
+        let Kt = "refused";
+        return this.deps.recorderCall(((tt, jt) => {
+          const Wt = bt.editState,
+            Dt = tt.stage(Wt.length);
+          0 !== Dt ? (new Uint8Array(jt.buffer, Dt, Wt.length).set(Wt), tt.XWt(bt.headLen, dt, qt) && (Kt = "sealing")) : Kt = "tooLarge"
+        }), !0), "sealing" !== Kt ? (bt.end(), Kt) : ((0, RK.d)(this, lK)[lK] = bt, "sealing")
       }
       beforeRecorderStep() {
-        const bb = (0, sp.d)(this, hp)[hp];
-        if (!bb) return null;
-        let wb = -1,
-          Mb = 0;
-        if (!this.deps.recorderCall((bb => {
-            wb = bb.cVb(), wb > 0 && (Mb = bb.YVb())
-          }))) return (0, sp.d)(this, xp)[xp](bb, "stopped");
-        if (wb < 0) return (0, sp.d)(this, xp)[xp](bb, "read");
-        if (0 === wb) return null;
-        const eb = bb.head(Mb, wb);
-        let Hb = !1;
-        if (eb && this.deps.recorderCall(((bb, Mb) => {
-            const pb = bb.stage(wb);
-            0 !== pb && (new Uint8Array(Mb.buffer, pb, wb).set(eb), Hb = !0)
-          }), !0), Hb) return null;
-        const pb = bb.givenUp();
-        this.deps.recorderCall((bb => {
-          bb.ZVb()
+        const tt = (0, RK.d)(this, lK)[lK];
+        if (!tt) return null;
+        let jt = -1,
+          bt = 0;
+        if (!this.deps.recorderCall((tt => {
+            jt = tt.EWt(), jt > 0 && (bt = tt.FWt())
+          }))) return (0, RK.d)(this, NK)[NK](tt, "stopped");
+        if (jt < 0) return (0, RK.d)(this, NK)[NK](tt, "read");
+        if (0 === jt) return null;
+        const dt = tt.head(bt, jt);
+        let qt = !1;
+        if (dt && this.deps.recorderCall(((tt, bt) => {
+            const Kt = tt.stage(jt);
+            0 !== Kt && (new Uint8Array(bt.buffer, Kt, jt).set(dt), qt = !0)
+          }), !0), qt) return null;
+        const Kt = tt.givenUp();
+        this.deps.recorderCall((tt => {
+          tt.yWt()
         }));
-        const Vb = (0, sp.d)(this, xp)[xp](bb, pb ? "givenUp" : "stopped");
-        return pb && this.deps.givenUp("Reopen the replay you were editing to make your edits again, as they weren't saved when another replay opened."), Vb
+        const Wt = (0, RK.d)(this, NK)[NK](tt, Kt ? "givenUp" : "stopped");
+        return Kt && this.deps.givenUp("Reopen the replay you were editing to make your edits again, as they weren't saved when another replay opened."), Wt
       }
       stop() {
-        (0, sp.d)(this, Xp)[Xp]++;
-        const bb = (0, sp.d)(this, hp)[hp];
-        bb && (this.deps.recorderCall((bb => {
-          bb.ZVb()
-        })), (0, sp.d)(this, xp)[xp](bb, "stopped"))
+        (0, RK.d)(this, YK)[YK]++;
+        const tt = (0, RK.d)(this, lK)[lK];
+        tt && (this.deps.recorderCall((tt => {
+          tt.yWt()
+        })), (0, RK.d)(this, NK)[NK](tt, "stopped"))
       }
     }
 
-    function Kp(bb, wb) {
-      return (0, sp.d)(this, hp)[hp] = null, bb.end(), wb
+    function OK(tt, jt) {
+      return (0, RK.d)(this, lK)[lK] = null, tt.end(), jt
     }
 
-    function rp(bb, wb) {
-      const Mb = new Uint8Array(4),
-        eb = new DataView(Mb.buffer);
-      return eb.setUint8(0, bb ? 1 : 0), eb.setUint16(2, Math.max(0, Math.min(65535, Math.round(wb))), !0), Mb
+    function SK(tt, jt) {
+      const bt = new Uint8Array(4),
+        dt = new DataView(bt.buffer);
+      return dt.setUint8(0, tt ? 1 : 0), dt.setUint16(2, Math.max(0, Math.min(65535, Math.round(jt))), !0), bt
     }
 
-    function Rp(bb, wb) {
-      return bb > function(bb) {
-        return 16777216 + 314572.8 * Math.max(0, bb)
-      }(wb) + 33554432
+    function MK(tt, jt) {
+      return tt > function(tt) {
+        return 16777216 + 314572.8 * Math.max(0, tt)
+      }(jt) + 33554432
     }
-    let Dp = null;
+    let HK = null;
 
-    function cp(bb) {
-      return Dp ??= async function(bb) {
-        const wb = bb.loadInFlight();
-        wb && await wb.catch((() => {}));
-        if (bb.trapped()) return "trapped";
-        if (bb.busy() || !Rp(bb.memoryBytes(), bb.clipSeconds())) return "nI";
-        bb.unload();
-        let Mb = !1;
+    function cK(tt) {
+      return HK ??= async function(tt) {
+        const jt = tt.loadInFlight();
+        jt && await jt.catch((() => {}));
+        if (tt.trapped()) return "trapped";
+        if (tt.busy() || !MK(tt.memoryBytes(), tt.clipSeconds())) return "tJ";
+        tt.unload();
+        let bt = !1;
         try {
-          Mb = await bb.load()
+          bt = await tt.load()
         } catch {
-          Mb = !1
+          bt = !1
         }
-        if (!Mb) return bb.trapped() ? "trapped" : bb.BC() ? "BC" : "failed";
+        if (!bt) return tt.trapped() ? "trapped" : tt.iI() ? "iI" : "failed";
         return "recycled"
-      }(bb).finally((() => {
-        Dp = null
-      })), Dp
+      }(tt).finally((() => {
+        HK = null
+      })), HK
     }
-    const Yp = "Replay recording couldn't load, so try again.",
-      Zp = "Replay recording stopped working, so reload the page to record replays again.",
-      fp = new Set([Ub.Tc.ToggleRecording, Ub.Tc.SaveClip]);
-    var Ap = (0, mp.c)("bindings"),
-      Wp = (0, mp.c)("module"),
-      Jp = (0, mp.c)("memory"),
-      Sp = (0, mp.c)("trapped"),
-      Np = (0, mp.c)("BC"),
-      vp = (0, mp.c)("recycleDue"),
-      Qp = (0, mp.c)("loading"),
-      Gp = (0, mp.c)("generation"),
-      qp = (0, mp.c)("viewDrawn"),
-      ap = (0, mp.c)("clip"),
-      ip = (0, mp.c)("session"),
-      dp = (0, mp.c)("control"),
-      Pp = (0, mp.c)("deferred"),
-      np = (0, mp.c)("coreU8"),
-      yp = (0, mp.c)("coreU32"),
-      op = (0, mp.c)("moduleU8"),
-      Tp = (0, mp.c)("edited"),
-      kp = (0, mp.c)("sendSession"),
-      bV = (0, mp.c)("checkNotInEvents"),
-      wV = (0, mp.c)("clipping"),
-      MV = (0, mp.c)("busy"),
-      eV = (0, mp.c)("use"),
-      HV = (0, mp.c)("ensureLoaded"),
-      pV = (0, mp.c)("loadOnce"),
-      VV = (0, mp.c)("recycleAfterStep"),
-      gV = (0, mp.c)("settleRecycle"),
-      lV = (0, mp.c)("load"),
-      LV = (0, mp.c)("attach"),
-      IV = (0, mp.c)("resendHeld"),
-      OV = (0, mp.c)("recycle"),
-      UV = (0, mp.c)("send"),
-      tV = (0, mp.c)("unload"),
-      CV = (0, mp.c)("dropModule"),
-      EV = (0, mp.c)("coreBytes"),
-      FV = (0, mp.c)("coreWords"),
-      BV = (0, mp.c)("moduleBytes"),
-      sV = (0, mp.c)("loadFailed"),
-      mV = (0, mp.c)("call"),
-      hV = (0, mp.c)("guard"),
-      zV = (0, mp.c)("trapOn");
-    class XV {
-      constructor(bb) {
-        this.deps = bb, Object.defineProperty(this, zV, {
-          value: dV
-        }), Object.defineProperty(this, hV, {
-          value: uV
-        }), Object.defineProperty(this, mV, {
-          value: iV
-        }), Object.defineProperty(this, sV, {
-          value: aV
-        }), Object.defineProperty(this, BV, {
-          value: qV
-        }), Object.defineProperty(this, FV, {
-          value: GV
-        }), Object.defineProperty(this, EV, {
-          value: QV
-        }), Object.defineProperty(this, CV, {
-          value: vV
-        }), Object.defineProperty(this, tV, {
-          value: NV
-        }), Object.defineProperty(this, UV, {
-          value: SV
-        }), Object.defineProperty(this, OV, {
-          value: JV
-        }), Object.defineProperty(this, IV, {
-          value: WV
-        }), Object.defineProperty(this, LV, {
-          value: AV
-        }), Object.defineProperty(this, lV, {
-          value: fV
-        }), Object.defineProperty(this, gV, {
-          value: ZV
-        }), Object.defineProperty(this, VV, {
-          value: YV
-        }), Object.defineProperty(this, pV, {
-          value: cV
-        }), Object.defineProperty(this, HV, {
-          value: DV
-        }), Object.defineProperty(this, eV, {
-          value: RV
-        }), Object.defineProperty(this, MV, {
-          value: rV
-        }), Object.defineProperty(this, wV, {
-          value: KV
-        }), Object.defineProperty(this, bV, {
-          value: jV
-        }), Object.defineProperty(this, kp, {
-          value: xV
-        }), Object.defineProperty(this, Ap, {
+    const sK = "Replay recording couldn't load, so try again.",
+      mK = "Replay recording stopped working, so reload the page to record replays again.",
+      eK = new Set([pt.ed.ToggleRecording, pt.ed.SaveClip]);
+    var UK = (0, zK.c)("bindings"),
+      GK = (0, zK.c)("module"),
+      xK = (0, zK.c)("memory"),
+      hK = (0, zK.c)("trapped"),
+      ZK = (0, zK.c)("iI"),
+      PK = (0, zK.c)("recycleDue"),
+      uK = (0, zK.c)("loading"),
+      gK = (0, zK.c)("generation"),
+      XK = (0, zK.c)("viewDrawn"),
+      EK = (0, zK.c)("clip"),
+      FK = (0, zK.c)("session"),
+      yK = (0, zK.c)("control"),
+      LK = (0, zK.c)("deferred"),
+      kK = (0, zK.c)("coreU8"),
+      fK = (0, zK.c)("coreU32"),
+      wK = (0, zK.c)("moduleU8"),
+      AK = (0, zK.c)("edited"),
+      tW = (0, zK.c)("sendSession"),
+      jW = (0, zK.c)("checkNotInEvents"),
+      bW = (0, zK.c)("clipping"),
+      dW = (0, zK.c)("busy"),
+      qW = (0, zK.c)("use"),
+      KW = (0, zK.c)("ensureLoaded"),
+      WW = (0, zK.c)("loadOnce"),
+      DW = (0, zK.c)("recycleAfterStep"),
+      aW = (0, zK.c)("settleRecycle"),
+      QW = (0, zK.c)("load"),
+      CW = (0, zK.c)("attach"),
+      JW = (0, zK.c)("resendHeld"),
+      VW = (0, zK.c)("recycle"),
+      pW = (0, zK.c)("send"),
+      IW = (0, zK.c)("unload"),
+      TW = (0, zK.c)("dropModule"),
+      nW = (0, zK.c)("coreBytes"),
+      oW = (0, zK.c)("coreWords"),
+      rW = (0, zK.c)("moduleBytes"),
+      iW = (0, zK.c)("loadFailed"),
+      RW = (0, zK.c)("call"),
+      zW = (0, zK.c)("guard"),
+      lW = (0, zK.c)("trapOn");
+    class BW {
+      constructor(tt) {
+        this.deps = tt, Object.defineProperty(this, lW, {
+          value: yW
+        }), Object.defineProperty(this, zW, {
+          value: FW
+        }), Object.defineProperty(this, RW, {
+          value: EW
+        }), Object.defineProperty(this, iW, {
+          value: XW
+        }), Object.defineProperty(this, rW, {
+          value: gW
+        }), Object.defineProperty(this, oW, {
+          value: uW
+        }), Object.defineProperty(this, nW, {
+          value: PW
+        }), Object.defineProperty(this, TW, {
+          value: ZW
+        }), Object.defineProperty(this, IW, {
+          value: hW
+        }), Object.defineProperty(this, pW, {
+          value: xW
+        }), Object.defineProperty(this, VW, {
+          value: GW
+        }), Object.defineProperty(this, JW, {
+          value: UW
+        }), Object.defineProperty(this, CW, {
+          value: eW
+        }), Object.defineProperty(this, QW, {
+          value: mW
+        }), Object.defineProperty(this, aW, {
+          value: sW
+        }), Object.defineProperty(this, DW, {
+          value: cW
+        }), Object.defineProperty(this, WW, {
+          value: HW
+        }), Object.defineProperty(this, KW, {
+          value: MW
+        }), Object.defineProperty(this, qW, {
+          value: SW
+        }), Object.defineProperty(this, dW, {
+          value: OW
+        }), Object.defineProperty(this, bW, {
+          value: vW
+        }), Object.defineProperty(this, jW, {
+          value: NW
+        }), Object.defineProperty(this, tW, {
+          value: YW
+        }), Object.defineProperty(this, UK, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, Wp, {
+        }), Object.defineProperty(this, GK, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, Jp, {
+        }), Object.defineProperty(this, xK, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, Sp, {
+        }), Object.defineProperty(this, hK, {
           writable: !0,
           value: !1
-        }), Object.defineProperty(this, Np, {
+        }), Object.defineProperty(this, ZK, {
           writable: !0,
           value: !1
-        }), Object.defineProperty(this, vp, {
+        }), Object.defineProperty(this, PK, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, Qp, {
+        }), Object.defineProperty(this, uK, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, Gp, {
+        }), Object.defineProperty(this, gK, {
           writable: !0,
           value: 0
-        }), Object.defineProperty(this, qp, {
+        }), Object.defineProperty(this, XK, {
           writable: !0,
           value: !1
-        }), Object.defineProperty(this, ap, {
+        }), Object.defineProperty(this, EK, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, ip, {
+        }), Object.defineProperty(this, FK, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, dp, {
+        }), Object.defineProperty(this, yK, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, Pp, {
+        }), Object.defineProperty(this, LK, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, np, {
+        }), Object.defineProperty(this, kK, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, yp, {
+        }), Object.defineProperty(this, fK, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, op, {
+        }), Object.defineProperty(this, wK, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, Tp, {
+        }), Object.defineProperty(this, AK, {
           writable: !0,
           value: void 0
-        }), (0, sp.d)(this, Tp)[Tp] = new jp({
-          ensureLoaded: () => (0, sp.d)(this, HV)[HV](),
-          recorderCall: (bb, wb) => {
-            wb && (0, sp.d)(this, bV)[bV]("an edited save's stage");
-            const Mb = (0, sp.d)(this, mV)[mV](((wb, Mb) => (bb(wb, Mb), !0)));
-            return null !== Mb && void 0 !== Mb && Mb
+        }), (0, RK.d)(this, AK)[AK] = new vK({
+          ensureLoaded: () => (0, RK.d)(this, KW)[KW](),
+          recorderCall: (tt, jt) => {
+            jt && (0, RK.d)(this, jW)[jW]("an edited save's stage");
+            const bt = (0, RK.d)(this, RW)[RW](((jt, bt) => (tt(jt, bt), !0)));
+            return null !== bt && void 0 !== bt && bt
           },
-          beginSave: bb.beginSave,
-          givenUp: bb.givenUp
+          beginSave: tt.beginSave,
+          givenUp: tt.givenUp
         })
       }
       get active() {
-        return null !== (0, sp.d)(this, Wp)[Wp]
+        return null !== (0, RK.d)(this, GK)[GK]
       }
       get trapped() {
-        return (0, sp.d)(this, Sp)[Sp]
+        return (0, RK.d)(this, hK)[hK]
       }
       get loading() {
-        return null !== (0, sp.d)(this, Qp)[Qp]
+        return null !== (0, RK.d)(this, uK)[uK]
       }
       prefetch() {
-        (0, sp.d)(this, Np)[Np] || (0, sp.d)(this, Sp)[Sp] || (0, sp.d)(this, Wp)[Wp] || (0, sp.d)(this, Qp)[Qp] || this.deps.prefetch()
+        (0, RK.d)(this, ZK)[ZK] || (0, RK.d)(this, hK)[hK] || (0, RK.d)(this, GK)[GK] || (0, RK.d)(this, uK)[uK] || this.deps.prefetch()
       }
       viewDrawn() {
-        (0, sp.d)(this, qp)[qp] = !0, (0, sp.d)(this, wV)[wV]() && (0, sp.d)(this, eV)[eV]()
+        (0, RK.d)(this, XK)[XK] = !0, (0, RK.d)(this, bW)[bW]() && (0, RK.d)(this, qW)[qW]()
       }
-      prefs(bb, wb) {
-        (0, sp.d)(this, ap)[ap] = {
-          on: bb,
-          seconds: wb
-        }, (0, sp.d)(this, UV)[UV](Ub.Nc.Prefs, rp(bb, wb)), bb && (0, sp.d)(this, qp)[qp] && (0, sp.d)(this, eV)[eV]()
+      prefs(tt, jt) {
+        (0, RK.d)(this, EK)[EK] = {
+          on: tt,
+          seconds: jt
+        }, (0, RK.d)(this, pW)[pW](pt.Zc.Prefs, SK(tt, jt)), tt && (0, RK.d)(this, XK)[XK] && (0, RK.d)(this, qW)[qW]()
       }
-      control(bb) {
-        const wb = function(bb) {
-          return new Uint8Array([bb, 0, 0, 0])
-        }(bb);
-        if (fp.has(bb)) {
-          if (!(0, sp.d)(this, Sp)[Sp]) return (0, sp.d)(this, Wp)[Wp] ? void(0, sp.d)(this, UV)[UV](Ub.Nc.Control, wb) : ((0, sp.d)(this, dp)[dp] = wb, void(0, sp.d)(this, eV)[eV]());
-          this.deps.failed(Zp)
-        } else(0, sp.d)(this, Np)[Np] || this.deps.coreCommand(Ub.Nc.Control, wb)
+      control(tt) {
+        const jt = function(tt) {
+          return new Uint8Array([tt, 0, 0, 0])
+        }(tt);
+        if (eK.has(tt)) {
+          if (!(0, RK.d)(this, hK)[hK]) return (0, RK.d)(this, GK)[GK] ? void(0, RK.d)(this, pW)[pW](pt.Zc.Control, jt) : ((0, RK.d)(this, yK)[yK] = jt, void(0, RK.d)(this, qW)[qW]());
+          this.deps.failed(mK)
+        } else(0, RK.d)(this, ZK)[ZK] || this.deps.coreCommand(pt.Zc.Control, jt)
       }
-      session(bb) {
-        (0, sp.d)(this, ip)[ip] = bb, (0, sp.d)(this, kp)[kp](bb)
+      session(tt) {
+        (0, RK.d)(this, FK)[FK] = tt, (0, RK.d)(this, tW)[tW](tt)
       }
-      filePartDone(bb, wb) {
-        (0, sp.d)(this, UV)[UV](Ub.Nc.FilePartDone, function(bb, wb) {
-          const Mb = new Uint8Array(8),
-            eb = new DataView(Mb.buffer);
-          return eb.setUint32(0, bb, !0), eb.setUint32(4, wb, !0), Mb
-        }(bb, wb))
+      filePartDone(tt, jt) {
+        (0, RK.d)(this, pW)[pW](pt.Zc.FilePartDone, function(tt, jt) {
+          const bt = new Uint8Array(8),
+            dt = new DataView(bt.buffer);
+          return dt.setUint32(0, tt, !0), dt.setUint32(4, jt, !0), bt
+        }(tt, jt))
       }
-      fileDone(bb) {
-        return (0, sp.d)(this, UV)[UV](Ub.Nc.FileDone, function(bb) {
-          const wb = new Uint8Array(4);
-          return new DataView(wb.buffer).setUint32(0, bb, !0), wb
-        }(bb)), (0, sp.d)(this, VV)[VV]()
+      fileDone(tt) {
+        return (0, RK.d)(this, pW)[pW](pt.Zc.FileDone, function(tt) {
+          const jt = new Uint8Array(4);
+          return new DataView(jt.buffer).setUint32(0, tt, !0), jt
+        }(tt)), (0, RK.d)(this, DW)[DW]()
       }
-      saveEdited(bb) {
-        return (0, sp.d)(this, bV)[bV]("saveEdited"), (0, sp.d)(this, Tp)[Tp].start(bb)
+      saveEdited(tt) {
+        return (0, RK.d)(this, jW)[jW]("saveEdited"), (0, RK.d)(this, AK)[AK].start(tt)
       }
       afterFrame() {
-        if (!(0, sp.d)(this, Wp)[Wp]) return;
-        "read" === (0, sp.d)(this, Tp)[Tp].beforeRecorderStep() && (0, sp.d)(this, VV)[VV]();
-        const bb = (0, sp.d)(this, vp)[vp];
-        (0, sp.d)(this, vp)[vp] = null;
-        const wb = (0, sp.d)(this, Wp)[Wp],
-          Mb = (0, sp.d)(this, Jp)[Jp];
-        if (!wb || !Mb) return void(null === bb || void 0 === bb || bb.resolve((0, sp.d)(this, Sp)[Sp] ? "trapped" : "nI"));
+        if (!(0, RK.d)(this, GK)[GK]) return;
+        "read" === (0, RK.d)(this, AK)[AK].beforeRecorderStep() && (0, RK.d)(this, DW)[DW]();
+        const tt = (0, RK.d)(this, PK)[PK];
+        (0, RK.d)(this, PK)[PK] = null;
+        const jt = (0, RK.d)(this, GK)[GK],
+          bt = (0, RK.d)(this, xK)[xK];
+        if (!jt || !bt) return void(null === tt || void 0 === tt || tt.resolve((0, RK.d)(this, hK)[hK] ? "trapped" : "tJ"));
         const {
-          core: eb
-        } = this.deps, Hb = eb.JVb(2);
-        let pb, Vb, gb, lb, Lb = 0,
-          Ib = 0;
-        if (0 !== Hb) {
-          var Ob, Ub;
-          const bb = (0, sp.d)(this, FV)[FV]();
-          Lb = null !== (Ob = bb[Hb >>> 2]) && void 0 !== Ob ? Ob : 0, Ib = null !== (Ub = bb[1 + (Hb >>> 2)]) && void 0 !== Ub ? Ub : 0
+          core: dt
+        } = this.deps, qt = dt.wWt(2);
+        let Kt, Wt, Dt, Qt, Ct = 0,
+          Jt = 0;
+        if (0 !== qt) {
+          var Vt, pt;
+          const tt = (0, RK.d)(this, oW)[oW]();
+          Ct = null !== (Vt = tt[qt >>> 2]) && void 0 !== Vt ? Vt : 0, Jt = null !== (pt = tt[1 + (qt >>> 2)]) && void 0 !== pt ? pt : 0
         }
         try {
-          if (Ib > 0) {
-            const bb = wb.feed(Ib);
-            0 !== bb && (0, sp.d)(this, BV)[BV](Mb).set((0, sp.d)(this, EV)[EV]().subarray(Lb, Lb + Ib), bb)
+          if (Jt > 0) {
+            const tt = jt.feed(Jt);
+            0 !== tt && (0, RK.d)(this, rW)[rW](bt).set((0, RK.d)(this, nW)[nW]().subarray(Ct, Ct + Jt), tt)
           }
-          pb = wb.step(), Vb = wb.SVb(), gb = wb.NVb(), lb = wb.vVb()
-        } catch (tb) {
-          if (!(0, sp.d)(this, zV)[zV](tb)) throw null === bb || void 0 === bb || bb.resolve("nI"), tb;
-          return void(null === bb || void 0 === bb || bb.resolve("trapped"))
+          Kt = jt.step(), Wt = jt.AWt(), Dt = jt.tDt(), Qt = jt.jDt()
+        } catch (It) {
+          if (!(0, RK.d)(this, lW)[lW](It)) throw null === tt || void 0 === tt || tt.resolve("tJ"), It;
+          return void(null === tt || void 0 === tt || tt.resolve("trapped"))
         }
-        if (pb > 0) {
-          const bb = eb.QVb(2, pb);
-          0 !== bb && (0, sp.d)(this, EV)[EV]().set((0, sp.d)(this, BV)[BV](Mb).subarray(Vb, Vb + pb), bb)
+        if (Kt > 0) {
+          const tt = dt.bDt(2, Kt);
+          0 !== tt && (0, RK.d)(this, nW)[nW]().set((0, RK.d)(this, rW)[rW](bt).subarray(Wt, Wt + Kt), tt)
         }
-        if (gb > 0) {
-          (0, sp.d)(this, Pp)[Pp] = [];
+        if (Dt > 0) {
+          (0, RK.d)(this, LK)[LK] = [];
           try {
-            this.deps.events(new Uint8Array(Mb.buffer, lb, gb), Mb)
-          } catch (tb) {
-            throw null === bb || void 0 === bb || bb.resolve("nI"), tb
+            this.deps.events(new Uint8Array(bt.buffer, Qt, Dt), bt)
+          } catch (It) {
+            throw null === tt || void 0 === tt || tt.resolve("tJ"), It
           } finally {
-            const bb = (0, sp.d)(this, Pp)[Pp];
-            (0, sp.d)(this, Pp)[Pp] = null;
-            for (const [wb, Mb] of bb)(0, sp.d)(this, UV)[UV](wb, Mb)
+            const tt = (0, RK.d)(this, LK)[LK];
+            (0, RK.d)(this, LK)[LK] = null;
+            for (const [jt, bt] of tt)(0, RK.d)(this, pW)[pW](jt, bt)
           }
         }
-        if (!(0, sp.d)(this, wV)[wV]() && !(0, sp.d)(this, MV)[MV]()) return (0, sp.d)(this, tV)[tV](), void(null === bb || void 0 === bb || bb.resolve("nI"));
-        null === bb || void 0 === bb || bb.resolve((0, sp.d)(this, OV)[OV]())
+        if (!(0, RK.d)(this, bW)[bW]() && !(0, RK.d)(this, dW)[dW]()) return (0, RK.d)(this, IW)[IW](), void(null === tt || void 0 === tt || tt.resolve("tJ"));
+        null === tt || void 0 === tt || tt.resolve((0, RK.d)(this, VW)[VW]())
       }
       dispose() {
-        (0, sp.d)(this, Np)[Np] = !0, (0, sp.d)(this, tV)[tV]()
+        (0, RK.d)(this, ZK)[ZK] = !0, (0, RK.d)(this, IW)[IW]()
       }
     }
 
-    function xV(bb) {
-      (0, sp.d)(this, UV)[UV](Ub.Nc.Session, function(bb) {
-        const wb = new TextEncoder,
-          Mb = wb.encode(bb.game).subarray(0, 65535),
-          eb = wb.encode(bb.lobby).subarray(0, 65535),
-          Hb = new Uint8Array(22 + Mb.length + 2 + eb.length),
-          pb = new DataView(Hb.buffer);
-        pb.setFloat64(0, bb.unixMs, !0), pb.setBigUint64(8, BigInt.asUintN(64, bb.session), !0), pb.setUint8(16, bb.lobbyType);
-        let Vb = 20;
-        for (const gb of [Mb, eb]) pb.setUint16(Vb, gb.length, !0), Hb.set(gb, Vb + 2), Vb += 2 + gb.length;
-        return Hb
+    function YW(tt) {
+      (0, RK.d)(this, pW)[pW](pt.Zc.Session, function(tt) {
+        const jt = new TextEncoder,
+          bt = jt.encode(tt.game).subarray(0, 65535),
+          dt = jt.encode(tt.lobby).subarray(0, 65535),
+          qt = new Uint8Array(22 + bt.length + 2 + dt.length),
+          Kt = new DataView(qt.buffer);
+        Kt.setFloat64(0, tt.unixMs, !0), Kt.setBigUint64(8, BigInt.asUintN(64, tt.session), !0), Kt.setUint8(16, tt.lobbyType);
+        let Wt = 20;
+        for (const Dt of [bt, dt]) Kt.setUint16(Wt, Dt.length, !0), qt.set(Dt, Wt + 2), Wt += 2 + Dt.length;
+        return qt
       }({
-        ...bb,
+        ...tt,
         unixMs: this.deps.unixNow()
       }))
     }
 
-    function jV(bb) {
+    function NW(tt) {
       false
     }
 
-    function KV() {
-      var bb, wb;
-      return null !== (bb = null === (wb = (0, sp.d)(this, ap)[ap]) || void 0 === wb ? void 0 : wb.on) && void 0 !== bb && bb
+    function vW() {
+      var tt, jt;
+      return null !== (tt = null === (jt = (0, RK.d)(this, EK)[EK]) || void 0 === jt ? void 0 : jt.on) && void 0 !== tt && tt
     }
 
-    function rV() {
-      const bb = (0, sp.d)(this, Wp)[Wp];
-      let wb = !0;
-      if (bb) try {
-        wb = bb.busy()
-      } catch (Mb) {
-        if (!(0, sp.d)(this, zV)[zV](Mb)) throw Mb
+    function OW() {
+      const tt = (0, RK.d)(this, GK)[GK];
+      let jt = !0;
+      if (tt) try {
+        jt = tt.busy()
+      } catch (bt) {
+        if (!(0, RK.d)(this, lW)[lW](bt)) throw bt
       }
-      return wb || (0, sp.d)(this, Tp)[Tp].active
+      return jt || (0, RK.d)(this, AK)[AK].active
     }
-    async function RV() {
-      !(0, sp.d)(this, Np)[Np] && this.deps.allowed() ? await (0, sp.d)(this, HV)[HV]() : (0, sp.d)(this, dp)[dp] = null
+    async function SW() {
+      !(0, RK.d)(this, ZK)[ZK] && this.deps.allowed() ? await (0, RK.d)(this, KW)[KW]() : (0, RK.d)(this, yK)[yK] = null
     }
 
-    function DV() {
-      return (0, sp.d)(this, Sp)[Sp] || (0, sp.d)(this, Np)[Np] ? Promise.resolve(!1) : (0, sp.d)(this, Wp)[Wp] ? Promise.resolve(!0) : ((0, sp.d)(this, Qp)[Qp] ??= (0, sp.d)(this, pV)[pV](), (0, sp.d)(this, Qp)[Qp])
+    function MW() {
+      return (0, RK.d)(this, hK)[hK] || (0, RK.d)(this, ZK)[ZK] ? Promise.resolve(!1) : (0, RK.d)(this, GK)[GK] ? Promise.resolve(!0) : ((0, RK.d)(this, uK)[uK] ??= (0, RK.d)(this, WW)[WW](), (0, RK.d)(this, uK)[uK])
     }
-    async function cV() {
-      let bb = !1;
+    async function HW() {
+      let tt = !1;
       try {
-        return bb = await (0, sp.d)(this, lV)[lV](), bb
+        return tt = await (0, RK.d)(this, QW)[QW](), tt
       } finally {
-        bb || ((0, sp.d)(this, dp)[dp] = null), (0, sp.d)(this, Qp)[Qp] = null
+        tt || ((0, RK.d)(this, yK)[yK] = null), (0, RK.d)(this, uK)[uK] = null
       }
     }
 
-    function YV() {
-      if (!(0, sp.d)(this, Wp)[Wp]) return Promise.resolve((0, sp.d)(this, Sp)[Sp] ? "trapped" : "nI");
-      if (!(0, sp.d)(this, vp)[vp]) {
-        let bb = () => {};
-        const wb = new Promise((wb => {
-          bb = wb
+    function cW() {
+      if (!(0, RK.d)(this, GK)[GK]) return Promise.resolve((0, RK.d)(this, hK)[hK] ? "trapped" : "tJ");
+      if (!(0, RK.d)(this, PK)[PK]) {
+        let tt = () => {};
+        const jt = new Promise((jt => {
+          tt = jt
         }));
-        (0, sp.d)(this, vp)[vp] = {
-          promise: wb,
-          resolve: bb
+        (0, RK.d)(this, PK)[PK] = {
+          promise: jt,
+          resolve: tt
         }
       }
-      return (0, sp.d)(this, vp)[vp].promise
+      return (0, RK.d)(this, PK)[PK].promise
     }
 
-    function ZV(bb) {
-      const wb = (0, sp.d)(this, vp)[vp];
-      (0, sp.d)(this, vp)[vp] = null, null === wb || void 0 === wb || wb.resolve(bb)
+    function sW(tt) {
+      const jt = (0, RK.d)(this, PK)[PK];
+      (0, RK.d)(this, PK)[PK] = null, null === jt || void 0 === jt || jt.resolve(tt)
     }
-    async function fV() {
-      let bb = (0, sp.d)(this, Ap)[Ap];
-      if (!bb) {
-        const wb = (0, sp.d)(this, Gp)[Gp];
+    async function mW() {
+      let tt = (0, RK.d)(this, UK)[UK];
+      if (!tt) {
+        const jt = (0, RK.d)(this, gK)[gK];
         try {
-          bb = await this.deps.load()
-        } catch (Mb) {
-          return wb === (0, sp.d)(this, Gp)[Gp] && await (0, sp.d)(this, sV)[sV](Mb), !1
+          tt = await this.deps.load()
+        } catch (bt) {
+          return jt === (0, RK.d)(this, gK)[gK] && await (0, RK.d)(this, iW)[iW](bt), !1
         }
-        if (wb !== (0, sp.d)(this, Gp)[Gp]) return this.deps.unload(), !1;
-        const eb = bb,
-          Hb = (0, sp.d)(this, hV)[hV]((() => eb.GVb()));
-        if (void 0 === Hb) return !1;
-        const pb = this.deps.core.qVb();
-        if (Hb !== pb) return await (0, sp.d)(this, sV)[sV](new Error(`recorder port version ${Hb}, the core's ${pb}`)), !1;
-        (0, sp.d)(this, Ap)[Ap] = bb
+        if (jt !== (0, RK.d)(this, gK)[gK]) return this.deps.unload(), !1;
+        const dt = tt,
+          qt = (0, RK.d)(this, zW)[zW]((() => dt.dDt()));
+        if (void 0 === qt) return !1;
+        const Kt = this.deps.core.qDt();
+        if (qt !== Kt) return await (0, RK.d)(this, iW)[iW](new Error(`recorder port version ${qt}, the core's ${Kt}`)), !1;
+        (0, RK.d)(this, UK)[UK] = tt
       }
-      const wb = bb;
+      const jt = tt;
       try {
-        if (!(0, sp.d)(this, hV)[hV]((() => ((0, sp.d)(this, Wp)[Wp] = new wb.aVb, (0, sp.d)(this, Jp)[Jp] = wb.AVb(), !0)))) return !1;
-        (0, sp.d)(this, IV)[IV]();
-        const bb = (0, sp.d)(this, dp)[dp];
-        return (0, sp.d)(this, dp)[dp] = null, bb && (0, sp.d)(this, UV)[UV](Ub.Nc.Control, bb), (0, sp.d)(this, LV)[LV]()
-      } catch (Mb) {
-        return (0, sp.d)(this, tV)[tV](), await (0, sp.d)(this, sV)[sV](Mb), !1
+        if (!(0, RK.d)(this, zW)[zW]((() => ((0, RK.d)(this, GK)[GK] = new jt.KDt, (0, RK.d)(this, xK)[xK] = jt.kWt(), !0)))) return !1;
+        (0, RK.d)(this, JW)[JW]();
+        const tt = (0, RK.d)(this, yK)[yK];
+        return (0, RK.d)(this, yK)[yK] = null, tt && (0, RK.d)(this, pW)[pW](pt.Zc.Control, tt), (0, RK.d)(this, CW)[CW]()
+      } catch (bt) {
+        return (0, RK.d)(this, IW)[IW](), await (0, RK.d)(this, iW)[iW](bt), !1
       }
     }
 
-    function AV() {
-      return this.deps.core.iVb(0), 1 === this.deps.core.iVb(1) || ((0, sp.d)(this, tV)[tV](), this.deps.failed(Yp), !1)
+    function eW() {
+      return this.deps.core.WDt(0), 1 === this.deps.core.WDt(1) || ((0, RK.d)(this, IW)[IW](), this.deps.failed(sK), !1)
     }
 
-    function WV() {
-      (0, sp.d)(this, ap)[ap] && (0, sp.d)(this, UV)[UV](Ub.Nc.Prefs, rp((0, sp.d)(this, ap)[ap].on, (0, sp.d)(this, ap)[ap].seconds)), (0, sp.d)(this, ip)[ip] && (0, sp.d)(this, kp)[kp]((0, sp.d)(this, ip)[ip])
+    function UW() {
+      (0, RK.d)(this, EK)[EK] && (0, RK.d)(this, pW)[pW](pt.Zc.Prefs, SK((0, RK.d)(this, EK)[EK].on, (0, RK.d)(this, EK)[EK].seconds)), (0, RK.d)(this, FK)[FK] && (0, RK.d)(this, tW)[tW]((0, RK.d)(this, FK)[FK])
     }
 
-    function JV() {
-      return cp({
+    function GW() {
+      return cK({
         memoryBytes: this.deps.memoryBytes,
         clipSeconds: () => {
-          var bb, wb;
-          return null !== (bb = null === (wb = (0, sp.d)(this, ap)[ap]) || void 0 === wb ? void 0 : wb.seconds) && void 0 !== bb ? bb : 0
+          var tt, jt;
+          return null !== (tt = null === (jt = (0, RK.d)(this, EK)[EK]) || void 0 === jt ? void 0 : jt.seconds) && void 0 !== tt ? tt : 0
         },
-        trapped: () => (0, sp.d)(this, Sp)[Sp],
-        busy: () => (0, sp.d)(this, MV)[MV](),
-        loadInFlight: () => (0, sp.d)(this, Qp)[Qp],
-        BC: () => (0, sp.d)(this, Np)[Np],
+        trapped: () => (0, RK.d)(this, hK)[hK],
+        busy: () => (0, RK.d)(this, dW)[dW](),
+        loadInFlight: () => (0, RK.d)(this, uK)[uK],
+        iI: () => (0, RK.d)(this, ZK)[ZK],
         unload: () => {
-          (0, sp.d)(this, tV)[tV]()
+          (0, RK.d)(this, IW)[IW]()
         },
-        load: () => (0, sp.d)(this, HV)[HV]()
+        load: () => (0, RK.d)(this, KW)[KW]()
       })
     }
 
-    function SV(bb, wb) {
-      (0, sp.d)(this, Pp)[Pp] ? (0, sp.d)(this, Pp)[Pp].push([bb, wb]): (0, sp.d)(this, mV)[mV](((Mb, eb) => {
-        const Hb = Mb.WVb(wb.length);
-        0 !== Hb && (new Uint8Array(eb.buffer, Hb, wb.length).set(wb), Mb.command(bb, wb.length))
+    function xW(tt, jt) {
+      (0, RK.d)(this, LK)[LK] ? (0, RK.d)(this, LK)[LK].push([tt, jt]): (0, RK.d)(this, RW)[RW](((bt, dt) => {
+        const qt = bt.fWt(jt.length);
+        0 !== qt && (new Uint8Array(dt.buffer, qt, jt.length).set(jt), bt.command(tt, jt.length))
       }))
     }
 
-    function NV() {
-      (0, sp.d)(this, Gp)[Gp]++, (0, sp.d)(this, gV)[gV]("nI"), (0, sp.d)(this, Tp)[Tp].stop(), this.deps.core.iVb(0), (0, sp.d)(this, CV)[CV](), (0, sp.d)(this, Sp)[Sp] || ((0, sp.d)(this, Ap)[Ap] = null, this.deps.unload())
+    function hW() {
+      (0, RK.d)(this, gK)[gK]++, (0, RK.d)(this, aW)[aW]("tJ"), (0, RK.d)(this, AK)[AK].stop(), this.deps.core.WDt(0), (0, RK.d)(this, TW)[TW](), (0, RK.d)(this, hK)[hK] || ((0, RK.d)(this, UK)[UK] = null, this.deps.unload())
     }
 
-    function vV() {
-      (0, sp.d)(this, mV)[mV]((bb => {
-        bb.free()
-      })), (0, sp.d)(this, Wp)[Wp] = null, (0, sp.d)(this, Jp)[Jp] = null, (0, sp.d)(this, op)[op] = null
+    function ZW() {
+      (0, RK.d)(this, RW)[RW]((tt => {
+        tt.free()
+      })), (0, RK.d)(this, GK)[GK] = null, (0, RK.d)(this, xK)[xK] = null, (0, RK.d)(this, wK)[wK] = null
     }
 
-    function QV() {
-      var bb;
-      const wb = this.deps.coreBuffer();
-      return (null === (bb = (0, sp.d)(this, np)[np]) || void 0 === bb ? void 0 : bb.buffer) !== wb && ((0, sp.d)(this, np)[np] = new Uint8Array(wb)), (0, sp.d)(this, np)[np]
+    function PW() {
+      var tt;
+      const jt = this.deps.coreBuffer();
+      return (null === (tt = (0, RK.d)(this, kK)[kK]) || void 0 === tt ? void 0 : tt.buffer) !== jt && ((0, RK.d)(this, kK)[kK] = new Uint8Array(jt)), (0, RK.d)(this, kK)[kK]
     }
 
-    function GV() {
-      var bb;
-      const wb = this.deps.coreBuffer();
-      return (null === (bb = (0, sp.d)(this, yp)[yp]) || void 0 === bb ? void 0 : bb.buffer) !== wb && ((0, sp.d)(this, yp)[yp] = new Uint32Array(wb, 0, wb.byteLength >>> 2)), (0, sp.d)(this, yp)[yp]
+    function uW() {
+      var tt;
+      const jt = this.deps.coreBuffer();
+      return (null === (tt = (0, RK.d)(this, fK)[fK]) || void 0 === tt ? void 0 : tt.buffer) !== jt && ((0, RK.d)(this, fK)[fK] = new Uint32Array(jt, 0, jt.byteLength >>> 2)), (0, RK.d)(this, fK)[fK]
     }
 
-    function qV(bb) {
-      var wb;
-      const Mb = bb.buffer;
-      return (null === (wb = (0, sp.d)(this, op)[op]) || void 0 === wb ? void 0 : wb.buffer) !== Mb && ((0, sp.d)(this, op)[op] = new Uint8Array(Mb)), (0, sp.d)(this, op)[op]
+    function gW(tt) {
+      var jt;
+      const bt = tt.buffer;
+      return (null === (jt = (0, RK.d)(this, wK)[wK]) || void 0 === jt ? void 0 : jt.buffer) !== bt && ((0, RK.d)(this, wK)[wK] = new Uint8Array(bt)), (0, RK.d)(this, wK)[wK]
     }
-    async function aV(bb) {
-      await this.deps.staleOr(bb, (() => {
-        this.deps.failed(Yp)
+    async function XW(tt) {
+      await this.deps.staleOr(tt, (() => {
+        this.deps.failed(sK)
       }))
     }
 
-    function iV(bb) {
-      const wb = (0, sp.d)(this, Wp)[Wp],
-        Mb = (0, sp.d)(this, Jp)[Jp];
-      if (wb && Mb) return (0, sp.d)(this, hV)[hV]((() => bb(wb, Mb)))
+    function EW(tt) {
+      const jt = (0, RK.d)(this, GK)[GK],
+        bt = (0, RK.d)(this, xK)[xK];
+      if (jt && bt) return (0, RK.d)(this, zW)[zW]((() => tt(jt, bt)))
     }
 
-    function uV(bb) {
-      if (!(0, sp.d)(this, Sp)[Sp]) try {
-        return bb()
-      } catch (wb) {
-        if (!(0, sp.d)(this, zV)[zV](wb)) throw wb;
+    function FW(tt) {
+      if (!(0, RK.d)(this, hK)[hK]) try {
+        return tt()
+      } catch (jt) {
+        if (!(0, RK.d)(this, lW)[lW](jt)) throw jt;
         return
       }
     }
 
-    function dV(bb) {
-      return bb instanceof WebAssembly.RuntimeError && ((0, sp.d)(this, Sp)[Sp] = !0, (0, sp.d)(this, Wp)[Wp] = null, (0, sp.d)(this, Jp)[Jp] = null, (0, sp.d)(this, op)[op] = null, (0, sp.d)(this, Ap)[Ap] = null, (0, sp.d)(this, dp)[dp] = null, (0, sp.d)(this, gV)[gV]("trapped"), this.deps.core.iVb(0), (0, sp.d)(this, Tp)[Tp].stop(), this.deps.crash(this.deps.markTrapped(bb)), this.deps.failed(Zp), !0)
+    function yW(tt) {
+      return tt instanceof WebAssembly.RuntimeError && ((0, RK.d)(this, hK)[hK] = !0, (0, RK.d)(this, GK)[GK] = null, (0, RK.d)(this, xK)[xK] = null, (0, RK.d)(this, wK)[wK] = null, (0, RK.d)(this, UK)[UK] = null, (0, RK.d)(this, yK)[yK] = null, (0, RK.d)(this, aW)[aW]("trapped"), this.deps.core.WDt(0), (0, RK.d)(this, AK)[AK].stop(), this.deps.crash(this.deps.markTrapped(tt)), this.deps.failed(mK), !0)
     }
-    var PV = Mb(39953);
-    const nV = new Map([
-      ["skyblock", () => Mb.e(60).then((() => Mb(39948)))]
+    var LW = bt(40174);
+    const kW = new Map([
+      ["skyblock", () => bt.e(60).then((() => bt(40165)))]
     ]);
 
-    function yV(bb) {
-      const wb = nV.get(bb);
-      return wb ? wb().then((() => {
-        const wb = (0, PV.c)(bb);
-        if (!wb) throw new Error(`${bb}'s replay hook module registered no hook`);
-        return wb
+    function fW(tt) {
+      const jt = kW.get(tt);
+      return jt ? jt().then((() => {
+        const jt = (0, LW.c)(tt);
+        if (!jt) throw new Error(`${tt}'s replay hook module registered no hook`);
+        return jt
       })) : null
     }
-    class oV {
-      constructor(bb) {
-        this.deps = bb, this.game = null, this.hook = null, this.generation = 0, this.all = !1, this.pending = new Map, this.ids = new Int32Array(64)
+    class wW {
+      constructor(tt) {
+        this.deps = tt, this.game = null, this.hook = null, this.generation = 0, this.all = !1, this.pending = new Map, this.ids = new Int32Array(64)
       }
       get wantsWatch() {
         return null !== this.hook
       }
-      opened(bb) {
-        if (this.pending.clear(), bb === this.game && null !== this.hook) return void(this.all = !0);
-        const wb = ++this.generation;
-        this.game = bb, this.hook = null, this.all = !1;
-        const Mb = this.deps.loadHook(bb);
-        null === Mb || void 0 === Mb || Mb.then((bb => {
-          wb === this.generation && (this.hook = bb, this.all = !0)
-        }), (bb => {
-          wb === this.generation && this.deps.onError(bb)
+      opened(tt) {
+        if (this.pending.clear(), tt === this.game && null !== this.hook) return void(this.all = !0);
+        const jt = ++this.generation;
+        this.game = tt, this.hook = null, this.all = !1;
+        const bt = this.deps.loadHook(tt);
+        null === bt || void 0 === bt || bt.then((tt => {
+          jt === this.generation && (this.hook = tt, this.all = !0)
+        }), (tt => {
+          jt === this.generation && this.deps.onError(tt)
         }))
       }
       ended() {
         this.generation++, this.game = null, this.hook = null, this.all = !1, this.pending.clear()
       }
-      entityAdded(bb) {
-        null === this.hook || this.all || this.pending.set(bb, !0)
+      entityAdded(tt) {
+        null === this.hook || this.all || this.pending.set(tt, !0)
       }
-      entityInfoChanged(bb) {
-        null === this.hook || this.all || this.pending.has(bb) || this.pending.set(bb, !1)
+      entityInfoChanged(tt) {
+        null === this.hook || this.all || this.pending.has(tt) || this.pending.set(tt, !1)
       }
-      flush(bb) {
+      flush(tt) {
         const {
-          hook: wb
+          hook: jt
         } = this;
-        if (null === wb || !bb || !this.all && 0 === this.pending.size) return;
-        const Mb = this.deps.cmd();
-        if (null === Mb) return;
+        if (null === jt || !tt || !this.all && 0 === this.pending.size) return;
+        const bt = this.deps.cmd();
+        if (null === bt) return;
         const {
-          api: eb
+          api: dt
         } = this.deps;
         if (this.all) {
           this.all = !1, this.pending.clear();
           const {
-            ids: bb,
-            count: wb
-          } = be(eb, this.ids);
-          this.ids = bb;
-          for (let Mb = 0; Mb < wb; Mb++) this.pending.set(bb[Mb], !0)
+            ids: tt,
+            count: jt
+          } = td(dt, this.ids);
+          this.ids = tt;
+          for (let bt = 0; bt < jt; bt++) this.pending.set(tt[bt], !0)
         }
-        const Hb = this.ids = we(this.ids, this.pending.size);
-        let pb = 0;
-        for (const Lb of this.pending.keys()) Hb[pb++] = Lb;
-        const Vb = [],
-          gb = Me(eb, Hb, pb, ((bb, wb) => {
-            null !== wb && Vb.push({
-              serverId: bb,
-              info: wb,
-              spawned: !0 === this.pending.get(bb)
+        const qt = this.ids = jd(this.ids, this.pending.size);
+        let Kt = 0;
+        for (const Ct of this.pending.keys()) qt[Kt++] = Ct;
+        const Wt = [],
+          Dt = bd(dt, qt, Kt, ((tt, jt) => {
+            null !== jt && Wt.push({
+              serverId: tt,
+              info: jt,
+              spawned: !0 === this.pending.get(tt)
             })
           }));
-        if (gb) {
+        if (Dt) {
           this.pending.clear();
           for (const {
-              serverId: bb,
-              info: eb,
-              spawned: Hb
+              serverId: tt,
+              info: dt,
+              spawned: qt
             }
-            of Vb) try {
-            wb(eb, {
-              setFacingTolerance: wb => {
-                null === wb && Hb || XM(Mb, bb, wb) || this.pending.set(bb, Hb)
+            of Wt) try {
+            jt(dt, {
+              setFacingTolerance: jt => {
+                null === jt && qt || lb(bt, tt, jt) || this.pending.set(tt, qt)
               }
             })
-          } catch (lb) {
-            this.deps.onError(lb)
+          } catch (Qt) {
+            this.deps.onError(Qt)
           }
         }
       }
     }
-    var TV = (0, mp.c)("bindings"),
-      kV = (0, mp.c)("module"),
-      bg = (0, mp.c)("memory"),
-      wg = (0, mp.c)("trapped"),
-      Mg = (0, mp.c)("generation"),
-      eg = (0, mp.c)("loading"),
-      Hg = (0, mp.c)("lend"),
-      pg = (0, mp.c)("givenUp"),
-      Vg = (0, mp.c)("afterSave"),
-      gg = (0, mp.c)("opens"),
-      lg = (0, mp.c)("saveAskedAt"),
-      Lg = (0, mp.c)("unload"),
-      Ig = (0, mp.c)("dropModule"),
-      Og = (0, mp.c)("loadFailed"),
-      Ug = (0, mp.c)("saveReadsBody"),
-      tg = (0, mp.c)("command"),
-      Cg = (0, mp.c)("call"),
-      Eg = (0, mp.c)("guard"),
-      Fg = (0, mp.c)("trapOn");
-    class Bg {
-      constructor(bb) {
-        this.deps = bb, Object.defineProperty(this, Fg, {
-          value: Kg
-        }), Object.defineProperty(this, Eg, {
-          value: jg
-        }), Object.defineProperty(this, Cg, {
-          value: xg
-        }), Object.defineProperty(this, tg, {
-          value: Xg
-        }), Object.defineProperty(this, Ug, {
-          get: zg,
+    var AW = (0, zK.c)("bindings"),
+      tD = (0, zK.c)("module"),
+      jD = (0, zK.c)("memory"),
+      bD = (0, zK.c)("trapped"),
+      dD = (0, zK.c)("generation"),
+      qD = (0, zK.c)("loading"),
+      KD = (0, zK.c)("lend"),
+      WD = (0, zK.c)("givenUp"),
+      DD = (0, zK.c)("afterSave"),
+      aD = (0, zK.c)("opens"),
+      QD = (0, zK.c)("saveAskedAt"),
+      CD = (0, zK.c)("unload"),
+      JD = (0, zK.c)("dropModule"),
+      VD = (0, zK.c)("loadFailed"),
+      pD = (0, zK.c)("saveReadsBody"),
+      ID = (0, zK.c)("command"),
+      TD = (0, zK.c)("call"),
+      nD = (0, zK.c)("guard"),
+      oD = (0, zK.c)("trapOn");
+    class rD {
+      constructor(tt) {
+        this.deps = tt, Object.defineProperty(this, oD, {
+          value: vD
+        }), Object.defineProperty(this, nD, {
+          value: ND
+        }), Object.defineProperty(this, TD, {
+          value: YD
+        }), Object.defineProperty(this, ID, {
+          value: BD
+        }), Object.defineProperty(this, pD, {
+          get: lD,
           set: void 0
-        }), Object.defineProperty(this, Og, {
-          value: hg
-        }), Object.defineProperty(this, Ig, {
-          value: mg
-        }), Object.defineProperty(this, Lg, {
-          value: sg
-        }), Object.defineProperty(this, TV, {
+        }), Object.defineProperty(this, VD, {
+          value: zD
+        }), Object.defineProperty(this, JD, {
+          value: RD
+        }), Object.defineProperty(this, CD, {
+          value: iD
+        }), Object.defineProperty(this, AW, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, kV, {
+        }), Object.defineProperty(this, tD, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, bg, {
+        }), Object.defineProperty(this, jD, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, wg, {
+        }), Object.defineProperty(this, bD, {
           writable: !0,
           value: !1
-        }), Object.defineProperty(this, Mg, {
+        }), Object.defineProperty(this, dD, {
           writable: !0,
           value: 0
-        }), Object.defineProperty(this, eg, {
+        }), Object.defineProperty(this, qD, {
           writable: !0,
           value: 0
-        }), Object.defineProperty(this, Hg, {
+        }), Object.defineProperty(this, KD, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, pg, {
+        }), Object.defineProperty(this, WD, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, Vg, {
+        }), Object.defineProperty(this, DD, {
           writable: !0,
           value: null
-        }), Object.defineProperty(this, gg, {
+        }), Object.defineProperty(this, aD, {
           writable: !0,
           value: 0
-        }), Object.defineProperty(this, lg, {
+        }), Object.defineProperty(this, QD, {
           writable: !0,
           value: null
         })
       }
       get active() {
-        return null !== (0, sp.d)(this, kV)[kV] && null === (0, sp.d)(this, Vg)[Vg]
+        return null !== (0, RK.d)(this, tD)[tD] && null === (0, RK.d)(this, DD)[DD]
       }
-      async open(bb, wb) {
-        if ((0, sp.d)(this, wg)[wg]) return Ub.ad.ModuleTrap;
-        let Mb = (0, sp.d)(this, TV)[TV];
-        if (!Mb) {
-          const bb = (0, sp.d)(this, Mg)[Mg];
-          (0, sp.d)(this, eg)[eg]++;
+      async open(tt, jt) {
+        if ((0, RK.d)(this, bD)[bD]) return pt.kd.ModuleTrap;
+        let bt = (0, RK.d)(this, AW)[AW];
+        if (!bt) {
+          const tt = (0, RK.d)(this, dD)[dD];
+          (0, RK.d)(this, qD)[qD]++;
           try {
-            Mb = await this.deps.load()
-          } catch (Hb) {
-            return (0, sp.d)(this, eg)[eg]--, bb !== (0, sp.d)(this, Mg)[Mg] ? "stopped" : (0, sp.d)(this, Og)[Og](Hb, wb)
+            bt = await this.deps.load()
+          } catch (qt) {
+            return (0, RK.d)(this, qD)[qD]--, tt !== (0, RK.d)(this, dD)[dD] ? "stopped" : (0, RK.d)(this, VD)[VD](qt, jt)
           }
-          if ((0, sp.d)(this, eg)[eg]--, bb !== (0, sp.d)(this, Mg)[Mg]) return (0, sp.d)(this, TV)[TV] || 0 !== (0, sp.d)(this, eg)[eg] || (0, sp.d)(this, wg)[wg] || this.deps.unload(), "stopped";
-          if ((0, sp.d)(this, wg)[wg]) return Ub.ad.ModuleTrap;
-          const eb = Mb.GVb(),
-            pb = this.deps.core.qVb();
-          if (eb !== pb) return (0, sp.d)(this, Og)[Og](new Error(`replay port version ${eb}, the core's ${pb}`), wb);
-          (0, sp.d)(this, TV)[TV] = Mb
+          if ((0, RK.d)(this, qD)[qD]--, tt !== (0, RK.d)(this, dD)[dD]) return (0, RK.d)(this, AW)[AW] || 0 !== (0, RK.d)(this, qD)[qD] || (0, RK.d)(this, bD)[bD] || this.deps.unload(), "stopped";
+          if ((0, RK.d)(this, bD)[bD]) return pt.kd.ModuleTrap;
+          const dt = bt.dDt(),
+            Kt = this.deps.core.qDt();
+          if (dt !== Kt) return (0, RK.d)(this, VD)[VD](new Error(`replay port version ${dt}, the core's ${Kt}`), jt);
+          (0, RK.d)(this, AW)[AW] = bt
         }
-        if (!(0, sp.d)(this, kV)[kV]) {
-          const bb = Mb;
-          if (!(0, sp.d)(this, Eg)[Eg]((() => {
-              (0, sp.d)(this, kV)[kV] = new bb.uVb, (0, sp.d)(this, bg)[bg] = bb.dVb()
-            }))) return Ub.ad.ModuleTrap
+        if (!(0, RK.d)(this, tD)[tD]) {
+          const tt = bt;
+          if (!(0, RK.d)(this, nD)[nD]((() => {
+              (0, RK.d)(this, tD)[tD] = new tt.DDt, (0, RK.d)(this, jD)[jD] = tt.aDt()
+            }))) return pt.kd.ModuleTrap
         }
-        let eb = !1;
-        return (0, sp.d)(this, Cg)[Cg](((wb, Mb) => {
-          null !== (0, sp.d)(this, Vg)[Vg] && wb.step(0, 0);
-          const Hb = wb.stage(bb.length);
-          0 !== Hb && (new Uint8Array(Mb.buffer, Hb, bb.length).set(bb), wb.open(), (0, sp.d)(this, pg)[pg] = (0, sp.d)(this, Hg)[Hg], (0, sp.d)(this, Vg)[Vg] = null, (0, sp.d)(this, gg)[gg]++, eb = !0)
-        })) ? eb ? "opening" : Ub.ad.TooLarge : Ub.ad.ModuleTrap
+        let dt = !1;
+        return (0, RK.d)(this, TD)[TD](((jt, bt) => {
+          null !== (0, RK.d)(this, DD)[DD] && jt.step(0, 0);
+          const qt = jt.stage(tt.length);
+          0 !== qt && (new Uint8Array(bt.buffer, qt, tt.length).set(tt), jt.open(), (0, RK.d)(this, WD)[WD] = (0, RK.d)(this, KD)[KD], (0, RK.d)(this, DD)[DD] = null, (0, RK.d)(this, aD)[aD]++, dt = !0)
+        })) ? dt ? "opening" : pt.kd.TooLarge : pt.kd.ModuleTrap
       }
-      beforeFrame(bb) {
-        const wb = (0, sp.d)(this, kV)[kV],
-          Mb = (0, sp.d)(this, bg)[bg];
-        if (!wb || !Mb || null !== (0, sp.d)(this, Vg)[Vg]) return;
+      beforeFrame(tt) {
+        const jt = (0, RK.d)(this, tD)[tD],
+          bt = (0, RK.d)(this, jD)[jD];
+        if (!jt || !bt || null !== (0, RK.d)(this, DD)[DD]) return;
         const {
-          core: eb
-        } = this.deps, Hb = eb.PVb(bb);
-        if (Hb < 0) return;
-        const pb = Math.floor(Hb);
-        let Vb, gb;
+          core: dt
+        } = this.deps, qt = dt.QDt(tt);
+        if (qt < 0) return;
+        const Kt = Math.floor(qt);
+        let Wt, Dt;
         try {
-          Vb = wb.step(pb, Hb - pb), gb = wb.SVb()
-        } catch (Lb) {
-          return void(0, sp.d)(this, Fg)[Fg](Lb)
+          Wt = jt.step(Kt, qt - Kt), Dt = jt.AWt()
+        } catch (Ct) {
+          return void(0, RK.d)(this, oD)[oD](Ct)
         }
-        const lb = eb.QVb(1, Vb);
-        if (0 === lb) {
-          const bb = (0, sp.d)(this, Cg)[Cg]((bb => {
-            bb.close()
+        const Qt = dt.bDt(1, Wt);
+        if (0 === Qt) {
+          const tt = (0, RK.d)(this, TD)[TD]((tt => {
+            tt.close()
           }));
-          if (!bb) return;
-          return (0, sp.d)(this, Ug)[Ug] ? (0, sp.d)(this, Vg)[Vg] = "drop" : (0, sp.d)(this, Ig)[Ig](), void eb.nVb(Ub.ad.Port)
+          if (!tt) return;
+          return (0, RK.d)(this, pD)[pD] ? (0, RK.d)(this, DD)[DD] = "drop" : (0, RK.d)(this, JD)[JD](), void dt.CDt(pt.kd.Port)
         }
-        new Uint8Array(this.deps.coreBuffer(), lb, Vb).set(new Uint8Array(Mb.buffer, gb, Vb))
+        new Uint8Array(this.deps.coreBuffer(), Qt, Wt).set(new Uint8Array(bt.buffer, Dt, Wt))
       }
       play() {
-        (0, sp.d)(this, tg)[tg]((bb => {
-          bb.play()
+        (0, RK.d)(this, ID)[ID]((tt => {
+          tt.play()
         }))
       }
       pause() {
-        (0, sp.d)(this, tg)[tg]((bb => {
-          bb.pause()
+        (0, RK.d)(this, ID)[ID]((tt => {
+          tt.pause()
         }))
       }
-      seek(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (0, sp.d)(this, tg)[tg]((Mb => {
-          Mb.seek(bb, wb)
+      seek(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        (0, RK.d)(this, ID)[ID]((bt => {
+          bt.seek(tt, jt)
         }))
       }
-      setMark(bb, wb) {
-        return (0, sp.d)(this, tg)[tg]((Mb => {
-          Mb.yVb(bb, wb)
+      setMark(tt, jt) {
+        return (0, RK.d)(this, ID)[ID]((bt => {
+          bt.JDt(tt, jt)
         }))
       }
-      addKeyframe(bb, wb) {
-        return (0, sp.d)(this, tg)[tg]((Mb => {
-          Mb.oVb(bb[0], bb[1], bb[2], wb[0], wb[1], wb[2])
+      addKeyframe(tt, jt) {
+        return (0, RK.d)(this, ID)[ID]((bt => {
+          bt.VDt(tt[0], tt[1], tt[2], jt[0], jt[1], jt[2])
         }))
       }
-      setKeyframe(bb, wb) {
-        return (0, sp.d)(this, tg)[tg]((Mb => {
-          Mb.TVb(bb, wb)
+      setKeyframe(tt, jt) {
+        return (0, RK.d)(this, ID)[ID]((bt => {
+          bt.pDt(tt, jt)
         }))
       }
-      moveKeyframe(bb, wb) {
-        return (0, sp.d)(this, tg)[tg]((Mb => {
-          Mb.kVb(bb, wb)
+      moveKeyframe(tt, jt) {
+        return (0, RK.d)(this, ID)[ID]((bt => {
+          bt.IDt(tt, jt)
         }))
       }
-      deleteKeyframes(bb, wb) {
-        return (0, sp.d)(this, tg)[tg]((Mb => {
-          Mb.bgb(bb, wb)
+      deleteKeyframes(tt, jt) {
+        return (0, RK.d)(this, ID)[ID]((bt => {
+          bt.nDt(tt, jt)
         }))
       }
-      crop(bb, wb) {
-        return null === (0, sp.d)(this, Hg)[Hg] && (0, sp.d)(this, tg)[tg]((Mb => {
-          Mb.crop(bb, wb)
+      crop(tt, jt) {
+        return null === (0, RK.d)(this, KD)[KD] && (0, RK.d)(this, ID)[ID]((bt => {
+          bt.crop(tt, jt)
         }))
       }
       beginSave() {
-        const bb = (0, sp.d)(this, lg)[lg];
-        if ((0, sp.d)(this, lg)[lg] = null, null !== bb && bb !== (0, sp.d)(this, gg)[gg]) return null;
-        let wb = 0,
-          Mb = null;
-        if ((0, sp.d)(this, Cg)[Cg](((bb, eb) => {
-            wb = bb.save(), 0 !== wb && (Mb = new Uint8Array(eb.buffer, bb.wgb(), bb.Mgb()).slice())
-          })), 0 === wb || !Mb) return null;
-        const eb = {
-          headLen: wb,
-          editState: Mb,
-          givenUp: () => (0, sp.d)(this, pg)[pg] === eb,
-          head: (bb, wb) => {
-            if ((0, sp.d)(this, Hg)[Hg] !== eb || !(0, sp.d)(this, Ug)[Ug]) return null;
-            let Mb = null;
-            return (0, sp.d)(this, Cg)[Cg](((eb, Hb) => {
-              const pb = eb.egb();
-              0 !== pb && bb >= 0 && wb >= 0 && bb + wb <= pb && (Mb = new Uint8Array(Hb.buffer, eb.Hgb() + bb, wb))
-            })), Mb
+        const tt = (0, RK.d)(this, QD)[QD];
+        if ((0, RK.d)(this, QD)[QD] = null, null !== tt && tt !== (0, RK.d)(this, aD)[aD]) return null;
+        let jt = 0,
+          bt = null;
+        if ((0, RK.d)(this, TD)[TD](((tt, dt) => {
+            jt = tt.save(), 0 !== jt && (bt = new Uint8Array(dt.buffer, tt.oDt(), tt.rDt()).slice())
+          })), 0 === jt || !bt) return null;
+        const dt = {
+          headLen: jt,
+          editState: bt,
+          givenUp: () => (0, RK.d)(this, WD)[WD] === dt,
+          head: (tt, jt) => {
+            if ((0, RK.d)(this, KD)[KD] !== dt || !(0, RK.d)(this, pD)[pD]) return null;
+            let bt = null;
+            return (0, RK.d)(this, TD)[TD](((dt, qt) => {
+              const Kt = dt.iDt();
+              0 !== Kt && tt >= 0 && jt >= 0 && tt + jt <= Kt && (bt = new Uint8Array(qt.buffer, dt.RDt() + tt, jt))
+            })), bt
           },
           end: () => {
-            if ((0, sp.d)(this, Hg)[Hg] !== eb) return;
-            (0, sp.d)(this, Hg)[Hg] = null, (0, sp.d)(this, pg)[pg] = null, (0, sp.d)(this, Cg)[Cg]((bb => {
-              bb.pgb()
+            if ((0, RK.d)(this, KD)[KD] !== dt) return;
+            (0, RK.d)(this, KD)[KD] = null, (0, RK.d)(this, WD)[WD] = null, (0, RK.d)(this, TD)[TD]((tt => {
+              tt.zDt()
             }));
-            const bb = (0, sp.d)(this, Vg)[Vg];
-            (0, sp.d)(this, Vg)[Vg] = null, "unload" === bb ? (0, sp.d)(this, Lg)[Lg]() : "drop" === bb && (0, sp.d)(this, Ig)[Ig]()
+            const tt = (0, RK.d)(this, DD)[DD];
+            (0, RK.d)(this, DD)[DD] = null, "unload" === tt ? (0, RK.d)(this, CD)[CD]() : "drop" === tt && (0, RK.d)(this, JD)[JD]()
           }
         };
-        return (0, sp.d)(this, Hg)[Hg] = eb, eb
+        return (0, RK.d)(this, KD)[KD] = dt, dt
       }
       askSave() {
-        (0, sp.d)(this, lg)[lg] = (0, sp.d)(this, gg)[gg]
+        (0, RK.d)(this, QD)[QD] = (0, RK.d)(this, aD)[aD]
       }
-      setSpeed(bb) {
-        (0, sp.d)(this, tg)[tg]((wb => {
-          wb.Vgb(bb)
+      setSpeed(tt) {
+        (0, RK.d)(this, ID)[ID]((jt => {
+          jt.lDt(tt)
         }))
       }
-      setCameraMode(bb) {
-        (0, sp.d)(this, tg)[tg]((wb => {
-          wb.ggb(bb)
+      setCameraMode(tt) {
+        (0, RK.d)(this, ID)[ID]((jt => {
+          jt.BDt(tt)
         }))
       }
       close() {
-        (0, sp.d)(this, tg)[tg]((bb => {
-          bb.close()
+        (0, RK.d)(this, ID)[ID]((tt => {
+          tt.close()
         }))
       }
       stop() {
-        (0, sp.d)(this, Mg)[Mg]++, (0, sp.d)(this, Ug)[Ug] && ((0, sp.d)(this, Cg)[Cg]((bb => {
-          bb.close()
-        })), (0, sp.d)(this, kV)[kV]) ? (0, sp.d)(this, Vg)[Vg] = "unload" : (0, sp.d)(this, Lg)[Lg]()
+        (0, RK.d)(this, dD)[dD]++, (0, RK.d)(this, pD)[pD] && ((0, RK.d)(this, TD)[TD]((tt => {
+          tt.close()
+        })), (0, RK.d)(this, tD)[tD]) ? (0, RK.d)(this, DD)[DD] = "unload" : (0, RK.d)(this, CD)[CD]()
       }
     }
 
-    function sg() {
-      (0, sp.d)(this, Ig)[Ig](), (0, sp.d)(this, wg)[wg] || ((0, sp.d)(this, TV)[TV] = null, this.deps.unload())
+    function iD() {
+      (0, RK.d)(this, JD)[JD](), (0, RK.d)(this, bD)[bD] || ((0, RK.d)(this, AW)[AW] = null, this.deps.unload())
     }
 
-    function mg() {
-      (0, sp.d)(this, Cg)[Cg]((bb => {
-        bb.free()
-      })), (0, sp.d)(this, kV)[kV] = null, (0, sp.d)(this, bg)[bg] = null
+    function RD() {
+      (0, RK.d)(this, TD)[TD]((tt => {
+        tt.free()
+      })), (0, RK.d)(this, tD)[tD] = null, (0, RK.d)(this, jD)[jD] = null
     }
-    async function hg(bb, wb) {
-      return await this.deps.staleOr(bb, (() => {}), {
-        beforeReload: wb
-      }) ? "reloading" : Ub.ad.ModuleLoad
-    }
-
-    function zg() {
-      return null !== (0, sp.d)(this, Hg)[Hg] && (0, sp.d)(this, pg)[pg] !== (0, sp.d)(this, Hg)[Hg]
+    async function zD(tt, jt) {
+      return await this.deps.staleOr(tt, (() => {}), {
+        beforeReload: jt
+      }) ? "reloading" : pt.kd.ModuleLoad
     }
 
-    function Xg(bb) {
-      return null === (0, sp.d)(this, Vg)[Vg] && (0, sp.d)(this, Cg)[Cg](bb)
+    function lD() {
+      return null !== (0, RK.d)(this, KD)[KD] && (0, RK.d)(this, WD)[WD] !== (0, RK.d)(this, KD)[KD]
     }
 
-    function xg(bb) {
-      const wb = (0, sp.d)(this, kV)[kV],
-        Mb = (0, sp.d)(this, bg)[bg];
-      return !(!wb || !Mb) && (0, sp.d)(this, Eg)[Eg]((() => {
-        bb(wb, Mb)
+    function BD(tt) {
+      return null === (0, RK.d)(this, DD)[DD] && (0, RK.d)(this, TD)[TD](tt)
+    }
+
+    function YD(tt) {
+      const jt = (0, RK.d)(this, tD)[tD],
+        bt = (0, RK.d)(this, jD)[jD];
+      return !(!jt || !bt) && (0, RK.d)(this, nD)[nD]((() => {
+        tt(jt, bt)
       }))
     }
 
-    function jg(bb) {
-      if ((0, sp.d)(this, wg)[wg]) return !1;
+    function ND(tt) {
+      if ((0, RK.d)(this, bD)[bD]) return !1;
       try {
-        return bb(), !0
-      } catch (wb) {
-        return (0, sp.d)(this, Fg)[Fg](wb), !1
+        return tt(), !0
+      } catch (jt) {
+        return (0, RK.d)(this, oD)[oD](jt), !1
       }
     }
 
-    function Kg(bb) {
-      if (!(bb instanceof WebAssembly.RuntimeError)) throw bb;
-      (0, sp.d)(this, wg)[wg] = !0, (0, sp.d)(this, kV)[kV] = null, (0, sp.d)(this, bg)[bg] = null, (0, sp.d)(this, TV)[TV] = null, this.deps.crash(this.deps.markTrapped(bb)), this.deps.core.nVb(Ub.ad.ModuleTrap)
+    function vD(tt) {
+      if (!(tt instanceof WebAssembly.RuntimeError)) throw tt;
+      (0, RK.d)(this, bD)[bD] = !0, (0, RK.d)(this, tD)[tD] = null, (0, RK.d)(this, jD)[jD] = null, (0, RK.d)(this, AW)[AW] = null, this.deps.crash(this.deps.markTrapped(tt)), this.deps.core.CDt(pt.kd.ModuleTrap)
     }
-    var rg = Mb(7639),
-      Rg = Mb(42699);
-    const Dg = "[bloxd-wasm-client]";
-    const cg = String(PH);
+    var OD = bt(7414),
+      SD = bt(42856);
+    const MD = "[bloxd-wasm-client]";
+    const HD = String(kq);
 
-    function Yg(bb) {
-      return null === bb || bb === cg ? void 0 : bb
+    function cD(tt) {
+      return null === tt || tt === HD ? void 0 : tt
     }
 
-    function Zg(bb) {
-      var wb, Mb, eb, Hb, pb, gb, lb;
-      switch (bb.what) {
-        case Ub.jd.FlyingText: {
-          let wb;
+    function sD(tt) {
+      var jt, bt, dt, qt, Kt, Dt, Qt;
+      switch (tt.what) {
+        case pt.sd.FlyingText: {
+          let jt;
           try {
-            wb = JSON.parse(bb.contentJson)
-          } catch (Lb) {
-            return void console.warn(`${Dg} a replay's flying text isn't JSON`, Lb)
+            jt = JSON.parse(tt.contentJson)
+          } catch (Ct) {
+            return void console.warn(`${MD} a replay's flying text isn't JSON`, Ct)
           }
-          Vb.k.iI("forceFlyingMiddleMessage", {
-            content: wb,
-            Pp: bb.Pp,
-            angle: bb.angle,
-            np: bb.np
+          Wt.k.kC("forceFlyingMiddleMessage", {
+            content: jt,
+            yK: tt.yK,
+            angle: tt.angle,
+            LK: tt.LK
           });
           break
         }
-        case Ub.jd.PlayerKilled:
-          (0, Rg.e)({
+        case pt.sd.PlayerKilled:
+          (0, SD.f)({
             kind: "killed",
             body: {
-              deadEId: null !== (wb = Yg(bb.dead)) && void 0 !== wb ? wb : "",
-              killerEId: Yg(bb.killer),
-              withItem: null !== (Mb = bb.withItem) && void 0 !== Mb ? Mb : "",
-              killstreak: bb.killstreak
+              deadEId: null !== (jt = cD(tt.dead)) && void 0 !== jt ? jt : "",
+              killerEId: cD(tt.killer),
+              withItem: null !== (bt = tt.withItem) && void 0 !== bt ? bt : "",
+              killstreak: tt.killstreak
             }
           });
           break;
-        case Ub.jd.Killfeed:
-          (0, Rg.e)({
+        case pt.sd.Killfeed:
+          (0, SD.f)({
             kind: "custom",
             body: {
               killer: {
-                eId: Yg(bb.killerId),
-                name: null !== (eb = bb.killerName) && void 0 !== eb ? eb : void 0,
-                colour: null !== (Hb = bb.killerColour) && void 0 !== Hb ? Hb : void 0
+                eId: cD(tt.killerId),
+                name: null !== (dt = tt.killerName) && void 0 !== dt ? dt : void 0,
+                colour: null !== (qt = tt.killerColour) && void 0 !== qt ? qt : void 0
               },
               victim: {
-                eId: Yg(bb.victimId),
-                name: null !== (pb = bb.victimName) && void 0 !== pb ? pb : void 0,
-                colour: null !== (gb = bb.victimColour) && void 0 !== gb ? gb : void 0
+                eId: cD(tt.victimId),
+                name: null !== (Kt = tt.victimName) && void 0 !== Kt ? Kt : void 0,
+                colour: null !== (Dt = tt.victimColour) && void 0 !== Dt ? Dt : void 0
               },
-              withItem: null !== (lb = bb.withItem) && void 0 !== lb ? lb : ""
+              withItem: null !== (Qt = tt.withItem) && void 0 !== Qt ? Qt : ""
             }
           })
       }
     }
-    const fg = "[bloxd-wasm-client]";
+    const mD = "[bloxd-wasm-client]";
 
-    function Ag(bb) {
-      if (void 0 === bb || null === bb || "" === bb) return null;
-      const wb = Number(bb);
-      return Number.isInteger(wb) && wb > PH && wb <= 2147483647 ? wb : null
+    function eD(tt) {
+      if (void 0 === tt || null === tt || "" === tt) return null;
+      const jt = Number(tt);
+      return Number.isInteger(jt) && jt > kq && jt <= 2147483647 ? jt : null
     }
 
-    function Wg(bb) {
+    function UD(tt) {
       return {
-        id: Ag(bb.eId),
-        name: "string" === typeof bb.name ? bb.name : null,
-        colour: "string" === typeof bb.colour ? bb.colour : null
+        id: eD(tt.eId),
+        name: "string" === typeof tt.name ? tt.name : null,
+        colour: "string" === typeof tt.colour ? tt.colour : null
       }
     }
 
-    function Jg(bb) {
-      const wb = (0, Hp.m)(le.nc.PlayerKilled, (wb => {
-          var Mb, eb;
-          const Hb = (0, ep.g)(wb);
-          if (!(0, ep.c)(Hb)) return;
+    function GD(tt) {
+      const jt = (0, WK.m)(Qd.kc.PlayerKilled, (jt => {
+          var bt, dt;
+          const qt = (0, KK.i)(jt);
+          if (!(0, KK.d)(qt)) return;
           const {
-            deadEId: pb,
-            killerEId: Vb,
-            withItem: gb,
-            killstreak: lb
-          } = Hb;
-          bb.recordPlayerKilled(null !== (Mb = Ag(pb)) && void 0 !== Mb ? Mb : PH, null !== (eb = Ag(Vb)) && void 0 !== eb ? eb : PH, "number" === typeof lb ? lb : 0, "string" === typeof gb ? gb : "")
+            deadEId: Kt,
+            killerEId: Wt,
+            withItem: Dt,
+            killstreak: Qt
+          } = qt;
+          tt.recordPlayerKilled(null !== (bt = eD(Kt)) && void 0 !== bt ? bt : kq, null !== (dt = eD(Wt)) && void 0 !== dt ? dt : kq, "number" === typeof Qt ? Qt : 0, "string" === typeof Dt ? Dt : "")
         })),
-        Mb = (0, Hp.m)(le.nc.CustomKillfeed, (wb => {
-          const Mb = (0, ep.g)(wb);
-          if (!(0, ep.c)(Mb) || !(0, ep.c)(Mb.killer) || !(0, ep.c)(Mb.victim)) return;
+        bt = (0, WK.m)(Qd.kc.CustomKillfeed, (jt => {
+          const bt = (0, KK.i)(jt);
+          if (!(0, KK.d)(bt) || !(0, KK.d)(bt.killer) || !(0, KK.d)(bt.victim)) return;
           const {
-            killer: eb,
-            victim: Hb,
-            withItem: pb
-          } = Mb;
-          bb.recordKillfeed(Wg(eb), Wg(Hb), "string" === typeof pb ? pb : null)
+            killer: dt,
+            victim: qt,
+            withItem: Kt
+          } = bt;
+          tt.recordKillfeed(UD(dt), UD(qt), "string" === typeof Kt ? Kt : null)
         }));
       return () => {
-        wb(), Mb()
+        jt(), bt()
       }
     }
 
-    function Sg(bb) {
-      let wb = null;
-      const Mb = () => {
+    function xD(tt) {
+      let jt = null;
+      const bt = () => {
         const {
-          enableClipping: Mb,
-          clipDurationSeconds: Hb
-        } = eb.c.get("clientEscMenuOptions"), pb = `${Mb}:${Hb}`;
-        pb !== wb && (wb = pb, bb.recorder.setPrefs(Mb, Hb))
+          enableClipping: bt,
+          clipDurationSeconds: qt
+        } = dt.e.get("clientEscMenuOptions"), Kt = `${bt}:${qt}`;
+        Kt !== jt && (jt = Kt, tt.recorder.setPrefs(bt, qt))
       };
-      return Mb(), (0, Vb.o)("appManagerUpdated|clientEscMenuOptions", Mb)
+      return bt(), (0, Wt.o)("appManagerUpdated|clientEscMenuOptions", bt)
     }
-    const Ng = "replayModule",
-      vg = "recorderModule";
+    const hD = "replayModule",
+      ZD = "recorderModule";
 
-    function Qg(bb, wb, Mb) {
+    function PD(tt, jt, bt) {
       return function() {
-        return bb.isStopped ? Mb : wb(...arguments)
+        return tt.isStopped ? bt : jt(...arguments)
       }
     }
-    const Gg = {
-      open: () => Promise.reject(new Error(NH.b.coreStopped.text)),
+    const uD = {
+      open: () => Promise.reject(new Error(Zq.e.coreStopped.text)),
       replayKey: () => null,
       encode: () => Promise.resolve(null),
       fileHandle: () => null,
       markSaved: () => {}
     };
 
-    function qg() {
-      return Mb.e(77).then((() => Mb(64601)))
+    function gD() {
+      return bt.e(77).then((() => bt(64853)))
     }
 
-    function ag(bb) {
-      (0, NH.e)({
-        text: bb,
+    function XD(tt) {
+      (0, Zq.f)({
+        text: tt,
         type: "Error"
       })
     }
-    class ig {
-      constructor(bb) {
-        this.deps = bb, this.runtime = void 0, this.entityHooks = void 0, this.recordedOptions = void 0, this.stops = void 0, this.activeConn = 0, this.stopped = !1, this.bench = null, this.replay = void 0, this.recorder = void 0, this.freecam = void 0, this.drawn = !1;
+    class ED {
+      constructor(tt) {
+        this.deps = tt, this.runtime = void 0, this.entityHooks = void 0, this.recordedOptions = void 0, this.stops = void 0, this.activeConn = 0, this.stopped = !1, this.bench = null, this.replay = void 0, this.recorder = void 0, this.freecam = void 0, this.drawn = !1;
         const {
-          running: wb,
-          api: eb,
-          core: Hb
-        } = bb, pb = () => bb.memory().buffer, Vb = () => wb.isStopped ? null : wb.rings.cmd, gb = Qg(wb, ((bb, wb) => Hb.QVb(bb, wb)), 0), lb = () => Hb.qVb();
-        let Lb = null;
-        this.replay = new Bg({
+          running: jt,
+          api: dt,
+          core: qt
+        } = tt, Kt = () => tt.memory().buffer, Wt = () => jt.isStopped ? null : jt.rings.cmd, Dt = PD(jt, ((tt, jt) => qt.bDt(tt, jt)), 0), Qt = () => qt.qDt();
+        let Ct = null;
+        this.replay = new rD({
           core: {
-            PVb: Qg(wb, (bb => Hb.PVb(bb)), -1),
-            QVb: gb,
-            qVb: lb,
-            nVb: Qg(wb, (bb => {
-              Hb.nVb(bb)
+            QDt: PD(jt, (tt => qt.QDt(tt)), -1),
+            bDt: Dt,
+            qDt: Qt,
+            CDt: PD(jt, (tt => {
+              qt.CDt(tt)
             }), void 0)
           },
-          coreBuffer: pb,
-          load: async () => (Lb = await Mb.e(78).then((() => Mb(64615))), Lb.loadReplayModule()),
+          coreBuffer: Kt,
+          load: async () => (Ct = await bt.e(78).then((() => bt(64868))), Ct.loadReplayModule()),
           unload: () => {
-            var bb;
-            null === (bb = Lb) || void 0 === bb || bb.unloadReplayModule()
+            var tt;
+            null === (tt = Ct) || void 0 === tt || tt.unloadReplayModule()
           },
-          markTrapped: bb => Lb ? Lb.markReplayTrapped(bb) : new Error(String(bb)),
-          staleOr: (wb, Mb, eb) => bb.staleOr(Ng, wb, Mb, eb),
-          crash: wb => {
-            bb.reportFault(Ng, wb)
+          markTrapped: tt => Ct ? Ct.markReplayTrapped(tt) : new Error(String(tt)),
+          staleOr: (jt, bt, dt) => tt.staleOr(hD, jt, bt, dt),
+          crash: jt => {
+            tt.reportFault(hD, jt)
           }
         });
-        let Ib = null;
-        this.recorder = new XV({
+        let Jt = null;
+        this.recorder = new BW({
           core: {
-            iVb: Qg(wb, (bb => Hb.iVb(bb)), 0),
-            JVb: Qg(wb, (bb => Hb.JVb(bb)), 0),
-            QVb: gb,
-            qVb: lb
+            WDt: PD(jt, (tt => qt.WDt(tt)), 0),
+            wWt: PD(jt, (tt => qt.wWt(tt)), 0),
+            bDt: Dt,
+            qDt: Qt
           },
-          coreCommand: (bb, wb) => {
-            var Mb, eb;
-            return null !== (Mb = null === (eb = Vb()) || void 0 === eb ? void 0 : eb.writeCmd(bb, 0, wb)) && void 0 !== Mb && Mb
+          coreCommand: (tt, jt) => {
+            var bt, dt;
+            return null !== (bt = null === (dt = Wt()) || void 0 === dt ? void 0 : dt.writeCmd(tt, 0, jt)) && void 0 !== bt && bt
           },
-          coreBuffer: pb,
-          load: async () => (Ib = await qg(), Ib.loadRecorderModule()),
+          coreBuffer: Kt,
+          load: async () => (Jt = await gD(), Jt.loadRecorderModule()),
           prefetch: () => {
-            qg().then((bb => bb.prefetchRecorderModule())).catch((bb => {
-              console.warn(`${fg} the recorder module didn't prefetch, so a save loads it:`, bb)
+            gD().then((tt => tt.prefetchRecorderModule())).catch((tt => {
+              console.warn(`${mD} the recorder module didn't prefetch, so a save loads it:`, tt)
             }))
           },
           unload: () => {
-            var bb;
-            null === (bb = Ib) || void 0 === bb || bb.unloadRecorderModule()
+            var tt;
+            null === (tt = Jt) || void 0 === tt || tt.unloadRecorderModule()
           },
-          markTrapped: bb => Ib ? Ib.markRecorderTrapped(bb) : new Error(String(bb)),
+          markTrapped: tt => Jt ? Jt.markRecorderTrapped(tt) : new Error(String(tt)),
           memoryBytes: () => {
-            var bb, wb;
-            return null !== (bb = null === (wb = Ib) || void 0 === wb ? void 0 : wb.recorderMemoryBytes()) && void 0 !== bb ? bb : 0
+            var tt, jt;
+            return null !== (tt = null === (jt = Jt) || void 0 === jt ? void 0 : jt.recorderMemoryBytes()) && void 0 !== tt ? tt : 0
           },
-          staleOr: (wb, Mb) => bb.staleOr(vg, wb, Mb),
-          crash: wb => {
-            bb.reportFault(vg, wb)
+          staleOr: (jt, bt) => tt.staleOr(ZD, jt, bt),
+          crash: jt => {
+            tt.reportFault(ZD, jt)
           },
-          allowed: () => !0 === bb.options.get("canRecordReplays"),
-          failed: bb => {
-            this.runtime.recorder.stopped(), ag(bb)
+          allowed: () => !0 === tt.options.get("canRecordReplays"),
+          failed: tt => {
+            this.runtime.recorder.stopped(), XD(tt)
           },
-          events: (bb, wb) => {
-            this.runtime.recorderEvents(bb, wb)
+          events: (tt, jt) => {
+            this.runtime.recorderEvents(tt, jt)
           },
           beginSave: () => this.replay.beginSave(),
-          givenUp: ag,
+          givenUp: XD,
           unixNow: () => Date.now()
         });
-        const Ob = new dH({
+        const Vt = new Lq({
           core: {
-            KVb: Qg(wb, (bb => Hb.KVb(bb)), 0),
-            RVb: Qg(wb, (() => {
-              Hb.RVb()
+            PWt: PD(jt, (tt => qt.PWt(tt)), 0),
+            gWt: PD(jt, (() => {
+              qt.gWt()
             }), void 0),
-            aF: Qg(wb, (() => Hb.aF()), 0),
-            rVb: Qg(wb, (() => Hb.rVb()), 0)
+            fn: PD(jt, (() => qt.fn()), 0),
+            uWt: PD(jt, (() => qt.uWt()), 0)
           },
-          buffer: pb,
-          apiView: () => eb.apiView,
-          cmd: Vb,
+          buffer: Kt,
+          apiView: () => dt.apiView,
+          cmd: Wt,
           replay: this.replay,
           recorder: this.recorder
         });
-        this.entityHooks = new oV({
-          api: eb,
-          cmd: Vb,
-          loadHook: yV,
-          onError: bb => {
-            console.warn(`${fg} the recorded game's replay hooks:`, bb)
+        this.entityHooks = new wW({
+          api: dt,
+          cmd: Wt,
+          loadHook: fW,
+          onError: tt => {
+            console.warn(`${mD} the recorded game's replay hooks:`, tt)
           }
         });
-        const Ub = new Mp({
-          client: Ob,
-          buffer: pb,
-          setHoldDraws: bb => {
-            wb.setHoldDraws(bb)
+        const pt = new qK({
+          client: Vt,
+          buffer: Kt,
+          setHoldDraws: tt => {
+            jt.setHoldDraws(tt)
           },
-          notify: NH.e,
+          notify: Zq.f,
           onRecorderState: () => {
-            var bb;
-            null === (bb = (0, QH.e)()) || void 0 === bb || bb.recorderChanged()
+            var tt;
+            null === (tt = (0, uq.e)()) || void 0 === tt || tt.recorderChanged()
           },
           onViewerChange: () => {
-            var bb;
-            null === (bb = (0, QH.e)()) || void 0 === bb || bb.viewerChanged()
+            var tt;
+            null === (tt = (0, uq.e)()) || void 0 === tt || tt.viewerChanged()
           },
-          onReplayOption: wb => {
-            ! function(bb, wb) {
-              var Mb, eb;
-              const Hb = le.wb[wb.key];
-              if (void 0 === Hb) return;
-              let pb = null !== (Mb = wb.value) && void 0 !== Mb ? Mb : JSON.parse(JSON.stringify(null !== (eb = rg.b[Hb]) && void 0 !== eb ? eb : null));
-              if (null !== wb.value && wb.key < le.Wb.Environment && "string" === typeof pb) try {
-                pb = JSON.parse(pb)
-              } catch (Vb) {
-                return void console.warn(`${Dg} a replay's ${Hb} isn't JSON`, Vb)
+          onReplayOption: jt => {
+            ! function(tt, jt) {
+              var bt, dt;
+              const qt = Qd.mb[jt.key];
+              if (void 0 === qt) return;
+              let Kt = null !== (bt = jt.value) && void 0 !== bt ? bt : JSON.parse(JSON.stringify(null !== (dt = OD.d[qt]) && void 0 !== dt ? dt : null));
+              if (null !== jt.value && jt.key < Qd.Ob.Environment && "string" === typeof Kt) try {
+                Kt = JSON.parse(Kt)
+              } catch (Wt) {
+                return void console.warn(`${MD} a replay's ${qt} isn't JSON`, Wt)
               }
-              bb.applyNewClientOptions({
-                [Hb]: pb
+              tt.applyNewClientOptions({
+                [qt]: Kt
               })
-            }(bb.options, wb)
+            }(tt.options, jt)
           },
-          onReplayUiEvent: Zg,
-          onReplayOpened: wb => {
-            this.entityHooks.opened((0, Rb.Zb)(wb)), bb.replayShaderPack(wb)
+          onReplayUiEvent: sD,
+          onReplayOpened: jt => {
+            this.entityHooks.opened((0, St._b)(jt)), tt.replayShaderPack(jt)
           },
           meshPending: () => {
-            var bb, Mb;
-            return null !== (bb = null === (Mb = wb.lastHeader) || void 0 === Mb ? void 0 : Mb.renderPending) && void 0 !== bb ? bb : 0
+            var tt, bt;
+            return null !== (tt = null === (bt = jt.lastHeader) || void 0 === bt ? void 0 : bt.renderPending) && void 0 !== tt ? tt : 0
           },
-          viewerOpen: vH.e,
-          download: bb => {
-            (0, JH.f)(bb)
+          viewerOpen: Pq.d,
+          download: tt => {
+            (0, xq.e)(tt)
           }
         });
-        this.runtime = Ub, eb.replay = Ub.sink, (0, QH.s)(Ub);
-        const tb = new gp({
+        this.runtime = pt, dt.replay = pt.sink, (0, uq.r)(pt);
+        const It = new QK({
           live: () => {
-            var bb;
-            return !wb.isStopped && !0 === (null === (bb = Ub.currentViewer) || void 0 === bb ? void 0 : bb.inPlayback)
+            var tt;
+            return !jt.isStopped && !0 === (null === (tt = pt.currentViewer) || void 0 === tt ? void 0 : tt.inPlayback)
           },
-          cmd: Vb,
-          dragScale: Fp
+          cmd: Wt,
+          dragScale: rK
         });
-        this.freecam = tb, (0, QH.p)(tb), this.recordedOptions = function(bb, wb) {
-          const Mb = le.wb,
-            eb = Mb.map(((Mb, eb) => wb.subscribe(Mb, (wb => {
-              bb.setOption(eb, wb)
+        this.freecam = It, (0, uq.o)(It), this.recordedOptions = function(tt, jt) {
+          const bt = Qd.mb,
+            dt = bt.map(((bt, dt) => jt.subscribe(bt, (jt => {
+              tt.setOption(dt, jt)
             }))));
           return {
             sendAll() {
-              bb.setAllOptions(Mb.map((bb => wb.get(bb))))
+              tt.setAllOptions(bt.map((tt => jt.get(tt))))
             },
             stop() {
-              for (const bb of eb) bb()
+              for (const tt of dt) tt()
             }
           }
-        }(Ub.recorder, bb.options), this.stops = [(0, se.m)((bb => {
-          tb.flush();
+        }(pt.recorder, tt.options), this.stops = [(0, Rd.j)((tt => {
+          It.flush();
           try {
-            this.replay.beforeFrame(bb)
-          } catch (wb) {
-            this.deps.reportFault("replayFrame", wb)
+            this.replay.beforeFrame(tt)
+          } catch (jt) {
+            this.deps.reportFault("replayFrame", jt)
           }
-        })), (0, se.A)(((bb, wb) => {
+        })), (0, Rd.v)(((tt, jt) => {
           try {
-            this.recorder.afterFrame(), wb && !this.drawn && (this.drawn = !0, this.recorder.viewDrawn())
-          } catch (Mb) {
-            this.deps.reportFault("recorderFrame", Mb)
+            this.recorder.afterFrame(), jt && !this.drawn && (this.drawn = !0, this.recorder.viewDrawn())
+          } catch (bt) {
+            this.deps.reportFault("recorderFrame", bt)
           }
           try {
-            Ub.afterFrame(bb)
-          } catch (Mb) {
-            this.deps.reportFault("replayRuntime", Mb)
+            pt.afterFrame(tt)
+          } catch (bt) {
+            this.deps.reportFault("replayRuntime", bt)
           }
-        })), Sg(Ub), () => {
+        })), xD(pt), () => {
           this.recordedOptions.stop()
-        }, Jg(Ub.recorder), (0, pp.k)((bb => {
+        }, GD(pt.recorder), (0, DK.k)((tt => {
           let {
-            action: wb,
-            down: Mb
-          } = bb;
-          var eb;
-          Mb && (null === (eb = (0, QH.e)()) || void 0 === eb || eb.keyDown(wb))
+            action: jt,
+            down: bt
+          } = tt;
+          var dt;
+          bt && (null === (dt = (0, uq.e)()) || void 0 === dt || dt.keyDown(jt))
         }))];
-        const Cb = () => {
-          const bb = Ub.currentViewer;
-          return !0 === (null === bb || void 0 === bb ? void 0 : bb.isOpen) ? bb : null
+        const Tt = () => {
+          const tt = pt.currentViewer;
+          return !0 === (null === tt || void 0 === tt ? void 0 : tt.isOpen) ? tt : null
         };
-        (0, SH.g)({
-          open: (bb, wb) => this.open(bb, wb),
+        (0, hq.i)({
+          open: (tt, jt) => this.open(tt, jt),
           replayKey: () => {
-            var bb, wb;
-            return null !== (bb = null === (wb = Cb()) || void 0 === wb ? void 0 : wb.id) && void 0 !== bb ? bb : null
+            var tt, jt;
+            return null !== (tt = null === (jt = Tt()) || void 0 === jt ? void 0 : jt.id) && void 0 !== tt ? tt : null
           },
           saveRefusal: () => {
-            var bb, wb;
-            return null !== (bb = null === (wb = Cb()) || void 0 === wb ? void 0 : wb.saveRefusal) && void 0 !== bb ? bb : null
+            var tt, jt;
+            return null !== (tt = null === (jt = Tt()) || void 0 === jt ? void 0 : jt.saveRefusal) && void 0 !== tt ? tt : null
           },
           encode: () => {
-            var bb, wb;
-            return null !== (bb = null === (wb = Cb()) || void 0 === wb ? void 0 : wb.save()) && void 0 !== bb ? bb : Promise.resolve(null)
+            var tt, jt;
+            return null !== (tt = null === (jt = Tt()) || void 0 === jt ? void 0 : jt.save()) && void 0 !== tt ? tt : Promise.resolve(null)
           },
           fileHandle: () => {
-            var bb, wb;
-            return null !== (bb = null === (wb = Ub.currentViewer) || void 0 === wb ? void 0 : wb.fileHandle) && void 0 !== bb ? bb : null
+            var tt, jt;
+            return null !== (tt = null === (jt = pt.currentViewer) || void 0 === jt ? void 0 : jt.fileHandle) && void 0 !== tt ? tt : null
           },
-          markSaved: (bb, wb) => {
-            var Mb;
-            null === (Mb = Ub.currentViewer) || void 0 === Mb || Mb.markSaved(bb, wb)
+          markSaved: (tt, jt) => {
+            var bt;
+            null === (bt = pt.currentViewer) || void 0 === bt || bt.markSaved(tt, jt)
           }
         })
       }
-      netEvent(bb) {
-        if ("connection" === bb.type)
-          if (bb.phase === Ub.B.Activated) {
-            this.activeConn = bb.conn;
-            const wb = this.deps.sessionInfo(bb.conn);
-            null !== wb && (this.runtime.activated({
-              lobbyType: (0, Db.o)(wb.lobbyName),
-              gameNameWithVariation: wb.gameNameWithVariation,
-              lobbyName: wb.lobbyName
+      netEvent(tt) {
+        if ("connection" === tt.type)
+          if (tt.phase === pt.M.Activated) {
+            this.activeConn = tt.conn;
+            const jt = this.deps.sessionInfo(tt.conn);
+            null !== jt && (this.runtime.activated({
+              lobbyType: (0, Mt.r)(jt.lobbyName),
+              gameNameWithVariation: jt.gameNameWithVariation,
+              lobbyName: jt.lobbyName
             }), this.recordedOptions.sendAll())
-          } else bb.phase !== Ub.B.Left && bb.phase !== Ub.B.Closed || bb.conn !== this.activeConn || (this.activeConn = 0, this.runtime.recorder.closed())
+          } else tt.phase !== pt.M.Left && tt.phase !== pt.M.Closed || tt.conn !== this.activeConn || (this.activeConn = 0, this.runtime.recorder.closed())
       }
       stop() {
         if (!this.stopped) {
           this.stopped = !0;
-          for (const bb of this.stops) bb();
-          this.runtime.end(), this.entityHooks.ended(), this.replay.stop(), this.recorder.dispose(), (0, QH.m)() === this.runtime && (0, QH.s)(null), (0, QH.i)() === this.freecam && (0, QH.p)(null), (0, SH.g)(Gg), null !== this.bench && window.wasmReplayBench === this.bench && (window.wasmReplayBench = void 0)
+          for (const tt of this.stops) tt();
+          this.runtime.end(), this.entityHooks.ended(), this.replay.stop(), this.recorder.dispose(), (0, uq.k)() === this.runtime && (0, uq.r)(null), (0, uq.g)() === this.freecam && (0, uq.o)(null), (0, hq.i)(uD), null !== this.bench && window.wasmReplayBench === this.bench && (window.wasmReplayBench = void 0)
         }
       }
-      async open(bb, wb) {
+      async open(tt, jt) {
         const {
-          running: Mb
+          running: bt
         } = this.deps;
-        if (Mb.isStopped) throw new Error(NH.b.coreStopped.text);
-        if (bb.byteLength > 67108864) throw new Error(NH.b.cantOpen.text);
-        let eb;
+        if (bt.isStopped) throw new Error(Zq.e.coreStopped.text);
+        if (tt.byteLength > 67108864) throw new Error(Zq.e.cantOpen.text);
+        let dt;
         try {
-          eb = await async function(bb) {
-            const wb = await bb.loadViewer();
-            return wb.inPlayback || (0, se.O)().leaveGame(null), wb
+          dt = await async function(tt) {
+            const jt = await tt.loadViewer();
+            return jt.inPlayback || (0, Rd.H)().leaveGame(null), jt
           }(this.runtime)
-        } catch (Hb) {
-          throw console.warn(`${fg} the replay viewer didn't load`, Hb), new Error(NH.b.viewerLoadFailed.text)
+        } catch (qt) {
+          throw console.warn(`${mD} the replay viewer didn't load`, qt), new Error(Zq.e.viewerLoadFailed.text)
         }
-        if (Mb.isStopped) throw new Error(NH.b.coreStopped.text);
-        await eb.open(bb, wb)
+        if (bt.isStopped) throw new Error(Zq.e.coreStopped.text);
+        await dt.open(tt, jt)
       }
     }
-    var ug = Mb(2167);
+    var FD = bt(2085);
 
-    function dg(bb, wb) {
+    function yD(tt, jt) {
       const {
-        aux: Mb,
-        payload: eb
-      } = function(bb) {
+        aux: bt,
+        payload: dt
+      } = function(tt) {
         return {
-          aux: bb.reset ? Ub.bc.ResetFirst : 0,
-          payload: ng(bb.changes)
+          aux: tt.reset ? pt.oc.ResetFirst : 0,
+          payload: kD(tt.changes)
         }
-      }(wb);
-      bb.queueOptions(Mb, eb) && (wb.reset && ug.c.reset(), ug.c.apply(wb.changes))
+      }(jt);
+      tt.queueOptions(bt, dt) && (jt.reset && FD.e.reset(), FD.e.apply(jt.changes))
     }
-    const Pg = new TextEncoder;
+    const LD = new TextEncoder;
 
-    function ng(bb) {
-      const wb = new yg;
-      return Tg(wb, bb), wb.bytes()
+    function kD(tt) {
+      const jt = new fD;
+      return AD(jt, tt), jt.bytes()
     }
-    class yg {
+    class fD {
       constructor() {
         this.buf = new Uint8Array(256), this.view = new DataView(this.buf.buffer), this.len = 0
       }
-      room(bb) {
-        if (this.len + bb <= this.buf.length) return;
-        const wb = new Uint8Array(Math.max(2 * this.buf.length, this.len + bb));
-        wb.set(this.buf.subarray(0, this.len)), this.buf = wb, this.view = new DataView(wb.buffer)
+      room(tt) {
+        if (this.len + tt <= this.buf.length) return;
+        const jt = new Uint8Array(Math.max(2 * this.buf.length, this.len + tt));
+        jt.set(this.buf.subarray(0, this.len)), this.buf = jt, this.view = new DataView(jt.buffer)
       }
-      u8(bb) {
-        this.room(1), this.buf[this.len++] = bb
+      u8(tt) {
+        this.room(1), this.buf[this.len++] = tt
       }
-      tagged(bb, wb, Mb) {
-        this.room(1 + wb), this.buf[this.len++] = bb, 1 === wb ? this.view.setUint8(this.len, Mb) : 2 === wb ? this.view.setUint16(this.len, Mb) : this.view.setUint32(this.len, Mb), this.len += wb
+      tagged(tt, jt, bt) {
+        this.room(1 + jt), this.buf[this.len++] = tt, 1 === jt ? this.view.setUint8(this.len, bt) : 2 === jt ? this.view.setUint16(this.len, bt) : this.view.setUint32(this.len, bt), this.len += jt
       }
-      signed(bb, wb, Mb) {
-        this.room(1 + wb), this.buf[this.len++] = bb, 1 === wb ? this.view.setInt8(this.len, Mb) : 2 === wb ? this.view.setInt16(this.len, Mb) : this.view.setInt32(this.len, Mb), this.len += wb
+      signed(tt, jt, bt) {
+        this.room(1 + jt), this.buf[this.len++] = tt, 1 === jt ? this.view.setInt8(this.len, bt) : 2 === jt ? this.view.setInt16(this.len, bt) : this.view.setInt32(this.len, bt), this.len += jt
       }
-      f64(bb) {
-        this.room(9), this.buf[this.len++] = 203, this.view.setFloat64(this.len, bb), this.len += 8
+      f64(tt) {
+        this.room(9), this.buf[this.len++] = 203, this.view.setFloat64(this.len, tt), this.len += 8
       }
-      raw(bb) {
-        this.room(bb.length), this.buf.set(bb, this.len), this.len += bb.length
+      raw(tt) {
+        this.room(tt.length), this.buf.set(tt, this.len), this.len += tt.length
       }
       bytes() {
         return this.buf.slice(0, this.len)
       }
     }
 
-    function og(bb, wb, Mb, eb, Hb, pb, Vb) {
-      wb < eb ? bb.u8(Mb | wb) : null !== Hb && wb < 256 ? bb.tagged(Hb, 1, wb) : wb < 65536 ? bb.tagged(pb, 2, wb) : bb.tagged(Vb, 4, wb)
+    function wD(tt, jt, bt, dt, qt, Kt, Wt) {
+      jt < dt ? tt.u8(bt | jt) : null !== qt && jt < 256 ? tt.tagged(qt, 1, jt) : jt < 65536 ? tt.tagged(Kt, 2, jt) : tt.tagged(Wt, 4, jt)
     }
 
-    function Tg(bb, wb) {
-      switch (typeof wb) {
+    function AD(tt, jt) {
+      switch (typeof jt) {
         case "undefined":
-          return void bb.raw(kg);
+          return void tt.raw(ta);
         case "boolean":
-          return void bb.u8(wb ? 195 : 194);
+          return void tt.u8(jt ? 195 : 194);
         case "number":
           return void
-          function(bb, wb) {
-            wb >>> 0 === wb ? wb < 128 ? bb.u8(wb) : wb < 256 ? bb.tagged(204, 1, wb) : wb < 65536 ? bb.tagged(205, 2, wb) : bb.tagged(206, 4, wb) : (wb | 0) === wb ? wb >= -32 ? bb.u8(255 & wb) : wb >= -128 ? bb.signed(208, 1, wb) : wb >= -32768 ? bb.signed(209, 2, wb) : bb.signed(210, 4, wb) : bb.f64(wb)
-          }(bb, wb);
+          function(tt, jt) {
+            jt >>> 0 === jt ? jt < 128 ? tt.u8(jt) : jt < 256 ? tt.tagged(204, 1, jt) : jt < 65536 ? tt.tagged(205, 2, jt) : tt.tagged(206, 4, jt) : (jt | 0) === jt ? jt >= -32 ? tt.u8(255 & jt) : jt >= -128 ? tt.signed(208, 1, jt) : jt >= -32768 ? tt.signed(209, 2, jt) : tt.signed(210, 4, jt) : tt.f64(jt)
+          }(tt, jt);
         case "string": {
-          const Mb = Pg.encode(wb);
-          return og(bb, Mb.length, 160, 32, 217, 218, 219), void bb.raw(Mb)
+          const bt = LD.encode(jt);
+          return wD(tt, bt.length, 160, 32, 217, 218, 219), void tt.raw(bt)
         }
         case "object":
           break;
         default:
-          return void bb.u8(192)
+          return void tt.u8(192)
       }
-      if (null === wb) bb.u8(192);
-      else if (Array.isArray(wb)) {
-        og(bb, wb.length, 144, 16, null, 220, 221);
-        for (const Mb of wb) Tg(bb, Mb)
-      } else if (wb instanceof Uint8Array) og(bb, wb.length, 0, 0, 196, 197, 198), bb.raw(wb);
+      if (null === jt) tt.u8(192);
+      else if (Array.isArray(jt)) {
+        wD(tt, jt.length, 144, 16, null, 220, 221);
+        for (const bt of jt) AD(tt, bt)
+      } else if (jt instanceof Uint8Array) wD(tt, jt.length, 0, 0, 196, 197, 198), tt.raw(jt);
       else {
-        const Mb = Object.keys(wb);
-        og(bb, Mb.length, 128, 0, null, 222, 223);
-        for (const eb of Mb) Tg(bb, eb), Tg(bb, wb[eb])
+        const bt = Object.keys(jt);
+        wD(tt, bt.length, 128, 0, null, 222, 223);
+        for (const dt of bt) AD(tt, dt), AD(tt, jt[dt])
       }
     }
-    const kg = new Uint8Array([212, 0, 0]);
-    var bl = Mb(37452),
-      wl = Mb(37528),
-      Ml = Mb(42633),
-      el = Mb(42665),
-      Hl = Mb(2471);
-    const pl = [1e3, 3e3, 9e3];
-    class Vl {
-      constructor(bb) {
-        this.host = bb, this.sets = new Map, this.table = [], this.generation = 0, this.BC = !1
+    const ta = new Uint8Array([212, 0, 0]);
+    var ja = bt(37607),
+      ba = bt(37697),
+      da = bt(42791),
+      qa = bt(42824),
+      Ka = bt(2404);
+    const Wa = [1e3, 3e3, 9e3];
+    class Da {
+      constructor(tt) {
+        this.host = tt, this.sets = new Map, this.table = [], this.generation = 0, this.iI = !1
       }
-      onEvent(bb) {
-        const wb = function(bb) {
-          if (bb.byteLength !== Ub.sd) return null;
-          const wb = new DataView(bb.buffer, bb.byteOffset, bb.byteLength);
+      onEvent(tt) {
+        const jt = function(tt) {
+          if (tt.byteLength !== pt.Dd) return null;
+          const jt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
           return {
-            want: wb.getUint16(0, !0),
-            release: wb.getUint16(2, !0)
+            want: jt.getUint16(0, !0),
+            release: jt.getUint16(2, !0)
           }
-        }(bb);
-        wb && !this.BC && (wb.release !== Ub.vd && this.release(wb.release), wb.want !== Ub.vd && this.want(wb.want))
+        }(tt);
+        jt && !this.iI && (jt.release !== pt.Fd && this.release(jt.release), jt.want !== pt.Fd && this.want(jt.want))
       }
-      reset(bb) {
-        if (!this.BC) {
-          for (const [bb, wb] of this.sets) "ready" === wb.state && this.releaseAll(wb.distinct), this.sets.delete(bb);
-          this.table = bb, this.generation++
+      reset(tt) {
+        if (!this.iI) {
+          for (const [tt, jt] of this.sets) "ready" === jt.state && this.releaseAll(jt.distinct), this.sets.delete(tt);
+          this.table = tt, this.generation++
         }
       }
       dispose() {
-        if (this.BC) return;
-        this.BC = !0, this.generation++, this.table = [];
-        const bb = [...this.sets.values()];
+        if (this.iI) return;
+        this.iI = !0, this.generation++, this.table = [];
+        const tt = [...this.sets.values()];
         this.sets.clear();
-        let wb = null;
-        for (const eb of bb)
-          for (const bb of "ready" === eb.state ? eb.distinct : []) try {
-            this.host.bpb(bb)
-          } catch (Mb) {
-            wb ??= {
-              error: Mb
+        let jt = null;
+        for (const dt of tt)
+          for (const tt of "ready" === dt.state ? dt.distinct : []) try {
+            this.host.TKt(tt)
+          } catch (bt) {
+            jt ??= {
+              error: bt
             }
           }
-        if (wb) throw wb.error
+        if (jt) throw jt.error
       }
-      isReady(bb) {
-        var wb;
-        return "ready" === (null === (wb = this.sets.get(bb)) || void 0 === wb ? void 0 : wb.state)
+      isReady(tt) {
+        var jt;
+        return "ready" === (null === (jt = this.sets.get(tt)) || void 0 === jt ? void 0 : jt.state)
       }
-      want(bb) {
-        const wb = this.sets.get(bb);
-        if ("loading" === (null === wb || void 0 === wb ? void 0 : wb.state)) return wb.wanted = !0, void this.capAnswer(bb, wb);
-        if ("ready" === (null === wb || void 0 === wb ? void 0 : wb.state)) return void this.host.sendReady(ll(bb, wb.images, wb.size));
-        const Mb = this.table[bb];
-        if (!Mb || 1 !== Mb.urls.length && Mb.urls.length !== le.jc.CubeFaces) return this.host.sendReady(Ll(bb)), void this.host.onLoadFailed(bb, "", new Error(`no image set ${bb}`));
-        const eb = {
+      want(tt) {
+        const jt = this.sets.get(tt);
+        if ("loading" === (null === jt || void 0 === jt ? void 0 : jt.state)) return jt.wanted = !0, void this.capAnswer(tt, jt);
+        if ("ready" === (null === jt || void 0 === jt ? void 0 : jt.state)) return void this.host.sendReady(Qa(tt, jt.images, jt.size));
+        const bt = this.table[tt];
+        if (!bt || 1 !== bt.urls.length && bt.urls.length !== Qd.fc.CubeFaces) return this.host.sendReady(Ca(tt)), void this.host.onLoadFailed(tt, "", new Error(`no image set ${tt}`));
+        const dt = {
           state: "loading",
           wanted: !0
         };
-        this.sets.set(bb, eb), this.load(bb, Mb, eb, this.generation, 0), this.capAnswer(bb, eb)
+        this.sets.set(tt, dt), this.load(tt, bt, dt, this.generation, 0), this.capAnswer(tt, dt)
       }
-      capAnswer(bb, wb) {
+      capAnswer(tt, jt) {
         this.host.wait(4e3, (() => {
-          this.sets.get(bb) === wb && wb.wanted && this.host.sendReady(Ll(bb))
+          this.sets.get(tt) === jt && jt.wanted && this.host.sendReady(Ca(tt))
         }))
       }
-      load(bb, wb, Mb, eb, Hb) {
-        const pb = [...new Set(wb.urls)];
-        Promise.allSettled(pb.map((bb => this.host.loadImage(bb, wb.orientation)))).then((Vb => {
-          const gb = Vb.flatMap((bb => "fulfilled" === bb.status ? [bb.value] : [])),
-            lb = eb === this.generation && this.sets.get(bb) === Mb,
-            Lb = Vb.findIndex((bb => "rejected" === bb.status));
-          if (!lb || !Mb.wanted) return this.BC ? void this.releaseAfterDispose(gb.map(gl)) : (this.releaseAll(gb.map(gl)), void(lb && this.sets.delete(bb)));
-          Lb < 0 ? this.loaded(bb, wb, pb, gb) : (this.releaseAll(gb.map(gl)), this.host.sendReady(Ll(bb)), Hb < pl.length ? this.host.wait(pl[Hb], (() => {
-            eb === this.generation && this.sets.get(bb) === Mb && (Mb.wanted ? this.load(bb, wb, Mb, eb, Hb + 1) : this.sets.delete(bb))
-          })) : (this.sets.delete(bb), this.host.onLoadFailed(bb, pb[Lb], Vb[Lb].reason)))
+      load(tt, jt, bt, dt, qt) {
+        const Kt = [...new Set(jt.urls)];
+        Promise.allSettled(Kt.map((tt => this.host.loadImage(tt, jt.orientation)))).then((Wt => {
+          const Dt = Wt.flatMap((tt => "fulfilled" === tt.status ? [tt.value] : [])),
+            Qt = dt === this.generation && this.sets.get(tt) === bt,
+            Ct = Wt.findIndex((tt => "rejected" === tt.status));
+          if (!Qt || !bt.wanted) return this.iI ? void this.releaseAfterDispose(Dt.map(aa)) : (this.releaseAll(Dt.map(aa)), void(Qt && this.sets.delete(tt)));
+          Ct < 0 ? this.loaded(tt, jt, Kt, Dt) : (this.releaseAll(Dt.map(aa)), this.host.sendReady(Ca(tt)), qt < Wa.length ? this.host.wait(Wa[qt], (() => {
+            dt === this.generation && this.sets.get(tt) === bt && (bt.wanted ? this.load(tt, jt, bt, dt, qt + 1) : this.sets.delete(tt))
+          })) : (this.sets.delete(tt), this.host.onLoadFailed(tt, Kt[Ct], Wt[Ct].reason)))
         }))
       }
-      loaded(bb, wb, Mb, eb) {
-        const [Hb] = eb, pb = [Hb.width, Hb.height], Vb = eb.every((bb => bb.width === pb[0] && bb.height === pb[1])), gb = wb.urls.length === le.jc.CubeFaces;
-        if (!Vb || pb[0] <= 0 || pb[1] <= 0 || pb[0] > 65535 || pb[1] > 65535 || gb && pb[0] !== pb[1]) {
-          this.releaseAll(eb.map(gl)), this.sets.delete(bb), this.host.sendReady(Ll(bb));
-          const Mb = eb.map((bb => `${bb.width}x${bb.height}`));
-          return void this.host.onLoadFailed(bb, wb.urls[0], new Error(`set ${bb}'s images can't make its texture: ${Mb.join(", ")}`))
+      loaded(tt, jt, bt, dt) {
+        const [qt] = dt, Kt = [qt.width, qt.height], Wt = dt.every((tt => tt.width === Kt[0] && tt.height === Kt[1])), Dt = jt.urls.length === Qd.fc.CubeFaces;
+        if (!Wt || Kt[0] <= 0 || Kt[1] <= 0 || Kt[0] > 65535 || Kt[1] > 65535 || Dt && Kt[0] !== Kt[1]) {
+          this.releaseAll(dt.map(aa)), this.sets.delete(tt), this.host.sendReady(Ca(tt));
+          const bt = dt.map((tt => `${tt.width}x${tt.height}`));
+          return void this.host.onLoadFailed(tt, jt.urls[0], new Error(`set ${tt}'s images can't make its texture: ${bt.join(", ")}`))
         }
-        const lb = wb.urls.map((bb => eb[Mb.indexOf(bb)].id)),
-          Lb = eb.map(gl);
-        this.sets.set(bb, {
+        const Qt = jt.urls.map((tt => dt[bt.indexOf(tt)].id)),
+          Ct = dt.map(aa);
+        this.sets.set(tt, {
           state: "ready",
-          images: lb,
-          distinct: Lb,
-          size: pb
-        }), this.host.sendReady(ll(bb, lb, pb))
+          images: Qt,
+          distinct: Ct,
+          size: Kt
+        }), this.host.sendReady(Qa(tt, Qt, Kt))
       }
-      release(bb) {
-        const wb = this.sets.get(bb);
-        "loading" === (null === wb || void 0 === wb ? void 0 : wb.state) ? wb.wanted = !1: "ready" === (null === wb || void 0 === wb ? void 0 : wb.state) && (this.releaseAll(wb.distinct), this.sets.delete(bb))
+      release(tt) {
+        const jt = this.sets.get(tt);
+        "loading" === (null === jt || void 0 === jt ? void 0 : jt.state) ? jt.wanted = !1: "ready" === (null === jt || void 0 === jt ? void 0 : jt.state) && (this.releaseAll(jt.distinct), this.sets.delete(tt))
       }
-      releaseAll(bb) {
-        for (const wb of bb) this.host.bpb(wb)
+      releaseAll(tt) {
+        for (const jt of tt) this.host.TKt(jt)
       }
-      releaseAfterDispose(bb) {
-        for (const wb of bb) try {
-          this.host.bpb(wb)
+      releaseAfterDispose(tt) {
+        for (const jt of tt) try {
+          this.host.TKt(jt)
         } catch {}
       }
     }
 
-    function gl(bb) {
-      return bb.id
+    function aa(tt) {
+      return tt.id
     }
 
-    function ll(bb, wb, Mb) {
-      const eb = new Uint8Array(le.jc.SkyImagesReadyBytes),
-        Hb = new DataView(eb.buffer);
-      return Hb.setUint16(0, bb, !0), Hb.setUint16(2, wb.length, !0), Hb.setUint16(4, Mb[0], !0), Hb.setUint16(6, Mb[1], !0), wb.slice(0, le.jc.CubeFaces).forEach(((bb, wb) => {
-        Hb.setUint32(8 + 4 * wb, bb, !0)
-      })), eb
+    function Qa(tt, jt, bt) {
+      const dt = new Uint8Array(Qd.fc.SkyImagesReadyBytes),
+        qt = new DataView(dt.buffer);
+      return qt.setUint16(0, tt, !0), qt.setUint16(2, jt.length, !0), qt.setUint16(4, bt[0], !0), qt.setUint16(6, bt[1], !0), jt.slice(0, Qd.fc.CubeFaces).forEach(((tt, jt) => {
+        qt.setUint32(8 + 4 * jt, tt, !0)
+      })), dt
     }
 
-    function Ll(bb) {
-      const wb = new Uint8Array(le.jc.SkyImagesReadyBytes),
-        Mb = new DataView(wb.buffer);
-      return Mb.setUint16(0, bb, !0), Mb.setUint16(2, le.jc.Failed, !0), wb
+    function Ca(tt) {
+      const jt = new Uint8Array(Qd.fc.SkyImagesReadyBytes),
+        bt = new DataView(jt.buffer);
+      return bt.setUint16(0, tt, !0), bt.setUint16(2, Qd.fc.Failed, !0), jt
     }
-    let Il = Promise.resolve();
-    async function Ol(bb, wb) {
-      let Mb;
+    let Ja = Promise.resolve();
+    async function Va(tt, jt) {
+      let bt;
       try {
-        Mb = await (0, Hl.C)(bb)
-      } catch (pb) {
-        throw new Ml.c("fetch", bb, {
-          cause: pb
+        bt = await (0, Ka.G)(tt)
+      } catch (Kt) {
+        throw new da.d("fetch", tt, {
+          cause: Kt
         })
       }
-      const eb = Il.then((() => async function(bb, wb) {
-        const Mb = new Blob([bb.slice()]);
-        let eb = await createImageBitmap(Mb, {
+      const dt = Ja.then((() => async function(tt, jt) {
+        const bt = new Blob([tt.slice()]);
+        let dt = await createImageBitmap(bt, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
-          imageOrientation: wb
+          imageOrientation: jt
         });
-        const Hb = 1024 / Math.max(eb.width, eb.height);
-        if (Hb < 1) {
-          const bb = eb;
+        const qt = 1024 / Math.max(dt.width, dt.height);
+        if (qt < 1) {
+          const tt = dt;
           try {
-            eb = await createImageBitmap(bb, {
-              resizeWidth: Math.max(1, Math.round(bb.width * Hb)),
-              resizeHeight: Math.max(1, Math.round(bb.height * Hb)),
+            dt = await createImageBitmap(tt, {
+              resizeWidth: Math.max(1, Math.round(tt.width * qt)),
+              resizeHeight: Math.max(1, Math.round(tt.height * qt)),
               resizeQuality: "high",
               premultiplyAlpha: "none",
               colorSpaceConversion: "none"
             })
           } finally {
-            bb.close()
+            tt.close()
           }
         }
-        return eb
-      }(Mb, wb)));
-      let Hb;
-      Il = eb.catch((() => {}));
+        return dt
+      }(bt, jt)));
+      let qt;
+      Ja = dt.catch((() => {}));
       try {
-        Hb = await eb
-      } catch (pb) {
-        throw new Ml.c("decode", bb, {
-          cause: pb
+        qt = await dt
+      } catch (Kt) {
+        throw new da.d("decode", tt, {
+          cause: Kt
         })
       }
       return {
-        id: (0, Ml.o)(Hb),
-        width: Hb.width,
-        height: Hb.height
+        id: (0, da.p)(qt),
+        width: qt.width,
+        height: qt.height
       }
     }
-    var Ul = Mb(2380),
-      tl = Mb(35144),
-      Cl = Mb(40577);
-    const El = Ul.f.length,
-      Fl = new Set([...Ul.f, "earth"]);
+    var pa = bt(2316),
+      Ia = bt(35256),
+      Ta = bt(40715);
+    const na = pa.h.length,
+      oa = new Set([...pa.h, "earth"]);
 
-    function Bl(bb) {
-      const wb = [],
-        Mb = [],
-        eb = (bb, eb) => {
-          if ("custom" === eb.type) {
-            Mb.push({
-              id: bb,
-              kind: le.jc.KindCustom,
-              set: wb.length,
+    function ra(tt) {
+      const jt = [],
+        bt = [],
+        dt = (tt, dt) => {
+          if ("custom" === dt.type) {
+            bt.push({
+              id: tt,
+              kind: Qd.fc.KindCustom,
+              set: jt.length,
               earth: null
             });
-            const Hb = [eb.px, eb.py, eb.pz, eb.nx, eb.ny, eb.nz];
-            wb.push({
-              urls: (0, Cl.d)(Hb),
+            const qt = [dt.px, dt.py, dt.pz, dt.nx, dt.ny, dt.nz];
+            jt.push({
+              urls: (0, Ta.h)(qt),
               orientation: "none"
             })
-          } else Mb.push({
-            id: bb,
-            kind: le.jc.KindEarth,
+          } else bt.push({
+            id: tt,
+            kind: Qd.fc.KindEarth,
             set: 0,
-            earth: eb
+            earth: dt
           })
         };
-      Ul.f.forEach(((wb, Mb) => {
-        var Hb;
-        eb(Mb, null !== (Hb = sl(bb[wb])) && void 0 !== Hb ? Hb : tl.n[wb])
+      pa.h.forEach(((jt, bt) => {
+        var qt;
+        dt(bt, null !== (qt = ia(tt[jt])) && void 0 !== qt ? qt : Ia.n[jt])
       }));
-      const Hb = sl(bb.earth);
-      "earth" === (null === Hb || void 0 === Hb ? void 0 : Hb.type) && eb(El, Hb);
-      const pb = new TextEncoder,
-        Vb = [],
-        gb = [];
-      for (const [tb, Cb] of Object.entries(bb)) {
-        const bb = Fl.has(tb) ? null : sl(Cb);
-        if (null === bb) continue;
-        const wb = pb.encode(tb);
-        wb.length > 255 ? gb.push(`Ignoring texture pack skybox ${tb}, whose name is over 255 bytes`) : Vb.length === le.jc.MaxAdded ? gb.push(`Ignoring texture pack skybox ${tb}, past the ${le.jc.MaxAdded} skies a pack can add`) : (Vb.push(wb), eb(le.jc.AddedId, bb))
+      const qt = ia(tt.earth);
+      "earth" === (null === qt || void 0 === qt ? void 0 : qt.type) && dt(na, qt);
+      const Kt = new TextEncoder,
+        Wt = [],
+        Dt = [];
+      for (const [It, Tt] of Object.entries(tt)) {
+        const tt = oa.has(It) ? null : ia(Tt);
+        if (null === tt) continue;
+        const jt = Kt.encode(It);
+        jt.length > 255 ? Dt.push(`Ignoring texture pack skybox ${It}, whose name is over 255 bytes`) : Wt.length === Qd.fc.MaxAdded ? Dt.push(`Ignoring texture pack skybox ${It}, past the ${Qd.fc.MaxAdded} skies a pack can add`) : (Wt.push(jt), dt(Qd.fc.AddedId, tt))
       }
-      const lb = wb.length;
-      wb.push({
-        urls: tl.f.map((bb => tl.i + bb)),
+      const Qt = jt.length;
+      jt.push({
+        urls: Ia.d.map((tt => Ia.g + tt)),
         orientation: "none"
-      }), wb.push({
-        urls: [tl.j],
+      }), jt.push({
+        urls: [Ia.j],
         orientation: "flipY"
-      }), wb.push({
-        urls: [tl.b],
+      }), jt.push({
+        urls: [Ia.b],
         orientation: "flipY"
       });
-      const Lb = le.jc.SkyTableHeaderBytes + Mb.length * le.jc.SkyTableEntryBytes,
-        Ib = new Uint8Array(Lb + Vb.reduce(((bb, wb) => bb + 1 + wb.length), 0)),
-        Ob = new DataView(Ib.buffer);
-      Ob.setUint16(0, lb, !0), Ob.setUint16(2, lb + 1, !0), Ob.setUint16(4, lb + 2, !0), Ob.setUint16(6, Mb.length, !0), Mb.forEach(((bb, wb) => {
-        const Mb = le.jc.SkyTableHeaderBytes + wb * le.jc.SkyTableEntryBytes;
-        Ob.setUint16(Mb, bb.id, !0), Ob.setUint8(Mb + 2, bb.kind);
-        const eb = Mb + 4;
-        bb.earth ? function(bb, wb, Mb) {
-          const eb = bb;
-          let Hb = 0,
-            pb = 0;
-          for (const [Vb, gb] of ml) {
-            const bb = eb[Vb];
-            "number" === typeof bb && Number.isFinite(bb) && (wb.setFloat32(Mb + 4 * gb, bb, !0), Hb |= 1 << gb)
+      const Ct = Qd.fc.SkyTableHeaderBytes + bt.length * Qd.fc.SkyTableEntryBytes,
+        Jt = new Uint8Array(Ct + Wt.reduce(((tt, jt) => tt + 1 + jt.length), 0)),
+        Vt = new DataView(Jt.buffer);
+      Vt.setUint16(0, Qt, !0), Vt.setUint16(2, Qt + 1, !0), Vt.setUint16(4, Qt + 2, !0), Vt.setUint16(6, bt.length, !0), bt.forEach(((tt, jt) => {
+        const bt = Qd.fc.SkyTableHeaderBytes + jt * Qd.fc.SkyTableEntryBytes;
+        Vt.setUint16(bt, tt.id, !0), Vt.setUint8(bt + 2, tt.kind);
+        const dt = bt + 4;
+        tt.earth ? function(tt, jt, bt) {
+          const dt = tt;
+          let qt = 0,
+            Kt = 0;
+          for (const [Wt, Dt] of Ra) {
+            const tt = dt[Wt];
+            "number" === typeof tt && Number.isFinite(tt) && (jt.setFloat32(bt + 4 * Dt, tt, !0), qt |= 1 << Dt)
           }
-          for (const [Vb, gb, lb] of hl) {
-            const bb = eb[Vb];
-            Array.isArray(bb) && 3 === bb.length && bb.every((bb => "number" === typeof bb && Number.isFinite(bb))) && (bb.forEach(((bb, eb) => {
-              wb.setFloat32(Mb + lb + 4 * eb, bb, !0)
-            })), Hb |= gb)
+          for (const [Wt, Dt, Qt] of za) {
+            const tt = dt[Wt];
+            Array.isArray(tt) && 3 === tt.length && tt.every((tt => "number" === typeof tt && Number.isFinite(tt))) && (tt.forEach(((tt, dt) => {
+              jt.setFloat32(bt + Qt + 4 * dt, tt, !0)
+            })), qt |= Dt)
           }
-          zl.forEach(((bb, pb) => {
-            let [Vb, gb] = bb;
-            const lb = eb[Vb];
-            "number" === typeof lb && Number.isFinite(lb) && (wb.setFloat32(Mb + le.x.CameraOffsetAt + 4 * pb, lb, !0), Hb |= gb)
+          la.forEach(((tt, Kt) => {
+            let [Wt, Dt] = tt;
+            const Qt = dt[Wt];
+            "number" === typeof Qt && Number.isFinite(Qt) && (jt.setFloat32(bt + Qd.s.CameraOffsetAt + 4 * Kt, Qt, !0), qt |= Dt)
           }));
-          for (const [Vb, gb] of Xl) {
-            const bb = eb[Vb];
-            null !== bb && void 0 !== bb && (Hb |= gb, bb && (pb |= gb >>> 14))
+          for (const [Wt, Dt] of Ba) {
+            const tt = dt[Wt];
+            null !== tt && void 0 !== tt && (qt |= Dt, tt && (Kt |= Dt >>> 14))
           }
-          wb.setUint32(Mb + le.x.PresentAt, Hb, !0), wb.setUint8(Mb + le.x.FlagsAt, pb)
-        }(bb.earth, Ob, eb) : Ob.setUint16(eb, bb.set, !0)
+          jt.setUint32(bt + Qd.s.PresentAt, qt, !0), jt.setUint8(bt + Qd.s.FlagsAt, Kt)
+        }(tt.earth, Vt, dt) : Vt.setUint16(dt, tt.set, !0)
       }));
-      let Ub = Lb;
-      for (const tb of Vb) Ib[Ub] = tb.length, Ib.set(tb, Ub + 1), Ub += 1 + tb.length;
+      let pt = Ct;
+      for (const It of Wt) Jt[pt] = It.length, Jt.set(It, pt + 1), pt += 1 + It.length;
       return {
-        payload: Ib,
-        sets: wb,
-        leftOut: gb
+        payload: Jt,
+        sets: jt,
+        leftOut: Dt
       }
     }
 
-    function sl(bb) {
-      if ("object" !== typeof bb || null === bb) return null;
-      const wb = bb;
-      if ("earth" === wb.type) return bb;
-      return "custom" === wb.type && ["px", "py", "pz", "nx", "ny", "nz"].every((bb => {
-        const Mb = wb[bb];
-        return "string" === typeof Mb && Mb.length > 0
-      })) ? bb : null
+    function ia(tt) {
+      if ("object" !== typeof tt || null === tt) return null;
+      const jt = tt;
+      if ("earth" === jt.type) return tt;
+      return "custom" === jt.type && ["px", "py", "pz", "nx", "ny", "nz"].every((tt => {
+        const bt = jt[tt];
+        return "string" === typeof bt && bt.length > 0
+      })) ? tt : null
     }
-    const ml = [
-        ["inclination", le.x.Inclination],
-        ["turbidity", le.x.Turbidity],
-        ["luminance", le.x.Luminance],
-        ["rayleigh", le.x.Rayleigh],
-        ["mieCoefficient", le.x.MieCoefficient],
-        ["mieDirectionalG", le.x.MieDirectionalG],
-        ["distance", le.x.Distance],
-        ["azimuth", le.x.Azimuth]
+    const Ra = [
+        ["inclination", Qd.s.Inclination],
+        ["turbidity", Qd.s.Turbidity],
+        ["luminance", Qd.s.Luminance],
+        ["rayleigh", Qd.s.Rayleigh],
+        ["mieCoefficient", Qd.s.MieCoefficient],
+        ["mieDirectionalG", Qd.s.MieDirectionalG],
+        ["distance", Qd.s.Distance],
+        ["azimuth", Qd.s.Azimuth]
       ],
-      hl = [
-        ["sunPosition", le.x.SunPosition, le.x.SunPositionAt],
-        ["up", le.x.Up, le.x.UpAt],
-        ["vertexTint", le.x.VertexTint, le.x.VertexTintAt]
+      za = [
+        ["sunPosition", Qd.s.SunPosition, Qd.s.SunPositionAt],
+        ["up", Qd.s.Up, Qd.s.UpAt],
+        ["vertexTint", Qd.s.VertexTint, Qd.s.VertexTintAt]
       ],
-      zl = [
-        ["xCameraOffset", le.x.CameraOffsetX],
-        ["yCameraOffset", le.x.CameraOffsetY],
-        ["zCameraOffset", le.x.CameraOffsetZ]
+      la = [
+        ["xCameraOffset", Qd.s.CameraOffsetX],
+        ["yCameraOffset", Qd.s.CameraOffsetY],
+        ["zCameraOffset", Qd.s.CameraOffsetZ]
       ],
-      Xl = [
-        ["useSunPosition", le.x.UseSunPosition],
-        ["dithering", le.x.Dithering],
-        ["infiniteDistance", le.x.InfiniteDistance]
+      Ba = [
+        ["useSunPosition", Qd.s.UseSunPosition],
+        ["dithering", Qd.s.Dithering],
+        ["infiniteDistance", Qd.s.InfiniteDistance]
       ];
 
-    function xl(bb, wb, Mb) {
-      const eb = new Kl({
-        writeCmd: bb,
-        warn: wb,
-        followPack: jl(Mb, wb)
+    function Ya(tt, jt, bt) {
+      const dt = new va({
+        writeCmd: tt,
+        warn: jt,
+        followPack: Na(bt, jt)
       });
-      return eb.start(), eb
+      return dt.start(), dt
     }
 
-    function jl(bb, wb) {
-      return Mb => {
-        let eb = () => {};
-        const Hb = bb((bb => {
-          eb(), eb = () => {}, null !== bb ? eb = bb.subscribe((bb => {
-            Mb(function(bb, wb, Mb) {
-              if ("object" !== typeof bb || null === bb) return null;
-              const eb = bb.skyBoxes;
-              if ("object" !== typeof eb || null === eb) return null;
-              if ("player" === wb) return eb;
-              return Object.fromEntries(Object.entries(eb).filter((bb => {
-                let [wb, eb] = bb;
-                return !! function(bb) {
-                  if ("object" !== typeof bb || null === bb) return !1;
-                  return "earth" === bb.type || Object.entries(bb).every((bb => {
-                    let [wb, Mb] = bb;
-                    return "type" === wb || ("" === (eb = Mb) || null !== function(bb) {
-                      var wb, Mb, eb;
-                      return "string" !== typeof bb ? null : null !== (wb = null === (Mb = rl.exec(bb)) || void 0 === Mb || null === (eb = Mb.groups) || void 0 === eb ? void 0 : eb.base64) && void 0 !== wb ? wb : null
-                    }(eb));
-                    var eb
+    function Na(tt, jt) {
+      return bt => {
+        let dt = () => {};
+        const qt = tt((tt => {
+          dt(), dt = () => {}, null !== tt ? dt = tt.subscribe((tt => {
+            bt(function(tt, jt, bt) {
+              if ("object" !== typeof tt || null === tt) return null;
+              const dt = tt.skyBoxes;
+              if ("object" !== typeof dt || null === dt) return null;
+              if ("player" === jt) return dt;
+              return Object.fromEntries(Object.entries(dt).filter((tt => {
+                let [jt, dt] = tt;
+                return !! function(tt) {
+                  if ("object" !== typeof tt || null === tt) return !1;
+                  return "earth" === tt.type || Object.entries(tt).every((tt => {
+                    let [jt, bt] = tt;
+                    return "type" === jt || ("" === (dt = bt) || null !== function(tt) {
+                      var jt, bt, dt;
+                      return "string" !== typeof tt ? null : null !== (jt = null === (bt = Oa.exec(tt)) || void 0 === bt || null === (dt = bt.groups) || void 0 === dt ? void 0 : dt.base64) && void 0 !== jt ? jt : null
+                    }(dt));
+                    var dt
                   }))
-                }(eb) || (Mb(`Ignoring texture pack skybox ${wb}, whose faces are not all data URLs`, null), !1)
+                }(dt) || (bt(`Ignoring texture pack skybox ${jt}, whose faces are not all data URLs`, null), !1)
               })))
-            }(bb.pack, null === bb.gameSource ? "player" : "customGame", wb))
-          })) : Mb(null)
+            }(tt.pack, null === tt.gameSource ? "player" : "customGame", jt))
+          })) : bt(null)
         }));
         return () => {
-          Hb(), eb()
+          qt(), dt()
         }
       }
     }
-    class Kl {
-      constructor(bb) {
-        var wb, Mb, eb;
-        this.host = bb, this.loader = void 0, this.wait = void 0, this.queue = [], this.written = null, this.stopFollowing = () => {}, this.BC = !1, this.wait = null !== (wb = bb.wait) && void 0 !== wb ? wb : (bb, wb) => {
-          setTimeout(wb, bb)
-        }, this.loader = new Vl({
-          loadImage: null !== (Mb = bb.loadImage) && void 0 !== Mb ? Mb : Ol,
-          bpb: null !== (eb = bb.bpb) && void 0 !== eb ? eb : Ml.p,
-          sendReady: bb => {
+    class va {
+      constructor(tt) {
+        var jt, bt, dt;
+        this.host = tt, this.loader = void 0, this.wait = void 0, this.queue = [], this.written = null, this.stopFollowing = () => {}, this.iI = !1, this.wait = null !== (jt = tt.wait) && void 0 !== jt ? jt : (tt, jt) => {
+          setTimeout(jt, tt)
+        }, this.loader = new Da({
+          loadImage: null !== (bt = tt.loadImage) && void 0 !== bt ? bt : Va,
+          TKt: null !== (dt = tt.TKt) && void 0 !== dt ? dt : da.s,
+          sendReady: tt => {
             this.queue.push({
-              kind: le.jc.SkyImagesReady,
-              payload: bb
+              kind: Qd.fc.SkyImagesReady,
+              payload: tt
             })
           },
-          onLoadFailed: (wb, Mb, eb) => {
-            bb.warn(`sky image set ${wb} (${Mb}) didn't load: the last sky stays`, eb)
+          onLoadFailed: (jt, bt, dt) => {
+            tt.warn(`sky image set ${jt} (${bt}) didn't load: the last sky stays`, dt)
           },
           wait: this.wait
         })
       }
       start() {
-        this.wait(el.b, (() => {
+        this.wait(qa.c, (() => {
           null === this.written && this.write({})
-        })), this.stopFollowing = this.host.followPack((bb => {
-          this.write(null !== bb && void 0 !== bb ? bb : {})
+        })), this.stopFollowing = this.host.followPack((tt => {
+          this.write(null !== tt && void 0 !== tt ? tt : {})
         }))
       }
-      onEvent(bb) {
-        this.loader.onEvent(bb)
+      onEvent(tt) {
+        this.loader.onEvent(tt)
       }
       drain() {
         if (0 === this.queue.length) return;
-        let bb = 0;
-        for (; bb < this.queue.length && this.host.writeCmd(this.queue[bb].kind, 0, this.queue[bb].payload);) bb++;
-        bb > 0 && this.queue.splice(0, bb)
+        let tt = 0;
+        for (; tt < this.queue.length && this.host.writeCmd(this.queue[tt].kind, 0, this.queue[tt].payload);) tt++;
+        tt > 0 && this.queue.splice(0, tt)
       }
       dispose() {
-        this.BC = !0, this.stopFollowing(), this.queue = [], this.loader.dispose()
+        this.iI = !0, this.stopFollowing(), this.queue = [], this.loader.dispose()
       }
-      write(bb) {
-        if (this.BC) return;
-        const wb = Bl(bb);
-        if (!(this.written && (Mb = this.written, eb = wb, Mb.payload.length === eb.payload.length && Mb.payload.every(((bb, wb) => bb === eb.payload[wb])) && Mb.sets.length === eb.sets.length && Mb.sets.every(((bb, wb) => {
-            const Mb = eb.sets[wb];
-            return bb.orientation === Mb.orientation && bb.urls.length === Mb.urls.length && bb.urls.every(((bb, wb) => bb === Mb.urls[wb]))
+      write(tt) {
+        if (this.iI) return;
+        const jt = ra(tt);
+        if (!(this.written && (bt = this.written, dt = jt, bt.payload.length === dt.payload.length && bt.payload.every(((tt, jt) => tt === dt.payload[jt])) && bt.sets.length === dt.sets.length && bt.sets.every(((tt, jt) => {
+            const bt = dt.sets[jt];
+            return tt.orientation === bt.orientation && tt.urls.length === bt.urls.length && tt.urls.every(((tt, jt) => tt === bt.urls[jt]))
           }))))) {
-          var Mb, eb;
-          for (const bb of wb.leftOut) this.host.warn(bb, null);
-          this.written = wb, this.loader.reset(wb.sets), this.queue = this.queue.filter((bb => bb.kind !== le.jc.SkyImagesReady)), this.queue.push({
-            kind: le.jc.SkyTable,
-            payload: wb.payload
+          var bt, dt;
+          for (const tt of jt.leftOut) this.host.warn(tt, null);
+          this.written = jt, this.loader.reset(jt.sets), this.queue = this.queue.filter((tt => tt.kind !== Qd.fc.SkyImagesReady)), this.queue.push({
+            kind: Qd.fc.SkyTable,
+            payload: jt.payload
           })
         }
       }
     }
-    const rl = /^data:[\w.+/-]*;base64,(?<base64>[A-Za-z0-9+/]*={0,2})$/;
-    var Rl = Mb(3042),
-      Dl = Mb(3037),
-      cl = Mb(328),
-      Yl = Mb(211),
-      Zl = Mb(4037),
-      fl = Mb(4050),
-      Al = Mb(303),
-      Wl = Mb(309),
-      Jl = Mb(4137),
-      Sl = Mb(4171),
-      Nl = Mb(4183),
-      vl = Mb(126),
-      Ql = Mb(4260),
-      Gl = Mb(4252),
-      ql = Mb(361),
-      al = Mb(42525);
-    class il {
+    const Oa = /^data:[\w.+/-]*;base64,(?<base64>[A-Za-z0-9+/]*={0,2})$/;
+    var Sa = bt(2941),
+      Ma = bt(2939),
+      Ha = bt(277),
+      ca = bt(171),
+      sa = bt(3923),
+      ma = bt(3930),
+      ea = bt(253),
+      Ua = bt(261),
+      Ga = bt(4006),
+      xa = bt(4031),
+      ha = bt(4037),
+      Za = bt(92),
+      Pa = bt(4108),
+      ua = bt(4102),
+      ga = bt(319),
+      Xa = bt(42690);
+    class Ea {
       constructor() {
-        this.id = null, this.sentMs = null, this.roundTripMs = null, this.stopReplies = void 0, this.stopReplies = (0, Hp.m)(Ae.J, (bb => {
-          this.onReply((0, ep.d)(Ae.J, bb), performance.now())
+        this.id = null, this.sentMs = null, this.roundTripMs = null, this.stopReplies = void 0, this.stopReplies = (0, WK.m)(Ud.N, (tt => {
+          this.onReply((0, KK.f)(Ud.N, tt), performance.now())
         }))
       }
-      onFrame(bb, wb) {
-        null === this.id ? this.id = bb : bb !== this.id && (this.id = bb, this.sentMs = document.hidden ? null : wb)
+      onFrame(tt, jt) {
+        null === this.id ? this.id = tt : tt !== this.id && (this.id = tt, this.sentMs = document.hidden ? null : jt)
       }
       onVisibilityChange() {
         this.sentMs = null
       }
-      onReply(bb, wb) {
-        bb === this.id && null !== this.sentMs && (this.roundTripMs = Math.round(wb - this.sentMs), this.sentMs = null)
+      onReply(tt, jt) {
+        tt === this.id && null !== this.sentMs && (this.roundTripMs = Math.round(jt - this.sentMs), this.sentMs = null)
       }
       take() {
-        const bb = this.roundTripMs;
-        return this.roundTripMs = null, bb
+        const tt = this.roundTripMs;
+        return this.roundTripMs = null, tt
       }
       stop() {
         this.stopReplies()
       }
     }
-    class ul {
+    class Fa {
       constructor() {
         this.sampled = 0, this.timed = 0, this.frameUs = 0, this.primed = !1, this.windowTimed = 0, this.windowUs = 0
       }
-      onFrame(bb, wb, Mb, eb) {
-        const Hb = bb - this.sampled >>> 0,
-          pb = wb - this.timed >>> 0,
-          Vb = Mb - this.frameUs >>> 0,
-          gb = this.primed;
-        return this.sampled = bb, this.timed = wb, this.frameUs = Mb, this.primed = !0, !(!gb || Hb > 64 || pb > 64) && (eb && Vb <= 1e6 * pb && (this.windowTimed += pb, this.windowUs += Vb), eb && Hb > 0)
+      onFrame(tt, jt, bt, dt) {
+        const qt = tt - this.sampled >>> 0,
+          Kt = jt - this.timed >>> 0,
+          Wt = bt - this.frameUs >>> 0,
+          Dt = this.primed;
+        return this.sampled = tt, this.timed = jt, this.frameUs = bt, this.primed = !0, !(!Dt || qt > 64 || Kt > 64) && (dt && Wt <= 1e6 * Kt && (this.windowTimed += Kt, this.windowUs += Wt), dt && qt > 0)
       }
       reset() {}
       snapshotAndReset() {
-        const bb = this.windowTimed > 0 ? this.windowUs / this.windowTimed / 1e3 : null;
+        const tt = this.windowTimed > 0 ? this.windowUs / this.windowTimed / 1e3 : null;
         return this.windowTimed = 0, this.windowUs = 0, {
-          passMs: bb,
+          passMs: tt,
           submitToDoneMs: null
         }
       }
     }
-    const dl = {
+    const ya = {
       lagP50Ms: null,
       lagP90Ms: null
     };
-    class Pl {
+    class La {
       constructor() {
         this.samples = new Float64Array(4096), this.count = 0
       }
-      add(bb, wb) {
-        const Mb = Math.min(4096, this.count + wb);
-        this.samples.fill(bb, this.count, Mb), this.count = Mb
+      add(tt, jt) {
+        const bt = Math.min(4096, this.count + jt);
+        this.samples.fill(tt, this.count, bt), this.count = bt
       }
       clear() {
         this.count = 0
       }
       take() {
-        const bb = this.count;
-        if (this.count = 0, bb < 30) return dl;
-        const wb = this.samples.subarray(0, bb).sort(),
-          Mb = Mb => wb[Math.min(bb - 1, Math.floor(Mb * bb))];
+        const tt = this.count;
+        if (this.count = 0, tt < 30) return ya;
+        const jt = this.samples.subarray(0, tt).sort(),
+          bt = bt => jt[Math.min(tt - 1, Math.floor(bt * tt))];
         return {
-          lagP50Ms: Mb(.5),
-          lagP90Ms: Mb(.9)
+          lagP50Ms: bt(.5),
+          lagP90Ms: bt(.9)
         }
       }
     }
-    class nl {
+    class ka {
       constructor() {
-        this.word = 0, this.lagUs = 0, this.primed = !1, this.lags = new Pl
+        this.word = 0, this.lagUs = 0, this.primed = !1, this.lags = new La
       }
-      onFrame(bb, wb) {
-        const Mb = bb.headerWord(le.L.Pacing),
-          eb = bb.headerWord(le.L.PacingLagUs),
-          Hb = (Mb >>> le.hb.LagsShift) - (this.word >>> le.hb.LagsShift) & le.hb.CountMask,
-          pb = Hb > 0 ? (eb - this.lagUs >>> 0) / Hb / 1e3 : 0,
-          Vb = this.primed && Hb <= 64 && pb <= 6e4;
-        this.word = Mb, this.lagUs = eb, this.primed = !0, Vb && wb && Hb > 0 && 0 !== (Mb & le.hb.Defaulted) && this.lags.add(pb, Hb)
+      onFrame(tt, jt) {
+        const bt = tt.headerWord(Qd.I.Pacing),
+          dt = tt.headerWord(Qd.I.PacingLagUs),
+          qt = (bt >>> Qd.W.LagsShift) - (this.word >>> Qd.W.LagsShift) & Qd.W.CountMask,
+          Kt = qt > 0 ? (dt - this.lagUs >>> 0) / qt / 1e3 : 0,
+          Wt = this.primed && qt <= 64 && Kt <= 6e4;
+        this.word = bt, this.lagUs = dt, this.primed = !0, Wt && jt && qt > 0 && 0 !== (bt & Qd.W.Defaulted) && this.lags.add(Kt, qt)
       }
       onJoin() {
         this.lags.clear()
       }
-      snapshotAndReset(bb) {
-        return bb ? this.lags.take() : (this.lags.clear(), dl)
+      snapshotAndReset(tt) {
+        return tt ? this.lags.take() : (this.lags.clear(), ya)
       }
     }
-    var yl = Mb(4124),
-      ol = Mb(35276),
-      Tl = Mb(4139),
-      kl = Mb(42567),
-      bL = Mb(35270),
-      wL = Mb(4054),
-      ML = Mb(4145);
-    const eL = {
+    var fa = bt(3997),
+      wa = bt(35394),
+      Aa = bt(4012),
+      tQ = bt(42728),
+      jQ = bt(35386),
+      bQ = bt(3938),
+      dQ = bt(4017);
+    const qQ = {
       none: !0,
       compatibility_mode: !0,
       not_requested: !1,
@@ -7648,799 +7648,799 @@ export const modules = {
       _unloaded: null
     };
 
-    function HL(bb) {
-      return new pL(bb)
+    function KQ(tt) {
+      return new WQ(tt)
     }
-    class pL {
-      constructor(bb) {
-        this.shell = bb, this.tracker = new fl.b, this.gpu = new ul, this.pacing = new nl, this.timers = [], this.inGameAtLastFlush = !1, this.hasFlushedSinceConnect = !1, this.sendsDropped = 0, this.pendingLightFailures = 0, this.unsentPage = null, this.game = null, this.fpsSpanStartMs = -1, this.fpsFrames = 0, this.fpsOverTime = null, this.firstSpanFps = null, this.initialFps = null, this.ping = new il, this.pacedCpuMs = 0, this.sendsStartMs = -1, this.sendsEndMs = -1, this.frameDebug = null, this.mainStall = new yl.b(this.tracker, ((bb, wb, Mb, eb) => {
-          this.shell.mainStalled(bb, wb, Mb, eb)
-        }), (bb => this.shell.sZ(bb))), this.onVisibility = () => {
+    class WQ {
+      constructor(tt) {
+        this.shell = tt, this.tracker = new ma.c, this.gpu = new Fa, this.pacing = new ka, this.timers = [], this.inGameAtLastFlush = !1, this.hasFlushedSinceConnect = !1, this.sendsDropped = 0, this.pendingLightFailures = 0, this.unsentPage = null, this.game = null, this.fpsSpanStartMs = -1, this.fpsFrames = 0, this.fpsOverTime = null, this.firstSpanFps = null, this.initialFps = null, this.ping = new Ea, this.pacedCpuMs = 0, this.sendsStartMs = -1, this.sendsEndMs = -1, this.frameDebug = null, this.mainStall = new fa.c(this.tracker, ((tt, jt, bt, dt) => {
+          this.shell.mainStalled(tt, jt, bt, dt)
+        }), (tt => this.shell.Zm(tt))), this.onVisibility = () => {
           this.tracker.onVisibilityChange(), this.ping.onVisibilityChange(), this.mainStall.reset(), !document.hidden && this.fpsSpanStartMs >= 0 && (this.fpsFrames = 0, this.fpsSpanStartMs = performance.now())
         }, this.onBeforeUnload = () => {
           this.mainStall.unloading()
-        }, (0, ol.d)(bb.backend, bb.canvas, bb.adapterVendor), this.tracker.start((() => !bb.inGame()), this.gpu, "wasm"), document.addEventListener("visibilitychange", this.onVisibility), window.addEventListener("beforeunload", this.onBeforeUnload), (0, wL.c)("wasm", (() => {
+        }, (0, wa.b)(tt.backend, tt.canvas, tt.adapterVendor), this.tracker.start((() => !tt.inGame()), this.gpu, "wasm"), document.addEventListener("visibilitychange", this.onVisibility), window.addEventListener("beforeunload", this.onBeforeUnload), (0, bQ.d)("wasm", (() => {
           const {
-            n: wb,
-            sampleCount: Mb
-          } = (0, kl.e)();
-          return `${bb.backend}, quality steps aim at up to ${ML.d.target.maxFps} fps, pixel n ${wb}, msaa ${Mb}`
-        }), (wb => {
-          wb.setLoadCounts(bb.readLoadCounts), this.frameDebug = wb
+            n: jt,
+            sampleCount: bt
+          } = (0, tQ.e)();
+          return `${tt.backend}, quality steps aim at up to ${dQ.b.target.maxFps} fps, pixel n ${jt}, msaa ${bt}`
+        }), (jt => {
+          jt.setLoadCounts(tt.readLoadCounts), this.frameDebug = jt
         })), this.timers.push(setInterval((() => {
           this.flush(), this.fpsOverTime = null, this.initialFps = null
         }), 1e4), setInterval((() => {
           this.followGame() && this.shell.canSend() && (this.hasFlushedSinceConnect || (this.flush(), this.hasFlushedSinceConnect = !0))
         }), 250))
       }
-      animationFrame(bb) {
-        var wb;
-        this.mainStall.animationFrame(), this.tracker.onAnimationFrame(bb), null === (wb = this.frameDebug) || void 0 === wb || wb.animationFrame()
+      animationFrame(tt) {
+        var jt;
+        this.mainStall.animationFrame(), this.tracker.onAnimationFrame(tt), null === (jt = this.frameDebug) || void 0 === jt || jt.animationFrame()
       }
-      sendsWent(bb, wb, Mb) {
-        this.ping.onFrame(bb.headerWord(le.L.PingSent), wb), this.sendsStartMs = wb, this.sendsEndMs = Mb
+      sendsWent(tt, jt, bt) {
+        this.ping.onFrame(tt.headerWord(Qd.I.PingSent), jt), this.sendsStartMs = jt, this.sendsEndMs = bt
       }
-      frameRan(bb, wb, Mb, eb) {
-        var Hb;
-        this.ping.onFrame(bb.headerWord(le.L.PingSent), Mb);
-        const pb = this.tracker;
-        this.pacing.onFrame(bb, pb.isSampling());
-        const Vb = bb.headerWord(le.L.TickUs) / 1e3 + (0, se.R)();
-        var gb;
-        (pb.Wm(Vb), null === (Hb = this.frameDebug) || void 0 === Hb || Hb.wasmFrame(bb, wb, Mb, eb, pb.isSampling(), Vb), null !== this.game) && (null === (gb = this.frameDebug) || void 0 === gb || gb.inGame());
-        const lb = this.sendsStartMs >= wb ? this.sendsEndMs - this.sendsStartMs : 0,
-          Lb = Math.max(0, Mb - wb - Vb - lb);
-        if ("drawn" !== eb) return void("paced" === eb ? (this.pacedCpuMs += Lb, this.mainStall.paced()) : "skipped" === eb && this.mainStall.reset());
-        this.followGame(), this.mainStall.drawn(wb), pb.onFrameStart(wb);
-        this.gpu.onFrame(bb.headerWord(le.L.GpuSampled), bb.headerWord(le.L.GpuTimed), bb.headerWord(le.L.GpuFrameUs), pb.isSampling()) && pb.onGpuSampleStarted(), pb.onFrameCpu(Lb + this.pacedCpuMs), this.pacedCpuMs = 0, this.countFpsFrame(wb)
+      frameRan(tt, jt, bt, dt) {
+        var qt;
+        this.ping.onFrame(tt.headerWord(Qd.I.PingSent), bt);
+        const Kt = this.tracker;
+        this.pacing.onFrame(tt, Kt.isSampling());
+        const Wt = tt.headerWord(Qd.I.TickUs) / 1e3 + (0, Rd.I)();
+        var Dt;
+        (Kt.nB(Wt), null === (qt = this.frameDebug) || void 0 === qt || qt.wasmFrame(tt, jt, bt, dt, Kt.isSampling(), Wt), null !== this.game) && (null === (Dt = this.frameDebug) || void 0 === Dt || Dt.inGame());
+        const Qt = this.sendsStartMs >= jt ? this.sendsEndMs - this.sendsStartMs : 0,
+          Ct = Math.max(0, bt - jt - Wt - Qt);
+        if ("drawn" !== dt) return void("paced" === dt ? (this.pacedCpuMs += Ct, this.mainStall.paced()) : "skipped" === dt && this.mainStall.reset());
+        this.followGame(), this.mainStall.drawn(jt), Kt.onFrameStart(jt);
+        this.gpu.onFrame(tt.headerWord(Qd.I.GpuSampled), tt.headerWord(Qd.I.GpuTimed), tt.headerWord(Qd.I.GpuFrameUs), Kt.isSampling()) && Kt.onGpuSampleStarted(), Kt.onFrameCpu(Ct + this.pacedCpuMs), this.pacedCpuMs = 0, this.countFpsFrame(jt)
       }
       framePaced() {
-        var bb;
-        this.mainStall.paced(), null === (bb = this.frameDebug) || void 0 === bb || bb.wasmPeekPaced(this.tracker.isSampling())
+        var tt;
+        this.mainStall.paced(), null === (tt = this.frameDebug) || void 0 === tt || tt.wasmPeekPaced(this.tracker.isSampling())
       }
       stop() {
-        for (const bb of this.timers) clearInterval(bb);
+        for (const tt of this.timers) clearInterval(tt);
         this.timers.length = 0, document.removeEventListener("visibilitychange", this.onVisibility), window.removeEventListener("beforeunload", this.onBeforeUnload), this.mainStall.stop(), this.ping.stop(), this.tracker.limiterTelemetry.stop()
       }
       followGame() {
-        const bb = this.shell.joinedGame();
-        if (bb !== this.game) {
-          var wb;
-          if (this.game = bb, null !== bb) null === (wb = this.frameDebug) || void 0 === wb || wb.joined();
+        const tt = this.shell.joinedGame();
+        if (tt !== this.game) {
+          var jt;
+          if (this.game = tt, null !== tt) null === (jt = this.frameDebug) || void 0 === jt || jt.joined();
           this.tracker.snapshotAndReset(), this.pacing.onJoin(), this.hasFlushedSinceConnect = !1, this.inGameAtLastFlush = !1, this.fpsSpanStartMs = -1, this.fpsFrames = 0, this.pacedCpuMs = 0, this.firstSpanFps = null, this.fpsOverTime = null, this.initialFps = null, this.mainStall.reset()
         }
-        return null !== bb
+        return null !== tt
       }
-      countFpsFrame(bb) {
+      countFpsFrame(tt) {
         if (this.fpsSpanStartMs < 0) {
           if (!this.shell.inGame()) return;
-          this.fpsSpanStartMs = bb
+          this.fpsSpanStartMs = tt
         }
         this.fpsFrames++;
-        const wb = bb - this.fpsSpanStartMs;
-        if (!(wb < Nl.b)) {
+        const jt = tt - this.fpsSpanStartMs;
+        if (!(jt < ha.e)) {
           if (!document.hidden) {
-            const bb = 1e3 * this.fpsFrames / wb;
-            this.firstSpanFps ??= bb, this.initialFps = this.firstSpanFps, this.fpsOverTime = bb
+            const tt = 1e3 * this.fpsFrames / jt;
+            this.firstSpanFps ??= tt, this.initialFps = this.firstSpanFps, this.fpsOverTime = tt
           }
-          this.fpsFrames = 0, this.fpsSpanStartMs = bb
+          this.fpsFrames = 0, this.fpsSpanStartMs = tt
         }
       }
       flush() {
-        const bb = this.followGame(),
+        const tt = this.followGame(),
           {
-            cpuFrameMs: wb,
-            refreshHz: Mb,
-            cpuBottleneck: Hb,
-            frameIntervalCv: pb,
-            ...Vb
+            cpuFrameMs: jt,
+            refreshHz: bt,
+            cpuBottleneck: qt,
+            frameIntervalCv: Kt,
+            ...Wt
           } = this.tracker.snapshotAndReset(),
-          gb = this.shell.inGame(),
-          lb = gb && this.inGameAtLastFlush,
-          Lb = lb ? Vb : (0, Zl.f)(Vb),
-          Ib = this.pacing.snapshotAndReset(lb);
-        if (this.inGameAtLastFlush = gb, this.pendingLightFailures += this.shell.takeFailedMeshJobs(), !bb || !this.shell.canSend()) return;
-        const Ob = performance.now(),
-          tb = (0, Sl.v)((0, Sl.s)(Ob), this.unsentPage),
-          Eb = function(bb, wb, Mb, Hb, pb, Vb, gb, lb) {
-            var Lb, Ib, Ob, Ub, tb;
-            const Cb = {},
+          Dt = this.shell.inGame(),
+          Qt = Dt && this.inGameAtLastFlush,
+          Ct = Qt ? Wt : (0, sa.e)(Wt),
+          Jt = this.pacing.snapshotAndReset(Qt);
+        if (this.inGameAtLastFlush = Dt, this.pendingLightFailures += this.shell.takeFailedMeshJobs(), !tt || !this.shell.canSend()) return;
+        const Vt = performance.now(),
+          It = (0, xa.z)((0, xa.v)(Vt), this.unsentPage),
+          nt = function(tt, jt, bt, qt, Kt, Wt, Dt, Qt) {
+            var Ct, Jt, Vt, pt, It;
+            const Tt = {},
               {
-                canvas: Eb
-              } = bb,
-              Fb = (0, Jl.k)({
-                refreshHz: wb.refreshHz,
-                msaa: bb.msaa(),
-                autoMsaaOff: (0, bL.c)()
+                canvas: nt
+              } = tt,
+              ot = (0, Ga.i)({
+                refreshHz: jt.refreshHz,
+                msaa: tt.msaa(),
+                autoMsaaOff: (0, jQ.c)()
               });
-            for (const Bb of (0, Dl.g)()) {
-              const sb = Bb.name;
-              let mb;
-              if ((0, cl.E)(sb)) mb = (0, Sl.b)(sb);
-              else if ((0, Sl.i)(sb)) mb = lb[sb];
-              else if ((0, Jl.l)(sb)) mb = Fb[sb];
-              else switch (sb) {
+            for (const rt of (0, Ma.i)()) {
+              const it = rt.name;
+              let Rt;
+              if ((0, Ha.C)(it)) Rt = (0, xa.e)(it);
+              else if ((0, xa.j)(it)) Rt = Qt[it];
+              else if ((0, Ga.l)(it)) Rt = ot[it];
+              else switch (it) {
                 case "fps":
-                  mb = Hb;
+                  Rt = qt;
                   break;
-                case "Vl":
-                  mb = pb;
+                case "Wa":
+                  Rt = Kt;
                   break;
-                case "Ul":
-                  mb = (0, Tl.B)((0, kl.e)().n);
+                case "Ja":
+                  Rt = (0, Aa.x)((0, tQ.e)().n);
                   break;
-                case "tl":
-                  mb = Math.max(Eb.width, Eb.height);
+                case "Va":
+                  Rt = Math.max(nt.width, nt.height);
                   break;
-                case "Cl":
-                  mb = Math.min(Eb.width, Eb.height);
+                case "pa":
+                  Rt = Math.min(nt.width, nt.height);
                   break;
-                case "El":
-                  mb = navigator.hardwareConcurrency || null;
+                case "Ia":
+                  Rt = navigator.hardwareConcurrency || null;
                   break;
-                case "Fl":
-                  mb = (0, Op.getWebGpuSupported)();
+                case "Ta":
+                  Rt = (0, pK.getWebGpuSupported)();
                   break;
-                case "Bl":
-                  mb = null === bb.fallbackReason ? null : eL[bb.fallbackReason];
+                case "na":
+                  Rt = null === tt.fallbackReason ? null : qQ[tt.fallbackReason];
                   break;
-                case "sl":
-                  mb = wb.cpuFrameMs;
+                case "oa":
+                  Rt = jt.cpuFrameMs;
                   break;
-                case "ml":
-                  mb = wb.refreshHz;
+                case "ra":
+                  Rt = jt.refreshHz;
                   break;
-                case "hl":
-                  mb = wb.cpuBottleneck;
+                case "ia":
+                  Rt = jt.cpuBottleneck;
                   break;
-                case "zl":
-                  mb = wb.frameIntervalCv;
+                case "Ra":
+                  Rt = jt.frameIntervalCv;
                   break;
-                case "Xl":
-                  mb = wb.frameMs;
+                case "za":
+                  Rt = jt.frameMs;
                   break;
-                case "xl":
-                  mb = wb.tickMs;
+                case "la":
+                  Rt = jt.tickMs;
                   break;
-                case "cl":
-                  mb = wb.mainBusyShare;
+                case "Sa":
+                  Rt = jt.mainBusyShare;
                   break;
-                case "Yl":
-                  mb = wb.mainProbeDelayMs;
+                case "Ma":
+                  Rt = jt.mainProbeDelayMs;
                   break;
-                case "jl":
-                  mb = wb.longAnimationFramesPerMin;
+                case "Ba":
+                  Rt = jt.longAnimationFramesPerMin;
                   break;
-                case "Kl":
-                  mb = wb.longAnimationFrameTimeShare;
+                case "Ya":
+                  Rt = jt.longAnimationFrameTimeShare;
                   break;
-                case "rl":
-                  mb = wb.longAnimationFrameScriptShare;
+                case "Na":
+                  Rt = jt.longAnimationFrameScriptShare;
                   break;
-                case "Rl":
-                  mb = wb.framesOver50msPerMin;
+                case "va":
+                  Rt = jt.framesOver50msPerMin;
                   break;
-                case "Dl":
-                  mb = wb.framesOver100msPerMin;
+                case "Oa":
+                  Rt = jt.framesOver100msPerMin;
                   break;
-                case "Zl":
-                  mb = wb.gpuPassMs;
+                case "Ha":
+                  Rt = jt.gpuPassMs;
                   break;
-                case "fl":
-                  mb = wb.gpuSubmitToDoneMs;
+                case "ca":
+                  Rt = jt.gpuSubmitToDoneMs;
                   break;
-                case "Al":
-                  mb = Mb.lagP50Ms;
+                case "sa":
+                  Rt = bt.lagP50Ms;
                   break;
-                case "Wl":
-                  mb = Mb.lagP90Ms;
+                case "ma":
+                  Rt = bt.lagP90Ms;
                   break;
-                case "Pl":
-                  mb = (0, Rl.j)(Vb);
+                case "ya":
+                  Rt = (0, Sa.f)(Wt);
                   break;
-                case "Ol":
-                  mb = gb;
+                case "Ca":
+                  Rt = Dt;
                   break;
-                case "Jl":
-                case "Sl":
-                case "Nl":
-                case "vl":
-                case "Ql":
-                case "Gl":
-                case "ql":
-                case "al":
-                case "il":
-                case "ul":
-                case "dl":
-                case "nl":
-                case "yl":
-                case "ol":
-                case "Tl":
-                  mb = null;
+                case "ea":
+                case "Ua":
+                case "Ga":
+                case "xa":
+                case "ha":
+                case "Pa":
+                case "ua":
+                case "ga":
+                case "Xa":
+                case "Ea":
+                case "Fa":
+                case "La":
+                case "ka":
+                case "fa":
+                case "wa":
+                  Rt = null;
                   break;
-                case "UL":
-                  mb = (0, Op.getPlatformType)();
+                case "VQ":
+                  Rt = (0, pK.getPlatformType)();
                   break;
-                case "tL":
-                  mb = (0, Op.getGpuVendor)();
+                case "pQ":
+                  Rt = (0, pK.getGpuVendor)();
                   break;
-                case "CL":
-                  mb = al.b[bb.backend];
+                case "IQ":
+                  Rt = Xa.b[tt.backend];
                   break;
-                case "EL":
-                  mb = (0, vl.e)();
+                case "TQ":
+                  Rt = (0, Za.b)();
                   break;
-                case "FL":
-                  mb = (0, Op.getOperatingSystem)();
+                case "nQ":
+                  Rt = (0, pK.getOperatingSystem)();
                   break;
-                case "BL":
-                  mb = (0, Op.getTrafficSource)();
+                case "oQ":
+                  Rt = (0, pK.getTrafficSource)();
                   break;
-                case "sL":
-                  mb = null !== (Lb = eb.c.get("gameEntrySource")) && void 0 !== Lb ? Lb : Yl.f;
+                case "rQ":
+                  Rt = null !== (Ct = dt.e.get("gameEntrySource")) && void 0 !== Ct ? Ct : ca.d;
                   break;
-                case "mL":
-                  mb = null !== (Ib = wb.frameLimiter) && void 0 !== Ib ? Ib : Yl.f;
+                case "iQ":
+                  Rt = null !== (Jt = jt.frameLimiter) && void 0 !== Jt ? Jt : ca.d;
                   break;
-                case "hL":
-                  mb = (0, Al.k)();
+                case "RQ":
+                  Rt = (0, ea.h)();
                   break;
-                case "zL":
-                  mb = null !== (Ob = (0, Wl.e)()) && void 0 !== Ob ? Ob : Yl.f;
+                case "zQ":
+                  Rt = null !== (Vt = (0, Ua.b)()) && void 0 !== Vt ? Vt : ca.d;
                   break;
-                case "XL":
-                  mb = (0, Al.d)(Eb.width, Eb.height);
+                case "lQ":
+                  Rt = (0, ea.b)(nt.width, nt.height);
                   break;
-                case "xL":
-                  mb = (0, Dl.j)(-(new Date).getTimezoneOffset());
+                case "BQ":
+                  Rt = (0, Ma.k)(-(new Date).getTimezoneOffset());
                   break;
-                case "cL":
-                  mb = null !== (Ub = bb.fallbackReason) && void 0 !== Ub ? Ub : Yl.f;
+                case "MQ":
+                  Rt = null !== (pt = tt.fallbackReason) && void 0 !== pt ? pt : ca.d;
                   break;
-                case "fL":
-                  mb = "ready";
+                case "mQ":
+                  Rt = "ready";
                   break;
-                case "AL":
-                  mb = (0, Op.getSoftwareRenderer)();
+                case "eQ":
+                  Rt = (0, pK.getSoftwareRenderer)();
                   break;
-                case "KL":
-                  mb = (0, Ql.c)();
+                case "NQ":
+                  Rt = (0, Pa.d)();
                   break;
-                case "rL":
-                  mb = (0, Gl.d)().replayState;
+                case "vQ":
+                  Rt = (0, ua.e)().replayState;
                   break;
-                case "RL":
-                  mb = (0, Gl.d)().replaySelection;
+                case "OQ":
+                  Rt = (0, ua.e)().replaySelection;
                   break;
-                case "DL":
-                  mb = null !== bb.shaderPackReach() ? "true" : "false";
+                case "SQ":
+                  Rt = null !== tt.shaderPackReach() ? "true" : "false";
                   break;
-                case "WL":
-                  mb = null !== (tb = bb.shaderPackReach()) && void 0 !== tb && tb.sceneDepth ? "true" : "false";
+                case "UQ":
+                  Rt = null !== (It = tt.shaderPackReach()) && void 0 !== It && It.sceneDepth ? "true" : "false";
                   break;
-                case "JL": {
-                  const wb = bb.shaderPackReach();
-                  mb = null !== wb && void 0 !== wb && wb.sunShadow ? "all" : null !== wb && void 0 !== wb && wb.airShadow ? "air" : "none";
+                case "GQ": {
+                  const jt = tt.shaderPackReach();
+                  Rt = null !== jt && void 0 !== jt && jt.sunShadow ? "all" : null !== jt && void 0 !== jt && jt.airShadow ? "air" : "none";
                   break
                 }
-                case "NL":
-                  mb = ql.z;
+                case "xQ":
+                  Rt = ga.H;
                   break;
-                case "uL":
-                  mb = (0, Sl.m)();
+                case "yQ":
+                  Rt = (0, xa.n)();
                   break;
-                case "jL": {
-                  const wb = bb.YE();
-                  mb = null === wb ? Yl.f : String(wb);
+                case "YQ": {
+                  const jt = tt.sT();
+                  Rt = null === jt ? ca.d : String(jt);
                   break
                 }
-                case "YL":
-                case "ZL":
-                  mb = Yl.f;
+                case "cQ":
+                case "sQ":
+                  Rt = ca.d;
                   break;
                 default:
-                  throw new Error(`Unhandled field name: ${sb}`)
+                  throw new Error(`Unhandled field name: ${it}`)
               }
-              if (void 0 === mb) throw new Error(`Metric ${sb} has no value`);
-              Cb[sb] = mb
+              if (void 0 === Rt) throw new Error(`Metric ${it} has no value`);
+              Tt[it] = Rt
             }
-            return Cb
+            return Tt
           }(this.shell, {
-            cpuFrameMs: wb,
-            refreshHz: Mb,
-            cpuBottleneck: Hb,
-            frameIntervalCv: pb,
-            ...Lb
-          }, Ib, this.fpsOverTime, this.initialFps, this.pendingLightFailures, this.ping.take(), tb);
-        if (! function(bb, wb, Mb) {
-            return (0, pM.d)(), bb(Cb.k.Send, wb, Mb)
-          }(this.shell.writeCmd, Ub.od, function(bb) {
-            const wb = (0, vb.h)((0, lM.f)(bb)),
-              Mb = new Uint8Array(Cb.Qd.BYTES + wb.length);
-            return new DataView(Mb.buffer).setUint16(0, lM.c.AnalyticsUpdate, !0), Mb.set(wb, Cb.Qd.BYTES), Mb
-          }(Eb))) return this.unsentPage = tb, void(0 === this.sendsDropped++ && console.warn("[wasm-client] an analytics update found the cmd ring full: dropped"));
-        this.unsentPage = null, this.pendingLightFailures -= Math.min(this.pendingLightFailures, Rl.f), (0, Sl.o)(Eb, "wasm", Ob)
+            cpuFrameMs: jt,
+            refreshHz: bt,
+            cpuBottleneck: qt,
+            frameIntervalCv: Kt,
+            ...Ct
+          }, Jt, this.fpsOverTime, this.initialFps, this.pendingLightFailures, this.ping.take(), It);
+        if (! function(tt, jt, bt) {
+            return (0, Kb.e)(), tt(Tt.l.Send, jt, bt)
+          }(this.shell.writeCmd, pt.Ad, function(tt) {
+            const jt = (0, Zt.f)((0, ab.g)(tt)),
+              bt = new Uint8Array(Tt.Yd.BYTES + jt.length);
+            return new DataView(bt.buffer).setUint16(0, ab.c.AnalyticsUpdate, !0), bt.set(jt, Tt.Yd.BYTES), bt
+          }(nt))) return this.unsentPage = It, void(0 === this.sendsDropped++ && console.warn("[wasm-client] an analytics update found the cmd ring full: dropped"));
+        this.unsentPage = null, this.pendingLightFailures -= Math.min(this.pendingLightFailures, Sa.d), (0, xa.r)(nt, "wasm", Vt)
       }
     }
-    var VL = Mb(41085);
+    var DQ = bt(41184);
 
-    function gL(bb, wb, Mb) {
-      const eb = new Map;
-      return (0, VL.c)(((bb, Mb, eb) => wb.Lg(bb, Mb, eb)), ((wb, Mb, Hb) => {
-        const pb = `${wb},${Mb},${Hb}`;
-        return eb.has(pb) || eb.set(pb, (0, nw.e)(bb, wb, Mb, Hb)), eb.get(pb)
-      }), Mb)
+    function aQ(tt, jt, bt) {
+      const dt = new Map;
+      return (0, DQ.b)(((tt, bt, dt) => jt.WD(tt, bt, dt)), ((jt, bt, qt) => {
+        const Kt = `${jt},${bt},${qt}`;
+        return dt.has(Kt) || dt.set(Kt, (0, Lj.e)(tt, jt, bt, qt)), dt.get(Kt)
+      }), bt)
     }
-    var lL = Mb(41089),
-      LL = Mb(42561);
+    var QQ = bt(41190),
+      CQ = bt(42724);
 
-    function IL(bb) {
-      const wb = null !== bb && 0 !== (Cb.q.playerFlags(bb.api.apiView, 0) & Cb.Ad.CursorAim);
-      wb !== (0, LL.k)() && (0, LL.F)(wb, null !== bb)
-    }
-
-    function OL(bb) {
-      return (0, fe.c)(Ae.E, bb)
-    }
-    var UL = Mb(42705);
-    const tL = new pb.e((bb => Mb(54825)(`./${bb}/${bb}Client`)));
-    let CL = null,
-      EL = null;
-    async function FL(bb) {
-      CL ??= Mb.e(33).then((() => Mb(40488))).then((bb => {
-        EL = bb.createDefaultClientPlugins
-      }), (bb => {
-        throw CL = null, bb
-      })), await Promise.all([tL.load(bb), CL])
+    function JQ(tt) {
+      const jt = null !== tt && 0 !== (Tt.u.playerFlags(tt.api.apiView, 0) & Tt.Nd.CursorAim);
+      jt !== (0, CQ.p)() && (0, CQ.I)(jt, null !== tt)
     }
 
-    function BL(bb) {
-      bb.load(new uw(lH, new OH))
+    function VQ(tt) {
+      return (0, ed.c)(Ud.J, tt)
     }
-    let sL = !1;
-    const mL = new WeakMap;
+    var pQ = bt(42864);
+    const IQ = new Kt.g((tt => bt(54971)(`./${tt}/${tt}Client`)));
+    let TQ = null,
+      nQ = null;
+    async function oQ(tt) {
+      TQ ??= bt.e(33).then((() => bt(40628))).then((tt => {
+        nQ = tt.createDefaultClientPlugins
+      }), (tt => {
+        throw TQ = null, tt
+      })), await Promise.all([IQ.load(tt), TQ])
+    }
 
-    function hL(bb) {
+    function rQ(tt) {
+      tt.load(new Ej(Cq, new pq))
+    }
+    let iQ = !1;
+    const RQ = new WeakMap;
+
+    function zQ(tt) {
       try {
-        bb()
-      } catch (wb) {
-        console.error("[bloxd-wasm-client] a session-end step failed", wb)
+        tt()
+      } catch (jt) {
+        console.error("[bloxd-wasm-client] a session-end step failed", jt)
       }
     }
 
-    function zL(bb, wb) {
+    function lQ(tt, jt) {
       ! function() {
-        var bb, wb;
-        pH.Howler.volume();
-        const Mb = pH.Howler;
-        null === (bb = Mb._autoResume) || void 0 === bb || bb.call(Mb), null === (wb = Mb._autoSuspend) || void 0 === wb || wb.call(Mb)
+        var tt, jt;
+        Dq.Howler.volume();
+        const bt = Dq.Howler;
+        null === (tt = bt._autoResume) || void 0 === tt || tt.call(bt), null === (jt = bt._autoSuspend) || void 0 === jt || jt.call(bt)
       }();
-      const Mb = new hb(wb.core, wb.memory, wb.audio);
-      let pb;
+      const bt = new zt(jt.core, jt.memory, jt.audio);
+      let Kt;
       try {
-        pb = new fH(Mb, wb.options)
-      } catch (Ub) {
-        return bb.crash(WH.D, Ub), null
-      }(0, lb.g)(AH(Mb, pb));
-      const Ib = new ig({
-        running: bb,
-        api: Mb,
-        core: wb.core,
-        memory: wb.memory,
-        staleOr: wb.staleOr,
-        reportFault: wb.reportReplayFault,
-        options: wb.options,
-        sessionInfo: wb.sessionInfo,
-        replayShaderPack: wb.replayShaderPack
+        Kt = new eq(bt, jt.options)
+      } catch (pt) {
+        return tt.crash(Gq.C, pt), null
+      }(0, Qt.f)(Uq(bt, Kt));
+      const Jt = new ED({
+        running: tt,
+        api: bt,
+        core: jt.core,
+        memory: jt.memory,
+        staleOr: jt.staleOr,
+        reportFault: jt.reportReplayFault,
+        options: jt.options,
+        sessionInfo: jt.sessionInfo,
+        replayShaderPack: jt.replayShaderPack
       });
-      (0, se.E)();
-      const Ob = new ke({
-        api: Mb,
-        tables: pb,
-        sessionInfo: wb.sessionInfo,
-        gameFactory: bb => tL.loadedFactory(bb),
-        defaultPlugins: (bb, wb, Mb, eb) => {
-          if (null === EL) throw new Error("The default plugins started before they loaded");
-          return EL(bb, wb, Mb, eb)
+      (0, Rd.y)();
+      const Vt = new jq({
+        api: bt,
+        tables: Kt,
+        sessionInfo: jt.sessionInfo,
+        gameFactory: tt => IQ.loadedFactory(tt),
+        defaultPlugins: (tt, jt, bt, dt) => {
+          if (null === nQ) throw new Error("The default plugins started before they loaded");
+          return nQ(tt, jt, bt, dt)
         },
-        serverOptions: wb.options,
-        onNetEvent: bb => {
-          Ib.netEvent(bb), wb.onNetEvent(bb)
+        serverOptions: jt.options,
+        onNetEvent: tt => {
+          Jt.netEvent(tt), jt.onNetEvent(tt)
         },
-        setLocalOptions: wb => {
-          dg(bb, {
-            changes: wb,
+        setLocalOptions: jt => {
+          yD(tt, {
+            changes: jt,
             reset: !1
           })
         },
-        playSound: (bb, Mb, eb, Hb, pb, Vb, gb) => wb.audio.playGame(bb, Mb, eb, Hb, pb, Vb, gb),
-        preloadSounds: bb => {
-          wb.audio.preload(function(bb) {
-            const wb = [];
-            for (const Mb of bb) {
-              const bb = Ww(Mb);
-              if (null !== bb)
-                for (let Mb = bb[0]; Mb < bb[0] + bb[1]; Mb++) wb.push(Mb)
+        playSound: (tt, bt, dt, qt, Kt, Wt, Dt) => jt.audio.playGame(tt, bt, dt, qt, Kt, Wt, Dt),
+        preloadSounds: tt => {
+          jt.audio.preload(function(tt) {
+            const jt = [];
+            for (const bt of tt) {
+              const tt = ej(bt);
+              if (null !== tt)
+                for (let bt = tt[0]; bt < tt[0] + tt[1]; bt++) jt.push(bt)
             }
-            return wb
-          }(bb))
+            return jt
+          }(tt))
         },
         onSessionEnd: () => {
-          hL(Hb.m), hL(sH), hL((() => {
-            eb.c.set({
+          zQ(qt.q), zQ(Rq), zQ((() => {
+            dt.e.set({
               openInGameMenuName: null
             })
-          })), hL((() => {
-            wb.audio.endSession()
+          })), zQ((() => {
+            jt.audio.endSession()
           }))
         },
-        beforeWrite: wb.beforeWrite,
-        beforeOp: wb.beforeOp,
-        cameraScreen: BH,
-        showCameraFacing: mH,
-        reportCameraFault: wb.reportCameraFault,
-        onEventOverflow: wb.onEventOverflow,
-        screenBandY: gb.j,
-        replayEntities: Ib.entityHooks,
-        hasPackModel: wb.hasPackModel
+        beforeWrite: jt.beforeWrite,
+        beforeOp: jt.beforeOp,
+        cameraScreen: iq,
+        showCameraFacing: zq,
+        reportCameraFault: jt.reportCameraFault,
+        onEventOverflow: jt.onEventOverflow,
+        screenBandY: Dt.n,
+        replayEntities: Jt.entityHooks,
+        hasPackModel: jt.hasPackModel
       });
-      return Ob.attach(bb), mL.set(Ob, Ib), eH(Ob.items, wb.audio),
-        function(bb) {
-          bb.setClientFreeCameraGrant("isDev", !1);
-          const wb = wb => {
-            bb.setClientFreeCameraGrant("hasDeveloperRank", wb.playerHasRank("developer"))
+      return Vt.attach(tt), RQ.set(Vt, Jt), Kq(Vt.items, jt.audio),
+        function(tt) {
+          tt.setClientFreeCameraGrant("isDev", !1);
+          const jt = jt => {
+            tt.setClientFreeCameraGrant("hasDeveloperRank", jt.playerHasRank("developer"))
           };
-          (0, Vb.o)("userContextUpdated", wb)
-        }(Ob), sL || (sL = !0, (0, Vb.o)("appManagerUpdated|openInGameMenuName", (bb => {
-          !bb && (0, Lb.u)().includes(Lb.e) && (0, Lb.w)(Lb.e)
-        }))), Ob
+          (0, Wt.o)("userContextUpdated", jt)
+        }(Vt), iQ || (iQ = !0, (0, Wt.o)("appManagerUpdated|openInGameMenuName", (tt => {
+          !tt && (0, Ct.r)().includes(Ct.e) && (0, Ct.s)(Ct.e)
+        }))), Vt
     }
 
-    function XL(bb) {
+    function BQ(tt) {
       try {
-        bb.closeGame()
+        tt.closeGame()
       } finally {
-        var wb;
-        null === (wb = mL.get(bb)) || void 0 === wb || wb.stop(), mL.delete(bb)
+        var jt;
+        null === (jt = RQ.get(tt)) || void 0 === jt || jt.stop(), RQ.delete(tt)
       }
     }
   },
-  42567: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Xb,
-      e: () => Ub,
-      g: () => mb,
-      j: () => zb,
-      m: () => hb,
-      o: () => xb
+  42728: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Bt,
+      e: () => pt,
+      i: () => Rt,
+      j: () => lt,
+      l: () => zt,
+      n: () => Yt
     });
-    var eb = Mb(205),
-      Hb = Mb(26),
-      pb = Mb(29),
-      Vb = Mb(4139),
-      gb = Mb(1391),
-      lb = Mb(35270),
-      Lb = Mb(332),
-      Ib = Mb(110),
-      Ob = Mb(200);
+    var dt = bt(167),
+      qt = bt(16),
+      Kt = bt(19),
+      Wt = bt(4012),
+      Dt = bt(1340),
+      Qt = bt(35386),
+      Ct = bt(287),
+      Jt = bt(75),
+      Vt = bt(160);
 
-    function Ub() {
-      var bb;
-      const wb = (0, Vb.J)(),
-        Mb = function(bb, wb) {
+    function pt() {
+      var tt;
+      const jt = (0, Wt.E)(),
+        bt = function(tt, jt) {
           return {
-            sampleCount: bb.antiAliasing ? 4 : 1,
-            n: (0, Vb.x)(bb.pixelScale, wb),
-            pixelated: (0, Vb.t)(bb.pixelSmoothing)
+            sampleCount: tt.antiAliasing ? 4 : 1,
+            n: (0, Wt.u)(tt.pixelScale, jt),
+            pixelated: (0, Wt.s)(tt.pixelSmoothing)
           }
-        }(Hb.c.get("clientEscMenuOptions"), wb);
-      return Mb.sampleCount > 1 && (0, lb.c)() && (Mb.sampleCount = 1), Mb.n = null !== (bb = (0, lb.n)()) && void 0 !== bb ? bb : Mb.n, eb.i.includes((0, Ib.getSoftwareRenderer)()) && (Mb.sampleCount = 1, Mb.n = Math.max(Mb.n, (0, Vb.x)(Ob.r.pixelScale, wb))), Mb
+        }(qt.e.get("clientEscMenuOptions"), jt);
+      return bt.sampleCount > 1 && (0, Qt.c)() && (bt.sampleCount = 1), bt.n = null !== (tt = (0, Qt.l)()) && void 0 !== tt ? tt : bt.n, dt.h.includes((0, Jt.getSoftwareRenderer)()) && (bt.sampleCount = 1, bt.n = Math.max(bt.n, (0, Wt.u)(Vt.q.pixelScale, jt))), bt
     }
-    let tb = null,
-      Cb = null;
-    const Eb = new Set;
-    let Fb = null;
+    let It = null,
+      Tt = null;
+    const nt = new Set;
+    let ot = null;
 
-    function Bb() {
-      for (const bb of Eb) bb()
+    function rt() {
+      for (const tt of nt) tt()
     }
 
-    function sb() {
-      if (null === tb) {
-        const bb = document.createElement("div");
-        bb.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", bb.setAttribute("aria-hidden", "true"), document.body.append(bb), Cb = bb, tb = new Vb.b(bb, Bb)
+    function it() {
+      if (null === It) {
+        const tt = document.createElement("div");
+        tt.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", tt.setAttribute("aria-hidden", "true"), document.body.append(tt), Tt = tt, It = new Wt.b(tt, rt)
       }
-      return tb
+      return It
     }
 
-    function mb(bb) {
-      const wb = (0, Vb.k)(),
-        [Mb, eb] = sb().size(wb);
-      return (0, Vb.f)(Mb, eb, wb, bb.n)
+    function Rt(tt) {
+      const jt = (0, Wt.k)(),
+        [bt, dt] = it().size(jt);
+      return (0, Wt.e)(bt, dt, jt, tt.n)
     }
 
-    function hb(bb) {
-      var wb, Mb, eb, Hb;
-      const pb = (0, Vb.k)(),
-        [lb, Lb] = sb().size(pb);
-      if (lb <= 0 || Lb <= 0) return null;
-      const Ib = (0, Vb.f)(lb, Lb, pb, Ub().n);
-      return (0, Vb.d)(bb, Ib), bb.style.left = `${null!==(wb=null===(Mb=Fb)||void 0===Mb?void 0:Mb.rect.left)&&void 0!==wb?wb:0}px`, bb.style.top = `${null!==(eb=null===(Hb=Fb)||void 0===Hb?void 0:Hb.rect.top)&&void 0!==eb?eb:0}px`, (0, gb.V)(bb.style, Fb), Ib
+    function zt(tt) {
+      var jt, bt, dt, qt;
+      const Kt = (0, Wt.k)(),
+        [Qt, Ct] = it().size(Kt);
+      if (Qt <= 0 || Ct <= 0) return null;
+      const Jt = (0, Wt.e)(Qt, Ct, Kt, pt().n);
+      return (0, Wt.c)(tt, Jt), tt.style.left = `${null!==(jt=null===(bt=ot)||void 0===bt?void 0:bt.rect.left)&&void 0!==jt?jt:0}px`, tt.style.top = `${null!==(dt=null===(qt=ot)||void 0===qt?void 0:qt.rect.top)&&void 0!==dt?dt:0}px`, (0, Dt.U)(tt.style, ot), Jt
     }
 
-    function zb(bb) {
-      Fb = bb, sb(), (0, gb.M)(Cb.style, bb, ""), Bb()
+    function lt(tt) {
+      ot = tt, it(), (0, Dt.M)(Tt.style, tt, ""), rt()
     }
 
-    function Xb(bb, wb) {
-      bb.style.imageRendering = (0, Vb.L)(wb.pixelated)
+    function Bt(tt, jt) {
+      tt.style.imageRendering = (0, Wt.H)(jt.pixelated)
     }
 
-    function xb(bb, wb) {
-      const Mb = (0, pb.o)("appManagerUpdated|clientEscMenuOptions", (() => {
-          Xb(bb, Ub()), wb()
+    function Yt(tt, jt) {
+      const bt = (0, Kt.o)("appManagerUpdated|clientEscMenuOptions", (() => {
+          Bt(tt, pt()), jt()
         })),
-        eb = (0, lb.z)(wb),
-        Hb = (0, Lb.r)(wb);
-      return sb(), Eb.add(wb), () => {
-        Mb(), eb(), Hb(), Eb.delete(wb)
+        dt = (0, Qt.w)(jt),
+        qt = (0, Ct.h)(jt);
+      return it(), nt.add(jt), () => {
+        bt(), dt(), qt(), nt.delete(jt)
       }
     }
   },
-  42633: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => gb,
-      g: () => Eb,
-      j: () => lb,
-      l: () => hb,
-      o: () => mb,
-      p: () => zb
+  42791: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Dt,
+      h: () => nt,
+      j: () => Qt,
+      l: () => zt,
+      p: () => Rt,
+      s: () => lt
     });
-    var eb = Mb(2471);
-    const Hb = 8388608,
-      pb = 1e3,
-      Vb = 3e4;
-    class gb extends Error {
-      constructor(bb, wb, Mb) {
-        super(`${"fetch"===bb?"fetching":"decoding"} ${wb} failed`, Mb), this.stage = bb, this.source = wb, this.name = "ShellImageError"
+    var dt = bt(2404);
+    const qt = 8388608,
+      Kt = 1e3,
+      Wt = 3e4;
+    class Dt extends Error {
+      constructor(tt, jt, bt) {
+        super(`${"fetch"===tt?"fetching":"decoding"} ${jt} failed`, bt), this.stage = tt, this.source = jt, this.name = "ShellImageError"
       }
     }
-    async function lb(bb) {
-      let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eb.C,
-        Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return Ib(await Lb(bb, wb), "string" === typeof bb ? bb : null, Mb)
+    async function Qt(tt) {
+      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dt.G,
+        bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return Jt(await Ct(tt, jt), "string" === typeof tt ? tt : null, bt)
     }
-    async function Lb(bb, wb) {
-      if ("string" !== typeof bb) return bb;
+    async function Ct(tt, jt) {
+      if ("string" !== typeof tt) return tt;
       try {
-        return await wb(bb)
-      } catch (Mb) {
-        throw new gb("fetch", bb, {
-          cause: Mb
+        return await jt(tt)
+      } catch (bt) {
+        throw new Dt("fetch", tt, {
+          cause: bt
         })
       }
     }
-    async function Ib(bb, wb, Mb) {
+    async function Jt(tt, jt, bt) {
       try {
-        const wb = new Blob([bb.slice()], {
+        const jt = new Blob([tt.slice()], {
           type: "image/png"
         });
-        return await createImageBitmap(wb, {
+        return await createImageBitmap(jt, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
-          imageOrientation: Mb
+          imageOrientation: bt
         })
-      } catch (eb) {
-        throw new gb("decode", null !== wb && void 0 !== wb ? wb : `${bb.byteLength} bytes`, {
-          cause: eb
+      } catch (dt) {
+        throw new Dt("decode", null !== jt && void 0 !== jt ? jt : `${tt.byteLength} bytes`, {
+          cause: dt
         })
       }
     }
-    let Ob = null;
-    const Ub = new Map;
-    let tb = 1;
-    const Cb = new Map;
+    let Vt = null;
+    const pt = new Map;
+    let It = 1;
+    const Tt = new Map;
 
-    function Eb(bb) {
-      var wb;
-      if (Ob = bb, null !== bb) {
-        null === (wb = bb.Mpb) || void 0 === wb || wb.call(bb, sb);
-        for (const [wb, Mb] of Ub) Fb(bb, wb, Mb);
-        Ub.clear()
+    function nt(tt) {
+      var jt;
+      if (Vt = tt, null !== tt) {
+        null === (jt = tt.oKt) || void 0 === jt || jt.call(tt, it);
+        for (const [jt, bt] of pt) ot(tt, jt, bt);
+        pt.clear()
       }
     }
 
-    function Fb(bb, wb, Mb) {
-      Cb.has(wb) && void 0 !== bb.wpb ? bb.wpb(wb, Mb) : bb.kHb(wb, Mb)
+    function ot(tt, jt, bt) {
+      Tt.has(jt) && void 0 !== tt.nKt ? tt.nKt(jt, bt) : tt.IKt(jt, bt)
     }
 
-    function Bb(bb, wb) {
-      Ob ? Fb(Ob, bb, wb) : Ub.set(bb, wb)
+    function rt(tt, jt) {
+      Vt ? ot(Vt, tt, jt) : pt.set(tt, jt)
     }
 
-    function sb(bb) {
-      const wb = Cb.get(bb);
-      void 0 === wb || wb.decoding || (wb.decoding = !0, Ib(wb.bytes, wb.url, wb.orientation).then((Mb => {
-        wb.decoding = !1, Cb.get(bb) === wb ? (wb.failures = 0, Bb(bb, Mb)) : Mb.close()
-      }), (Mb => {
-        wb.decoding = !1, wb.failures++, 1 === wb.failures && console.warn(`shellImages: decoding image ${bb} again failed; trying again until it decodes`, Mb), setTimeout((() => {
-          sb(bb)
-        }), Math.min(pb * 2 ** (wb.failures - 1), Vb))
+    function it(tt) {
+      const jt = Tt.get(tt);
+      void 0 === jt || jt.decoding || (jt.decoding = !0, Jt(jt.bytes, jt.url, jt.orientation).then((bt => {
+        jt.decoding = !1, Tt.get(tt) === jt ? (jt.failures = 0, rt(tt, bt)) : bt.close()
+      }), (bt => {
+        jt.decoding = !1, jt.failures++, 1 === jt.failures && console.warn(`shellImages: decoding image ${tt} again failed; trying again until it decodes`, bt), setTimeout((() => {
+          it(tt)
+        }), Math.min(Kt * 2 ** (jt.failures - 1), Wt))
       })))
     }
 
-    function mb(bb) {
-      const wb = tb++;
-      return Bb(wb, bb), wb
+    function Rt(tt) {
+      const jt = It++;
+      return rt(jt, tt), jt
     }
-    async function hb(bb) {
-      let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eb.C,
-        Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none",
-        pb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const Vb = "string" === typeof bb ? bb : null,
-        gb = await Lb(bb, wb),
-        lb = await Ib(gb, Vb, Mb),
+    async function zt(tt) {
+      let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dt.G,
+        bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none",
+        Kt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Wt = "string" === typeof tt ? tt : null,
+        Dt = await Ct(tt, jt),
+        Qt = await Jt(Dt, Wt, bt),
         {
-          width: Ob,
-          height: Ub
-        } = lb,
-        Eb = tb++;
-      return pb && Ob * Ub * 4 >= Hb && Cb.set(Eb, {
-        bytes: gb.slice(),
-        url: Vb,
-        orientation: Mb,
+          width: Vt,
+          height: pt
+        } = Qt,
+        nt = It++;
+      return Kt && Vt * pt * 4 >= qt && Tt.set(nt, {
+        bytes: Dt.slice(),
+        url: Wt,
+        orientation: bt,
         decoding: !1,
         failures: 0
-      }), Bb(Eb, lb), {
-        id: Eb,
-        width: Ob,
-        height: Ub
+      }), rt(nt, Qt), {
+        id: nt,
+        width: Vt,
+        height: pt
       }
     }
 
-    function zb(bb) {
-      var wb;
-      Cb.delete(bb);
-      const Mb = Ub.get(bb);
-      if (Mb) return Mb.close(), void Ub.delete(bb);
-      null === (wb = Ob) || void 0 === wb || wb.bpb(bb)
+    function lt(tt) {
+      var jt;
+      Tt.delete(tt);
+      const bt = pt.get(tt);
+      if (bt) return bt.close(), void pt.delete(tt);
+      null === (jt = Vt) || void 0 === jt || jt.TKt(tt)
     }
   },
-  37406: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => gb,
-      g: () => Lb,
-      h: () => Vb,
-      j: () => Ob
+  37546: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Dt,
+      g: () => Ct,
+      h: () => Wt,
+      j: () => Vt
     });
-    var eb = Mb(37398),
-      Hb = Mb(13);
-    const pb = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+    var dt = bt(37536),
+      qt = bt(11);
+    const Kt = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
 
-    function Vb(bb) {
-      if (bb instanceof WebAssembly.RuntimeError) return !0;
-      const wb = bb instanceof Error ? bb.stack : void 0;
-      return "string" === typeof wb && pb.test(wb)
+    function Wt(tt) {
+      if (tt instanceof WebAssembly.RuntimeError) return !0;
+      const jt = tt instanceof Error ? tt.stack : void 0;
+      return "string" === typeof jt && Kt.test(jt)
     }
 
-    function gb(bb, wb, Mb) {
-      var Hb;
-      const Vb = bb instanceof Error ? bb.name : "thrown",
-        gb = (bb instanceof Error && null !== (Hb = bb.stack) && void 0 !== Hb ? Hb : "").split("\n").filter((bb => pb.test(bb))).slice(0, 8).map((bb => bb.trim())),
-        lb = null === wb ? "wasm memory unknown" : `wasm memory ${Math.round(wb/2**20)} MB`,
-        Lb = null === Mb.panic ? "" : `, panic: ${(0,eb.h)(Mb.panic)}`,
-        Ib = `${Vb}: ${bb instanceof Error?bb.message:String(bb)}`;
-      return `${(0,eb.o)(Mb.kind,Mb.refusedBytes)} ${Ib} (${lb})${Lb}${gb.length>0?` | ${gb.join(" < ")}`:""}`
+    function Dt(tt, jt, bt) {
+      var qt;
+      const Wt = tt instanceof Error ? tt.name : "thrown",
+        Dt = (tt instanceof Error && null !== (qt = tt.stack) && void 0 !== qt ? qt : "").split("\n").filter((tt => Kt.test(tt))).slice(0, 8).map((tt => tt.trim())),
+        Qt = null === jt ? "wasm memory unknown" : `wasm memory ${Math.round(jt/2**20)} MB`,
+        Ct = null === bt.panic ? "" : `, panic: ${(0,dt.h)(bt.panic)}`,
+        Jt = `${Wt}: ${tt instanceof Error?tt.message:String(tt)}`;
+      return `${(0,dt.m)(bt.kind,bt.refusedBytes)} ${Jt} (${Qt})${Ct}${Dt.length>0?` | ${Dt.join(" < ")}`:""}`
     }
-    const lb = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+    const Qt = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
 
-    function Lb(bb) {
-      var wb;
-      let Mb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
-      if (!(bb instanceof Error) || !lb.test(bb.message)) return {};
-      if (!("detached" in Mb)) return {
+    function Ct(tt) {
+      var jt;
+      let bt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(tt instanceof Error) || !Qt.test(tt.message)) return {};
+      if (!("detached" in bt)) return {
         arrayBufferDetached: "absent"
       };
       return {
-        arrayBufferDetached: (0, Hb.T)(null === (wb = (0, Hb.J)(Mb, "detached")) || void 0 === wb ? void 0 : wb.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+        arrayBufferDetached: (0, qt.T)(null === (jt = (0, qt.K)(bt, "detached")) || void 0 === jt ? void 0 : jt.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
       }
     }
-    const Ib = 500;
+    const Jt = 500;
 
-    function Ob(bb) {
-      let wb = "[object Object]";
+    function Vt(tt) {
+      let jt = "[object Object]";
       try {
-        wb = String(bb)
+        jt = String(tt)
       } catch {}
-      if ("[object Object]" !== wb) return wb;
+      if ("[object Object]" !== jt) return jt;
       try {
-        var Mb, eb;
-        return null !== (Mb = null === (eb = JSON.stringify(bb)) || void 0 === eb ? void 0 : eb.slice(0, Ib)) && void 0 !== Mb ? Mb : wb
+        var bt, dt;
+        return null !== (bt = null === (dt = JSON.stringify(tt)) || void 0 === dt ? void 0 : dt.slice(0, Jt)) && void 0 !== bt ? bt : jt
       } catch {
-        return wb
+        return jt
       }
     }
   },
-  54825: (bb, wb, Mb) => {
-    var eb = {
-      "./bedwars/bedwarsClient": [40628, 9],
-      "./bridgeBattle/bridgeBattleClient": [40635, 10],
-      "./buildAFactory2/buildAFactory2Client": [39707, 89, 86, 87, 258, 275, 11],
-      "./classic/classicClient": [40640, 12],
-      "./classic/smp2/smp2Client": [40645, 13],
-      "./clutch/clutchClient": [40664, 14],
-      "./containmentBreach/containmentBreachClient": [40672, 15],
-      "./cooking/cookingClient": [40811, 16],
-      "./defusal/defusalClient": [40813, 17],
-      "./frontline/frontlineClient": [40819, 89, 86, 87, 18],
-      "./goalRush/goalRushClient": [40844, 19],
-      "./greenville/greenvilleClient": [40848, 181, 226, 20],
-      "./hideseek/hideseekClient": [40889, 21],
-      "./luckyBedwars/luckyBedwarsClient": [40897, 22],
-      "./murderMystery/murderMysteryClient": [40906, 23],
-      "./ninetyNineNights/ninetyNineNightsClient": [40914, 24],
-      "./oneBlock/oneBlockClient": [40919, 25],
-      "./plots/plotsClient": [40935, 26],
-      "./pvpCiv/pvpCivClient": [41001, 27],
-      "./secretSanta/secretSantaClient": [41004, 28],
-      "./shooting/shootingClient": [41009, 282, 29],
-      "./skyIslands/skyIslandsClient": [41011, 30],
-      "./skyblock/skyblockClient": [39763, 89, 267, 258, 181, 249, 31],
-      "./tsunami/tsunamiClient": [41019, 32]
+  54971: (tt, jt, bt) => {
+    var dt = {
+      "./bedwars/bedwarsClient": [40762, 9],
+      "./bridgeBattle/bridgeBattleClient": [40767, 10],
+      "./buildAFactory2/buildAFactory2Client": [39950, 89, 86, 87, 258, 275, 11],
+      "./classic/classicClient": [40773, 12],
+      "./classic/smp2/smp2Client": [40779, 13],
+      "./clutch/clutchClient": [40798, 14],
+      "./containmentBreach/containmentBreachClient": [40802, 15],
+      "./cooking/cookingClient": [40934, 16],
+      "./defusal/defusalClient": [40938, 17],
+      "./frontline/frontlineClient": [40944, 89, 86, 87, 18],
+      "./goalRush/goalRushClient": [40971, 19],
+      "./greenville/greenvilleClient": [40975, 181, 226, 20],
+      "./hideseek/hideseekClient": [41012, 21],
+      "./luckyBedwars/luckyBedwarsClient": [41014, 22],
+      "./murderMystery/murderMysteryClient": [41018, 23],
+      "./ninetyNineNights/ninetyNineNightsClient": [41024, 24],
+      "./oneBlock/oneBlockClient": [41028, 25],
+      "./plots/plotsClient": [41048, 26],
+      "./pvpCiv/pvpCivClient": [41117, 27],
+      "./secretSanta/secretSantaClient": [41123, 28],
+      "./shooting/shootingClient": [41126, 282, 29],
+      "./skyIslands/skyIslandsClient": [41133, 30],
+      "./skyblock/skyblockClient": [39997, 89, 267, 258, 181, 249, 31],
+      "./tsunami/tsunamiClient": [41138, 32]
     };
 
-    function Hb(bb) {
-      if (!Mb.o(eb, bb)) return Promise.resolve().then((() => {
-        var wb = new Error("Cannot find module '" + bb + "'");
-        throw wb.code = "MODULE_NOT_FOUND", wb
+    function qt(tt) {
+      if (!bt.o(dt, tt)) return Promise.resolve().then((() => {
+        var jt = new Error("Cannot find module '" + tt + "'");
+        throw jt.code = "MODULE_NOT_FOUND", jt
       }));
-      var wb = eb[bb],
-        Hb = wb[0];
-      return Promise.all(wb.slice(1).map(Mb.e)).then((() => Mb(Hb)))
+      var jt = dt[tt],
+        qt = jt[0];
+      return Promise.all(jt.slice(1).map(bt.e)).then((() => bt(qt)))
     }
-    Hb.keys = () => Object.keys(eb), Hb.id = 54825, bb.exports = Hb
+    qt.keys = () => Object.keys(dt), qt.id = 54971, tt.exports = qt
   },
-  37398: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => eb,
-      d: () => pb,
-      h: () => lb,
-      k: () => Vb,
-      o: () => Hb
+  37536: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => dt,
+      f: () => Kt,
+      h: () => Qt,
+      j: () => Wt,
+      m: () => qt
     });
-    const eb = /^alloc_failed (\d+) bytes$/;
+    const dt = /^alloc_failed (\d+) bytes$/;
 
-    function Hb(bb, wb) {
-      return pb(bb, wb) ? `trap=alloc_failed ${wb} bytes` : `trap=${bb}`
+    function qt(tt, jt) {
+      return Kt(tt, jt) ? `trap=alloc_failed ${jt} bytes` : `trap=${tt}`
     }
 
-    function pb(bb, wb) {
-      return "unreachable" === bb && wb > 0
+    function Kt(tt, jt) {
+      return "unreachable" === tt && jt > 0
     }
 
-    function Vb(bb, wb, Mb) {
-      const eb = function(bb) {
-        return bb instanceof WebAssembly.RuntimeError ? /unreachable/i.test(bb.message) ? "unreachable" : /out of bounds/i.test(bb.message) ? "out_of_bounds" : "runtime_error" : (bb instanceof RangeError || bb instanceof Error && "InternalError" === bb.name) && /call stack|recursion/i.test(bb.message) ? "stack_overflow" : "js_error"
-      }(bb);
-      if ("unreachable" !== eb) return {
-        kind: eb,
+    function Wt(tt, jt, bt) {
+      const dt = function(tt) {
+        return tt instanceof WebAssembly.RuntimeError ? /unreachable/i.test(tt.message) ? "unreachable" : /out of bounds/i.test(tt.message) ? "out_of_bounds" : "runtime_error" : (tt instanceof RangeError || tt instanceof Error && "InternalError" === tt.name) && /call stack|recursion/i.test(tt.message) ? "stack_overflow" : "js_error"
+      }(tt);
+      if ("unreachable" !== dt) return {
+        kind: dt,
         panic: null,
         refusedBytes: 0
       };
-      const Hb = wb(),
-        pb = Mb();
+      const qt = jt(),
+        Kt = bt();
       return {
-        kind: eb,
-        panic: pb > 0 ? null : Hb,
-        refusedBytes: pb
+        kind: dt,
+        panic: Kt > 0 ? null : qt,
+        refusedBytes: Kt
       }
     }
-    const gb = 300;
+    const Dt = 300;
 
-    function lb(bb) {
-      return bb.replace(/\s*\n\s*/g, " / ").slice(0, gb)
+    function Qt(tt) {
+      return tt.replace(/\s*\n\s*/g, " / ").slice(0, Dt)
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

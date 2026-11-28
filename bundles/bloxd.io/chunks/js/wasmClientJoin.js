@@ -1,31 +1,31 @@
 export const id = 70;
 export const ids = [70];
 export const modules = {
-  42284: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Hb,
-      h: () => Ib
+  42472: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => qt,
+      f: () => Jt
     });
-    const eb = new TextDecoder;
+    const dt = new TextDecoder;
 
-    function Hb(bb) {
-      const wb = new pb(bb),
-        Mb = wb.value();
-      if (wb.at !== bb.length) throw new Error(`msgpack: ${bb.length-wb.at} bytes after the value`);
-      return Mb
+    function qt(tt) {
+      const jt = new Kt(tt),
+        bt = jt.value();
+      if (jt.at !== tt.length) throw new Error(`msgpack: ${tt.length-jt.at} bytes after the value`);
+      return bt
     }
-    class pb {
-      constructor(bb) {
-        this.bytes = bb, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(bb.buffer, bb.byteOffset, bb.byteLength)
+    class Kt {
+      constructor(tt) {
+        this.bytes = tt, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(tt.buffer, tt.byteOffset, tt.byteLength)
       }
       value() {
-        const bb = this.u8();
-        if (bb <= 127) return bb;
-        if (bb >= 224) return bb - 256;
-        if (bb >= 128 && bb <= 143) return this.map(15 & bb);
-        if (bb >= 144 && bb <= 159) return this.array(15 & bb);
-        if (bb >= 160 && bb <= 191) return this.str(31 & bb);
-        switch (bb) {
+        const tt = this.u8();
+        if (tt <= 127) return tt;
+        if (tt >= 224) return tt - 256;
+        if (tt >= 128 && tt <= 143) return this.map(15 & tt);
+        if (tt >= 144 && tt <= 159) return this.array(15 & tt);
+        if (tt >= 160 && tt <= 191) return this.str(31 & tt);
+        switch (tt) {
           case 192:
             return null;
           case 194:
@@ -89,13 +89,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${bb.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${tt.toString(16)} at ${this.at-1}`)
         }
       }
-      take(bb) {
-        const wb = this.at;
-        if (wb + bb > this.bytes.length) throw new Error(`msgpack: ${bb} bytes past the end at ${wb}`);
-        return this.at = wb + bb, wb
+      take(tt) {
+        const jt = this.at;
+        if (jt + tt > this.bytes.length) throw new Error(`msgpack: ${tt} bytes past the end at ${jt}`);
+        return this.at = jt + tt, jt
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -106,323 +106,323 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(bb) {
-        const wb = this.take(8);
-        return bb ? this.view.getBigInt64(wb, !1) : this.view.getBigUint64(wb, !1)
+      int64(tt) {
+        const jt = this.take(8);
+        return tt ? this.view.getBigInt64(jt, !1) : this.view.getBigUint64(jt, !1)
       }
-      str(bb) {
-        const wb = this.take(bb),
-          Mb = this.bytes;
-        if (bb < 16) {
-          let Hb = "";
-          for (let pb = wb; pb < wb + bb; pb++) {
-            const Vb = Mb[pb];
-            if (Vb >= 128) return eb.decode(Mb.subarray(wb, wb + bb));
-            Hb += String.fromCharCode(Vb)
+      str(tt) {
+        const jt = this.take(tt),
+          bt = this.bytes;
+        if (tt < 16) {
+          let qt = "";
+          for (let Kt = jt; Kt < jt + tt; Kt++) {
+            const Wt = bt[Kt];
+            if (Wt >= 128) return dt.decode(bt.subarray(jt, jt + tt));
+            qt += String.fromCharCode(Wt)
           }
-          return Hb
+          return qt
         }
-        return eb.decode(Mb.subarray(wb, wb + bb))
+        return dt.decode(bt.subarray(jt, jt + tt))
       }
-      bin(bb) {
-        const wb = this.take(bb);
-        return this.bytes.subarray(wb, wb + bb)
+      bin(tt) {
+        const jt = this.take(tt);
+        return this.bytes.subarray(jt, jt + tt)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(bb) {
+      array(tt) {
         this.enter();
-        const wb = [];
-        for (let Mb = 0; Mb < bb; Mb++) wb.push(this.value());
-        return this.depth--, wb
+        const jt = [];
+        for (let bt = 0; bt < tt; bt++) jt.push(this.value());
+        return this.depth--, jt
       }
-      map(bb) {
+      map(tt) {
         this.enter();
-        const wb = {};
-        for (let Mb = 0; Mb < bb; Mb++) {
-          const bb = this.value(),
-            Mb = this.value();
-          wb["__proto__" === bb ? "__proto_" : String(bb)] = Mb
+        const jt = {};
+        for (let bt = 0; bt < tt; bt++) {
+          const tt = this.value(),
+            bt = this.value();
+          jt["__proto__" === tt ? "__proto_" : String(tt)] = bt
         }
-        return this.depth--, wb
+        return this.depth--, jt
       }
-      ext(bb) {
-        const wb = this.view.getInt8(this.take(1)),
-          Mb = this.take(bb);
-        if (0 !== wb) {
-          if (-1 === wb) {
-            if (1 === bb) return new Date(NaN);
-            if (4 === bb) return new Date(1e3 * this.view.getUint32(Mb, !1));
-            if (8 === bb) {
-              const bb = this.view.getUint32(Mb, !1),
-                wb = bb >>> 2,
-                eb = 4294967296 * (3 & bb) + this.view.getUint32(Mb + 4, !1);
-              return new Date(1e3 * eb + wb / 1e6)
+      ext(tt) {
+        const jt = this.view.getInt8(this.take(1)),
+          bt = this.take(tt);
+        if (0 !== jt) {
+          if (-1 === jt) {
+            if (1 === tt) return new Date(NaN);
+            if (4 === tt) return new Date(1e3 * this.view.getUint32(bt, !1));
+            if (8 === tt) {
+              const tt = this.view.getUint32(bt, !1),
+                jt = tt >>> 2,
+                dt = 4294967296 * (3 & tt) + this.view.getUint32(bt + 4, !1);
+              return new Date(1e3 * dt + jt / 1e6)
             }
-            if (12 === bb) {
-              const bb = this.view.getUint32(Mb, !1),
-                wb = 4294967296 * this.view.getInt32(Mb + 4, !1) + this.view.getUint32(Mb + 8, !1);
-              return new Date(1e3 * wb + bb / 1e6)
+            if (12 === tt) {
+              const tt = this.view.getUint32(bt, !1),
+                jt = 4294967296 * this.view.getInt32(bt + 4, !1) + this.view.getUint32(bt + 8, !1);
+              return new Date(1e3 * jt + tt / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${wb} of ${bb} bytes`)
+          throw new Error(`msgpack: ext type ${jt} of ${tt} bytes`)
         }
       }
     }
-    const Vb = new TextEncoder,
-      gb = -(2n ** 63n),
-      lb = 2n ** 63n - 1n,
-      Lb = 2n ** 64n - 1n;
+    const Wt = new TextEncoder,
+      Dt = -(2n ** 63n),
+      Qt = 2n ** 63n - 1n,
+      Ct = 2n ** 64n - 1n;
 
-    function Ib(bb) {
-      const wb = new Ob;
-      return wb.value(bb, 0), wb.bytes()
+    function Jt(tt) {
+      const jt = new Vt;
+      return jt.value(tt, 0), jt.bytes()
     }
-    class Ob {
+    class Vt {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(bb, wb) {
-        if (wb > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof bb) {
+      value(tt, jt) {
+        if (jt > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof tt) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(bb ? 195 : 194);
+            return void this.u8(tt ? 195 : 194);
           case "number":
-            return void this.number(bb);
+            return void this.number(tt);
           case "bigint":
-            return void this.bigint(bb);
+            return void this.bigint(tt);
           case "string":
-            return void this.string(bb);
+            return void this.string(tt);
           case "object":
-            if (null === bb) this.u8(192);
-            else if (bb instanceof Uint8Array) this.head(bb.length, 196, -1, 197, 198), this.room(bb.length), this.buf.set(bb, this.at), this.at += bb.length;
-            else if (Array.isArray(bb)) {
-              this.head(bb.length, 220, 144, 220, 221);
-              for (const Mb of bb) this.value(Mb, wb + 1)
+            if (null === tt) this.u8(192);
+            else if (tt instanceof Uint8Array) this.head(tt.length, 196, -1, 197, 198), this.room(tt.length), this.buf.set(tt, this.at), this.at += tt.length;
+            else if (Array.isArray(tt)) {
+              this.head(tt.length, 220, 144, 220, 221);
+              for (const bt of tt) this.value(bt, jt + 1)
             } else {
-              var Mb, eb;
-              if (Object.getPrototypeOf(bb) !== Object.prototype && null !== Object.getPrototypeOf(bb)) throw new Error(`msgpack: can't encode a ${null!==(Mb=null===(eb=bb.constructor)||void 0===eb?void 0:eb.name)&&void 0!==Mb?Mb:"object"}`);
+              var bt, dt;
+              if (Object.getPrototypeOf(tt) !== Object.prototype && null !== Object.getPrototypeOf(tt)) throw new Error(`msgpack: can't encode a ${null!==(bt=null===(dt=tt.constructor)||void 0===dt?void 0:dt.name)&&void 0!==bt?bt:"object"}`);
               {
-                const Mb = Object.keys(bb);
-                this.head(Mb.length, 222, 128, 222, 223);
-                for (const eb of Mb) this.string(eb), this.value(bb[eb], wb + 1)
+                const bt = Object.keys(tt);
+                this.head(bt.length, 222, 128, 222, 223);
+                for (const dt of bt) this.string(dt), this.value(tt[dt], jt + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof bb)
+            throw new Error("msgpack: can't encode a " + typeof tt)
         }
       }
-      number(bb) {
-        Number.isInteger(bb) && bb >= -2147483648 && bb <= 4294967295 ? bb >= 0 ? bb < 128 ? this.u8(bb) : bb < 256 ? (this.u8(204), this.u8(bb)) : bb < 65536 ? (this.u8(205), this.u16(bb)) : (this.u8(206), this.u32(bb)) : bb >= -32 ? this.u8(bb + 256) : bb >= -128 ? (this.u8(208), this.u8(bb + 256)) : bb >= -32768 ? (this.u8(209), this.u16(bb + 65536)) : (this.u8(210), this.u32(bb >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, bb, !1), this.at += 8)
+      number(tt) {
+        Number.isInteger(tt) && tt >= -2147483648 && tt <= 4294967295 ? tt >= 0 ? tt < 128 ? this.u8(tt) : tt < 256 ? (this.u8(204), this.u8(tt)) : tt < 65536 ? (this.u8(205), this.u16(tt)) : (this.u8(206), this.u32(tt)) : tt >= -32 ? this.u8(tt + 256) : tt >= -128 ? (this.u8(208), this.u8(tt + 256)) : tt >= -32768 ? (this.u8(209), this.u16(tt + 65536)) : (this.u8(210), this.u32(tt >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, tt, !1), this.at += 8)
       }
-      bigint(bb) {
-        const wb = bb >= gb && bb <= lb;
-        if (!wb && (bb < 0n || bb > Lb)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(wb ? 211 : 207), this.room(8), wb ? this.view.setBigInt64(this.at, bb, !1) : this.view.setBigUint64(this.at, bb, !1), this.at += 8
+      bigint(tt) {
+        const jt = tt >= Dt && tt <= Qt;
+        if (!jt && (tt < 0n || tt > Ct)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(jt ? 211 : 207), this.room(8), jt ? this.view.setBigInt64(this.at, tt, !1) : this.view.setBigUint64(this.at, tt, !1), this.at += 8
       }
-      string(bb) {
-        const wb = Vb.encode(bb);
-        this.head(wb.length, 217, 160, 218, 219), this.room(wb.length), this.buf.set(wb, this.at), this.at += wb.length
+      string(tt) {
+        const jt = Wt.encode(tt);
+        this.head(jt.length, 217, 160, 218, 219), this.room(jt.length), this.buf.set(jt, this.at), this.at += jt.length
       }
-      head(bb, wb, Mb, eb, Hb) {
-        Mb >= 0 && bb < (160 === Mb ? 32 : 16) ? this.u8(Mb | bb) : wb !== eb && bb < 256 ? (this.u8(wb), this.u8(bb)) : bb < 65536 ? (this.u8(eb), this.u16(bb)) : (this.u8(Hb), this.u32(bb))
+      head(tt, jt, bt, dt, qt) {
+        bt >= 0 && tt < (160 === bt ? 32 : 16) ? this.u8(bt | tt) : jt !== dt && tt < 256 ? (this.u8(jt), this.u8(tt)) : tt < 65536 ? (this.u8(dt), this.u16(tt)) : (this.u8(qt), this.u32(tt))
       }
-      room(bb) {
-        if (this.at + bb <= this.buf.length) return;
-        let wb = 2 * this.buf.length;
-        for (; wb < this.at + bb;) wb *= 2;
-        const Mb = new Uint8Array(wb);
-        Mb.set(this.buf.subarray(0, this.at)), this.buf = Mb, this.view = new DataView(Mb.buffer)
+      room(tt) {
+        if (this.at + tt <= this.buf.length) return;
+        let jt = 2 * this.buf.length;
+        for (; jt < this.at + tt;) jt *= 2;
+        const bt = new Uint8Array(jt);
+        bt.set(this.buf.subarray(0, this.at)), this.buf = bt, this.view = new DataView(bt.buffer)
       }
-      u8(bb) {
-        this.room(1), this.buf[this.at++] = bb
+      u8(tt) {
+        this.room(1), this.buf[this.at++] = tt
       }
-      u16(bb) {
-        this.room(2), this.view.setUint16(this.at, bb, !1), this.at += 2
+      u16(tt) {
+        this.room(2), this.view.setUint16(this.at, tt, !1), this.at += 2
       }
-      u32(bb) {
-        this.room(4), this.view.setUint32(this.at, bb, !1), this.at += 4
+      u32(tt) {
+        this.room(4), this.view.setUint32(this.at, tt, !1), this.at += 4
       }
     }
   },
-  54868: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      joinRoom: () => Ob,
-      leaveHeldSeat: () => Bb,
-      resumeRoom: () => tb
+  55030: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      joinRoom: () => Vt,
+      leaveHeldSeat: () => rt,
+      resumeRoom: () => It
     });
-    var eb = Mb(192),
-      Hb = Mb(1280),
-      pb = Mb(37772),
-      Vb = Mb(42284),
-      gb = Mb(5678),
-      lb = Mb(42475),
-      Lb = Mb(42598);
-    const Ib = Uint8Array.of(13, ...(0, Vb.h)(eb.f));
-    async function Ob(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+    var dt = bt(142),
+      qt = bt(1226),
+      Kt = bt(37988),
+      Wt = bt(42472),
+      Dt = bt(5589),
+      Qt = bt(42641),
+      Ct = bt(42751);
+    const Jt = Uint8Array.of(13, ...(0, Wt.f)(dt.g));
+    async function Vt(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
       try {
-        return await Ub(bb, wb, Mb)
-      } catch (Hb) {
-        var eb;
-        const pb = await (null === (eb = wb.optionsAfterRefusal) || void 0 === eb ? void 0 : eb.call(wb, Hb));
-        if (!pb) throw Hb;
-        return Ub(bb, {
-          ...wb,
-          joinOptions: pb
+        return await pt(tt, jt, bt)
+      } catch (qt) {
+        var dt;
+        const Kt = await (null === (dt = jt.optionsAfterRefusal) || void 0 === dt ? void 0 : dt.call(jt, qt));
+        if (!Kt) throw qt;
+        return pt(tt, {
+          ...jt,
+          joinOptions: Kt
         }, {
-          ...Mb,
+          ...bt,
           early: void 0
         })
       }
     }
-    async function Ub(bb, wb, Mb) {
-      var eb;
+    async function pt(tt, jt, bt) {
+      var dt;
       const {
-        signal: pb
-      } = Mb, Vb = () => (0, Lb.g)(wb.endpoint, wb.roomName, wb.joinOptions, Mb), {
-        early: gb
-      } = Mb, lb = gb ? null !== (eb = await gb.take(pb)) && void 0 !== eb ? eb : await gb.reserveInstead(Vb, pb) : await Vb();
-      return (0, Hb.r)(pb), Fb(bb, wb.endpoint, lb, Mb, !1)
+        signal: Kt
+      } = bt, Wt = () => (0, Ct.h)(jt.endpoint, jt.roomName, jt.joinOptions, bt), {
+        early: Dt
+      } = bt, Qt = Dt ? null !== (dt = await Dt.take(Kt)) && void 0 !== dt ? dt : await Dt.reserveInstead(Wt, Kt) : await Wt();
+      return (0, qt.t)(Kt), ot(tt, jt.endpoint, Qt, bt, !1)
     }
-    async function tb(bb, wb, Mb, eb) {
-      let pb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const Vb = await (0, Lb.f)(wb, Mb, eb, pb);
-      return (0, Hb.r)(pb.signal), Fb(bb, wb, Vb, pb, !0)
-    }
-
-    function Cb(bb, wb, Mb) {
-      const eb = (0, Lb.i)(bb, wb);
-      return Mb.createSocket ? Mb.createSocket(eb) : new WebSocket(eb)
+    async function It(tt, jt, bt, dt) {
+      let Kt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      const Wt = await (0, Ct.g)(jt, bt, dt, Kt);
+      return (0, qt.t)(Kt.signal), ot(tt, jt, Wt, Kt, !0)
     }
 
-    function Eb(bb, wb, Mb) {
-      var eb;
-      let Hb = !1;
-      return (null !== (eb = bb.setTimer) && void 0 !== eb ? eb : (bb, wb) => {
-        setTimeout(bb, wb)
+    function Tt(tt, jt, bt) {
+      const dt = (0, Ct.k)(tt, jt);
+      return bt.createSocket ? bt.createSocket(dt) : new WebSocket(dt)
+    }
+
+    function nt(tt, jt, bt) {
+      var dt;
+      let qt = !1;
+      return (null !== (dt = tt.setTimer) && void 0 !== dt ? dt : (tt, jt) => {
+        setTimeout(tt, jt)
       })((() => {
-        Hb || wb()
-      }), Mb), () => {
-        Hb = !0
+        qt || jt()
+      }), bt), () => {
+        qt = !0
       }
     }
-    async function Fb(bb, wb, Mb, eb, Vb) {
+    async function ot(tt, jt, bt, dt, Wt) {
       const {
-        signal: Lb
-      } = eb, Ob = Cb(wb, Mb, eb);
-      let Ub = !1,
-        tb = null,
-        Fb = null;
-      const Bb = [];
-      let sb = !1,
-        mb = !1;
-      const hb = bb => {
-        var wb;
-        mb = !0, null === (wb = Fb) || void 0 === wb || wb.reject(new lb.b("the room socket closed before the resume", "closed", bb.code))
+        signal: Ct
+      } = dt, Vt = Tt(jt, bt, dt);
+      let pt = !1,
+        It = null,
+        ot = null;
+      const rt = [];
+      let it = !1,
+        Rt = !1;
+      const zt = tt => {
+        var jt;
+        Rt = !0, null === (jt = ot) || void 0 === jt || jt.reject(new Qt.b("the room socket closed before the resume", "closed", tt.code))
       };
-      Vb && Ob.addEventListener("close", hb);
-      const zb = (bb, wb) => {
-          var Mb;
-          if (bb === (Vb ? gb.B.Resumed : gb.B.Activated)) sb = !0, null === (Mb = Fb) || void 0 === Mb || Mb.resolve();
-          else if (!Vb || bb !== gb.B.ResumeRefused && bb !== gb.B.Activated)
-            if (bb === gb.B.Error) {
-              var eb;
-              null === (eb = Fb) || void 0 === eb || eb.reject(new lb.b(`the room refused the join (code ${wb})`, "roomError", wb))
+      Wt && Vt.addEventListener("close", zt);
+      const lt = (tt, jt) => {
+          var bt;
+          if (tt === (Wt ? Dt.M.Resumed : Dt.M.Activated)) it = !0, null === (bt = ot) || void 0 === bt || bt.resolve();
+          else if (!Wt || tt !== Dt.M.ResumeRefused && tt !== Dt.M.Activated)
+            if (tt === Dt.M.Error) {
+              var dt;
+              null === (dt = ot) || void 0 === dt || dt.reject(new Qt.b(`the room refused the join (code ${jt})`, "roomError", jt))
             } else {
-              var Hb;
-              null === (Hb = Fb) || void 0 === Hb || Hb.reject(new lb.b("the room socket closed before the join", "closed", wb, null, Ub))
+              var qt;
+              null === (qt = ot) || void 0 === qt || qt.reject(new Qt.b("the room socket closed before the join", "closed", jt, null, pt))
             }
           else {
-            var pb;
-            null === (pb = Fb) || void 0 === pb || pb.reject(new lb.n("the core refused the resume: it held no game"))
+            var Kt;
+            null === (Kt = ot) || void 0 === Kt || Kt.reject(new Qt.n("the core refused the resume: it held no game"))
           }
         },
-        Xb = bb.onConnection(((bb, wb, Mb) => {
-          null === tb ? Bb.push([bb, wb, Mb]) : bb === tb && zb(wb, Mb)
+        Bt = tt.onConnection(((tt, jt, bt) => {
+          null === It ? rt.push([tt, jt, bt]) : tt === It && lt(jt, bt)
         })),
-        xb = bb.attachSocket(Ob);
-      if (null === xb) throw Xb(), new lb.b("the core could not take the room socket", "attach");
-      var jb;
-      (tb = xb, Vb) && (null === (jb = eb.onAttached) || void 0 === jb || jb.call(eb));
-      const Kb = Vb ? null : new pb.b((() => {
-        var wb, Mb;
-        null === (wb = bb.flushNet) || void 0 === wb || wb.call(bb), null === (Mb = Fb) || void 0 === Mb || Mb.reject(new pb.e(Ub ? "socket" : "socket_unopened"))
+        Yt = tt.attachSocket(Vt);
+      if (null === Yt) throw Bt(), new Qt.b("the core could not take the room socket", "attach");
+      var Nt;
+      (It = Yt, Wt) && (null === (Nt = dt.onAttached) || void 0 === Nt || Nt.call(dt));
+      const vt = Wt ? null : new Kt.e((() => {
+        var jt, bt;
+        null === (jt = tt.flushNet) || void 0 === jt || jt.call(tt), null === (bt = ot) || void 0 === bt || bt.reject(new Kt.g(pt ? "socket" : "socket_unopened"))
       }));
-      Ob.addEventListener("open", (() => {
-        Ub = !0, null === Kb || void 0 === Kb || Kb.socketOpened()
+      Vt.addEventListener("open", (() => {
+        pt = !0, null === vt || void 0 === vt || vt.socketOpened()
       }), {
         once: !0
       });
-      let rb = !1;
-      const Rb = () => {
-        if (rb) return;
-        if (rb = !0, Xb(), Vb && (Ob.removeEventListener("close", hb), !sb && !(null !== Lb && void 0 !== Lb && Lb.aborted && (0, Hb.h)(Lb) instanceof lb.q))) return void(mb || bb.closeSocket(xb));
-        sb && bb.leaveRoom(xb) || bb.sendRaw(xb, lb.g) ? Eb(eb, (() => {
-          bb.closeSocket(xb)
-        }), lb.d) : bb.closeSocket(xb)
+      let Ot = !1;
+      const St = () => {
+        if (Ot) return;
+        if (Ot = !0, Bt(), Wt && (Vt.removeEventListener("close", zt), !it && !(null !== Ct && void 0 !== Ct && Ct.aborted && (0, qt.h)(Ct) instanceof Qt.p))) return void(Rt || tt.closeSocket(Yt));
+        it && tt.leaveRoom(Yt) || tt.sendRaw(Yt, Qt.k) ? nt(dt, (() => {
+          tt.closeSocket(Yt)
+        }), Qt.d) : tt.closeSocket(Yt)
       };
       try {
-        await new Promise(((wb, Mb) => {
-          const eb = () => {
-            var wb;
-            Vb && (null === (wb = bb.flushNet) || void 0 === wb || wb.call(bb));
-            Mb((0, Hb.h)(Lb))
+        await new Promise(((jt, bt) => {
+          const dt = () => {
+            var jt;
+            Wt && (null === (jt = tt.flushNet) || void 0 === jt || jt.call(tt));
+            bt((0, qt.h)(Ct))
           };
-          null === Lb || void 0 === Lb || Lb.addEventListener("abort", eb, {
+          null === Ct || void 0 === Ct || Ct.addEventListener("abort", dt, {
             once: !0
-          }), Fb = {
+          }), ot = {
             resolve: () => {
-              null === Lb || void 0 === Lb || Lb.removeEventListener("abort", eb), wb()
+              null === Ct || void 0 === Ct || Ct.removeEventListener("abort", dt), jt()
             },
-            reject: bb => {
-              null === Lb || void 0 === Lb || Lb.removeEventListener("abort", eb), Mb(bb)
+            reject: tt => {
+              null === Ct || void 0 === Ct || Ct.removeEventListener("abort", dt), bt(tt)
             }
           };
-          for (const [bb, Hb, pb] of Bb.splice(0)) bb === tb && zb(Hb, pb)
-        })), null === Kb || void 0 === Kb || Kb.answered()
-      } catch (Db) {
-        throw Rb(), Db
+          for (const [tt, qt, Kt] of rt.splice(0)) tt === It && lt(qt, Kt)
+        })), null === vt || void 0 === vt || vt.answered()
+      } catch (Mt) {
+        throw St(), Mt
       } finally {
-        null === Kb || void 0 === Kb || Kb.stop()
+        null === vt || void 0 === vt || vt.stop()
       }
-      Vb && Ob.removeEventListener("close", hb);
+      Wt && Vt.removeEventListener("close", zt);
       return {
-        conn: xb,
-        seat: Mb,
-        leave: Rb,
+        conn: Yt,
+        seat: bt,
+        leave: St,
         detach: () => {
-          rb = !0, Xb()
+          Ot = !0, Bt()
         },
-        endJoinAd: () => !rb && bb.sendRaw(xb, Ib)
+        endJoinAd: () => !Ot && tt.sendRaw(Yt, Jt)
       }
     }
-    async function Bb(bb, wb, Mb) {
-      let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    async function rt(tt, jt, bt) {
+      let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       try {
-        const Hb = Cb(bb, await (0, Lb.f)(bb, wb, Mb, eb), eb);
-        Hb.binaryType = "arraybuffer", await new Promise((bb => {
-          const wb = Eb(eb, (() => {
-            Hb.close(), bb()
-          }), lb.d);
-          Hb.addEventListener("open", (() => {
-            Hb.send(lb.g)
-          })), Hb.addEventListener("close", (() => {
-            wb(), bb()
+        const qt = Tt(tt, await (0, Ct.g)(tt, jt, bt, dt), dt);
+        qt.binaryType = "arraybuffer", await new Promise((tt => {
+          const jt = nt(dt, (() => {
+            qt.close(), tt()
+          }), Qt.d);
+          qt.addEventListener("open", (() => {
+            qt.send(Qt.k)
+          })), qt.addEventListener("close", (() => {
+            jt(), tt()
           }))
         }))
-      } catch (Hb) {
-        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", Hb)
+      } catch (qt) {
+        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", qt)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

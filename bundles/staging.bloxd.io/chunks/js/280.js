@@ -1,68 +1,68 @@
 export const id = 280;
 export const ids = [280];
 export const modules = {
-  40504: (bb, wb, Mb) => {
-    function eb(bb) {
-      return void 0 === bb ? void 0 : [bb[0], bb[1], bb[2]]
+  40639: (tt, jt, bt) => {
+    function dt(tt) {
+      return void 0 === tt ? void 0 : [tt[0], tt[1], tt[2]]
     }
 
-    function Hb(bb) {
-      const wb = bb.particles;
+    function qt(tt) {
+      const jt = tt.particles;
       return {
         opts: {
-          texture: wb.texture,
-          qO: wb.qO,
-          minLifeTime: wb.minLifeTime,
-          maxLifeTime: wb.maxLifeTime,
-          minSize: wb.minSize,
-          maxSize: wb.maxSize,
-          minEmitPower: wb.minEmitPower,
-          maxEmitPower: wb.maxEmitPower,
-          emitRate: wb.emitRate,
-          gravity: eb(wb.gravity),
-          dir1: eb(wb.dir1),
-          dir2: eb(wb.dir2),
-          colorGradients: wb.colorGradients,
-          blendMode: wb.blendMode
+          texture: jt.texture,
+          EJ: jt.EJ,
+          minLifeTime: jt.minLifeTime,
+          maxLifeTime: jt.maxLifeTime,
+          minSize: jt.minSize,
+          maxSize: jt.maxSize,
+          minEmitPower: jt.minEmitPower,
+          maxEmitPower: jt.maxEmitPower,
+          emitRate: jt.emitRate,
+          gravity: dt(jt.gravity),
+          dir1: dt(jt.dir1),
+          dir2: dt(jt.dir2),
+          colorGradients: jt.colorGradients,
+          blendMode: jt.blendMode
         },
-        half: [wb.width / 2, wb.height / 2, wb.depth / 2]
+        half: [jt.width / 2, jt.height / 2, jt.depth / 2]
       }
     }
-    Mb.d(wb, {
-      d: () => Hb
+    bt.d(jt, {
+      e: () => qt
     })
   },
-  40463: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => pb,
-      i: () => Lb,
-      j: () => lb,
-      l: () => Vb
+  40611: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Kt,
+      g: () => Ct,
+      h: () => Qt,
+      j: () => Wt
     });
-    var eb = Mb(236);
-    const Hb = JSON.parse('{"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
-      pb = "PetRoot";
-    let Vb = JSON.parse('{"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      gb = Hb;
+    var dt = bt(193);
+    const qt = JSON.parse('{"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
+      Kt = "PetRoot";
+    let Wt = JSON.parse('{"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      Dt = qt;
     new Map, new Map;
 
-    function lb(bb) {
-      var wb;
-      return null !== (wb = (0, eb.c)(Vb, bb)) && void 0 !== wb ? wb : null
+    function Qt(tt) {
+      var jt;
+      return null !== (jt = (0, dt.d)(Wt, tt)) && void 0 !== jt ? jt : null
     }
 
-    function Lb(bb) {
-      var wb;
-      return null !== (wb = (0, eb.c)(gb, bb)) && void 0 !== wb ? wb : null
+    function Ct(tt) {
+      var jt;
+      return null !== (jt = (0, dt.d)(Dt, tt)) && void 0 !== jt ? jt : null
     }
   },
-  40510: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => eb,
-      d: () => Hb,
-      e: () => pb
+  40645: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => dt,
+      d: () => qt,
+      e: () => Kt
     });
-    class eb {
+    class dt {
       constructor() {
         this.pose = {
           pos: [0, 0, 0],
@@ -70,390 +70,390 @@ export const modules = {
           mode: "flying",
           seated: !1,
           clip: void 0
-        }, this.UF = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0
+        }, this.Vn = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0
       }
-      step(bb) {
-        var wb;
+      step(tt) {
+        var jt;
         const {
-          feet: Mb,
-          heading: eb,
-          tuning: Vb
-        } = bb, gb = Math.min(Math.max(bb.dt, 0), .1), {
-          pose: lb,
-          UF: Lb,
-          target: Ib
+          feet: bt,
+          heading: dt,
+          tuning: Wt
+        } = tt, Dt = Math.min(Math.max(tt.dt, 0), .1), {
+          pose: Qt,
+          Vn: Ct,
+          target: Jt
         } = this;
-        if (this.started && gb > 0) {
-          const bb = Math.hypot(Mb[0] - this.lastFeet[0], Mb[1] - this.lastFeet[1], Mb[2] - this.lastFeet[2]);
-          this.speed += (bb / gb - this.speed) * Math.min(gb / .15, 1)
+        if (this.started && Dt > 0) {
+          const tt = Math.hypot(bt[0] - this.lastFeet[0], bt[1] - this.lastFeet[1], bt[2] - this.lastFeet[2]);
+          this.speed += (tt / Dt - this.speed) * Math.min(Dt / .15, 1)
         }
-        this.lastFeet[0] = Mb[0], this.lastFeet[1] = Mb[1], this.lastFeet[2] = Mb[2], this.stillS = this.speed > .3 ? 0 : this.stillS + gb;
-        const Ob = this.stillS >= .6 ? "perched" : "flying";
-        "flying" === Ob && "perched" === lb.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += gb, lb.mode = Ob;
-        const Ub = Math.sin(eb),
-          tb = Math.cos(eb);
-        "perched" === Ob ? (pb(Ib, Mb, Vb.perchOffset, Ub, tb), Ib[1] += bb.headTopY - Mb[1]) : (pb(Ib, Mb, Vb.followOffset, Ub, tb), Ib[1] += Hb(Vb, bb.timeS));
+        this.lastFeet[0] = bt[0], this.lastFeet[1] = bt[1], this.lastFeet[2] = bt[2], this.stillS = this.speed > .3 ? 0 : this.stillS + Dt;
+        const Vt = this.stillS >= .6 ? "perched" : "flying";
+        "flying" === Vt && "perched" === Qt.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += Dt, Qt.mode = Vt;
+        const pt = Math.sin(dt),
+          It = Math.cos(dt);
+        "perched" === Vt ? (Kt(Jt, bt, Wt.perchOffset, pt, It), Jt[1] += tt.headTopY - bt[1]) : (Kt(Jt, bt, Wt.followOffset, pt, It), Jt[1] += qt(Wt, tt.timeS));
         const {
-          pos: Cb
-        } = lb, Eb = Math.hypot(Ib[0] - Cb[0], Ib[1] - Cb[1], Ib[2] - Cb[2]);
-        if (!this.started || Eb > 8 || "perched" === Ob && (this.perchLocked || Eb < .05)) this.perchLocked = this.started && "perched" === Ob, Cb[0] = Ib[0], Cb[1] = Ib[1], Cb[2] = Ib[2], Lb[0] = Lb[1] = Lb[2] = 0;
+          pos: Tt
+        } = Qt, nt = Math.hypot(Jt[0] - Tt[0], Jt[1] - Tt[1], Jt[2] - Tt[2]);
+        if (!this.started || nt > 8 || "perched" === Vt && (this.perchLocked || nt < .05)) this.perchLocked = this.started && "perched" === Vt, Tt[0] = Jt[0], Tt[1] = Jt[1], Tt[2] = Jt[2], Ct[0] = Ct[1] = Ct[2] = 0;
         else {
-          const bb = Vb.followStiffness;
-          for (let wb = 0; wb < 3; wb++) Lb[wb] += (bb * bb * (Ib[wb] - Cb[wb]) - 2 * bb * Lb[wb]) * gb, Cb[wb] += Lb[wb] * gb
+          const tt = Wt.followStiffness;
+          for (let jt = 0; jt < 3; jt++) Ct[jt] += (tt * tt * (Jt[jt] - Tt[jt]) - 2 * tt * Ct[jt]) * Dt, Tt[jt] += Ct[jt] * Dt
         }
-        const Fb = eb + Vb.yawOffset;
-        var Bb;
-        return this.started ? lb.yaw += ((Bb = Fb - lb.yaw) - 2 * Math.PI * Math.round(Bb / (2 * Math.PI))) * Math.min(8 * gb, 1) : lb.yaw = Fb, this.started = !0, lb.seated = "perched" === Ob && this.perchLocked, lb.clip = null === (wb = Vb.clips) || void 0 === wb ? void 0 : wb[this.CM(Ob)], lb
+        const ot = dt + Wt.yawOffset;
+        var rt;
+        return this.started ? Qt.yaw += ((rt = ot - Qt.yaw) - 2 * Math.PI * Math.round(rt / (2 * Math.PI))) * Math.min(8 * Dt, 1) : Qt.yaw = ot, this.started = !0, Qt.seated = "perched" === Vt && this.perchLocked, Qt.clip = null === (jt = Wt.clips) || void 0 === jt ? void 0 : jt[this.ob(Vt)], Qt
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.pose.mode = "flying", this.pose.seated = !1
       }
-      CM(bb) {
-        return "perched" === bb ? this.perchLocked ? "perch" : "land" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      ob(tt) {
+        return "perched" === tt ? this.perchLocked ? "perch" : "land" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function Hb(bb, wb) {
-      return bb.bobAmplitude * Math.sin(2 * Math.PI * bb.bobHz * wb)
+    function qt(tt, jt) {
+      return tt.bobAmplitude * Math.sin(2 * Math.PI * tt.bobHz * jt)
     }
 
-    function pb(bb, wb, Mb, eb, Hb) {
-      const [pb, Vb, gb] = Mb;
-      bb[0] = wb[0] + pb * Hb + gb * eb, bb[1] = wb[1] + Vb, bb[2] = wb[2] - pb * eb + gb * Hb
+    function Kt(tt, jt, bt, dt, qt) {
+      const [Kt, Wt, Dt] = bt;
+      tt[0] = jt[0] + Kt * qt + Dt * dt, tt[1] = jt[1] + Wt, tt[2] = jt[2] - Kt * dt + Dt * qt
     }
   },
-  40470: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => pb
+  40614: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Kt
     });
-    var eb = Mb(38281),
-      Hb = Mb(39099);
+    var dt = bt(38543),
+      qt = bt(39367);
 
-    function pb(bb, wb) {
-      var Mb;
-      bb.blendMode = wb.blendMode, bb.minLifeTime = wb.minLifeTime, bb.maxLifeTime = wb.maxLifeTime, bb.minSize = wb.minSize, bb.maxSize = wb.maxSize, bb.minEmitPower = wb.minEmitPower, bb.maxEmitPower = wb.maxEmitPower;
-      const pb = null !== (Mb = wb.gravity) && void 0 !== Mb ? Mb : [0, 0, 0];
-      bb.gravity = new eb.YC(pb[0], pb[1], pb[2]);
-      for (const eb of wb.colorGradients) bb.addColorGradient(eb.timeFraction, (0, Hb.l)(eb.minColor), eb.maxColor ? (0, Hb.l)(eb.maxColor) : void 0)
+    function Kt(tt, jt) {
+      var bt;
+      tt.blendMode = jt.blendMode, tt.minLifeTime = jt.minLifeTime, tt.maxLifeTime = jt.maxLifeTime, tt.minSize = jt.minSize, tt.maxSize = jt.maxSize, tt.minEmitPower = jt.minEmitPower, tt.maxEmitPower = jt.maxEmitPower;
+      const Kt = null !== (bt = jt.gravity) && void 0 !== bt ? bt : [0, 0, 0];
+      tt.gravity = new dt.sI(Kt[0], Kt[1], Kt[2]);
+      for (const dt of jt.colorGradients) tt.addColorGradient(dt.timeFraction, (0, qt.j)(dt.minColor), dt.maxColor ? (0, qt.j)(dt.maxColor) : void 0)
     }
   },
-  40032: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => hb,
-      d: () => xb,
-      g: () => Xb,
-      i: () => Kb,
-      m: () => rb,
-      n: () => mb
+  40238: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => zt,
+      d: () => Yt,
+      f: () => Bt,
+      j: () => vt,
+      k: () => Ot,
+      o: () => Rt
     });
-    var eb = Mb(366),
-      Hb = Mb(40052),
-      pb = Mb(4025),
-      Vb = Mb(4028),
-      gb = Mb(40041),
-      lb = Mb(40045),
-      Lb = Mb(26),
-      Ib = Mb(122),
-      Ob = Mb(4139),
-      Ub = Mb(110),
-      tb = Mb(153),
-      Cb = Mb(43),
-      Eb = Mb(352),
-      Fb = Mb(4967),
-      Bb = Mb(135);
-    const sb = {
+    var dt = bt(331),
+      qt = bt(40252),
+      Kt = bt(3908),
+      Wt = bt(3911),
+      Dt = bt(40243),
+      Qt = bt(40245),
+      Ct = bt(16),
+      Jt = bt(87),
+      Vt = bt(4012),
+      pt = bt(75),
+      It = bt(108),
+      Tt = bt(27),
+      nt = bt(307),
+      ot = bt(4841),
+      rt = bt(100);
+    const it = {
       no_adapter: "start_no_adapter",
       device: "device_failed"
     };
 
-    function mb(bb) {
-      var wb;
-      const Mb = null !== (wb = Ib.currentUrl.getSearchParam(bb)) && void 0 !== wb ? wb : Cb.i.getItem(bb);
-      return null === Mb || void 0 === Mb || "" === Mb ? null : "0" !== Mb && "false" !== Mb && !1 !== Mb && 0 !== Mb
+    function Rt(tt) {
+      var jt;
+      const bt = null !== (jt = Jt.currentUrl.getSearchParam(tt)) && void 0 !== jt ? jt : Tt.f.getItem(tt);
+      return null === bt || void 0 === bt || "" === bt ? null : "0" !== bt && "false" !== bt && !1 !== bt && 0 !== bt
     }
-    async function hb(bb, wb) {
-      (0, pb.z)(null);
-      const Mb = (0, Vb.l)((0, Vb.i)(wb.useWebGpu, !0));
-      (0, Ub.setWebGpuRequested)("lite" === Mb.requested && (0, Ub.getWebGpuSupported)());
-      const gb = (0, Vb.g)(Mb.source);
-      null !== gb && console.info(`Renderer: ${Mb.requested} from ${gb}`), null !== Mb.fallbackReason && console.warn(`Renderer: ${Mb.fallbackReason}`);
-      let Ib = Mb.fallbackReason;
-      if ("webgl2" !== Mb.choice) {
-        const gb = await async function(bb, wb, Mb, Vb) {
-          const gb = await (0, Ub.probeWebGpuAdapter)();
-          if ("usable" !== gb) return (0, Ub.setWebGpuFallbackReason)(gb), console.info("No usable WebGPU adapter, rendering with WebGL."), "no usable WebGPU adapter";
-          if (Mb && !0 !== Cb.i.getItem(eb.mc)) {
-            if (!0 === Cb.i.getItem(Bb.G)) return (0, Ub.setWebGpuFallbackReason)("old_intel_driver"), console.info("The WebGPU adapter is an Intel GPU whose driver is too old for Lite (no shader-f16), rendering with WebGL."), Bb.c;
-            if (await (0, Eb.l)(), (0, Eb.c)()) return (0, Ub.setWebGpuFallbackReason)("few_wasm_memories"), console.info("This tab fits too few wasm memories for WebGPU, rendering with WebGL."), Eb.b
+    async function zt(tt, jt) {
+      (0, Kt.w)(null);
+      const bt = (0, Wt.n)((0, Wt.l)(jt.useWebGpu, !0));
+      (0, pt.setWebGpuRequested)("lite" === bt.requested && (0, pt.getWebGpuSupported)());
+      const Dt = (0, Wt.i)(bt.source);
+      null !== Dt && console.info(`Renderer: ${bt.requested} from ${Dt}`), null !== bt.fallbackReason && console.warn(`Renderer: ${bt.fallbackReason}`);
+      let Jt = bt.fallbackReason;
+      if ("webgl2" !== bt.choice) {
+        const Dt = await async function(tt, jt, bt, Wt) {
+          const Dt = await (0, pt.probeWebGpuAdapter)();
+          if ("usable" !== Dt) return (0, pt.setWebGpuFallbackReason)(Dt), console.info("No usable WebGPU adapter, rendering with WebGL."), "no usable WebGPU adapter";
+          if (bt && !0 !== Tt.f.getItem(dt.rc)) {
+            if (!0 === Tt.f.getItem(rt.N)) return (0, pt.setWebGpuFallbackReason)("old_intel_driver"), console.info("The WebGPU adapter is an Intel GPU whose driver is too old for Lite (no shader-f16), rendering with WebGL."), rt.d;
+            if (await (0, nt.n)(), (0, nt.f)()) return (0, pt.setWebGpuFallbackReason)("few_wasm_memories"), console.info("This tab fits too few wasm memories for WebGPU, rendering with WebGL."), nt.e
           }
-          let Ib = "load_failed";
+          let Jt = "load_failed";
           try {
             const {
-              create: Mb
-            } = await (0, pb.s)(Vb).load();
-            Ib = "start_failed";
-            const eb = Lb.c.antiAliasingOnWebGpuAdapter((0, tb.k)()),
-              Hb = (0, lb.h)(bb),
-              gb = (0, lb.e)(Hb, {
-                size: bb => (0, Ob.i)(Hb, bb)
+              create: bt
+            } = await (0, Kt.p)(Wt).load();
+            Jt = "start_failed";
+            const dt = Ct.e.antiAliasingOnWebGpuAdapter((0, It.j)()),
+              qt = (0, Qt.e)(tt),
+              Dt = (0, Qt.d)(qt, {
+                size: tt => (0, Vt.i)(qt, tt)
               });
-            return await Mb(bb, {
-              Geb: eb,
-              sceneDepth: wb.sceneDepth,
-              sunShadow: wb.sunShadow,
-              bufferSize: gb
+            return await bt(tt, {
+              dqt: dt,
+              sceneDepth: jt.sceneDepth,
+              sunShadow: jt.sunShadow,
+              bufferSize: Dt
             })
-          } catch (Fb) {
-            const bb = (0, Hb.c)(Fb);
-            (0, Ub.setWebGpuFallbackReason)(bb ? sb[bb] : Ib);
-            const wb = null === Fb || void 0 === Fb ? void 0 : Fb.fallbackReason;
-            return "string" === typeof wb ? (console.warn(`Lite could not start, falling back to WebGL: ${String(Fb)}`), wb) : (console.error("Failed to initialise the Lite renderer, falling back to WebGL.", Fb), "it failed to start (see the console)")
+          } catch (ot) {
+            const tt = (0, qt.b)(ot);
+            (0, pt.setWebGpuFallbackReason)(tt ? it[tt] : Jt);
+            const jt = null === ot || void 0 === ot ? void 0 : ot.fallbackReason;
+            return "string" === typeof jt ? (console.warn(`Lite could not start, falling back to WebGL: ${String(ot)}`), jt) : (console.error("Failed to initialise the Lite renderer, falling back to WebGL.", ot), "it failed to start (see the console)")
           }
-        }(bb, wb, "setting" === Mb.source, Mb.choice);
-        if ("lite" === Mb.choice && Cb.i.setItem(Bb.u, "string" === typeof gb), "string" !== typeof gb) return Lb.c.followGameGpu((0, tb.k)()), (0, Ub.setWebGpuFallbackReason)("none"), (0, Vb.o)(Mb), (0, pb.z)(gb), {
-          lite: gb
+        }(tt, jt, "setting" === bt.source, bt.choice);
+        if ("lite" === bt.choice && Tt.f.setItem(rt.w, "string" === typeof Dt), "string" !== typeof Dt) return Ct.e.followGameGpu((0, It.j)()), (0, pt.setWebGpuFallbackReason)("none"), (0, Wt.r)(bt), (0, Kt.w)(Dt), {
+          lite: Dt
         };
-        Ib = (0, Vb.c)(Mb.choice, [gb]), bb.replaceWith(bb.cloneNode(!1))
-      } else "lite" === Mb.requested ? (0, Ub.setWebGpuFallbackReason)("load_failed") : "default" === Mb.source && wb.webGpuDefaultOffReason ? (0, Ub.setWebGpuFallbackReason)(wb.webGpuDefaultOffReason) : (0, Ub.setWebGpuFallbackReason)("not_requested");
-      return (0, Vb.o)({
-        ...Mb,
+        Jt = (0, Wt.e)(bt.choice, [Dt]), tt.replaceWith(tt.cloneNode(!1))
+      } else "lite" === bt.requested ? (0, pt.setWebGpuFallbackReason)("load_failed") : "default" === bt.source && jt.webGpuDefaultOffReason ? (0, pt.setWebGpuFallbackReason)(jt.webGpuDefaultOffReason) : (0, pt.setWebGpuFallbackReason)("not_requested");
+      return (0, Wt.r)({
+        ...bt,
         choice: "webgl2",
-        fallbackReason: Ib
-      }), Lb.c.followGameGpu(null), {
+        fallbackReason: Jt
+      }), Ct.e.followGameGpu(null), {
         lite: null
       }
     }
 
-    function zb() {
-      return Promise.all([Mb.e(290), Mb.e(291), Mb.e(288), Mb.e(298), Mb.e(292), Mb.e(297), Mb.e(295), Mb.e(287), Mb.e(300), Mb.e(312), Mb.e(299), Mb.e(293), Mb.e(294), Mb.e(278), Mb.e(0)]).then((() => Mb(53736)))
+    function lt() {
+      return Promise.all([bt.e(290), bt.e(291), bt.e(288), bt.e(298), bt.e(292), bt.e(297), bt.e(295), bt.e(287), bt.e(300), bt.e(312), bt.e(299), bt.e(293), bt.e(294), bt.e(278), bt.e(0)]).then((() => bt(53900)))
     }
-    async function Xb() {
-      return (await zb()).createSceneParticleSystem
+    async function Bt() {
+      return (await lt()).createSceneParticleSystem
     }
-    async function xb() {
-      Promise.all([Mb.e(290), Mb.e(622)]).then((() => Mb(53836))).then((bb => {
-        bb.installImageBitmapTextureLoader()
+    async function Yt() {
+      Promise.all([bt.e(290), bt.e(622)]).then((() => bt(53978))).then((tt => {
+        tt.installImageBitmapTextureLoader()
       })).catch((() => {}));
-      const [bb, wb] = await Promise.all([zb(), Promise.all([Mb.e(290), Mb.e(291), Mb.e(288), Mb.e(298), Mb.e(292), Mb.e(297), Mb.e(295), Mb.e(287), Mb.e(300), Mb.e(312), Mb.e(299), Mb.e(293), Mb.e(294), Mb.e(278), Mb.e(0)]).then((() => Mb(53850))), Promise.all([Mb.e(290), Mb.e(291), Mb.e(288), Mb.e(298), Mb.e(292), Mb.e(297), Mb.e(295), Mb.e(287), Mb.e(300), Mb.e(312), Mb.e(299), Mb.e(293), Mb.e(294), Mb.e(278), Mb.e(0)]).then((() => Mb(42795)))]);
-      return (0, gb.c)(wb.SkyMaterial), bb.default
+      const [tt, jt] = await Promise.all([lt(), Promise.all([bt.e(290), bt.e(291), bt.e(288), bt.e(298), bt.e(292), bt.e(297), bt.e(295), bt.e(287), bt.e(300), bt.e(312), bt.e(299), bt.e(293), bt.e(294), bt.e(278), bt.e(0)]).then((() => bt(53991))), Promise.all([bt.e(290), bt.e(291), bt.e(288), bt.e(298), bt.e(292), bt.e(297), bt.e(295), bt.e(287), bt.e(300), bt.e(312), bt.e(299), bt.e(293), bt.e(294), bt.e(278), bt.e(0)]).then((() => bt(42963)))]);
+      return (0, Dt.f)(jt.SkyMaterial), tt.default
     }
 
-    function jb(bb) {
-      return "lite" === (0, Vb.l)((0, Vb.i)(bb, !1)).choice && (0, Ub.getWebGpuSupported)() && !Cb.i.getItem(Bb.u)
+    function Nt(tt) {
+      return "lite" === (0, Wt.n)((0, Wt.l)(tt, !1)).choice && (0, pt.getWebGpuSupported)() && !Tt.f.getItem(rt.w)
     }
 
-    function Kb(bb) {
-      jb(bb) || xb().catch((bb => {
-        console.warn("Failed to prefetch noa's Babylon backend.", bb)
+    function vt(tt) {
+      Nt(tt) || Yt().catch((tt => {
+        console.warn("Failed to prefetch noa's Babylon backend.", tt)
       }))
     }
 
-    function rb(bb) {
-      (0, Fb.e)((() => {
-        jb(bb) ? (0, pb.o)().load().catch((bb => {
-          console.warn("Failed to prefetch the Lite renderer.", bb)
-        })) : Kb(bb)
+    function Ot(tt) {
+      (0, ot.f)((() => {
+        Nt(tt) ? (0, Kt.n)().load().catch((tt => {
+          console.warn("Failed to prefetch the Lite renderer.", tt)
+        })) : vt(tt)
       }))
     }
   },
-  40045: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => gb,
-      h: () => Vb
+  40245: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Dt,
+      e: () => Wt
     });
-    var eb = Mb(26),
-      Hb = Mb(35281),
-      pb = Mb(4139);
+    var dt = bt(16),
+      qt = bt(35396),
+      Kt = bt(4012);
 
-    function Vb(bb) {
-      var wb;
-      return null !== (wb = bb.parentElement) && void 0 !== wb ? wb : bb
+    function Wt(tt) {
+      var jt;
+      return null !== (jt = tt.parentElement) && void 0 !== jt ? jt : tt
     }
 
-    function gb(bb, wb) {
-      if (bb.clientWidth <= 0 || bb.clientHeight <= 0 || Hb.e.isHeld()) return null;
-      const Mb = (0, pb.k)(),
-        [Vb, gb] = wb.size(Mb);
-      return (0, pb.q)(Vb, gb, Mb, eb.c.get("clientEscMenuOptions").pixelScale)
+    function Dt(tt, jt) {
+      if (tt.clientWidth <= 0 || tt.clientHeight <= 0 || qt.b.isHeld()) return null;
+      const bt = (0, Kt.k)(),
+        [Wt, Dt] = jt.size(bt);
+      return (0, Kt.n)(Wt, Dt, bt, dt.e.get("clientEscMenuOptions").pixelScale)
     }
   },
-  40182: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => eb,
-      f: () => Hb
+  40373: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => dt,
+      g: () => qt
     });
-    const eb = 2.2;
+    const dt = 2.2;
 
-    function Hb(bb) {
-      let wb = 0;
-      return bb > 5 && (wb = .12 * Math.min(bb - 5, 15), bb > 20 && (wb += .01 * (bb - 20))), 1.4 + wb
+    function qt(tt) {
+      let jt = 0;
+      return tt > 5 && (jt = .12 * Math.min(tt - 5, 15), tt > 20 && (jt += .01 * (tt - 20))), 1.4 + jt
     }
   },
-  40170: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Vb,
-      i: () => gb,
-      k: () => pb,
-      l: () => tb,
-      m: () => lb,
-      p: () => Ib,
-      t: () => Lb,
-      x: () => Ub
+  40358: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Wt,
+      h: () => Dt,
+      i: () => Kt,
+      l: () => It,
+      n: () => Qt,
+      q: () => Jt,
+      t: () => Ct,
+      v: () => pt
     });
-    var eb = Mb(38281),
-      Hb = Mb(38566);
-    const pb = 0,
-      Vb = 1,
-      gb = 18;
+    var dt = bt(38543),
+      qt = bt(38831);
+    const Kt = 0,
+      Wt = 1,
+      Dt = 18;
 
-    function lb(bb) {
-      return !1 !== bb && (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || arguments.length > 2 && void 0 !== arguments[2] && arguments[2])
+    function Qt(tt) {
+      return !1 !== tt && (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || arguments.length > 2 && void 0 !== arguments[2] && arguments[2])
     }
 
-    function Lb(bb, wb) {
-      return null !== bb && void 0 !== bb ? bb : wb
+    function Ct(tt, jt) {
+      return null !== tt && void 0 !== tt ? tt : jt
     }
 
-    function Ib(bb, wb, Mb) {
-      return wb && !Mb ? Math.max(1, bb / gb) : 1
+    function Jt(tt, jt, bt) {
+      return jt && !bt ? Math.max(1, tt / Dt) : 1
     }
-    const Ob = new WeakMap;
+    const Vt = new WeakMap;
 
-    function Ub(bb, wb, Mb, Hb) {
-      const pb = bb.pR.ZMb(Mb),
-        Vb = pb.offset;
-      Vb[0] = Vb[1] = Vb[2] = 0;
-      const gb = bb.pR.ZMb(wb);
-      if (Hb || !gb || !pb.mesh.isEnabled() || !pb.mesh.isVisible) return 1;
-      const lb = bb.pR.Z2(Mb).h_,
-        Lb = bb.camera.x_(),
-        Ib = bb.camera.N_(),
-        Ub = Lb[0] - lb[0],
-        tb = Lb[1] - lb[1],
-        Cb = Lb[2] - lb[2];
-      if (-(Ib[0] * Ub + Ib[1] * tb + Ib[2] * Cb) <= 0 || Math.hypot(Ub, tb, Cb) < .1) return 1;
-      const Eb = bb.FO.RJ().getFrameId();
-      let Fb = Ob.get(gb);
-      if (Fb || (Fb = {
+    function pt(tt, jt, bt, qt) {
+      const Kt = tt.lN.ybt(bt),
+        Wt = Kt.offset;
+      Wt[0] = Wt[1] = Wt[2] = 0;
+      const Dt = tt.lN.ybt(jt);
+      if (qt || !Dt || !Kt.mesh.isEnabled() || !Kt.mesh.isVisible) return 1;
+      const Qt = tt.lN.W8(bt).Y_,
+        Ct = tt.camera.N_(),
+        Jt = tt.camera.P_(),
+        pt = Ct[0] - Qt[0],
+        It = Ct[1] - Qt[1],
+        Tt = Ct[2] - Qt[2];
+      if (-(Jt[0] * pt + Jt[1] * It + Jt[2] * Tt) <= 0 || Math.hypot(pt, It, Tt) < .1) return 1;
+      const nt = tt.zJ.Hx().getFrameId();
+      let ot = Vt.get(Dt);
+      if (ot || (ot = {
           frame: -1,
-          minimum: new eb.YC,
-          maximum: new eb.YC,
+          minimum: new dt.sI,
+          maximum: new dt.sI,
           valid: !1
-        }, Ob.set(gb, Fb)), Fb.frame !== Eb)
-        if (Fb.frame = Eb, gb.keb) Fb.valid = bb.FO.GJ.getObjectBounds(gb.qJ, Fb.minimum, Fb.maximum);
+        }, Vt.set(Dt, ot)), ot.frame !== nt)
+        if (ot.frame = nt, Dt.pqt) ot.valid = tt.zJ.bZ.getObjectBounds(Dt.iZ, ot.minimum, ot.maximum);
         else {
-          Fb.minimum.Jbb(1 / 0), Fb.maximum.Jbb(-1 / 0), Fb.valid = !1;
-          const bb = [gb.mesh, ...gb.mesh.getChildMeshes(!1)];
-          for (const wb of bb) {
-            if (!("getTotalVertices" in wb) || !wb.isEnabled() || !wb.isVisible || !wb.getTotalVertices()) continue;
-            wb.computeWorldMatrix();
-            const bb = wb.XN().boundingBox;
-            Fb.minimum.minimizeInPlace(bb.minimumWorld), Fb.maximum.maximizeInPlace(bb.maximumWorld), Fb.valid = !0
+          ot.minimum.Ett(1 / 0), ot.maximum.Ett(-1 / 0), ot.valid = !1;
+          const tt = [Dt.mesh, ...Dt.mesh.getChildMeshes(!1)];
+          for (const jt of tt) {
+            if (!("getTotalVertices" in jt) || !jt.isEnabled() || !jt.isVisible || !jt.getTotalVertices()) continue;
+            jt.computeWorldMatrix();
+            const tt = jt.aE().boundingBox;
+            ot.minimum.minimizeInPlace(tt.minimumWorld), ot.maximum.maximizeInPlace(tt.maximumWorld), ot.valid = !0
           }
-        } if (!Fb.valid) return 1;
-      const Bb = function(bb, wb, Mb, eb, Hb) {
-        const pb = wb[0] - bb[0],
-          Vb = wb[1] - bb[1],
-          gb = wb[2] - bb[2],
-          lb = Math.hypot(pb, Vb, gb),
-          Lb = -(Hb[0] * pb + Hb[1] * Vb + Hb[2] * gb);
-        if (lb < .1 || Lb <= 0) return 0;
-        const Ib = (Math.abs(Hb[0]) * (eb.x - Mb.x) + Math.abs(Hb[1]) * (eb.y - Mb.y) + Math.abs(Hb[2]) * (eb.z - Mb.z)) / 2,
-          Ob = -(Hb[0] * ((Mb.x + eb.x) / 2 - bb[0]) + Hb[1] * ((Mb.y + eb.y) / 2 - bb[1]) + Hb[2] * ((Mb.z + eb.z) / 2 - bb[2]));
-        return Math.max(0, Math.min((Ob + Ib + .01) / Lb, 2 * Ib / Lb, 1 - .1 / Lb))
-      }(lb, Lb, Fb.minimum, Fb.maximum, bb.camera.N_());
-      for (let eb = 0; eb < 3; eb++) Vb[eb] = (Lb[eb] - lb[eb]) * Bb;
-      return 1 - Bb
+        } if (!ot.valid) return 1;
+      const rt = function(tt, jt, bt, dt, qt) {
+        const Kt = jt[0] - tt[0],
+          Wt = jt[1] - tt[1],
+          Dt = jt[2] - tt[2],
+          Qt = Math.hypot(Kt, Wt, Dt),
+          Ct = -(qt[0] * Kt + qt[1] * Wt + qt[2] * Dt);
+        if (Qt < .1 || Ct <= 0) return 0;
+        const Jt = (Math.abs(qt[0]) * (dt.x - bt.x) + Math.abs(qt[1]) * (dt.y - bt.y) + Math.abs(qt[2]) * (dt.z - bt.z)) / 2,
+          Vt = -(qt[0] * ((bt.x + dt.x) / 2 - tt[0]) + qt[1] * ((bt.y + dt.y) / 2 - tt[1]) + qt[2] * ((bt.z + dt.z) / 2 - tt[2]));
+        return Math.max(0, Math.min((Vt + Jt + .01) / Ct, 2 * Jt / Ct, 1 - .1 / Ct))
+      }(Qt, Ct, ot.minimum, ot.maximum, tt.camera.P_());
+      for (let dt = 0; dt < 3; dt++) Wt[dt] = (Ct[dt] - Qt[dt]) * rt;
+      return 1 - rt
     }
 
-    function tb(bb, wb) {
+    function It(tt, jt) {
       const {
-        mesh: Mb,
-        offset: eb
-      } = bb.pR.ZMb(wb), pb = bb.pR.Z2(wb).h_, Vb = pb[0] + eb[0], gb = pb[1] + eb[1], lb = pb[2] + eb[2];
-      (0, Hb.q)(Mb, Vb, gb, lb)
+        mesh: bt,
+        offset: dt
+      } = tt.lN.ybt(jt), Kt = tt.lN.W8(jt).Y_, Wt = Kt[0] + dt[0], Dt = Kt[1] + dt[1], Qt = Kt[2] + dt[2];
+      (0, qt.p)(bt, Wt, Dt, Qt)
     }
   },
-  40041: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Lb,
-      c: () => gb,
-      e: () => lb
+  40243: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Ct,
+      f: () => Dt,
+      h: () => Qt
     });
-    var eb = Mb(38563),
-      Hb = Mb(38449);
-    const pb = new Set;
-    let Vb = null;
+    var dt = bt(38822),
+      qt = bt(38715);
+    const Kt = new Set;
+    let Wt = null;
 
-    function gb(bb) {
-      Vb = bb
+    function Dt(tt) {
+      Wt = tt
     }
 
-    function lb(bb) {
-      if (!Vb) throw new Error("No SkyMaterial: WebGL2's backend installs it");
-      return new Vb("sky", bb)
+    function Qt(tt) {
+      if (!Wt) throw new Error("No SkyMaterial: WebGL2's backend installs it");
+      return new Wt("sky", tt)
     }
 
-    function Lb(bb, wb, Mb) {
-      if (!(0, eb.e)(bb)) return void bb.material.forceCompilation(bb, wb);
-      const Vb = () => {
-        if (bb.RD()) return void pb.delete(bb);
-        const eb = (0, Hb.ab)(bb.material);
-        if (![null === eb || void 0 === eb ? void 0 : eb.diffuseTexture, null === eb || void 0 === eb ? void 0 : eb.opacityTexture, null === eb || void 0 === eb ? void 0 : eb.emissiveTexture, null === eb || void 0 === eb ? void 0 : eb.reflectionTexture].every((bb => !bb || Mb.prepareTexture(bb)))) return pb.add(bb), void setTimeout(Vb, 16);
-        pb.delete(bb), wb()
+    function Ct(tt, jt, bt) {
+      if (!(0, dt.g)(tt)) return void tt.material.forceCompilation(tt, jt);
+      const Wt = () => {
+        if (tt.bM()) return void Kt.delete(tt);
+        const dt = (0, qt.ab)(tt.material);
+        if (![null === dt || void 0 === dt ? void 0 : dt.diffuseTexture, null === dt || void 0 === dt ? void 0 : dt.opacityTexture, null === dt || void 0 === dt ? void 0 : dt.emissiveTexture, null === dt || void 0 === dt ? void 0 : dt.reflectionTexture].every((tt => !tt || bt.prepareTexture(tt)))) return Kt.add(tt), void setTimeout(Wt, 16);
+        Kt.delete(tt), jt()
       };
-      Vb()
+      Wt()
     }
   },
-  40168: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      B: () => Mw,
-      F: () => Ow,
-      c: () => Qb,
-      f: () => Sb,
-      g: () => ob,
-      k: () => qb,
-      n: () => Iw,
-      o: () => pw,
-      r: () => Hw,
-      u: () => Gb,
-      v: () => nb,
-      x: () => ab
+  40355: (tt, jt, bt) => {
+    bt.d(jt, {
+      A: () => dj,
+      B: () => Vj,
+      c: () => Pt,
+      f: () => xt,
+      i: () => wt,
+      m: () => gt,
+      n: () => Jj,
+      o: () => Wj,
+      s: () => Kj,
+      t: () => ut,
+      u: () => kt,
+      w: () => Xt
     });
-    var eb = Mb(1259),
-      Hb = Mb(1321),
-      pb = Mb(366),
-      Vb = Mb(1491),
-      gb = Mb(5315),
-      lb = Mb(5331),
-      Lb = Mb(2451),
-      Ib = Mb(38473),
-      Ob = Mb(38468),
-      Ub = Mb(39139),
-      tb = Mb(38752),
-      Cb = Mb(38613),
-      Eb = Mb(38397),
-      Fb = Mb(40170),
-      Bb = Mb(39171),
-      sb = Mb(39976),
-      mb = Mb(38440),
-      hb = Mb(38542),
-      zb = Mb(661),
-      Xb = Mb(1329),
-      xb = Mb(2146),
-      jb = Mb(2228),
-      Kb = Mb(4529),
-      rb = Mb(4522),
-      Rb = Mb(2194),
-      Db = Mb(26),
-      cb = Mb(10155),
-      Yb = Mb(5298),
-      Zb = Mb(5324),
-      fb = Mb(5327),
-      Ab = Mb(37471);
-    const Wb = Object.create(null),
-      Jb = Object.create(null),
-      Sb = {
+    var dt = bt(1204),
+      qt = bt(1274),
+      Kt = bt(331),
+      Wt = bt(1445),
+      Dt = bt(5224),
+      Qt = bt(5251),
+      Ct = bt(2381),
+      Jt = bt(38739),
+      Vt = bt(38736),
+      pt = bt(39401),
+      It = bt(38991),
+      Tt = bt(38862),
+      nt = bt(38654),
+      ot = bt(40358),
+      rt = bt(39431),
+      it = bt(40190),
+      Rt = bt(38703),
+      zt = bt(38801),
+      lt = bt(645),
+      Bt = bt(1290),
+      Yt = bt(2065),
+      Nt = bt(2167),
+      vt = bt(4386),
+      Ot = bt(4381),
+      St = bt(2116),
+      Mt = bt(16),
+      Ht = bt(9989),
+      ct = bt(5201),
+      st = bt(5230),
+      mt = bt(5239),
+      et = bt(37638);
+    const Ut = Object.create(null),
+      Gt = Object.create(null),
+      xt = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -465,12 +465,12 @@ export const modules = {
         ANIMATE_IN_DELAY: 40,
         EFFECT_ICON_SIZE: 70
       },
-      Nb = {
-        text: bb => `bolder ${bb}px 'Jetbrains Mono'`
+      ht = {
+        text: tt => `bolder ${tt}px 'Jetbrains Mono'`
       },
-      vb = 41,
-      Qb = {
-        icon: jb.c,
+      Zt = 41,
+      Pt = {
+        icon: Nt.e,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -480,347 +480,347 @@ export const modules = {
         visible: !0
       };
 
-    function Gb(bb, wb) {
-      return bb.flatMap((bb => {
-        var Mb;
-        if ("object" === typeof bb && "chatTag" in bb) return [bb];
-        if (ib(bb)) return [bb];
-        if ((0, pb.xb)(bb)) return [{
+    function ut(tt, jt) {
+      return tt.flatMap((tt => {
+        var bt;
+        if ("object" === typeof tt && "chatTag" in tt) return [tt];
+        if (Et(tt)) return [tt];
+        if ((0, Kt.Db)(tt)) return [{
           str: ""
         }];
-        if ((0, pb.tb)(bb)) {
-          const Mb = (0, cb.c)(bb.action);
-          if (Mb) {
-            var Vb;
-            const eb = bb.style;
+        if ((0, Kt.zb)(tt)) {
+          const bt = (0, Ht.d)(tt.action);
+          if (bt) {
+            var Wt;
+            const dt = tt.style;
             return [{
-              icon: (0, cb.e)(Mb),
+              icon: (0, Ht.f)(bt),
               style: {
-                fontSize: null !== (Vb = null === eb || void 0 === eb ? void 0 : eb.fontSize) && void 0 !== Vb ? Vb : `${wb}px`,
-                opacity: null === eb || void 0 === eb ? void 0 : eb.opacity
+                fontSize: null !== (Wt = null === dt || void 0 === dt ? void 0 : dt.fontSize) && void 0 !== Wt ? Wt : `${jt}px`,
+                opacity: null === dt || void 0 === dt ? void 0 : dt.opacity
               }
             }]
           }
-          const eb = (0, Rb.o)(bb.action, Db.c.get("isTouchScreen")),
-            Hb = (0, Rb.n)(bb.action);
-          null === eb && null === Hb && console.warn(`No key binding found for action: ${bb.action}`), bb = {
-            str: null !== eb && void 0 !== eb ? eb : (0, Rb.m)(Hb),
-            style: bb.style
+          const dt = (0, St.v)(tt.action, Mt.e.get("isTouchScreen")),
+            qt = (0, St.t)(tt.action);
+          null === dt && null === qt && console.warn(`No key binding found for action: ${tt.action}`), tt = {
+            str: null !== dt && void 0 !== dt ? dt : (0, St.p)(qt),
+            style: tt.style
           }
         }
-        let gb;
-        return gb = "string" !== typeof bb && "str" in bb ? bb : {
-            str: bb
-          }, null !== (Mb = gb.style) && void 0 !== Mb && Mb.fontSize ? gb.style.fontSize.endsWith("px") || console.warn(new Error("Canvas text font size should be in px").stack) : gb.style ? gb.style.fontSize = `${wb}px` : gb.style = {
-            fontSize: `${wb}px`
+        let Dt;
+        return Dt = "string" !== typeof tt && "str" in tt ? tt : {
+            str: tt
+          }, null !== (bt = Dt.style) && void 0 !== bt && bt.fontSize ? Dt.style.fontSize.endsWith("px") || console.warn(new Error("Canvas text font size should be in px").stack) : Dt.style ? Dt.style.fontSize = `${jt}px` : Dt.style = {
+            fontSize: `${jt}px`
           },
-          function(bb) {
-            if ("object" !== typeof bb.str || !("translationKey" in bb.str)) return [bb];
-            const wb = Hb.g.get().getCurrentLanguageCode(),
-              Mb = (0, eb.n)(bb.str.params, xb.d.shown),
-              pb = (0, eb.t)(wb, bb.str.translationKey, Mb);
-            if (pb.every((bb => "string" === typeof bb))) return [bb];
-            return pb.map((wb => "string" === typeof wb ? {
-              str: wb,
-              style: bb.style
+          function(tt) {
+            if ("object" !== typeof tt.str || !("translationKey" in tt.str)) return [tt];
+            const jt = qt.g.get().getCurrentLanguageCode(),
+              bt = (0, dt.u)(tt.str.params, Yt.d.shown),
+              Kt = (0, dt.A)(jt, tt.str.translationKey, bt);
+            if (Kt.every((tt => "string" === typeof tt))) return [tt];
+            return Kt.map((jt => "string" === typeof jt ? {
+              str: jt,
+              style: tt.style
             } : {
-              icon: wb.icon,
+              icon: jt.icon,
               style: {
-                fontSize: bb.style.fontSize,
-                opacity: bb.style.opacity
+                fontSize: tt.style.fontSize,
+                opacity: tt.style.opacity
               }
             }))
-          }(gb)
+          }(Dt)
       }))
     }
 
-    function qb(bb) {
-      const wb = Object.keys(bb).length;
+    function gt(tt) {
+      const jt = Object.keys(tt).length;
       return {
-        width: Sb.EFFECT_ICON_SIZE * wb,
-        height: wb > 0 ? Sb.EFFECT_ICON_SIZE : 0
+        width: xt.EFFECT_ICON_SIZE * jt,
+        height: jt > 0 ? xt.EFFECT_ICON_SIZE : 0
       }
     }
 
-    function ab(bb) {
-      return bb && void 0 !== bb.str
+    function Xt(tt) {
+      return tt && void 0 !== tt.str
     }
 
-    function ib(bb) {
-      return bb && "object" === typeof bb && "icon" in bb && !("mainRGB" in bb)
+    function Et(tt) {
+      return tt && "object" === typeof tt && "icon" in tt && !("mainRGB" in tt)
     }
 
-    function ub(bb) {
-      return bb && "object" === typeof bb && "mainRGB" in bb
+    function Ft(tt) {
+      return tt && "object" === typeof tt && "mainRGB" in tt
     }
 
-    function db(bb) {
-      var wb, Mb;
-      const eb = null !== (wb = ab(bb) ? null === (Mb = bb.style) || void 0 === Mb ? void 0 : Mb.fontSize : void 0) && void 0 !== wb ? wb : `${Sb.DEFAULT_FONT_SIZE}px`;
-      return Nb.text(Number(eb.replace("px", "")))
+    function yt(tt) {
+      var jt, bt;
+      const dt = null !== (jt = Xt(tt) ? null === (bt = tt.style) || void 0 === bt ? void 0 : bt.fontSize : void 0) && void 0 !== jt ? jt : `${xt.DEFAULT_FONT_SIZE}px`;
+      return ht.text(Number(dt.replace("px", "")))
     }
 
-    function Pb(bb) {
-      var wb;
-      const Mb = null !== (wb = Object.hasOwn(Ab.d, bb) ? Ab.d[bb] : null) && void 0 !== wb ? wb : (0, Vb.e)(bb, (0, Vb.m)(bb));
-      return Mb || console.warn(`Unknown rank icon "${bb}" \u2014 not in the bundled Font Awesome subset.`), Mb
+    function Lt(tt) {
+      var jt;
+      const bt = null !== (jt = Object.hasOwn(et.c, tt) ? et.c[tt] : null) && void 0 !== jt ? jt : (0, Wt.e)(tt, (0, Wt.m)(tt));
+      return bt || console.warn(`Unknown rank icon "${tt}" \u2014 not in the bundled Font Awesome subset.`), bt
     }
 
-    function nb(bb) {
-      return ub(bb) ? "" : yb(bb)
+    function kt(tt) {
+      return Ft(tt) ? "" : ft(tt)
     }
 
-    function yb(bb) {
-      if (!ab(bb)) return "";
-      if ("string" === typeof bb.str) return bb.str;
-      if ("translationKey" in bb.str) {
-        const wb = Hb.g.get().getCurrentLanguageCode(),
-          Mb = (0, eb.n)(bb.str.params, xb.d.shown);
-        return (0, eb.x)(wb, bb.str.translationKey, Mb)
+    function ft(tt) {
+      if (!Xt(tt)) return "";
+      if ("string" === typeof tt.str) return tt.str;
+      if ("translationKey" in tt.str) {
+        const jt = qt.g.get().getCurrentLanguageCode(),
+          bt = (0, dt.u)(tt.str.params, Yt.d.shown);
+        return (0, dt.D)(jt, tt.str.translationKey, bt)
       }
-      return "entityName" in bb.str ? (0, Xb.c)(bb.str.entityName, xb.d.shown) : ""
+      return "entityName" in tt.str ? (0, Bt.g)(tt.str.entityName, Yt.d.shown) : ""
     }
 
-    function ob(bb, wb) {
-      if ((0, zb.K)(bb) || 0 === bb.length) return {
+    function wt(tt, jt) {
+      if ((0, lt.C)(tt) || 0 === tt.length) return {
         width: 0,
         height: 0,
         sizeCache: []
       };
-      let Mb = 0;
-      for (const Vb of bb) {
-        const bb = Lw(Vb);
-        Mb = Math.max(Mb, bb)
+      let bt = 0;
+      for (const Wt of tt) {
+        const tt = Cj(Wt);
+        bt = Math.max(bt, tt)
       }
-      const eb = Mb + Sb.VERTICAL_PADDING,
-        Hb = [];
-      let pb = 0;
-      pb += bw(void 0, bb[0]);
-      for (let Vb = 0; Vb < bb.length; Vb++) {
-        const Mb = bb[Vb],
-          eb = {
-            x: pb,
+      const dt = bt + xt.VERTICAL_PADDING,
+        qt = [];
+      let Kt = 0;
+      Kt += jj(void 0, tt[0]);
+      for (let Wt = 0; Wt < tt.length; Wt++) {
+        const bt = tt[Wt],
+          dt = {
+            x: Kt,
             width: 0
           };
-        pb += Tb(Mb, wb), pb += bw(Mb, bb[Vb + 1]), eb.width = pb - eb.x, Hb.push(eb)
+        Kt += At(bt, jt), Kt += jj(bt, tt[Wt + 1]), dt.width = Kt - dt.x, qt.push(dt)
       }
       return {
-        width: pb,
-        height: eb,
-        sizeCache: Hb
+        width: Kt,
+        height: dt,
+        sizeCache: qt
       }
     }
 
-    function Tb(bb, wb) {
-      if (ib(bb)) return Lw(bb);
-      if (ub(bb)) return function(bb) {
-        const wb = Pb(bb);
-        if (!wb) return vb;
-        const [Mb, eb] = wb.icon;
-        return vb * (Mb / eb)
-      }(bb.icon) + Sb.HORIZONTAL_PADDING;
-      const Mb = db(bb);
-      return function(bb, wb, Mb) {
-        return Mb.font = wb, Mb.measureText(bb).width
-      }(yb(bb), Mb, wb)
+    function At(tt, jt) {
+      if (Et(tt)) return Cj(tt);
+      if (Ft(tt)) return function(tt) {
+        const jt = Lt(tt);
+        if (!jt) return Zt;
+        const [bt, dt] = jt.icon;
+        return Zt * (bt / dt)
+      }(tt.icon) + xt.HORIZONTAL_PADDING;
+      const bt = yt(tt);
+      return function(tt, jt, bt) {
+        return bt.font = jt, bt.measureText(tt).width
+      }(ft(tt), bt, jt)
     }
 
-    function kb(bb) {
-      return ab(bb) || ib(bb)
+    function tj(tt) {
+      return Xt(tt) || Et(tt)
     }
 
-    function bw(bb, wb) {
-      const Mb = kb(bb),
-        eb = kb(wb);
-      return void 0 === bb && !eb || !Mb && void 0 === wb ? 0 : Mb !== eb ? .5 * Sb.HORIZONTAL_PADDING : 0
+    function jj(tt, jt) {
+      const bt = tj(tt),
+        dt = tj(jt);
+      return void 0 === tt && !dt || !bt && void 0 === jt ? 0 : bt !== dt ? .5 * xt.HORIZONTAL_PADDING : 0
     }
-    let ww;
+    let bj;
 
-    function Mw() {
-      return ww ??= document.createElement("canvas").getContext("2d"), ww
+    function dj() {
+      return bj ??= document.createElement("canvas").getContext("2d"), bj
     }
-    const ew = () => 0;
+    const qj = () => 0;
 
-    function Hw(bb, wb, Mb, eb, Hb) {
-      let pb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ew;
-      wb += bw(void 0, bb[0]);
-      for (let Vb = 0; Vb < bb.length; Vb++) {
-        const gb = bb[Vb],
-          lb = pw(gb, wb, Mb, eb, Hb, void 0, pb);
-        wb += 0 === lb ? 0 : lb + bw(gb, bb[Vb + 1])
+    function Kj(tt, jt, bt, dt, qt) {
+      let Kt = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : qj;
+      jt += jj(void 0, tt[0]);
+      for (let Wt = 0; Wt < tt.length; Wt++) {
+        const Dt = tt[Wt],
+          Qt = Wj(Dt, jt, bt, dt, qt, void 0, Kt);
+        jt += 0 === Qt ? 0 : Qt + jj(Dt, tt[Wt + 1])
       }
     }
 
-    function pw(bb, wb, Mb, eb, Hb, Vb) {
-      var Ob;
-      let Ub = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : ew;
-      if (ib(bb)) {
-        const eb = Lw(bb);
-        return function(bb, wb, Mb, eb, Hb) {
-          var pb;
-          let Vb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ew;
-          const Ob = (0, Ib.h)(Hb);
-          Mb += Sb.VERTICAL_PADDING / 2;
-          const Ub = Vb(),
-            tb = (0, cb.j)(bb.icon),
-            Cb = bb => {
-              if (Ub === Vb())
-                if (Ob.imageSmoothingEnabled = tb, tb && bb.width > bb.height) {
-                  const Hb = eb * bb.height / bb.width;
-                  Ob.drawImage(bb, wb, Mb + (eb - Hb) / 2, eb, Hb)
-                } else Ob.drawImage(bb, wb, Mb, eb, eb)
+    function Wj(tt, jt, bt, dt, qt, Wt) {
+      var Vt;
+      let pt = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : qj;
+      if (Et(tt)) {
+        const dt = Cj(tt);
+        return function(tt, jt, bt, dt, qt) {
+          var Kt;
+          let Wt = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : qj;
+          const Vt = (0, Jt.g)(qt);
+          bt += xt.VERTICAL_PADDING / 2;
+          const pt = Wt(),
+            It = (0, Ht.j)(tt.icon),
+            Tt = tt => {
+              if (pt === Wt())
+                if (Vt.imageSmoothingEnabled = It, It && tt.width > tt.height) {
+                  const qt = dt * tt.height / tt.width;
+                  Vt.drawImage(tt, jt, bt + (dt - qt) / 2, dt, qt)
+                } else Vt.drawImage(tt, jt, bt, dt, dt)
             };
-          if (Jb[bb.icon]) return void Cb(Jb[bb.icon]);
-          if (Wb[bb.icon]) {
-            const wb = Wb[bb.icon];
-            if (wb.complete) return void Cb(wb)
+          if (Gt[tt.icon]) return void Tt(Gt[tt.icon]);
+          if (Ut[tt.icon]) {
+            const jt = Ut[tt.icon];
+            if (jt.complete) return void Tt(jt)
           }
-          const Eb = (0, Yb.h)(bb.icon, eb);
-          if (Eb) return void Cb(Eb);
-          const Fb = function(bb) {
-              const wb = (0, cb.i)(bb);
-              if (null !== wb) return {
-                url: wb,
+          const nt = (0, ct.i)(tt.icon, dt);
+          if (nt) return void Tt(nt);
+          const ot = function(tt) {
+              const jt = (0, Ht.h)(tt);
+              if (null !== jt) return {
+                url: jt,
                 type: "padGlyph"
               };
-              if (gb.d.includes(bb)) return {
-                url: rb.d.getTexture(bb, Kb.f.ICON).url,
+              if (Dt.e.includes(tt)) return {
+                url: Ot.e.getTexture(tt, vt.k.ICON).url,
                 type: "ingameIcon"
               };
               {
-                var Mb;
-                const wb = null === (Mb = Lb.j.itemsClient[bb]) || void 0 === Mb ? void 0 : Mb.type;
-                return lw.includes(wb) ? (console.error(new Error(`Invalid icon type ${wb} is not supported in nametags`).stack), {
+                var bt;
+                const jt = null === (bt = Ct.h.itemsClient[tt]) || void 0 === bt ? void 0 : bt.type;
+                return Qj.includes(jt) ? (console.error(new Error(`Invalid icon type ${jt} is not supported in nametags`).stack), {
                   url: "",
                   type: ""
-                }) : (0, Zb.d)(wb) ? {
+                }) : (0, st.b)(jt) ? {
                   url: "",
-                  type: wb
-                } : "GrayscaleArmour" === wb || lb.b[bb] ? {
-                  url: (0, fb.h)(bb),
-                  type: wb,
-                  tint: (0, lb.c)(bb)
+                  type: jt
+                } : "GrayscaleArmour" === jt || Qt.e[tt] ? {
+                  url: (0, mt.h)(tt),
+                  type: jt,
+                  tint: (0, Qt.f)(tt)
                 } : {
-                  url: (0, fb.h)(bb),
-                  type: wb
+                  url: (0, mt.h)(tt),
+                  type: jt
                 }
               }
-            }(bb.icon),
-            Bb = Fb.tint;
-          let mb = Fb.url;
-          if ((0, Zb.d)(null === (pb = Lb.j.itemsClient[bb.icon]) || void 0 === pb ? void 0 : pb.type)) {
-            const wb = bb.icon;
-            if (!Lb.j.itemsClient[wb].itemTexture) return void(0, Yb.g)(wb, eb).then((bb => {
-              Cb(bb), (0, sb.i)(Hb)
+            }(tt.icon),
+            rt = ot.tint;
+          let Rt = ot.url;
+          if ((0, st.b)(null === (Kt = Ct.h.itemsClient[tt.icon]) || void 0 === Kt ? void 0 : Kt.type)) {
+            const jt = tt.icon;
+            if (!Ct.h.itemsClient[jt].itemTexture) return void(0, ct.f)(jt, dt).then((tt => {
+              Tt(tt), (0, it.i)(qt)
             }), (() => {}));
-            mb = (0, fb.h)(wb)
+            Rt = (0, mt.h)(jt)
           }
-          if (!mb) return;
-          const hb = new Image;
-          tb && (hb.crossOrigin = "anonymous");
-          if (hb.src = mb, Bb) return void(hb.onload = () => {
-            const wb = function(bb, wb) {
-              let [Mb, eb, Hb] = wb;
-              const pb = document.createElement("canvas");
-              pb.width = bb.naturalWidth, pb.height = bb.naturalHeight;
-              const Vb = pb.getContext("2d");
-              return Vb.drawImage(bb, 0, 0), Vb.globalCompositeOperation = "multiply", Vb.fillStyle = `rgb(${Mb}, ${eb}, ${Hb})`, Vb.fillRect(0, 0, pb.width, pb.height), Vb.globalCompositeOperation = "destination-in", Vb.drawImage(bb, 0, 0), pb
-            }(hb, Bb);
-            Jb[bb.icon] = wb, Cb(wb), (0, sb.i)(Hb)
+          if (!Rt) return;
+          const zt = new Image;
+          It && (zt.crossOrigin = "anonymous");
+          if (zt.src = Rt, rt) return void(zt.onload = () => {
+            const jt = function(tt, jt) {
+              let [bt, dt, qt] = jt;
+              const Kt = document.createElement("canvas");
+              Kt.width = tt.naturalWidth, Kt.height = tt.naturalHeight;
+              const Wt = Kt.getContext("2d");
+              return Wt.drawImage(tt, 0, 0), Wt.globalCompositeOperation = "multiply", Wt.fillStyle = `rgb(${bt}, ${dt}, ${qt})`, Wt.fillRect(0, 0, Kt.width, Kt.height), Wt.globalCompositeOperation = "destination-in", Wt.drawImage(tt, 0, 0), Kt
+            }(zt, rt);
+            Gt[tt.icon] = jt, Tt(jt), (0, it.i)(qt)
           });
-          Wb[bb.icon] = hb, hb.onload = () => {
-            Cb(hb), (0, sb.i)(Hb)
+          Ut[tt.icon] = zt, zt.onload = () => {
+            Tt(zt), (0, it.i)(qt)
           }
-        }(bb, wb, Mb, eb, Hb, Ub), eb
+        }(tt, jt, bt, dt, qt, pt), dt
       }
-      const tb = (0, Ib.h)(Hb);
-      if (ub(bb)) {
-        const Hb = null !== Vb && void 0 !== Vb ? Vb : Tb(bb, tb);
-        return function(bb, wb, Mb, eb, Hb, pb) {
-          var Vb, gb;
-          pb.fillStyle = bb.mainRGB, pb.fillRect(wb, Mb, eb, Hb);
-          const lb = Pb(bb.icon);
-          if (!lb) return;
-          const Lb = (null === (Vb = bb.nameTag) || void 0 === Vb ? void 0 : Vb.iconRGB) || "white",
-            Ib = (null === (gb = bb.nameTag) || void 0 === gb ? void 0 : gb.iconShadowRGB) || "black",
-            [Ob, Ub, , , tb] = lb.icon,
-            Cb = "string" === typeof tb ? tb : tb.join(" "),
-            Eb = vb / Ub,
-            Fb = wb + (eb - Ob * Eb) / 2,
-            Bb = Mb + (Hb - vb) / 2,
-            sb = new Path2D(Cb),
-            mb = pb;
-          for (const hb of [-1, 1])
-            for (const bb of [-1, 1]) Vw(mb, sb, Fb + Sb.TEXT_SHADOW_WIDTH * hb, Bb + Sb.TEXT_SHADOW_WIDTH * bb, Eb, Ib);
-          Vw(mb, sb, Fb, Bb, Eb, Lb)
-        }(bb, wb, Mb, Hb, eb, tb), Hb
+      const It = (0, Jt.g)(qt);
+      if (Ft(tt)) {
+        const qt = null !== Wt && void 0 !== Wt ? Wt : At(tt, It);
+        return function(tt, jt, bt, dt, qt, Kt) {
+          var Wt, Dt;
+          Kt.fillStyle = tt.mainRGB, Kt.fillRect(jt, bt, dt, qt);
+          const Qt = Lt(tt.icon);
+          if (!Qt) return;
+          const Ct = (null === (Wt = tt.nameTag) || void 0 === Wt ? void 0 : Wt.iconRGB) || "white",
+            Jt = (null === (Dt = tt.nameTag) || void 0 === Dt ? void 0 : Dt.iconShadowRGB) || "black",
+            [Vt, pt, , , It] = Qt.icon,
+            Tt = "string" === typeof It ? It : It.join(" "),
+            nt = Zt / pt,
+            ot = jt + (dt - Vt * nt) / 2,
+            rt = bt + (qt - Zt) / 2,
+            it = new Path2D(Tt),
+            Rt = Kt;
+          for (const zt of [-1, 1])
+            for (const tt of [-1, 1]) Dj(Rt, it, ot + xt.TEXT_SHADOW_WIDTH * zt, rt + xt.TEXT_SHADOW_WIDTH * tt, nt, Jt);
+          Dj(Rt, it, ot, rt, nt, Ct)
+        }(tt, jt, bt, qt, dt, It), qt
       }
-      const Cb = yb(bb);
-      if (0 === Cb.length) return 0;
-      const Eb = db(bb);
-      tb.font = Eb;
-      const Fb = null !== Vb && void 0 !== Vb ? Vb : Tb(bb, tb),
-        Bb = ab(bb) && null !== (Ob = (0, pb._b)(bb.style)) && void 0 !== Ob ? Ob : "white";
-      let mb = Mb + eb;
-      return mb -= Sb.VERTICAL_PADDING, mb += ab(bb) ? 5 : 0,
-        function(bb, wb, Mb, eb, Hb, pb, Vb) {
-          let gb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Sb.TEXT_SHADOW_WIDTH;
-          for (const lb of [-1, 1])
-            for (const Hb of [-1, 1]) gw(Vb, bb, wb + gb * lb, Mb + gb * Hb, eb, pb);
-          gw(Vb, bb, wb, Mb, eb, Hb)
-        }(Cb, wb, mb, Eb, Bb, "black", tb), Fb
+      const Tt = ft(tt);
+      if (0 === Tt.length) return 0;
+      const nt = yt(tt);
+      It.font = nt;
+      const ot = null !== Wt && void 0 !== Wt ? Wt : At(tt, It),
+        rt = Xt(tt) && null !== (Vt = (0, Kt.fc)(tt.style)) && void 0 !== Vt ? Vt : "white";
+      let Rt = bt + dt;
+      return Rt -= xt.VERTICAL_PADDING, Rt += Xt(tt) ? 5 : 0,
+        function(tt, jt, bt, dt, qt, Kt, Wt) {
+          let Dt = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : xt.TEXT_SHADOW_WIDTH;
+          for (const Qt of [-1, 1])
+            for (const qt of [-1, 1]) aj(Wt, tt, jt + Dt * Qt, bt + Dt * qt, dt, Kt);
+          aj(Wt, tt, jt, bt, dt, qt)
+        }(Tt, jt, Rt, nt, rt, "black", It), ot
     }
 
-    function Vw(bb, wb, Mb, eb, Hb, pb) {
-      bb.save(), bb.translate(Mb, eb), bb.scale(Hb, Hb), bb.fillStyle = pb, bb.fill(wb), bb.restore()
+    function Dj(tt, jt, bt, dt, qt, Kt) {
+      tt.save(), tt.translate(bt, dt), tt.scale(qt, qt), tt.fillStyle = Kt, tt.fill(jt), tt.restore()
     }
 
-    function gw(bb, wb, Mb, eb, Hb, pb) {
-      bb.font = Hb, bb.fillStyle = pb, bb.fillText(wb, Mb, eb)
+    function aj(tt, jt, bt, dt, qt, Kt) {
+      tt.font = qt, tt.fillStyle = Kt, tt.fillText(jt, bt, dt)
     }
-    const lw = ["Gun"];
+    const Qj = ["Gun"];
 
-    function Lw(bb) {
-      if (ab(bb) || ib(bb)) {
-        var wb, Mb;
-        const eb = null !== (wb = null === (Mb = bb.style) || void 0 === Mb ? void 0 : Mb.fontSize) && void 0 !== wb ? wb : `${Sb.DEFAULT_FONT_SIZE}px`;
-        return Number(eb.replace("px", "")) || Sb.DEFAULT_FONT_SIZE
+    function Cj(tt) {
+      if (Xt(tt) || Et(tt)) {
+        var jt, bt;
+        const dt = null !== (jt = null === (bt = tt.style) || void 0 === bt ? void 0 : bt.fontSize) && void 0 !== jt ? jt : `${xt.DEFAULT_FONT_SIZE}px`;
+        return Number(dt.replace("px", "")) || xt.DEFAULT_FONT_SIZE
       }
-      return Sb.DEFAULT_FONT_SIZE
+      return xt.DEFAULT_FONT_SIZE
     }
 
-    function Iw(bb, wb, Mb) {
-      let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-        Hb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        pb = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      const Vb = bb.FO.RJ(),
-        gb = (0, sb.d)(bb, `${Mb}Tex`, eb, Hb, {
-          mipped: Ob.j.nearestLinearMipLinear,
-          unmipped: Ob.j.nearestLinearMipNearest
+    function Jj(tt, jt, bt) {
+      let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+        qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        Kt = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      const Wt = tt.zJ.Hx(),
+        Dt = (0, it.e)(tt, `${bt}Tex`, dt, qt, {
+          mipped: Vt.g.nearestLinearMipLinear,
+          unmipped: Vt.g.nearestLinearMipNearest
         }),
-        lb = (0, Ub.q)(bb.FO, Mb, (0, tb.j)({
+        Qt = (0, pt.j)(tt.zJ, bt, (0, It.h)({
           width: 1,
           height: 1
         }));
-      lb.metadata = new bb.FO.vE, lb.metadata[Cb.z] = !0, lb.billboardMode = Eb.c.BILLBOARDMODE_ALL, lb.renderingGroupId = Fb.e;
-      const Lb = bb.pR.add([0, 0, 0], 1, 1, lb, [0, 0, 0]);
-      let Ib;
-      bb.pR.qS(Lb, bb.pR.names.iK, {
-        OC: wb
+      Qt.metadata = new tt.zJ.PT, Qt.metadata[Tt.B] = !0, Qt.billboardMode = nt.b.BILLBOARDMODE_ALL, Qt.renderingGroupId = ot.d;
+      const Ct = tt.lN.add([0, 0, 0], 1, 1, Qt, [0, 0, 0]);
+      let Jt;
+      tt.lN.wZ(Ct, tt.lN.names.iN, {
+        pI: jt
       });
       const {
-        mirror: zb
-      } = (0, mb.d)({
-        name: `${Mb}Mat`,
-        JE: Vb,
+        mirror: lt
+      } = (0, Rt.d)({
+        name: `${bt}Mat`,
+        xT: Wt,
         sets: {
           specularColor: [0, 0, 0],
           ambientColor: [1.3, 1.3, 1.3],
           emissiveColor: [1, 1, 1],
-          ...(0, sb.h)(gb)
+          ...(0, it.f)(Dt)
         },
-        features: wb => {
-          (0, sb.b)(wb, "planes"), Ib = (0, hb.b)(wb, bb.FO, pb ? {
+        features: jt => {
+          (0, it.b)(jt, "planes"), Jt = (0, zt.b)(jt, tt.zJ, Kt ? {
             x: 1,
             y: 1,
             z: 1,
@@ -830,115 +830,115 @@ export const modules = {
         unrendered: !0,
         freeze: !0
       });
-      return lb.material = zb, pb ? bb.pR.ZMb(Lb).Alb = !1 : (0, Bb.f)(lb), lb.vJ.add((() => {
-        zb.dispose(!1, !0)
+      return Qt.material = lt, Kt ? tt.lN.ybt(Ct).nQt = !1 : (0, rt.f)(Qt), Qt.Zx.add((() => {
+        lt.dispose(!1, !0)
       })), {
-        planeEId: Lb,
-        plane: lb,
-        texture: gb,
-        lightState: Ib
+        planeEId: Ct,
+        plane: Qt,
+        texture: Dt,
+        lightState: Jt
       }
     }
 
-    function Ow(bb, wb) {
-      let Mb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        eb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const Hb = (0, Fb.m)(wb, Mb, eb);
-      return bb.renderingGroupId = Hb ? Fb.e : Fb.k, Hb
+    function Vj(tt, jt) {
+      let bt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        dt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const qt = (0, ot.n)(jt, bt, dt);
+      return tt.renderingGroupId = qt ? ot.d : ot.i, qt
     }
   },
-  39976: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Lb,
-      d: () => Vb,
-      h: () => lb,
-      i: () => gb
+  40190: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Ct,
+      e: () => Wt,
+      f: () => Qt,
+      i: () => Dt
     });
-    var eb = Mb(38473),
-      Hb = Mb(38449),
-      pb = Mb(39980);
+    var dt = bt(38739),
+      qt = bt(38715),
+      Kt = bt(40198);
 
-    function Vb(bb, wb, Mb, Hb, pb) {
-      const Vb = function(bb) {
-          return !bb.FO.engine.needPOTTextures
-        }(bb),
-        gb = Vb ? pb.mipped : pb.unmipped;
-      return (0, eb.k)(bb.FO.RJ(), wb, {
-        width: Mb,
-        height: Hb,
-        mipmaps: Vb,
-        samplingMode: gb,
+    function Wt(tt, jt, bt, qt, Kt) {
+      const Wt = function(tt) {
+          return !tt.zJ.engine.needPOTTextures
+        }(tt),
+        Dt = Wt ? Kt.mipped : Kt.unmipped;
+      return (0, dt.h)(tt.zJ.Hx(), jt, {
+        width: bt,
+        height: qt,
+        mipmaps: Wt,
+        samplingMode: Dt,
         hasAlpha: !0
       })
     }
 
-    function gb(bb) {
-      (0, eb.W)(bb, !0, !bb.sampler.noMipmap)
+    function Dt(tt) {
+      (0, dt.L)(tt, !0, !tt.sampler.noMipmap)
     }
 
-    function lb(bb) {
+    function Qt(tt) {
       return {
-        diffuseTexture: bb,
+        diffuseTexture: tt,
         useAlphaFromDiffuseTexture: !0,
-        transparencyMode: Hb.s.alphaTestAndBlend,
+        transparencyMode: qt.q.alphaTestAndBlend,
         alphaCutOff: .05,
-        alphaMode: Hb.b.premultiplied,
+        alphaMode: qt.e.premultiplied,
         forceDepthWrite: !0
       }
     }
 
-    function Lb(bb, wb) {
-      bb.diffuseTexture.sampler.noMipmap || (0, Hb.t)(bb, pb.d, {
-        lodBias: pb.c[wb]
+    function Ct(tt, jt) {
+      tt.diffuseTexture.sampler.noMipmap || (0, qt.t)(tt, Kt.f, {
+        lodBias: Kt.d[jt]
       })
     }
   },
-  40052: (bb, wb, Mb) => {
-    function eb(bb, wb) {
-      return "object" === typeof bb && null !== bb ? Object.assign(bb, {
-        startStep: wb
-      }) : bb
+  40252: (tt, jt, bt) => {
+    function dt(tt, jt) {
+      return "object" === typeof tt && null !== tt ? Object.assign(tt, {
+        startStep: jt
+      }) : tt
     }
 
-    function Hb(bb) {
-      return "object" === typeof bb && null !== bb && "startStep" in bb ? bb.startStep : null
+    function qt(tt) {
+      return "object" === typeof tt && null !== tt && "startStep" in tt ? tt.startStep : null
     }
-    Mb.d(wb, {
-      c: () => Hb,
-      f: () => eb
+    bt.d(jt, {
+      b: () => qt,
+      f: () => dt
     })
   },
-  40110: (bb, wb, Mb) => {
-    var eb = {
-      "./cape_cow_cream.png": 28933,
-      "./cape_cow_normal.png": 28936,
-      "./cape_creator_level1.png": 28940,
-      "./cape_creator_level2.png": 28942,
-      "./cape_creator_level3.png": 28951,
-      "./cape_none.png": 28954,
-      "./cape_pig.png": 28957,
-      "./cape_sheep.png": 28959,
-      "./cape_super.png": 28961,
-      "./cape_super_inverted.png": 28968,
-      "./cape_youtuber.png": 28970
+  40305: (tt, jt, bt) => {
+    var dt = {
+      "./cape_cow_cream.png": 29164,
+      "./cape_cow_normal.png": 29168,
+      "./cape_creator_level1.png": 29173,
+      "./cape_creator_level2.png": 29182,
+      "./cape_creator_level3.png": 29186,
+      "./cape_none.png": 29193,
+      "./cape_pig.png": 29198,
+      "./cape_sheep.png": 29203,
+      "./cape_super.png": 29207,
+      "./cape_super_inverted.png": 29210,
+      "./cape_youtuber.png": 29214
     };
 
-    function Hb(bb) {
-      var wb = pb(bb);
-      return Mb(wb)
+    function qt(tt) {
+      var jt = Kt(tt);
+      return bt(jt)
     }
 
-    function pb(bb) {
-      if (!Mb.o(eb, bb)) {
-        var wb = new Error("Cannot find module '" + bb + "'");
-        throw wb.code = "MODULE_NOT_FOUND", wb
+    function Kt(tt) {
+      if (!bt.o(dt, tt)) {
+        var jt = new Error("Cannot find module '" + tt + "'");
+        throw jt.code = "MODULE_NOT_FOUND", jt
       }
-      return eb[bb]
+      return dt[tt]
     }
-    Hb.keys = function() {
-      return Object.keys(eb)
-    }, Hb.resolve = pb, bb.exports = Hb, Hb.id = 40110
+    qt.keys = function() {
+      return Object.keys(dt)
+    }, qt.resolve = Kt, tt.exports = qt, qt.id = 40305
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

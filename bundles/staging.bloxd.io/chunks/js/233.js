@@ -1,166 +1,166 @@
 export const id = 233;
 export const ids = [233];
 export const modules = {
-  35416: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      packDisplayName: () => Eb,
-      packModelMessage: () => Fb,
-      packModelSummary: () => sb,
-      refusedPackModels: () => Bb
+  35557: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      packDisplayName: () => nt,
+      packModelMessage: () => ot,
+      packModelSummary: () => it,
+      refusedPackModels: () => rt
     });
-    var eb = Mb(35420),
-      Hb = Mb(35423);
-    const pb = "DRACO",
-      Vb = 0,
-      gb = 1,
-      lb = 0,
-      Lb = 1,
-      Ib = 32768;
+    var dt = bt(35564),
+      qt = bt(35573);
+    const Kt = "DRACO",
+      Wt = 0,
+      Dt = 1,
+      Qt = 0,
+      Ct = 1,
+      Jt = 32768;
 
-    function Ob(bb) {
-      const wb = new DataView(bb.buffer, bb.byteOffset, bb.byteLength);
-      let Mb = 0;
-      const eb = () => {
-          if (Mb >= bb.byteLength) throw new RangeError("past the stream");
-          return bb[Mb++]
+    function Vt(tt) {
+      const jt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
+      let bt = 0;
+      const dt = () => {
+          if (bt >= tt.byteLength) throw new RangeError("past the stream");
+          return tt[bt++]
         },
-        Hb = () => {
-          if (Mb + 4 > bb.byteLength) throw new RangeError("past the stream");
-          const eb = wb.getUint32(Mb, !0);
-          return Mb += 4, eb
+        qt = () => {
+          if (bt + 4 > tt.byteLength) throw new RangeError("past the stream");
+          const dt = jt.getUint32(bt, !0);
+          return bt += 4, dt
         },
-        Ob = () => {
-          let bb = 0;
-          for (let wb = 0; wb < 35; wb += 7) {
-            const Mb = eb();
-            if (bb += (127 & Mb) * 2 ** wb, 0 === (128 & Mb)) return bb
+        Vt = () => {
+          let tt = 0;
+          for (let jt = 0; jt < 35; jt += 7) {
+            const bt = dt();
+            if (tt += (127 & bt) * 2 ** jt, 0 === (128 & bt)) return tt
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let bb = 0; bb < pb.length; bb++)
-          if (eb() !== pb.charCodeAt(bb)) return null;
-        const wb = eb(),
-          Ub = eb(),
-          tb = eb(),
-          Cb = eb(),
-          Eb = eb() | eb() << 8;
-        if (2 !== wb) return null;
-        0 !== (Eb & Ib) && function(bb, wb, Mb) {
-          const eb = () => {
-              wb(Mb())
+        for (let tt = 0; tt < Kt.length; tt++)
+          if (dt() !== Kt.charCodeAt(tt)) return null;
+        const jt = dt(),
+          pt = dt(),
+          It = dt(),
+          Tt = dt(),
+          nt = dt() | dt() << 8;
+        if (2 !== jt) return null;
+        0 !== (nt & Jt) && function(tt, jt, bt) {
+          const dt = () => {
+              jt(bt())
             },
-            Hb = () => {
-              let Mb = 1,
-                Hb = !0;
-              for (; Mb > 0;) {
-                Mb--, Hb || eb(), Hb = !1;
-                const pb = bb();
-                for (let Mb = 0; Mb < pb; Mb++) eb(), wb(bb());
-                Mb += bb()
+            qt = () => {
+              let bt = 1,
+                qt = !0;
+              for (; bt > 0;) {
+                bt--, qt || dt(), qt = !1;
+                const Kt = tt();
+                for (let bt = 0; bt < Kt; bt++) dt(), jt(tt());
+                bt += tt()
               }
             },
-            pb = bb();
-          for (let Vb = 0; Vb < pb; Vb++) bb(), Hb();
-          Hb()
-        }(Ob, (wb => {
-          if (Mb + wb > bb.byteLength) throw new RangeError("past the stream");
-          Mb += wb
-        }), eb);
-        const Fb = Ub < 2 ? Hb : Ob;
-        if (tb === Vb) return {
+            Kt = tt();
+          for (let Wt = 0; Wt < Kt; Wt++) tt(), qt();
+          qt()
+        }(Vt, (jt => {
+          if (bt + jt > tt.byteLength) throw new RangeError("past the stream");
+          bt += jt
+        }), dt);
+        const ot = pt < 2 ? qt : Vt;
+        if (It === Wt) return {
           faces: 0,
-          vertices: Hb(),
-          minor: Ub
+          vertices: qt(),
+          minor: pt
         };
-        if (tb !== gb) return null;
-        if (Cb === lb) {
+        if (It !== Dt) return null;
+        if (Tt === Qt) {
           return {
-            faces: Fb(),
-            vertices: Fb(),
-            minor: Ub
+            faces: ot(),
+            vertices: ot(),
+            minor: pt
           }
         }
-        if (Cb !== Lb) return null;
-        eb(), Ub < 2 && Ob();
-        const Bb = Ob();
+        if (Tt !== Ct) return null;
+        dt(), pt < 2 && Vt();
+        const rt = Vt();
         return {
-          faces: Ob(),
-          vertices: Bb,
-          minor: Ub
+          faces: Vt(),
+          vertices: rt,
+          minor: pt
         }
       } catch {
         return null
       }
     }
 
-    function Ub(bb, wb, Mb) {
-      var eb, Hb;
-      if (null === (eb = null === (Hb = bb.extensionsUsed) || void 0 === Hb ? void 0 : Hb.includes("KHR_draco_mesh_compression")) || void 0 === eb || !eb) return null;
-      for (const Eb of null !== (pb = bb.meshes) && void 0 !== pb ? pb : []) {
-        var pb;
-        for (const eb of Eb.primitives) {
-          var Vb, gb, lb, Lb, Ib, Ub;
-          const Hb = null === (Vb = eb.extensions) || void 0 === Vb ? void 0 : Vb.KHR_draco_mesh_compression;
-          if ("object" !== typeof Hb || null === Hb) continue;
-          const pb = null === (gb = bb.bufferViews) || void 0 === gb ? void 0 : gb[Hb.bufferView];
-          if (null === wb || void 0 === pb) return tb;
-          const Eb = null !== (lb = pb.byteOffset) && void 0 !== lb ? lb : 0,
-            Fb = Ob(wb.subarray(Eb, Eb + pb.byteLength));
-          if (null === Fb && !Mb) continue;
-          const Bb = null !== (Lb = bb.accessors) && void 0 !== Lb ? Lb : [],
-            sb = null === (Ib = Bb[eb.attributes.POSITION]) || void 0 === Ib ? void 0 : Ib.count,
-            mb = void 0 === eb.indices ? 0 : null === (Ub = Bb[eb.indices]) || void 0 === Ub ? void 0 : Ub.count;
-          if (null === Fb || void 0 === sb || void 0 === mb || 3 * Fb.faces !== mb || Fb.vertices > sb) return tb;
-          if (Mb && Fb.minor < 2) return Cb
+    function pt(tt, jt, bt) {
+      var dt, qt;
+      if (null === (dt = null === (qt = tt.extensionsUsed) || void 0 === qt ? void 0 : qt.includes("KHR_draco_mesh_compression")) || void 0 === dt || !dt) return null;
+      for (const nt of null !== (Kt = tt.meshes) && void 0 !== Kt ? Kt : []) {
+        var Kt;
+        for (const dt of nt.primitives) {
+          var Wt, Dt, Qt, Ct, Jt, pt;
+          const qt = null === (Wt = dt.extensions) || void 0 === Wt ? void 0 : Wt.KHR_draco_mesh_compression;
+          if ("object" !== typeof qt || null === qt) continue;
+          const Kt = null === (Dt = tt.bufferViews) || void 0 === Dt ? void 0 : Dt[qt.bufferView];
+          if (null === jt || void 0 === Kt) return It;
+          const nt = null !== (Qt = Kt.byteOffset) && void 0 !== Qt ? Qt : 0,
+            ot = Vt(jt.subarray(nt, nt + Kt.byteLength));
+          if (null === ot && !bt) continue;
+          const rt = null !== (Ct = tt.accessors) && void 0 !== Ct ? Ct : [],
+            it = null === (Jt = rt[dt.attributes.POSITION]) || void 0 === Jt ? void 0 : Jt.count,
+            Rt = void 0 === dt.indices ? 0 : null === (pt = rt[dt.indices]) || void 0 === pt ? void 0 : pt.count;
+          if (null === ot || void 0 === it || void 0 === Rt || 3 * ot.faces !== Rt || ot.vertices > it) return It;
+          if (bt && ot.minor < 2) return Tt
         }
       }
       return null
     }
-    const tb = "has a Draco stream whose counts don't match its accessors",
-      Cb = "has a Draco stream too old to decode: export it again";
+    const It = "has a Draco stream whose counts don't match its accessors",
+      Tt = "has a Draco stream too old to decode: export it again";
 
-    function Eb(bb) {
-      var wb;
-      return null !== (wb = bb.name) && void 0 !== wb ? wb : bb.fromFolderName || bb.id
+    function nt(tt) {
+      var jt;
+      return null !== (jt = tt.name) && void 0 !== jt ? jt : tt.fromFolderName || tt.id
     }
 
-    function Fb(bb, wb, Mb) {
-      return `Texture pack "${bb}": model "${wb}" was not loaded because it ${Mb}. The default model is used instead.`
+    function ot(tt, jt, bt) {
+      return `Texture pack "${tt}": model "${jt}" was not loaded because it ${bt}. The default model is used instead.`
     }
 
-    function Bb(bb, wb, Mb) {
+    function rt(tt, jt, bt) {
       let {
-        strictDraco: pb = !1
+        strictDraco: Kt = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Vb = {};
-      for (const [gb, lb] of Object.entries(wb)) {
-        let wb;
-        if (lb.startsWith("data:")) try {
-          const bb = new Uint8Array((0, Hb.u)(lb));
-          if (wb = (0, eb.e)(bb), null === wb) {
+      const Wt = {};
+      for (const [Dt, Qt] of Object.entries(jt)) {
+        let jt;
+        if (Qt.startsWith("data:")) try {
+          const tt = new Uint8Array((0, qt.t)(Qt));
+          if (jt = (0, dt.e)(tt), null === jt) {
             const {
-              json: Mb,
-              bin: eb
-            } = (0, Hb.C)(bb);
-            wb = Ub(Mb, eb, pb)
+              json: bt,
+              bin: dt
+            } = (0, qt.A)(tt);
+            jt = pt(bt, dt, Kt)
           }
         } catch {
-          wb = "is not a binary glTF 2.0 file"
-        } else wb = "loads data from outside the file";
-        wb && (Vb[gb] = wb, Mb && console.warn(Fb(bb, gb, wb)))
+          jt = "is not a binary glTF 2.0 file"
+        } else jt = "loads data from outside the file";
+        jt && (Wt[Dt] = jt, bt && console.warn(ot(tt, Dt, jt)))
       }
-      return Vb
+      return Wt
     }
 
-    function sb(bb, wb) {
-      const Mb = Object.keys(wb);
-      if (0 === Mb.length) return null;
-      if (1 === Mb.length) return Fb(bb, Mb[0], wb[Mb[0]]);
-      const eb = Mb.map((bb => `"${bb}" ${wb[bb]}`)).join("; ");
-      return `Texture pack "${bb}": ${Mb.length} models were not loaded (${eb}). The default models are used instead.`
+    function it(tt, jt) {
+      const bt = Object.keys(jt);
+      if (0 === bt.length) return null;
+      if (1 === bt.length) return ot(tt, bt[0], jt[bt[0]]);
+      const dt = bt.map((tt => `"${tt}" ${jt[tt]}`)).join("; ");
+      return `Texture pack "${tt}": ${bt.length} models were not loaded (${dt}). The default models are used instead.`
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,26 +1,26 @@
 export const id = 16;
 export const ids = [16];
 export const modules = {
-  40811: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      default: () => Hb
+  40934: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      default: () => qt
     });
-    const eb = [
+    const dt = [
         [25, 8, 56],
         [25, 8, 54]
       ],
-      Hb = function(bb, wb, Mb) {
-        let Hb;
+      qt = function(tt, jt, bt) {
+        let qt;
         return {
-          onCreate: bb => {
-            Hb = bb
+          onCreate: tt => {
+            qt = tt
           },
-          onPlayerAltAction: (bb, wb, Mb, pb, Vb, gb) => {
-            eb.some((bb => bb[0] === wb && bb[2] === pb)) && Hb.openShop(bb, !1)
+          onPlayerAltAction: (tt, jt, bt, Kt, Wt, Dt) => {
+            dt.some((tt => tt[0] === jt && tt[2] === Kt)) && qt.openShop(tt, !1)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

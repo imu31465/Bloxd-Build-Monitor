@@ -1,378 +1,378 @@
 export const id = 104;
 export const ids = [104];
 export const modules = {
-  42214: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      startWasmPadGameplay: () => vb
+  42387: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      startWasmPadGameplay: () => Zt
     });
-    Mb(42222);
-    var eb = Mb(42230),
-      Hb = Mb(42249),
-      pb = Mb(2167),
-      Vb = Mb(42253),
-      gb = Mb(5685),
-      lb = Mb(5672),
-      Lb = Mb(42258),
-      Ib = Mb(42263),
-      Ob = Mb(5701),
-      Ub = Mb(42330),
-      tb = Mb(3479),
-      Cb = Mb(10183),
-      Eb = Mb(42236),
-      Fb = Mb(10160),
-      Bb = Mb(40427);
-    const sb = bb => {
-        const wb = Ob.c.indexOf(bb);
-        if (wb < 0) throw new Error(`No core action "${bb}"`);
-        return wb
+    bt(42392);
+    var dt = bt(42394),
+      qt = bt(42408),
+      Kt = bt(2085),
+      Wt = bt(42419),
+      Dt = bt(5593),
+      Qt = bt(5581),
+      Ct = bt(42426),
+      Jt = bt(42435),
+      Vt = bt(5600),
+      pt = bt(42508),
+      It = bt(3335),
+      Tt = bt(10008),
+      nt = bt(42397),
+      ot = bt(9993),
+      rt = bt(40580);
+    const it = tt => {
+        const jt = Vt.b.indexOf(tt);
+        if (jt < 0) throw new Error(`No core action "${tt}"`);
+        return jt
       },
-      mb = sb("primary-fire"),
-      hb = sb("alt-fire"),
-      zb = sb("mid-fire"),
-      Xb = sb("jump"),
-      xb = sb("ReloadGun"),
-      jb = sb("SwapCameraZoom"),
-      Kb = sb("Zoom"),
-      rb = sb("TouchAction1"),
-      Rb = {
-        SpecialAction1: sb("SpecialAction1"),
-        SpecialAction2: sb("SpecialAction2")
+      Rt = it("primary-fire"),
+      zt = it("alt-fire"),
+      lt = it("mid-fire"),
+      Bt = it("jump"),
+      Yt = it("ReloadGun"),
+      Nt = it("SwapCameraZoom"),
+      vt = it("Zoom"),
+      Ot = it("TouchAction1"),
+      St = {
+        SpecialAction1: it("SpecialAction1"),
+        SpecialAction2: it("SpecialAction2")
       },
-      Db = (bb, wb) => {
-        (0, tb.p)(gb.O.PadAction, bb, 0, 0, (0, tb.o)(wb, performance.now()))
+      Mt = (tt, jt) => {
+        (0, It.t)(Dt.J.PadAction, tt, 0, 0, (0, It.p)(jt, performance.now()))
       },
-      cb = bb => {
-        Db(bb, Vb.rd.Down)
+      Ht = tt => {
+        Mt(tt, Wt.Bd.Down)
       },
-      Yb = bb => {
-        Db(bb, 0)
+      ct = tt => {
+        Mt(tt, 0)
       },
-      Zb = bb => {
-        cb(bb), Yb(bb)
+      st = tt => {
+        Ht(tt), ct(tt)
       },
-      fb = () => {
-        const bb = (0, Ib.m)();
-        return null !== bb && void 0 !== bb && bb.isCoreRunning ? bb : null
+      mt = () => {
+        const tt = (0, Jt.k)();
+        return null !== tt && void 0 !== tt && tt.isCoreRunning ? tt : null
       },
-      Ab = bb => Vb.q.playerFlags(bb.api.apiView, 0),
-      Wb = bb => null !== bb && Vb.q.targetBlockId(bb.api.apiView, 0) !== Vb.Tc,
-      Jb = () => {
-        const bb = (0, Cb.c)(),
-          wb = new Eb.b;
-        let Mb = !1;
-        const eb = (bb, wb) => {
-            (0, tb.p)(gb.O.PadLook, Vb.wd.Rate, bb, wb, 0)
+      et = tt => Wt.u.playerFlags(tt.api.apiView, 0),
+      Ut = tt => null !== tt && Wt.u.targetBlockId(tt.api.apiView, 0) !== Wt.kd,
+      Gt = () => {
+        const tt = (0, Tt.d)(),
+          jt = new nt.d;
+        let bt = !1;
+        const dt = (tt, jt) => {
+            (0, It.t)(Dt.J.PadLook, Wt.Id.Rate, tt, jt, 0)
           },
-          Hb = () => {
-            Mb = !1, wb.reset(), eb(0, 0)
+          qt = () => {
+            bt = !1, jt.reset(), dt(0, 0)
           };
         return {
-          update: (Hb, pb, lb) => {
-            Mb || (bb.discardPending(), Mb = !0);
-            const Lb = (0, Eb.s)(wb, Hb, pb, lb, performance.now());
-            eb(Lb.yawRadPerSec, Lb.pitchRadPerSec);
-            const Ib = bb.drainLookDelta();
-            0 === Ib.DW && 0 === Ib.cW || (0, tb.p)(gb.O.PadLook, Vb.wd.Gyro, Ib.DW, Ib.cW, 0)
+          update: (qt, Kt, Qt) => {
+            bt || (tt.discardPending(), bt = !0);
+            const Ct = (0, nt.t)(jt, qt, Kt, Qt, performance.now());
+            dt(Ct.yawRadPerSec, Ct.pitchRadPerSec);
+            const Jt = tt.drainLookDelta();
+            0 === Jt.QG && 0 === Jt.JG || (0, It.t)(Dt.J.PadLook, Wt.Id.Gyro, Jt.QG, Jt.JG, 0)
           },
-          release: Hb,
-          uninstall: Hb
+          release: qt,
+          uninstall: qt
         }
       },
-      Sb = () => {
-        const bb = fb();
-        return null !== bb && 0 !== (Ab(bb) & Vb.Ad.PadSneakToggled)
+      xt = () => {
+        const tt = mt();
+        return null !== tt && 0 !== (et(tt) & Wt.Nd.PadSneakToggled)
       },
-      Nb = () => {
-        const bb = (bb => {
-          const wb = bb => function() {
-            return (0, Ub.d)(), bb(...arguments)
+      ht = () => {
+        const tt = (tt => {
+          const jt = tt => function() {
+            return (0, pt.e)(), tt(...arguments)
           };
           return {
-            primaryFireDown: wb((bb => (Db(mb, Vb.rd.Down | (bb ? Vb.rd.Repeat : 0)), 0))),
-            primaryFireUp: wb((() => {
-              Yb(mb)
+            primaryFireDown: jt((tt => (Mt(Rt, Wt.Bd.Down | (tt ? Wt.Bd.Repeat : 0)), 0))),
+            primaryFireUp: jt((() => {
+              ct(Rt)
             })),
-            altFireDown: wb((() => (cb(hb), 0))),
-            altFireUp: wb((() => {
-              Yb(hb)
+            altFireDown: jt((() => (Ht(zt), 0))),
+            altFireUp: jt((() => {
+              ct(zt)
             })),
-            jumpDown: wb((() => {
-              Zb(Xb)
+            jumpDown: jt((() => {
+              st(Bt)
             })),
-            specialActionDown: wb((bb => {
-              cb(Rb[bb])
+            specialActionDown: jt((tt => {
+              Ht(St[tt])
             })),
-            specialActionUp: wb((bb => {
-              Yb(Rb[bb])
+            specialActionUp: jt((tt => {
+              ct(St[tt])
             })),
-            reloadGun: wb((() => {
-              Zb(xb)
+            reloadGun: jt((() => {
+              st(Yt)
             })),
-            dropItem: wb((bb => {
-              Db(Vb.td.Drop, Vb.rd.Down | (bb ? Vb.rd.Stack : 0))
+            dropItem: jt((tt => {
+              Mt(Wt.Fd.Drop, Wt.Bd.Down | (tt ? Wt.Bd.Stack : 0))
             })),
-            swapCameraZoom: wb((() => {
-              Zb(jb)
+            swapCameraZoom: jt((() => {
+              st(Nt)
             })),
-            zoom: wb((bb => {
-              bb ? cb(Kb) : Yb(Kb)
+            zoom: jt((tt => {
+              tt ? Ht(vt) : ct(vt)
             })),
-            pickBlock: wb((() => (Zb(zb), Wb(bb()))))
+            pickBlock: jt((() => (st(lt), Ut(tt()))))
           }
-        })(fb);
-        let wb = !1,
-          Mb = null;
-        const eb = () => {
-          var bb;
-          null === (bb = Mb) || void 0 === bb || bb(), Mb = null
+        })(mt);
+        let jt = !1,
+          bt = null;
+        const dt = () => {
+          var tt;
+          null === (tt = bt) || void 0 === tt || tt(), bt = null
         };
         return {
-          bodies: () => bb,
-          look: Jb(),
-          move: (bb, Mb) => {
-            var Hb;
-            eb();
+          bodies: () => tt,
+          look: Gt(),
+          move: (tt, bt) => {
+            var qt;
+            dt();
             const {
-              bits: pb,
-              flips: gb
-            } = (bb => {
-              if (null === bb) return {
-                bits: Vb.vd.Peek,
+              bits: Kt,
+              flips: Dt
+            } = (tt => {
+              if (null === tt) return {
+                bits: Wt.Gd.Peek,
                 flips: 0
               };
-              const wb = bb.sneakHeld ? Vb.vd.SneakHeld : 0;
-              return "hold" === bb.mode ? {
-                bits: wb | Vb.vd.SneakHoldMode,
-                flips: bb.sneakTogglePressed ? 1 : 0
+              const jt = tt.sneakHeld ? Wt.Gd.SneakHeld : 0;
+              return "hold" === tt.mode ? {
+                bits: jt | Wt.Gd.SneakHoldMode,
+                flips: tt.sneakTogglePressed ? 1 : 0
               } : {
-                bits: wb,
-                flips: bb.sneakPressed || bb.sneakTogglePressed ? 1 : 0
+                bits: jt,
+                flips: tt.sneakPressed || tt.sneakTogglePressed ? 1 : 0
               }
-            })(Mb);
-            null !== (Hb = fb()) && void 0 !== Hb && Hb.padMove(bb.x, bb.y, bb.magnitude, bb.headingOffset, (bb => Vb.vd.Active | (bb.jumpHeld ? Vb.vd.JumpHeld : 0) | (bb.jumpPressed ? Vb.vd.JumpPressed : 0) | (bb.running ? Vb.vd.Running : 0) | (bb.sprintHeld ? Vb.vd.SprintHeld : 0))(bb) | pb, gb) && (wb = !0), (0, Fb.c)(Sb())
+            })(bt);
+            null !== (qt = mt()) && void 0 !== qt && qt.padMove(tt.x, tt.y, tt.magnitude, tt.headingOffset, (tt => Wt.Gd.Active | (tt.jumpHeld ? Wt.Gd.JumpHeld : 0) | (tt.jumpPressed ? Wt.Gd.JumpPressed : 0) | (tt.running ? Wt.Gd.Running : 0) | (tt.sprintHeld ? Wt.Gd.SprintHeld : 0))(tt) | Kt, Dt) && (jt = !0), (0, ot.e)(xt())
           },
           stopMoving: () => {
-            var bb;
-            wb && (wb = !(null !== (bb = fb()) && void 0 !== bb && bb.padMove(0, 0, 0, 0, 0, 0)), eb(), Mb = (0, lb.x)((() => {
-              eb(), (0, Fb.c)(Sb())
+            var tt;
+            jt && (jt = !(null !== (tt = mt()) && void 0 !== tt && tt.padMove(0, 0, 0, 0, 0, 0)), dt(), bt = (0, Qt.s)((() => {
+              dt(), (0, ot.e)(xt())
             })))
           },
-          uninstall: eb,
-          deviceChanged: bb => {
-            var Mb;
-            "touch" === bb ? ((0, Fb.c)(!1), null !== (Mb = fb()) && void 0 !== Mb && Mb.padMove(0, 0, 0, 0, Vb.vd.EndToggle, 0) && (wb = !1)) : "gamepad" === bb && (0, Fb.c)(Sb())
+          uninstall: dt,
+          deviceChanged: tt => {
+            var bt;
+            "touch" === tt ? ((0, ot.e)(!1), null !== (bt = mt()) && void 0 !== bt && bt.padMove(0, 0, 0, 0, Wt.Gd.EndToggle, 0) && (jt = !1)) : "gamepad" === tt && (0, ot.e)(xt())
           },
-          hasPlayer: () => null !== fb(),
+          hasPlayer: () => null !== mt(),
           isPlayerDead: () => {
-            var bb;
-            return !1 === (null === (bb = fb()) || void 0 === bb ? void 0 : bb.localPlayerAlive())
+            var tt;
+            return !1 === (null === (tt = mt()) || void 0 === tt ? void 0 : tt.localPlayerAlive())
           },
           isReplayMode: () => {
-            const bb = fb();
-            return null !== bb && 0 !== (Ab(bb) & Vb.Ad.Replay)
+            const tt = mt();
+            return null !== tt && 0 !== (et(tt) & Wt.Nd.Replay)
           },
           isFreeCameraOn: () => {
-            const bb = fb();
-            return null !== bb && 0 !== (Ab(bb) & Vb.Ad.FreeCam)
+            const tt = mt();
+            return null !== tt && 0 !== (et(tt) & Wt.Nd.FreeCam)
           },
-          targetsBlock: () => Wb(fb()),
+          targetsBlock: () => Ut(mt()),
           selectedSlotEmpty: () => {
-            var bb;
-            return !(null !== (bb = fb()) && void 0 !== bb && bb.items.dg())
+            var tt;
+            return !(null !== (tt = mt()) && void 0 !== tt && tt.items.ED())
           },
-          pickBlockAllowed: () => !!pb.c.get("creative") && !!pb.c.get("canPickBlocks"),
-          zoomAllowed: () => !!pb.c.get("canUseZoomKey"),
-          scrollHotbar: bb => {
-            Db(Vb.td.Hotbar, Vb.rd.Down | (bb > 0 ? Vb.rd.Next : 0))
+          pickBlockAllowed: () => !!Kt.e.get("creative") && !!Kt.e.get("canPickBlocks"),
+          zoomAllowed: () => !!Kt.e.get("canUseZoomKey"),
+          scrollHotbar: tt => {
+            Mt(Wt.Fd.Hotbar, Wt.Bd.Down | (tt > 0 ? Wt.Bd.Next : 0))
           },
-          hasFullInventory: Lb.n,
-          hasLobbyTab: () => (0, Bb.b)({
-            lobbyLeaderboardInfo: pb.c.get("lobbyLeaderboardInfo"),
-            lobbyManage: pb.c.get("lobbyManage")
+          hasFullInventory: Ct.o,
+          hasLobbyTab: () => (0, rt.b)({
+            lobbyLeaderboardInfo: Kt.e.get("lobbyLeaderboardInfo"),
+            lobbyManage: Kt.e.get("lobbyManage")
           }),
           contextActionInputs: () => {
-            var bb, wb, Mb, eb;
-            const Hb = fb();
+            var tt, jt, bt, dt;
+            const qt = mt();
             return {
-              holdingGun: !1 !== (null === Hb || void 0 === Hb ? void 0 : Hb.localPlayerAlive()) && "Gun" === (null === Hb || void 0 === Hb || null === (bb = Hb.items.dg()) || void 0 === bb || null === (wb = bb.typeObj) || void 0 === wb ? void 0 : wb.type),
-              customButtons: null !== (Mb = pb.c.get("customButtons")) && void 0 !== Mb ? Mb : null,
-              touchscreenActionButton: null !== (eb = pb.c.get("touchscreenActionButton")) && void 0 !== eb ? eb : null
+              holdingGun: !1 !== (null === qt || void 0 === qt ? void 0 : qt.localPlayerAlive()) && "Gun" === (null === qt || void 0 === qt || null === (tt = qt.items.ED()) || void 0 === tt || null === (jt = tt.typeObj) || void 0 === jt ? void 0 : jt.type),
+              customButtons: null !== (bt = Kt.e.get("customButtons")) && void 0 !== bt ? bt : null,
+              touchscreenActionButton: null !== (dt = Kt.e.get("touchscreenActionButton")) && void 0 !== dt ? dt : null
             }
           },
-          pressTouchButton: bb => {
-            bb ? cb(rb) : Yb(rb)
+          pressTouchButton: tt => {
+            tt ? Ht(Ot) : ct(Ot)
           }
         }
       },
-      vb = () => {
-        const bb = (0, Hb.b)(Nb()),
-          wb = (0, eb.d)(),
-          Mb = null;
+      Zt = () => {
+        const tt = (0, qt.e)(ht()),
+          jt = (0, dt.d)(),
+          bt = null;
         return () => {
-          bb(), wb(), null === Mb || void 0 === Mb || Mb()
+          tt(), jt(), null === bt || void 0 === bt || bt()
         }
       }
   },
-  5672: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      A: () => Rb,
-      E: () => Db,
-      I: () => sb,
-      K: () => Vb,
-      O: () => gb,
-      R: () => Kb,
-      b: () => jb,
-      f: () => hb,
-      i: () => Yb,
-      l: () => cb,
-      m: () => Bb,
-      o: () => Xb,
-      s: () => mb,
-      w: () => zb,
-      x: () => rb
+  5581: (tt, jt, bt) => {
+    bt.d(jt, {
+      A: () => it,
+      D: () => Wt,
+      H: () => Dt,
+      I: () => vt,
+      d: () => Nt,
+      f: () => zt,
+      h: () => ct,
+      i: () => Ht,
+      j: () => rt,
+      k: () => Bt,
+      l: () => Rt,
+      o: () => lt,
+      s: () => Ot,
+      v: () => St,
+      y: () => Mt
     });
-    var eb = Mb(5675);
-    const Hb = {
+    var dt = bt(5584);
+    const qt = {
       lockPointer: () => !1,
       unlockPointer: () => {},
       leaveGame: () => {}
     };
-    let pb = Hb;
+    let Kt = qt;
 
-    function Vb(bb) {
-      pb = null !== bb && void 0 !== bb ? bb : Hb
+    function Wt(tt) {
+      Kt = null !== tt && void 0 !== tt ? tt : qt
     }
 
-    function gb() {
-      return pb
+    function Dt() {
+      return Kt
     }
-    const lb = new Set,
-      Lb = new Set;
-    let Ib = -1;
-    const Ob = new Set,
-      Ub = new Set;
-    let tb = 0,
-      Cb = 0;
-    const Eb = new Set,
-      Fb = new Set;
+    const Qt = new Set,
+      Ct = new Set;
+    let Jt = -1;
+    const Vt = new Set,
+      pt = new Set;
+    let It = 0,
+      Tt = 0;
+    const nt = new Set,
+      ot = new Set;
 
-    function Bb(bb) {
-      return lb.add(bb), () => {
-        lb.delete(bb)
+    function rt(tt) {
+      return Qt.add(tt), () => {
+        Qt.delete(tt)
       }
     }
 
-    function sb(bb, wb) {
-      for (const eb of lb) try {
-        eb(bb)
-      } catch (Mb) {
-        wb(Mb)
+    function it(tt, jt) {
+      for (const dt of Qt) try {
+        dt(tt)
+      } catch (bt) {
+        jt(bt)
       }
     }
 
-    function mb(bb) {
-      return Lb.add(bb), () => {
-        Lb.delete(bb)
+    function Rt(tt) {
+      return Ct.add(tt), () => {
+        Ct.delete(tt)
       }
     }
 
-    function hb(bb, wb) {
-      const Mb = Ib < 0 ? 0 : bb - Ib;
-      Ib = bb;
-      for (const Hb of Lb) try {
-        Hb(Mb)
-      } catch (eb) {
-        wb(eb)
+    function zt(tt, jt) {
+      const bt = Jt < 0 ? 0 : tt - Jt;
+      Jt = tt;
+      for (const qt of Ct) try {
+        qt(bt)
+      } catch (dt) {
+        jt(dt)
       }
     }
 
-    function zb(bb) {
-      return Ob.add(bb), () => {
-        Ob.delete(bb)
+    function lt(tt) {
+      return Vt.add(tt), () => {
+        Vt.delete(tt)
       }
     }
 
-    function Xb(bb) {
-      return Ub.add(bb), () => {
-        Ub.delete(bb)
+    function Bt(tt) {
+      return pt.add(tt), () => {
+        pt.delete(tt)
       }
     }
-    let xb = 0;
+    let Yt = 0;
 
-    function jb(bb) {
-      xb += bb
+    function Nt(tt) {
+      Yt += tt
     }
 
-    function Kb() {
-      const bb = xb;
-      return xb = 0, bb
+    function vt() {
+      const tt = Yt;
+      return Yt = 0, tt
     }
 
-    function rb(bb) {
-      return Eb.add(bb), () => {
-        Eb.delete(bb)
-      }
-    }
-
-    function Rb(bb) {
-      return Fb.add(bb), () => {
-        Fb.delete(bb)
+    function Ot(tt) {
+      return nt.add(tt), () => {
+        nt.delete(tt)
       }
     }
 
-    function Db() {
-      tb = 0, Cb = 0, Ib = -1
+    function St(tt) {
+      return ot.add(tt), () => {
+        ot.delete(tt)
+      }
     }
 
-    function cb(bb, wb) {
-      if ("paced" === bb) return Cb += wb, null;
-      if ("drawn" !== bb && "skipped" !== bb) return null;
-      const Mb = wb + Cb;
-      return Cb = 0, Mb
+    function Mt() {
+      It = 0, Tt = 0, Jt = -1
     }
 
-    function Yb(bb, wb, Mb, Hb) {
-      const pb = (0, eb.g)(wb),
-        Vb = bb > 0 ? performance.now() : 0;
-      for (let eb = 0; eb < bb; eb++)
-        for (const bb of Eb) try {
-          bb()
-        } catch (gb) {
-          Hb(gb)
+    function Ht(tt, jt) {
+      if ("paced" === tt) return Tt += jt, null;
+      if ("drawn" !== tt && "skipped" !== tt) return null;
+      const bt = jt + Tt;
+      return Tt = 0, bt
+    }
+
+    function ct(tt, jt, bt, qt) {
+      const Kt = (0, dt.i)(jt),
+        Wt = tt > 0 ? performance.now() : 0;
+      for (let dt = 0; dt < tt; dt++)
+        for (const tt of nt) try {
+          tt()
+        } catch (Dt) {
+          qt(Dt)
         }
-      if (bb > 0 && jb(performance.now() - Vb), null !== Mb) {
-        for (const bb of Ob) try {
-          bb(Mb)
-        } catch (gb) {
-          Hb(gb)
+      if (tt > 0 && Nt(performance.now() - Wt), null !== bt) {
+        for (const tt of Vt) try {
+          tt(bt)
+        } catch (Dt) {
+          qt(Dt)
         }
-        tb += Mb
+        It += bt
       }
-      if ("drawn" === wb) {
-        const bb = tb;
-        tb = 0;
-        for (const wb of Ub) try {
-          wb(bb)
-        } catch (gb) {
-          Hb(gb)
+      if ("drawn" === jt) {
+        const tt = It;
+        It = 0;
+        for (const jt of pt) try {
+          jt(tt)
+        } catch (Dt) {
+          qt(Dt)
         }
       }
-      for (const eb of Fb) try {
-        eb(bb, pb)
-      } catch (gb) {
-        Hb(gb)
+      for (const dt of ot) try {
+        dt(tt, Kt)
+      } catch (Dt) {
+        qt(Dt)
       }
     }
   },
-  5701: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Hb,
-      d: () => pb,
-      h: () => Vb,
-      k: () => eb,
-      o: () => gb
+  5600: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => qt,
+      d: () => Kt,
+      f: () => Wt,
+      g: () => dt,
+      h: () => Dt
     });
-    const eb = {
+    const dt = {
         Mouse1: 1,
         Mouse2: 2,
         Mouse3: 3,
@@ -570,8 +570,8 @@ export const modules = {
         TouchAttack: 195,
         TouchUse: 196
       },
-      Hb = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
-      pb = {
+      qt = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      Kt = {
         forward: [21, 46],
         backward: [31, 49],
         left: [30, 47],
@@ -634,7 +634,7 @@ export const modules = {
         replayRecordKeyframe: [24],
         replayExportVideo: [40]
       },
-      Vb = {
+      Wt = {
         jump: [188],
         crouch: [189],
         SwapCameraZoom: [190],
@@ -642,153 +642,153 @@ export const modules = {
         "primary-fire": [195],
         "alt-fire": [196]
       },
-      gb = [16]
+      Dt = [16]
   },
-  42330: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Vb,
-      e: () => pb,
-      i: () => Hb
+  42508: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Wt,
+      g: () => Kt,
+      j: () => qt
     });
-    let eb = null;
+    let dt = null;
 
-    function Hb(bb) {
-      eb = bb
+    function qt(tt) {
+      dt = tt
     }
 
-    function pb(bb) {
-      eb === bb && (eb = null)
+    function Kt(tt) {
+      dt === tt && (dt = null)
     }
 
-    function Vb() {
-      var bb;
-      null === (bb = eb) || void 0 === bb || bb()
+    function Wt() {
+      var tt;
+      null === (tt = dt) || void 0 === tt || tt()
     }
   },
-  5706: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => gb,
-      f: () => Vb,
-      h: () => Lb
+  5609: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Dt,
+      g: () => Wt,
+      i: () => Ct
     });
-    var eb = Mb(3470),
-      Hb = Mb(3479);
-    const pb = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
+    var dt = bt(3329),
+      qt = bt(3335);
+    const Kt = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
 
-    function Vb(bb) {
-      return bb instanceof HTMLElement && (!!(bb.isContentEditable || bb instanceof HTMLTextAreaElement || bb instanceof HTMLSelectElement) || bb instanceof HTMLInputElement && !pb.has(bb.type))
+    function Wt(tt) {
+      return tt instanceof HTMLElement && (!!(tt.isContentEditable || tt instanceof HTMLTextAreaElement || tt instanceof HTMLSelectElement) || tt instanceof HTMLInputElement && !Kt.has(tt.type))
     }
 
-    function gb(bb) {
-      let wb = null;
-      const Mb = Mb => {
-          const Hb = Vb(Mb);
-          Hb !== wb && (wb = Hb, bb(eb.h.UiCapture, eb.y.Keyboard, 0, 0, Hb ? eb.y.Keyboard : 0))
+    function Dt(tt) {
+      let jt = null;
+      const bt = bt => {
+          const qt = Wt(bt);
+          qt !== jt && (jt = qt, tt(dt.h.UiCapture, dt.s.Keyboard, 0, 0, qt ? dt.s.Keyboard : 0))
         },
-        Hb = bb => {
-          Mb(bb.target)
+        qt = tt => {
+          bt(tt.target)
         },
-        pb = bb => {
-          Mb(bb.relatedTarget)
+        Kt = tt => {
+          bt(tt.relatedTarget)
         },
-        gb = () => {
-          Mb(document.activeElement)
+        Dt = () => {
+          bt(document.activeElement)
         },
-        lb = {
+        Qt = {
           capture: !0,
           passive: !0
         };
-      return document.addEventListener("focusin", Hb, lb), document.addEventListener("focusout", pb, lb), document.addEventListener("keydown", gb, lb), Mb(document.activeElement), () => {
-        document.removeEventListener("focusin", Hb, lb), document.removeEventListener("focusout", pb, lb), document.removeEventListener("keydown", gb, lb)
+      return document.addEventListener("focusin", qt, Qt), document.addEventListener("focusout", Kt, Qt), document.addEventListener("keydown", Dt, Qt), bt(document.activeElement), () => {
+        document.removeEventListener("focusin", qt, Qt), document.removeEventListener("focusout", Kt, Qt), document.removeEventListener("keydown", Dt, Qt)
       }
     }
-    const lb = new Map;
+    const Qt = new Map;
 
-    function Lb(bb, wb) {
-      var Mb;
-      let eb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
-      lb.set(eb, (null !== (Mb = lb.get(eb)) && void 0 !== Mb ? Mb : 0) & ~bb | wb & bb);
-      let pb = 0;
-      for (const Hb of lb.values()) pb |= Hb;
-      return (0, Hb.u)(bb, pb & bb)
+    function Ct(tt, jt) {
+      var bt;
+      let dt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      Qt.set(dt, (null !== (bt = Qt.get(dt)) && void 0 !== bt ? bt : 0) & ~tt | jt & tt);
+      let Kt = 0;
+      for (const qt of Qt.values()) Kt |= qt;
+      return (0, qt.D)(tt, Kt & tt)
     }
   },
-  38145: (bb, wb, Mb) => {
-    function eb(bb) {
-      return bb.includes("Leaf Bed")
+  38399: (tt, jt, bt) => {
+    function dt(tt) {
+      return tt.includes("Leaf Bed")
     }
 
-    function Hb(bb) {
-      return / Bed(?: Head)?(?:\||$)/.test(bb) && !eb(bb)
+    function qt(tt) {
+      return / Bed(?: Head)?(?:\||$)/.test(tt) && !dt(tt)
     }
 
-    function pb(bb) {
-      return bb.includes(" Strongbed")
+    function Kt(tt) {
+      return tt.includes(" Strongbed")
     }
 
-    function Vb(bb) {
-      return eb(bb) || Hb(bb) || pb(bb)
+    function Wt(tt) {
+      return dt(tt) || qt(tt) || Kt(tt)
     }
-    Mb.d(wb, {
-      e: () => Vb,
-      f: () => eb,
-      g: () => pb,
-      i: () => Hb
+    bt.d(jt, {
+      e: () => Wt,
+      h: () => dt,
+      k: () => Kt,
+      o: () => qt
     })
   },
-  38139: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Lb
+  38391: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Ct
     });
-    var eb = Mb(38145),
-      Hb = Mb(5868);
-    const pb = [],
-      Vb = [],
-      gb = [],
-      lb = [];
-    for (const Ib of Object.keys(Hb.l))(0, eb.f)(Ib) ? pb.push(Ib) : (0, eb.i)(Ib) && Vb.push(Ib), (0, eb.g)(Ib) && gb.push(Ib), (Ib.includes(" Bed Head") || Ib.includes(" Strongbed Head")) && lb.push(Ib);
-    const Lb = {
-      leafBeds: pb,
-      woolBeds: Vb,
-      strongBeds: gb,
-      beds: [...pb, ...Vb, ...gb],
-      bedHeads: lb,
+    var dt = bt(38399),
+      qt = bt(5751);
+    const Kt = [],
+      Wt = [],
+      Dt = [],
+      Qt = [];
+    for (const Jt of Object.keys(qt.l))(0, dt.h)(Jt) ? Kt.push(Jt) : (0, dt.o)(Jt) && Wt.push(Jt), (0, dt.k)(Jt) && Dt.push(Jt), (Jt.includes(" Bed Head") || Jt.includes(" Strongbed Head")) && Qt.push(Jt);
+    const Ct = {
+      leafBeds: Kt,
+      woolBeds: Wt,
+      strongBeds: Dt,
+      beds: [...Kt, ...Wt, ...Dt],
+      bedHeads: Qt,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  7634: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Vb,
-      h: () => Hb,
-      j: () => lb,
-      n: () => pb,
-      p: () => Lb,
-      r: () => eb,
-      t: () => gb
+  7407: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Wt,
+      i: () => qt,
+      l: () => Qt,
+      o: () => Kt,
+      p: () => Ct,
+      t: () => dt,
+      u: () => Dt
     });
-    let eb = function(bb) {
-        return bb[bb.DEFAULT = 0] = "DEFAULT", bb[bb.BOAT = 1] = "BOAT", bb[bb.GLIDER = 2] = "GLIDER", bb[bb.BALLOON = 3] = "BALLOON", bb[bb.SLEEPING = 4] = "SLEEPING", bb[bb.RIDING_MOB = 5] = "RIDING_MOB", bb[bb.CAR = 6] = "CAR", bb[bb.HOVERCRAFT = 7] = "HOVERCRAFT", bb
+    let dt = function(tt) {
+        return tt[tt.DEFAULT = 0] = "DEFAULT", tt[tt.BOAT = 1] = "BOAT", tt[tt.GLIDER = 2] = "GLIDER", tt[tt.BALLOON = 3] = "BALLOON", tt[tt.SLEEPING = 4] = "SLEEPING", tt[tt.RIDING_MOB = 5] = "RIDING_MOB", tt[tt.CAR = 6] = "CAR", tt[tt.HOVERCRAFT = 7] = "HOVERCRAFT", tt
       }({}),
-      Hb = function(bb) {
-        return bb[bb.WOOD = 0] = "WOOD", bb[bb.OBSIDIAN = 1] = "OBSIDIAN", bb[bb.SPEED = 2] = "SPEED", bb
+      qt = function(tt) {
+        return tt[tt.WOOD = 0] = "WOOD", tt[tt.OBSIDIAN = 1] = "OBSIDIAN", tt[tt.SPEED = 2] = "SPEED", tt
       }({}),
-      pb = function(bb) {
-        return bb[bb.WOOD = 0] = "WOOD", bb[bb.IRON = 1] = "IRON", bb[bb.GOLD = 2] = "GOLD", bb[bb.DIAMOND = 3] = "DIAMOND", bb
+      Kt = function(tt) {
+        return tt[tt.WOOD = 0] = "WOOD", tt[tt.IRON = 1] = "IRON", tt[tt.GOLD = 2] = "GOLD", tt[tt.DIAMOND = 3] = "DIAMOND", tt
       }({}),
-      Vb = function(bb) {
-        return bb[bb.YELLOW = 0] = "YELLOW", bb[bb.WHITE = 1] = "WHITE", bb[bb.RED = 2] = "RED", bb[bb.PURPLE = 3] = "PURPLE", bb[bb.PINK = 4] = "PINK", bb[bb.ORANGE = 5] = "ORANGE", bb[bb.MAGENTA = 6] = "MAGENTA", bb[bb.LIME = 7] = "LIME", bb[bb.LIGHT_GRAY = 8] = "LIGHT_GRAY", bb[bb.LIGHT_BLUE = 9] = "LIGHT_BLUE", bb[bb.GREEN = 10] = "GREEN", bb[bb.GRAY = 11] = "GRAY", bb[bb.CYAN = 12] = "CYAN", bb[bb.BROWN = 13] = "BROWN", bb[bb.BLUE = 14] = "BLUE", bb[bb.BLACK = 15] = "BLACK", bb
+      Wt = function(tt) {
+        return tt[tt.YELLOW = 0] = "YELLOW", tt[tt.WHITE = 1] = "WHITE", tt[tt.RED = 2] = "RED", tt[tt.PURPLE = 3] = "PURPLE", tt[tt.PINK = 4] = "PINK", tt[tt.ORANGE = 5] = "ORANGE", tt[tt.MAGENTA = 6] = "MAGENTA", tt[tt.LIME = 7] = "LIME", tt[tt.LIGHT_GRAY = 8] = "LIGHT_GRAY", tt[tt.LIGHT_BLUE = 9] = "LIGHT_BLUE", tt[tt.GREEN = 10] = "GREEN", tt[tt.GRAY = 11] = "GRAY", tt[tt.CYAN = 12] = "CYAN", tt[tt.BROWN = 13] = "BROWN", tt[tt.BLUE = 14] = "BLUE", tt[tt.BLACK = 15] = "BLACK", tt
       }({}),
-      gb = function(bb) {
-        return bb[bb.ROTATION_1 = 0] = "ROTATION_1", bb[bb.ROTATION_2 = 1] = "ROTATION_2", bb[bb.ROTATION_3 = 2] = "ROTATION_3", bb[bb.ROTATION_4 = 3] = "ROTATION_4", bb
+      Dt = function(tt) {
+        return tt[tt.ROTATION_1 = 0] = "ROTATION_1", tt[tt.ROTATION_2 = 1] = "ROTATION_2", tt[tt.ROTATION_3 = 2] = "ROTATION_3", tt[tt.ROTATION_4 = 3] = "ROTATION_4", tt
       }({}),
-      lb = function(bb) {
-        return bb[bb.KART = 0] = "KART", bb[bb.OFF_ROADER = 1] = "OFF_ROADER", bb[bb.CAR = 2] = "CAR", bb[bb.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", bb[bb.ARMORED_CAR = 4] = "ARMORED_CAR", bb[bb.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", bb[bb.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", bb[bb.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", bb
+      Qt = function(tt) {
+        return tt[tt.KART = 0] = "KART", tt[tt.OFF_ROADER = 1] = "OFF_ROADER", tt[tt.CAR = 2] = "CAR", tt[tt.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", tt[tt.ARMORED_CAR = 4] = "ARMORED_CAR", tt[tt.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", tt[tt.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", tt[tt.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", tt
       }({});
-    eb.DEFAULT, eb.BOAT, Hb.SPEED, eb.GLIDER, pb.DIAMOND, eb.BALLOON, Vb.BLACK, eb.SLEEPING, gb.ROTATION_4, eb.RIDING_MOB, eb.CAR, lb.MOONSTONE_MINING_DRILL, eb.HOVERCRAFT;
-    let Lb = function(bb) {
-      return bb[bb.NORMAL = 0] = "NORMAL", bb[bb.GLIDING = 1] = "GLIDING", bb[bb.FLOATING = 2] = "FLOATING", bb
+    dt.DEFAULT, dt.BOAT, qt.SPEED, dt.GLIDER, Kt.DIAMOND, dt.BALLOON, Wt.BLACK, dt.SLEEPING, Dt.ROTATION_4, dt.RIDING_MOB, dt.CAR, Qt.MOONSTONE_MINING_DRILL, dt.HOVERCRAFT;
+    let Ct = function(tt) {
+      return tt[tt.NORMAL = 0] = "NORMAL", tt[tt.GLIDING = 1] = "GLIDING", tt[tt.FLOATING = 2] = "FLOATING", tt
     }({})
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

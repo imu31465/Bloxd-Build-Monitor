@@ -1,509 +1,509 @@
 export const id = 91;
 export const ids = [91];
 export const modules = {
-  5587: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => qw,
-      g: () => UM,
-      j: () => Tw,
-      m: () => MM,
-      n: () => nw,
-      r: () => kw,
-      u: () => Nw,
-      w: () => uw,
-      A: () => Dw,
-      B: () => OM,
-      E: () => IM,
-      H: () => dw,
-      J: () => Sw
+  5479: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => uj,
+      i: () => Vb,
+      k: () => wj,
+      m: () => bb,
+      p: () => Lj,
+      q: () => Aj,
+      u: () => xj,
+      v: () => Ej,
+      y: () => Mj,
+      C: () => Jb,
+      F: () => Cb,
+      J: () => Fj,
+      L: () => Gj
     });
-    var eb = Mb(2463);
-    const Hb = Function.prototype.toString,
-      pb = RegExp.prototype.exec,
-      Vb = Reflect.apply,
-      gb = Function.prototype.call,
-      lb = Function.prototype.apply,
-      Lb = Function.prototype.bind,
-      Ib = Object.defineProperty,
-      Ob = Uint8Array;
-    let Ub, tb;
+    var dt = bt(2395);
+    const qt = Function.prototype.toString,
+      Kt = RegExp.prototype.exec,
+      Wt = Reflect.apply,
+      Dt = Function.prototype.call,
+      Qt = Function.prototype.apply,
+      Ct = Function.prototype.bind,
+      Jt = Object.defineProperty,
+      Vt = Uint8Array;
+    let pt, It;
     try {
-      Ub = globalThis.crypto, tb = void 0 === Ub || null === Ub ? void 0 : Ub.getRandomValues
+      pt = globalThis.crypto, It = void 0 === pt || null === pt ? void 0 : pt.getRandomValues
     } catch {}
-    const Cb = "bloxdBindApply";
-    let Eb;
+    const Tt = "bloxdBindApply";
+    let nt;
     try {
-      const bb = gb;
-      Ib(bb, Cb, {
+      const tt = Dt;
+      Jt(tt, Tt, {
         __proto__: null,
-        value: Lb,
+        value: Ct,
         configurable: !0
       });
       try {
-        Eb = bb[Cb](lb)
+        nt = tt[Tt](Qt)
       } finally {
-        delete bb[Cb]
+        delete tt[Tt]
       }
     } catch {}
-    const Fb = 16,
-      Bb = 256,
-      sb = 0,
-      mb = 1,
-      hb = 2,
-      zb = 3;
-    let Xb, xb = sb,
-      jb = Vb,
-      Kb = 0;
+    const ot = 16,
+      rt = 256,
+      it = 0,
+      Rt = 1,
+      zt = 2,
+      lt = 3;
+    let Bt, Yt = it,
+      Nt = Wt,
+      vt = 0;
 
-    function rb(bb, wb) {
-      return bb === `function ${wb}() { [native code] }` || bb === `function ${wb}() {\n    [native code]\n}`
+    function Ot(tt, jt) {
+      return tt === `function ${jt}() { [native code] }` || tt === `function ${jt}() {\n    [native code]\n}`
     }
-    const Rb = 0,
-      Db = 1,
-      cb = 2;
-    let Yb = Rb;
+    const St = 0,
+      Mt = 1,
+      Ht = 2;
+    let ct = St;
 
-    function Zb(bb, wb, Mb) {
-      if (Yb === cb && xb === mb && ! function() {
-          const bb = Xb;
-          return Kb >= Bb && (jb(tb, Ub, [bb]), Kb = 0), bb[Kb++] < 256 / Fb
-        }()) return function(bb, wb, Mb) {
-        return jb(bb, wb, Mb ?? 0)
+    function st(tt, jt, bt) {
+      if (ct === Ht && Yt === Rt && ! function() {
+          const tt = Bt;
+          return vt >= rt && (Nt(It, pt, [tt]), vt = 0), tt[vt++] < 256 / ot
+        }()) return function(tt, jt, bt) {
+        return Nt(tt, jt, bt ?? 0)
       }(...arguments);
-      if (Yb === Rb || xb === hb) return Vb(bb, wb, Mb);
-      let eb;
-      Yb = Rb;
+      if (ct === St || Yt === zt) return Wt(tt, jt, bt);
+      let dt;
+      ct = St;
       try {
-        xb === sb && (xb = zb, xb = function() {
-          const bb = Vb(Hb, Vb, []);
-          if (rb(bb, "apply")) return hb;
-          if (null === Vb(pb, /\(\.\.\.arguments\)/, [bb]) && null === Vb(pb, /^function\s*\(\.\.\.[\w$]+\)/, [bb])) return hb;
-          if ("function" !== typeof Eb || "function" !== typeof gb || "function" !== typeof lb || "function" !== typeof Lb || "function" !== typeof Ib || "function" !== typeof tb || "function" !== typeof Ob || !rb(Vb(Hb, gb, []), "call") || !rb(Vb(Hb, lb, []), "apply") || !rb(Vb(Hb, Lb, []), "bind") || !rb(Vb(Hb, Ib, []), "defineProperty") || !rb(Vb(Hb, tb, []), "getRandomValues") || !rb(Vb(Hb, Ob, []), "Uint8Array")) return hb;
-          const wb = Eb,
-            Mb = {},
-            eb = function(bb) {
-              return this === Mb && bb === Mb
+        Yt === it && (Yt = lt, Yt = function() {
+          const tt = Wt(qt, Wt, []);
+          if (Ot(tt, "apply")) return zt;
+          if (null === Wt(Kt, /\(\.\.\.arguments\)/, [tt]) && null === Wt(Kt, /^function\s*\(\.\.\.[\w$]+\)/, [tt])) return zt;
+          if ("function" !== typeof nt || "function" !== typeof Dt || "function" !== typeof Qt || "function" !== typeof Ct || "function" !== typeof Jt || "function" !== typeof It || "function" !== typeof Vt || !Ot(Wt(qt, Dt, []), "call") || !Ot(Wt(qt, Qt, []), "apply") || !Ot(Wt(qt, Ct, []), "bind") || !Ot(Wt(qt, Jt, []), "defineProperty") || !Ot(Wt(qt, It, []), "getRandomValues") || !Ot(Wt(qt, Vt, []), "Uint8Array")) return zt;
+          const jt = nt,
+            bt = {},
+            dt = function(tt) {
+              return this === bt && tt === bt
             };
           try {
-            if (!0 !== wb(eb, Mb, [Mb])) return hb;
-            const bb = new Ob(Bb);
-            wb(tb, Ub, [bb]), Xb = bb
+            if (!0 !== jt(dt, bt, [bt])) return zt;
+            const tt = new Vt(rt);
+            jt(It, pt, [tt]), Bt = tt
           } catch {
-            return hb
+            return zt
           }
-          return jb = wb, mb
-        }()), eb = Vb(bb, wb, Mb)
-      } catch (Cb) {
-        throw xb = hb, Cb
+          return Nt = jt, Rt
+        }()), dt = Wt(tt, jt, bt)
+      } catch (Tt) {
+        throw Yt = zt, Tt
       }
-      return Yb = cb, eb
+      return ct = Ht, dt
     }
-    let fb = Vb;
+    let mt = Wt;
 
-    function Ab() {
-      return (fb === Vb ? 0 : 3) + Yb
-    }
-
-    function Wb() {
-      const bb = Ab();
-      return fb = Vb, bb
+    function et() {
+      return (mt === Wt ? 0 : 3) + ct
     }
 
-    function Jb(bb) {
-      fb = bb >= 3 ? Zb : Vb, Yb = bb % 3
-    }
-    const Sb = Function.prototype.toString,
-      Nb = Object.getOwnPropertyDescriptor,
-      vb = Object.prototype.hasOwnProperty,
-      Qb = RegExp.prototype.exec,
-      Gb = TextEncoder.prototype.encodeInto,
-      qb = String.prototype.startsWith,
-      ab = Number.prototype.toString,
-      ib = WeakMap.prototype.get,
-      ub = WeakMap.prototype.set,
-      db = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
-      Pb = new TextEncoder,
-      nb = new Uint8Array(1024),
-      yb = 9999999,
-      ob = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
-      Tb = new WeakMap;
-
-    function kb(bb) {
-      if ("function" !== typeof bb) return "#a0.0";
-      const wb = fb(ib, Tb, [bb]);
-      if (void 0 !== wb) return wb;
-      const Mb = fb(Sb, bb, []),
-        eb = Mb.length > yb ? yb : Mb.length,
-        Hb = `#${function(bb,wb){const Mb=fb(Qb,db,[wb]);if(null===Mb)return"s";const eb=Mb[1];if("ProxyObject"===eb)return"p";if(""!==eb)return fb(qb,eb,["bound "])?"b":"n";try{const wb=Nb(bb,"name"),Mb=void 0!==wb&&fb(vb,wb,["value"])?wb.value:void 0;return"string"===typeof Mb&&fb(qb,Mb,["bound "])?"b":"p"}catch{return"p"}}(bb,Mb)}${eb}.${function(bb){const{written:wb}=fb(Gb,Pb,[bb,nb]);let Mb=2166136261;for(let eb=0;eb<wb;eb++)Mb=(Mb^nb[eb])>>>0,Mb=Mb+(Mb<<1)+(Mb<<4)+(Mb<<7)+(Mb<<8)+(Mb<<24)>>>0;return fb(ab,Mb,[36])}(Mb)}`;
-      return fb(ub, Tb, [bb, Hb]), Hb
+    function Ut() {
+      const tt = et();
+      return mt = Wt, tt
     }
 
-    function bw(bb) {
-      const wb = fb(Qb, ob, [bb]);
-      return null === wb ? bb : wb[1]
+    function Gt(tt) {
+      mt = tt >= 3 ? st : Wt, ct = tt % 3
     }
-    var ww = Mb(2478);
-    const Mw = Function.prototype.toString,
-      ew = Object.getOwnPropertyDescriptor,
-      Hw = RegExp.prototype.exec,
-      pw = Object.prototype.hasOwnProperty,
-      Vw = Set.prototype.has,
-      gw = WeakMap.prototype.get,
-      lw = WeakMap.prototype.set,
-      Lw = Reflect.get,
-      Iw = Object.getPrototypeOf,
-      Ow = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+    const xt = Function.prototype.toString,
+      ht = Object.getOwnPropertyDescriptor,
+      Zt = Object.prototype.hasOwnProperty,
+      Pt = RegExp.prototype.exec,
+      ut = TextEncoder.prototype.encodeInto,
+      gt = String.prototype.startsWith,
+      Xt = Number.prototype.toString,
+      Et = WeakMap.prototype.get,
+      Ft = WeakMap.prototype.set,
+      yt = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
+      Lt = new TextEncoder,
+      kt = new Uint8Array(1024),
+      ft = 9999999,
+      wt = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
+      At = new WeakMap;
 
-    function Uw(bb, wb, Mb) {
+    function tj(tt) {
+      if ("function" !== typeof tt) return "#a0.0";
+      const jt = mt(Et, At, [tt]);
+      if (void 0 !== jt) return jt;
+      const bt = mt(xt, tt, []),
+        dt = bt.length > ft ? ft : bt.length,
+        qt = `#${function(tt,jt){const bt=mt(Pt,yt,[jt]);if(null===bt)return"s";const dt=bt[1];if("ProxyObject"===dt)return"p";if(""!==dt)return mt(gt,dt,["bound "])?"b":"n";try{const jt=ht(tt,"name"),bt=void 0!==jt&&mt(Zt,jt,["value"])?jt.value:void 0;return"string"===typeof bt&&mt(gt,bt,["bound "])?"b":"p"}catch{return"p"}}(tt,bt)}${dt}.${function(tt){const{written:jt}=mt(ut,Lt,[tt,kt]);let bt=2166136261;for(let dt=0;dt<jt;dt++)bt=(bt^kt[dt])>>>0,bt=bt+(bt<<1)+(bt<<4)+(bt<<7)+(bt<<8)+(bt<<24)>>>0;return mt(Xt,bt,[36])}(bt)}`;
+      return mt(Ft, At, [tt, qt]), qt
+    }
+
+    function jj(tt) {
+      const jt = mt(Pt, wt, [tt]);
+      return null === jt ? tt : jt[1]
+    }
+    var bj = bt(2421);
+    const dj = Function.prototype.toString,
+      qj = Object.getOwnPropertyDescriptor,
+      Kj = RegExp.prototype.exec,
+      Wj = Object.prototype.hasOwnProperty,
+      Dj = Set.prototype.has,
+      aj = WeakMap.prototype.get,
+      Qj = WeakMap.prototype.set,
+      Cj = Reflect.get,
+      Jj = Object.getPrototypeOf,
+      Vj = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+
+    function pj(tt, jt, bt) {
       return {
-        code: bb,
-        holder: wb,
-        key: Mb,
+        code: tt,
+        holder: jt,
+        key: bt,
         ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-        native: new RegExp(`^function (get )?${Mb}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
+        native: new RegExp(`^function (get )?${bt}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
       }
     }
 
-    function tw() {
-      return Ow
+    function Ij() {
+      return Vj
     }
-    const Cw = Ow?.Instance.prototype,
-      Ew = Ow?.Memory.prototype;
+    const Tj = Vj?.Instance.prototype,
+      nj = Vj?.Memory.prototype;
 
-    function Fw() {
-      return Ew
+    function oj() {
+      return nj
     }
-    let Bw, sw;
+    let rj, ij;
     try {
-      const bb = globalThis.crypto,
-        wb = bb?.subtle;
-      Bw = bb ? Iw(bb) : void 0, sw = wb ? Iw(wb) : void 0
+      const tt = globalThis.crypto,
+        jt = tt?.subtle;
+      rj = tt ? Jj(tt) : void 0, ij = jt ? Jj(jt) : void 0
     } catch {}
 
-    function mw(bb, wb) {
-      for (let Mb = bb; void 0 !== Mb && null !== Mb; Mb = Iw(Mb)) {
-        const bb = ew(Mb, wb);
-        if (bb) return bb
+    function Rj(tt, jt) {
+      for (let bt = tt; void 0 !== bt && null !== bt; bt = Jj(bt)) {
+        const tt = qj(bt, jt);
+        if (tt) return tt
       }
     }
-    const hw = [Uw("in", tw, "instantiate", {
+    const zj = [pj("in", Ij, "instantiate", {
       tier: "weighted",
       onNamespace: !0
-    }), Uw("is", tw, "instantiateStreaming", {
+    }), pj("is", Ij, "instantiateStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), Uw("co", tw, "compile", {
+    }), pj("co", Ij, "compile", {
       tier: "weighted",
       onNamespace: !0
-    }), Uw("cs", tw, "compileStreaming", {
+    }), pj("cs", Ij, "compileStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), Uw("mo", tw, "Module", {
+    }), pj("mo", Ij, "Module", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), Uw("it", tw, "Instance", {
+    }), pj("it", Ij, "Instance", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), Uw("me", tw, "Memory", {
+    }), pj("me", Ij, "Memory", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), Uw("ex", (function() {
-      return Cw
+    }), pj("ex", (function() {
+      return Tj
     }), "exports", {
       isGetter: !0,
       tier: "punished"
-    }), Uw("bu", Fw, "buffer", {
+    }), pj("bu", oj, "buffer", {
       isGetter: !0,
       tier: "punished"
-    }), Uw("gr", Fw, "grow", {
+    }), pj("gr", oj, "grow", {
       tier: "punished"
-    }), Uw("rc", (function() {
+    }), pj("rc", (function() {
       return "undefined" === typeof Response ? void 0 : Response.prototype
-    }), "clone"), Uw("cr", (function() {
+    }), "clone"), pj("cr", (function() {
       return globalThis
     }), "crypto", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), Uw("su", (function() {
-      return Bw
+    }), pj("su", (function() {
+      return rj
     }), "subtle", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), Uw("dg", (function() {
-      return sw
+    }), pj("dg", (function() {
+      return ij
     }), "digest", {
       tier: "punished",
       inSecureContext: !0
     })];
 
-    function zw(bb) {
-      let wb;
+    function lj(tt) {
+      let jt;
       try {
-        const Mb = Lw(globalThis, bb);
-        wb = "function" === typeof Mb ? Mb.prototype : void 0
+        const bt = Cj(globalThis, tt);
+        jt = "function" === typeof bt ? bt.prototype : void 0
       } catch {}
-      return () => wb
+      return () => jt
     }
 
-    function Xw(bb, wb, Mb) {
-      return Mb.map((Mb => Uw(bb, wb, Mb)))
+    function Bj(tt, jt, bt) {
+      return bt.map((bt => pj(tt, jt, bt)))
     }
-    const xw = Uw("rx", zw("HTMLCanvasElement"), "getContext"),
-      jw = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
-      Kw = {
-        webgpu: [...Xw("gd", zw("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...Xw("gq", zw("GPUQueue"), ["submit", "writeBuffer"]), ...Xw("ge", zw("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...Xw("gp", zw("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), xw],
-        webgl: [...Xw("g2", zw("WebGL2RenderingContext"), [...jw, "drawArraysInstanced", "drawElementsInstanced"]), xw],
-        webgl1: [...Xw("g1", zw("WebGLRenderingContext"), jw), xw]
+    const Yj = pj("rx", lj("HTMLCanvasElement"), "getContext"),
+      Nj = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
+      vj = {
+        webgpu: [...Bj("gd", lj("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...Bj("gq", lj("GPUQueue"), ["submit", "writeBuffer"]), ...Bj("ge", lj("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...Bj("gp", lj("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), Yj],
+        webgl: [...Bj("g2", lj("WebGL2RenderingContext"), [...Nj, "drawArraysInstanced", "drawElementsInstanced"]), Yj],
+        webgl1: [...Bj("g1", lj("WebGLRenderingContext"), Nj), Yj]
       };
-    let rw = [];
-    const Rw = new WeakMap;
+    let Oj = [];
+    const Sj = new WeakMap;
 
-    function Dw(bb, wb) {
-      const Mb = Wb();
+    function Mj(tt, jt) {
+      const bt = Ut();
       try {
-        fb(lw, Rw, [bb, wb])
+        mt(Qj, Sj, [tt, jt])
       } finally {
-        Jb(Mb)
+        Gt(bt)
       }
     }
 
-    function Yw(bb) {
+    function Hj(tt) {
       try {
-        const wb = lM(bb),
-          Mb = fb(gw, Rw, [wb]);
-        return wM(Mb, bb) ? Zw(bb, !0) : `${Zw(bb,!1)}${kb(Mb??wb)}`
+        const jt = ab(tt),
+          bt = mt(aj, Sj, [jt]);
+        return jb(bt, tt) ? cj(tt, !0) : `${cj(tt,!1)}${tj(bt??jt)}`
       } catch {
-        return `${Zw(bb,!1)}${kb(void 0)}`
+        return `${cj(tt,!1)}${tj(void 0)}`
       }
     }
 
-    function Zw(bb, wb) {
+    function cj(tt, jt) {
       let {
-        code: Mb,
-        key: eb
-      } = bb;
-      return `wh:${Mb}${wb?"-dbg":""}:${eb}`
+        code: bt,
+        key: dt
+      } = tt;
+      return `wh:${bt}${jt?"-dbg":""}:${dt}`
     }
 
-    function fw(bb) {
-      return Object.values(Kw).flatMap((wb => wb.map((wb => Zw(wb, bb)))))
+    function sj(tt) {
+      return Object.values(vj).flatMap((jt => jt.map((jt => cj(jt, tt)))))
     }
-    const Aw = new Set(fw(!0)),
-      Ww = new Set([...fw(!1), ...Aw]),
-      Jw = Zw(xw, !1);
+    const mj = new Set(sj(!0)),
+      ej = new Set([...sj(!1), ...mj]),
+      Uj = cj(Yj, !1);
 
-    function Sw(bb) {
-      rw = Kw[bb]
+    function Gj(tt) {
+      Oj = vj[tt]
     }
 
-    function Nw(bb) {
-      const wb = Wb();
+    function xj(tt) {
+      const jt = Ut();
       try {
-        return vw(bb) || vw(bw(bb))
+        return hj(tt) || hj(jj(tt))
       } finally {
-        Jb(wb)
+        Gt(jt)
       }
     }
 
-    function vw(bb) {
-      return fb(Vw, Ww, [bb])
+    function hj(tt) {
+      return mt(Dj, ej, [tt])
     }
 
-    function Qw(bb) {
-      return new Set(hw.filter((wb => wb.tier === bb)).map((bb => `wh:${bb.code}`)))
+    function Zj(tt) {
+      return new Set(zj.filter((jt => jt.tier === tt)).map((tt => `wh:${tt.code}`)))
     }
-    const Gw = Qw("punished"),
-      qw = !1,
-      aw = new Set(ww.c),
-      iw = Qw("weighted");
+    const Pj = Zj("punished"),
+      uj = !1,
+      gj = new Set(bj.c),
+      Xj = Zj("weighted");
 
-    function uw(bb) {
-      const wb = Wb();
+    function Ej(tt) {
+      const jt = Ut();
       try {
-        return Pw(bw(bb))
+        return yj(jj(tt))
       } finally {
-        Jb(wb)
+        Gt(jt)
       }
     }
 
-    function dw(bb) {
-      const wb = Wb();
+    function Fj(tt) {
+      const jt = Ut();
       try {
-        return bw(bb)
+        return jj(tt)
       } finally {
-        Jb(wb)
+        Gt(jt)
       }
     }
 
-    function Pw(bb) {
-      return fb(Vw, iw, [bb])
+    function yj(tt) {
+      return mt(Dj, Xj, [tt])
     }
 
-    function nw(bb) {
-      const wb = Wb();
+    function Lj(tt) {
+      const jt = Ut();
       try {
-        return yw(bb)
+        return kj(tt)
       } finally {
-        Jb(wb)
+        Gt(jt)
       }
     }
 
-    function yw(bb) {
-      return fb(Vw, aw, [bb])
+    function kj(tt) {
+      return mt(Dj, gj, [tt])
     }
 
-    function ow(bb) {
-      return "wb" === bb || fb(Vw, Gw, [bb])
+    function fj(tt) {
+      return "wb" === tt || mt(Dj, Pj, [tt])
     }
 
-    function Tw(bb) {
-      const wb = Wb();
+    function wj(tt) {
+      const jt = Ut();
       try {
-        return ow(bb) || yw(bb)
+        return fj(tt) || kj(tt)
       } finally {
-        Jb(wb)
+        Gt(jt)
       }
     }
 
-    function kw(bb) {
-      const wb = Wb();
+    function Aj(tt) {
+      const jt = Ut();
       try {
-        return "wb" === bb || qw && ow(bb)
+        return "wb" === tt || uj && fj(tt)
       } finally {
-        Jb(wb)
+        Gt(jt)
       }
     }
 
-    function bM(bb, wb) {
+    function tb(tt, jt) {
       let {
-        isGetter: Mb
-      } = wb;
-      const eb = ew(bb, Mb ? "get" : "value");
-      return void 0 === eb ? void 0 : eb.value
+        isGetter: bt
+      } = jt;
+      const dt = qj(tt, bt ? "get" : "value");
+      return void 0 === dt ? void 0 : dt.value
     }
 
-    function wM(bb, wb) {
+    function jb(tt, jt) {
       let {
-        isConstructor: Mb,
-        native: eb
-      } = wb;
-      return "function" === typeof bb && (!(!Mb && fb(pw, bb, ["prototype"])) && null !== fb(Hw, eb, [fb(Mw, bb, [])]))
+        isConstructor: bt,
+        native: dt
+      } = jt;
+      return "function" === typeof tt && (!(!bt && mt(Wj, tt, ["prototype"])) && null !== mt(Kj, dt, [mt(dj, tt, [])]))
     }
 
-    function MM(bb, wb) {
-      return wM(bb, Uw("", (() => {}), wb, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
+    function bb(tt, jt) {
+      return jb(tt, pj("", (() => {}), jt, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
         isConstructor: !0
       } : {}))
     }
-    let eM = null,
-      HM = !1;
+    let db = null,
+      qb = !1;
 
-    function pM() {
+    function Kb() {
       try {
-        return globalThis.WebAssembly === Ow
+        return globalThis.WebAssembly === Vj
       } catch {
         return !1
       }
     }
 
-    function VM(bb) {
+    function Wb(tt) {
       try {
-        return function(bb) {
+        return function(tt) {
           const {
-            holder: wb,
-            key: Mb,
-            onNamespace: eb,
-            inSecureContext: Hb
-          } = bb, pb = wb(), Vb = mw(pb, Mb);
-          if (!Vb) return !(Hb && !0 === globalThis.isSecureContext);
-          const gb = bM(Vb, bb);
-          if (!wM(gb, bb)) return !1;
-          if (eb) {
-            const wb = globalThis.WebAssembly;
-            if (wb !== pb && null !== wb && ("object" === typeof wb || "function" === typeof wb)) {
-              const eb = Lw(wb, Mb);
-              return eb === gb || void 0 === eb || wM(eb, bb)
+            holder: jt,
+            key: bt,
+            onNamespace: dt,
+            inSecureContext: qt
+          } = tt, Kt = jt(), Wt = Rj(Kt, bt);
+          if (!Wt) return !(qt && !0 === globalThis.isSecureContext);
+          const Dt = tb(Wt, tt);
+          if (!jb(Dt, tt)) return !1;
+          if (dt) {
+            const jt = globalThis.WebAssembly;
+            if (jt !== Kt && null !== jt && ("object" === typeof jt || "function" === typeof jt)) {
+              const dt = Cj(jt, bt);
+              return dt === Dt || void 0 === dt || jb(dt, tt)
             }
           }
           return !0
-        }(bb)
+        }(tt)
       } catch {
         return !1
       }
     }
 
-    function gM(bb) {
-      const wb = `wh:${bb.code}`;
-      if ("punished" === bb.tier) return wb;
+    function Db(tt) {
+      const jt = `wh:${tt.code}`;
+      if ("punished" === tt.tier) return jt;
       try {
-        return `${wb}${kb(lM(bb))}`
+        return `${jt}${tj(ab(tt))}`
       } catch {
-        return `${wb}${kb(void 0)}`
+        return `${jt}${tj(void 0)}`
       }
     }
 
-    function lM(bb) {
-      const wb = mw(bb.holder(), bb.key),
-        Mb = void 0 === wb ? void 0 : bM(wb, bb);
-      return bb.onNamespace && !pM() && wM(Mb, bb) ? Lw(globalThis.WebAssembly, bb.key) : Mb
+    function ab(tt) {
+      const jt = Rj(tt.holder(), tt.key),
+        bt = void 0 === jt ? void 0 : tb(jt, tt);
+      return tt.onNamespace && !Kb() && jb(bt, tt) ? Cj(globalThis.WebAssembly, tt.key) : bt
     }
 
-    function LM(bb) {
-      if (ow(bb)) return 5;
-      const wb = bw(bb);
-      return Pw(wb) ? 4 : yw(bb) ? 3 : vw(wb) ? function(bb) {
-        return fb(Vw, Aw, [bb])
-      }(wb) ? -1 : wb === Jw ? 0 : 1 : 2
+    function Qb(tt) {
+      if (fj(tt)) return 5;
+      const jt = jj(tt);
+      return yj(jt) ? 4 : kj(tt) ? 3 : hj(jt) ? function(tt) {
+        return mt(Dj, mj, [tt])
+      }(jt) ? -1 : jt === Uj ? 0 : 1 : 2
     }
 
-    function IM() {
-      const bb = function() {
-        const bb = Ab();
-        return xb === sb || xb === mb ? (fb = Zb, Yb = Db) : fb = Vb, bb
+    function Cb() {
+      const tt = function() {
+        const tt = et();
+        return Yt === it || Yt === Rt ? (mt = st, ct = Mt) : mt = Wt, tt
       }();
       try {
-        if (null === eM || !ow(eM)) {
-          const bb = function() {
-            if (void 0 === Ow) return null;
-            let bb = pM() ? null : "wh:wa";
-            const wb = wb => {
-              null !== wb && (null === bb || LM(wb) > LM(bb)) && (bb = wb)
+        if (null === db || !fj(db)) {
+          const tt = function() {
+            if (void 0 === Vj) return null;
+            let tt = Kb() ? null : "wh:wa";
+            const jt = jt => {
+              null !== jt && (null === tt || Qb(jt) > Qb(tt)) && (tt = jt)
             };
-            for (let Mb = 0; Mb < hw.length; Mb++) {
-              const bb = hw[Mb];
-              void 0 === bb || VM(bb) || wb(gM(bb))
+            for (let bt = 0; bt < zj.length; bt++) {
+              const tt = zj[bt];
+              void 0 === tt || Wb(tt) || jt(Db(tt))
             }
-            wb((0, ww.j)());
-            for (let Mb = 0; Mb < rw.length; Mb++) {
-              const bb = rw[Mb];
-              void 0 === bb || VM(bb) || wb(Yw(bb))
+            jt((0, bj.l)());
+            for (let bt = 0; bt < Oj.length; bt++) {
+              const tt = Oj[bt];
+              void 0 === tt || Wb(tt) || jt(Hj(tt))
             }
-            return bb
+            return tt
           }();
-          (null === eM || null !== bb && LM(bb) > LM(eM)) && (eM = bb)
+          (null === db || null !== tt && Qb(tt) > Qb(db)) && (db = tt)
         }
       } finally {
-        Jb(bb)
+        Gt(tt)
       }
     }
 
-    function OM() {
-      HM = !0
+    function Jb() {
+      qb = !0
     }
 
-    function UM() {
-      if (HM) return "wb";
-      if ((!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0]) && IM(), null !== eM) return eM;
-      if (void 0 === Ow) return "wn:unsupported";
-      const bb = (0, eb.q)();
-      return null === bb ? null : `wn:${bb}`
+    function Vb() {
+      if (qb) return "wb";
+      if ((!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0]) && Cb(), null !== db) return db;
+      if (void 0 === Vj) return "wn:unsupported";
+      const tt = (0, dt.s)();
+      return null === tt ? null : `wn:${tt}`
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

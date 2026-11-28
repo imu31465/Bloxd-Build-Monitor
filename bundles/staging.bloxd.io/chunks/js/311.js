@@ -1,301 +1,301 @@
 export const id = 311;
 export const ids = [311];
 export const modules = {
-  42755: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      openMobLineupPreview: () => db,
-      openMobPreview: () => ub,
-      openPetPreview: () => Pb
+  42909: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      openMobLineupPreview: () => yt,
+      openMobPreview: () => Ft,
+      openPetPreview: () => Lt
     });
-    var eb = Mb(41496),
-      Hb = Mb(41759),
-      pb = Mb(42757),
-      Vb = Mb(38401),
-      gb = Mb(38281),
-      lb = Mb(41920),
-      Lb = Mb(42787),
-      Ib = Mb(39687),
-      Ob = Mb(38366),
-      Ub = Mb(38343),
-      tb = Mb(38279),
-      Cb = Mb(39600),
-      Eb = Mb(39598),
-      Fb = Mb(39330),
-      Bb = Mb(38374),
-      sb = Mb(2451),
-      mb = Mb(42790),
-      hb = Mb(3217);
-    const zb = new Map;
+    var dt = bt(41641),
+      qt = bt(41896),
+      Kt = bt(42918),
+      Wt = bt(38660),
+      Dt = bt(38543),
+      Qt = bt(42063),
+      Ct = bt(42942),
+      Jt = bt(39931),
+      Vt = bt(38625),
+      pt = bt(38603),
+      It = bt(38535),
+      Tt = bt(39829),
+      nt = bt(39826),
+      ot = bt(39614),
+      rt = bt(38630),
+      it = bt(2381),
+      Rt = bt(42951),
+      zt = bt(3099);
+    const lt = new Map;
 
-    function Xb(bb, wb) {
-      const Mb = function(bb) {
-        return bb.flatMap((bb => {
-          var wb;
-          let [Mb, eb] = bb;
-          const Hb = void 0 === eb || null === (wb = (0, hb.l)(Mb, eb)) || void 0 === wb ? void 0 : wb.attachments;
-          return null !== Hb && void 0 !== Hb ? Hb : []
+    function Bt(tt, jt) {
+      const bt = function(tt) {
+        return tt.flatMap((tt => {
+          var jt;
+          let [bt, dt] = tt;
+          const qt = void 0 === dt || null === (jt = (0, zt.n)(bt, dt)) || void 0 === jt ? void 0 : jt.attachments;
+          return null !== qt && void 0 !== qt ? qt : []
         }))
-      }(wb).map((wb => function(bb, wb) {
+      }(jt).map((jt => function(tt, jt) {
         let {
-          modelGlb: Mb,
-          texture: eb,
-          animation: Hb
-        } = wb;
-        const pb = void 0 !== Hb,
-          Vb = `${(0,Bb.e)(Mb,eb)}|${pb}`;
-        let gb = zb.get(Vb);
-        return gb || (gb = (0, mb.h)(bb, Mb, eb, {
-          keepTransforms: pb,
+          modelGlb: bt,
+          texture: dt,
+          animation: qt
+        } = jt;
+        const Kt = void 0 !== qt,
+          Wt = `${(0,rt.k)(bt,dt)}|${Kt}`;
+        let Dt = lt.get(Wt);
+        return Dt || (Dt = (0, Rt.e)(tt, bt, dt, {
+          keepTransforms: Kt,
           backFaceCulling: !1
-        }).then(mb.k, (bb => {
-          throw zb.delete(Vb), bb
-        })), zb.set(Vb, gb)), gb
-      }(bb, wb).then((bb => ({
-        attachment: wb,
-        nodes: bb
-      })), (bb => (console.error(`Mob preview: could not load ${wb.modelGlb}`, bb), null)))));
-      return Promise.all(Mb).then((bb => bb.filter((bb => null !== bb))))
+        }).then(Rt.f, (tt => {
+          throw lt.delete(Wt), tt
+        })), lt.set(Wt, Dt)), Dt
+      }(tt, jt).then((tt => ({
+        attachment: jt,
+        nodes: tt
+      })), (tt => (console.error(`Mob preview: could not load ${jt.modelGlb}`, tt), null)))));
+      return Promise.all(bt).then((tt => tt.filter((tt => null !== tt))))
     }
-    var xb = Mb(39379),
-      jb = Mb(39356),
-      Kb = Mb(39023),
-      rb = Mb(38842);
-    Mb(42792), Mb(42161), Mb(42795);
-    const Rb = 22,
-      Db = 13,
-      cb = Math.PI - Math.PI / 16,
-      Yb = 6,
-      Zb = Math.PI / 4;
-    let fb = null;
-    const Ab = {},
-      Wb = new Map;
+    var Yt = bt(39673),
+      Nt = bt(39643),
+      vt = bt(39264),
+      Ot = bt(39087);
+    bt(42960), bt(42303), bt(42963);
+    const St = 22,
+      Mt = 13,
+      Ht = Math.PI - Math.PI / 16,
+      ct = 6,
+      st = Math.PI / 4;
+    let mt = null;
+    const et = {},
+      Ut = new Map;
 
-    function Jb() {
-      if (null !== fb) return fb;
-      const bb = document.createElement("canvas");
-      bb.classList.add("MobPreviewCanvas");
-      const wb = new eb.e(bb, !0, {
+    function Gt() {
+      if (null !== mt) return mt;
+      const tt = document.createElement("canvas");
+      tt.classList.add("MobPreviewCanvas");
+      const jt = new dt.c(tt, !0, {
         preserveDrawingBuffer: !0
       });
-      wb.rHb = (0, sb.h)().FO.engine.rHb;
-      const Mb = new Hb.b(wb);
-      Mb.clearColor = new Vb.c(0, 0, 0, 0), Mb.ambientColor = new Vb.Color3(1, 1, 1);
-      const Lb = new pb.e("iF", Math.PI / 2, Math.PI / 2, Rb, gb.YC.Zero(), Mb),
-        Ib = new lb.c("light", new gb.YC(-.1, 1, -.3), Mb);
-      return Ib.diffuse = new Vb.Color3(1, 1, 1), Ib.specular = new Vb.Color3(1, 1, 1), Ib.groundColor = new Vb.Color3(.5, .5, .5), fb = {
-        engine: wb,
-        JE: Mb,
-        canvas: bb,
-        camera: Lb
-      }, fb
+      jt.Pqt = (0, it.g)().zJ.engine.Pqt;
+      const bt = new qt.c(jt);
+      bt.clearColor = new Wt.d(0, 0, 0, 0), bt.ambientColor = new Wt.Color3(1, 1, 1);
+      const Ct = new Kt.c("jo", Math.PI / 2, Math.PI / 2, St, Dt.sI.Zero(), bt),
+        Jt = new Qt.c("light", new Dt.sI(-.1, 1, -.3), bt);
+      return Jt.diffuse = new Wt.Color3(1, 1, 1), Jt.specular = new Wt.Color3(1, 1, 1), Jt.groundColor = new Wt.Color3(.5, .5, .5), mt = {
+        engine: jt,
+        xT: bt,
+        canvas: tt,
+        camera: Ct
+      }, mt
     }
 
-    function Sb(bb) {
-      return Ab[bb] ??= (0, Fb.q)(bb, Jb().JE, !0).catch((wb => {
-        throw delete Ab[bb], wb
-      })), Ab[bb]
+    function xt(tt) {
+      return et[tt] ??= (0, ot.q)(tt, Gt().xT, !0).catch((jt => {
+        throw delete et[tt], jt
+      })), et[tt]
     }
 
-    function Nb(bb) {
-      let wb = Wb.get(bb);
-      return wb || (wb = Kb.E[bb].loadModel(Jb().JE, !1).then((bb => (bb.Bx(!1), bb)), (wb => {
-        throw Wb.delete(bb), wb
-      })), Wb.set(bb, wb)), wb
+    function ht(tt) {
+      let jt = Ut.get(tt);
+      return jt || (jt = vt.D[tt].loadModel(Gt().xT, !1).then((tt => (tt.TY(!1), tt)), (jt => {
+        throw Ut.delete(tt), jt
+      })), Ut.set(tt, jt)), jt
     }
 
-    function vb() {
-      return 2 * Rb * Math.tan(Jb().camera.fov / 2)
+    function Zt() {
+      return 2 * St * Math.tan(Gt().camera.fov / 2)
     }
 
-    function Qb(bb) {
-      var wb, Mb, eb;
+    function Pt(tt) {
+      var jt, bt, dt;
       let {
-        mobType: Hb,
-        variation: pb,
-        animation: Vb
-      } = bb, lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, hb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const zb = null !== (wb = null === lb || void 0 === lb ? void 0 : lb.size) && void 0 !== wb ? wb : 1,
-        Rb = null !== (Mb = null === lb || void 0 === lb ? void 0 : lb.cosmetics) && void 0 !== Mb ? Mb : [],
-        Yb = null !== (eb = null === lb || void 0 === lb ? void 0 : lb.NK) && void 0 !== eb ? eb : null;
-      let Zb = !1,
-        fb = null,
-        Ab = null;
+        mobType: qt,
+        variation: Kt,
+        animation: Wt
+      } = tt, Qt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, zt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const lt = null !== (jt = null === Qt || void 0 === Qt ? void 0 : Qt.size) && void 0 !== jt ? jt : 1,
+        St = null !== (bt = null === Qt || void 0 === Qt ? void 0 : Qt.cosmetics) && void 0 !== bt ? bt : [],
+        ct = null !== (dt = null === Qt || void 0 === Qt ? void 0 : Qt.oN) && void 0 !== dt ? dt : null;
+      let st = !1,
+        mt = null,
+        et = null;
       const {
-        engine: Wb,
-        JE: Qb
-      } = Jb(), Gb = Qb.onBeforeRenderObservable.add((() => {
-        var bb;
-        null === (bb = Ab) || void 0 === bb || bb.render(Wb.getDeltaTime())
-      })), qb = null === Yb ? null : Nb(Yb).catch((bb => (console.error(`Mob preview: could not load ${Yb}`, bb), null)));
-      return Promise.all([Sb(Hb), qb, Xb(Jb().JE, Rb)]).then((bb => {
-        var wb, Mb, eb, Xb;
-        let [Wb, Sb, Nb] = bb;
-        if (Zb) return;
-        const Qb = (0, sb.h)().FO.GJ,
+        engine: Ut,
+        xT: Pt
+      } = Gt(), ut = Pt.onBeforeRenderObservable.add((() => {
+        var tt;
+        null === (tt = et) || void 0 === tt || tt.render(Ut.getDeltaTime())
+      })), gt = null === ct ? null : ht(ct).catch((tt => (console.error(`Mob preview: could not load ${ct}`, tt), null)));
+      return Promise.all([xt(qt), gt, Bt(Gt().xT, St)]).then((tt => {
+        var jt, bt, dt, Bt;
+        let [Ut, xt, ht] = tt;
+        if (st) return;
+        const Pt = (0, it.g)().zJ.bZ,
           {
-            hitBoxDimensions: Gb
-          } = (0, Ib.c)(Hb),
-          qb = Db / Math.max(Gb.height, Gb.width);
-        if (fb = (0, Fb.l)(Hb, qb * zb, !0, !0), Qb.setPosition(fb, hb, -Gb.height * qb / 2 + (null !== (wb = null === lb || void 0 === lb ? void 0 : lb.lift) && void 0 !== wb ? wb : 0) * vb(), 0), Qb.setRotationEulerY(fb, cb), Wb.meshApi instanceof jb.e && Rb.length > 0) {
-          for (const [bb, wb] of Rb) Wb.meshApi.updatePlayerCosmetic(null, fb, bb, wb, !0);
-          ! function(bb, wb) {
-            const Mb = (0, sb.h)().FO.GJ;
+            hitBoxDimensions: ut
+          } = (0, Jt.d)(qt),
+          gt = Mt / Math.max(ut.height, ut.width);
+        if (mt = (0, ot.e)(qt, gt * lt, !0, !0), Pt.setPosition(mt, zt, -ut.height * gt / 2 + (null !== (jt = null === Qt || void 0 === Qt ? void 0 : Qt.lift) && void 0 !== jt ? jt : 0) * Zt(), 0), Pt.setRotationEulerY(mt, Ht), Ut.meshApi instanceof Nt.b && St.length > 0) {
+          for (const [tt, jt] of St) Ut.meshApi.updatePlayerCosmetic(null, mt, tt, jt, !0);
+          ! function(tt, jt) {
+            const bt = (0, it.g)().zJ.bZ;
             for (const {
-                attachment: eb,
-                nodes: Hb
+                attachment: dt,
+                nodes: qt
               }
-              of bb) {
-              const bb = Hb.get(eb.modelNode);
-              bb ? (0, mb.r)((0, Bb.b)(bb, `${bb.name}Worn`), eb, Mb, wb) : console.error(`Mob preview: attachment node ${eb.modelNode} not found in ${eb.modelGlb}`)
+              of tt) {
+              const tt = qt.get(dt.modelNode);
+              tt ? (0, Rt.j)((0, rt.e)(tt, `${tt.name}Worn`), dt, bt, jt) : console.error(`Mob preview: attachment node ${dt.modelNode} not found in ${dt.modelGlb}`)
             }
-          }(Nb, fb)
-        } else Wb.meshApi.updateVariation(fb, Hb, null !== pb && void 0 !== pb ? pb : "default");
-        null !== Yb && null !== Sb && function(bb, wb, Mb, eb) {
-          var Hb;
-          const pb = Kb.E[bb],
-            Vb = (0, Cb.k)();
-          (0, Cb.g)(pb, null === (Hb = (0, xb.b)(Mb).meshMetadata.heldItemPositionParams) || void 0 === Hb ? void 0 : Hb.itemOffset, Vb);
-          const lb = rb.c * Vb.CO.y,
-            Ib = Vb.usesQuaternion ? Vb.quaternion : gb.Quaternion.FromEulerVector(Vb.rotation),
-            Ob = new Lb.b(`${wb.name}Hand`, Jb().JE);
-          Ob.position.eZ((0, Eb.e)(Vb.position, Ib, lb, pb.heldModelOffsetY())), Ob.rotationQuaternion = Ib, Ob.CO.set(Vb.CO.x, lb, Vb.CO.z), wb.clone(`${wb.name}Held`, Ob).Bx(!0);
-          const Ub = (0, sb.h)().FO.GJ;
-          Ub.attachTransformNode(Ob, eb, Ub.getNamedNode(eb, "ArmRightMesh"))
-        }(Yb, Sb, Hb, fb), Qb.set(fb, "aOpacity", 1);
-        const ab = null !== (Mb = (0, xb.b)(Hb).meshMetadata.lifeformTypeForModelOverride) && void 0 !== Mb ? Mb : Hb;
-        Ab = new tb.AnimatorState, Ab.thinInstMgr = Qb, Ab.qJ = fb, Ab.keb = Qb.OHb(fb, 0), Ab.modelLifeformType = ab, Ab.nodeNameAliases = null !== (eb = null === (Xb = (0, Ob.b)(ab)) || void 0 === Xb ? void 0 : Xb.nodeNameAliases) && void 0 !== eb ? eb : null, Ab.startAnimation(Vb, Ub.e.Movement)
-      })).catch((bb => {
-        console.error(`Mob preview: could not load ${Hb}`, bb)
+          }(ht, mt)
+        } else Ut.meshApi.updateVariation(mt, qt, null !== Kt && void 0 !== Kt ? Kt : "default");
+        null !== ct && null !== xt && function(tt, jt, bt, dt) {
+          var qt;
+          const Kt = vt.D[tt],
+            Wt = (0, Tt.h)();
+          (0, Tt.f)(Kt, null === (qt = (0, Yt.c)(bt).meshMetadata.heldItemPositionParams) || void 0 === qt ? void 0 : qt.itemOffset, Wt);
+          const Qt = Ot.b * Wt.iJ.y,
+            Jt = Wt.usesQuaternion ? Wt.quaternion : Dt.Quaternion.FromEulerVector(Wt.rotation),
+            Vt = new Ct.c(`${jt.name}Hand`, Gt().xT);
+          Vt.position.Tm((0, nt.e)(Wt.position, Jt, Qt, Kt.heldModelOffsetY())), Vt.rotationQuaternion = Jt, Vt.iJ.set(Wt.iJ.x, Qt, Wt.iJ.z), jt.clone(`${jt.name}Held`, Vt).TY(!0);
+          const pt = (0, it.g)().zJ.bZ;
+          pt.attachTransformNode(Vt, dt, pt.getNamedNode(dt, "ArmRightMesh"))
+        }(ct, xt, qt, mt), Pt.set(mt, "aOpacity", 1);
+        const Xt = null !== (bt = (0, Yt.c)(qt).meshMetadata.lifeformTypeForModelOverride) && void 0 !== bt ? bt : qt;
+        et = new It.AnimatorState, et.thinInstMgr = Pt, et.iZ = mt, et.pqt = Pt.Nqt(mt, 0), et.modelLifeformType = Xt, et.nodeNameAliases = null !== (dt = null === (Bt = (0, Vt.e)(Xt)) || void 0 === Bt ? void 0 : Bt.nodeNameAliases) && void 0 !== dt ? dt : null, et.startAnimation(Wt, pt.e.Movement)
+      })).catch((tt => {
+        console.error(`Mob preview: could not load ${qt}`, tt)
       })), () => {
-        Zb = !0, Qb.onBeforeRenderObservable.remove(Gb), null !== fb && (0, sb.h)().FO.GJ.delete(fb)
+        st = !0, Pt.onBeforeRenderObservable.remove(ut), null !== mt && (0, it.g)().zJ.bZ.delete(mt)
       }
     }
 
-    function Gb(bb, wb) {
-      return Qb({
+    function ut(tt, jt) {
+      return Pt({
         mobType: "NPC",
         variation: null,
-        animation: bb.animation
-      }, bb, wb)
+        animation: tt.animation
+      }, tt, jt)
     }
 
-    function qb(bb) {
+    function gt(tt) {
       let {
-        mobType: wb,
-        variation: Mb,
-        metaInfo: eb,
-        tamed: Hb
-      } = bb, pb = !1, Vb = null, gb = 0;
-      const lb = (0, sb.h)(),
-        Lb = lb.FO.GJ,
-        Ib = bb => {
-          gb += Zb * (bb / 1e3) % (2 * Math.PI), Lb.setRotationEulerY(Vb, gb)
+        mobType: jt,
+        variation: bt,
+        metaInfo: dt,
+        tamed: qt
+      } = tt, Kt = !1, Wt = null, Dt = 0;
+      const Qt = (0, it.g)(),
+        Ct = Qt.zJ.bZ,
+        Jt = tt => {
+          Dt += st * (tt / 1e3) % (2 * Math.PI), Ct.setRotationEulerY(Wt, Dt)
         };
-      return Sb(wb).then((bb => {
-        if (pb) return;
-        Vb = (0, Fb.l)(wb, Yb, !0, !0), Lb.setPosition(Vb, 0, -Yb, 0), bb.meshApi.updateVariation(Vb, wb, Mb);
-        const gb = {
-          wool: "Sheared" !== eb,
-          saddle: "Saddled" === eb,
-          antlers: "Antlers" === eb,
-          collar: Hb
+      return xt(jt).then((tt => {
+        if (Kt) return;
+        Wt = (0, ot.e)(jt, ct, !0, !0), Ct.setPosition(Wt, 0, -ct, 0), tt.meshApi.updateVariation(Wt, jt, bt);
+        const Dt = {
+          wool: "Sheared" !== dt,
+          saddle: "Saddled" === dt,
+          antlers: "Antlers" === dt,
+          collar: qt
         };
-        for (const [wb, Mb] of Object.entries(gb)) Lb.hasGroup(Vb, wb) && bb.meshApi.setMeshGroupVisibility(Vb, wb, Mb);
-        Lb.set(Vb, "aOpacity", 1), lb.on("renderTickBegin", Ib)
-      })).catch((bb => {
-        console.error(`Pet preview: could not load ${wb}`, bb)
+        for (const [jt, bt] of Object.entries(Dt)) Ct.hasGroup(Wt, jt) && tt.meshApi.setMeshGroupVisibility(Wt, jt, bt);
+        Ct.set(Wt, "aOpacity", 1), Qt.on("renderTickBegin", Jt)
+      })).catch((tt => {
+        console.error(`Pet preview: could not load ${jt}`, tt)
       })), () => {
-        pb = !0, lb.off("renderTickBegin", Ib), null !== Vb && Lb.delete(Vb)
+        Kt = !0, Qt.off("renderTickBegin", Jt), null !== Wt && Ct.delete(Wt)
       }
     }
-    class ab {
-      constructor(bb, wb) {
-        this.place = wb, this.remove = null;
+    class Xt {
+      constructor(tt, jt) {
+        this.place = jt, this.remove = null;
         const {
-          engine: Mb,
-          JE: eb,
-          canvas: Hb
-        } = Jb();
-        bb.appendChild(Hb), Mb.resize(), Mb.runRenderLoop((() => {
-          eb.render()
+          engine: bt,
+          xT: dt,
+          canvas: qt
+        } = Gt();
+        tt.appendChild(qt), bt.resize(), bt.runRenderLoop((() => {
+          dt.render()
         }))
       }
-      show(bb) {
-        var wb;
-        null === (wb = this.remove) || void 0 === wb || wb.call(this), this.remove = this.place(bb)
+      show(tt) {
+        var jt;
+        null === (jt = this.remove) || void 0 === jt || jt.call(this), this.remove = this.place(tt)
       }
-      resize(bb, wb) {
+      resize(tt, jt) {
         const {
-          engine: Mb,
-          canvas: eb
-        } = Jb();
-        eb.width = bb, eb.height = wb, Mb.resize()
+          engine: bt,
+          canvas: dt
+        } = Gt();
+        dt.width = tt, dt.height = jt, bt.resize()
       }
       close() {
-        var bb;
-        Jb().engine.stopRenderLoop(), null === (bb = this.remove) || void 0 === bb || bb.call(this), this.remove = null
+        var tt;
+        Gt().engine.stopRenderLoop(), null === (tt = this.remove) || void 0 === tt || tt.call(this), this.remove = null
       }
     }
-    class ib {
-      constructor(bb) {
+    class Et {
+      constructor(tt) {
         this.preview = void 0, this.view = {
           figures: [],
           shown: []
-        }, this.aspect = 1, this.placed = [], this.preview = new ab(bb, (() => () => {}))
+        }, this.aspect = 1, this.placed = [], this.preview = new Xt(tt, (() => () => {}))
       }
-      show(bb) {
-        bb.figures !== this.view.figures && this.preload(bb.figures), this.view = bb, this.place()
+      show(tt) {
+        tt.figures !== this.view.figures && this.preload(tt.figures), this.view = tt, this.place()
       }
-      resize(bb, wb) {
-        this.preview.resize(bb, wb), this.aspect = bb / wb, this.place()
+      resize(tt, jt) {
+        this.preview.resize(tt, jt), this.aspect = tt / jt, this.place()
       }
       close() {
         this.preview.close();
-        for (const bb of this.placed) null === bb || void 0 === bb || bb.remove();
+        for (const tt of this.placed) null === tt || void 0 === tt || tt.remove();
         this.placed = []
       }
-      preload(bb) {
-        const wb = () => {};
-        Sb("NPC").catch(wb);
+      preload(tt) {
+        const jt = () => {};
+        xt("NPC").catch(jt);
         for (const {
-            NK: Mb,
-            cosmetics: eb
+            oN: bt,
+            cosmetics: dt
           }
-          of bb) null !== Mb && Nb(Mb).catch(wb), Xb(Jb().JE, eb).catch(wb)
+          of tt) null !== bt && ht(bt).catch(jt), Bt(Gt().xT, dt).catch(jt)
       }
       place() {
         const {
-          figures: bb,
-          shown: wb
-        } = this.view, Mb = bb.map(((Mb, eb) => {
-          var Hb;
-          const pb = null !== (Hb = this.placed[eb]) && void 0 !== Hb ? Hb : null;
-          if (!wb[eb]) return null === pb || void 0 === pb || pb.remove(), null;
-          const Vb = (gb = (eb + .5) / bb.length, lb = this.aspect, (.5 - gb) * vb() * lb);
-          var gb, lb;
-          return null !== pb && pb.figure === Mb && pb.x === Vb ? pb : (null === pb || void 0 === pb || pb.remove(), {
-            figure: Mb,
-            x: Vb,
-            remove: Gb(Mb, Vb)
+          figures: tt,
+          shown: jt
+        } = this.view, bt = tt.map(((bt, dt) => {
+          var qt;
+          const Kt = null !== (qt = this.placed[dt]) && void 0 !== qt ? qt : null;
+          if (!jt[dt]) return null === Kt || void 0 === Kt || Kt.remove(), null;
+          const Wt = (Dt = (dt + .5) / tt.length, Qt = this.aspect, (.5 - Dt) * Zt() * Qt);
+          var Dt, Qt;
+          return null !== Kt && Kt.figure === bt && Kt.x === Wt ? Kt : (null === Kt || void 0 === Kt || Kt.remove(), {
+            figure: bt,
+            x: Wt,
+            remove: ut(bt, Wt)
           })
         }));
-        for (const eb of this.placed.slice(bb.length)) null === eb || void 0 === eb || eb.remove();
-        this.placed = Mb
+        for (const dt of this.placed.slice(tt.length)) null === dt || void 0 === dt || dt.remove();
+        this.placed = bt
       }
     }
 
-    function ub(bb) {
-      return new ab(bb, Qb)
+    function Ft(tt) {
+      return new Xt(tt, Pt)
     }
 
-    function db(bb) {
-      return new ib(bb)
+    function yt(tt) {
+      return new Et(tt)
     }
 
-    function Pb(bb) {
-      return new ab(bb, qb)
+    function Lt(tt) {
+      return new Xt(tt, gt)
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,84 +1,84 @@
 export const id = 217;
 export const ids = [217, 218];
 export const modules = {
-  35159: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      reportJsMainStall: () => gb,
-      resetJsMainStallReport: () => lb
+  35275: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      reportJsMainStall: () => Dt,
+      resetJsMainStallReport: () => Qt
     });
-    var eb = Mb(35167),
-      Hb = Mb(1987),
-      pb = Mb(35175);
-    let Vb = !1;
+    var dt = bt(35284),
+      qt = bt(1908),
+      Kt = bt(35290);
+    let Wt = !1;
 
-    function gb(bb, wb, Mb, gb) {
-      Vb || (Vb = !0, (0, Hb.reportClientError)("wasm_load", (0, pb.d)(bb, wb, Mb, gb, (0, pb.g)()), "JS-mainStall", !0, eb.CAPPED_COUNTS_VISIT_CAP))
+    function Dt(tt, jt, bt, Dt) {
+      Wt || (Wt = !0, (0, qt.reportClientError)("wasm_load", (0, Kt.c)(tt, jt, bt, Dt, (0, Kt.e)()), "JS-mainStall", !0, dt.CAPPED_COUNTS_VISIT_CAP))
     }
 
-    function lb() {
-      Vb = !1
+    function Qt() {
+      Wt = !1
     }
   },
-  35175: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => gb,
-      g: () => Vb
+  35290: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => Dt,
+      e: () => Wt
     });
-    var eb = Mb(309),
-      Hb = Mb(153),
-      pb = Mb(35179);
+    var dt = bt(261),
+      qt = bt(108),
+      Kt = bt(35297);
 
-    function Vb() {
-      var bb, wb, Mb;
-      return null !== (bb = (0, eb.o)(null !== (wb = null === (Mb = (0, Hb.n)()) || void 0 === Mb ? void 0 : Mb.renderer) && void 0 !== wb ? wb : null, (0, Hb.k)())) && void 0 !== bb ? bb : "unknown"
+    function Wt() {
+      var tt, jt, bt;
+      return null !== (tt = (0, dt.j)(null !== (jt = null === (bt = (0, qt.l)()) || void 0 === bt ? void 0 : bt.renderer) && void 0 !== jt ? jt : null, (0, qt.j)())) && void 0 !== tt ? tt : "unknown"
     }
 
-    function gb(bb, wb, Mb, eb, Hb) {
-      const Vb = null === wb ? "untimed" : `${Math.round(wb)} ms`;
-      return `frames stalled, ${Mb}, gpu ${(0,pb.b)(Hb)}, blocking ${Vb}, drawn ${Math.round(bb)} ms apart, timers ${eb.timers}, timer gap ${Math.round(eb.longestGapMs)} ms`
+    function Dt(tt, jt, bt, dt, qt) {
+      const Wt = null === jt ? "untimed" : `${Math.round(jt)} ms`;
+      return `frames stalled, ${bt}, gpu ${(0,Kt.b)(qt)}, blocking ${Wt}, drawn ${Math.round(tt)} ms apart, timers ${dt.timers}, timer gap ${Math.round(dt.longestGapMs)} ms`
     }
   },
-  35167: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      CAPPED_COUNTS_VISIT_CAP: () => pb,
-      reportCappedWasmFailure: () => lb,
-      reportUncappedWasmFailure: () => gb,
-      reportWasmCrash: () => Hb,
-      reportWasmFailure: () => Vb
+  35284: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      CAPPED_COUNTS_VISIT_CAP: () => Kt,
+      reportCappedWasmFailure: () => Qt,
+      reportUncappedWasmFailure: () => Dt,
+      reportWasmCrash: () => qt,
+      reportWasmFailure: () => Wt
     });
-    var eb = Mb(1987);
+    var dt = bt(1908);
 
-    function Hb(bb) {
-      (0, eb.reportClientError)("wasm_load", bb.message, bb.code)
+    function qt(tt) {
+      (0, dt.reportClientError)("wasm_load", tt.message, tt.code)
     }
-    const pb = eb.MAX_ERRORS_PER_VISIT - 4;
+    const Kt = dt.MAX_ERRORS_PER_VISIT - 4;
 
-    function Vb(bb, wb, Mb, Hb) {
-      (0, eb.reportClientError)(bb, wb, Mb, !1, eb.MAX_ERRORS_PER_VISIT, {
-        context: Hb
+    function Wt(tt, jt, bt, qt) {
+      (0, dt.reportClientError)(tt, jt, bt, !1, dt.MAX_ERRORS_PER_VISIT, {
+        context: qt
       })
     }
 
-    function gb(bb, wb, Mb, Hb) {
-      (0, eb.reportClientError)(bb, wb, Mb, !1, 1 / 0, {
-        context: Hb
+    function Dt(tt, jt, bt, qt) {
+      (0, dt.reportClientError)(tt, jt, bt, !1, 1 / 0, {
+        context: qt
       })
     }
 
-    function lb(bb, wb, Mb, Hb) {
-      (0, eb.reportClientError)(bb, wb, Mb, !1, pb, {
-        context: Hb
+    function Qt(tt, jt, bt, qt) {
+      (0, dt.reportClientError)(tt, jt, bt, !1, Kt, {
+        context: qt
       })
     }
   },
-  35179: (bb, wb, Mb) => {
-    function eb(bb) {
-      return String(bb).replace(/\d/g, (bb => String.fromCharCode(97 + Number(bb))))
+  35297: (tt, jt, bt) => {
+    function dt(tt) {
+      return String(tt).replace(/\d/g, (tt => String.fromCharCode(97 + Number(tt))))
     }
-    Mb.d(wb, {
-      b: () => eb
+    bt.d(jt, {
+      b: () => dt
     })
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

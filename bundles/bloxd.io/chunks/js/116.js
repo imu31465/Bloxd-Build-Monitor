@@ -1,117 +1,117 @@
 export const id = 116;
 export const ids = [116];
 export const modules = {
-  5817: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Ub
+  5697: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => pt
     });
-    var eb = Mb(1159),
-      Hb = Mb.n(eb),
-      pb = Mb(1475),
-      Vb = Mb(1468),
-      gb = Mb(4896),
-      lb = Mb(160),
-      Lb = Mb(4929),
-      Ib = Mb(4920),
-      Ob = Mb(1364);
+    var dt = bt(1116),
+      qt = bt.n(dt),
+      Kt = bt(1434),
+      Wt = bt(1427),
+      Dt = bt(4763),
+      Qt = bt(111),
+      Ct = bt(4802),
+      Jt = bt(4793),
+      Vt = bt(1317);
 
-    function Ub(bb) {
+    function pt(tt) {
       let {
-        game: wb
-      } = bb;
-      const Mb = (0, lb.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        eb = (0, Lb.f)(wb, Mb),
-        Ub = (0, gb.i)(eb),
-        tb = void 0 !== Ub.blurhash;
-      return (0, Ob.jsxs)("div", {
+        game: jt
+      } = tt;
+      const bt = (0, Qt.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        dt = (0, Ct.c)(jt, bt),
+        pt = (0, Dt.f)(dt),
+        It = void 0 !== pt.blurhash;
+      return (0, Vt.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Ub.isLoading && !tb && (0, Ob.jsx)(Vb.c, {
+        children: [pt.isLoading && !It && (0, Vt.jsx)(Wt.b, {
           loaderType: "Secondary"
-        }), !Ub.failed && (null !== Ub.src || tb) && (0, Ob.jsx)("div", {
-          className: Hb()("SchematicImage", Ib.h, {
-            SchematicImageFadeIn: Ub.fadeIn && !tb
+        }), !pt.failed && (null !== pt.src || It) && (0, Vt.jsx)("div", {
+          className: qt()("SchematicImage", Jt.f, {
+            SchematicImageFadeIn: pt.fadeIn && !It
           }),
-          style: (0, Ib.d)(Ub),
-          children: (0, Ob.jsx)(Ib.b, {
-            image: Ub
+          style: (0, Jt.d)(pt),
+          children: (0, Vt.jsx)(Jt.b, {
+            image: pt
           })
-        }), Ub.failed && (0, Ob.jsx)("div", {
+        }), pt.failed && (0, Vt.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, Ob.jsx)(pb.b, {
+          children: (0, Vt.jsx)(Kt.d, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  5804: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      default: () => Kb
+  5684: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      default: () => vt
     });
-    Mb(5812);
-    var eb = Mb(64),
-      Hb = Mb(1159),
-      pb = Mb.n(Hb),
-      Vb = Mb(366),
-      gb = Mb(1136),
-      lb = Mb(1301),
-      Lb = Mb(1259),
-      Ib = Mb(1179),
-      Ob = Mb(1677),
-      Ub = Mb(5817),
-      tb = Mb(1616),
-      Cb = Mb(5822),
-      Eb = Mb(1468),
-      Fb = Mb(1686),
-      Bb = Mb(5477),
-      sb = Mb(1475),
-      mb = Mb(1119),
-      hb = Mb(3677),
-      zb = Mb(5825),
-      Xb = Mb(1713),
-      xb = Mb(1364);
+    bt(5690);
+    var dt = bt(44),
+      qt = bt(1116),
+      Kt = bt.n(qt),
+      Wt = bt(331),
+      Dt = bt(1093),
+      Qt = bt(1246),
+      Ct = bt(1204),
+      Jt = bt(1136),
+      Vt = bt(1590),
+      pt = bt(5697),
+      It = bt(1545),
+      Tt = bt(5699),
+      nt = bt(1427),
+      ot = bt(1600),
+      rt = bt(5371),
+      it = bt(1434),
+      Rt = bt(1072),
+      zt = bt(3549),
+      lt = bt(5703),
+      Bt = bt(1632),
+      Yt = bt(1317);
 
-    function jb() {
+    function Nt() {
       const {
-        t: bb
-      } = (0, Lb.C)(), wb = (0, Fb.useNavigatePreserveSearch)(), Mb = (0, hb.q)(), Hb = (0, eb.useMemo)((() => [...mb.c].sort(((wb, eb) => {
-        var Hb, pb;
-        const Vb = (null !== (Hb = (0, hb.e)(eb, Mb)) && void 0 !== Hb ? Hb : 0) - (null !== (pb = (0, hb.e)(wb, Mb)) && void 0 !== pb ? pb : 0);
-        return 0 !== Vb ? Vb : (0, Xb.n)(wb, bb).localeCompare((0, Xb.n)(eb, bb))
-      }))), [Mb, bb]);
-      return (0, xb.jsxs)(xb.Fragment, {
-        children: [(0, xb.jsx)("div", {
+        t: tt
+      } = (0, Ct.J)(), jt = (0, ot.useNavigatePreserveSearch)(), bt = (0, zt.s)(), qt = (0, dt.useMemo)((() => [...Rt.c].sort(((jt, dt) => {
+        var qt, Kt;
+        const Wt = (null !== (qt = (0, zt.e)(dt, bt)) && void 0 !== qt ? qt : 0) - (null !== (Kt = (0, zt.e)(jt, bt)) && void 0 !== Kt ? Kt : 0);
+        return 0 !== Wt ? Wt : (0, Bt.t)(jt, tt).localeCompare((0, Bt.t)(dt, tt))
+      }))), [bt, tt]);
+      return (0, Yt.jsxs)(Yt.Fragment, {
+        children: [(0, Yt.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, xb.jsx)("h1", {
+          children: (0, Yt.jsx)("h1", {
             className: "StudioPageTitle",
-            children: bb("studio:firstPartyGames")
+            children: tt("studio:firstPartyGames")
           })
-        }), (0, xb.jsx)(Cb.c, {
+        }), (0, Yt.jsx)(Tt.d, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
-            header: bb("general:game")
+            header: tt("general:game")
           }, {
             key: "ccu",
-            header: bb("studio:metricCcu")
+            header: tt("studio:metricCcu")
           }],
-          rows: Hb,
-          getRowKey: bb => bb,
-          renderRow: eb => {
-            var Hb;
-            return (0, xb.jsxs)("tr", {
+          rows: qt,
+          getRowKey: tt => tt,
+          renderRow: dt => {
+            var qt;
+            return (0, Yt.jsxs)("tr", {
               onClick: () => {
-                wb((0, Xb.p)((0, gb.f)(eb, !0)))
+                jt((0, Bt.u)((0, Dt.e)(dt, !0)))
               },
-              children: [(0, xb.jsx)("td", {
-                children: (0, xb.jsx)(zb.f, {
-                  thumbnail: (0, xb.jsx)(zb.d, {
-                    game: eb
+              children: [(0, Yt.jsx)("td", {
+                children: (0, Yt.jsx)(lt.f, {
+                  thumbnail: (0, Yt.jsx)(lt.e, {
+                    game: dt
                   }),
-                  name: (0, Xb.n)(eb, bb)
+                  name: (0, Bt.t)(dt, tt)
                 })
-              }), (0, xb.jsx)("td", {
-                children: (0, lb.L)(null !== (Hb = (0, hb.e)(eb, Mb)) && void 0 !== Hb ? Hb : 0)
+              }), (0, Yt.jsx)("td", {
+                children: (0, Qt.N)(null !== (qt = (0, zt.e)(dt, bt)) && void 0 !== qt ? qt : 0)
               })]
             })
           }
@@ -119,18 +119,18 @@ export const modules = {
       })
     }
 
-    function Kb() {
+    function vt() {
       const {
-        t: bb
-      } = (0, Lb.C)(), wb = (0, Fb.useNavigatePreserveSearch)(), {
-        userContext: Mb,
-        isUserContextUpdating: Hb
-      } = (0, Ib.e)(), {
-        isCreating: mb,
-        create: hb
-      } = (0, Bb.g)(), [Kb, rb] = (0, eb.useState)(null), [Rb, Db] = (0, eb.useState)(null), [cb, Yb] = (0, eb.useState)(!1);
-      (0, eb.useEffect)((() => {
-        Hb || (Yb(!1), Ob.e.getPublishedGamePreviews(Mb, {
+        t: tt
+      } = (0, Ct.J)(), jt = (0, ot.useNavigatePreserveSearch)(), {
+        userContext: bt,
+        isUserContextUpdating: qt
+      } = (0, Jt.d)(), {
+        isCreating: Rt,
+        create: zt
+      } = (0, rt.g)(), [vt, Ot] = (0, dt.useState)(null), [St, Mt] = (0, dt.useState)(null), [Ht, ct] = (0, dt.useState)(!1);
+      (0, dt.useEffect)((() => {
+        qt || (ct(!1), Vt.c.getPublishedGamePreviews(bt, {
           searchQuery: null,
           pageNumber: 1,
           pageSize: 50,
@@ -140,168 +140,168 @@ export const modules = {
           schematicIdsToExclude: [],
           gameCategories: [],
           upAndComing: !1
-        }).then((bb => {
-          rb({
-            ...bb,
-            results: (0, Vb._)(bb.results)
+        }).then((tt => {
+          Ot({
+            ...tt,
+            results: (0, Wt.bb)(tt.results)
           })
-        })).catch((bb => {
-          console.error("Failed to get owned published games", bb), Yb(!0)
-        })), Ob.e.getOwnedUnpublishedGames(Mb).then((bb => {
-          Db(bb)
-        })).catch((bb => {
-          console.error("Failed to get owned unpublished games", bb), Yb(!0)
+        })).catch((tt => {
+          console.error("Failed to get owned published games", tt), ct(!0)
+        })), Vt.c.getOwnedUnpublishedGames(bt).then((tt => {
+          Mt(tt)
+        })).catch((tt => {
+          console.error("Failed to get owned unpublished games", tt), ct(!0)
         })))
-      }), [Hb, Mb]);
-      const Zb = null !== Kb && null !== Rb ? [...Kb.results, ...Rb] : [],
-        fb = !cb && (null === Kb || null === Rb),
-        Ab = !fb && !cb && 0 === Zb.length,
-        Wb = !Hb && Mb.playerHasRank("developer");
-      return (0, xb.jsxs)("div", {
+      }), [qt, bt]);
+      const st = null !== vt && null !== St ? [...vt.results, ...St] : [],
+        mt = !Ht && (null === vt || null === St),
+        et = !mt && !Ht && 0 === st.length,
+        Ut = !qt && bt.playerHasRank("developer");
+      return (0, Yt.jsxs)("div", {
         className: "StudioPage StudioGameList",
-        children: [(0, xb.jsxs)("div", {
+        children: [(0, Yt.jsxs)("div", {
           className: "StudioPageHeader",
-          children: [(0, xb.jsx)("h1", {
+          children: [(0, Yt.jsx)("h1", {
             className: "StudioPageTitle",
-            children: bb("studio:myGames")
-          }), (0, xb.jsxs)(tb.p, {
-            onClick: hb,
-            loading: mb,
-            children: [(0, xb.jsx)(sb.b, {
+            children: tt("studio:myGames")
+          }), (0, Yt.jsxs)(It.q, {
+            onClick: zt,
+            loading: Rt,
+            children: [(0, Yt.jsx)(it.d, {
               name: "plus"
-            }), " ", bb("homePage:createCustomGame")]
+            }), " ", tt("homePage:createCustomGame")]
           })]
-        }), fb && (0, xb.jsx)("div", {
+        }), mt && (0, Yt.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, xb.jsx)(Eb.c, {})
-        }), cb && (0, xb.jsx)("div", {
+          children: (0, Yt.jsx)(nt.b, {})
+        }), Ht && (0, Yt.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: bb("studio:failedToLoadGames")
-        }), Ab && (0, xb.jsx)("div", {
+          children: tt("studio:failedToLoadGames")
+        }), et && (0, Yt.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: bb("studio:noGamesYet")
-        }), !fb && !cb && !Ab && (0, xb.jsx)(Cb.c, {
+          children: tt("studio:noGamesYet")
+        }), !mt && !Ht && !et && (0, Yt.jsx)(Tt.d, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
-            header: bb("general:game")
+            header: tt("general:game")
           }, {
             key: "status",
-            header: bb("general:status")
+            header: tt("general:status")
           }, {
             key: "ccu",
-            header: bb("studio:metricCcu")
+            header: tt("studio:metricCcu")
           }, {
             key: "favourites",
-            header: bb("general:favourites")
+            header: tt("general:favourites")
           }],
-          rows: Zb,
-          getRowKey: bb => bb.schematicId,
-          renderRow: Mb => {
-            const eb = function(bb) {
-              return (0, Xb.f)(bb.gamePublished, "takenDown" in bb && bb.takenDown)
-            }(Mb);
-            return (0, xb.jsxs)("tr", {
+          rows: st,
+          getRowKey: tt => tt.schematicId,
+          renderRow: bt => {
+            const dt = function(tt) {
+              return (0, Bt.f)(tt.gamePublished, "takenDown" in tt && tt.takenDown)
+            }(bt);
+            return (0, Yt.jsxs)("tr", {
               onClick: () => {
-                var bb;
-                bb = Mb.schematicId, wb((0, Xb.p)((0, gb.c)(bb)))
+                var tt;
+                tt = bt.schematicId, jt((0, Bt.u)((0, Dt.b)(tt)))
               },
-              children: [(0, xb.jsx)("td", {
-                children: (0, xb.jsx)(zb.f, {
-                  thumbnail: (0, xb.jsx)(Ub.e, {
-                    game: Mb
+              children: [(0, Yt.jsx)("td", {
+                children: (0, Yt.jsx)(lt.f, {
+                  thumbnail: (0, Yt.jsx)(pt.d, {
+                    game: bt
                   }),
-                  name: Mb.name
+                  name: bt.name
                 })
-              }), (0, xb.jsx)("td", {
-                children: (0, xb.jsx)("span", {
-                  className: pb()("StudioGameListStatusChip", {
-                    StudioGameListStatusChipPublished: "published" === eb,
-                    StudioGameListStatusChipTakenDown: "takenDown" === eb
+              }), (0, Yt.jsx)("td", {
+                children: (0, Yt.jsx)("span", {
+                  className: Kt()("StudioGameListStatusChip", {
+                    StudioGameListStatusChipPublished: "published" === dt,
+                    StudioGameListStatusChipTakenDown: "takenDown" === dt
                   }),
-                  children: (0, Xb.d)(bb, eb)
+                  children: (0, Bt.e)(tt, dt)
                 })
-              }), (0, xb.jsx)("td", {
-                children: (0, lb.L)(Mb.ccu)
-              }), (0, xb.jsx)("td", {
-                children: (0, lb.L)(Mb.favourites)
+              }), (0, Yt.jsx)("td", {
+                children: (0, Qt.N)(bt.ccu)
+              }), (0, Yt.jsx)("td", {
+                children: (0, Qt.N)(bt.favourites)
               })]
             })
           }
-        }), Wb && (0, xb.jsx)(jb, {})]
+        }), Ut && (0, Yt.jsx)(Nt, {})]
       })
     }
   },
-  5825: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Vb,
-      f: () => pb
+  5703: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Wt,
+      f: () => Kt
     });
-    var eb = Mb(1713),
-      Hb = Mb(1364);
+    var dt = bt(1632),
+      qt = bt(1317);
 
-    function pb(bb) {
+    function Kt(tt) {
       let {
-        thumbnail: wb,
-        name: Mb
-      } = bb;
-      return (0, Hb.jsxs)("div", {
+        thumbnail: jt,
+        name: bt
+      } = tt;
+      return (0, qt.jsxs)("div", {
         className: "StudioTableGameCell",
-        children: [(0, Hb.jsx)("div", {
+        children: [(0, qt.jsx)("div", {
           className: "StudioTableThumbnail",
-          children: wb
-        }), (0, Hb.jsx)("span", {
+          children: jt
+        }), (0, qt.jsx)("span", {
           className: "StudioTableGameName",
-          children: Mb
+          children: bt
         })]
       })
     }
 
-    function Vb(bb) {
+    function Wt(tt) {
       let {
-        game: wb
-      } = bb;
-      return (0, Hb.jsx)("img", {
+        game: jt
+      } = tt;
+      return (0, qt.jsx)("img", {
         className: "StudioTableThumbnailImage",
-        src: (0, eb.l)(wb),
+        src: (0, dt.q)(jt),
         alt: ""
       })
     }
   },
-  5822: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => gb
+  5699: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Dt
     });
-    var eb = Mb(64),
-      Hb = Mb(1159),
-      pb = Mb.n(Hb),
-      Vb = Mb(1364);
+    var dt = bt(44),
+      qt = bt(1116),
+      Kt = bt.n(qt),
+      Wt = bt(1317);
 
-    function gb(bb) {
+    function Dt(tt) {
       let {
-        columns: wb,
-        rows: Mb,
-        getRowKey: Hb,
-        renderRow: gb,
-        className: lb
-      } = bb;
-      return (0, Vb.jsxs)("table", {
-        className: pb()("Table", lb),
-        children: [(0, Vb.jsx)("thead", {
-          children: (0, Vb.jsx)("tr", {
-            children: wb.map((bb => (0, Vb.jsx)("th", {
-              children: bb.header
-            }, bb.key)))
+        columns: jt,
+        rows: bt,
+        getRowKey: qt,
+        renderRow: Dt,
+        className: Qt
+      } = tt;
+      return (0, Wt.jsxs)("table", {
+        className: Kt()("Table", Qt),
+        children: [(0, Wt.jsx)("thead", {
+          children: (0, Wt.jsx)("tr", {
+            children: jt.map((tt => (0, Wt.jsx)("th", {
+              children: tt.header
+            }, tt.key)))
           })
-        }), (0, Vb.jsx)("tbody", {
-          children: Mb.map(((bb, wb) => (0, Vb.jsx)(eb.Fragment, {
-            children: gb(bb, wb)
-          }, Hb(bb))))
+        }), (0, Wt.jsx)("tbody", {
+          children: bt.map(((tt, jt) => (0, Wt.jsx)(dt.Fragment, {
+            children: Dt(tt, jt)
+          }, qt(tt))))
         })]
       })
     }
   },
-  5812: () => {}
+  5690: () => {}
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

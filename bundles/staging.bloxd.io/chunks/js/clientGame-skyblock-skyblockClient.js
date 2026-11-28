@@ -1,351 +1,351 @@
 export const id = 31;
 export const ids = [31];
 export const modules = {
-  5730: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Fb,
-      e: () => Bb
+  5624: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => ot,
+      g: () => rt
     });
-    var eb = Mb(1159),
-      Hb = Mb.n(eb),
-      pb = Mb(64),
-      Vb = Mb(1259),
-      gb = Mb(5734),
-      lb = Mb(2116),
-      Lb = Mb(3503),
-      Ib = Mb(5743),
-      Ob = Mb(1364);
-    const Ub = new WeakMap;
-    let tb = 0;
+    var dt = bt(1116),
+      qt = bt.n(dt),
+      Kt = bt(44),
+      Wt = bt(1204),
+      Dt = bt(5626),
+      Qt = bt(2037),
+      Ct = bt(3364),
+      Jt = bt(5629),
+      Vt = bt(1317);
+    const pt = new WeakMap;
+    let It = 0;
 
-    function Cb(bb) {
-      let wb = Ub.get(bb);
-      return void 0 === wb && (wb = tb++, Ub.set(bb, wb)), wb
+    function Tt(tt) {
+      let jt = pt.get(tt);
+      return void 0 === jt && (jt = It++, pt.set(tt, jt)), jt
     }
 
-    function Eb(bb) {
+    function nt(tt) {
       let {
-        piece: wb
-      } = bb;
-      return "space" === wb.kind ? (0, Ob.jsx)(Ob.Fragment, {
-        children: wb.text
-      }) : (0, Ob.jsx)("span", {
+        piece: jt
+      } = tt;
+      return "space" === jt.kind ? (0, Vt.jsx)(Vt.Fragment, {
+        children: jt.text
+      }) : (0, Vt.jsx)("span", {
         className: "DialogueWord",
         style: {
-          "--word-delay": `${wb.delayMs}ms`
+          "--word-delay": `${jt.delayMs}ms`
         },
-        children: (0, Ob.jsx)(gb.b, {
-          text: "icon" === wb.kind ? `[[${wb.icon}]]` : wb.text
+        children: (0, Vt.jsx)(Dt.e, {
+          text: "icon" === jt.kind ? `[[${jt.icon}]]` : jt.text
         })
       })
     }
 
-    function Fb(bb) {
+    function ot(tt) {
       let {
-        display: wb
-      } = bb;
+        display: jt
+      } = tt;
       const {
-        selectedLanguage: Mb
-      } = (0, Vb.C)(), eb = (0, pb.useMemo)((() => (0, Ib.e)((0, Ib.f)(wb).plan.pieces)), [wb, Mb.code]);
-      return (0, Ob.jsxs)("div", {
-        className: Hb()("Dialogue", {
-          DialogueAnimateIn: !1 !== wb.animateIn
+        selectedLanguage: bt
+      } = (0, Wt.J)(), dt = (0, Kt.useMemo)((() => (0, Jt.b)((0, Jt.f)(jt).plan.pieces)), [jt, bt.code]);
+      return (0, Vt.jsxs)("div", {
+        className: qt()("Dialogue", {
+          DialogueAnimateIn: !1 !== jt.animateIn
         }),
-        children: [wb.speakerName && (0, Ob.jsx)(lb.d, {
-          text: wb.speakerName,
+        children: [jt.speakerName && (0, Vt.jsx)(Qt.b, {
+          text: jt.speakerName,
           className: "DialogueSpeaker"
-        }), (0, Ob.jsx)("p", {
+        }), (0, Vt.jsx)("p", {
           className: "DialogueLine",
-          children: eb.map(((bb, wb) => 1 === bb.length && "space" === bb[0].kind ? bb[0].text : (0, Ob.jsx)("span", {
+          children: dt.map(((tt, jt) => 1 === tt.length && "space" === tt[0].kind ? tt[0].text : (0, Vt.jsx)("span", {
             className: "DialogueGlue",
-            children: bb.map(((bb, wb) => (0, Ob.jsx)(Eb, {
-              piece: bb
-            }, wb)))
-          }, wb)))
+            children: tt.map(((tt, jt) => (0, Vt.jsx)(nt, {
+              piece: tt
+            }, jt)))
+          }, jt)))
         })]
       })
     }
-    const Bb = (0, pb.memo)((function() {
-      const bb = (0, Lb.k)("dialogue");
-      return (0, Ob.jsx)("div", {
+    const rt = (0, Kt.memo)((function() {
+      const tt = (0, Ct.h)("dialogue");
+      return (0, Vt.jsx)("div", {
         className: "DialogueAnchor",
         "data-camera-keeper": "",
         role: "status",
         "aria-live": "polite",
         "aria-atomic": "true",
-        children: bb && (0, Ob.jsx)(Fb, {
-          display: bb
-        }, Cb(bb))
+        children: tt && (0, Vt.jsx)(ot, {
+          display: tt
+        }, Tt(tt))
       })
     }))
   },
-  5734: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => gb
+  5626: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Dt
     });
-    var eb = Mb(64),
-      Hb = Mb(366),
-      pb = Mb(2130),
-      Vb = Mb(1364);
+    var dt = bt(44),
+      qt = bt(331),
+      Kt = bt(2051),
+      Wt = bt(1317);
 
-    function gb(bb) {
+    function Dt(tt) {
       let {
-        text: wb
-      } = bb;
-      const Mb = [];
-      let gb = "";
-      return (0, Hb.gc)(wb).forEach(((bb, wb) => {
-        if ("string" === typeof bb || !(0, pb.d)(bb.icon)) return void(gb += "string" === typeof bb ? bb : bb.icon);
-        const Hb = Math.max(0, gb.trimEnd().search(/\S{1,12}$/));
-        Mb.push((0, Vb.jsxs)(eb.Fragment, {
-          children: [gb.slice(0, Hb), (0, Vb.jsxs)("span", {
+        text: jt
+      } = tt;
+      const bt = [];
+      let Dt = "";
+      return (0, qt.kc)(jt).forEach(((tt, jt) => {
+        if ("string" === typeof tt || !(0, Kt.e)(tt.icon)) return void(Dt += "string" === typeof tt ? tt : tt.icon);
+        const qt = Math.max(0, Dt.trimEnd().search(/\S{1,12}$/));
+        bt.push((0, Wt.jsxs)(dt.Fragment, {
+          children: [Dt.slice(0, qt), (0, Wt.jsxs)("span", {
             className: "InlineIconTextGlue",
-            children: [gb.slice(Hb), (0, Vb.jsx)("span", {
+            children: [Dt.slice(qt), (0, Wt.jsx)("span", {
               className: "InlineIconTextIcon",
               role: "img",
-              "aria-label": bb.icon,
-              children: (0, Vb.jsx)(pb.c, {
-                itemName: bb.icon,
+              "aria-label": tt.icon,
+              children: (0, Wt.jsx)(Kt.d, {
+                itemName: tt.icon,
                 amount: 0
               })
             })]
           })]
-        }, wb)), gb = ""
-      })), Mb.push(gb), (0, Vb.jsx)(Vb.Fragment, {
-        children: Mb
+        }, jt)), Dt = ""
+      })), bt.push(Dt), (0, Wt.jsx)(Wt.Fragment, {
+        children: bt
       })
     }
   },
-  5743: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => Ab,
-      f: () => fb
+  5629: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => et,
+      f: () => mt
     });
-    var eb = Mb(5752),
-      Hb = Mb(366);
-    const pb = 120,
-      Vb = 260,
-      gb = 1.15,
-      lb = 1.2,
-      Lb = 2,
-      Ib = 1.08,
-      Ob = .8,
-      Ub = .95,
-      tb = 8,
-      Cb = "[\"')\\]\u300d\u300f\uff09]*",
-      Eb = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Cb}$`),
-      Fb = new RegExp(`[?\uff1f]${Cb}$`),
-      Bb = new RegExp(`[!\uff01]${Cb}$`),
-      sb = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      mb = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      hb = new RegExp(`[${mb}]`),
-      zb = new RegExp(`[${mb}]|[^${mb}]+`, "g"),
-      Xb = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var dt = bt(5634),
+      qt = bt(331);
+    const Kt = 120,
+      Wt = 260,
+      Dt = 1.15,
+      Qt = 1.2,
+      Ct = 2,
+      Jt = 1.08,
+      Vt = .8,
+      pt = .95,
+      It = 8,
+      Tt = "[\"')\\]\u300d\u300f\uff09]*",
+      nt = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Tt}$`),
+      ot = new RegExp(`[?\uff1f]${Tt}$`),
+      rt = new RegExp(`[!\uff01]${Tt}$`),
+      it = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      Rt = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      zt = new RegExp(`[${Rt}]`),
+      lt = new RegExp(`[${Rt}]|[^${Rt}]+`, "g"),
+      Bt = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function xb(bb) {
-      let wb = 2166136261;
-      for (let Mb = 0; Mb < bb.length; Mb++) wb ^= bb.charCodeAt(Mb), wb = Math.imul(wb, 16777619);
-      return (wb >>> 0) / 4294967295 * 2 - 1
+    function Yt(tt) {
+      let jt = 2166136261;
+      for (let bt = 0; bt < tt.length; bt++) jt ^= tt.charCodeAt(bt), jt = Math.imul(jt, 16777619);
+      return (jt >>> 0) / 4294967295 * 2 - 1
     }
 
-    function jb(bb) {
-      var wb;
-      if (hb.test(bb)) return 1;
-      const Mb = bb.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        eb = Mb.replace(/[^0-9]/g, "");
-      if (eb.length > 0 && !/\p{L}/u.test(Mb)) return Math.min(eb.length, 4);
-      const Hb = null !== (wb = Mb.match(Xb)) && void 0 !== wb ? wb : [];
-      if (0 === Hb.length) {
-        var pb, Vb;
-        const bb = null !== (pb = null === (Vb = Mb.match(/\p{L}/gu)) || void 0 === Vb ? void 0 : Vb.length) && void 0 !== pb ? pb : 0;
-        return 0 === bb ? 0 : Math.min(Math.max(1, Math.round(bb / 2.5)), tb)
+    function Nt(tt) {
+      var jt;
+      if (zt.test(tt)) return 1;
+      const bt = tt.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        dt = bt.replace(/[^0-9]/g, "");
+      if (dt.length > 0 && !/\p{L}/u.test(bt)) return Math.min(dt.length, 4);
+      const qt = null !== (jt = bt.match(Bt)) && void 0 !== jt ? jt : [];
+      if (0 === qt.length) {
+        var Kt, Wt;
+        const tt = null !== (Kt = null === (Wt = bt.match(/\p{L}/gu)) || void 0 === Wt ? void 0 : Wt.length) && void 0 !== Kt ? Kt : 0;
+        return 0 === tt ? 0 : Math.min(Math.max(1, Math.round(tt / 2.5)), It)
       }
-      const gb = Mb.replace(/[^\p{L}]/gu, ""),
-        lb = Hb.length > 1 && "e" === Hb.at(-1) && gb.endsWith("e") && !gb.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(bb.replace(/[^\p{L}]/gu, ""));
-      return Math.min(Hb.length - (lb ? 1 : 0), tb)
+      const Dt = bt.replace(/[^\p{L}]/gu, ""),
+        Qt = qt.length > 1 && "e" === qt.at(-1) && Dt.endsWith("e") && !Dt.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(tt.replace(/[^\p{L}]/gu, ""));
+      return Math.min(qt.length - (Qt ? 1 : 0), It)
     }
 
-    function Kb(bb) {
-      return bb.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function vt(tt) {
+      return tt.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function rb(bb) {
-      const wb = bb.replace(/[^\p{L}]/gu, "");
-      return wb.length >= 2 && wb === wb.toUpperCase() && wb !== wb.toLowerCase()
+    function Ot(tt) {
+      const jt = tt.replace(/[^\p{L}]/gu, "");
+      return jt.length >= 2 && jt === jt.toUpperCase() && jt !== jt.toLowerCase()
     }
 
-    function Rb(bb, wb) {
-      var Mb;
-      const tb = wb && (0, eb.k)(wb),
-        Cb = null !== (Mb = null === tb || void 0 === tb ? void 0 : tb.syllableMs) && void 0 !== Mb ? Mb : eb.c,
-        mb = function(bb) {
-          const wb = [];
-          for (const eb of (0, Hb.gc)(bb))
-            if ("string" === typeof eb)
-              for (const bb of eb.split(/(\s+)/)) {
-                if ("" === bb) continue;
-                if (/^\s+$/.test(bb)) {
-                  wb.push({
+    function St(tt, jt) {
+      var bt;
+      const It = jt && (0, dt.n)(jt),
+        Tt = null !== (bt = null === It || void 0 === It ? void 0 : It.syllableMs) && void 0 !== bt ? bt : dt.d,
+        Rt = function(tt) {
+          const jt = [];
+          for (const dt of (0, qt.kc)(tt))
+            if ("string" === typeof dt)
+              for (const tt of dt.split(/(\s+)/)) {
+                if ("" === tt) continue;
+                if (/^\s+$/.test(tt)) {
+                  jt.push({
                     kind: "space",
-                    text: bb
+                    text: tt
                   });
                   continue
                 }
-                if (!hb.test(bb)) {
-                  wb.push({
+                if (!zt.test(tt)) {
+                  jt.push({
                     kind: "word",
-                    text: bb,
+                    text: tt,
                     delayMs: 0
                   });
                   continue
                 }
-                let eb = !0;
-                for (const Hb of null !== (Mb = bb.match(zb)) && void 0 !== Mb ? Mb : []) {
-                  var Mb;
-                  const bb = wb.at(-1);
-                  eb || "word" !== (null === bb || void 0 === bb ? void 0 : bb.kind) || hb.test(Hb) || /[\p{L}\p{N}]/u.test(Hb) ? (eb || wb.push({
+                let dt = !0;
+                for (const qt of null !== (bt = tt.match(lt)) && void 0 !== bt ? bt : []) {
+                  var bt;
+                  const tt = jt.at(-1);
+                  dt || "word" !== (null === tt || void 0 === tt ? void 0 : tt.kind) || zt.test(qt) || /[\p{L}\p{N}]/u.test(qt) ? (dt || jt.push({
                     kind: "space",
                     text: "\u200b"
-                  }), wb.push({
+                  }), jt.push({
                     kind: "word",
-                    text: Hb,
+                    text: qt,
                     delayMs: 0
-                  }), eb = !1) : bb.text += Hb
+                  }), dt = !1) : tt.text += qt
                 }
-              } else wb.push({
+              } else jt.push({
                 kind: "icon",
-                text: eb.icon,
+                text: dt.icon,
                 delayMs: 0
               });
-          return wb
-        }(bb),
-        Xb = [];
-      let Rb = [];
-      for (const eb of mb) "space" !== eb.kind && (Rb.push(eb), Eb.test(eb.text) && (Xb.push(Rb), Rb = []));
-      Xb.push(Rb);
-      const Db = [];
-      let cb = 0;
-      for (const eb of Xb) {
-        var Yb, Zb;
-        const bb = null !== (Yb = null === (Zb = eb.at(-1)) || void 0 === Zb ? void 0 : Zb.text) && void 0 !== Yb ? Yb : "",
-          wb = Fb.test(bb),
-          Mb = Bb.test(bb),
-          Hb = eb.map((bb => "word" === bb.kind ? jb(bb.text) : 1)),
-          mb = Hb.findLastIndex((bb => bb > 0));
-        for (const [Fb, Bb] of eb.entries()) {
-          const bb = "word" === Bb.kind,
-            eb = Hb[Fb];
-          Bb.delayMs = cb;
-          for (let Hb = 0; tb && Hb < eb; Hb++) {
+          return jt
+        }(tt),
+        Bt = [];
+      let St = [];
+      for (const dt of Rt) "space" !== dt.kind && (St.push(dt), nt.test(dt.text) && (Bt.push(St), St = []));
+      Bt.push(St);
+      const Mt = [];
+      let Ht = 0;
+      for (const dt of Bt) {
+        var ct, st;
+        const tt = null !== (ct = null === (st = dt.at(-1)) || void 0 === st ? void 0 : st.text) && void 0 !== ct ? ct : "",
+          jt = ot.test(tt),
+          bt = rt.test(tt),
+          qt = dt.map((tt => "word" === tt.kind ? Nt(tt.text) : 1)),
+          Rt = qt.findLastIndex((tt => tt > 0));
+        for (const [ot, rt] of dt.entries()) {
+          const tt = "word" === rt.kind,
+            dt = qt[ot];
+          rt.delayMs = Ht;
+          for (let qt = 0; It && qt < dt; qt++) {
             const {
-              intonation: pb
-            } = tb;
-            let Vb = mb > 0 ? -pb.declineSemitones * (Fb / mb) : 0;
-            Vb += xb(`${Kb(Bb.text)}|${Hb}`) * pb.variationSemitones;
-            const Eb = Math.min(1, pb.variationSemitones);
-            let sb = tb.glideSemitones,
-              hb = 1;
-            Mb && (Vb += pb.exclaimLiftSemitones, hb *= gb), wb && Fb === mb && (Vb += pb.questionRiseSemitones * (eb > 1 ? .5 + .5 * Hb / (eb - 1) : 1), Hb === eb - 1 && (sb = Math.abs(sb) + pb.questionRiseSemitones / 2)), bb && rb(Bb.text) && (Vb += Lb * Eb, hb *= lb), eb > 1 && 0 === Hb && (Vb += Ob * Eb, hb *= Ib), Db.push({
-              atMs: cb + Hb * Cb,
-              semitones: Vb,
-              glideSemitones: sb,
-              durationMs: Hb < eb - 1 ? Math.min(tb.durationMs, Cb * Ub) : tb.durationMs,
-              level: hb
+              intonation: Kt
+            } = It;
+            let Wt = Rt > 0 ? -Kt.declineSemitones * (ot / Rt) : 0;
+            Wt += Yt(`${vt(rt.text)}|${qt}`) * Kt.variationSemitones;
+            const nt = Math.min(1, Kt.variationSemitones);
+            let it = It.glideSemitones,
+              zt = 1;
+            bt && (Wt += Kt.exclaimLiftSemitones, zt *= Dt), jt && ot === Rt && (Wt += Kt.questionRiseSemitones * (dt > 1 ? .5 + .5 * qt / (dt - 1) : 1), qt === dt - 1 && (it = Math.abs(it) + Kt.questionRiseSemitones / 2)), tt && Ot(rt.text) && (Wt += Ct * nt, zt *= Qt), dt > 1 && 0 === qt && (Wt += Vt * nt, zt *= Jt), Mt.push({
+              atMs: Ht + qt * Tt,
+              semitones: Wt,
+              glideSemitones: it,
+              durationMs: qt < dt - 1 ? Math.min(It.durationMs, Tt * pt) : It.durationMs,
+              level: zt
             })
           }
-          cb += eb * Cb + (Eb.test(Bb.text) ? Vb : sb.test(Bb.text) ? pb : 0)
+          Ht += dt * Tt + (nt.test(rt.text) ? Wt : it.test(rt.text) ? Kt : 0)
         }
       }
       return {
-        pieces: mb.map((bb => "space" === bb.kind ? bb : "icon" === bb.kind ? {
+        pieces: Rt.map((tt => "space" === tt.kind ? tt : "icon" === tt.kind ? {
           kind: "icon",
-          icon: bb.text,
-          delayMs: bb.delayMs
+          icon: tt.text,
+          delayMs: tt.delayMs
         } : {
           kind: "word",
-          text: bb.text,
-          delayMs: bb.delayMs
+          text: tt.text,
+          delayMs: tt.delayMs
         })),
-        blips: Db
+        blips: Mt
       }
     }
-    var Db = Mb(1259),
-      cb = Mb(1321),
-      Yb = Mb(2146);
+    var Mt = bt(1204),
+      Ht = bt(1274),
+      ct = bt(2065);
 
-    function Zb(bb) {
-      if ("string" === typeof bb) return bb;
-      const wb = cb.g.get().getCurrentLanguageCode();
-      return (0, Db.r)(wb, bb.translationKey, (0, Db.n)(bb.params, Yb.d.shown))
+    function st(tt) {
+      if ("string" === typeof tt) return tt;
+      const jt = Ht.g.get().getCurrentLanguageCode();
+      return (0, Mt.w)(jt, tt.translationKey, (0, Mt.u)(tt.params, ct.d.shown))
     }
 
-    function fb(bb) {
-      const wb = void 0 === bb.voice ? null : (0, eb.n)(bb.voice),
-        Mb = wb && (0, eb.k)(wb);
+    function mt(tt) {
+      const jt = void 0 === tt.voice ? null : (0, dt.r)(tt.voice),
+        bt = jt && (0, dt.n)(jt);
       return {
-        plan: Rb(Zb(bb.line), Mb),
-        synth: Mb
+        plan: St(st(tt.line), bt),
+        synth: bt
       }
     }
 
-    function Ab(bb) {
-      const wb = [];
-      let Mb = [];
-      for (const [Hb, pb] of bb.entries()) {
-        var eb;
-        "space" === pb.kind && (" " !== pb.text || "icon" !== (null === (eb = bb[Hb + 1]) || void 0 === eb ? void 0 : eb.kind)) ? (Mb.length > 0 && wb.push(Mb), wb.push([pb]), Mb = []) : Mb.push(pb)
+    function et(tt) {
+      const jt = [];
+      let bt = [];
+      for (const [qt, Kt] of tt.entries()) {
+        var dt;
+        "space" === Kt.kind && (" " !== Kt.text || "icon" !== (null === (dt = tt[qt + 1]) || void 0 === dt ? void 0 : dt.kind)) ? (bt.length > 0 && jt.push(bt), jt.push([Kt]), bt = []) : bt.push(Kt)
       }
-      return Mb.length > 0 && wb.push(Mb), wb
+      return bt.length > 0 && jt.push(bt), jt
     }
   },
-  39752: (bb, wb, Mb) => {
-    function eb(bb, wb, Mb) {
-      const eb = new Set,
-        Hb = new ResizeObserver(Mb),
-        pb = () => {
-          const wb = new Set(document.querySelectorAll(bb));
-          let pb = !1;
-          for (const bb of eb) wb.has(bb) || (Hb.unobserve(bb), eb.delete(bb), pb = !0);
-          for (const bb of wb) eb.has(bb) || (Hb.observe(bb), Vb.observe(bb, {
+  39983: (tt, jt, bt) => {
+    function dt(tt, jt, bt) {
+      const dt = new Set,
+        qt = new ResizeObserver(bt),
+        Kt = () => {
+          const jt = new Set(document.querySelectorAll(tt));
+          let Kt = !1;
+          for (const tt of dt) jt.has(tt) || (qt.unobserve(tt), dt.delete(tt), Kt = !0);
+          for (const tt of jt) dt.has(tt) || (qt.observe(tt), Wt.observe(tt, {
             attributes: !0,
             attributeFilter: ["class", "style"]
-          }), eb.add(bb));
-          pb && Mb()
+          }), dt.add(tt));
+          Kt && bt()
         },
-        Vb = new MutationObserver((wb => {
-          wb.some((bb => "attributes" === bb.type)) && Mb(), wb.some((wb => function(bb, wb, Mb) {
-            if ("childList" !== bb.type) return !1;
-            for (const eb of bb.addedNodes)
-              if (eb instanceof Element && (eb.matches(wb) || eb.querySelector(wb))) return !0;
-            for (const eb of bb.removedNodes)
-              if (eb instanceof Element)
-                for (const bb of Mb)
-                  if (eb.contains(bb)) return !0;
+        Wt = new MutationObserver((jt => {
+          jt.some((tt => "attributes" === tt.type)) && bt(), jt.some((jt => function(tt, jt, bt) {
+            if ("childList" !== tt.type) return !1;
+            for (const dt of tt.addedNodes)
+              if (dt instanceof Element && (dt.matches(jt) || dt.querySelector(jt))) return !0;
+            for (const dt of tt.removedNodes)
+              if (dt instanceof Element)
+                for (const tt of bt)
+                  if (dt.contains(tt)) return !0;
             return !1
-          }(wb, bb, eb))) && pb()
+          }(jt, tt, dt))) && Kt()
         }));
-      Vb.observe(document.body, {
+      Wt.observe(document.body, {
         childList: !0,
         subtree: !0
       });
-      for (const gb of wb) Hb.observe(gb);
-      return window.addEventListener("resize", Mb), pb(), Mb(), () => {
-        Hb.disconnect(), Vb.disconnect(), window.removeEventListener("resize", Mb)
+      for (const Dt of jt) qt.observe(Dt);
+      return window.addEventListener("resize", bt), Kt(), bt(), () => {
+        qt.disconnect(), Wt.disconnect(), window.removeEventListener("resize", bt)
       }
     }
-    Mb.d(wb, {
-      e: () => eb
+    bt.d(jt, {
+      d: () => dt
     })
   },
-  10212: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => gb,
-      d: () => lb
+  10047: (tt, jt, bt) => {
+    bt.d(jt, {
+      b: () => Dt,
+      d: () => Qt
     });
-    var eb = Mb(26),
-      Hb = Mb(1447),
-      pb = Mb(110);
-    const Vb = {
+    var dt = bt(16),
+      qt = bt(1403),
+      Kt = bt(75);
+    const Wt = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -388,41 +388,41 @@ export const modules = {
       }
     };
 
-    function gb() {
-      return (0, pb.isMobile)() && "function" === typeof navigator.vibrate
+    function Dt() {
+      return (0, Kt.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const lb = new class {
-      constructor(bb) {
-        this.deps = bb, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const Qt = new class {
+      constructor(tt) {
+        this.deps = tt, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(bb, wb) {
-        var Mb;
+      play(tt, jt) {
+        var bt;
         if (!this.deps.enabled()) return;
-        const eb = Vb[bb],
-          Hb = null !== wb && void 0 !== wb ? wb : eb.pattern;
-        if (null === Hb) return void console.warn("No vibration pattern for", bb);
-        const pb = this.deps.now();
-        pb - this.lastAnyAt < 40 && eb.priority < this.playingPriority || pb - (null !== (Mb = this.lastAt.get(bb)) && void 0 !== Mb ? Mb : -1 / 0) < eb.minGapMs || pb < this.playingUntil && eb.priority < this.playingPriority || (this.lastAt.set(bb, pb), this.lastAnyAt = pb, this.playingUntil = pb + Hb.reduce(((bb, wb) => bb + wb), 0), this.playingPriority = eb.priority, this.deps.vibrate(Hb))
+        const dt = Wt[tt],
+          qt = null !== jt && void 0 !== jt ? jt : dt.pattern;
+        if (null === qt) return void console.warn("No vibration pattern for", tt);
+        const Kt = this.deps.now();
+        Kt - this.lastAnyAt < 40 && dt.priority < this.playingPriority || Kt - (null !== (bt = this.lastAt.get(tt)) && void 0 !== bt ? bt : -1 / 0) < dt.minGapMs || Kt < this.playingUntil && dt.priority < this.playingPriority || (this.lastAt.set(tt, Kt), this.lastAnyAt = Kt, this.playingUntil = Kt + qt.reduce(((tt, jt) => tt + jt), 0), this.playingPriority = dt.priority, this.deps.vibrate(qt))
       }
     }({
-      vibrate: bb => {
-        navigator.vibrate([...bb])
+      vibrate: tt => {
+        navigator.vibrate([...tt])
       },
       now: () => performance.now(),
-      enabled: () => gb() && eb.c.get("isTouchScreen") && eb.c.get("clientEscMenuOptions").vibration && !(0, Hb.f)()
+      enabled: () => Dt() && dt.e.get("isTouchScreen") && dt.e.get("clientEscMenuOptions").vibration && !(0, qt.h)()
     })
   },
-  5752: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      c: () => Hb,
-      g: () => eb,
-      h: () => pb,
-      k: () => lb,
-      n: () => Vb
+  5634: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => qt,
+      g: () => dt,
+      j: () => Kt,
+      n: () => Qt,
+      r: () => Wt
     });
-    const eb = ["sine", "triangle", "square", "sawtooth"],
-      Hb = 55,
-      pb = {
+    const dt = ["sine", "triangle", "square", "sawtooth"],
+      qt = 55,
+      Kt = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -561,39 +561,39 @@ export const modules = {
         }
       };
 
-    function Vb(bb) {
-      return "string" !== typeof bb ? bb : Object.hasOwn(pb, bb) ? pb[bb] : null
+    function Wt(tt) {
+      return "string" !== typeof tt ? tt : Object.hasOwn(Kt, tt) ? Kt[tt] : null
     }
 
-    function gb(bb, wb, Mb) {
-      return Math.min(Mb, Math.max(wb, bb))
+    function Dt(tt, jt, bt) {
+      return Math.min(bt, Math.max(jt, tt))
     }
 
-    function lb(bb) {
-      const wb = gb(bb.durationMs, 10, 500),
-        Mb = gb(bb.attackMs, 0, wb),
+    function Qt(tt) {
+      const jt = Dt(tt.durationMs, 10, 500),
+        bt = Dt(tt.attackMs, 0, jt),
         {
-          intonation: Hb
-        } = bb;
+          intonation: qt
+        } = tt;
       return {
-        waveform: eb.includes(bb.waveform) ? bb.waveform : "sine",
-        pitchHz: gb(bb.pitchHz, 20, 4e3),
-        glideSemitones: gb(bb.glideSemitones, -24, 24),
-        durationMs: wb,
-        attackMs: Mb,
-        releaseMs: gb(bb.releaseMs, 0, wb - Mb),
-        lowpassHz: null === bb.lowpassHz ? null : gb(bb.lowpassHz, 20, 2e4),
-        volume: gb(bb.volume, 0, 2),
+        waveform: dt.includes(tt.waveform) ? tt.waveform : "sine",
+        pitchHz: Dt(tt.pitchHz, 20, 4e3),
+        glideSemitones: Dt(tt.glideSemitones, -24, 24),
+        durationMs: jt,
+        attackMs: bt,
+        releaseMs: Dt(tt.releaseMs, 0, jt - bt),
+        lowpassHz: null === tt.lowpassHz ? null : Dt(tt.lowpassHz, 20, 2e4),
+        volume: Dt(tt.volume, 0, 2),
         intonation: {
-          variationSemitones: gb(Hb.variationSemitones, 0, 6),
-          declineSemitones: gb(Hb.declineSemitones, 0, 12),
-          questionRiseSemitones: gb(Hb.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: gb(Hb.exclaimLiftSemitones, 0, 12)
+          variationSemitones: Dt(qt.variationSemitones, 0, 6),
+          declineSemitones: Dt(qt.declineSemitones, 0, 12),
+          questionRiseSemitones: Dt(qt.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: Dt(qt.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: gb(bb.syllableMs, 25, 200)
+        syllableMs: Dt(tt.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

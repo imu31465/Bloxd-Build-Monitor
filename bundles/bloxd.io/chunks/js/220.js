@@ -1,49 +1,49 @@
 export const id = 220;
 export const ids = [220];
 export const modules = {
-  35213: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      ALL_DEV_TOOLS: () => Vb,
-      coreDevTools: () => Lb,
-      devTools: () => lb
+  35321: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      ALL_DEV_TOOLS: () => Wt,
+      coreDevTools: () => Ct,
+      devTools: () => Qt
     });
-    var eb = Mb(698),
-      Hb = Mb(1391),
-      pb = Mb(35221);
-    const Vb = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function gb() {
+    var dt = bt(670),
+      qt = bt(1340),
+      Kt = bt(35330);
+    const Wt = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
+    async function Dt() {
       const {
-        noaDevTools: bb
-      } = await Mb.e(270).then((() => Mb(42733)));
-      return bb
+        noaDevTools: tt
+      } = await bt.e(270).then((() => bt(42889)));
+      return tt
     }
-    const lb = new class {
+    const Qt = new class {
         constructor() {
-          this.loadHost = gb, this.tools = Vb
+          this.loadHost = Dt, this.tools = Wt
         }
-        setHost(bb) {
-          this.tools = null === bb ? Vb : bb.tools, this.loadHost = null === bb ? gb : async () => bb
+        setHost(tt) {
+          this.tools = null === tt ? Wt : tt.tools, this.loadHost = null === tt ? Dt : async () => tt
         }
-        supports(bb) {
-          return this.tools.has(bb)
+        supports(tt) {
+          return this.tools.has(tt)
         }
-        async downloadScene(bb, wb) {
-          const Mb = await this.loadHost();
-          await Mb.downloadScene(bb, wb)
+        async downloadScene(tt, jt) {
+          const bt = await this.loadHost();
+          await bt.downloadScene(tt, jt)
         }
-        async setAmbientLightIntensity(bb) {
-          const wb = await this.loadHost();
-          await wb.setAmbientLightIntensity(bb)
+        async setAmbientLightIntensity(tt) {
+          const jt = await this.loadHost();
+          await jt.setAmbientLightIntensity(tt)
         }
-        async capturePhoto(bb, wb, Mb) {
-          return (await this.loadHost()).capturePhoto(bb, wb, Mb)
+        async capturePhoto(tt, jt, bt) {
+          return (await this.loadHost()).capturePhoto(tt, jt, bt)
         }
         async snapshotNextFrame() {
           return (await this.loadHost()).snapshotNextFrame()
         }
       },
-      Lb = {
-        tools: pb.b,
+      Ct = {
+        tools: Kt.d,
         downloadScene: async () => {
           throw new Error("This client can't download the scene")
         },
@@ -57,10 +57,10 @@ export const modules = {
           throw new Error("No game is drawing yet")
         }
       };
-    eb.I && lb.setHost(Lb), (0, Hb.F)((() => {
-      lb.setHost(Lb)
+    dt.C && Qt.setHost(Ct), (0, qt.D)((() => {
+      Qt.setHost(Ct)
     }))
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

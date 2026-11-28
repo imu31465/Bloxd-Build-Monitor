@@ -1,34 +1,34 @@
 export const id = 279;
 export const ids = [279];
 export const modules = {
-  42763: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Vb,
-      h: () => Ib,
-      i: () => Lb
+  42921: (tt, jt, bt) => {
+    bt.d(jt, {
+      e: () => Wt,
+      i: () => Jt,
+      k: () => Ct
     });
-    var eb, Hb = Mb(38322),
-      pb = Mb(38285);
-    ! function(bb) {
-      bb[bb.CW = 0] = "CW", bb[bb.CCW = 1] = "CCW"
-    }(eb || (eb = {}));
-    class Vb {
-      static Interpolate(bb, wb, Mb, eb, Hb) {
-        if (0 === bb) return 0;
-        const pb = 1 - 3 * eb + 3 * wb,
-          Vb = 3 * eb - 6 * wb,
-          gb = 3 * wb;
-        let lb = bb;
-        for (let Lb = 0; Lb < 5; Lb++) {
-          const wb = lb * lb;
-          lb -= (pb * (wb * lb) + Vb * wb + gb * lb - bb) * (1 / (3 * pb * wb + 2 * Vb * lb + gb)), lb = Math.min(1, Math.max(0, lb))
+    var dt, qt = bt(38584),
+      Kt = bt(38548);
+    ! function(tt) {
+      tt[tt.CW = 0] = "CW", tt[tt.CCW = 1] = "CCW"
+    }(dt || (dt = {}));
+    class Wt {
+      static Interpolate(tt, jt, bt, dt, qt) {
+        if (0 === tt) return 0;
+        const Kt = 1 - 3 * dt + 3 * jt,
+          Wt = 3 * dt - 6 * jt,
+          Dt = 3 * jt;
+        let Qt = tt;
+        for (let Ct = 0; Ct < 5; Ct++) {
+          const jt = Qt * Qt;
+          Qt -= (Kt * (jt * Qt) + Wt * jt + Dt * Qt - tt) * (1 / (3 * Kt * jt + 2 * Wt * Qt + Dt)), Qt = Math.min(1, Math.max(0, Qt))
         }
-        return 3 * Math.pow(1 - lb, 2) * lb * Mb + 3 * (1 - lb) * Math.pow(lb, 2) * Hb + Math.pow(lb, 3)
+        return 3 * Math.pow(1 - Qt, 2) * Qt * bt + 3 * (1 - Qt) * Math.pow(Qt, 2) * qt + Math.pow(Qt, 3)
       }
     }
-    class gb {
-      constructor(bb) {
-        this._radians = bb, this._radians < 0 && (this._radians += 2 * Math.PI)
+    class Dt {
+      constructor(tt) {
+        this._radians = tt, this._radians < 0 && (this._radians += 2 * Math.PI)
       }
       degrees() {
         return 180 * this._radians / Math.PI
@@ -36,242 +36,242 @@ export const modules = {
       radians() {
         return this._radians
       }
-      static BetweenTwoPoints(bb, wb) {
-        const Mb = wb.subtract(bb),
-          eb = Math.atan2(Mb.y, Mb.x);
-        return new gb(eb)
+      static BetweenTwoPoints(tt, jt) {
+        const bt = jt.subtract(tt),
+          dt = Math.atan2(bt.y, bt.x);
+        return new Dt(dt)
       }
-      static BetweenTwoVectors(bb, wb) {
-        let Mb = bb.lengthSquared() * wb.lengthSquared();
-        if (0 === Mb) return new gb(Math.PI / 2);
-        Mb = Math.sqrt(Mb);
-        let eb = bb.dot(wb) / Mb;
-        eb = (0, Hb.Clamp)(eb, -1, 1);
-        const pb = Math.acos(eb);
-        return new gb(pb)
+      static BetweenTwoVectors(tt, jt) {
+        let bt = tt.lengthSquared() * jt.lengthSquared();
+        if (0 === bt) return new Dt(Math.PI / 2);
+        bt = Math.sqrt(bt);
+        let dt = tt.dot(jt) / bt;
+        dt = (0, qt.Clamp)(dt, -1, 1);
+        const Kt = Math.acos(dt);
+        return new Dt(Kt)
       }
-      static FromRadians(bb) {
-        return new gb(bb)
+      static FromRadians(tt) {
+        return new Dt(tt)
       }
-      static FromDegrees(bb) {
-        return new gb(bb * Math.PI / 180)
-      }
-    }
-    class lb {
-      constructor(bb, wb, Mb) {
-        this.startPoint = bb, this.midPoint = wb, this.endPoint = Mb;
-        const eb = Math.pow(wb.x, 2) + Math.pow(wb.y, 2),
-          Hb = (Math.pow(bb.x, 2) + Math.pow(bb.y, 2) - eb) / 2,
-          Vb = (eb - Math.pow(Mb.x, 2) - Math.pow(Mb.y, 2)) / 2,
-          lb = (bb.x - wb.x) * (wb.y - Mb.y) - (wb.x - Mb.x) * (bb.y - wb.y);
-        this.centerPoint = new pb.m((Hb * (wb.y - Mb.y) - Vb * (bb.y - wb.y)) / lb, ((bb.x - wb.x) * Vb - (wb.x - Mb.x) * Hb) / lb), this.radius = this.centerPoint.subtract(this.startPoint).length(), this.startAngle = gb.BetweenTwoPoints(this.centerPoint, this.startPoint);
-        const Lb = this.startAngle.degrees();
-        let Ib = gb.BetweenTwoPoints(this.centerPoint, this.midPoint).degrees(),
-          Ob = gb.BetweenTwoPoints(this.centerPoint, this.endPoint).degrees();
-        Ib - Lb > 180 && (Ib -= 360), Ib - Lb < -180 && (Ib += 360), Ob - Ib > 180 && (Ob -= 360), Ob - Ib < -180 && (Ob += 360), this.orientation = Ib - Lb < 0 ? 0 : 1, this.angle = gb.FromDegrees(0 === this.orientation ? Lb - Ob : Ob - Lb)
+      static FromDegrees(tt) {
+        return new Dt(tt * Math.PI / 180)
       }
     }
-    class Lb {
-      constructor(bb, wb) {
-        this._points = new Array, this._length = 0, this.closed = !1, this._points.push(new pb.m(bb, wb))
+    class Qt {
+      constructor(tt, jt, bt) {
+        this.startPoint = tt, this.midPoint = jt, this.endPoint = bt;
+        const dt = Math.pow(jt.x, 2) + Math.pow(jt.y, 2),
+          qt = (Math.pow(tt.x, 2) + Math.pow(tt.y, 2) - dt) / 2,
+          Wt = (dt - Math.pow(bt.x, 2) - Math.pow(bt.y, 2)) / 2,
+          Qt = (tt.x - jt.x) * (jt.y - bt.y) - (jt.x - bt.x) * (tt.y - jt.y);
+        this.centerPoint = new Kt.n((qt * (jt.y - bt.y) - Wt * (tt.y - jt.y)) / Qt, ((tt.x - jt.x) * Wt - (jt.x - bt.x) * qt) / Qt), this.radius = this.centerPoint.subtract(this.startPoint).length(), this.startAngle = Dt.BetweenTwoPoints(this.centerPoint, this.startPoint);
+        const Ct = this.startAngle.degrees();
+        let Jt = Dt.BetweenTwoPoints(this.centerPoint, this.midPoint).degrees(),
+          Vt = Dt.BetweenTwoPoints(this.centerPoint, this.endPoint).degrees();
+        Jt - Ct > 180 && (Jt -= 360), Jt - Ct < -180 && (Jt += 360), Vt - Jt > 180 && (Vt -= 360), Vt - Jt < -180 && (Vt += 360), this.orientation = Jt - Ct < 0 ? 0 : 1, this.angle = Dt.FromDegrees(0 === this.orientation ? Ct - Vt : Vt - Ct)
       }
-      addLineTo(bb, wb) {
-        if (this.closed) return this;
-        const Mb = new pb.m(bb, wb),
-          eb = this._points[this._points.length - 1];
-        return this._points.push(Mb), this._length += Mb.subtract(eb).length(), this
+    }
+    class Ct {
+      constructor(tt, jt) {
+        this._points = new Array, this._length = 0, this.closed = !1, this._points.push(new Kt.n(tt, jt))
       }
-      addArcTo(bb, wb, Mb, eb) {
-        let Hb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+      addLineTo(tt, jt) {
         if (this.closed) return this;
-        const Vb = this._points[this._points.length - 1],
-          gb = new pb.m(bb, wb),
-          Lb = new pb.m(Mb, eb),
-          Ib = new lb(Vb, gb, Lb);
-        let Ob = Ib.angle.radians() / Hb;
-        0 === Ib.orientation && (Ob *= -1);
-        let Ub = Ib.startAngle.radians() + Ob;
-        for (let pb = 0; pb < Hb; pb++) {
-          const bb = Math.cos(Ub) * Ib.radius + Ib.centerPoint.x,
-            wb = Math.sin(Ub) * Ib.radius + Ib.centerPoint.y;
-          this.addLineTo(bb, wb), Ub += Ob
+        const bt = new Kt.n(tt, jt),
+          dt = this._points[this._points.length - 1];
+        return this._points.push(bt), this._length += bt.subtract(dt).length(), this
+      }
+      addArcTo(tt, jt, bt, dt) {
+        let qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+        if (this.closed) return this;
+        const Wt = this._points[this._points.length - 1],
+          Dt = new Kt.n(tt, jt),
+          Ct = new Kt.n(bt, dt),
+          Jt = new Qt(Wt, Dt, Ct);
+        let Vt = Jt.angle.radians() / qt;
+        0 === Jt.orientation && (Vt *= -1);
+        let pt = Jt.startAngle.radians() + Vt;
+        for (let Kt = 0; Kt < qt; Kt++) {
+          const tt = Math.cos(pt) * Jt.radius + Jt.centerPoint.x,
+            jt = Math.sin(pt) * Jt.radius + Jt.centerPoint.y;
+          this.addLineTo(tt, jt), pt += Vt
         }
         return this
       }
-      addQuadraticCurveTo(bb, wb, Mb, eb) {
-        let Hb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+      addQuadraticCurveTo(tt, jt, bt, dt) {
+        let qt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
         if (this.closed) return this;
-        const pb = (bb, wb, Mb, eb) => (1 - bb) * (1 - bb) * wb + 2 * bb * (1 - bb) * Mb + bb * bb * eb,
-          Vb = this._points[this._points.length - 1];
-        for (let gb = 0; gb <= Hb; gb++) {
-          const lb = gb / Hb,
-            Lb = pb(lb, Vb.x, bb, Mb),
-            Ib = pb(lb, Vb.y, wb, eb);
-          this.addLineTo(Lb, Ib)
+        const Kt = (tt, jt, bt, dt) => (1 - tt) * (1 - tt) * jt + 2 * tt * (1 - tt) * bt + tt * tt * dt,
+          Wt = this._points[this._points.length - 1];
+        for (let Dt = 0; Dt <= qt; Dt++) {
+          const Qt = Dt / qt,
+            Ct = Kt(Qt, Wt.x, tt, bt),
+            Jt = Kt(Qt, Wt.y, jt, dt);
+          this.addLineTo(Ct, Jt)
         }
         return this
       }
-      addBezierCurveTo(bb, wb, Mb, eb, Hb, pb) {
-        let Vb = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 36;
+      addBezierCurveTo(tt, jt, bt, dt, qt, Kt) {
+        let Wt = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 36;
         if (this.closed) return this;
-        const gb = (bb, wb, Mb, eb, Hb) => (1 - bb) * (1 - bb) * (1 - bb) * wb + 3 * bb * (1 - bb) * (1 - bb) * Mb + 3 * bb * bb * (1 - bb) * eb + bb * bb * bb * Hb,
-          lb = this._points[this._points.length - 1];
-        for (let Lb = 0; Lb <= Vb; Lb++) {
-          const Ib = Lb / Vb,
-            Ob = gb(Ib, lb.x, bb, Mb, Hb),
-            Ub = gb(Ib, lb.y, wb, eb, pb);
-          this.addLineTo(Ob, Ub)
+        const Dt = (tt, jt, bt, dt, qt) => (1 - tt) * (1 - tt) * (1 - tt) * jt + 3 * tt * (1 - tt) * (1 - tt) * bt + 3 * tt * tt * (1 - tt) * dt + tt * tt * tt * qt,
+          Qt = this._points[this._points.length - 1];
+        for (let Ct = 0; Ct <= Wt; Ct++) {
+          const Jt = Ct / Wt,
+            Vt = Dt(Jt, Qt.x, tt, bt, qt),
+            pt = Dt(Jt, Qt.y, jt, dt, Kt);
+          this.addLineTo(Vt, pt)
         }
         return this
       }
-      isPointInside(bb) {
-        let wb = !1;
-        const Mb = this._points.length;
-        for (let eb = Mb - 1, Hb = 0; Hb < Mb; eb = Hb++) {
-          let Mb = this._points[eb],
-            pb = this._points[Hb],
-            Vb = pb.x - Mb.x,
-            gb = pb.y - Mb.y;
-          if (Math.abs(gb) > Number.EPSILON) {
-            if (gb < 0 && (Mb = this._points[Hb], Vb = -Vb, pb = this._points[eb], gb = -gb), bb.y < Mb.y || bb.y > pb.y) continue;
-            if (bb.y === Mb.y && bb.x === Mb.x) return !0;
+      isPointInside(tt) {
+        let jt = !1;
+        const bt = this._points.length;
+        for (let dt = bt - 1, qt = 0; qt < bt; dt = qt++) {
+          let bt = this._points[dt],
+            Kt = this._points[qt],
+            Wt = Kt.x - bt.x,
+            Dt = Kt.y - bt.y;
+          if (Math.abs(Dt) > Number.EPSILON) {
+            if (Dt < 0 && (bt = this._points[qt], Wt = -Wt, Kt = this._points[dt], Dt = -Dt), tt.y < bt.y || tt.y > Kt.y) continue;
+            if (tt.y === bt.y && tt.x === bt.x) return !0;
             {
-              const eb = gb * (bb.x - Mb.x) - Vb * (bb.y - Mb.y);
-              if (0 === eb) return !0;
-              if (eb < 0) continue;
-              wb = !wb
+              const dt = Dt * (tt.x - bt.x) - Wt * (tt.y - bt.y);
+              if (0 === dt) return !0;
+              if (dt < 0) continue;
+              jt = !jt
             }
           } else {
-            if (bb.y !== Mb.y) continue;
-            if (pb.x <= bb.x && bb.x <= Mb.x || Mb.x <= bb.x && bb.x <= pb.x) return !0
+            if (tt.y !== bt.y) continue;
+            if (Kt.x <= tt.x && tt.x <= bt.x || bt.x <= tt.x && tt.x <= Kt.x) return !0
           }
         }
-        return wb
+        return jt
       }
       close() {
         return this.closed = !0, this
       }
       length() {
-        let bb = this._length;
+        let tt = this._length;
         if (this.closed) {
-          const wb = this._points[this._points.length - 1];
-          bb += this._points[0].subtract(wb).length()
+          const jt = this._points[this._points.length - 1];
+          tt += this._points[0].subtract(jt).length()
         }
-        return bb
+        return tt
       }
       area() {
-        const bb = this._points.length;
-        let wb = 0;
-        for (let Mb = bb - 1, eb = 0; eb < bb; Mb = eb++) wb += this._points[Mb].x * this._points[eb].y - this._points[eb].x * this._points[Mb].y;
-        return .5 * wb
+        const tt = this._points.length;
+        let jt = 0;
+        for (let bt = tt - 1, dt = 0; dt < tt; bt = dt++) jt += this._points[bt].x * this._points[dt].y - this._points[dt].x * this._points[bt].y;
+        return .5 * jt
       }
       getPoints() {
         return this._points
       }
-      getPointAtLengthPosition(bb) {
-        if (bb < 0 || bb > 1) return pb.m.Zero();
-        const wb = bb * this.length();
-        let Mb = 0;
-        for (let eb = 0; eb < this._points.length; eb++) {
-          const bb = (eb + 1) % this._points.length,
-            Hb = this._points[eb],
-            Vb = this._points[bb].subtract(Hb),
-            gb = Vb.length() + Mb;
-          if (wb >= Mb && wb <= gb) {
-            const bb = Vb.normalize(),
-              eb = wb - Mb;
-            return new pb.m(Hb.x + bb.x * eb, Hb.y + bb.y * eb)
+      getPointAtLengthPosition(tt) {
+        if (tt < 0 || tt > 1) return Kt.n.Zero();
+        const jt = tt * this.length();
+        let bt = 0;
+        for (let dt = 0; dt < this._points.length; dt++) {
+          const tt = (dt + 1) % this._points.length,
+            qt = this._points[dt],
+            Wt = this._points[tt].subtract(qt),
+            Dt = Wt.length() + bt;
+          if (jt >= bt && jt <= Dt) {
+            const tt = Wt.normalize(),
+              dt = jt - bt;
+            return new Kt.n(qt.x + tt.x * dt, qt.y + tt.y * dt)
           }
-          Mb = gb
+          bt = Dt
         }
-        return pb.m.Zero()
+        return Kt.n.Zero()
       }
-      static StartingAt(bb, wb) {
-        return new Lb(bb, wb)
+      static StartingAt(tt, jt) {
+        return new Ct(tt, jt)
       }
     }
-    class Ib {
-      static CreateQuadraticBezier(bb, wb, Mb, eb) {
-        eb = eb > 2 ? eb : 3;
-        const Hb = [],
-          Vb = (bb, wb, Mb, eb) => (1 - bb) * (1 - bb) * wb + 2 * bb * (1 - bb) * Mb + bb * bb * eb;
-        for (let gb = 0; gb <= eb; gb++) Hb.push(new pb.o(Vb(gb / eb, bb.x, wb.x, Mb.x), Vb(gb / eb, bb.y, wb.y, Mb.y), Vb(gb / eb, bb.z, wb.z, Mb.z)));
-        return new Ib(Hb)
+    class Jt {
+      static CreateQuadraticBezier(tt, jt, bt, dt) {
+        dt = dt > 2 ? dt : 3;
+        const qt = [],
+          Wt = (tt, jt, bt, dt) => (1 - tt) * (1 - tt) * jt + 2 * tt * (1 - tt) * bt + tt * tt * dt;
+        for (let Dt = 0; Dt <= dt; Dt++) qt.push(new Kt.o(Wt(Dt / dt, tt.x, jt.x, bt.x), Wt(Dt / dt, tt.y, jt.y, bt.y), Wt(Dt / dt, tt.z, jt.z, bt.z)));
+        return new Jt(qt)
       }
-      static CreateCubicBezier(bb, wb, Mb, eb, Hb) {
-        Hb = Hb > 3 ? Hb : 4;
-        const Vb = [],
-          gb = (bb, wb, Mb, eb, Hb) => (1 - bb) * (1 - bb) * (1 - bb) * wb + 3 * bb * (1 - bb) * (1 - bb) * Mb + 3 * bb * bb * (1 - bb) * eb + bb * bb * bb * Hb;
-        for (let lb = 0; lb <= Hb; lb++) Vb.push(new pb.o(gb(lb / Hb, bb.x, wb.x, Mb.x, eb.x), gb(lb / Hb, bb.y, wb.y, Mb.y, eb.y), gb(lb / Hb, bb.z, wb.z, Mb.z, eb.z)));
-        return new Ib(Vb)
+      static CreateCubicBezier(tt, jt, bt, dt, qt) {
+        qt = qt > 3 ? qt : 4;
+        const Wt = [],
+          Dt = (tt, jt, bt, dt, qt) => (1 - tt) * (1 - tt) * (1 - tt) * jt + 3 * tt * (1 - tt) * (1 - tt) * bt + 3 * tt * tt * (1 - tt) * dt + tt * tt * tt * qt;
+        for (let Qt = 0; Qt <= qt; Qt++) Wt.push(new Kt.o(Dt(Qt / qt, tt.x, jt.x, bt.x, dt.x), Dt(Qt / qt, tt.y, jt.y, bt.y, dt.y), Dt(Qt / qt, tt.z, jt.z, bt.z, dt.z)));
+        return new Jt(Wt)
       }
-      static CreateHermiteSpline(bb, wb, Mb, eb, Hb) {
-        const Vb = [],
-          gb = 1 / Hb;
-        for (let lb = 0; lb <= Hb; lb++) Vb.push(pb.o.Hermite(bb, wb, Mb, eb, lb * gb));
-        return new Ib(Vb)
+      static CreateHermiteSpline(tt, jt, bt, dt, qt) {
+        const Wt = [],
+          Dt = 1 / qt;
+        for (let Qt = 0; Qt <= qt; Qt++) Wt.push(Kt.o.Hermite(tt, jt, bt, dt, Qt * Dt));
+        return new Jt(Wt)
       }
-      static CreateCatmullRomSpline(bb, wb, Mb) {
-        const eb = [],
-          Hb = 1 / wb;
-        let Vb = 0;
-        if (Mb) {
-          const Mb = bb.length;
-          for (let gb = 0; gb < Mb; gb++) {
-            Vb = 0;
-            for (let lb = 0; lb < wb; lb++) eb.push(pb.o.CatmullRom(bb[gb % Mb], bb[(gb + 1) % Mb], bb[(gb + 2) % Mb], bb[(gb + 3) % Mb], Vb)), Vb += Hb
+      static CreateCatmullRomSpline(tt, jt, bt) {
+        const dt = [],
+          qt = 1 / jt;
+        let Wt = 0;
+        if (bt) {
+          const bt = tt.length;
+          for (let Dt = 0; Dt < bt; Dt++) {
+            Wt = 0;
+            for (let Qt = 0; Qt < jt; Qt++) dt.push(Kt.o.CatmullRom(tt[Dt % bt], tt[(Dt + 1) % bt], tt[(Dt + 2) % bt], tt[(Dt + 3) % bt], Wt)), Wt += qt
           }
-          eb.push(eb[0])
+          dt.push(dt[0])
         } else {
-          const Mb = [];
-          Mb.push(bb[0].clone()), Mb.push(...bb), Mb.push(bb[bb.length - 1].clone());
-          let gb = 0;
-          for (; gb < Mb.length - 3; gb++) {
-            Vb = 0;
-            for (let bb = 0; bb < wb; bb++) eb.push(pb.o.CatmullRom(Mb[gb], Mb[gb + 1], Mb[gb + 2], Mb[gb + 3], Vb)), Vb += Hb
+          const bt = [];
+          bt.push(tt[0].clone()), bt.push(...tt), bt.push(tt[tt.length - 1].clone());
+          let Dt = 0;
+          for (; Dt < bt.length - 3; Dt++) {
+            Wt = 0;
+            for (let tt = 0; tt < jt; tt++) dt.push(Kt.o.CatmullRom(bt[Dt], bt[Dt + 1], bt[Dt + 2], bt[Dt + 3], Wt)), Wt += qt
           }
-          gb--, eb.push(pb.o.CatmullRom(Mb[gb], Mb[gb + 1], Mb[gb + 2], Mb[gb + 3], Vb))
+          Dt--, dt.push(Kt.o.CatmullRom(bt[Dt], bt[Dt + 1], bt[Dt + 2], bt[Dt + 3], Wt))
         }
-        return new Ib(eb)
+        return new Jt(dt)
       }
-      static ArcThru3Points(bb, wb, Mb) {
-        let eb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 32,
-          Hb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          Vb = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        const gb = [],
-          lb = wb.subtract(bb),
-          Lb = Mb.subtract(wb),
-          Ob = bb.subtract(Mb),
-          Ub = pb.o.Cross(lb, Lb),
-          tb = Ub.length();
-        if (tb < Math.pow(10, -8)) return new Ib(gb);
-        const Cb = lb.lengthSquared(),
-          Eb = Lb.lengthSquared(),
-          Fb = Ob.lengthSquared(),
-          Bb = Ub.lengthSquared(),
-          sb = .5 * lb.length() * Lb.length() * Ob.length() / tb,
-          mb = -.5 * Eb * pb.o.Dot(lb, Ob) / Bb,
-          hb = -.5 * Fb * pb.o.Dot(lb, Lb) / Bb,
-          zb = -.5 * Cb * pb.o.Dot(Lb, Ob) / Bb,
-          Xb = bb.scale(mb).add(wb.scale(hb)).add(Mb.scale(zb)),
-          xb = bb.subtract(Xb).normalize(),
-          jb = pb.o.Cross(Ub, xb).normalize();
-        if (Vb) {
-          const wb = 2 * Math.PI / eb;
-          for (let bb = 0; bb <= 2 * Math.PI; bb += wb) gb.push(Xb.add(xb.scale(sb * Math.cos(bb)).add(jb.scale(sb * Math.sin(bb)))));
-          gb.push(bb)
+      static ArcThru3Points(tt, jt, bt) {
+        let dt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 32,
+          qt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          Wt = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        const Dt = [],
+          Qt = jt.subtract(tt),
+          Ct = bt.subtract(jt),
+          Vt = tt.subtract(bt),
+          pt = Kt.o.Cross(Qt, Ct),
+          It = pt.length();
+        if (It < Math.pow(10, -8)) return new Jt(Dt);
+        const Tt = Qt.lengthSquared(),
+          nt = Ct.lengthSquared(),
+          ot = Vt.lengthSquared(),
+          rt = pt.lengthSquared(),
+          it = .5 * Qt.length() * Ct.length() * Vt.length() / It,
+          Rt = -.5 * nt * Kt.o.Dot(Qt, Vt) / rt,
+          zt = -.5 * ot * Kt.o.Dot(Qt, Ct) / rt,
+          lt = -.5 * Tt * Kt.o.Dot(Ct, Vt) / rt,
+          Bt = tt.scale(Rt).add(jt.scale(zt)).add(bt.scale(lt)),
+          Yt = tt.subtract(Bt).normalize(),
+          Nt = Kt.o.Cross(pt, Yt).normalize();
+        if (Wt) {
+          const jt = 2 * Math.PI / dt;
+          for (let tt = 0; tt <= 2 * Math.PI; tt += jt) Dt.push(Bt.add(Yt.scale(it * Math.cos(tt)).add(Nt.scale(it * Math.sin(tt)))));
+          Dt.push(tt)
         } else {
-          const wb = 1 / eb;
-          let pb, Vb = 0;
+          const jt = 1 / dt;
+          let Kt, Wt = 0;
           do {
-            pb = Xb.add(xb.scale(sb * Math.cos(Vb)).add(jb.scale(sb * Math.sin(Vb)))), gb.push(pb), Vb += wb
-          } while (!pb.equalsWithEpsilon(Mb, sb * wb * 1.1));
-          gb.push(Mb), Hb && gb.push(bb)
+            Kt = Bt.add(Yt.scale(it * Math.cos(Wt)).add(Nt.scale(it * Math.sin(Wt)))), Dt.push(Kt), Wt += jt
+          } while (!Kt.equalsWithEpsilon(bt, it * jt * 1.1));
+          Dt.push(bt), qt && Dt.push(tt)
         }
-        return new Ib(gb)
+        return new Jt(Dt)
       }
-      constructor(bb) {
-        this._length = 0, this._points = bb, this._length = this._computeLength(bb)
+      constructor(tt) {
+        this._length = 0, this._points = tt, this._length = this._computeLength(tt)
       }
       getPoints() {
         return this._points
@@ -279,121 +279,121 @@ export const modules = {
       length() {
         return this._length
       }
-      continue (bb) {
-        const wb = this._points[this._points.length - 1],
-          Mb = this._points.slice(),
-          eb = bb.getPoints();
-        for (let Hb = 1; Hb < eb.length; Hb++) Mb.push(eb[Hb].subtract(eb[0]).add(wb));
-        return new Ib(Mb)
+      continue (tt) {
+        const jt = this._points[this._points.length - 1],
+          bt = this._points.slice(),
+          dt = tt.getPoints();
+        for (let qt = 1; qt < dt.length; qt++) bt.push(dt[qt].subtract(dt[0]).add(jt));
+        return new Jt(bt)
       }
-      _computeLength(bb) {
-        let wb = 0;
-        for (let Mb = 1; Mb < bb.length; Mb++) wb += bb[Mb].subtract(bb[Mb - 1]).length();
-        return wb
+      _computeLength(tt) {
+        let jt = 0;
+        for (let bt = 1; bt < tt.length; bt++) jt += tt[bt].subtract(tt[bt - 1]).length();
+        return jt
       }
     }
   },
-  39966: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => pb
+  40185: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Kt
     });
-    var eb = Mb(39971);
-    const Hb = (bb, wb, Mb) => bb ? bb.getClassName && "Mesh" === bb.getClassName() ? null : !bb.getClassName || "SubMesh" !== bb.getClassName() && "PhysicsBody" !== bb.getClassName() ? bb.clone ? bb.clone() : Array.isArray(bb) ? bb.slice() : Mb && "object" === typeof bb ? {
-      ...bb
-    } : null : bb.clone(wb) : null;
-    class pb {
-      static DeepCopy(bb, wb, Mb, pb) {
-        let Vb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const gb = function(bb) {
-          const wb = [];
+    var dt = bt(40187);
+    const qt = (tt, jt, bt) => tt ? tt.getClassName && "Mesh" === tt.getClassName() ? null : !tt.getClassName || "SubMesh" !== tt.getClassName() && "PhysicsBody" !== tt.getClassName() ? tt.clone ? tt.clone() : Array.isArray(tt) ? tt.slice() : bt && "object" === typeof tt ? {
+      ...tt
+    } : null : tt.clone(jt) : null;
+    class Kt {
+      static DeepCopy(tt, jt, bt, Kt) {
+        let Wt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Dt = function(tt) {
+          const jt = [];
           do {
-            const Mb = Object.getOwnPropertyNames(bb);
-            for (const bb of Mb) - 1 === wb.indexOf(bb) && wb.push(bb)
-          } while (bb = Object.getPrototypeOf(bb));
-          return wb
-        }(bb);
-        for (const Lb of gb) {
-          if ("_" === Lb[0] && (!pb || -1 === pb.indexOf(Lb))) continue;
-          if (Lb.endsWith("Observable")) continue;
-          if (Mb && -1 !== Mb.indexOf(Lb)) continue;
-          const gb = bb[Lb],
-            Ib = typeof gb;
-          if ("function" !== Ib) try {
-            if ("object" === Ib)
-              if (gb instanceof Uint8Array) wb[Lb] = Uint8Array.from(gb);
-              else if (gb instanceof Array) {
-              if (wb[Lb] = [], gb.length > 0)
-                if ("object" == typeof gb[0])
-                  for (let bb = 0; bb < gb.length; bb++) {
-                    const Mb = Hb(gb[bb], wb, Vb); - 1 === wb[Lb].indexOf(Mb) && wb[Lb].push(Mb)
-                  } else wb[Lb] = gb.slice(0)
-            } else wb[Lb] = Hb(gb, wb, Vb);
-            else wb[Lb] = gb
-          } catch (lb) {
-            eb.b.Warn(lb.message)
+            const bt = Object.getOwnPropertyNames(tt);
+            for (const tt of bt) - 1 === jt.indexOf(tt) && jt.push(tt)
+          } while (tt = Object.getPrototypeOf(tt));
+          return jt
+        }(tt);
+        for (const Ct of Dt) {
+          if ("_" === Ct[0] && (!Kt || -1 === Kt.indexOf(Ct))) continue;
+          if (Ct.endsWith("Observable")) continue;
+          if (bt && -1 !== bt.indexOf(Ct)) continue;
+          const Dt = tt[Ct],
+            Jt = typeof Dt;
+          if ("function" !== Jt) try {
+            if ("object" === Jt)
+              if (Dt instanceof Uint8Array) jt[Ct] = Uint8Array.from(Dt);
+              else if (Dt instanceof Array) {
+              if (jt[Ct] = [], Dt.length > 0)
+                if ("object" == typeof Dt[0])
+                  for (let tt = 0; tt < Dt.length; tt++) {
+                    const bt = qt(Dt[tt], jt, Wt); - 1 === jt[Ct].indexOf(bt) && jt[Ct].push(bt)
+                  } else jt[Ct] = Dt.slice(0)
+            } else jt[Ct] = qt(Dt, jt, Wt);
+            else jt[Ct] = Dt
+          } catch (Qt) {
+            dt.d.Warn(Qt.message)
           }
         }
       }
     }
   },
-  39971: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => eb
+  40187: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => dt
     });
-    class eb {
-      static _CheckLimit(bb, wb) {
-        let Mb = eb._LogLimitOutputs[bb];
-        return Mb ? Mb.current++ : (Mb = {
-          limit: wb,
+    class dt {
+      static _CheckLimit(tt, jt) {
+        let bt = dt._LogLimitOutputs[tt];
+        return bt ? bt.current++ : (bt = {
+          limit: jt,
           current: 1
-        }, eb._LogLimitOutputs[bb] = Mb), Mb.current <= Mb.limit
+        }, dt._LogLimitOutputs[tt] = bt), bt.current <= bt.limit
       }
-      static _GenerateLimitMessage(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const Mb = eb._LogLimitOutputs[bb];
-        if (!Mb || !eb.MessageLimitReached) return;
-        const Hb = this._Levels[wb];
-        Mb.current === Mb.limit && eb[Hb.name](eb.MessageLimitReached.replace(/%LIMIT%/g, "" + Mb.limit).replace(/%TYPE%/g, Hb.name ?? ""))
+      static _GenerateLimitMessage(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const bt = dt._LogLimitOutputs[tt];
+        if (!bt || !dt.MessageLimitReached) return;
+        const qt = this._Levels[jt];
+        bt.current === bt.limit && dt[qt.name](dt.MessageLimitReached.replace(/%LIMIT%/g, "" + bt.limit).replace(/%TYPE%/g, qt.name ?? ""))
       }
-      static _AddLogEntry(bb) {
-        eb._LogCache = bb + eb._LogCache, eb.OnNewCacheEntry && eb.OnNewCacheEntry(bb)
+      static _AddLogEntry(tt) {
+        dt._LogCache = tt + dt._LogCache, dt.OnNewCacheEntry && dt.OnNewCacheEntry(tt)
       }
-      static _FormatMessage(bb) {
-        const wb = bb => bb < 10 ? "0" + bb : "" + bb,
-          Mb = new Date;
-        return "[" + wb(Mb.getHours()) + ":" + wb(Mb.getMinutes()) + ":" + wb(Mb.getSeconds()) + "]: " + bb
+      static _FormatMessage(tt) {
+        const jt = tt => tt < 10 ? "0" + tt : "" + tt,
+          bt = new Date;
+        return "[" + jt(bt.getHours()) + ":" + jt(bt.getMinutes()) + ":" + jt(bt.getSeconds()) + "]: " + tt
       }
-      static _LogDisabled(bb, wb) {}
+      static _LogDisabled(tt, jt) {}
       static _LogEnabled() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          wb = arguments.length > 1 ? arguments[1] : void 0,
-          Mb = arguments.length > 2 ? arguments[2] : void 0;
-        const Hb = Array.isArray(wb) ? wb[0] : wb;
-        if (void 0 !== Mb && !eb._CheckLimit(Hb, Mb)) return;
-        const pb = eb._FormatMessage(Hb),
-          Vb = this._Levels[bb],
-          gb = Array.isArray(wb) ? wb.slice(1) : [];
-        Vb.logFunc && Vb.logFunc("BJS - " + pb, ...gb);
-        const lb = `<div style='color:${Vb.color}'>${pb}</div><br>`;
-        eb._AddLogEntry(lb), eb._GenerateLimitMessage(Hb, bb)
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          jt = arguments.length > 1 ? arguments[1] : void 0,
+          bt = arguments.length > 2 ? arguments[2] : void 0;
+        const qt = Array.isArray(jt) ? jt[0] : jt;
+        if (void 0 !== bt && !dt._CheckLimit(qt, bt)) return;
+        const Kt = dt._FormatMessage(qt),
+          Wt = this._Levels[tt],
+          Dt = Array.isArray(jt) ? jt.slice(1) : [];
+        Wt.logFunc && Wt.logFunc("BJS - " + Kt, ...Dt);
+        const Qt = `<div style='color:${Wt.color}'>${Kt}</div><br>`;
+        dt._AddLogEntry(Qt), dt._GenerateLimitMessage(qt, tt)
       }
       static get LogCache() {
-        return eb._LogCache
+        return dt._LogCache
       }
       static ClearLogCache() {
-        eb._LogCache = "", eb._LogLimitOutputs = {}, eb.errorsCount = 0
+        dt._LogCache = "", dt._LogLimitOutputs = {}, dt.errorsCount = 0
       }
-      static set LogLevels(bb) {
-        eb.Log = eb._LogDisabled, eb.Warn = eb._LogDisabled, eb.Error = eb._LogDisabled;
-        const wb = [eb.MessageLogLevel, eb.WarningLogLevel, eb.ErrorLogLevel];
-        for (const Mb of wb)
-          if ((bb & Mb) === Mb) {
-            const bb = this._Levels[Mb];
-            eb[bb.name] = eb._LogEnabled.bind(eb, Mb)
+      static set LogLevels(tt) {
+        dt.Log = dt._LogDisabled, dt.Warn = dt._LogDisabled, dt.Error = dt._LogDisabled;
+        const jt = [dt.MessageLogLevel, dt.WarningLogLevel, dt.ErrorLogLevel];
+        for (const bt of jt)
+          if ((tt & bt) === bt) {
+            const tt = this._Levels[bt];
+            dt[tt.name] = dt._LogEnabled.bind(dt, bt)
           }
       }
     }
-    eb.NoneLogLevel = 0, eb.MessageLogLevel = 1, eb.WarningLogLevel = 2, eb.ErrorLogLevel = 4, eb.AllLogLevel = 7, eb.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", eb._LogCache = "", eb._LogLimitOutputs = {}, eb._Levels = [{}, {
+    dt.NoneLogLevel = 0, dt.MessageLogLevel = 1, dt.WarningLogLevel = 2, dt.ErrorLogLevel = 4, dt.AllLogLevel = 7, dt.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", dt._LogCache = "", dt._LogLimitOutputs = {}, dt._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -405,8 +405,8 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], eb.errorsCount = 0, eb.Log = eb._LogEnabled.bind(eb, eb.MessageLogLevel), eb.Warn = eb._LogEnabled.bind(eb, eb.WarningLogLevel), eb.Error = eb._LogEnabled.bind(eb, eb.ErrorLogLevel)
+    }], dt.errorsCount = 0, dt.Log = dt._LogEnabled.bind(dt, dt.MessageLogLevel), dt.Warn = dt._LogEnabled.bind(dt, dt.WarningLogLevel), dt.Error = dt._LogEnabled.bind(dt, dt.ErrorLogLevel)
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);

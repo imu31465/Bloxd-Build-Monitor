@@ -1,260 +1,260 @@
 export const id = 274;
 export const ids = [273, 274];
 export const modules = {
-  64415: (bb, wb, Mb) => {
-    Mb.r(wb), Mb.d(wb, {
-      RegisterShaderMaterial: () => eb.d,
-      ShaderMaterial: () => eb.n,
-      ShaderMaterialCreateFromSnippetAsync: () => eb.e,
-      ShaderMaterialParse: () => eb.l,
-      ShaderMaterialParseFromFileAsync: () => eb.f,
-      ShaderMaterialParseFromSnippetAsync: () => eb.h
+  64659: (tt, jt, bt) => {
+    bt.r(jt), bt.d(jt, {
+      RegisterShaderMaterial: () => dt.d,
+      ShaderMaterial: () => dt.q,
+      ShaderMaterialCreateFromSnippetAsync: () => dt.e,
+      ShaderMaterialParse: () => dt.m,
+      ShaderMaterialParseFromFileAsync: () => dt.h,
+      ShaderMaterialParseFromSnippetAsync: () => dt.l
     });
-    var eb = Mb(42147);
-    (0, eb.d)()
+    var dt = bt(42289);
+    (0, dt.d)()
   },
-  38994: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => Hb
+  39236: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => qt
     });
-    var eb = Mb(39001);
-    class Hb {
-      static GetPlanes(bb) {
-        const wb = [];
-        for (let Mb = 0; Mb < 6; Mb++) wb.push(new eb.d(0, 0, 0, 0));
-        return Hb.GetPlanesToRef(bb, wb), wb
+    var dt = bt(39243);
+    class qt {
+      static GetPlanes(tt) {
+        const jt = [];
+        for (let bt = 0; bt < 6; bt++) jt.push(new dt.c(0, 0, 0, 0));
+        return qt.GetPlanesToRef(tt, jt), jt
       }
-      static GetNearPlaneToRef(bb, wb) {
-        const Mb = bb.m;
-        wb.normal.x = Mb[3] + Mb[2], wb.normal.y = Mb[7] + Mb[6], wb.normal.z = Mb[11] + Mb[10], wb.d = Mb[15] + Mb[14], wb.normalize()
+      static GetNearPlaneToRef(tt, jt) {
+        const bt = tt.m;
+        jt.normal.x = bt[3] + bt[2], jt.normal.y = bt[7] + bt[6], jt.normal.z = bt[11] + bt[10], jt.d = bt[15] + bt[14], jt.normalize()
       }
-      static GetFarPlaneToRef(bb, wb) {
-        const Mb = bb.m;
-        wb.normal.x = Mb[3] - Mb[2], wb.normal.y = Mb[7] - Mb[6], wb.normal.z = Mb[11] - Mb[10], wb.d = Mb[15] - Mb[14], wb.normalize()
+      static GetFarPlaneToRef(tt, jt) {
+        const bt = tt.m;
+        jt.normal.x = bt[3] - bt[2], jt.normal.y = bt[7] - bt[6], jt.normal.z = bt[11] - bt[10], jt.d = bt[15] - bt[14], jt.normalize()
       }
-      static GetLeftPlaneToRef(bb, wb) {
-        const Mb = bb.m;
-        wb.normal.x = Mb[3] + Mb[0], wb.normal.y = Mb[7] + Mb[4], wb.normal.z = Mb[11] + Mb[8], wb.d = Mb[15] + Mb[12], wb.normalize()
+      static GetLeftPlaneToRef(tt, jt) {
+        const bt = tt.m;
+        jt.normal.x = bt[3] + bt[0], jt.normal.y = bt[7] + bt[4], jt.normal.z = bt[11] + bt[8], jt.d = bt[15] + bt[12], jt.normalize()
       }
-      static GetRightPlaneToRef(bb, wb) {
-        const Mb = bb.m;
-        wb.normal.x = Mb[3] - Mb[0], wb.normal.y = Mb[7] - Mb[4], wb.normal.z = Mb[11] - Mb[8], wb.d = Mb[15] - Mb[12], wb.normalize()
+      static GetRightPlaneToRef(tt, jt) {
+        const bt = tt.m;
+        jt.normal.x = bt[3] - bt[0], jt.normal.y = bt[7] - bt[4], jt.normal.z = bt[11] - bt[8], jt.d = bt[15] - bt[12], jt.normalize()
       }
-      static GetTopPlaneToRef(bb, wb) {
-        const Mb = bb.m;
-        wb.normal.x = Mb[3] - Mb[1], wb.normal.y = Mb[7] - Mb[5], wb.normal.z = Mb[11] - Mb[9], wb.d = Mb[15] - Mb[13], wb.normalize()
+      static GetTopPlaneToRef(tt, jt) {
+        const bt = tt.m;
+        jt.normal.x = bt[3] - bt[1], jt.normal.y = bt[7] - bt[5], jt.normal.z = bt[11] - bt[9], jt.d = bt[15] - bt[13], jt.normalize()
       }
-      static GetBottomPlaneToRef(bb, wb) {
-        const Mb = bb.m;
-        wb.normal.x = Mb[3] + Mb[1], wb.normal.y = Mb[7] + Mb[5], wb.normal.z = Mb[11] + Mb[9], wb.d = Mb[15] + Mb[13], wb.normalize()
+      static GetBottomPlaneToRef(tt, jt) {
+        const bt = tt.m;
+        jt.normal.x = bt[3] + bt[1], jt.normal.y = bt[7] + bt[5], jt.normal.z = bt[11] + bt[9], jt.d = bt[15] + bt[13], jt.normalize()
       }
-      static GetPlanesToRef(bb, wb) {
-        Hb.GetNearPlaneToRef(bb, wb[0]), Hb.GetFarPlaneToRef(bb, wb[1]), Hb.GetLeftPlaneToRef(bb, wb[2]), Hb.GetRightPlaneToRef(bb, wb[3]), Hb.GetTopPlaneToRef(bb, wb[4]), Hb.GetBottomPlaneToRef(bb, wb[5])
+      static GetPlanesToRef(tt, jt) {
+        qt.GetNearPlaneToRef(tt, jt[0]), qt.GetFarPlaneToRef(tt, jt[1]), qt.GetLeftPlaneToRef(tt, jt[2]), qt.GetRightPlaneToRef(tt, jt[3]), qt.GetTopPlaneToRef(tt, jt[4]), qt.GetBottomPlaneToRef(tt, jt[5])
       }
-      static IsPointInFrustum(bb, wb) {
-        for (let Mb = 0; Mb < 6; Mb++)
-          if (wb[Mb].dotCoordinate(bb) < 0) return !1;
+      static IsPointInFrustum(tt, jt) {
+        for (let bt = 0; bt < 6; bt++)
+          if (jt[bt].dotCoordinate(tt) < 0) return !1;
         return !0
       }
     }
   },
-  39001: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      d: () => Hb
+  39243: (tt, jt, bt) => {
+    bt.d(jt, {
+      c: () => qt
     });
-    var eb = Mb(38285);
-    class Hb {
-      constructor(bb, wb, Mb, Hb) {
-        this.normal = new eb.o(bb, wb, Mb), this.d = Hb
+    var dt = bt(38548);
+    class qt {
+      constructor(tt, jt, bt, qt) {
+        this.normal = new dt.o(tt, jt, bt), this.d = qt
       }
-      ppb() {
+      RKt() {
         return [this.normal.x, this.normal.y, this.normal.z, this.d]
       }
       clone() {
-        return new Hb(this.normal.x, this.normal.y, this.normal.z, this.d)
+        return new qt(this.normal.x, this.normal.y, this.normal.z, this.d)
       }
       getClassName() {
         return "Plane"
       }
       getHashCode() {
-        let bb = this.normal.getHashCode();
-        return bb = 397 * bb ^ this.d, bb
+        let tt = this.normal.getHashCode();
+        return tt = 397 * tt ^ this.d, tt
       }
       normalize() {
-        const bb = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let wb = 0;
-        return 0 !== bb && (wb = 1 / bb), this.normal.x *= wb, this.normal.y *= wb, this.normal.z *= wb, this.d *= wb, this
+        const tt = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
+        let jt = 0;
+        return 0 !== tt && (jt = 1 / tt), this.normal.x *= jt, this.normal.y *= jt, this.normal.z *= jt, this.d *= jt, this
       }
-      transform(bb) {
-        const wb = Hb._TmpMatrix;
-        bb.invertToRef(wb);
-        const Mb = wb.m,
-          eb = this.normal.x,
-          pb = this.normal.y,
-          Vb = this.normal.z,
-          gb = this.d,
-          lb = eb * Mb[0] + pb * Mb[1] + Vb * Mb[2] + gb * Mb[3],
-          Lb = eb * Mb[4] + pb * Mb[5] + Vb * Mb[6] + gb * Mb[7],
-          Ib = eb * Mb[8] + pb * Mb[9] + Vb * Mb[10] + gb * Mb[11],
-          Ob = eb * Mb[12] + pb * Mb[13] + Vb * Mb[14] + gb * Mb[15];
-        return new Hb(lb, Lb, Ib, Ob)
+      transform(tt) {
+        const jt = qt._TmpMatrix;
+        tt.invertToRef(jt);
+        const bt = jt.m,
+          dt = this.normal.x,
+          Kt = this.normal.y,
+          Wt = this.normal.z,
+          Dt = this.d,
+          Qt = dt * bt[0] + Kt * bt[1] + Wt * bt[2] + Dt * bt[3],
+          Ct = dt * bt[4] + Kt * bt[5] + Wt * bt[6] + Dt * bt[7],
+          Jt = dt * bt[8] + Kt * bt[9] + Wt * bt[10] + Dt * bt[11],
+          Vt = dt * bt[12] + Kt * bt[13] + Wt * bt[14] + Dt * bt[15];
+        return new qt(Qt, Ct, Jt, Vt)
       }
-      dotCoordinate(bb) {
-        return this.normal.x * bb.x + this.normal.y * bb.y + this.normal.z * bb.z + this.d
+      dotCoordinate(tt) {
+        return this.normal.x * tt.x + this.normal.y * tt.y + this.normal.z * tt.z + this.d
       }
-      copyFromPoints(bb, wb, Mb) {
-        const eb = wb.x - bb.x,
-          Hb = wb.y - bb.y,
-          pb = wb.z - bb.z,
-          Vb = Mb.x - bb.x,
-          gb = Mb.y - bb.y,
-          lb = Mb.z - bb.z,
-          Lb = Hb * lb - pb * gb,
-          Ib = pb * Vb - eb * lb,
-          Ob = eb * gb - Hb * Vb,
-          Ub = Math.sqrt(Lb * Lb + Ib * Ib + Ob * Ob);
-        let tb;
-        return tb = 0 !== Ub ? 1 / Ub : 0, this.normal.x = Lb * tb, this.normal.y = Ib * tb, this.normal.z = Ob * tb, this.d = -(this.normal.x * bb.x + this.normal.y * bb.y + this.normal.z * bb.z), this
+      copyFromPoints(tt, jt, bt) {
+        const dt = jt.x - tt.x,
+          qt = jt.y - tt.y,
+          Kt = jt.z - tt.z,
+          Wt = bt.x - tt.x,
+          Dt = bt.y - tt.y,
+          Qt = bt.z - tt.z,
+          Ct = qt * Qt - Kt * Dt,
+          Jt = Kt * Wt - dt * Qt,
+          Vt = dt * Dt - qt * Wt,
+          pt = Math.sqrt(Ct * Ct + Jt * Jt + Vt * Vt);
+        let It;
+        return It = 0 !== pt ? 1 / pt : 0, this.normal.x = Ct * It, this.normal.y = Jt * It, this.normal.z = Vt * It, this.d = -(this.normal.x * tt.x + this.normal.y * tt.y + this.normal.z * tt.z), this
       }
-      isFrontFacingTo(bb, wb) {
-        return eb.o.Dot(this.normal, bb) <= wb
+      isFrontFacingTo(tt, jt) {
+        return dt.o.Dot(this.normal, tt) <= jt
       }
-      signedDistanceTo(bb) {
-        return eb.o.Dot(bb, this.normal) + this.d
+      signedDistanceTo(tt) {
+        return dt.o.Dot(tt, this.normal) + this.d
       }
-      static FromArray(bb) {
-        return new Hb(bb[0], bb[1], bb[2], bb[3])
+      static FromArray(tt) {
+        return new qt(tt[0], tt[1], tt[2], tt[3])
       }
-      static FromPoints(bb, wb, Mb) {
-        const eb = new Hb(0, 0, 0, 0);
-        return eb.copyFromPoints(bb, wb, Mb), eb
+      static FromPoints(tt, jt, bt) {
+        const dt = new qt(0, 0, 0, 0);
+        return dt.copyFromPoints(tt, jt, bt), dt
       }
-      static FromPositionAndNormal(bb, wb) {
-        const Mb = new Hb(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(bb, wb, Mb)
+      static FromPositionAndNormal(tt, jt) {
+        const bt = new qt(0, 0, 0, 0);
+        return this.FromPositionAndNormalToRef(tt, jt, bt)
       }
-      static FromPositionAndNormalToRef(bb, wb, Mb) {
-        return Mb.normal.eZ(wb), Mb.normal.normalize(), Mb.d = -bb.dot(Mb.normal), Mb
+      static FromPositionAndNormalToRef(tt, jt, bt) {
+        return bt.normal.Tm(jt), bt.normal.normalize(), bt.d = -tt.dot(bt.normal), bt
       }
-      static SignedDistanceToPlaneFromPositionAndNormal(bb, wb, Mb) {
-        const Hb = -(wb.x * bb.x + wb.y * bb.y + wb.z * bb.z);
-        return eb.o.Dot(Mb, wb) + Hb
+      static SignedDistanceToPlaneFromPositionAndNormal(tt, jt, bt) {
+        const qt = -(jt.x * tt.x + jt.y * tt.y + jt.z * tt.z);
+        return dt.o.Dot(bt, jt) + qt
       }
     }
-    Hb._TmpMatrix = eb.b.Identity()
+    qt._TmpMatrix = dt.c.Identity()
   },
-  39966: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      e: () => pb
+  40185: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => Kt
     });
-    var eb = Mb(39971);
-    const Hb = (bb, wb, Mb) => bb ? bb.getClassName && "Mesh" === bb.getClassName() ? null : !bb.getClassName || "SubMesh" !== bb.getClassName() && "PhysicsBody" !== bb.getClassName() ? bb.clone ? bb.clone() : Array.isArray(bb) ? bb.slice() : Mb && "object" === typeof bb ? {
-      ...bb
-    } : null : bb.clone(wb) : null;
-    class pb {
-      static DeepCopy(bb, wb, Mb, pb) {
-        let Vb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const gb = function(bb) {
-          const wb = [];
+    var dt = bt(40187);
+    const qt = (tt, jt, bt) => tt ? tt.getClassName && "Mesh" === tt.getClassName() ? null : !tt.getClassName || "SubMesh" !== tt.getClassName() && "PhysicsBody" !== tt.getClassName() ? tt.clone ? tt.clone() : Array.isArray(tt) ? tt.slice() : bt && "object" === typeof tt ? {
+      ...tt
+    } : null : tt.clone(jt) : null;
+    class Kt {
+      static DeepCopy(tt, jt, bt, Kt) {
+        let Wt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Dt = function(tt) {
+          const jt = [];
           do {
-            const Mb = Object.getOwnPropertyNames(bb);
-            for (const bb of Mb) - 1 === wb.indexOf(bb) && wb.push(bb)
-          } while (bb = Object.getPrototypeOf(bb));
-          return wb
-        }(bb);
-        for (const Lb of gb) {
-          if ("_" === Lb[0] && (!pb || -1 === pb.indexOf(Lb))) continue;
-          if (Lb.endsWith("Observable")) continue;
-          if (Mb && -1 !== Mb.indexOf(Lb)) continue;
-          const gb = bb[Lb],
-            Ib = typeof gb;
-          if ("function" !== Ib) try {
-            if ("object" === Ib)
-              if (gb instanceof Uint8Array) wb[Lb] = Uint8Array.from(gb);
-              else if (gb instanceof Array) {
-              if (wb[Lb] = [], gb.length > 0)
-                if ("object" == typeof gb[0])
-                  for (let bb = 0; bb < gb.length; bb++) {
-                    const Mb = Hb(gb[bb], wb, Vb); - 1 === wb[Lb].indexOf(Mb) && wb[Lb].push(Mb)
-                  } else wb[Lb] = gb.slice(0)
-            } else wb[Lb] = Hb(gb, wb, Vb);
-            else wb[Lb] = gb
-          } catch (lb) {
-            eb.b.Warn(lb.message)
+            const bt = Object.getOwnPropertyNames(tt);
+            for (const tt of bt) - 1 === jt.indexOf(tt) && jt.push(tt)
+          } while (tt = Object.getPrototypeOf(tt));
+          return jt
+        }(tt);
+        for (const Ct of Dt) {
+          if ("_" === Ct[0] && (!Kt || -1 === Kt.indexOf(Ct))) continue;
+          if (Ct.endsWith("Observable")) continue;
+          if (bt && -1 !== bt.indexOf(Ct)) continue;
+          const Dt = tt[Ct],
+            Jt = typeof Dt;
+          if ("function" !== Jt) try {
+            if ("object" === Jt)
+              if (Dt instanceof Uint8Array) jt[Ct] = Uint8Array.from(Dt);
+              else if (Dt instanceof Array) {
+              if (jt[Ct] = [], Dt.length > 0)
+                if ("object" == typeof Dt[0])
+                  for (let tt = 0; tt < Dt.length; tt++) {
+                    const bt = qt(Dt[tt], jt, Wt); - 1 === jt[Ct].indexOf(bt) && jt[Ct].push(bt)
+                  } else jt[Ct] = Dt.slice(0)
+            } else jt[Ct] = qt(Dt, jt, Wt);
+            else jt[Ct] = Dt
+          } catch (Qt) {
+            dt.d.Warn(Qt.message)
           }
         }
       }
     }
   },
-  39148: (bb, wb, Mb) => {
-    function eb() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (bb => {
-        const wb = 16 * Math.random() | 0;
-        return ("x" === bb ? wb : 3 & wb | 8).toString(16)
+  39409: (tt, jt, bt) => {
+    function dt() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (tt => {
+        const jt = 16 * Math.random() | 0;
+        return ("x" === tt ? jt : 3 & jt | 8).toString(16)
       }))
     }
-    Mb.d(wb, {
-      c: () => eb
+    bt.d(jt, {
+      d: () => dt
     })
   },
-  39971: (bb, wb, Mb) => {
-    Mb.d(wb, {
-      b: () => eb
+  40187: (tt, jt, bt) => {
+    bt.d(jt, {
+      d: () => dt
     });
-    class eb {
-      static _CheckLimit(bb, wb) {
-        let Mb = eb._LogLimitOutputs[bb];
-        return Mb ? Mb.current++ : (Mb = {
-          limit: wb,
+    class dt {
+      static _CheckLimit(tt, jt) {
+        let bt = dt._LogLimitOutputs[tt];
+        return bt ? bt.current++ : (bt = {
+          limit: jt,
           current: 1
-        }, eb._LogLimitOutputs[bb] = Mb), Mb.current <= Mb.limit
+        }, dt._LogLimitOutputs[tt] = bt), bt.current <= bt.limit
       }
-      static _GenerateLimitMessage(bb) {
-        let wb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const Mb = eb._LogLimitOutputs[bb];
-        if (!Mb || !eb.MessageLimitReached) return;
-        const Hb = this._Levels[wb];
-        Mb.current === Mb.limit && eb[Hb.name](eb.MessageLimitReached.replace(/%LIMIT%/g, "" + Mb.limit).replace(/%TYPE%/g, Hb.name ?? ""))
+      static _GenerateLimitMessage(tt) {
+        let jt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const bt = dt._LogLimitOutputs[tt];
+        if (!bt || !dt.MessageLimitReached) return;
+        const qt = this._Levels[jt];
+        bt.current === bt.limit && dt[qt.name](dt.MessageLimitReached.replace(/%LIMIT%/g, "" + bt.limit).replace(/%TYPE%/g, qt.name ?? ""))
       }
-      static _AddLogEntry(bb) {
-        eb._LogCache = bb + eb._LogCache, eb.OnNewCacheEntry && eb.OnNewCacheEntry(bb)
+      static _AddLogEntry(tt) {
+        dt._LogCache = tt + dt._LogCache, dt.OnNewCacheEntry && dt.OnNewCacheEntry(tt)
       }
-      static _FormatMessage(bb) {
-        const wb = bb => bb < 10 ? "0" + bb : "" + bb,
-          Mb = new Date;
-        return "[" + wb(Mb.getHours()) + ":" + wb(Mb.getMinutes()) + ":" + wb(Mb.getSeconds()) + "]: " + bb
+      static _FormatMessage(tt) {
+        const jt = tt => tt < 10 ? "0" + tt : "" + tt,
+          bt = new Date;
+        return "[" + jt(bt.getHours()) + ":" + jt(bt.getMinutes()) + ":" + jt(bt.getSeconds()) + "]: " + tt
       }
-      static _LogDisabled(bb, wb) {}
+      static _LogDisabled(tt, jt) {}
       static _LogEnabled() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          wb = arguments.length > 1 ? arguments[1] : void 0,
-          Mb = arguments.length > 2 ? arguments[2] : void 0;
-        const Hb = Array.isArray(wb) ? wb[0] : wb;
-        if (void 0 !== Mb && !eb._CheckLimit(Hb, Mb)) return;
-        const pb = eb._FormatMessage(Hb),
-          Vb = this._Levels[bb],
-          gb = Array.isArray(wb) ? wb.slice(1) : [];
-        Vb.logFunc && Vb.logFunc("BJS - " + pb, ...gb);
-        const lb = `<div style='color:${Vb.color}'>${pb}</div><br>`;
-        eb._AddLogEntry(lb), eb._GenerateLimitMessage(Hb, bb)
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          jt = arguments.length > 1 ? arguments[1] : void 0,
+          bt = arguments.length > 2 ? arguments[2] : void 0;
+        const qt = Array.isArray(jt) ? jt[0] : jt;
+        if (void 0 !== bt && !dt._CheckLimit(qt, bt)) return;
+        const Kt = dt._FormatMessage(qt),
+          Wt = this._Levels[tt],
+          Dt = Array.isArray(jt) ? jt.slice(1) : [];
+        Wt.logFunc && Wt.logFunc("BJS - " + Kt, ...Dt);
+        const Qt = `<div style='color:${Wt.color}'>${Kt}</div><br>`;
+        dt._AddLogEntry(Qt), dt._GenerateLimitMessage(qt, tt)
       }
       static get LogCache() {
-        return eb._LogCache
+        return dt._LogCache
       }
       static ClearLogCache() {
-        eb._LogCache = "", eb._LogLimitOutputs = {}, eb.errorsCount = 0
+        dt._LogCache = "", dt._LogLimitOutputs = {}, dt.errorsCount = 0
       }
-      static set LogLevels(bb) {
-        eb.Log = eb._LogDisabled, eb.Warn = eb._LogDisabled, eb.Error = eb._LogDisabled;
-        const wb = [eb.MessageLogLevel, eb.WarningLogLevel, eb.ErrorLogLevel];
-        for (const Mb of wb)
-          if ((bb & Mb) === Mb) {
-            const bb = this._Levels[Mb];
-            eb[bb.name] = eb._LogEnabled.bind(eb, Mb)
+      static set LogLevels(tt) {
+        dt.Log = dt._LogDisabled, dt.Warn = dt._LogDisabled, dt.Error = dt._LogDisabled;
+        const jt = [dt.MessageLogLevel, dt.WarningLogLevel, dt.ErrorLogLevel];
+        for (const bt of jt)
+          if ((tt & bt) === bt) {
+            const tt = this._Levels[bt];
+            dt[tt.name] = dt._LogEnabled.bind(dt, bt)
           }
       }
     }
-    eb.NoneLogLevel = 0, eb.MessageLogLevel = 1, eb.WarningLogLevel = 2, eb.ErrorLogLevel = 4, eb.AllLogLevel = 7, eb.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", eb._LogCache = "", eb._LogLimitOutputs = {}, eb._Levels = [{}, {
+    dt.NoneLogLevel = 0, dt.MessageLogLevel = 1, dt.WarningLogLevel = 2, dt.ErrorLogLevel = 4, dt.AllLogLevel = 7, dt.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", dt._LogCache = "", dt._LogLimitOutputs = {}, dt._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -266,8 +266,8 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], eb.errorsCount = 0, eb.Log = eb._LogEnabled.bind(eb, eb.MessageLogLevel), eb.Warn = eb._LogEnabled.bind(eb, eb.WarningLogLevel), eb.Error = eb._LogEnabled.bind(eb, eb.ErrorLogLevel)
+    }], dt.errorsCount = 0, dt.Log = dt._LogEnabled.bind(dt, dt.MessageLogLevel), dt.Warn = dt._LogEnabled.bind(dt, dt.WarningLogLevel), dt.Error = dt._LogEnabled.bind(dt, dt.ErrorLogLevel)
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const tt in modules) Object.freeze(modules[tt]);
